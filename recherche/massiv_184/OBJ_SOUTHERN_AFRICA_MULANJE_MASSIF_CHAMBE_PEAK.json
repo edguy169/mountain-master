@@ -1,0 +1,3299 @@
+{
+ "ziel": "OBJ_SOUTHERN_AFRICA_MULANJE_MASSIF_CHAMBE_PEAK",
+ "name": "Chambe Peak",
+ "hoehe": 2557,
+ "lat": -15.89696,
+ "lon": 35.52584,
+ "gestein": [
+  {
+   "was": "Ost- und Westwand",
+   "gestein": "Granit und Syenit, wenige Risse, viele Grasbüschel",
+   "fest": "fest",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+  },
+  {
+   "was": "Gordon's Gully",
+   "gestein": "loser, plattiger Granit mit Bewuchs",
+   "fest": "brüchig",
+   "quelle": "https://liannascholes.blogspot.com/2009/01/there-i-was-high-on-some-remote-crag.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Chambe Peak",
+   "lat": -15.89696,
+   "lon": 35.52584,
+   "z": 2557,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+  },
+  {
+   "art": "huette",
+   "name": "Chambe-Hütte",
+   "lat": -15.90817,
+   "lon": 35.54337,
+   "z": 1853,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "France's Cottage",
+   "lat": -15.90853,
+   "lon": 35.54224,
+   "z": 1860,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Waldterrasse der Westwand",
+   "lat": -15.8925,
+   "lon": 35.5182,
+   "z": 1570,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+  },
+  {
+   "art": "ort",
+   "name": "Chambe (Dorf unter der Westwand)",
+   "lat": -15.90416,
+   "lon": 35.49174,
+   "z": 900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_SOUTH_MONOLITH",
+   "name": "South Monolith Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "John Fraser",
+    "Alan Roberts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des südlichen Monolithen",
+     "lat": -15.9032,
+     "lon": 35.527,
+     "z": 1972,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung am südlichen Monolithen",
+     "lat": -15.9029,
+     "lon": 35.5264,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des südlichen Monolithen",
+     "lat": -15.9027,
+     "lon": 35.5258,
+     "z": 2270,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatten zum Monolithen",
+     "von_z": 1972,
+     "bis_z": 2110,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Steile Wand am Monolithen",
+     "von_z": 2110,
+     "bis_z": 2270,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "\"Chambe Direct\" Mulanje Chambe Direction Big Monolith Easy Street east face Eastwood Leisten climbs"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad und 300 m Länge. Die Linie und ihre Lage in der Ostwand sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_GORDONS_GULLY",
+   "name": "Gordon's Gully",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Alan Roberts",
+    "Gordon Hathaway"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Platten unter Gordon's Gully",
+     "lat": -15.8985,
+     "lon": 35.5328,
+     "z": 2099,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Rinnenfolge",
+     "lat": -15.8981,
+     "lon": 35.5311,
+     "z": 2236,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feuchte Kamine der Rinne",
+     "lat": -15.8977,
+     "lon": 35.5293,
+     "z": 2347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne",
+     "lat": -15.8974,
+     "lon": 35.528,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei flache Seillängen über bewachsene Platten",
+     "von_z": 2099,
+     "bis_z": 2236,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://liannascholes.blogspot.com/2009/01/there-i-was-high-on-some-remote-crag.html"
+    },
+    {
+     "name": "Unterbrochene Rinnen mit losen Platten",
+     "von_z": 2236,
+     "bis_z": 2347,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://liannascholes.blogspot.com/2009/01/there-i-was-high-on-some-remote-crag.html"
+    },
+    {
+     "name": "Nasse, moosige Kamine zum Stemmen",
+     "von_z": 2347,
+     "bis_z": 2450,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://liannascholes.blogspot.com/2009/01/there-i-was-high-on-some-remote-crag.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://liannascholes.blogspot.com/2009/01/there-i-was-high-on-some-remote-crag.html"
+   ],
+   "gesucht": [
+    "Chambe Gordon's Gully 1975 east face gully grass ledges route description Mulanje Hathaway Roberts",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://liannascholes.blogspot.com/2009/01/there-i-was-high-on-some-remote-crag.html (route)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)"
+   ],
+   "offen": "Ein Bericht von 2009 beschreibt Platten, dann unterbrochene Rinnen mit Kaminen, sehr brüchig und ohne Sicherung. Die Seilschaft kehrte nach etwa 10 Seillängen um. Höhen, Lage in der Wand und der obere Teil sind geschätzt, ebenso ob die Rinne unter dem Gipfel endet.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_CHAMBE_DIRECT",
+   "name": "Chambe Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Alan Roberts",
+    "Gordon Hathaway"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V sup",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Chambe Direct",
+     "lat": -15.9002,
+     "lon": 35.5311,
+     "z": 1936,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Direkten",
+     "lat": -15.8994,
+     "lon": 35.5298,
+     "z": 2191,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Gipfelkamm der Direkten",
+     "lat": -15.8978,
+     "lon": 35.5272,
+     "z": 2503,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattenpanzer über dem Wandfuß",
+     "von_z": 1936,
+     "bis_z": 2191,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Gerade Wand zum Kamm",
+     "von_z": 2191,
+     "bis_z": 2503,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Gipfelkamm vom Ausstieg der Direkten",
+     "von_z": 2503,
+     "bis_z": 2557,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "\"Chambe Direct\" Mulanje Chambe Direction Big Monolith Easy Street east face Eastwood Leisten climbs",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)",
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crag.php?id=21677 (keine Linie)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad, 600 m Länge und etwa 9 Stunden. Die Linie und ihre Lage in der Ostwand sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_BEACON_ROUTE",
+   "name": "Beacon Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Alan Roberts",
+    "Frank Eastwood"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Beacon Route",
+     "lat": -15.8996,
+     "lon": 35.5313,
+     "z": 1976,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Steilstück der Beacon Route",
+     "lat": -15.8989,
+     "lon": 35.5299,
+     "z": 2223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Beacon Route",
+     "lat": -15.8976,
+     "lon": 35.5272,
+     "z": 2501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasige Platten zum Steilstück",
+     "von_z": 1976,
+     "bis_z": 2223,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Steiler Wandgürtel",
+     "von_z": 2223,
+     "bis_z": 2380,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Risse zum Ausstieg",
+     "von_z": 2380,
+     "bis_z": 2501,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Blockkamm zum höchsten Punkt",
+     "von_z": 2501,
+     "bis_z": 2557,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "Chambe Beacon Route 1975 Mulanje VI east face Eastwood Roberts account",
+    "Chambe east face Devil's Staircase 1975 Steinmair Eastwood Beacon Route Mulanje rock climb",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)",
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crag.php?id=21677 (keine Linie)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad, 600 m Länge und etwa 10 Stunden. Die Linie und ihre Lage in der Ostwand sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_DEVILS_STAIRCASE",
+   "name": "Devil's Staircase",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Gunter Steinmair",
+    "Frank Eastwood"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI inf",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Devil's Staircase",
+     "lat": -15.9008,
+     "lon": 35.5308,
+     "z": 1927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakabsatz der Teufelstreppe",
+     "lat": -15.8998,
+     "lon": 35.5296,
+     "z": 2156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Stufen der Teufelstreppe",
+     "lat": -15.8989,
+     "lon": 35.5283,
+     "z": 2321,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Teufelstreppe",
+     "lat": -15.8979,
+     "lon": 35.5271,
+     "z": 2501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gestufter Wandfuß zum Biwak",
+     "von_z": 1927,
+     "bis_z": 2156,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Steile Stufenfolge mit Verschneidungen",
+     "von_z": 2156,
+     "bis_z": 2321,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Kaminstufen zum Gipfelkamm",
+     "von_z": 2321,
+     "bis_z": 2501,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Kammstück von der Teufelstreppe",
+     "von_z": 2501,
+     "bis_z": 2557,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "\"Devil's Staircase\" Chambe Mulanje bivouac Steinmair Eastwood climb account",
+    "Chambe east face Devil's Staircase 1975 Steinmair Eastwood Beacon Route Mulanje rock climb",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)",
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crag.php?id=21677 (keine Linie)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad, 600 m Länge und etwa 15 Stunden mit einem Biwak. Die Linie ist geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_BIG_MONOLITH",
+   "name": "Big Monolith",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Frank Eastwood",
+    "Oliver Leisten"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV sup",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Big Monolith",
+     "lat": -15.9018,
+     "lon": 35.5298,
+     "z": 1949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sockel des großen Monolithen",
+     "lat": -15.9006,
+     "lon": 35.5288,
+     "z": 2054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des großen Monolithen",
+     "lat": -15.8994,
+     "lon": 35.5278,
+     "z": 2283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel unter dem großen Monolithen",
+     "von_z": 1949,
+     "bis_z": 2054,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Plattenflucht des Monolithen",
+     "von_z": 2054,
+     "bis_z": 2283,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Stufen vom Monolithkopf nach oben",
+     "von_z": 2283,
+     "bis_z": 2557,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "\"Chambe Direct\" Mulanje Chambe Direction Big Monolith Easy Street east face Eastwood Leisten climbs",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad und 600 m Länge. Die Linie und ihre Lage in der Ostwand sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_CHAMBE_DIRECTION",
+   "name": "Chambe Direction",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Oliver Leisten",
+    "Frank Eastwood"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI inf",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Chambe Direction",
+     "lat": -15.9013,
+     "lon": 35.5303,
+     "z": 1934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter den Steilplatten",
+     "lat": -15.9002,
+     "lon": 35.5292,
+     "z": 2069,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Pfeileraufschwung der Direction",
+     "lat": -15.8991,
+     "lon": 35.5281,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kammausstieg der Direction",
+     "lat": -15.898,
+     "lon": 35.527,
+     "z": 2501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau mit Grasbändern",
+     "von_z": 1934,
+     "bis_z": 2069,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Glatte Steilplatten",
+     "von_z": 2069,
+     "bis_z": 2303,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Verschneidungen zum Kamm",
+     "von_z": 2303,
+     "bis_z": 2501,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Letzte Kammmeter der Direction",
+     "von_z": 2501,
+     "bis_z": 2557,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "\"Chambe Direct\" Mulanje Chambe Direction Big Monolith Easy Street east face Eastwood Leisten climbs",
+    "Mountain Club of Malawi climbing guide Mulanje 2020 pdf Chambe Northwest Face Fire on the Mountain Thelma In the Memory of Antoine topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)",
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crag.php?id=21677 (keine Linie)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad und 600 m Länge. Die Linie und ihre Lage in der Ostwand sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_EASY_STREET",
+   "name": "Easy Street",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Frank Eastwood",
+    "R. Crossley"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV inf",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Easy Street",
+     "lat": -15.8948,
+     "lon": 35.5332,
+     "z": 2139,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasband der Easy Street",
+     "lat": -15.8953,
+     "lon": 35.5314,
+     "z": 2242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Easy Street",
+     "lat": -15.8959,
+     "lon": 35.5298,
+     "z": 2380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gutgriffige Platten",
+     "von_z": 2139,
+     "bis_z": 2242,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Flache Rinne nach oben",
+     "von_z": 2242,
+     "bis_z": 2380,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=21677"
+   ],
+   "gesucht": [
+    "\"Chambe Direct\" Mulanje Chambe Direction Big Monolith Easy Street east face Eastwood Leisten climbs",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad, 280 m Länge und etwa 2 Stunden. Die Linie ist geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_SOUTHEAST_BUTTRESS",
+   "name": "Southeast Buttress",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Frank Eastwood",
+    "Julie Sutton"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV (ein Punkt technisch); AJ: V A1",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Waldweg unter dem Südostpfeiler",
+     "lat": -15.9016,
+     "lon": 35.5288,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langes flaches Dach am Pfeiler",
+     "lat": -15.901,
+     "lon": 35.5285,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Störung quer durch den Pfeiler",
+     "lat": -15.9001,
+     "lon": 35.5279,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alter Stand unter der Schlüsselstelle",
+     "lat": -15.8996,
+     "lon": 35.5275,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm über dem Südostpfeiler",
+     "lat": -15.8981,
+     "lon": 35.5266,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Höckerige Platten bis unter das Dach",
+     "von_z": 2010,
+     "bis_z": 2100,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress"
+    },
+    {
+     "name": "Verschneidung am alten Bohrhaken in die obere Rinne",
+     "von_z": 2100,
+     "bis_z": 2140,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress"
+    },
+    {
+     "name": "Rinnenplatten zur großen Störung",
+     "von_z": 2140,
+     "bis_z": 2200,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress"
+    },
+    {
+     "name": "Dünner Riss und sich weitender Spalt",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress"
+    },
+    {
+     "name": "Risse und Kamine zum Kamm",
+     "von_z": 2300,
+     "bis_z": 2510,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress"
+    },
+    {
+     "name": "Kamm vom Pfeiler zum höchsten Punkt",
+     "von_z": 2510,
+     "bis_z": 2557,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+   ],
+   "gesucht": [
+    "Chambe South East Buttress 1979 Eastwood Julie Sutton route crack chimney",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.mountainproject.com/route/108240554/chambe-east-face-se-butress (route)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)"
+   ],
+   "offen": "Linie nach der Beschreibung bei Mountain Project. Höhen der einzelnen Stellen und die Lage am Wandfuß sind geschätzt. Alpine Journal nennt 450 m und V A1, Mountain Project 1800 Fuß und IV mit einem Hakenpunkt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_ROSHNIKS_ROUTE",
+   "name": "Roschnik's Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Rupert Roschnik",
+    "Tom Bright",
+    "Richard Strachan"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Roschnik-Route",
+     "lat": -15.9028,
+     "lon": 35.5215,
+     "z": 2317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenzone der Roschnik-Route",
+     "lat": -15.9016,
+     "lon": 35.5224,
+     "z": 2363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rillen am Südende",
+     "lat": -15.9005,
+     "lon": 35.5232,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Platten am Südende",
+     "lat": -15.8993,
+     "lon": 35.5241,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Platten am Südende der Wand",
+     "von_z": 2317,
+     "bis_z": 2363,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Rillen und Verschneidungen",
+     "von_z": 2363,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Folge von Platten und Rillen",
+     "von_z": 2400,
+     "bis_z": 2450,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Ausstieg zum höchsten Punkt",
+     "von_z": 2450,
+     "bis_z": 2557,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://alpinist.com/?p=54536"
+   ],
+   "gesucht": [
+    "Chambe Roschnik's route 1969 west face Mulanje first rock climb Bright Strachan line",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (route)",
+    "Seite geöffnet https://alpinist.com/?p=54536 (route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent (route)"
+   ],
+   "offen": "Belegt: Platten und Rillen nahe dem Südende der Westwand, 460 m, etwa 6 Stunden. Höhen und genaue Lage sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_NORTHWEST_SLAB_ROUTE",
+   "name": "Northwest Slab Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Frank Eastwood",
+    "Oliver Leisten"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestplatten",
+     "lat": -15.8887,
+     "lon": 35.5163,
+     "z": 1252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwestplatten",
+     "lat": -15.8895,
+     "lon": 35.518,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Nordwestplatten",
+     "lat": -15.8904,
+     "lon": 35.52,
+     "z": 1600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere große Platten im Nordwesten",
+     "von_z": 1252,
+     "bis_z": 1434,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Obere Nordwestplatten zur Terrasse",
+     "von_z": 1434,
+     "bis_z": 1600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://alpinist.com/?p=54536"
+   ],
+   "gesucht": [
+    "Chambe Northwest Slab Route 1976 Eastwood Leisten lower face Mulanje",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (keine Linie)",
+    "Seite geöffnet https://alpinist.com/?p=54536 (nur Lage links der anderen)"
+   ],
+   "offen": "Belegt sind Name, Jahr, erste Begeher, Grad, 600 m, etwa 6 Stunden und die Lage links aller anderen Westwandrouten. Die Linie ist geschätzt, auch dass sie auf der Terrasse unter dem Gipfel endet.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_WEST_FACE_DIRECT",
+   "name": "West Face Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Ian Howell",
+    "Frank Eastwood"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A1 (frei heute 5.10)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der unteren Westwandplatten",
+     "lat": -15.8905,
+     "lon": 35.5135,
+     "z": 1193,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachgürtel der unteren Wand",
+     "lat": -15.8912,
+     "lon": 35.5151,
+     "z": 1342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldterrasse über der unteren Wand",
+     "lat": -15.8925,
+     "lon": 35.5182,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der oberen Wand links der dunklen Treppe",
+     "lat": -15.8978,
+     "lon": 35.5203,
+     "z": 1736,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem steiler werdenden Kamin",
+     "lat": -15.8976,
+     "lon": 35.5214,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Überhang der oberen Wand",
+     "lat": -15.8975,
+     "lon": 35.5225,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegskamine oben",
+     "lat": -15.8971,
+     "lon": 35.5247,
+     "z": 2393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zuglange Einstiegsplatten",
+     "von_z": 1193,
+     "bis_z": 1342,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Überhängender Dachgürtel mit Hakenleiter",
+     "von_z": 1342,
+     "bis_z": 1390,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Obere Platten zur Terrasse",
+     "von_z": 1390,
+     "bis_z": 1570,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125700816/west-face-direct"
+    },
+    {
+     "name": "Waldterrasse hinüber zur oberen Wand",
+     "von_z": 1570,
+     "bis_z": 1736,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125700816/west-face-direct"
+    },
+    {
+     "name": "Dunkle Intrusionen zum Hauptrisssystem",
+     "von_z": 1736,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125700816/west-face-direct"
+    },
+    {
+     "name": "Steiler werdender Kamin über dem Biwak",
+     "von_z": 1900,
+     "bis_z": 2095,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125700816/west-face-direct"
+    },
+    {
+     "name": "Großer Überhang",
+     "von_z": 2095,
+     "bis_z": 2150,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/malawi/area/9706448631"
+    },
+    {
+     "name": "Kamine mit weiten Abständen und Baumständen",
+     "von_z": 2150,
+     "bis_z": 2393,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/malawi/area/9706448631"
+    },
+    {
+     "name": "Verschneidungen zum höchsten Punkt",
+     "von_z": 2393,
+     "bis_z": 2557,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125700816/west-face-direct"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/125700816/west-face-direct",
+    "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent",
+    "https://www.thecrag.com/en/climbing/malawi/area/9706448631",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+   ],
+   "gesucht": [
+    "Chambe \"West Face Direct\" 1977 Howell Eastwood chimneys pitches line Africa's longest rock climb",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.mountainproject.com/route/125700816/west-face-direct (route)",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/malawi/area/9706448631 (route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent (route)"
+   ],
+   "offen": "Untere Wand etwa 600 m, Terrasse, obere Wand etwa 650 m, 32 Seillängen, bei der ersten Begehung etwa 3 Tage. Die Höhen der Stellen sind geschätzt. 2009 wurde die untere Wand frei umgangen (5.10d).",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_GLADIATOR",
+   "name": "Gladiator",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Frank Eastwood",
+    "Ray Baines"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A2 (auch als III 5.10 A1 geführt)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Grund des fünf Meter breiten Kamins",
+     "lat": -15.8962,
+     "lon": 35.5203,
+     "z": 1651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamineingang über dem Vorbau",
+     "lat": -15.8964,
+     "lon": 35.5214,
+     "z": 1724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang über der Kaminreihe",
+     "lat": -15.8965,
+     "lon": 35.5225,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verklemmter Blockkamin",
+     "lat": -15.8967,
+     "lon": 35.5236,
+     "z": 2149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des V-förmigen Kamins",
+     "lat": -15.8968,
+     "lon": 35.5247,
+     "z": 2379,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau zum breiten Kamin",
+     "von_z": 1651,
+     "bis_z": 1724,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Sieben Seillängen Stemmen im breiten Kamin",
+     "von_z": 1724,
+     "bis_z": 1960,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Überhang an Bohrhaken",
+     "von_z": 1960,
+     "bis_z": 2000,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Kamin voller Blöcke",
+     "von_z": 2000,
+     "bis_z": 2149,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Verschneidung",
+     "von_z": 2149,
+     "bis_z": 2280,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "Wand ohne Sicherung",
+     "von_z": 2280,
+     "bis_z": 2379,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    },
+    {
+     "name": "V-Kamin auf den Gipfelkamm",
+     "von_z": 2379,
+     "bis_z": 2557,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf",
+    "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+   ],
+   "gesucht": [
+    "Chambe Gladiator 1979 Eastwood Baines west face chimney bolts overhang line",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%2068-77%20Crossley%20Malawi.pdf (route)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/ (nennt die Route)"
+   ],
+   "offen": "Abfolge der Stellen nach Alpine Journal, etwa 800 m und 2 Tage 14 Stunden. Die Lage an der oberen Wand und die Höhen sind geschätzt. Nach einer späteren Quelle war es die erste Begehung der ganzen Nordwestwand.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_NKHALANGO_KHOSWE",
+   "name": "Nkhalango Khoswe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Joe Forrester",
+    "Jeremy Roop"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.10",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Risssystems links der Roschnik-Route",
+     "lat": -15.8992,
+     "lon": 35.5198,
+     "z": 1855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Risszug",
+     "lat": -15.8988,
+     "lon": 35.521,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang in Shelobs Kamin",
+     "lat": -15.8983,
+     "lon": 35.5222,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang aus Shelobs Kamin",
+     "lat": -15.8979,
+     "lon": 35.5234,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasbüschel unter dem Ausstieg",
+     "lat": -15.8974,
+     "lon": 35.5246,
+     "z": 2408,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse mit Baumheide",
+     "von_z": 1855,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Schwerster Riss der Linie",
+     "von_z": 2000,
+     "bis_z": 2130,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Tief im Kamin Shelobs Lair",
+     "von_z": 2130,
+     "bis_z": 2310,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54536"
+    },
+    {
+     "name": "Bewachsene Wandstufen",
+     "von_z": 2310,
+     "bis_z": 2408,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Leichtere Felsen nach oben",
+     "von_z": 2408,
+     "bis_z": 2557,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent",
+    "https://alpinist.com/?p=54536"
+   ],
+   "gesucht": [
+    "Nkhalango Khoswe Chambe Forrester Roop 2009 Shelob's Lair chimney line",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12201021500/Chambe-West-Face-Nkhalango-Khoswe-Lower-Eastwood-Howell-Route-First-Free-Ascent (route)",
+    "Seite geöffnet https://alpinist.com/?p=54536 (route)"
+   ],
+   "offen": "Belegt: durchgehendes Risssystem links der Roschnik-Route, etwa 900 m, ein Kamin von rund 180 m, meist 5.5. Reihenfolge der Stellen und Höhen sind geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_PASSION_AND_PAIN",
+   "name": "Passion and Pain",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "James Garrett",
+    "Richard Ford"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.11+",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Weißer Streifen rechts des spitzen Felsens",
+     "lat": -15.8937,
+     "lon": 35.5122,
+     "z": 1124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Standplatz am weißen Streifen",
+     "lat": -15.8941,
+     "lon": 35.5139,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Achter Standplatz in den Platten",
+     "lat": -15.8946,
+     "lon": 35.5156,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Guter Absatz unter der Kopfwand",
+     "lat": -15.8949,
+     "lon": 35.5168,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldiger Rand der unteren Wand",
+     "lat": -15.895,
+     "lon": 35.5173,
+     "z": 1620,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier Seillängen Platten am weißen Streifen (5.7 bis 5.8)",
+     "von_z": 1124,
+     "bis_z": 1400,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116154667/passion-and-pain"
+    },
+    {
+     "name": "Vier Seillängen mit der 5.9-Stelle",
+     "von_z": 1400,
+     "bis_z": 1520,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116154667/passion-and-pain"
+    },
+    {
+     "name": "Flachere Stufen und grosser Block",
+     "von_z": 1520,
+     "bis_z": 1570,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116154667/passion-and-pain"
+    },
+    {
+     "name": "Steile Kopfwand am weißlichen Streifen",
+     "von_z": 1570,
+     "bis_z": 1620,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116154667/passion-and-pain"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/116154667/passion-and-pain",
+    "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/",
+    "https://publications.americanalpineclub.org/articles/13201216513"
+   ],
+   "gesucht": [
+    "Mulanje Chambe Passion and Pain 12 pitches Witness and George Fire on the Mountain mountainproject line",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://www.mountainproject.com/route/116154667/passion-and-pain (route)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/ (route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216513 (route)"
+   ],
+   "offen": "12 Seillängen, etwa 636 m Kletterlänge, endet auf der Terrasse. 7 Seillängen 2018, Verlängerung 2019 und 2022, die Kopfwand kletterten Mark Jenkins, Mark Richey und Geoff Tabin dazu. Die Höhen sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_THE_RAVEN",
+   "name": "The Raven",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2022,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "James Garrett",
+    "Lawson",
+    "Michael Levy",
+    "Matthew McGeever"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Raven, 3 m rechts von Passion and Pain",
+     "lat": -15.8939,
+     "lon": 35.5123,
+     "z": 1132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Stand The Raven",
+     "lat": -15.8942,
+     "lon": 35.5133,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in Passion and Pain",
+     "lat": -15.8941,
+     "lon": 35.5139,
+     "z": 1290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Trockene Platten rechts der Nachbarroute",
+     "von_z": 1132,
+     "bis_z": 1220,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    },
+    {
+     "name": "Querung zurück zur Nachbarroute",
+     "von_z": 1220,
+     "bis_z": 1290,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216513"
+   ],
+   "gesucht": [
+    "Mountain Club of Malawi climbing guide Mulanje 2020 pdf Chambe Northwest Face Fire on the Mountain Thelma In the Memory of Antoine topo",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216513 (route)"
+   ],
+   "offen": "Etwa 150 m, 5 Seillängen, mündet in Passion and Pain. Das Jahr ist wahrscheinlich, die Höhen sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_WITNESS_AND_GEORGE",
+   "name": "Witness and George",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2022,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Michael Levy",
+    "Matthew McGeever",
+    "Kiran Kallur"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.10+ R",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Witness and George",
+     "lat": -15.8932,
+     "lon": 35.5123,
+     "z": 1120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenmitte Witness and George",
+     "lat": -15.8935,
+     "lon": 35.5139,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselplatte der sechsten Seillänge",
+     "lat": -15.8939,
+     "lon": 35.5156,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Witness and George",
+     "lat": -15.8942,
+     "lon": 35.5172,
+     "z": 1560,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Reibungsplatten (5.5 bis 5.9)",
+     "von_z": 1120,
+     "bis_z": 1330,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    },
+    {
+     "name": "Sechste Seillänge, die schwerste",
+     "von_z": 1330,
+     "bis_z": 1480,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    },
+    {
+     "name": "Ausstiegsplatten zur Terrasse",
+     "von_z": 1480,
+     "bis_z": 1560,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216513"
+   ],
+   "gesucht": [
+    "Mulanje Chambe Passion and Pain 12 pitches Witness and George Fire on the Mountain mountainproject line",
+    "Mountain Club of Malawi climbing guide Mulanje 2020 pdf Chambe Northwest Face Fire on the Mountain Thelma In the Memory of Antoine topo",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216513 (route)"
+   ],
+   "offen": "600 m in der Mitte der unteren Wand, etwa 60 m links von Passion and Pain, vorwiegend Platten, weite Hakenabstände. Die Höhen sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_FIRE_ON_THE_MOUNTAIN",
+   "name": "Fire on the Mountain",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Scott Eubank",
+    "Emily Spahn",
+    "James Garrett"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.10+ A0",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Amphitheater links des Wasserfalls",
+     "lat": -15.8955,
+     "lon": 35.5112,
+     "z": 1130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Band über der dritten Seillänge",
+     "lat": -15.8957,
+     "lon": 35.5125,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der fünften Seillänge",
+     "lat": -15.8958,
+     "lon": 35.5137,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bolzenstand am Dschungelband",
+     "lat": -15.896,
+     "lon": 35.515,
+     "z": 1455,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste drei Seillängen mit technischem Start",
+     "von_z": 1130,
+     "bis_z": 1250,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/117673247/fire-on-the-mountain"
+    },
+    {
+     "name": "Vierte und fünfte Seillänge, knifflige Platten",
+     "von_z": 1250,
+     "bis_z": 1350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/117673247/fire-on-the-mountain"
+    },
+    {
+     "name": "Drei Ausstiegslängen in unruhigem Gelände",
+     "von_z": 1350,
+     "bis_z": 1455,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/117673247/fire-on-the-mountain"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/117673247/fire-on-the-mountain",
+    "https://publications.americanalpineclub.org/articles/13201216513"
+   ],
+   "gesucht": [
+    "Mulanje Chambe Passion and Pain 12 pitches Witness and George Fire on the Mountain mountainproject line",
+    "Seite geöffnet https://mountainproject.com/route/117673247/fire-on-the-mountain (route)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216513 (route)"
+   ],
+   "offen": "8 Seillängen, etwa 364 m, ganz rechts an der unteren Wand. Einstieg mit Koordinaten belegt, die Höhen der Stände sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_THE_INITIATION",
+   "name": "The Initiation",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Scott Eubank",
+    "Emily Spahn"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Initiation",
+     "lat": -15.8915,
+     "lon": 35.5128,
+     "z": 1163,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Stand The Initiation",
+     "lat": -15.8919,
+     "lon": 35.5141,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende The Initiation",
+     "lat": -15.8922,
+     "lon": 35.515,
+     "z": 1400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gesicherte Einsteigerplatten",
+     "von_z": 1163,
+     "bis_z": 1310,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    },
+    {
+     "name": "Oben bewachsene Platten",
+     "von_z": 1310,
+     "bis_z": 1400,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216513"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216513"
+   ],
+   "gesucht": [
+    "Mountain Club of Malawi climbing guide Mulanje 2020 pdf Chambe Northwest Face Fire on the Mountain Thelma In the Memory of Antoine topo",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216513 (route)"
+   ],
+   "offen": "270 m, 8 Seillängen an der linken Seite der unteren Wand. Die Linie im Einzelnen und die Höhen sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_WAITING_FOR_THELMA",
+   "name": "Waiting for Thelma",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "jahr_genau": "belegt",
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Waiting for Thelma",
+     "lat": -15.8925,
+     "lon": 35.5125,
+     "z": 1149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwere Platte Thelma",
+     "lat": -15.8927,
+     "lon": 35.5139,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Waiting for Thelma",
+     "lat": -15.8928,
+     "lon": 35.5142,
+     "z": 1360,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattenklettern bis zur Schlüsselstelle",
+     "von_z": 1149,
+     "bis_z": 1330,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+    },
+    {
+     "name": "Kurzer Ausstieg Thelma",
+     "von_z": 1330,
+     "bis_z": 1360,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+   ],
+   "gesucht": [
+    "Mountain Club of Malawi climbing guide Mulanje 2020 pdf Chambe Northwest Face Fire on the Mountain Thelma In the Memory of Antoine topo",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/ (nennt die Route)"
+   ],
+   "offen": "Französische Seilschaft, 280 m an der unteren Wand links von Passion and Pain. Namen unbekannt, die Linie ist geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_IN_THE_MEMORY_OF_ANTOINE",
+   "name": "In the Memory of Antoine",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "jahr_genau": "belegt",
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b A0",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg In the Memory of Antoine",
+     "lat": -15.8928,
+     "lon": 35.5124,
+     "z": 1156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glatte Zone der Antoine-Route",
+     "lat": -15.8936,
+     "lon": 35.5158,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende In the Memory of Antoine",
+     "lat": -15.894,
+     "lon": 35.5175,
+     "z": 1600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Plattenlängen der unteren Wand",
+     "von_z": 1156,
+     "bis_z": 1470,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+    },
+    {
+     "name": "Steiler Schlussaufschwung mit Hakenzug",
+     "von_z": 1470,
+     "bis_z": 1600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/"
+   ],
+   "gesucht": [
+    "Mountain Club of Malawi climbing guide Mulanje 2020 pdf Chambe Northwest Face Fire on the Mountain Thelma In the Memory of Antoine topo",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/chambe-northwest-face-passion-and-pain/ (nennt die Route)"
+   ],
+   "offen": "Französische Seilschaft, 650 m, 2014. Namen unbekannt, Lage und Linie sind geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHAMBE_PEAK_KUCHE_KUCHE",
+   "name": "Kuche Kuche",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Mark Richey",
+    "Ray Rice",
+    "Taki Miyamoto",
+    "Will Carey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kuche Kuche, etwa 500 m links der West Face Direct",
+     "lat": -15.894,
+     "lon": 35.52,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfter Stand Kuche Kuche",
+     "lat": -15.8946,
+     "lon": 35.5212,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak nach der achten Seillänge",
+     "lat": -15.8952,
+     "lon": 35.5223,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhlen um die dreizehnte Seillänge",
+     "lat": -15.8961,
+     "lon": 35.5241,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der oberen Wand bei Kuche Kuche",
+     "lat": -15.8966,
+     "lon": 35.5252,
+     "z": 2420,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünf Seillängen mit 5.12a am Anfang",
+     "von_z": 1650,
+     "bis_z": 1800,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/"
+    },
+    {
+     "name": "Sechste Seillänge, 5.12b",
+     "von_z": 1800,
+     "bis_z": 1850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/"
+    },
+    {
+     "name": "Weiter zum Biwak",
+     "von_z": 1850,
+     "bis_z": 1960,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/"
+    },
+    {
+     "name": "5.11-Längen bis zu den Höhlen",
+     "von_z": 1960,
+     "bis_z": 2250,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/"
+    },
+    {
+     "name": "Ausstiegslängen über den Höhlen",
+     "von_z": 2250,
+     "bis_z": 2420,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/",
+    "https://www.thecrag.com/en/climbing/malawi/area/9706448631"
+   ],
+   "gesucht": [
+    "Kuche Kuche Chambe upper face Richey 2023 pitches bivouac caves rappel",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/chambe-northwest-face-kuche-kuche/ (route)",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/malawi/area/9706448631 (route)"
+   ],
+   "offen": "15 Seillängen, mehr als 230 Bohrhaken, gerade Linie durch den längsten Teil der oberen Wand, 15 Abseillängen zurück. Die Höhen sind geschätzt. Ob die Route bis zum höchsten Punkt führt, ist nicht gesagt, sie endet hier am Wandende.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostgrat von der Chambe-Hütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung mit Kletterei, Schwierigkeit 5 von 5 im Wanderführer",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Chambe-Hütte",
+     "lat": -15.90817,
+     "lon": 35.54337,
+     "z": 1853,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": -15.9015,
+     "lon": 35.539,
+     "z": 1886,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Gratstufe im Osten",
+     "lat": -15.899,
+     "lon": 35.5375,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsschulter am Ostgrat",
+     "lat": -15.8972,
+     "lon": 35.534,
+     "z": 2248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": -15.897,
+     "lon": 35.53,
+     "z": 2352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch das Chambe-Becken",
+     "von_z": 1853,
+     "bis_z": 1886,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Anstieg auf den Grat",
+     "von_z": 1886,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Steile Felsstufen mit Händen",
+     "von_z": 2000,
+     "bis_z": 2248,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Gratplatten",
+     "von_z": 2248,
+     "bis_z": 2352,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Letzte Aufschwünge",
+     "von_z": 2352,
+     "bis_z": 2557,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf",
+    "https://www.thecrag.com/en/climbing/malawi/area/9706448631"
+   ],
+   "gesucht": [
+    "Chambe Peak hiking route summit from Chambe hut via ridge scramble description",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf (route)"
+   ],
+   "offen": "Der Wanderführer nennt den Ostgrat als üblichen Weg auf und ab. Verlauf im Einzelnen und Höhen sind geschätzt. Jahr und erste Begeher unbekannt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (Ostgrat zur Chambe-Hütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung mit Kletterei, Schwierigkeit 5 von 5 im Wanderführer",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Chambe-Hütte",
+     "lat": -15.90817,
+     "lon": 35.54337,
+     "z": 1853,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": -15.9015,
+     "lon": 35.539,
+     "z": 1886,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Gratstufe im Osten",
+     "lat": -15.899,
+     "lon": 35.5375,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsschulter am Ostgrat",
+     "lat": -15.8972,
+     "lon": 35.534,
+     "z": 2248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": -15.897,
+     "lon": 35.53,
+     "z": 2352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch das Chambe-Becken",
+     "von_z": 1853,
+     "bis_z": 1886,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Anstieg auf den Grat",
+     "von_z": 1886,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Steile Felsstufen mit Händen",
+     "von_z": 2000,
+     "bis_z": 2248,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Gratplatten",
+     "von_z": 2248,
+     "bis_z": 2352,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Letzte Aufschwünge",
+     "von_z": 2352,
+     "bis_z": 2557,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf",
+    "https://www.thecrag.com/en/climbing/malawi/area/9706448631"
+   ],
+   "gesucht": [
+    "Chambe Peak hiking route summit from Chambe hut via ridge scramble description",
+    "Chambe Peak Mulanje climbing routes West Face East Face guide Mountain Club Malawi topo",
+    "Seite geöffnet https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf (route)"
+   ],
+   "offen": "Gleiche Linie, abwärts.",
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_CHAMBE_PEAK_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_CHAMBE_PEAK_WEST_RIDGE_TRAVERSE",
+   "name": "West Ridge Traverse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "weglose Gratüberschreitung",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unterer Westgrat",
+     "lat": -15.91,
+     "lon": 35.513,
+     "z": 1457,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Westgrat",
+     "lat": -15.906,
+     "lon": 35.518,
+     "z": 2076,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kuppe am Westgrat",
+     "lat": -15.9035,
+     "lon": 35.5225,
+     "z": 2346,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattelzone vor dem höchsten Punkt",
+     "lat": -15.901,
+     "lon": 35.524,
+     "z": 2416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chambe Peak",
+     "lat": -15.89696,
+     "lon": 35.52584,
+     "z": 2557,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wegloser Gratsockel",
+     "von_z": 1457,
+     "bis_z": 2076,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Felsiger Grat",
+     "von_z": 2076,
+     "bis_z": 2346,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Grat über Kuppen",
+     "von_z": 2346,
+     "bis_z": 2416,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    },
+    {
+     "name": "Schlussanstieg von Südwesten",
+     "von_z": 2416,
+     "bis_z": 2557,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf"
+   ],
+   "gesucht": [
+    "Chambe Peak hiking route summit from Chambe hut via ridge scramble description",
+    "Seite geöffnet https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf (nur erwähnt)"
+   ],
+   "offen": "Belegt ist nur, dass es eine Überschreitung über den Westgrat ohne Weg gibt. Linie und Schwierigkeit sind geschätzt.",
+   "vor_1963": null
+  }
+ ]
+}

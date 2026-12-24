@@ -949,7 +949,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 227.1 Mulanje Massif (1 Ziele, 15 Einträge)
 
-- [ ] Chambe Peak (2557 m), 15, `recherche/massiv_184/OBJ_SOUTHERN_AFRICA_MULANJE_MASSIF_CHAMBE_PEAK.json`
+- [x] Chambe Peak (2557 m), 15, `recherche/massiv_184/OBJ_SOUTHERN_AFRICA_MULANJE_MASSIF_CHAMBE_PEAK.json`
 
 ### Stück 303.1 Virunga (1 Ziele, 1 Einträge)
 
