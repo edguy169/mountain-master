@@ -25,7 +25,7 @@ public static class Leitentexte
     };
     private static readonly string[] Einwands =
     {
-        "leiten.einwand_zu_schwer", "leiten.einwand_zu_gefaehrlich", "leiten.einwand_zu_unbekannt",
+        "leiten.einwand_zu_schwer", "leiten.einwand_zu_gefaehrlich", "leiten.einwand_zu_unbekannt", "leiten.einwand_unmoeglich",
     };
     private static readonly string[] Heimgrunds =
     {
@@ -77,6 +77,10 @@ public static class Leitentexte
         "expedition.wahl_mehr_zahlen", "expedition.wahl_verhandeln", "expedition.wahl_warten", "expedition.wahl_umweg", "expedition.wahl_hinueber", "expedition.wahl_weitergehen", "expedition.wahl_ohne_last", "expedition.wahl_alle_pause", "expedition.wahl_zurueckbleiben", "expedition.wahl_zum_arzt",
     };
 
+    private static readonly string[] Rolles = { "expedition.rolle_stellvertreter", "expedition.rolle_kletterchef", "expedition.rolle_seilchef", "expedition.rolle_materialchef", "expedition.rolle_verbindung", "expedition.rolle_arzt" };
+    public static string Schluessel(Teamrolle x) => Rolles[(int)x];
+    /// <summary>Im Sturm im Zelt: die Frage und die beiden Antworten, hinausgehen oder abwarten (P118).</summary>
+    public static readonly (string Frage, string Hinaus, string Drinnen) Sturm = ("expedition.sturm_frage", "expedition.sturm_hinaus", "expedition.sturm_drinnen");
     public static string Schluessel(Tagwerk x) => Tagwerks[(int)x];
     public static string Schluessel(Bergaufgabe x) => Bergaufgabes[(int)x];
     public static string Schluessel(Expeditionsstand x) => Expeditionsstands[(int)x];

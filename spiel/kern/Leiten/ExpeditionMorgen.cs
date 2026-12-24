@@ -129,7 +129,7 @@ public sealed partial class Expedition
     private void GehtEsLos()
     {
         if (!Bereit || TagNr < _naechsterAngriff || TagNr < _pauseBis || SelbstEinteilen && Chef.M.Spieler) return; var weg = GipfelWeg; int rest = weg.Length + 3; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); var chef = Jetzt(Chef);
-        var kl = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.TrauertBis <= TagNr && x.Wo <= Plan.Gross + 1 && x.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh && L.MachtNochMit(Jetzt(x), chef) == Mitmachen.MachtMit).ToList(); var fertig = kl.Where(x => !BrauchtRunde(x) && x.M.Koerper.Energie >= 60).ToList();
+        var kl = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.TrauertBis <= TagNr && HaeltFuerMoeglich(x) && x.Wo <= Plan.Gross + 1 && x.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh && L.MachtNochMit(Jetzt(x), chef) == Mitmachen.MachtMit).ToList(); var fertig = kl.Where(x => !BrauchtRunde(x) && x.M.Koerper.Energie >= 60).ToList();
         if (fertig.Count < 2) { if (TageUebrig > rest + 4 && kl.Count >= 2) return; fertig = kl; }                     // noch nicht angepasst, aber es ist noch Zeit
         var vh = Berg.Vorhersage(Heute, 8, chef[Faehigkeit.Risiko]); var start = L.Start(chef, vh, weg.Length, TageUebrig, rest); if (start == Gipfelstart.Warten) return; if (start == Gipfelstart.ZuSpaet) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.ZeitVorbei); return; }
         var anw = fertig.Select(x => Als(x, b)).ToArray(); int leitet = fertig.FindIndex(x => x.Nummer == Leiter); var reihe = P.Gipfel.Reihenfolge(chef, anw, leitet, b.Eis, NurDieExpedition); int helfer = Da.Count() >= 8 ? 2 : 0;
@@ -149,7 +149,9 @@ public sealed partial class Expedition
     /// <returns>Falsch, wenn es das letzte Lager noch nicht gibt oder jemand nicht da ist.</returns>
     public bool SchickeZumGipfel(IReadOnlyList<int> leute, IReadOnlyList<int>? helfer = null)
     {
-        if (leute.Count == 0 || NaechstesLager <= Letztes || leute.Concat(helfer ?? Array.Empty<int>()).Any(n => Leute.All(l => l.Nummer != n || !l.Da))) return false; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); Los(leute.ToArray(), helfer?.ToArray() ?? Array.Empty<int>()); foreach (int i in leute) { Melde("berg.gipfelteam", 7, 0, new[] { i }); Folge(i, Leiter, Folgeart.AufgabeZugetraut); } SchwererTag(Tourlage.Gipfelteam, Da.Where(x => !x.Hochtraeger));
+        if (leute.Count == 0 || NaechstesLager <= Letztes || leute.Concat(helfer ?? Array.Empty<int>()).Any(n => Leute.All(l => l.Nummer != n || !l.Da))) return false;
+        // Wer es für unmöglich hält und dem Spieler nicht genug vertraut, sagt ab (P195)
+        foreach (int n in leute) if (!HaeltFuerMoeglich(Von(n))) Melde("berg.auftrag_abgelehnt", 7, Von(n).Wo, new[] { n, Leiter }); leute = leute.Where(n => HaeltFuerMoeglich(Von(n))).ToArray(); if (leute.Count == 0) return false; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); Los(leute.ToArray(), helfer?.ToArray() ?? Array.Empty<int>()); foreach (int i in leute) { Melde("berg.gipfelteam", 7, 0, new[] { i }); Folge(i, Leiter, Folgeart.AufgabeZugetraut); } SchwererTag(Tourlage.Gipfelteam, Da.Where(x => !x.Hochtraeger));
         var wollen = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.Nummer != Leiter && P.Gipfel.KommtInFrage(Als(x, b))).ToArray(); double schlechtester = wollen.Where(x => leute.Contains(x.Nummer) && !x.Versprochen).Select(x => Gipfelwahl.Wert(Als(x, b), b.Eis)).DefaultIfEmpty(100).Min(); foreach (var x in wollen) if (!leute.Contains(x.Nummer) && Gipfelwahl.Wert(Als(x, b), b.Eis) > schlechtester + 1e-9) Unfair(x, leute, b);
         foreach (var x in Da) if (x.Versprochen && !x.WarOben && x.Nummer != Leiter && !leute.Contains(x.Nummer)) BrichtVersprechen(x, b); return true;
     }

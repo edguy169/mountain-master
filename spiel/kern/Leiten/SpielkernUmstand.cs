@@ -18,6 +18,21 @@ public sealed partial class Spielkern
         if (ort < 0) return (route, route); var berg = buch.Gipfel(ort); var schon = buch.AmBerg(ort); bool erste = schon.Begangen == 0; return (route || erste, route || erste || !flaschen && berg.Hoehe >= 8000 && schon.OhneFlasche == 0 || schon.Winter == 0 && Wertregeln.IstWinter(gipfeltag, berg.Breite));
     }
 
+    /// <summary>
+    /// Gilt es in diesem Jahr als unmöglich, auf dieser Linie so hinaufzugehen (P195, P242)? Was hier am Berg schon jemand geschafft hat, zählt mit, auch wenn es früher war als in echt.
+    /// ANNAHME: Was anderswo auf der Welt früher als in echt geschafft wird, erfährt die Szene erst mit der Karriere, bis dahin gelten dort die echten Jahre.
+    /// </summary>
+    private bool GiltAlsUnmoeglich(Linie linie, DateOnly tag, bool ohneFlasche, bool alpinstil, bool frei)
+    {
+        double hoch = Gelaende!.Z[linie.Ziel]; int jahr = tag.Year; var x = Glaube; bool Ueber(Unmoegliches was, Func<Wert.Bisher, bool> schon) => x.GiltAlsUnmoeglich(was, jahr, hoch) && x.GiltAlsUnmoeglich(was, jahr, hoch, Hoechstes(schon));
+        if (ohneFlasche && Ueber(Unmoegliches.OhneFlasche, b => b.OhneFlasche > 0) || alpinstil && Ueber(Unmoegliches.Alpinstil, b => b.HoechsterRang > (int)Expeditionsart.Alpinstil)) return true;
+        if (hoch >= Glaube.Achttausender && Wertregeln.IstWinter(tag, Welt!.Wetter.Zone(Welt.Zone).Breite) && Ueber(Unmoegliches.AchttausenderImWinter, b => b.Winter > 0)) return true; if (!frei) return false;
+        double schwer = linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht).Stellen.Where(s => s.Klettern && Gelaende.Fels[s.FeldVon] >= Gelaende.Eis[s.FeldVon]).Select(s => (double)s.Wert).DefaultIfEmpty(0).Max(); if (!x.GiltAlsUnmoeglich(Unmoegliches.Frei, jahr, schwer)) return false;
+        var buch = Tourwertung.Buch; return x.GiltAlsUnmoeglich(Unmoegliches.Frei, jahr, schwer, Gelaende.Routen.Where(r => r.WertFels >= schwer - 1 && buch.AnRoute(r.Id).Frei > 0).Select(r => (double)r.WertFels).DefaultIfEmpty(0).Max());
+    }
+    /// <summary>Der höchste Gipfel dieser Gegend, auf dem das schon jemand geschafft hat.</summary>
+    private double Hoechstes(Func<Wert.Bisher, bool> schon) { var g = Gelaende!; var buch = Tourwertung.Buch; double h = 0; for (int o = 0; o < g.Orte.Count; o++) if (g.Orte[o].Art == "gipfel" && buch.Gipfel(o) is { Hoehe: >= 7000 } b && b.Hoehe > h && schon(buch.AmBerg(o))) h = b.Hoehe; return h; }
+
     /// <summary>Der Gipfel, an dem die Linie endet, -1, wenn sie in der Wand aufhört.</summary>
     private int GipfelAuf(Linie linie) => Gelaende!.OrteAmFeld(linie.Ziel).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
 

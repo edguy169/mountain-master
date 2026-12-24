@@ -16,6 +16,15 @@ public sealed partial class Expedition
     /// <summary>Ist auf der Etappe ab diesem Lager jemand von außerhalb in Sicht oder Rufweite?</summary>
     public Func<Expedition, int, bool>? ZuschauerBei { get; set; }
 
+    /// <summary>Halten die Leute von heute das, was sie vorhaben, überhaupt für möglich (P195, P242)? Ohne gibt es keinen Block im Kopf.</summary>
+    /// <remarks>Gefragt wird mit wahr, wenn es ohne Flasche zum Gipfel gehen soll.</remarks>
+    public Func<Expedition, bool, bool>? GiltAlsUnmoeglich { get; set; }
+    /// <summary>Ab diesem Vertrauen zum Leiter machen sie trotzdem mit, wenn der daran glaubt.</summary>
+    public double GlaubeVertrauenAb { get; set; } = 60;
+    private static bool Visionaer(Expeditionsteilnehmer x) => x.M.Spieler || x.M.Wesen.Hat(Wesen.Visionaer);
+    /// <summary>Glaubt er, dass man so auf den Gipfel kommt, oder vertraut er wenigstens dem Leiter genug, der daran glaubt?</summary>
+    public bool HaeltFuerMoeglich(Expeditionsteilnehmer x) => GiltAlsUnmoeglich?.Invoke(this, !Plan.Flaschen) != true || Visionaer(x) || x != Chef && Visionaer(Chef) && Jetzt(x).Vertrauen(Jetzt(Chef)) >= GlaubeVertrauenAb;
+
     /// <summary>Ein Rivale am selben Berg oder ein Rekord spornt Wetteifernde an. ANNAHME: Neu ist die Route und offen der Rekord nur, bis die Ersten aus dem eigenen Team oben waren.</summary>
     /// <param name="von">Um die Etappe ab diesem Lager geht es.</param>
     private Zielumstand Umstand(Expeditionsteilnehmer x, int von, bool mehrAlsHalb = false)

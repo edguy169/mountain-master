@@ -1,0 +1,12 @@
+{
+ "quelle": "P195 und P242, Startwerte, Vorlage verfahren/spiel/glaube_probe.py",
+ "_": "Was schon jemand geschafft hat, je [Jahr, Höhe oder Wert]. Gehört davon hat man ab dem Jahr danach. Denkbar ist einen Schritt mehr",
+ "schritt_m": 350,
+ "schritt_wert": 1,
+ "vertrauen_ab": 60,
+ "ohne_flasche_m": [[1960, 8167], [1975, 8485], [1977, 8516], [1978, 8848]],
+ "alpinstil_m": [[1957, 7410], [1975, 8080]],
+ "frei_wert": [[1950, 5], [1970, 8], [1991, 9]],
+ "achttausender_im_winter": 1980,
+ "annahme": ["frei_wert: 1963 ist VI+ die Grenze, also Wert 6. Danach gilt die Weltgrenze aus tourwert.json"]
+}

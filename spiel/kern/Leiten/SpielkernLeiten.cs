@@ -10,19 +10,21 @@ namespace MountainMaster.Kern;
 /// <summary>Was der Rechenkern zum Leiten hält (S4.2): planen, sich einigen, eine Expedition Tag für Tag.</summary>
 public sealed partial class Spielkern
 {
-    private Umplanen? _umplanen; private Erzaehlregeln? _erzaehlregeln; private Basislagerregeln? _basislager; private Expeditionsplaner? _expeditionsplaner; private Datenbestand? _leitenAus;
+    private Umplanen? _umplanen; private Erzaehlregeln? _erzaehlregeln; private Basislagerregeln? _basislager; private Expeditionsplaner? _expeditionsplaner; private Glaube? _glaube; private Datenbestand? _leitenAus;
     private void LadeLeitregeln()
     {
         var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_umplanen is not null && ReferenceEquals(d, _leitenAus)) return; var e = d["expedition"];
-        _umplanen = new Umplanen(d["leiten"], d["versuche"], d["umplanen"], Leiterregeln); _erzaehlregeln = new Erzaehlregeln(d["erzaehlen"]); _basislager = new Basislagerregeln(e);
+        _umplanen = new Umplanen(d["leiten"], d["versuche"], d["umplanen"], Leiterregeln); _erzaehlregeln = new Erzaehlregeln(d["erzaehlen"]); _basislager = new Basislagerregeln(e); _glaube = new Glaube(d["glaube"]);
         _expeditionsplaner = new Expeditionsplaner(Lagerplaner, new Aufbauplaner(e), new Akklimatisierungsplaner(e, Koerperregeln), new Gipfelwahl(e), Leiterregeln); _leitenAus = d;
     }
     public Umplanen Umplanen { get { LadeLeitregeln(); return _umplanen!; } }
     public Erzaehlregeln Erzaehlregeln { get { LadeLeitregeln(); return _erzaehlregeln!; } }
     public Basislagerregeln Basislagerregeln { get { LadeLeitregeln(); return _basislager!; } }
     public Expeditionsplaner Expeditionsplaner { get { LadeLeitregeln(); return _expeditionsplaner!; } }
+    /// <summary>Was die Leute für unmöglich halten (P195, P242).</summary>
+    public Glaube Glaube { get { LadeLeitregeln(); return _glaube!; } }
     /// <summary>Gemeinsam planen ohne Chef, in der gebauten Welt (P182).</summary>
-    public Gruppenplan Gruppenplan => new(Leiterregeln, Linienplaner, Vorausschau, Eigenschaften);
+    public Gruppenplan Gruppenplan => new(Leiterregeln, Linienplaner, Vorausschau, Eigenschaften) { GiltAlsUnmoeglich = (linie, tag, haken) => GiltAlsUnmoeglich(linie, tag, true, true, !haken), Glaube = Glaube };
 
     // ---- Eine Expedition planen --------------------------------------------------------------------------------------------------------------------
 
@@ -38,6 +40,8 @@ public sealed partial class Spielkern
     public Expeditionsvorhaben? PlaneExpedition(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, Linie linie, DateOnly beginn, bool flaschen = false, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, double zufall = 0, bool nurDieExpedition = false)
     {
         var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg, linie: linie);
+        // Hält der Leiter es ohne Flasche für unmöglich, denkt er nicht einmal darüber nach und plant mit (P195)
+        if (!flaschen && !chef.Spieler && !chef.Wesen.Hat(Wesen.Visionaer) && Glaube.GiltAlsUnmoeglich(Unmoegliches.OhneFlasche, beginn.Year, g.Z[linie.Ziel], Hoechstes(b => b.OhneFlasche > 0))) flaschen = true;
         // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
         Func<int, bool> sicher = _ => true, grau = _ => false;
         if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag); var schaetzt = linie.Felder.Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); double ruhig = Linienplaner.Regeln.GefahrRuhigBis; sicher = f => schaetzt.TryGetValue(f, out var x) && !x.Item2 && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
@@ -77,7 +81,7 @@ public sealed partial class Spielkern
     private void BeendeExpedition(double reste) { if (Expedition is { } alt) { WerNochDraussenIst(alt, reste); Entlasse(alt); } VergissExpedition(); }
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
-    private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; return x; }
+    private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; x.GiltAlsUnmoeglich = (e, ohne) => _expeditionslinie is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; return x; }
 
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)

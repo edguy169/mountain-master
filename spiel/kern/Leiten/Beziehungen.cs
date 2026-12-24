@@ -106,7 +106,7 @@ public sealed class Beziehungen
         foreach (var a in leute) _wesen[a.Nummer] = a.Wesen;
         foreach (var a in leute)
         {
-            if (a.Vertraut is not null || a.Mag is not null) foreach (var b in leute) if (a != b && !Kennt(a.Nummer, b.Nummer) && (a.Vertraut?.Invoke(b.Nummer) ?? 50, a.Mag?.Invoke(b.Nummer) ?? 50) is var (v, m) && (v != 50 || m != 50)) Setze(a.Nummer, b.Nummer, v, m);
+            if (a.Vertraut is not null || a.Mag is not null) foreach (var b in leute) if (a != b && !Kennt(a.Nummer, b.Nummer) && (a.Vertraut?.Invoke(b.Nummer) ?? Vertrauen(a.Nummer, b.Nummer), a.Mag?.Invoke(b.Nummer) ?? 50) is var (v, m) && (v != R.Grundwert || m != R.Grundwert) && (v != Vertrauen(a.Nummer, b.Nummer) || m != Sympathie(a.Nummer, b.Nummer))) Setze(a.Nummer, b.Nummer, v, m);
             int n = a.Nummer; a.Vertraut = zu => Vertrauen(n, zu); a.Mag = zu => Sympathie(n, zu);
         }
     }

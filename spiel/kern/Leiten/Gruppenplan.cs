@@ -7,7 +7,7 @@ using Linie = MountainMaster.Kern.Linien.Linie;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Was jemandem an einem Plan nicht passt (P182).</summary>
-public enum Planeinwand : byte { ZuSchwer, ZuGefaehrlich, ZuUnbekannt }
+public enum Planeinwand : byte { ZuSchwer, ZuGefaehrlich, ZuUnbekannt, Unmoeglich }
 
 /// <summary>Ein Weg, über den die Gruppe redet.</summary>
 /// <param name="Von">Stelle in der Gruppe, wer ihn eingebracht hat.</param>
@@ -34,6 +34,10 @@ public sealed class Gruppenplan
     private readonly Leiterregeln _l; private readonly Linienplaner _p; private readonly Vorausschau _v; private readonly Eigenschaften _alle;
     public Gruppenplan(Leiterregeln l, Linienplaner planer, Vorausschau v, Eigenschaften alle) { _l = l; _p = planer; _v = v; _alle = alle; }
 
+    /// <summary>Gilt dieser Weg heute noch als unmöglich, wenn sie ihn mit oder ohne Haken gehen (P195, P242)?</summary>
+    public Func<Linie, DateOnly, bool, bool>? GiltAlsUnmoeglich { get; init; }
+    public Glaube? Glaube { get; init; }
+
     /// <param name="ideeVon">Stelle in der Gruppe, wer die Tour vorgeschlagen hat.</param>
     /// <param name="idee">Die Linie, um die es geht. Ohne Angabe sucht der, der plant, selbst eine.</param>
     /// <param name="spieler">Der Spieler hat schon gewählt: seine Nummer und der Vorschlag.</param>
@@ -44,6 +48,12 @@ public sealed class Gruppenplan
         var sicht = gruppe.Select((_, i) => (IReadOnlyList<Moeglichkeit>)v.Select(x => Sieht(gruppe, i, x.Linie, wann, haken)).ToArray()).ToArray(); var grenzen = pers.Select((p, i) => _l.E.Grenze(p, new Zielumstand(gruppe[i].Ziel, Familie: gruppe[i].Familie, NachScheitern: gruppe[i].NachScheitern))).ToArray();
         var gibt = spieler is { } s ? (pers.First(p => p.Nummer == s.Wer), s.Nr) : ((Person, int)?)null; var (plan, kommt, ab, _) = _l.PlanEinigen(pers, sicht, pers[planer], grenzen, gibt);
         var ein = new List<(int, Planeinwand)>(); for (int i = 0; i < gruppe.Count; i++) { var m = sicht[i][0]; if (_l.E.Gefahr(pers[i], m) > grenzen[i]) ein.Add((wer[i].Nummer, m.Summe is < -2 ? Planeinwand.ZuSchwer : m.WegWeit ? Planeinwand.ZuUnbekannt : Planeinwand.ZuGefaehrlich)); }
+        // Was als unmöglich gilt, macht nur mit, wer selbst visionär ist oder dem genug vertraut, der die Idee hat und daran glaubt (P195)
+        if (plan >= 0 && Glaube is { } gl && GiltAlsUnmoeglich?.Invoke(v[plan].Linie, DateOnly.FromDateTime(wann), haken) == true)
+        {
+            bool Selbst(int i) => gruppe[i].Spieler || gruppe[i].Wesen.Hat(Wesen.Visionaer); var nicht = Enumerable.Range(0, gruppe.Count).Where(i => !gl.MachtMit(Selbst(i), i != ideeVon && Selbst(ideeVon), pers[i].Vertrauen(pers[ideeVon]))).ToHashSet();
+            foreach (int i in nicht) { ein.RemoveAll(e => e.Item1 == wer[i].Nummer); ein.Add((wer[i].Nummer, Planeinwand.Unmoeglich)); } var weg = nicht.Select(i => wer[i].Nummer).ToHashSet(); (kommt, ab) = (kommt.Where(p => !weg.Contains(p.Nummer)).ToArray(), ab.Concat(kommt.Where(p => weg.Contains(p.Nummer))).ToArray());
+        }
         return new(planer, v, sicht, grenzen, plan, kommt.Select(p => p.Nummer).ToArray(), ab.Select(p => p.Nummer).ToArray(), ein, Lagerplaner.Aufgaben(wer), Lagerplaner.Anfuehrer(wer, (a, b) => pers[a].Vertrauen(pers[b])));
     }
 
