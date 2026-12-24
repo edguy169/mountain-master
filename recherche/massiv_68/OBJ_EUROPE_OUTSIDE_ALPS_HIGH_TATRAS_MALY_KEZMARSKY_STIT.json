@@ -1,0 +1,876 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MALY_KEZMARSKY_STIT",
+ "name": "Malý Kežmarský štít",
+ "hoehe": 2513,
+ "lat": 49.20139,
+ "lon": 20.21972,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": null
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Malý Kežmarský štít",
+   "lat": 49.20139,
+   "lon": 20.21972,
+   "z": 2513,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ke-marsk-t-t/155030"
+  },
+  {
+   "art": "huette",
+   "name": "Chata pri Zelenom plese",
+   "lat": 49.2097,
+   "lon": 20.2201,
+   "z": 1551,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://chataprizelenomplese.sk/de/"
+  },
+  {
+   "art": "markant",
+   "name": "Nemecký rebrík",
+   "lat": 49.2036,
+   "lon": 20.2216,
+   "z": 1986,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0295"
+  },
+  {
+   "art": "scharte",
+   "name": "Ušaté sedlo",
+   "lat": 49.2037,
+   "lon": 20.2183,
+   "z": 2110,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0295"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_MALY_KEZMARSKY_STIT_NORTH_FACE_ROUTE",
+   "name": "Obere Nordwand über den Nemecký rebrík (Weg von 1912)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Julius Andreas Hefty, Gyula Komarnicki",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV (horydoly, Weg der Erstbegeher ab dem Rebrík)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chata pri Zelenom plese",
+     "lat": 49.2097,
+     "lon": 20.2201,
+     "z": 1551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Goldenen Leiter unter der Kežmarská kopa",
+     "lat": 49.2048,
+     "lon": 20.2237,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel 1986 auf dem Nemecký rebrík",
+     "lat": 49.2036,
+     "lon": 20.2216,
+     "z": 1986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die obere Nordwand über dem Nemecký rebrík",
+     "lat": 49.203,
+     "lon": 20.2201,
+     "z": 2135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand des Weges von 1912",
+     "lat": 49.2023,
+     "lon": 20.2197,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der oberen Wand auf die Nordwestkante",
+     "lat": 49.2018,
+     "lon": 20.2195,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malý Kežmarský štít",
+     "lat": 49.20139,
+     "lon": 20.21972,
+     "z": 2513,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom See an den Wandfuß",
+     "von_z": 1551,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0295"
+    },
+    {
+     "name": "Schräges Schuttband Nemecký rebrík, lawinengefährlich",
+     "von_z": 1750,
+     "bis_z": 2135,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0295"
+    },
+    {
+     "name": "Rampe nach links und gestufte Rinnen in die obere Wand",
+     "von_z": 2135,
+     "bis_z": 2320,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/mysteriozni-weberovka.html"
+    },
+    {
+     "name": "Obere Wand mit den schwersten Stellen",
+     "von_z": 2320,
+     "bis_z": 2440,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/mysteriozni-weberovka.html"
+    },
+    {
+     "name": "Kante zum Gipfel",
+     "von_z": 2440,
+     "bis_z": 2513,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/horolezci/mysteriozni-weberovka.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://chataprizelenomplese.sk/de/",
+    "https://z-ne.pl/t,haslo,2198,kiezmarski_szczyt,_maly.html",
+    "https://www.tatry.przejscia.pl/en/node/5413",
+    "https://de.wikipedia.org/wiki/Mal%C3%BD_Ke%C5%BEmarsk%C3%BD_%C5%A1t%C3%ADt",
+    "https://www.horydoly.cz/horolezci/mysteriozni-weberovka.html",
+    "http://tatry.nfo.sk/stitdb.php?mobil=0295"
+   ],
+   "offen": "Tag 18. August 1912. Der Weg umgeht die unteren Steilstufen. 27crags führt eine Komarnického cesta mit Grad 5, ob das dieselbe Linie ist, ist offen. Verlauf, Höhen und Bausteine geschätzt.",
+   "gesucht": [
+    "Malý Kežmarský štít severná stena 1912 prvovýstup Nemecký rebrík výstup popis",
+    "Kieżmarski północna ściana Niemiecka Drabina pierwsze przejście 1912 Häberlein Komarnicki droga",
+    "Kleine Kesmarker Spitze Nordwand 1912 erste Ersteigung Deutsche Leiter Häberlein Route",
+    "Késmárki-kiscsúcs északi fal 1912 első megmászás Német-létra Komarnicki"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_MALY_KEZMARSKY_STIT_STANISAWSKI_LINE",
+   "name": "Stanisławski Route (Weberovka) durch die ganze Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Wiesław Stanisławski, Bolesław Chwaściński, Wiktor Ostrowski, Paweł Vogel",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VI (tatry.sk), heute V+ bis VI (climber.com.pl)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chata pri Zelenom plese",
+     "lat": 49.2097,
+     "lon": 20.2201,
+     "z": 1551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Kessel der Weberovka",
+     "lat": 49.205,
+     "lon": 20.2208,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Stanisławski Kamins",
+     "lat": 49.2043,
+     "lon": 20.2208,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhänge im Stanisławski Kamin",
+     "lat": 49.2037,
+     "lon": 20.2207,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der unteren Wand auf den Nemecký rebrík",
+     "lat": 49.2031,
+     "lon": 20.2206,
+     "z": 2135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattige obere Wand der Weberovka",
+     "lat": 49.2023,
+     "lon": 20.2201,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malý Kežmarský štít",
+     "lat": 49.20139,
+     "lon": 20.21972,
+     "z": 2513,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom See an den Wandfuß",
+     "von_z": 1551,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://tatry.nfo.sk/stitdb.php?mobil=0295"
+    },
+    {
+     "name": "Vorbauwand in den Kessel, brüchig",
+     "von_z": 1750,
+     "bis_z": 1830,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climber.com.pl/?id=50&strona=post"
+    },
+    {
+     "name": "Unterer Kamin, breit und nach oben immer steiler",
+     "von_z": 1830,
+     "bis_z": 1970,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ryziborcizhor.cz/2021/06/weberovka.html"
+    },
+    {
+     "name": "Überhängende Kaminstufe, links umgangen",
+     "von_z": 1970,
+     "bis_z": 2060,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ryziborcizhor.cz/2021/06/weberovka.html"
+    },
+    {
+     "name": "Kurze Wandstufe und breite Steinrinne zum Rebrík",
+     "von_z": 2060,
+     "bis_z": 2135,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ryziborcizhor.cz/2021/06/weberovka.html"
+    },
+    {
+     "name": "Plattige obere Wand mit sehr schweren Stellen",
+     "von_z": 2135,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/?id=240&layout=blog&start=602&view=featured.."
+    },
+    {
+     "name": "Leichter, brüchiger Schlussteil zum Gipfel",
+     "von_z": 2350,
+     "bis_z": 2513,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/?id=240&layout=blog&start=602&view=featured.."
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pl.wikipedia.org/wiki/Ma%C5%82y_Kie%C5%BCmarski_Szczyt",
+    "https://drytooling.pl/?id=240&layout=blog&start=602&view=featured..",
+    "https://tatry.sk/en/severna-stena-maleho-kezmarskeho-stitu",
+    "https://climber.com.pl/?id=50&strona=post",
+    "https://www.horydoly.cz/horolezci/mysteriozni-weberovka.html",
+    "https://www.ryziborcizhor.cz/2021/06/weberovka.html"
+   ],
+   "offen": "Unterer Teil am 12. und 13. Juli 1932 (Stanisławski, Chwaściński, Ostrowski), oberer Teil am 4. August 1932 (Stanisławski, Vogel). theCrag nennt W. Orlowski statt Ostrowski. Ob die ganze Linie erst 1946 in einem Zug ging, ist nicht belegt. Höhen, Lage und Haken geschätzt.",
+   "gesucht": [
+    "Mały Kieżmarski Szczyt północna ściana droga Stanisławskiego opis wyciągi trudności",
+    "Stanisławski Mały Kieżmarski 1932 dolna górna część ściany pierwsze całościowe przejście Paully Piotrowski 1946",
+    "Malý Kežmarský štít Stanislawského cesta popis dĺžky lán Nemecký rebrík komín VI",
+    "Weberovka Stanislawského komín popis dĺžok klasifikácia Kotol nad Nemeckým rebríkom hrana vrchol",
+    "Mysteriozní Weberovka Stanislavského komín popis délek převisy Německý žebřík horní stěna"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MALY_KEZMARSKY_STIT_NORDWESTGRAT",
+   "name": "Nordwestkante über die Ušatá veža",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": "Alfred Grosz, T. Kregczy, L. Rokfalusy",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "III (drytooling), II bis III (tatry.sk)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Chata pri Zelenom plese",
+     "lat": 49.2097,
+     "lon": 20.2201,
+     "z": 1551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestkante",
+     "lat": 49.2052,
+     "lon": 20.2181,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ušaté sedlo in der Nordwestkante",
+     "lat": 49.2037,
+     "lon": 20.2183,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ušatá veža",
+     "lat": 49.203,
+     "lon": 20.2186,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwestkante",
+     "lat": 49.2022,
+     "lon": 20.2191,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malý Kežmarský štít",
+     "lat": 49.20139,
+     "lon": 20.21972,
+     "z": 2513,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom See an den Fuß der Kante",
+     "von_z": 1551,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6824-filar-grosza-maly-kiezmarski-szczyt"
+    },
+    {
+     "name": "Rechter Pfeiler der Kante in den Sattel",
+     "von_z": 1800,
+     "bis_z": 2110,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6824-filar-grosza-maly-kiezmarski-szczyt"
+    },
+    {
+     "name": "Über die Ušatá veža",
+     "von_z": 2110,
+     "bis_z": 2230,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/severna-stena-maleho-kezmarskeho-stitu"
+    },
+    {
+     "name": "Obere Kante zum Gipfel",
+     "von_z": 2230,
+     "bis_z": 2513,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/severna-stena-maleho-kezmarskeho-stitu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6824-filar-grosza-maly-kiezmarski-szczyt",
+    "https://www.tatry.przejscia.pl/en/node/5413",
+    "https://tatry.sk/en/severna-stena-maleho-kezmarskeho-stitu"
+   ],
+   "offen": "Tag 26. Juli 1912, erster Weg von der Nordseite auf den Gipfel. Verlauf, Höhen und Bausteine geschätzt.",
+   "gesucht": [
+    "Mały Kieżmarski północno-zachodnia grań III Grosz Rokfalusy 1912 przebieg Złota Przełączka Uszata Turnia opis"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MALY_KEZMARSKY_STIT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über Huncovské sedlo und Kežmarský štít",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS class 3 (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Skalnaté pleso",
+     "lat": 49.189,
+     "lon": 20.234,
+     "z": 1751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Huncovský žľab",
+     "lat": 49.1938,
+     "lon": 20.229,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huncovské sedlo",
+     "lat": 49.1968,
+     "lon": 20.2243,
+     "z": 2307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kežmarský štít",
+     "lat": 49.19923,
+     "lon": 20.21946,
+     "z": 2558,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vyšná Kežmarská štrbina",
+     "lat": 49.2002,
+     "lon": 20.2196,
+     "z": 2463,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malý Kežmarský štít",
+     "lat": 49.20139,
+     "lon": 20.21972,
+     "z": 2513,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Skalnatá dolina",
+     "von_z": 1751,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-kezmarsky-stit-2"
+    },
+    {
+     "name": "Huncovský žľab in den Sattel",
+     "von_z": 1980,
+     "bis_z": 2307,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-kezmarsky-stit-2"
+    },
+    {
+     "name": "Felsrücken auf den Kežmarský štít",
+     "von_z": 2307,
+     "bis_z": 2558,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-kezmarsky-stit-2"
+    },
+    {
+     "name": "Hinab in die Vyšná Kežmarská štrbina",
+     "von_z": 2558,
+     "bis_z": 2463,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ke-marsk-t-t/155030"
+    },
+    {
+     "name": "Hinauf zum Gipfel des Malý Kežmarský štít",
+     "von_z": 2463,
+     "bis_z": 2513,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ke-marsk-t-t/155030"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ke-marsk-from-n-side-of-huncovsk/1082281",
+    "https://tatry.sk/en/vystup-na-kezmarsky-stit-2",
+    "https://summitpost.org/ke-marsk-t-t/155030"
+   ],
+   "offen": "Die Linie geht über den höheren Kežmarský štít und dann runter in die Scharte. Lage der Wegpunkte geschätzt. Der Nordostgrat (UIAA II) ist eine zweite Möglichkeit.",
+   "gesucht": [
+    "Malý Kežmarský štít normálna cesta zostup cez Huncovské sedlo Huncovská kotlina Skalnaté pleso"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MALY_KEZMARSKY_STIT_ABSTIEG",
+   "name": "Abstieg über Kežmarský štít und Huncovské sedlo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS class 3 (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Skalnaté pleso",
+     "lat": 49.189,
+     "lon": 20.234,
+     "z": 1751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Huncovský žľab",
+     "lat": 49.1938,
+     "lon": 20.229,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Huncovské sedlo",
+     "lat": 49.1968,
+     "lon": 20.2243,
+     "z": 2307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kežmarský štít",
+     "lat": 49.19923,
+     "lon": 20.21946,
+     "z": 2558,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vyšná Kežmarská štrbina",
+     "lat": 49.2002,
+     "lon": 20.2196,
+     "z": 2463,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malý Kežmarský štít",
+     "lat": 49.20139,
+     "lon": 20.21972,
+     "z": 2513,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Skalnatá dolina",
+     "von_z": 1751,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-kezmarsky-stit-2"
+    },
+    {
+     "name": "Huncovský žľab in den Sattel",
+     "von_z": 1980,
+     "bis_z": 2307,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-kezmarsky-stit-2"
+    },
+    {
+     "name": "Felsrücken auf den Kežmarský štít",
+     "von_z": 2307,
+     "bis_z": 2558,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-kezmarsky-stit-2"
+    },
+    {
+     "name": "Hinab in die Vyšná Kežmarská štrbina",
+     "von_z": 2558,
+     "bis_z": 2463,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ke-marsk-t-t/155030"
+    },
+    {
+     "name": "Hinauf zum Gipfel des Malý Kežmarský štít",
+     "von_z": 2463,
+     "bis_z": 2513,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ke-marsk-t-t/155030"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/via-mal-ke-marsk-t-t/167680",
+    "https://tatry.sk/en/vystup-na-kezmarsky-stit-2",
+    "https://summitpost.org/ke-marsk-from-n-side-of-huncovsk/1082281"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, rückwärts gegangen. Beim Hinweg geht es vom Kežmarský štít runter in die Scharte. SummitPost empfiehlt für den Abstieg die Wege über Huncovské sedlo.",
+   "gesucht": [
+    "Malý Kežmarský štít normálna cesta zostup cez Huncovské sedlo Huncovská kotlina Skalnaté pleso"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_MALY_KEZMARSKY_STIT_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "Die Wand hat über 100 Routen (chataprizelenomplese nennt 109). Einzeln gesucht sind nur die beiden Wege aus dem alten Stand und die Nordwestkante. Szczepański Weg, Levý Ypsilon und die neueren Wege sind nicht einzeln gesucht. Gestein ohne eigene Quelle."
+}
