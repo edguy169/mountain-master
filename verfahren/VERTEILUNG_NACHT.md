@@ -52,7 +52,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 - [x] 112.1 Ecuadorian Andes, Cayambe, 113 km²
 - [x] 113.1 Ecuadorian Andes, El Altar - El Obispo, 113 km², Gipfel weit weg: El Altar - El Obispo 2,6 km
 - [x] 114.1 Ecuadorian Andes, Sangay, 113 km²
-- [ ] 115.1 Ecuadorian Andes, Illiniza Sur, 133 km²
+- [x] 115.1 Ecuadorian Andes, Illiniza Sur, 133 km²
 - [ ] 116.1 Ecuadorian Andes, Rucu Pichincha, 113 km²
 - [ ] 128.1 Colombian Andes, Nevado del Huila, 113 km²
 - [ ] 129.1 Colombian Andes, Nevado del Ruiz, 385 km²
