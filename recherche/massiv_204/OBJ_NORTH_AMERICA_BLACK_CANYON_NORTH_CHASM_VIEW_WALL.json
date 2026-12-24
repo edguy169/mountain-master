@@ -1,0 +1,1304 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_BLACK_CANYON_NORTH_CHASM_VIEW_WALL",
+ "name": "North Chasm View Wall",
+ "hoehe": 2365,
+ "lat": 38.5834,
+ "lon": -107.709,
+ "gestein": [
+  {
+   "was": "Wände",
+   "gestein": "Gneis und Schiefer mit Pegmatitbändern",
+   "fest": "brüchig",
+   "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Canyonrand über der North Chasm View Wall",
+   "lat": 38.5834,
+   "lon": -107.709,
+   "z": 2365,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+  },
+  {
+   "art": "ort",
+   "name": "North-Rim-Zeltplatz",
+   "lat": 38.5868,
+   "lon": -107.7053,
+   "z": 2340,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+  },
+  {
+   "art": "markant",
+   "name": "Cruise Gully (Abseilstellen, Zustieg)",
+   "lat": 38.5826,
+   "lon": -107.7066,
+   "z": 2150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NORTH_CHASM_VIEW_THE_CRUISE",
+   "name": "The Cruise (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Layton Kor, Larry Dalke (frei: Earl Wiggins, Jim Dunn, Mai 1976)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.10+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Cruise",
+     "lat": 38.58167,
+     "lon": -107.70889,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Cruise",
+     "lat": 38.5825,
+     "lon": -107.70861,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Cruise",
+     "lat": 38.58278,
+     "lon": -107.70861,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Cruise",
+     "lat": 38.58333,
+     "lon": -107.70861,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Verschneidung am Sockel",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105756778"
+    },
+    {
+     "name": "Riss- und Kaminsystem in der Wandmitte",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105756778"
+    },
+    {
+     "name": "Pegmatitbänder zum Rand",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105756778"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/",
+    "https://alpinist.com/?p=48138",
+    "https://alpinist.com/?p=48135"
+   ],
+   "offen": "Kor und Dalke kletterten 1964 teils mit Haken. Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Cruise 1964)",
+    "Seite geöffnet: https://alpinist.com/?p=48135 (1976)",
+    "Seite geöffnet: https://alpinist.com/?p=48138 (South Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NCV_SCENIC_CRUISE",
+   "name": "The Scenic Cruise",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Ed Webster, Joe Kaelin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.10d",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Scenic Cruise",
+     "lat": 38.58139,
+     "lon": -107.70806,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Scenic Cruise",
+     "lat": 38.5825,
+     "lon": -107.70806,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Scenic Cruise",
+     "lat": 38.58278,
+     "lon": -107.70806,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Scenic Cruise",
+     "lat": 38.58361,
+     "lon": -107.70833,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung und Dach bis zur Abzweigung",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105756778"
+    },
+    {
+     "name": "Fingerrisse und Pegmatit-Quergang",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105756778"
+    },
+    {
+     "name": "Ecke, Dach und lange Risse zum Rand",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105756778"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105756778",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+   ],
+   "offen": "Variante zum Cruise mit 3 bis 4 eigenen Seillängen. Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/105756778 (Scenic Cruise)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Scenic Cruise 1979)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NORTH_CHASM_VIEW_HALLUCINOGEN_WALL",
+   "name": "Hallucinogen Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Bryan Becker, Ed Webster, Bruce Lella, Jim Newberry, Ken Trout (Mai 1980)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11 A5",
+   "grad_uiaa": "VIII A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hallucinogen",
+     "lat": 38.58167,
+     "lon": -107.70972,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Hallucinogen",
+     "lat": 38.5825,
+     "lon": -107.71,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Hallucinogen",
+     "lat": 38.58278,
+     "lon": -107.71,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Hallucinogen",
+     "lat": 38.58333,
+     "lon": -107.70972,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste fünf Längen (schon November 1979)",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=48135"
+    },
+    {
+     "name": "Glatte Wand mit Hakenlängen",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=48135"
+    },
+    {
+     "name": "Ausstieg nach dem Happy-Trails-Biwak",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=48135"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/",
+    "https://alpinist.com/?p=48135",
+    "https://publications.americanalpineclub.org/articles/12201211000/Hallucinogen-Wall-First-Free-Ascent"
+   ],
+   "offen": "Frei erst 2011 (Hansjörg Auer). Linie in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://alpinist.com/?p=48135 (Hallucinogen 1980)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Hallucination Wall)",
+    "Hallucinogen Wall first ascent 1980 Becker Webster"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NCV_JOURNEY_HOME",
+   "name": "Journey Home",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Bryan Becker, Ed Webster (Jahr nicht genannt)",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.10",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Journey Home",
+     "lat": 38.58139,
+     "lon": -107.70778,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Journey Home",
+     "lat": 38.5825,
+     "lon": -107.70778,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Journey Home",
+     "lat": 38.58278,
+     "lon": -107.70778,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Journey Home",
+     "lat": 38.58361,
+     "lon": -107.70806,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerriss-Ausbauchung unter die Ecke",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/journey-home-iv-5-10/1054186"
+    },
+    {
+     "name": "Lange linke Verschneidung",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/journey-home-iv-5-10/1054186"
+    },
+    {
+     "name": "Weiter Riss und Stufen zum Absatz",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/journey-home-iv-5-10/1054186"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/journey-home-iv-5-10/1054186",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+   ],
+   "offen": "Zwischen 1976 und 1981 erstbegangen, genaues Jahr unbekannt. Einstieg laut SummitPost bei 38.5825 N, 107.7076 W.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/journey-home-iv-5-10/1054186 (Journey Home)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Journey Home)",
+    "Journey Home North Chasm View Wall first ascent 1976 OR 1977 Black Canyon FA Webster Becker Leisure Climb FA"
+   ]
+  },
+  {
+   "id": "MM_NEU_NCV_GOSS_LOGAN",
+   "name": "Goss-Logan",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Wayne Goss, Jamie (Jim) Logan (frei: Leonard Coyne, Ed Russell)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.11 R (1972: 5.9 A4)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Goss-Logan",
+     "lat": 38.58167,
+     "lon": -107.70917,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Goss-Logan",
+     "lat": 38.58222,
+     "lon": -107.70917,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Goss-Logan",
+     "lat": 38.5825,
+     "lon": -107.70917,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Goss-Logan",
+     "lat": 38.58333,
+     "lon": -107.70861,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Längen wie Cruise, dann nach links",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105771544"
+    },
+    {
+     "name": "Schlüsselrisse mit langen Ausläufen",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105771544"
+    },
+    {
+     "name": "Quergang und Bänder zum Rand",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105771544"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/105771544",
+    "https://alpinist.com/?p=48138"
+   ],
+   "offen": "Koordinaten geschätzt. Die 1972er Begehung war technisch (A4).",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/v/105771544 (Goss-Logan)",
+    "Seite geöffnet: https://alpinist.com/?p=48138 (Goss-Logan 1972)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NCV_FREE_NOSE",
+   "name": "The Free Nose",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Jeff Achey, Steve Levin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.12",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nose",
+     "lat": 38.58167,
+     "lon": -107.70917,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nose",
+     "lat": 38.58222,
+     "lon": -107.70917,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Nose",
+     "lat": 38.5825,
+     "lon": -107.70944,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Nose",
+     "lat": 38.58333,
+     "lon": -107.70889,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in die zentrale Kante über Goss-Logan",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105752869"
+    },
+    {
+     "name": "Steile Nase mit der Geisterschuppe",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105752869"
+    },
+    {
+     "name": "Ausstieg in der alten Nose-Verschneidung",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105752869"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105752869",
+    "https://alpinist.com/?p=48138"
+   ],
+   "offen": "Jahr aus dem Alpinist-Artikel. Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/105752869 (Free Nose)",
+    "Seite geöffnet: https://alpinist.com/?p=48138 (Free Nose 1996)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NCV_THE_NOSE",
+   "name": "The Nose (technisch)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": "Earl Wiggins, Bill Becker (April 1977)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A5",
+   "grad_uiaa": "VII+ A5",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nose alt",
+     "lat": 38.58167,
+     "lon": -107.70944,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nose alt",
+     "lat": 38.58222,
+     "lon": -107.70944,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Nose alt",
+     "lat": 38.5825,
+     "lon": -107.70944,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Nose alt",
+     "lat": 38.58361,
+     "lon": -107.70917,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+    },
+    {
+     "name": "Hakenlängen an der Nase",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/",
+    "https://alpinist.com/?p=48138"
+   ],
+   "offen": "Jahr, Grad und Erstbegeher belegt, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (The Nose 1977)",
+    "North Chasm View Wall The Nose Wiggins Becker 1977 A5"
+   ]
+  },
+  {
+   "id": "MM_NEU_NCV_LEISURE_CLIMB",
+   "name": "Leisure Climb",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Ed Webster, Chester Dreiman",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III 5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Leisure",
+     "lat": 38.58167,
+     "lon": -107.70722,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Leisure",
+     "lat": 38.58222,
+     "lon": -107.70694,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Leisure",
+     "lat": 38.58278,
+     "lon": -107.70722,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Leisure",
+     "lat": 38.58361,
+     "lon": -107.7075,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Längen im kürzesten Wandteil",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/leisure-climb-5-9/791780"
+    },
+    {
+     "name": "Ungesicherte Schlüssellänge",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/leisure-climb-5-9/791780"
+    },
+    {
+     "name": "Ausstieg zum Rand",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/leisure-climb-5-9/791780"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/leisure-climb-5-9/791780",
+    "https://www.mountainproject.com/route/105750412/leisure-climb?print=1"
+   ],
+   "offen": "Höhen und Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/leisure-climb-5-9/791780 (Leisure)",
+    "Seite geöffnet: https://www.mountainproject.com/route/105750412/leisure-climb?print=1 (FA 1982)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NCV_AIR_VOYAGE",
+   "name": "Air Voyage",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Leonard Coyne, Ken Sims",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.11+",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Air Voyage",
+     "lat": 38.58139,
+     "lon": -107.71056,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Air Voyage",
+     "lat": 38.5825,
+     "lon": -107.71028,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Air Voyage",
+     "lat": 38.58278,
+     "lon": -107.71028,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Air Voyage",
+     "lat": 38.58333,
+     "lon": -107.71,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil einer älteren Route",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+    },
+    {
+     "name": "Verbindungsstück",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+    },
+    {
+     "name": "Oberer Teil der zweiten Route",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/",
+    "https://www.mountainproject.com/v/109512492"
+   ],
+   "offen": "Nur Jahr, Grad, Erstbegeher und Lage links der Hallucinogen Wall belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Air Voyage)",
+    "Seite geöffnet: https://www.mountainproject.com/v/109512492 (Air Voyage)"
+   ]
+  },
+  {
+   "id": "MM_NEU_NCV_DIAGONAL",
+   "name": "The Diagonal",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Layton Kor, Wayne Goss (frei: Earl Wiggins, Jim Dunn)",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A5 (frei 5.12-)",
+   "grad_uiaa": "VIII+ A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Diagonal",
+     "lat": 38.58139,
+     "lon": -107.71083,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Diagonal",
+     "lat": 38.5825,
+     "lon": -107.71056,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Diagonal",
+     "lat": 38.58278,
+     "lon": -107.71056,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand Diagonal",
+     "lat": 38.58361,
+     "lon": -107.71,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbingzine.com/in-the-company-of-friends-by-ed-webster/"
+    },
+    {
+     "name": "Schräge Risslinie",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbingzine.com/in-the-company-of-friends-by-ed-webster/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2230,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbingzine.com/in-the-company-of-friends-by-ed-webster/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbingzine.com/in-the-company-of-friends-by-ed-webster/",
+    "https://www.mountainproject.com/v/109512492"
+   ],
+   "offen": "Jahr unbekannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://climbingzine.com/in-the-company-of-friends-by-ed-webster/ (Diagonal)",
+    "Seite geöffnet: https://www.mountainproject.com/v/109512492 (Diagonal)"
+   ]
+  },
+  {
+   "id": "MM_NEU_NCV_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: oben herum zum Rand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "North-Rim-Zeltplatz und Rangerstation",
+     "lat": 38.5868,
+     "lon": -107.7053,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randpfad zum Einschnitt der Cruise Gully",
+     "lat": 38.5852,
+     "lon": -107.707,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand über der Nase",
+     "lat": 38.58361,
+     "lon": -107.70889,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Zeltplatz auf dem Randpfad",
+     "von_z": 2340,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+    },
+    {
+     "name": "Zum Scheitel der Wand",
+     "von_z": 2350,
+     "bis_z": 2365,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105745058/north-chasm-view-wall",
+    "https://www.mountainproject.com/v/109512492"
+   ],
+   "offen": "Die Oberkante liegt nahe am Zeltplatz, zu Fuß ohne Klettern. Wegführung geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/area/105745058/north-chasm-view-wall (Approach rim)",
+    "Seite geöffnet: https://www.mountainproject.com/v/109512492 (campground)"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_NCV_ABSTIEG",
+   "name": "Abstieg: vom Rand zu Fuß zum Zeltplatz",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "North-Rim-Zeltplatz und Rangerstation",
+     "lat": 38.5868,
+     "lon": -107.7053,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randpfad zum Einschnitt der Cruise Gully",
+     "lat": 38.5852,
+     "lon": -107.707,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand über der Nase",
+     "lat": 38.58361,
+     "lon": -107.70889,
+     "z": 2365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Zeltplatz auf dem Randpfad",
+     "von_z": 2340,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+    },
+    {
+     "name": "Zum Scheitel der Wand",
+     "von_z": 2350,
+     "bis_z": 2365,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/journey-home-iv-5-10/1054186",
+    "https://www.mountainproject.com/area/105745058/north-chasm-view-wall"
+   ],
+   "offen": "Nach der Wand zu Fuß zum North-Rim-Zeltplatz, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/journey-home-iv-5-10/1054186 (Descent)",
+    "Seite geöffnet: https://www.mountainproject.com/area/105745058/north-chasm-view-wall (campground)"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_NCV_LEICHTESTER_WEG"
+  }
+ ]
+}

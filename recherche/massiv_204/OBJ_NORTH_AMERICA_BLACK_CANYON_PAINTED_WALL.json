@@ -1,0 +1,1204 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_BLACK_CANYON_PAINTED_WALL",
+ "name": "Painted Wall",
+ "hoehe": 2375,
+ "lat": 38.584,
+ "lon": -107.72839,
+ "gestein": [
+  {
+   "was": "Wände",
+   "gestein": "Gneis und Schiefer mit Pegmatitbändern",
+   "fest": "brüchig",
+   "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Canyonrand über der Painted Wall",
+   "lat": 38.584,
+   "lon": -107.72839,
+   "z": 2375,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.nps.gov/places/overlook_paintedwall.htm"
+  },
+  {
+   "art": "ort",
+   "name": "North-Rim-Zeltplatz",
+   "lat": 38.5868,
+   "lon": -107.7053,
+   "z": 2340,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+  },
+  {
+   "art": "markant",
+   "name": "Schlucht SOB (Zustieg)",
+   "lat": 38.5832,
+   "lon": -107.7125,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PAINTED_WALL_NORTHERN_ARETE",
+   "name": "Northern Arête",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Jim Disney, Layton Kor (Juni 1962)",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.7 A2 (frei 5.10+ bis 5.11-)",
+   "grad_uiaa": "V+ A2",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7256)",
+     "lat": 38.58028,
+     "lon": -107.72556,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7256)",
+     "lat": 38.58278,
+     "lon": -107.72667,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7256)",
+     "lat": 38.58361,
+     "lon": -107.72667,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7256)",
+     "lat": 38.585,
+     "lon": -107.72694,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Kante mit den schweren Stellen",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    },
+    {
+     "name": "Kantenmitte",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    },
+    {
+     "name": "Gebüsch und Stufen zum Rand",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete",
+    "https://www.mountainproject.com/area/105745310/the-painted-wall"
+   ],
+   "offen": "Erste Durchsteigung der Wand. Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/painted-wall-act-i/ (Northern Arete 1962)",
+    "Northern Arete Painted Wall 1962 Layton Kor first ascent Painted Wall arete route description",
+    "Seite geöffnet: https://www.mountainproject.com/area/105745310/the-painted-wall (Northern Arete)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PAINTED_WALL_FORREST_WALKER",
+   "name": "Forrest-Walker",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Bill Forrest, Kris Walker",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A4",
+   "grad_uiaa": "VII+ A4",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7290)",
+     "lat": 38.57972,
+     "lon": -107.72861,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7290)",
+     "lat": 38.58139,
+     "lon": -107.72861,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7290)",
+     "lat": 38.58306,
+     "lon": -107.72861,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7290)",
+     "lat": 38.58417,
+     "lon": -107.72889,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillängen zum zweiten Schuttfeld",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105758751"
+    },
+    {
+     "name": "Lange Hakenlängen in der Wand bis Death Valley",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105758751"
+    },
+    {
+     "name": "Drei ernste Seillängen zum Rand",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105758751"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105758751",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%20247-250%20Connor%20N%20America.pdf",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+   ],
+   "offen": "Koordinaten geschätzt, Reihenfolge an der Wand nach Mountain Project.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/105758751 (Forrest-Walker)",
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%20247-250%20Connor%20N%20America.pdf (1972)",
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Forrest-Walker 1972)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PAINTED_WALL_DRAGON_ROUTE",
+   "name": "Dragon Route (The Dragon)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Rusty Baillie, Dave Lovejoy, Scott Baxter, Karl Karlstrom",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A4",
+   "grad_uiaa": "VI A4",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7272)",
+     "lat": 38.58028,
+     "lon": -107.7275,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7272)",
+     "lat": 38.58222,
+     "lon": -107.72722,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7272)",
+     "lat": 38.58333,
+     "lon": -107.7275,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7272)",
+     "lat": 38.58444,
+     "lon": -107.72778,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum zweiten Schuttfeld",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107219888"
+    },
+    {
+     "name": "Nach links oben an den Hals des Ersten Drachen (Pegmatit)",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107219888"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/107219888"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/107219888",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%20247-250%20Connor%20N%20America.pdf",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+   ],
+   "offen": "Höhen und Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/v/107219888 (Dragon)",
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ%201973%20247-250%20Connor%20N%20America.pdf (Baillie 1972)",
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Dragon Route 1972)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PAINTED_SOUTHERN_ARETE",
+   "name": "Southern Arête",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Covington, Dalke, Goss, Kor (laut Mountain Project: Kor, Dalke, Goss, Logan)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.10+ R",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7304)",
+     "lat": 38.57972,
+     "lon": -107.72944,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7304)",
+     "lat": 38.58139,
+     "lon": -107.72944,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7304)",
+     "lat": 38.58333,
+     "lon": -107.72944,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7304)",
+     "lat": 38.58417,
+     "lon": -107.73056,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sockel mit Verschneidungen zur großen Terrasse",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105752002"
+    },
+    {
+     "name": "Langer zentraler Kamin mit Ausbauchung",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105752002"
+    },
+    {
+     "name": "Fingerrisse durch zwei Überhänge und über die Kante",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105752002"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105752002",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+   ],
+   "offen": "Die Quellen nennen leicht verschiedene Erstbegeher, das Jahr 1966 steht nur bei Mont Blanc Lines (dort auch 1977 Gilbert, Rosholt). Linie nach Beschreibung, Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/105752002 (Southern Arete)",
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Southern Arête 1966)",
+    "Painted Wall Southern Arete Stratosfear Journey Through Mirkwood first ascent year climbers Black Canyon"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PAINTED_JOURNEY_THROUGH_MIRKWOOD",
+   "name": "Journey Through Mirkwood",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Tom Pulaski, Jimmy Newberry, John Pearson, John Rosholt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.9 A3 (frei 5.11b/c seit 2001)",
+   "grad_uiaa": "VI A3",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7296)",
+     "lat": 38.57972,
+     "lon": -107.72889,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7296)",
+     "lat": 38.58139,
+     "lon": -107.72889,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7296)",
+     "lat": 38.58278,
+     "lon": -107.72889,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7296)",
+     "lat": 38.58444,
+     "lon": -107.72889,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung zur großen Wiese",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200221502/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison-Painted-Wall-Journey-Through-Mirkwood"
+    },
+    {
+     "name": "Dächer von Mordor und steile Wandstufen",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200221502/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison-Painted-Wall-Journey-Through-Mirkwood"
+    },
+    {
+     "name": "Leichtere Risse und Stufen zum Rand",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200221502/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison-Painted-Wall-Journey-Through-Mirkwood"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200221502/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison-Painted-Wall-Journey-Through-Mirkwood",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+   ],
+   "offen": "Start wie Southern Arête. Lage der oberen Wandteile geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12200221502/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison-Painted-Wall-Journey-Through-Mirkwood (Journey Through Mirkwood)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Mirkwood)",
+    "Seite geöffnet: https://www.mountainproject.com/route/105757531 (Mirkwood)"
+   ]
+  },
+  {
+   "id": "MM_NEU_PAINTED_STRATOSFEAR",
+   "name": "Stratosfear",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Leonard Coyne, Randy Leavitt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11+ X, 29 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7284)",
+     "lat": 38.58,
+     "lon": -107.72806,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7284)",
+     "lat": 38.58194,
+     "lon": -107.7275,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7284)",
+     "lat": 38.58306,
+     "lon": -107.72861,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7284)",
+     "lat": 38.58417,
+     "lon": -107.72861,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sockel",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+    },
+    {
+     "name": "Dünn gesicherte Plattenwand in der Mitte",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+    },
+    {
+     "name": "Oberer Wandteil mit Pegmatit",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete",
+    "https://publications.americanalpineclub.org/articles/12198417703/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison",
+    "https://alpinist.com/?p=57449"
+   ],
+   "offen": "Jahr und Erstbegeher belegt, der Verlauf in der Wandmitte ist nur grob bekannt und geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Stratosfear 1982)",
+    "Stratosfear first ascent Coyne Leavitt Painted Wall 29 pitches",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198417703/North-America-United-States-Colorado-Black-Canyon-of-the-Gunnison (Stratosfear)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PAINTED_SERPENT",
+   "name": "The Serpent",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Jeff Achey, Harvey (Vorname nicht genannt)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11+ R/X",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7276)",
+     "lat": 38.58028,
+     "lon": -107.7275,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7276)",
+     "lat": 38.58194,
+     "lon": -107.7275,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7276)",
+     "lat": 38.58333,
+     "lon": -107.72778,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7276)",
+     "lat": 38.58444,
+     "lon": -107.72778,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg wie The Dragon",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+    },
+    {
+     "name": "Freie Umgehungen unter den Drachenbändern",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+    },
+    {
+     "name": "Ausstieg zum Rand",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete",
+    "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+   ],
+   "offen": "Freie Variante von The Dragon. Verlauf geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Serpent 1999)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/painted-wall-act-i/ (Serpent)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PAINTED_CLIMB_BOLD_OR_FLY",
+   "name": "Climb Bold or Fly (Beyer Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Jim Beyer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A4+",
+   "grad_uiaa": "VII+ A4+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7266)",
+     "lat": 38.57972,
+     "lon": -107.72639,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7266)",
+     "lat": 38.58222,
+     "lon": -107.72722,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7266)",
+     "lat": 38.58333,
+     "lon": -107.7275,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7266)",
+     "lat": 38.58472,
+     "lon": -107.72722,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    },
+    {
+     "name": "Große Hakenkletterei",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+   ],
+   "offen": "Nur Jahr, Grad und Lage zwischen Act I und Dragon belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/painted-wall-act-i/ (Beyer Route)",
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Climb Bold or Fly)"
+   ]
+  },
+  {
+   "id": "MM_NEU_PAINTED_ACT_I",
+   "name": "Act I",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2021,
+   "erstbegeher": "Sam Stuckey, Lane Mathis, Dakota Walz (Oktober 2021)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11 A2+, 11 Seillängen",
+   "grad_uiaa": "VIII A2+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Fluss (Länge -107.7261)",
+     "lat": 38.58028,
+     "lon": -107.72556,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte (-107.7261)",
+     "lat": 38.58278,
+     "lon": -107.72667,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil (-107.7261)",
+     "lat": 38.58361,
+     "lon": -107.72694,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand (-107.7261)",
+     "lat": 38.58472,
+     "lon": -107.72722,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge und steile Risse",
+     "von_z": 1800,
+     "bis_z": 2080,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    },
+    {
+     "name": "Umgedrehte Treppe (Hakenschlüssel)",
+     "von_z": 2080,
+     "bis_z": 2240,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    },
+    {
+     "name": "Letzte Länge wie Northern Arête",
+     "von_z": 2240,
+     "bis_z": 2375,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/painted-wall-act-i/",
+    "https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete"
+   ],
+   "offen": "Liegt zwischen Climb Bold or Fly und dem Nordgrat-Einstieg und endet auf dessen letzter Länge. Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/painted-wall-act-i/ (Act I)",
+    "Seite geöffnet: https://www.montblanclines.com/products/north-rim-painted-wall-to-russian-arete (Act I 2021)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PAINTED_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: oben herum zum Rand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "North-Rim-Zeltplatz und Rangerstation",
+     "lat": 38.5868,
+     "lon": -107.7053,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Rand westlich der Schlucht SOB",
+     "lat": 38.586,
+     "lon": -107.718,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand über der Painted Wall",
+     "lat": 38.58417,
+     "lon": -107.72833,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und lichtes Gebüsch westwärts",
+     "von_z": 2340,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+    },
+    {
+     "name": "Zum Rand über der Wand",
+     "von_z": 2350,
+     "bis_z": 2375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105745310/the-painted-wall",
+    "https://www.nps.gov/places/overlook_paintedwall.htm"
+   ],
+   "offen": "Die Oberkante ist der Rand des Canyons, man erreicht sie zu Fuß ohne Klettern. Wegführung geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/area/105745310/the-painted-wall (rim)",
+    "Seite geöffnet: https://www.nps.gov/places/overlook_paintedwall.htm (Overlook)"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_PAINTED_ABSTIEG",
+   "name": "Abstieg: oben zu Fuß zurück",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "North-Rim-Zeltplatz und Rangerstation",
+     "lat": 38.5868,
+     "lon": -107.7053,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Rand westlich der Schlucht SOB",
+     "lat": 38.586,
+     "lon": -107.718,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canyonrand über der Painted Wall",
+     "lat": 38.58417,
+     "lon": -107.72833,
+     "z": 2375,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und lichtes Gebüsch westwärts",
+     "von_z": 2340,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+    },
+    {
+     "name": "Zum Rand über der Wand",
+     "von_z": 2350,
+     "bis_z": 2375,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105745310/the-painted-wall"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105745310/the-painted-wall",
+    "https://summitpost.org/journey-home-iv-5-10/1054186"
+   ],
+   "offen": "Nach der Wand geht man am Rand zurück zum North Rim, Wegpunkte in Aufstiegsrichtung. Verlauf geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/area/105745310/the-painted-wall (descent)",
+    "Painted Wall descent North Rim walk back"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_PAINTED_LEICHTESTER_WEG"
+  }
+ ]
+}

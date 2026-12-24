@@ -1358,8 +1358,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 256.1 Black Canyon of the Gunnison (2 Ziele, 5 Einträge)
 
-- [ ] Painted Wall, 3, `recherche/massiv_204/OBJ_NORTH_AMERICA_BLACK_CANYON_PAINTED_WALL.json`
-- [ ] North Chasm View Wall (2216 m), 2, `recherche/massiv_204/OBJ_NORTH_AMERICA_BLACK_CANYON_NORTH_CHASM_VIEW_WALL.json`
+- [x] Painted Wall, 3, `recherche/massiv_204/OBJ_NORTH_AMERICA_BLACK_CANYON_PAINTED_WALL.json`
+- [x] North Chasm View Wall (2216 m), 2, `recherche/massiv_204/OBJ_NORTH_AMERICA_BLACK_CANYON_NORTH_CHASM_VIEW_WALL.json`
 
 ### Stück 276.1 Sawatch Range (1 Ziele, 3 Einträge)
 
