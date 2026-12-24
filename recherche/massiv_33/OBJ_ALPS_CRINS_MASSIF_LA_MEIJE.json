@@ -1,0 +1,3088 @@
+{
+ "ziel": "OBJ_ALPS_CRINS_MASSIF_LA_MEIJE",
+ "name": "La Meije",
+ "hoehe": 3984,
+ "lat": 45.00749,
+ "lon": 6.31228,
+ "gestein": [
+  {
+   "was": "Langer Granitgrat mit hoher Südwand und vereister Nordwand",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Meije"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge du Promontoire",
+   "lat": 45.0015,
+   "lon": 6.3065,
+   "z": 3092,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de l'Aigle",
+   "lat": 45.0095,
+   "lon": 6.336,
+   "z": 3440,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Meije"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LA_MEIJE_PROMONTOIRE_NORMAL_ROUTE_TO_GRAND_PIC",
+   "name": "Normalweg über den Promontoire",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emmanuel Boileau de Castelnau mit Pierre Gaspard Vater und Sohn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD, 4a",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Promontoire",
+     "lat": 45.0015,
+     "lon": 6.3065,
+     "z": 3092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arête du Promontoire",
+     "lat": 45.0043,
+     "lon": 6.3095,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Carré",
+     "lat": 45.0062,
+     "lon": 6.3115,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche du Glacier Carré",
+     "lat": 45.007,
+     "lon": 6.3108,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels des Promontoire Sporns",
+     "von_z": 3092,
+     "bis_z": 3400,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    },
+    {
+     "name": "Wand zum Glacier Carré",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    },
+    {
+     "name": "Glacier Carré",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Meije"
+    },
+    {
+     "name": "Gipfelaufschwung mit Cheval Rouge",
+     "von_z": 3800,
+     "bis_z": 3984,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://en.wikipedia.org/wiki/Meije",
+    "https://montblanclines.com/product-page/la-meije-face-sud"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "16. August 1877."
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Promontoire)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emmanuel Boileau de Castelnau mit Pierre Gaspard Vater und Sohn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD, 4a",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Promontoire",
+     "lat": 45.0015,
+     "lon": 6.3065,
+     "z": 3092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arête du Promontoire",
+     "lat": 45.0043,
+     "lon": 6.3095,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Carré",
+     "lat": 45.0062,
+     "lon": 6.3115,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche du Glacier Carré",
+     "lat": 45.007,
+     "lon": 6.3108,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels des Promontoire Sporns",
+     "von_z": 3092,
+     "bis_z": 3400,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    },
+    {
+     "name": "Wand zum Glacier Carré",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    },
+    {
+     "name": "Glacier Carré",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Meije"
+    },
+    {
+     "name": "Gipfelaufschwung mit Cheval Rouge",
+     "von_z": 3800,
+     "bis_z": 3984,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://en.wikipedia.org/wiki/Meije",
+    "https://montblanclines.com/product-page/la-meije-face-sud"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Der Grand Pic hat keinen leichten Weg.",
+   "gleich_wie": "ROUTE_LA_MEIJE_PROMONTOIRE_NORMAL_ROUTE_TO_GRAND_PIC"
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_ABSTIEG",
+   "name": "Abstieg über den Promontoire",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emmanuel Boileau de Castelnau mit Pierre Gaspard Vater und Sohn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD, 4a",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Promontoire",
+     "lat": 45.0015,
+     "lon": 6.3065,
+     "z": 3092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arête du Promontoire",
+     "lat": 45.0043,
+     "lon": 6.3095,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Carré",
+     "lat": 45.0062,
+     "lon": 6.3115,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche du Glacier Carré",
+     "lat": 45.007,
+     "lon": 6.3108,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels des Promontoire Sporns",
+     "von_z": 3092,
+     "bis_z": 3400,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    },
+    {
+     "name": "Wand zum Glacier Carré",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    },
+    {
+     "name": "Glacier Carré",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Meije"
+    },
+    {
+     "name": "Gipfelaufschwung mit Cheval Rouge",
+     "von_z": 3800,
+     "bis_z": 3984,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://en.wikipedia.org/wiki/Meije",
+    "https://montblanclines.com/product-page/la-meije-face-sud"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Abseilen und Abklettern, in Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_LA_MEIJE_PROMONTOIRE_NORMAL_ROUTE_TO_GRAND_PIC"
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_MEIJE_TRAVERSE_EAST_TO_WEST",
+   "name": "Überschreitung der Grate von Ost nach West",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1885,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ludwig Purtscheller, Emil und Otto Zsigmondy",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-, 4a",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de l'Aigle",
+     "lat": 45.0095,
+     "lon": 6.336,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Doigt de Dieu",
+     "lat": 45.0076,
+     "lon": 6.317,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Zsigmondy",
+     "lat": 45.00755,
+     "lon": 6.3135,
+     "z": 3890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Fels zum Doigt de Dieu",
+     "von_z": 3440,
+     "bis_z": 3974,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Meije"
+    },
+    {
+     "name": "Zahngrat mit Abseilstellen",
+     "von_z": 3974,
+     "bis_z": 3890,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Aufschwung zum Grand Pic",
+     "von_z": 3890,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.montblanclines.com/products/la-meije-face-nord"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Juli 1885. Der Grat geht zwischen Doigt de Dieu und Grand Pic runter. Richtung wie in der Liste."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_WEST_RIDGE_AR_TE_DE_LA_BR_CHE",
+   "name": "Westgrat (Arête de la Brèche)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1885,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pierre Gaspard Vater und Sohn, M. Gaspard, J. B. Rodier und C. Verne",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Promontoire",
+     "lat": 45.0015,
+     "lon": 6.3065,
+     "z": 3092,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche de la Meije",
+     "lat": 45.0063,
+     "lon": 6.3008,
+     "z": 3357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Mitte",
+     "lat": 45.007,
+     "lon": 6.306,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Brèche de la Meije",
+     "von_z": 3092,
+     "bis_z": 3357,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Langer Westgrat",
+     "von_z": 3357,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Bänder und Wand unter dem Gipfel",
+     "von_z": 3650,
+     "bis_z": 3984,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.montblanclines.com/products/la-meije-face-nord"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Juli 1885. Der heutige Zustand ist viel schwerer, die Bergführer warnen vor der Linie."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_COULOIR_GRAVELOTTE",
+   "name": "Nordwand, Couloir Gravelotte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1898,
+   "jahr_genau": "belegt",
+   "erstbegeher": "E. Gravelotte mit Maximin, Casimir und Devouassoud Gaspard und J. Turc",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, 5.5 E4",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Couloir Gravelotte",
+     "lat": 45.0112,
+     "lon": 6.31728,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Couloir Gravelotte",
+     "lat": 45.0095,
+     "lon": 6.31728,
+     "z": 3562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Couloir Gravelotte",
+     "lat": 45.0077,
+     "lon": 6.314780000000001,
+     "z": 3974,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne",
+     "von_z": 3150,
+     "bis_z": 3562,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Ausstiegsrinne zum Grat",
+     "von_z": 3562,
+     "bis_z": 3974,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "September 1898."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_DIRECT_WINTER_LINE",
+   "name": "Nordwand, Direkte Winterlinie",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": 7,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Direkte Winterlinie",
+     "lat": 45.0112,
+     "lon": 6.311780000000001,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Direkte Winterlinie",
+     "lat": 45.0095,
+     "lon": 6.311780000000001,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur der Name ist belegt. Grad geschätzt."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_BIJUDUVAL",
+   "name": "Nordwand der Meije Orientale, Voie Biju-Duval",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. Biju-Duval, G. Sourice und J. M. Traynard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D-",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand der Meije Orientale, Voie Biju-Duval",
+     "lat": 45.0112,
+     "lon": 6.32428,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand der Meije Orientale, Voie Biju-Duval",
+     "lat": 45.0095,
+     "lon": 6.32428,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand der Meije Orientale, Voie Biju-Duval",
+     "lat": 45.0077,
+     "lon": 6.318280000000001,
+     "z": 3891,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Eishang",
+     "von_z": 3150,
+     "bis_z": 3520,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3520,
+     "bis_z": 3891,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Lage an der Meije Orientale angenommen.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_FACE_N_DES_ARETES",
+   "name": "Nordwand der Grate (Face N des Arêtes)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. Biju-Duval und G. Sourice",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand der Grate (Face N des Arêtes)",
+     "lat": 45.0112,
+     "lon": 6.31928,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand der Grate (Face N des Arêtes)",
+     "lat": 45.0095,
+     "lon": 6.31928,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand der Grate (Face N des Arêtes)",
+     "lat": 45.0077,
+     "lon": 6.31578,
+     "z": 3900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnflanke unter den Zähnen",
+     "von_z": 3150,
+     "bis_z": 3525,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Felsriegel zum Grat",
+     "von_z": 3525,
+     "bis_z": 3900,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Juli 1971.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_EPERON_NNE_DU_GRAND_PIC",
+   "name": "Nordnordostsporn des Grand Pic",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Debray und N. Candeau",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordnordostsporn des Grand Pic",
+     "lat": 45.0112,
+     "lon": 6.31428,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordnordostsporn des Grand Pic",
+     "lat": 45.0095,
+     "lon": 6.31428,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sporn unten",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Sporn oben",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. September 1971."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_SALSA_POUR_TROIS_ETOILES",
+   "name": "Nordwand, Salsa pour Trois Étoiles",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. Rougier und P. Tanguy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 6b, WI4, M6",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Salsa pour Trois Étoiles",
+     "lat": 45.0112,
+     "lon": 6.31078,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Salsa pour Trois Étoiles",
+     "lat": 45.0095,
+     "lon": 6.31078,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis und Mixed unten",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Felsteil oben",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.benjaminvedrines.com/copie-de-portrait"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "September 1985. 600 bis 700 m."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_ETE_BLIZZARD",
+   "name": "Nordwand, Été Blizzard",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "jahr_genau": "belegt",
+   "erstbegeher": "M. Bonniot, M. Maynadier, S. di Giacomo und P. Labbre",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, M6+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Été Blizzard",
+     "lat": 45.0112,
+     "lon": 6.30978,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Été Blizzard",
+     "lat": 45.0095,
+     "lon": 6.30978,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mixedrinnen",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Mixedwand",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. August 2014."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_AUDOUBERT",
+   "name": "Nordwand, Voie Audoubert",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "erstbegeher": "L. Audoubert, M. Batard und P. Vuillard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Voie Audoubert",
+     "lat": 45.0112,
+     "lon": 6.3087800000000005,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Voie Audoubert",
+     "lat": 45.0095,
+     "lon": 6.3087800000000005,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Äussere Rippe",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Verläuft neben der direkten Nordwand."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_DIRECTISSIME_DES_POTES",
+   "name": "Nordwand, Directissime des Potes",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Cyril Copier, J. F. Étienne und B. Gravier",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 7c, A2, M5",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Directissime des Potes",
+     "lat": 45.0112,
+     "lon": 6.31228,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Directissime des Potes",
+     "lat": 45.0095,
+     "lon": 6.31228,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels und Eis unten",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Überhänge oben",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 4,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://doc.ensm.sports.gouv.fr/Default/doc/SYRACUSE/213247/face-nord-de-la-meije-premiere-solitaire-hivernale-de-la-directissime-des-potes-pour-victor-garcin"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "2005. 900 m, sehr selten wiederholt."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_PINUCHE",
+   "name": "Nordwestwand, Voie Pinuche",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christophe Moulin und G. Vionnet-Fuasset",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwestwand, Voie Pinuche",
+     "lat": 45.0112,
+     "lon": 6.30728,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwestwand, Voie Pinuche",
+     "lat": 45.0095,
+     "lon": 6.30728,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mixed unten",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Fels oben",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_NORTH_FACE_PILIER_NW_DU_GRAND_DOIGT",
+   "name": "Nordwestpfeiler des Grand Doigt",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Chapoutot und J. J. Rolland",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwestpfeiler des Grand Doigt",
+     "lat": 45.0112,
+     "lon": 6.305280000000001,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwestpfeiler des Grand Doigt",
+     "lat": 45.0095,
+     "lon": 6.305280000000001,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwestpfeiler des Grand Doigt",
+     "lat": 45.0077,
+     "lon": 6.3087800000000005,
+     "z": 3700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler unten",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Pfeiler oben",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. August 1970. Endet auf dem Grand Doigt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_TO_BR_CHE_DIBONA_ROUTE",
+   "name": "Südwand, Voie Mayer-Dibona",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Angelo Dibona und Luigi Rizzi mit Guido und Max Mayer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand, Voie Mayer-Dibona",
+     "lat": 45.0035,
+     "lon": 6.31278,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand, Voie Mayer-Dibona",
+     "lat": 45.0052,
+     "lon": 6.31278,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Bastion",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Wand und Bänder zum Gipfel",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://en.wikipedia.org/wiki/Meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "28. Juli 1912."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_DIRECT_ALLAIN_LEININGER",
+   "name": "Direkte Südwand, Allain und Leininger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pierre Allain, Raymond Leininger und J. Vernet",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direkte Südwand, Allain und Leininger",
+     "lat": 45.0035,
+     "lon": 6.311780000000001,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Direkte Südwand, Allain und Leininger",
+     "lat": 45.0052,
+     "lon": 6.311780000000001,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/meije-voie-pierre-allain/"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/meije-voie-pierre-allain/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/meije-voie-pierre-allain/",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://montblanclines.com/product-page/la-meije-face-sud"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "21. August 1935. 800 m."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_CENTRAL_PIC",
+   "name": "Südwand des Doigt de Dieu (Pic Central)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Gallat, A. Santimone, V. Chaud und J. Walden",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD+, 6b",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand des Doigt de Dieu (Pic Central)",
+     "lat": 45.0035,
+     "lon": 6.31728,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand des Doigt de Dieu (Pic Central)",
+     "lat": 45.0052,
+     "lon": 6.31728,
+     "z": 3562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwand des Doigt de Dieu (Pic Central)",
+     "lat": 45.0064,
+     "lon": 6.314780000000001,
+     "z": 3974,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 3150,
+     "bis_z": 3562,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3562,
+     "bis_z": 3974,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Endet auf dem Pic Central, 10 m unter dem Grand Pic."
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_SAUVE_QUI_PLEUT",
+   "name": "Südwestfacette, Sauve qui Pleut",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "B. Domenech, Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestfacette, Sauve qui Pleut",
+     "lat": 45.0035,
+     "lon": 6.308280000000001,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestfacette, Sauve qui Pleut",
+     "lat": 45.0052,
+     "lon": 6.308280000000001,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestfacette, Sauve qui Pleut",
+     "lat": 45.0064,
+     "lon": 6.3102800000000006,
+     "z": 3600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 3150,
+     "bis_z": 3375,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Obere Platten",
+     "von_z": 3375,
+     "bis_z": 3600,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Endet unter dem Gipfel.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_NOUS_PARTIRONS_DANS_LIVRESSE",
+   "name": "Südwestfacette, Nous partirons dans l'Ivresse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. M. Cambon, P. Chapoutot und E. Rol",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 6a, A0",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestfacette, Nous partirons dans l'Ivresse",
+     "lat": 45.0035,
+     "lon": 6.30778,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestfacette, Nous partirons dans l'Ivresse",
+     "lat": 45.0052,
+     "lon": 6.30778,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestfacette, Nous partirons dans l'Ivresse",
+     "lat": 45.0064,
+     "lon": 6.31003,
+     "z": 3600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Feste Platten",
+     "von_z": 3150,
+     "bis_z": 3375,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Steiler Ausstieg",
+     "von_z": 3375,
+     "bis_z": 3600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.thecrag.com/de/klettern/france/la-meije",
+    "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "450 m, mit Bohrhaken. Endet unter dem Gipfel.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_LA_VOIE_DES_MARSEILLAIS",
+   "name": "Südwestfacette, Voie des Marseillais",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "V. Bourges, J. Coqueugniot, J. Kelle, F. Labande und P. Vidailhet",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 6a",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestfacette, Voie des Marseillais",
+     "lat": 45.0035,
+     "lon": 6.3087800000000005,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestfacette, Voie des Marseillais",
+     "lat": 45.0052,
+     "lon": 6.3087800000000005,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestfacette, Voie des Marseillais",
+     "lat": 45.0064,
+     "lon": 6.31053,
+     "z": 3620,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risssystem",
+     "von_z": 3150,
+     "bis_z": 3385,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Ausstiegskamine",
+     "von_z": 3385,
+     "bis_z": 3620,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.thecrag.com/de/klettern/france/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Juni 1966. 500 m. Endet unter dem Gipfel.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTHWEST_FACE_VOIE_GAUCIGIRAUD_DU_GRAND_DOIGT",
+   "name": "Südwestwand des Grand Doigt, Gauci und Giraud",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. Gauci, A. Giraud, C. Martel und E. Naomé de Ciney",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 6a, A2",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestwand des Grand Doigt, Gauci und Giraud",
+     "lat": 45.0035,
+     "lon": 6.30628,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestwand des Grand Doigt, Gauci und Giraud",
+     "lat": 45.0052,
+     "lon": 6.30628,
+     "z": 3425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestwand des Grand Doigt, Gauci und Giraud",
+     "lat": 45.0064,
+     "lon": 6.30928,
+     "z": 3700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterbau",
+     "von_z": 3150,
+     "bis_z": 3425,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Überhängende Gipfelwand",
+     "von_z": 3425,
+     "bis_z": 3700,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Juli 1968. Endet auf dem Grand Doigt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_LHORREUR_DU_BIDE",
+   "name": "Südwestfacette, L'Horreur du Bide",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. M. Cambon, G. Fiaschi und S. Ravel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, 6c",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestfacette, L'Horreur du Bide",
+     "lat": 45.0035,
+     "lon": 6.30928,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestfacette, L'Horreur du Bide",
+     "lat": 45.0052,
+     "lon": 6.30928,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestfacette, L'Horreur du Bide",
+     "lat": 45.0064,
+     "lon": 6.31078,
+     "z": 3650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Platten",
+     "von_z": 3150,
+     "bis_z": 3400,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Bauchige Wand",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.thecrag.com/de/klettern/france/la-meije",
+    "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "600 m. Endet unter dem Gipfel.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_REINE_DE_LA_NUIT",
+   "name": "Südwestfacette, Reine de la Nuit",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. Ghesquiers, J. M. Cambon, S. Cambon, Y. Ghesquiers und O. Mansiot",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 6c",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestfacette, Reine de la Nuit",
+     "lat": 45.0035,
+     "lon": 6.30728,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestfacette, Reine de la Nuit",
+     "lat": 45.0052,
+     "lon": 6.30728,
+     "z": 3365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestfacette, Reine de la Nuit",
+     "lat": 45.0064,
+     "lon": 6.30978,
+     "z": 3580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 3150,
+     "bis_z": 3365,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3365,
+     "bis_z": 3580,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Endet unter dem Gipfel.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LA_MEIJE_SOUTH_FACE_MITCHKA",
+   "name": "Südwand, Mitchka",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christophe Moulin, Fabrice Susset, L. Laboudigu, P. Michas und S. Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 7a",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand, Mitchka",
+     "lat": 45.0035,
+     "lon": 6.3110800000000005,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand, Mitchka",
+     "lat": 45.0052,
+     "lon": 6.3110800000000005,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Platten bis zum Band",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Riss",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://kairn.com/ascension-vue-de-mitchka-face-sud-de-la-meije/"
+    },
+    {
+     "name": "Neue Ausstiegslängen",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://kairn.com/ascension-vue-de-mitchka-face-sud-de-la-meije/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kairn.com/ascension-vue-de-mitchka-face-sud-de-la-meije/",
+    "https://montblanclines.com/product-page/la-meije-face-sud"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "2001 bis 2009 eingerichtet. 800 m, 20 Seillängen."
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_COULOIR_DU_Z",
+   "name": "Nordwand, Couloir du Z",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Maurice Fourastier und C. Rodier",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+, WI3+",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Couloir du Z",
+     "lat": 45.0112,
+     "lon": 6.31128,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Couloir du Z",
+     "lat": 45.0095,
+     "lon": 6.31128,
+     "z": 3562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Couloir du Z",
+     "lat": 45.0077,
+     "lon": 6.311780000000001,
+     "z": 3974,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Z förmige Eisbänder",
+     "von_z": 3150,
+     "bis_z": 3562,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3562,
+     "bis_z": 3974,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "August 1933."
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_NORDWAND_HISTORISCH",
+   "name": "Nordwand, Voie Historique",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1947,
+   "jahr_genau": "belegt",
+   "erstbegeher": "G. Robino und A. Tobey",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD, WI3+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Voie Historique",
+     "lat": 45.0112,
+     "lon": 6.31048,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Voie Historique",
+     "lat": 45.0095,
+     "lon": 6.31048,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinnen unten",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Felsen oben",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. August 1947."
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_NORDWAND_DIRETTE",
+   "name": "Direkte Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Ginel und R. Renaud",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "TD+, 6a, WI4, M6",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direkte Nordwand",
+     "lat": 45.0112,
+     "lon": 6.31148,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Direkte Nordwand",
+     "lat": 45.0095,
+     "lon": 6.31148,
+     "z": 3567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Direkter Eisteil",
+     "von_z": 3150,
+     "bis_z": 3567,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Direkte Gipfelfelsen",
+     "von_z": 3567,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.benjaminvedrines.com/copie-de-portrait"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "September 1962."
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_COULOIR_DES_CORRIDORS",
+   "name": "Nordwand, Couloir des Corridors",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Déchamp, M. Liotier und J. Véron",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D, 5.4 E3",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwand, Couloir des Corridors",
+     "lat": 45.0112,
+     "lon": 6.32228,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordwand, Couloir des Corridors",
+     "lat": 45.0095,
+     "lon": 6.32228,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nordwand, Couloir des Corridors",
+     "lat": 45.0077,
+     "lon": 6.31728,
+     "z": 3891,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Couloir",
+     "von_z": 3150,
+     "bis_z": 3520,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 3520,
+     "bis_z": 3891,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montblanclines.com/products/la-meije-face-nord",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. August 1961. Lage an der Meije Orientale angenommen.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_BASTION_CENTRAL",
+   "name": "Südwand, Bastion Central",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Chapoutot und B. Wyns",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand, Bastion Central",
+     "lat": 45.0035,
+     "lon": 6.31348,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand, Bastion Central",
+     "lat": 45.0052,
+     "lon": 6.31348,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwand, Bastion Central",
+     "lat": 45.0064,
+     "lon": 6.312880000000001,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bastion unten",
+     "von_z": 3150,
+     "bis_z": 3475,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Bastion oben",
+     "von_z": 3475,
+     "bis_z": 3800,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Juli 1969.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_LES_GRIMPEURS_SE_CACHENT",
+   "name": "Südwand, Les Grimpeurs se cachent pour ouvrir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. M. Cambon, Y. Ghesquiers und J. Saez",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, 7a",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand, Les Grimpeurs se cachent pour ouvrir",
+     "lat": 45.0035,
+     "lon": 6.314080000000001,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand, Les Grimpeurs se cachent pour ouvrir",
+     "lat": 45.0052,
+     "lon": 6.314080000000001,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwand, Les Grimpeurs se cachent pour ouvrir",
+     "lat": 45.0064,
+     "lon": 6.31318,
+     "z": 3800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatten",
+     "von_z": 3150,
+     "bis_z": 3475,
+     "baustein": "Platte",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Bastionwand",
+     "von_z": 3475,
+     "bis_z": 3800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LA_MEIJE_DOSSIER_DU_FAUTEUIL",
+   "name": "Südwand, Le Dossier du Fauteuil",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. M. Cambon und S. Ravel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, 6c",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand, Le Dossier du Fauteuil",
+     "lat": 45.0035,
+     "lon": 6.3152800000000004,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwand, Le Dossier du Fauteuil",
+     "lat": 45.0052,
+     "lon": 6.3152800000000004,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwand, Le Dossier du Fauteuil",
+     "lat": 45.0064,
+     "lon": 6.31378,
+     "z": 3750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 3150,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    },
+    {
+     "name": "Lehne",
+     "von_z": 3450,
+     "bis_z": 3750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+   ],
+   "gesucht": [
+    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
+    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
+    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+   ],
+   "offen": "Nur Name und Grad belegt. Verlauf unbekannt.",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Lage und Wandverläufe geschätzt.",
+ "bemerkung_fehlend": "Weitere neuere Routen der Südwand (Chevauchée, Pulsations, Voie Macho, Francou-Péguy, Convention und andere) nur dem Namen nach bekannt und nicht aufgenommen."
+}
