@@ -444,6 +444,7 @@
   }
  ],
  "leichteste_frei": {
+  "Piz Scerscen, Südwand": 3,
   "Piz Roseg, Südwand": 3,
   "Piz Bernina, Westwand": 3,
   "e01a033": 3,
@@ -454,6 +455,7 @@
   "e15a244": 3
  },
  "leichteste_frei_grund": {
+  "Piz Scerscen, Südwand": "Die Route „Südwestcouloir“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Piz Roseg, Südwand": "Die Route „Marinelli Couloir (Südwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Piz Bernina, Westwand": "Die Route „Westwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e01a033": "Die Routen „Südsüdostgrat“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
@@ -464,6 +466,7 @@
   "e15a244": "Die Route „Nordwandpfeiler (Via Attilio Piacco)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
+  "e01a000": 3,
   "e01a004": 3,
   "e01a025": 3,
   "e01a033": 3,
@@ -472,5 +475,41 @@
   "e06a064": 2,
   "e15a035": 4,
   "e15a244": 3
- }
+ },
+ "wegpunkte_einfuegen": [
+  {
+   "route": "Nordostwand (Cassin)",
+   "nach": "Capanna Sasc Furä",
+   "name": "Schulter am Fuß der Nordkante",
+   "lat": 46.30066,
+   "lon": 9.58633,
+   "z": 2550,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Fuß der Nordkante und das Band, nicht über den Gletscher"
+  },
+  {
+   "route": "Nordostwand (Cassin)",
+   "nach": "Schulter am Fuß der Nordkante",
+   "name": "Band zur Nordostwand",
+   "lat": 46.29935,
+   "lon": 9.58828,
+   "z": 2560,
+   "anker": true,
+   "grund": "wie oben"
+  },
+  {
+   "route": "Ostnordostgrat von der Porta da Roseg",
+   "nach": "Chamanna da Tschierva",
+   "name": "Gletscherbecken unter der Porta da Roseg",
+   "lat": 46.37947,
+   "lon": 9.88926,
+   "z": 3233,
+   "anker": true,
+   "teilt": {
+    "name": "Über den Tschiervagletscher unter die Porta da Roseg",
+    "eis": 1
+   },
+   "grund": "Der steile Eishang beginnt erst unter der Porta, davor liegt der flache Gletscher"
+  }
+ ]
 }

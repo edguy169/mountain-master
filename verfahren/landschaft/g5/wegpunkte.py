@@ -51,9 +51,22 @@ def finde(G,L,name,la,lo,z):
         k=d+dz*8-len(q)*200
         if best is None or k<best[0]:best=(k,a,o,n,d,dz)
     return best
+def einfuegen(K,RE,nur_anker=False):
+    """Zusätzliche Punkte für einzelne Routen (Konfig wegpunkte_einfuegen, mit Grund). Mit teilt wird der Abschnitt an dieser Höhe geteilt, der untere Teil bekommt Namen und Wert"""
+    for q in K.get('wegpunkte_einfuegen',[]):
+        if nur_anker and not q.get('anker'):continue
+        for D in RE:
+            for r in D.get('routen',[]):
+                if r['name']!=q['route']:continue
+                n=[p.get('name') for p in r['wegpunkte']];t=q.get('teilt')
+                if q['nach'] in n and q['name'] not in n:r['wegpunkte'].insert(n.index(q['nach'])+1,dict(name=q['name'],lat=q['lat'],lon=q['lon'],z=q['z'],genau='geschätzt',**({} if q.get('anker') else dict(zwischen=True))))
+                if t and not any(a['name']==t['name'] for a in r['abschnitte']):
+                    i=next((i for i,a in enumerate(r['abschnitte']) if a['von_z']<q['z']<a['bis_z']),None)
+                    if i is not None:a=r['abschnitte'][i];r['abschnitte'].insert(i,dict(a,name=t['name'],bis_z=q['z'],fels=t.get('fels',0),eis=t.get('eis',0),gefahr=None,markant=False,baustein=t.get('baustein','Flacher Gletscher')));a['von_z']=q['z']
 def rechnen(nr):
     G=Gelaende(nr);osm=json.load(open(arbeit(nr)+'osm.json'));L=benannt(G,osm);RE=[json.load(open(f,encoding='utf8')) for f in recherche_dateien(nr)];aus={};bericht=[];gip={}
     kg={g['id']:g for g in G.K['gipfel']};korr={(q['name'],q.get('z')):q for q in G.K.get('wegpunkte_korrektur',[])}
+    einfuegen(G.K,RE,True);korr.update({(q['name'],q['z']):q for q in G.K.get('wegpunkte_einfuegen',[]) if q.get('anker')})
     def gipfelpunkt(la,lo,z,weit=45):
         i,j=G.ij(la,lo);a=G.z[i-weit:i+weit+1,j-weit:j+weit+1];yy,xx=np.indices(a.shape);d=np.hypot(yy-weit,xx-weit)*G.r;k=np.where(np.abs(a-z)<=25,d+np.maximum(z-a,0)*12,1e9);
         if k.min()>=1e9:return i,j
