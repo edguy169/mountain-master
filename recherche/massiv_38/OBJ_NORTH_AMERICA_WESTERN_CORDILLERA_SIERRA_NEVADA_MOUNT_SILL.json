@@ -118,7 +118,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne und Querung auf den Grat",
+     "name": "Rinne und Querung auf den Grat (1. Seillänge, Klasse 4)",
      "von_z": 3984,
      "bis_z": 4060,
      "baustein": "Leichter Fels",
@@ -134,7 +134,7 @@
      "quelle": "https://www.summitpost.org/route/156548/swiss-ar-te.html"
     },
     {
-     "name": "Unterer Grat",
+     "name": "Unterer Grat (2. Seillänge, 5.5 bis 5.6)",
      "von_z": 4060,
      "bis_z": 4105,
      "baustein": "Felsgrat",
@@ -150,7 +150,7 @@
      "quelle": "https://www.summitpost.org/route/156548/swiss-ar-te.html"
     },
     {
-     "name": "Luftiger Tritt um die Kante, Schlüsselstelle",
+     "name": "Luftiger Tritt um die Kante, Schlüsselstelle (Schritt um die Kante, gerade hinauf wäre 5.9)",
      "von_z": 4105,
      "bis_z": 4120,
      "baustein": "Quergang",
@@ -166,7 +166,7 @@
      "quelle": "https://www.summitpost.org/route/156548/swiss-ar-te.html"
     },
     {
-     "name": "Kamin über dem Quergang",
+     "name": "Kamin über dem Quergang (Ende der 3. Seillänge, 5.6)",
      "von_z": 4120,
      "bis_z": 4173,
      "baustein": "Kamin",
@@ -182,7 +182,7 @@
      "quelle": "https://www.summitpost.org/route/156548/swiss-ar-te.html"
     },
     {
-     "name": "Offene Verschneidung",
+     "name": "Offene Verschneidung (offene Verschneidung 5.6 bis 5.7, links Handriss 5.9)",
      "von_z": 4173,
      "bis_z": 4220,
      "baustein": "Verschneidung",
@@ -198,7 +198,7 @@
      "quelle": "https://www.summitpost.org/route/156548/swiss-ar-te.html"
     },
     {
-     "name": "Zwei Seillängen zum höchsten Punkt",
+     "name": "Zwei Seillängen zum höchsten Punkt (zwei lange Seillängen, Klasse 4 bis 5)",
      "von_z": 4220,
      "bis_z": 4316,
      "baustein": "Felsgrat",
@@ -218,13 +218,15 @@
    "quellen": [
     "https://www.summitpost.org/route/156548/swiss-ar-te.html",
     "https://www.summitpost.org/mount-sill/150410",
-    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://summitpost.org/swiss-ar-te/156548",
+    "https://www.alpineinstitute.com/route-profile-mt-sill-swiss-ar-te-5-7/"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. SummitPost bewertet teils 5.6, teils 5.7. Der Führer von 1954 nennt den Weg North Buttress. Höhen der Stellen geschätzt.",
    "gesucht": [
-    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent",
-    "Mount Sill \"Larry's Pillar\" 5.10 first ascent description east face",
-    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir"
+    "Mount Sill Swiss Arete pitch by pitch route description trip report",
+    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir",
+    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -255,24 +257,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Untere Rinne",
-     "lat": 37.0985,
-     "lon": -118.5035,
-     "z": 4031,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Bänder auf der Nordwestseite",
+     "name": "Sattel zwischen Sill und Apex Peak",
      "lat": 37.0975,
-     "lon": -118.5045,
-     "z": 4126,
+     "lon": -118.5044,
+     "z": 4135,
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
-     "lat": 37.0961,
-     "lon": -118.5044,
-     "z": 4240,
+     "name": "Südende des Bandes",
+     "lat": 37.0962,
+     "lon": -118.5048,
+     "z": 4205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": 37.096,
+     "lon": -118.5046,
+     "z": 4220,
      "genau": "geschätzt"
     },
     {
@@ -285,9 +287,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne in Form eines L, Firn oder Eis",
+     "name": "Rinne in Form eines L (rund 150 m Firn, Klasse 3)",
      "von_z": 3984,
-     "bis_z": 4040,
+     "bis_z": 4135,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 1,
@@ -298,14 +300,14 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     },
     {
-     "name": "Lose Bänder auf der Nordwestseite",
-     "von_z": 4040,
-     "bis_z": 4180,
+     "name": "Rund 15 m links hinauf, dann ausgesetztes Band über die Westseite (Klasse 2 bis 3)",
+     "von_z": 4135,
+     "bis_z": 4205,
      "baustein": "Quergang",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 3,
@@ -314,12 +316,12 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     },
     {
-     "name": "Kurze Kletterstelle zum Westgrat",
-     "von_z": 4180,
-     "bis_z": 4240,
+     "name": "Kurze Kletterstelle am Südende des Bandes (12 bis 15 m, Klasse 4)",
+     "von_z": 4205,
+     "bis_z": 4220,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -330,11 +332,11 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     },
     {
-     "name": "Westgrat zum höchsten Punkt",
-     "von_z": 4240,
+     "name": "Südwestgrat mit großen Blöcken (Klasse 2 bis 3)",
+     "von_z": 4220,
      "bis_z": 4316,
      "baustein": "Felsgrat",
      "fels": 2,
@@ -346,20 +348,22 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/mount-sill/150410",
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
-    "https://www.mountainproject.com/area/105804055/mount-sill"
+    "https://www.mountainproject.com/area/105804055/mount-sill",
+    "https://summitpost.org/route/159920/north-couloir.html",
+    "https://www.mountainproject.com/route/107173189/north-couloir"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Eis in der Rinne je nach Jahr. Höhen geschätzt.",
    "gesucht": [
-    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent",
-    "Mount Sill \"Larry's Pillar\" 5.10 first ascent description east face",
-    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir"
+    "Mount Sill North Couloir route description L-shaped couloir west ridge class 3",
+    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir",
+    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -640,11 +644,11 @@
     "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf",
     "https://www.summitpost.org/mount-sill/150410"
    ],
-   "offen": "Über 300 m Kletterlänge, die erste Seillänge überhängend, frei 5.8. Wo der Kamin genau in der Ostwand liegt, nennt keine Seite, die Lage ist geschätzt.",
+   "offen": "Über 300 m Kletterlänge, die erste Seillänge überhängend, frei 5.8. Wo der Kamin genau in der Ostwand liegt, nennt keine Seite, die Lage ist geschätzt. Den Verlauf beschreibt keine gelesene Quelle genauer.",
    "gesucht": [
-    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent",
-    "Mount Sill \"Larry's Pillar\" 5.10 first ascent description east face",
-    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir"
+    "Mount Sill East Chimney 5.9 route description pitches",
+    "\"Mount Sill\" \"East Chimney\" Palisades first ascent 1973 Secor 5.9",
+    "Sill East Chimney Condon Kipfelsberger 1960 East Face route description"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -998,7 +1002,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Firnfeld und Geröll",
+     "name": "Firnfeld und Geröll (bis zur Scharte bei rund 4188 m)",
      "von_z": 4050,
      "bis_z": 4230,
      "baustein": "Weg und Geröll",
@@ -1014,7 +1018,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
     },
     {
-     "name": "Grobe Blöcke am Westgrat",
+     "name": "Grobe Blöcke am Westgrat (mit kurzem Riss, rund 3 m, Klasse 3 bis 4)",
      "von_z": 4230,
      "bis_z": 4316,
      "baustein": "Weg und Geröll",
@@ -1033,12 +1037,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
-    "https://www.summitpost.org/mount-sill/150410"
+    "https://www.summitpost.org/mount-sill/150410",
+    "https://www.summitpost.org/route/157070/southwest-slope.html"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Weg der Erstbesteiger von 1903.",
    "gesucht": [
+    "Mount Sill southwest slopes route from Bishop Pass class 2 description",
     "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent",
-    "Mount Sill \"Larry's Pillar\" 5.10 first ascent description east face",
     "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir"
    ],
    "vor_1963": true,
@@ -1068,24 +1073,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Untere Rinne",
-     "lat": 37.0985,
-     "lon": -118.5035,
-     "z": 4031,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Bänder auf der Nordwestseite",
+     "name": "Sattel zwischen Sill und Apex Peak",
      "lat": 37.0975,
-     "lon": -118.5045,
-     "z": 4126,
+     "lon": -118.5044,
+     "z": 4135,
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
-     "lat": 37.0961,
-     "lon": -118.5044,
-     "z": 4240,
+     "name": "Südende des Bandes",
+     "lat": 37.0962,
+     "lon": -118.5048,
+     "z": 4205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": 37.096,
+     "lon": -118.5046,
+     "z": 4220,
      "genau": "geschätzt"
     },
     {
@@ -1098,9 +1103,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne in Form eines L, Firn oder Eis",
+     "name": "Rinne in Form eines L (rund 150 m Firn, Klasse 3)",
      "von_z": 3984,
-     "bis_z": 4040,
+     "bis_z": 4135,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 1,
@@ -1111,14 +1116,14 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     },
     {
-     "name": "Lose Bänder auf der Nordwestseite",
-     "von_z": 4040,
-     "bis_z": 4180,
+     "name": "Rund 15 m links hinauf, dann ausgesetztes Band über die Westseite (Klasse 2 bis 3)",
+     "von_z": 4135,
+     "bis_z": 4205,
      "baustein": "Quergang",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 3,
@@ -1127,12 +1132,12 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     },
     {
-     "name": "Kurze Kletterstelle zum Westgrat",
-     "von_z": 4180,
-     "bis_z": 4240,
+     "name": "Kurze Kletterstelle am Südende des Bandes (12 bis 15 m, Klasse 4)",
+     "von_z": 4205,
+     "bis_z": 4220,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -1143,11 +1148,11 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     },
     {
-     "name": "Westgrat zum höchsten Punkt",
-     "von_z": 4240,
+     "name": "Südwestgrat mit großen Blöcken (Klasse 2 bis 3)",
+     "von_z": 4220,
      "bis_z": 4316,
      "baustein": "Felsgrat",
      "fels": 2,
@@ -1159,19 +1164,22 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mount-sill/150410"
+     "quelle": "https://summitpost.org/route/159920/north-couloir.html"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.summitpost.org/mount-sill/150410",
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
     "https://www.mountainproject.com/area/105804055/mount-sill",
-    "https://www.summitpost.org/mount-sill/150410"
+    "https://summitpost.org/route/159920/north-couloir.html",
+    "https://www.mountainproject.com/route/107173189/north-couloir"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg zum Palisade Gletscher. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent",
-    "Mount Sill \"Larry's Pillar\" 5.10 first ascent description east face",
-    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir"
+    "Mount Sill North Couloir route description L-shaped couloir west ridge class 3",
+    "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir",
+    "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
