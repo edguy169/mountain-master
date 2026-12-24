@@ -94,10 +94,10 @@
    "name": "Südostgrat über den Fieschersattel (Normalweg, von der Mönchsjochhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1871,
+   "erstbegeher": "F. Bischoff, P. Bohren, P. Egger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS- (Bergwelten), WS+ (Skiführer-Auszug), etwa 5 Stunden, 800 m",
    "grad_uiaa": "II bis III-",
    "wert_fels": 3,
@@ -316,9 +316,11 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
     "https://en.wikipedia.org/wiki/Grosses_Fiescherhorn",
     "https://wikiwand.com/en/articles/Gross_Fiescherhorn",
-    "https://summitpost.org/finsteraarhorn-hut/266124"
+    "https://summitpost.org/finsteraarhorn-hut/266124",
+    "https://de.wikipedia.org/wiki/Grosses_Fiescherhorn",
+    "https://www.bergsteigen.com/touren/hochtour/grosses-und-hinteres-fiescherhorn/"
    ],
-   "offen": "Der Eintrag in daten/routen.json (1862, „Thomas Harrison“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Die Erstbesteigung des Berges war am 23. Juli 1862 durch Adolphus Warburton Moore und H. B. George mit den Führern Christian Almer und Ulrich Kaufmann (Wikipedia, SummitPost, Bergwelten), aber über den Südwestgrat bzw. die Südwestwand und nicht über den Südostgrat. Deshalb steht hier kein Jahr. Die Quellen widersprechen sich, ob der Südwestgrat heute noch Normalweg ist (englische Wikipedia) oder kaum noch begangen wird (Bergwelten). Eingetragen ist der Südostgrat als Normalweg, so nennen ihn Bergwelten, der Skiführer-Auszug und das SAC-Portal (Skitour über den Fieschersattel). Belegt ist der Verlauf von der Mönchsjochhütte (3650 m) hinunter auf das Ewigschneefeld (Bergwelten: auf etwa 3300 m, Tourenseite: bis etwa 3250 m), an der Westflanke des Hinteren Fiescherhorns hinauf, über die Randkluft zum Fieschersattel (3923 m, Tourenseite und SummitPost) und über den Südostgrat zum Gipfel, wobei die ersten zwei Felsaufschwünge östlich umgangen werden. Der Schlusshang zum Sattel ist auf 100 m etwa 50 Grad steil (Skiführer-Auszug). Grad ZS- bei Bergwelten (Tour 5 Stunden, 800 m), WS+ im Skiführer (Kletterei II), Bergwelten-Porträt nennt die Kletterei am Grat III- oder Umgehung im Firn. Zwischen 3300 und 3600 m ist der Gletscher stark gespalten. Dieselbe Linie wird von der Konkordiahütte (über das Ewigschneefeld, SummitPost, 6 Stunden) und von der Finsteraarhornhütte (über den Fiescherfirn bis etwa 3700 m, dann nach Westen zum Sattel, Bergwelten und SAC-Portal AD-) erreicht; diese Zugänge sind nicht einzeln eingetragen. Die Wegpunkte folgen dem Text nach dem Raster. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen zwischen den genannten Punkten und die Anteile Fels und Eis sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "offen": "Der Eintrag in daten/routen.json (1862, „Thomas Harrison“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Die Erstbesteigung des Berges war am 23. Juli 1862 durch Adolphus Warburton Moore und H. B. George mit den Führern Christian Almer und Ulrich Kaufmann (Wikipedia, SummitPost, Bergwelten), aber über den Südwestgrat bzw. die Südwestwand und nicht über den Südostgrat. Die Quellen widersprechen sich, ob der Südwestgrat heute noch Normalweg ist (englische Wikipedia) oder kaum noch begangen wird (Bergwelten). Eingetragen ist der Südostgrat als Normalweg, so nennen ihn Bergwelten, der Skiführer-Auszug und das SAC-Portal (Skitour über den Fieschersattel). Belegt ist der Verlauf von der Mönchsjochhütte (3650 m) hinunter auf das Ewigschneefeld (Bergwelten: auf etwa 3300 m, Tourenseite: bis etwa 3250 m), an der Westflanke des Hinteren Fiescherhorns hinauf, über die Randkluft zum Fieschersattel (3923 m, Tourenseite und SummitPost) und über den Südostgrat zum Gipfel, wobei die ersten zwei Felsaufschwünge östlich umgangen werden. Der Schlusshang zum Sattel ist auf 100 m etwa 50 Grad steil (Skiführer-Auszug). Grad ZS- bei Bergwelten (Tour 5 Stunden, 800 m), WS+ im Skiführer (Kletterei II), Bergwelten-Porträt nennt die Kletterei am Grat III- oder Umgehung im Firn. Zwischen 3300 und 3600 m ist der Gletscher stark gespalten. Dieselbe Linie wird von der Konkordiahütte (über das Ewigschneefeld, SummitPost, 6 Stunden) und von der Finsteraarhornhütte (über den Fiescherfirn bis etwa 3700 m, dann nach Westen zum Sattel, Bergwelten und SAC-Portal AD-) erreicht; diese Zugänge sind nicht einzeln eingetragen. Die Wegpunkte folgen dem Text nach dem Raster. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen zwischen den genannten Punkten und die Anteile Fels und Eis sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m). Nachtrag 1963. Wikipedia: der Südostgrat vom Fieschersattel wurde 1871 erstmals begangen. bergsteigen.com nennt zum Gross Fiescherhorn Bischoff, Bohren und Egger am 10. August 1871; dass das diese Begehung ist, schließe ich aus dem gleichen Jahr.",
    "gesucht": [
     "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
     "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
@@ -332,10 +334,12 @@
     "Abruf https://summitpost.org/finsteraarhorn-hut/266124",
     "Treffer https://www.lehmanns.ch/media/87277041",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
-    "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn"
+    "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn",
+    "Grosses Fiescherhorn Erstbesteigung 1862 Moore George Almer Route Fieschersattel Südostgrat Walchergrat welcher Grat",
+    "Selected Climbs Bernese Alps Gross Fiescherhorn south-east ridge 1871 Bischoff Bohren Egger"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_GROSS_FIESCHERHORN_NORTHWEST_RIDGE_WALCHERGRAT",
@@ -344,8 +348,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS (Bergwelten, etwas schwieriger als der Normalweg), AD (SummitPost-Bericht 2005)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -541,9 +545,10 @@
     "https://summitpost.org/mountain/150694",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/alpinism/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/archive/",
-    "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m"
+    "https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
+    "https://www.hikr.org/tour/post158192.html"
    ],
-   "offen": "Der Eintrag in daten/routen.json (1915, „Wolfgang Köhler“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (fünf Suchen). Belegt ist die Route. Die Bergwelten-Tourenseite nennt den Walchergrat von der Mönchsjochhütte mit weniger Höhenverlust am Anfang als beim Normalweg, Grad ZS, ernster als der Normalweg, ohne Wegpunkte. Ihr Text lässt vom Hüttenabstieg zum Ewigschneefeld gleichmäßig zum Grat ansteigen und über teils blanken Firngrat zum Gipfel. Der SummitPost-Bericht vom 10. August 2005 nennt den Nordwestgrat AD, viel Schnee, starker Wind, Aufstieg von der Mönchsjochhütte. SummitPost beschreibt den Weg über das Ewigschneefeld, quer unter dem Walcherhorn und auf den Grat bei 3613 m (Schnee, Eis, Wechte, Fels, 5 Stunden); das SAC-Portal nennt das Walcherhorn (3692 m) als Gipfel im Nordwestgrat des Grossen Fiescherhorns mit einer Südflanke als Normalweg (F, 300 m Aufstieg) und die Überschreitung Nordwestgrat und Südflanke mit AD (ältere Führer ZS und PD). Welchen Teil des Grats SummitPost mit 3613 m meint, ist im Raster nicht eindeutig; die Linie führt hier über das Walcherhorn selbst, weil der Grat dort beginnt. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen und Fels- und Eisanteile sind geschätzt. Die Beschreibung im Bergwelten-Porträt („Fieschergrat“) nennt nur den Namen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m).",
+   "offen": "Der Eintrag in daten/routen.json (1915, „Wolfgang Köhler“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (fünf Suchen). Belegt ist die Route. Die Bergwelten-Tourenseite nennt den Walchergrat von der Mönchsjochhütte mit weniger Höhenverlust am Anfang als beim Normalweg, Grad ZS, ernster als der Normalweg, ohne Wegpunkte. Ihr Text lässt vom Hüttenabstieg zum Ewigschneefeld gleichmäßig zum Grat ansteigen und über teils blanken Firngrat zum Gipfel. Der SummitPost-Bericht vom 10. August 2005 nennt den Nordwestgrat AD, viel Schnee, starker Wind, Aufstieg von der Mönchsjochhütte. SummitPost beschreibt den Weg über das Ewigschneefeld, quer unter dem Walcherhorn und auf den Grat bei 3613 m (Schnee, Eis, Wechte, Fels, 5 Stunden); das SAC-Portal nennt das Walcherhorn (3692 m) als Gipfel im Nordwestgrat des Grossen Fiescherhorns mit einer Südflanke als Normalweg (F, 300 m Aufstieg) und die Überschreitung Nordwestgrat und Südflanke mit AD (ältere Führer ZS und PD). Welchen Teil des Grats SummitPost mit 3613 m meint, ist im Raster nicht eindeutig; die Linie führt hier über das Walcherhorn selbst, weil der Grat dort beginnt. Der Weg geht zwischendurch runter (Hütte auf das Ewigschneefeld). Neigungen und Fels- und Eisanteile sind geschätzt. Die Beschreibung im Bergwelten-Porträt („Fieschergrat“) nennt nur den Namen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 40 m zu niedrig (Raster 4009 m gegen 4049 m). Nachtrag 1963. Vor 1963 begangen: ein hikr-Bericht nennt nach Studer eine Partie, die 1890 wohl als erste über das Walcherhorn zum Gross Fiescherhorn ging. Als Jahr der ersten Begehung reicht mir das nicht.",
    "gesucht": [
     "Gross Fiescherhorn Nordwand Erstbegehung Nordwestgrat Walchergrat Südostgrat Route",
     "Grosses Fiescherhorn 4049 first ascent 1862 Harrison Fiescherhorn Nordwand Hörnli Route history",
@@ -555,9 +560,11 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/alpinism/",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/walcherhorn-2170/archive/",
     "Abruf https://www.bergwelten.com/a/bergportrait-gross-fiescherhorn-4-049-m",
-    "Treffer https://summitpost.org/fiescherhorn/climbers-log/150694/d-1357"
+    "Treffer https://summitpost.org/fiescherhorn/climbers-log/150694/d-1357",
+    "Walchergrat Grosses Fiescherhorn Nordwestgrat erste Begehung Jahr",
+    "Walcherhorn Erstbesteigung Bowyear Philpott Almer Walchergrat"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {

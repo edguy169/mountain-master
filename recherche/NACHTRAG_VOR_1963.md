@@ -168,7 +168,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Westgrat vom Wettersattel (von der Glecksteinhütte) (`ROUTE_MITTELHORN_NORTHWEST_FLANK_AND_WEST_RIDGE_FROM_WETTERSATTEL`)
 - [x] Agassizhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN.json`
   - Südostroute über das Agassizjoch (von der Finsteraarhornhütte) (`ROUTE_AGASSIZHORN_SOUTHEAST_ROUTE_VIA_AGASSIZJOCH`)
-- [ ] Gross Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN.json`
+- [x] Gross Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN.json`
   - Südostgrat über den Fieschersattel (Normalweg, von der Mönchsjochhütte) (`ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE`)
   - Nordwestgrat (Walchergrat) über das Walcherhorn (von der Mönchsjochhütte) (`ROUTE_GROSS_FIESCHERHORN_NORTHWEST_RIDGE_WALCHERGRAT`)
 - [ ] Gross Wannenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN.json`
