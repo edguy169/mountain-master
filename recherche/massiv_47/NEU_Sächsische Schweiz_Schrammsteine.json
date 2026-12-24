@@ -1,0 +1,635 @@
+{
+ "ziel": "NEU|Sächsische Schweiz|Schrammsteine",
+ "name": "Schrammsteine",
+ "hoehe": 425,
+ "lat": 50.91244,
+ "lon": 14.20431,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Sandstein (Elbsandstein)",
+   "fest": "normal",
+   "quelle": "https://www.Wikipedia.org/wiki/Schrammsteine"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Schrammsteine",
+   "lat": 50.91244,
+   "lon": 14.20431,
+   "z": 425,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.Wikipedia.org/wiki/Schrammsteine"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_ALTERWEG",
+   "name": "Alter Weg (beim Spitzen Turm)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1891,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Conrad Meurer, F. Meurer, Oscar Schuster",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom Spitzen Turm",
+     "lat": 50.91264,
+     "lon": 14.20411,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band mit Abseilöse",
+     "lat": 50.91256,
+     "lon": 14.20419,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen den Gipfelzacken",
+     "lat": 50.91244,
+     "lon": 14.20431,
+     "z": 365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlucht nach Nordwesten und Kamin",
+     "von_z": 340,
+     "bis_z": 355,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+    },
+    {
+     "name": "Kamin zwischen den Gipfelzacken",
+     "von_z": 355,
+     "bis_z": 365,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+   ],
+   "offen": "Schlucht, Kamin zum Band mit zweiter Abseilöse, Kamin zwischen den Gipfelzacken, 25 m. Zu welchem Turm genau er führt, ist nicht sicher. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Schrammsteine Hoher Torstein Vorderer Torstein Meurerturm Alter Weg Erstbesteigung Kletterweg Beschreibung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_NEUER_NORDWEG",
+   "name": "Neuer Nordweg (Hochscharte beim Meurerturm)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIb",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hochscharte",
+     "lat": 50.91214,
+     "lon": 14.20401,
+     "z": 370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz mit Abseilöse",
+     "lat": 50.91222,
+     "lon": 14.20406,
+     "z": 388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf über der Rinne",
+     "lat": 50.91226,
+     "lon": 14.20411,
+     "z": 398,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin in der Nordwand",
+     "von_z": 370,
+     "bis_z": 380,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+    },
+    {
+     "name": "Enger Kamin zum Absatz",
+     "von_z": 380,
+     "bis_z": 388,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+    },
+    {
+     "name": "Querung um die Ecke",
+     "von_z": 388,
+     "bis_z": 389,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+    },
+    {
+     "name": "Rinne zum Gipfel",
+     "von_z": 389,
+     "bis_z": 398,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+   ],
+   "offen": "Kamin 10 m, enger Kamin zum Absatz mit Abseilöse, um die Ecke queren, Rinne zum Gipfel. Ob er auf den Meurerturm oder den Vorderen Torstein führt, ist nicht sicher. Jahr und Erstbegeher nicht gefunden. Höhen und Schwierigkeit je Abschnitt geschätzt.",
+   "gesucht": [
+    "Schrammsteine Hoher Torstein Vorderer Torstein Meurerturm Alter Weg Erstbesteigung Kletterweg Beschreibung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_DREIFINGERTURM_SUEDRISS",
+   "name": "Dreifingerturm Südriss",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudolf Fehrmann",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIb",
+   "grad_uiaa": "VI",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Rudolf_Fehrmann"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_SCHRAMMTORWAECHTER_NORDWAND",
+   "name": "Schrammtorwächter Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Willy Häntzschel, E. Pokorny, K. Schmidtgen, K. Pöche, W. Thomas, A. Thiers, W. Alber",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/germany/sachsische-schweiz/schrammsteine/route/224179461",
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. Bei der Erstbegehung 5 Ringe, einer später entfernt. Gipfel 357 m.",
+   "gesucht": [
+    "Schrammtorwächter Nordwand Häntzschel 1936 Ostwand Walpert Schrammsteine klettern"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_TORSTEIN_HERBSTWEG",
+   "name": "Hoher Torstein Herbstweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1944,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Willy Häntzschel",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIa",
+   "grad_uiaa": "VII-",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_DREIFINGERTURM_OSTRISSE",
+   "name": "Dreifingerturm (Süd)ostrisse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1947,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Harry Rost",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb (RP VIIIc)",
+   "grad_uiaa": "VII",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_MEURERTURM_WESTWAND",
+   "name": "Meurerturm Westwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Harry Rost",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_TORSTEIN_WESTPFEILER",
+   "name": "Vorderer Torstein Westpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIIc",
+   "grad_uiaa": "VII+",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_MEURERTURM_LINEAL",
+   "name": "Meurerturm Lineal",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXa",
+   "grad_uiaa": "VIII-",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_TORSTEIN_NORDWAND",
+   "name": "Vorderer Torstein Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIIc (IXa)",
+   "grad_uiaa": "VII+",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "gesucht": [
+    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Alter Weg (beim Spitzen Turm))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1891,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Conrad Meurer, F. Meurer, Oscar Schuster",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom Spitzen Turm",
+     "lat": 50.91264,
+     "lon": 14.20411,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band mit Abseilöse",
+     "lat": 50.91256,
+     "lon": 14.20419,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen den Gipfelzacken",
+     "lat": 50.91244,
+     "lon": 14.20431,
+     "z": 365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlucht nach Nordwesten und Kamin",
+     "von_z": 340,
+     "bis_z": 355,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+    },
+    {
+     "name": "Kamin zwischen den Gipfelzacken",
+     "von_z": 355,
+     "bis_z": 365,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+   ],
+   "offen": "Leichtester gefundener Weg der Gruppe, führt nicht auf den Hohen Torstein.",
+   "gesucht": [
+    "Schrammsteine Hoher Torstein Vorderer Torstein Meurerturm Alter Weg Erstbesteigung Kletterweg Beschreibung"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "endet_unter_gipfel": true,
+   "gleich_wie": "MM_NEU_SCHRAMMSTEINE_ALTERWEG"
+  },
+  {
+   "id": "MM_NEU_SCHRAMMSTEINE_ABSTIEG",
+   "name": "Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
+   ],
+   "offen": "Der Abstieg vom höchsten Punkt (Hoher Torstein) ist nicht belegt, deshalb ohne Linie.",
+   "gesucht": [],
+   "sicherung": "Abseilen an vorhandenen Abseilösen.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "ohne_linie": true
+  }
+ ]
+}

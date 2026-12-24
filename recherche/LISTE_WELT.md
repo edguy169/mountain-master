@@ -107,7 +107,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Rauschenstein, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Rauschenstein.json`
 - [x] Barbarine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Barbarine.json`
 - [x] Bloßstock, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Bloßstock.json`
-- [ ] Schrammsteine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Schrammsteine.json`
+- [x] Schrammsteine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Schrammsteine.json`
 - [x] Falkenstein (381 m), 12, `recherche/massiv_47/OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_FALKENSTEIN.json`
 - [x] Teufelsturm, 6, `recherche/massiv_47/OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_TEUFELSTURM.json`
 
