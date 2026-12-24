@@ -173,7 +173,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 201.1 Saint Elias Mountains, Mount Fairweather, 133 km², Gipfel weit weg: Mount Quincy Adams 4,4 km
 - [x] 202.1 Saint Elias Mountains, Mount Saint Elias, 113 km²
 - [x] 203.1 Saint Elias Mountains, Mount Blackburn, 113 km²
-- [ ] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
+- [x] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
 - [ ] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
 - [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
 - [ ] 267.1 Wrangell Mountains, 366 km²

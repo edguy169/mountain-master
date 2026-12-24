@@ -1,0 +1,1493 @@
+{
+ "nr": 166,
+ "name": "Saint Elias Mountains, Mount Bona",
+ "ordner": "massiv_166_saint_elias_mountains_mount_bona",
+ "stueck": "204.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  166
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32607,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 1000,
+ "schneegrenze": 2000,
+ "hauptwind_grad": 223,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Bona",
+   "lat": 61.384475,
+   "lon": -141.752666,
+   "z": 5005,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BONA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 233 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.15,
+  0.25,
+  0.15,
+  0.25
+ ],
+ "quelle_ohne": {
+  "arktis": [
+   [
+    61.3149,
+    -141.7951,
+    61.3362,
+    -141.7545
+   ],
+   [
+    61.3551,
+    -141.8746,
+    61.3631,
+    -141.868
+   ]
+  ]
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_BONA_EAST_RIDGE_RUSSELL_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Moräne am Russell-Gletscher",
+     61.425,
+     -141.81,
+     2433
+    ],
+    [
+     "Punkt auf 2438 m",
+     61.42358,
+     -141.80933,
+     2438
+    ],
+    [
+     "Punkt auf 2442 m",
+     61.42217,
+     -141.80867,
+     2442
+    ],
+    [
+     "Punkt auf 2470 m",
+     61.42075,
+     -141.808,
+     2470
+    ],
+    [
+     "Punkt auf 2549 m",
+     61.41933,
+     -141.80733,
+     2549
+    ],
+    [
+     "Punkt auf 2595 m",
+     61.41792,
+     -141.80667,
+     2595
+    ],
+    [
+     "Fuß der Nordwand (etwa 8.700 Fuß)",
+     61.4165,
+     -141.806,
+     2637
+    ],
+    [
+     "Punkt auf 2675 m",
+     61.41514,
+     -141.80641,
+     2675
+    ],
+    [
+     "Punkt auf 2707 m",
+     61.41379,
+     -141.80682,
+     2707
+    ],
+    [
+     "Punkt auf 2746 m",
+     61.41243,
+     -141.80723,
+     2746
+    ],
+    [
+     "Punkt auf 2804 m",
+     61.41108,
+     -141.80764,
+     2804
+    ],
+    [
+     "Punkt auf 2882 m",
+     61.40972,
+     -141.80806,
+     2882
+    ],
+    [
+     "Punkt auf 2981 m",
+     61.40837,
+     -141.80847,
+     2981
+    ],
+    [
+     "Punkt auf 3048 m",
+     61.40701,
+     -141.80888,
+     3048
+    ],
+    [
+     "Punkt auf 3083 m",
+     61.40566,
+     -141.80929,
+     3083
+    ],
+    [
+     "Lager unter der steilsten Stufe (etwa 10.300 Fuß)",
+     61.4043,
+     -141.8097,
+     3132
+    ],
+    [
+     "Punkt auf 3225 m",
+     61.40283,
+     -141.81031,
+     3225
+    ],
+    [
+     "Punkt auf 3266 m",
+     61.40136,
+     -141.81093,
+     3266
+    ],
+    [
+     "Punkt auf 3309 m",
+     61.39989,
+     -141.81154,
+     3309
+    ],
+    [
+     "Punkt auf 3364 m",
+     61.39841,
+     -141.81216,
+     3364
+    ],
+    [
+     "Punkt auf 3401 m",
+     61.39694,
+     -141.81277,
+     3401
+    ],
+    [
+     "Punkt auf 3456 m",
+     61.39547,
+     -141.81339,
+     3456
+    ],
+    [
+     "Punkt auf 3518 m",
+     61.394,
+     -141.814,
+     3518
+    ],
+    [
+     "Punkt auf 3587 m",
+     61.39262,
+     -141.815,
+     3587
+    ],
+    [
+     "Punkt auf 3682 m",
+     61.39123,
+     -141.816,
+     3682
+    ],
+    [
+     "Punkt auf 3815 m",
+     61.38985,
+     -141.817,
+     3815
+    ],
+    [
+     "Punkt auf 3909 m",
+     61.38847,
+     -141.818,
+     3909
+    ],
+    [
+     "Punkt auf 3944 m",
+     61.38708,
+     -141.819,
+     3944
+    ],
+    [
+     "Sattel auf dem Sporn (etwa 13.000 Fuß)",
+     61.3857,
+     -141.82,
+     3957
+    ],
+    [
+     "Punkt auf 3996 m",
+     61.3851,
+     -141.816,
+     3996
+    ],
+    [
+     "Punkt auf 4123 m",
+     61.3845,
+     -141.812,
+     4123
+    ],
+    [
+     "Punkt auf 4258 m",
+     61.384,
+     -141.8085,
+     4258
+    ],
+    [
+     "Punkt auf 4406 m",
+     61.3835,
+     -141.805,
+     4406
+    ],
+    [
+     "Punkt auf 4457 m",
+     61.383,
+     -141.80233,
+     4457
+    ],
+    [
+     "Punkt auf 4491 m",
+     61.3825,
+     -141.79967,
+     4491
+    ],
+    [
+     "Punkt auf 4539 m",
+     61.382,
+     -141.797,
+     4539
+    ],
+    [
+     "Punkt auf 4632 m",
+     61.3815,
+     -141.79367,
+     4632
+    ],
+    [
+     "Punkt auf 4698 m",
+     61.381,
+     -141.79033,
+     4698
+    ],
+    [
+     "Gratschulter",
+     61.3805,
+     -141.787,
+     4739
+    ],
+    [
+     "Punkt auf 4682 m",
+     61.38088,
+     -141.784,
+     4682
+    ],
+    [
+     "Punkt auf 4659 m",
+     61.38125,
+     -141.781,
+     4659
+    ],
+    [
+     "Punkt auf 4689 m",
+     61.38163,
+     -141.778,
+     4689
+    ],
+    [
+     "Punkt auf 4726 m",
+     61.382,
+     -141.775,
+     4726
+    ],
+    [
+     "Punkt auf 4749 m",
+     61.3826,
+     -141.771,
+     4749
+    ],
+    [
+     "Punkt auf 4755 m",
+     61.3832,
+     -141.767,
+     4755
+    ],
+    [
+     "Punkt auf 4783 m",
+     61.3837,
+     -141.764,
+     4783
+    ],
+    [
+     "Punkt auf 4815 m",
+     61.3842,
+     -141.761,
+     4815
+    ],
+    [
+     "Punkt auf 4897 m",
+     61.38436,
+     -141.75688,
+     4897
+    ],
+    [
+     "Gipfel Mount Bona",
+     61.38452,
+     -141.75276,
+     4998
+    ]
+   ],
+   "enden": [
+    2637,
+    3132,
+    3957,
+    4739
+   ]
+  },
+  "ROUTE_MOUNT_BONA_SOUTH_RIDGE": {
+   "punkte": [
+    [
+     "Oberer Hawkins-Gletscher",
+     61.3615,
+     -141.79,
+     3195
+    ],
+    [
+     "Punkt auf 3214 m",
+     61.3613,
+     -141.787,
+     3214
+    ],
+    [
+     "Punkt auf 3236 m",
+     61.3611,
+     -141.784,
+     3236
+    ],
+    [
+     "Punkt auf 3234 m",
+     61.3609,
+     -141.781,
+     3234
+    ],
+    [
+     "Punkt auf 3253 m",
+     61.3607,
+     -141.778,
+     3253
+    ],
+    [
+     "Punkt auf 3276 m",
+     61.3605,
+     -141.775,
+     3276
+    ],
+    [
+     "Punkt auf 3294 m",
+     61.3597,
+     -141.7727,
+     3294
+    ],
+    [
+     "Punkt auf 3357 m",
+     61.3589,
+     -141.7704,
+     3357
+    ],
+    [
+     "Punkt auf 3414 m",
+     61.3581,
+     -141.7681,
+     3414
+    ],
+    [
+     "Punkt auf 3509 m",
+     61.3573,
+     -141.7658,
+     3509
+    ],
+    [
+     "Punkt auf 3636 m",
+     61.3565,
+     -141.7635,
+     3636
+    ],
+    [
+     "Punkt auf 3660 m",
+     61.35717,
+     -141.76101,
+     3660
+    ],
+    [
+     "Punkt auf 3711 m",
+     61.35784,
+     -141.75852,
+     3711
+    ],
+    [
+     "Punkt auf 3746 m",
+     61.35872,
+     -141.75639,
+     3746
+    ],
+    [
+     "Punkt auf 3787 m",
+     61.36,
+     -141.755,
+     3787
+    ],
+    [
+     "Punkt auf 3781 m",
+     61.3609,
+     -141.75234,
+     3781
+    ],
+    [
+     "Punkt auf 3892 m",
+     61.36247,
+     -141.75233,
+     3892
+    ],
+    [
+     "Fuß des Südgrats",
+     61.3637,
+     -141.751,
+     3989
+    ],
+    [
+     "Punkt auf 4112 m",
+     61.36514,
+     -141.74972,
+     4112
+    ],
+    [
+     "Punkt auf 4163 m",
+     61.366,
+     -141.747,
+     4163
+    ],
+    [
+     "Punkt auf 4251 m",
+     61.36725,
+     -141.74554,
+     4251
+    ],
+    [
+     "Punkt auf 4239 m",
+     61.368,
+     -141.743,
+     4239
+    ],
+    [
+     "Punkt auf 4305 m",
+     61.3694,
+     -141.74356,
+     4305
+    ],
+    [
+     "Schulter im Südgrat",
+     61.3708,
+     -141.743,
+     4381
+    ],
+    [
+     "Punkt auf 4446 m",
+     61.3724,
+     -141.74188,
+     4446
+    ],
+    [
+     "Punkt auf 4485 m",
+     61.374,
+     -141.743,
+     4485
+    ],
+    [
+     "Punkt auf 4505 m",
+     61.37558,
+     -141.74259,
+     4505
+    ],
+    [
+     "Punkt auf 4500 m",
+     61.37688,
+     -141.74377,
+     4500
+    ],
+    [
+     "Punkt auf 4519 m",
+     61.378,
+     -141.746,
+     4519
+    ],
+    [
+     "Punkt auf 4638 m",
+     61.37934,
+     -141.7479,
+     4638
+    ],
+    [
+     "Punkt auf 4698 m",
+     61.38,
+     -141.751,
+     4698
+    ],
+    [
+     "Punkt auf 4854 m",
+     61.382,
+     -141.7515,
+     4854
+    ],
+    [
+     "Punkt auf 4933 m",
+     61.3833,
+     -141.75177,
+     4933
+    ],
+    [
+     "Gipfel Mount Bona",
+     61.38452,
+     -141.75276,
+     4998
+    ]
+   ],
+   "enden": [
+    3989,
+    4381
+   ]
+  },
+  "ROUTE_MOUNT_BONA_BONACHURCHILL_HIGH_TRAVERSE_LINE": {
+   "punkte": [
+    [
+     "Mount Churchill",
+     61.41911,
+     -141.71537,
+     4748
+    ],
+    [
+     "Punkt auf 4724 m",
+     61.41797,
+     -141.71543,
+     4724
+    ],
+    [
+     "Punkt auf 4703 m",
+     61.41686,
+     -141.71512,
+     4703
+    ],
+    [
+     "Punkt auf 4694 m",
+     61.41578,
+     -141.71425,
+     4694
+    ],
+    [
+     "Punkt auf 4686 m",
+     61.41465,
+     -141.71412,
+     4686
+    ],
+    [
+     "Punkt auf 4645 m",
+     61.41354,
+     -141.71381,
+     4645
+    ],
+    [
+     "Punkt auf 4587 m",
+     61.41215,
+     -141.71313,
+     4587
+    ],
+    [
+     "Punkt auf 4534 m",
+     61.41073,
+     -141.71282,
+     4534
+    ],
+    [
+     "Punkt auf 4518 m",
+     61.40933,
+     -141.71233,
+     4518
+    ],
+    [
+     "Punkt auf 4507 m",
+     61.40812,
+     -141.71075,
+     4507
+    ],
+    [
+     "Punkt auf 4501 m",
+     61.40692,
+     -141.70916,
+     4501
+    ],
+    [
+     "Punkt auf 4494 m",
+     61.40571,
+     -141.70758,
+     4494
+    ],
+    [
+     "Punkt auf 4483 m",
+     61.4045,
+     -141.706,
+     4483
+    ],
+    [
+     "Punkt auf 4464 m",
+     61.403,
+     -141.70525,
+     4464
+    ],
+    [
+     "Punkt auf 4456 m",
+     61.4015,
+     -141.7045,
+     4456
+    ],
+    [
+     "Punkt auf 4451 m",
+     61.4,
+     -141.70375,
+     4451
+    ],
+    [
+     "Kraterplateau zwischen Churchill und Bona",
+     61.3985,
+     -141.703,
+     4447
+    ],
+    [
+     "Punkt auf 4449 m",
+     61.3975,
+     -141.705,
+     4449
+    ],
+    [
+     "Punkt auf 4460 m",
+     61.3965,
+     -141.707,
+     4460
+    ],
+    [
+     "Punkt auf 4477 m",
+     61.3955,
+     -141.709,
+     4477
+    ],
+    [
+     "Punkt auf 4498 m",
+     61.3945,
+     -141.711,
+     4498
+    ],
+    [
+     "Punkt auf 4512 m",
+     61.39379,
+     -141.71361,
+     4512
+    ],
+    [
+     "Punkt auf 4503 m",
+     61.39307,
+     -141.71623,
+     4503
+    ],
+    [
+     "Punkt auf 4505 m",
+     61.39236,
+     -141.71884,
+     4505
+    ],
+    [
+     "Ansatz des Gipfelhangs von Nordosten",
+     61.39164,
+     -141.72145,
+     4522
+    ],
+    [
+     "Punkt auf 4543 m",
+     61.39094,
+     -141.72403,
+     4543
+    ],
+    [
+     "Punkt auf 4564 m",
+     61.39058,
+     -141.72689,
+     4564
+    ],
+    [
+     "Punkt auf 4592 m",
+     61.39005,
+     -141.72961,
+     4592
+    ],
+    [
+     "Punkt auf 4657 m",
+     61.38927,
+     -141.732,
+     4657
+    ],
+    [
+     "Punkt auf 4727 m",
+     61.3893,
+     -141.73511,
+     4727
+    ],
+    [
+     "Punkt auf 4794 m",
+     61.38898,
+     -141.73814,
+     4794
+    ],
+    [
+     "Punkt auf 4862 m",
+     61.38873,
+     -141.74103,
+     4862
+    ],
+    [
+     "Punkt auf 4910 m",
+     61.38797,
+     -141.74352,
+     4910
+    ],
+    [
+     "Punkt auf 4936 m",
+     61.38719,
+     -141.74592,
+     4936
+    ],
+    [
+     "Punkt auf 4965 m",
+     61.38641,
+     -141.74831,
+     4965
+    ],
+    [
+     "Punkt auf 4987 m",
+     61.38547,
+     -141.75054,
+     4987
+    ],
+    [
+     "Gipfel Mount Bona",
+     61.38452,
+     -141.75276,
+     4998
+    ]
+   ],
+   "enden": [
+    4447,
+    4522
+   ]
+  },
+  "MM_NEU_MOUNT_BONA_OSTGRAT_KLUTLAN": {
+   "punkte": [
+    [
+     "Landeplatz am Klutlan-Gletscher (etwa 10.000 Fuß)",
+     61.3935,
+     -141.601,
+     3037
+    ],
+    [
+     "Punkt auf 3050 m",
+     61.39414,
+     -141.60371,
+     3050
+    ],
+    [
+     "Punkt auf 3080 m",
+     61.39479,
+     -141.60643,
+     3080
+    ],
+    [
+     "Punkt auf 3123 m",
+     61.39543,
+     -141.60914,
+     3123
+    ],
+    [
+     "Punkt auf 3166 m",
+     61.39607,
+     -141.61186,
+     3166
+    ],
+    [
+     "Punkt auf 3194 m",
+     61.39671,
+     -141.61457,
+     3194
+    ],
+    [
+     "Punkt auf 3218 m",
+     61.39736,
+     -141.61729,
+     3218
+    ],
+    [
+     "Punkt auf 3237 m",
+     61.398,
+     -141.62,
+     3237
+    ],
+    [
+     "Punkt auf 3270 m",
+     61.398,
+     -141.623,
+     3270
+    ],
+    [
+     "Punkt auf 3371 m",
+     61.398,
+     -141.626,
+     3371
+    ],
+    [
+     "Punkt auf 3432 m",
+     61.398,
+     -141.629,
+     3432
+    ],
+    [
+     "Punkt auf 3460 m",
+     61.398,
+     -141.632,
+     3460
+    ],
+    [
+     "Punkt auf 3509 m",
+     61.398,
+     -141.635,
+     3509
+    ],
+    [
+     "Punkt auf 3541 m",
+     61.398,
+     -141.638,
+     3541
+    ],
+    [
+     "Punkt auf 3581 m",
+     61.398,
+     -141.641,
+     3581
+    ],
+    [
+     "Punkt auf 3608 m",
+     61.398,
+     -141.644,
+     3608
+    ],
+    [
+     "Punkt auf 3647 m",
+     61.398,
+     -141.647,
+     3647
+    ],
+    [
+     "Punkt auf 3677 m",
+     61.398,
+     -141.65,
+     3677
+    ],
+    [
+     "Punkt auf 3714 m",
+     61.398,
+     -141.65333,
+     3714
+    ],
+    [
+     "Punkt auf 3771 m",
+     61.398,
+     -141.65667,
+     3771
+    ],
+    [
+     "Lagerplatz neben dem Eisbruch (etwa 12.500 Fuß)",
+     61.398,
+     -141.66,
+     3808
+    ],
+    [
+     "Punkt auf 3871 m",
+     61.39867,
+     -141.66333,
+     3871
+    ],
+    [
+     "Punkt auf 3957 m",
+     61.39933,
+     -141.66667,
+     3957
+    ],
+    [
+     "Punkt auf 4045 m",
+     61.4,
+     -141.67,
+     4045
+    ],
+    [
+     "Punkt auf 4106 m",
+     61.40013,
+     -141.67325,
+     4106
+    ],
+    [
+     "Punkt auf 4170 m",
+     61.40025,
+     -141.6765,
+     4170
+    ],
+    [
+     "Punkt auf 4222 m",
+     61.40038,
+     -141.67975,
+     4222
+    ],
+    [
+     "Rand des Kraterplateaus (etwa 14.000 Fuß)",
+     61.4005,
+     -141.683,
+     4287
+    ],
+    [
+     "Punkt auf 4360 m",
+     61.40033,
+     -141.68633,
+     4360
+    ],
+    [
+     "Punkt auf 4396 m",
+     61.40017,
+     -141.68967,
+     4396
+    ],
+    [
+     "Punkt auf 4412 m",
+     61.4,
+     -141.693,
+     4412
+    ],
+    [
+     "Punkt auf 4429 m",
+     61.3995,
+     -141.69633,
+     4429
+    ],
+    [
+     "Punkt auf 4441 m",
+     61.399,
+     -141.69967,
+     4441
+    ],
+    [
+     "Kraterplateau zwischen Churchill und Bona",
+     61.3985,
+     -141.703,
+     4447
+    ],
+    [
+     "Punkt auf 4449 m",
+     61.3975,
+     -141.705,
+     4449
+    ],
+    [
+     "Punkt auf 4460 m",
+     61.3965,
+     -141.707,
+     4460
+    ],
+    [
+     "Punkt auf 4477 m",
+     61.3955,
+     -141.709,
+     4477
+    ],
+    [
+     "Punkt auf 4498 m",
+     61.3945,
+     -141.711,
+     4498
+    ],
+    [
+     "Punkt auf 4512 m",
+     61.39379,
+     -141.71361,
+     4512
+    ],
+    [
+     "Punkt auf 4503 m",
+     61.39307,
+     -141.71623,
+     4503
+    ],
+    [
+     "Punkt auf 4505 m",
+     61.39236,
+     -141.71884,
+     4505
+    ],
+    [
+     "Ansatz des Gipfelhangs von Nordosten",
+     61.39164,
+     -141.72145,
+     4522
+    ],
+    [
+     "Punkt auf 4543 m",
+     61.39094,
+     -141.72403,
+     4543
+    ],
+    [
+     "Punkt auf 4564 m",
+     61.39058,
+     -141.72689,
+     4564
+    ],
+    [
+     "Punkt auf 4592 m",
+     61.39005,
+     -141.72961,
+     4592
+    ],
+    [
+     "Punkt auf 4657 m",
+     61.38927,
+     -141.732,
+     4657
+    ],
+    [
+     "Punkt auf 4727 m",
+     61.3893,
+     -141.73511,
+     4727
+    ],
+    [
+     "Punkt auf 4794 m",
+     61.38898,
+     -141.73814,
+     4794
+    ],
+    [
+     "Punkt auf 4862 m",
+     61.38873,
+     -141.74103,
+     4862
+    ],
+    [
+     "Punkt auf 4910 m",
+     61.38797,
+     -141.74352,
+     4910
+    ],
+    [
+     "Punkt auf 4936 m",
+     61.38719,
+     -141.74592,
+     4936
+    ],
+    [
+     "Punkt auf 4965 m",
+     61.38641,
+     -141.74831,
+     4965
+    ],
+    [
+     "Punkt auf 4987 m",
+     61.38547,
+     -141.75054,
+     4987
+    ],
+    [
+     "Gipfel Mount Bona",
+     61.38452,
+     -141.75276,
+     4998
+    ]
+   ],
+   "enden": [
+    3808,
+    4287,
+    4447,
+    4522
+   ]
+  },
+  "MM_NEU_MOUNT_BONA_WESTGRAT": {
+   "punkte": [
+    [
+     "Ostarm des Russell-Gletschers",
+     61.39,
+     -141.8555,
+     3319
+    ],
+    [
+     "Punkt auf 3382 m",
+     61.3884,
+     -141.8558,
+     3382
+    ],
+    [
+     "Punkt auf 3441 m",
+     61.3868,
+     -141.8561,
+     3441
+    ],
+    [
+     "Punkt auf 3471 m",
+     61.3852,
+     -141.8564,
+     3471
+    ],
+    [
+     "Punkt auf 3482 m",
+     61.3836,
+     -141.8567,
+     3482
+    ],
+    [
+     "Hang unter dem Westgrat",
+     61.382,
+     -141.857,
+     3498
+    ],
+    [
+     "Punkt auf 3539 m",
+     61.38067,
+     -141.85633,
+     3539
+    ],
+    [
+     "Punkt auf 3595 m",
+     61.37933,
+     -141.85567,
+     3595
+    ],
+    [
+     "Punkt auf 3645 m",
+     61.378,
+     -141.855,
+     3645
+    ],
+    [
+     "Punkt auf 3673 m",
+     61.37667,
+     -141.85433,
+     3673
+    ],
+    [
+     "Punkt auf 3700 m",
+     61.37533,
+     -141.85367,
+     3700
+    ],
+    [
+     "Punkt auf 3727 m",
+     61.374,
+     -141.853,
+     3727
+    ],
+    [
+     "Punkt auf 3755 m",
+     61.37263,
+     -141.8515,
+     3755
+    ],
+    [
+     "Punkt auf 3774 m",
+     61.37127,
+     -141.85,
+     3774
+    ],
+    [
+     "Westgrat (etwa 12.700 Fuß)",
+     61.3699,
+     -141.8485,
+     3870
+    ],
+    [
+     "Punkt auf 3935 m",
+     61.36935,
+     -141.8461,
+     3935
+    ],
+    [
+     "Punkt auf 3937 m",
+     61.36978,
+     -141.84384,
+     3937
+    ],
+    [
+     "Punkt auf 3944 m",
+     61.37021,
+     -141.84158,
+     3944
+    ],
+    [
+     "Punkt auf 3986 m",
+     61.37011,
+     -141.83924,
+     3986
+    ],
+    [
+     "Punkt auf 4017 m",
+     61.37054,
+     -141.83698,
+     4017
+    ],
+    [
+     "Punkt auf 4080 m",
+     61.37035,
+     -141.83463,
+     4080
+    ],
+    [
+     "Punkt auf 4122 m",
+     61.37043,
+     -141.83231,
+     4122
+    ],
+    [
+     "Punkt auf 4156 m",
+     61.3705,
+     -141.83,
+     4156
+    ],
+    [
+     "Punkt auf 4128 m",
+     61.37092,
+     -141.82727,
+     4128
+    ],
+    [
+     "Punkt auf 4150 m",
+     61.3715,
+     -141.82467,
+     4150
+    ],
+    [
+     "Punkt auf 4128 m",
+     61.372,
+     -141.822,
+     4128
+    ],
+    [
+     "Punkt auf 4220 m",
+     61.37171,
+     -141.81962,
+     4220
+    ],
+    [
+     "Punkt auf 4256 m",
+     61.37177,
+     -141.81729,
+     4256
+    ],
+    [
+     "Aufschwung im Westgrat",
+     61.3722,
+     -141.815,
+     4290
+    ],
+    [
+     "Punkt auf 4354 m",
+     61.37213,
+     -141.81185,
+     4354
+    ],
+    [
+     "Punkt auf 4388 m",
+     61.3727,
+     -141.80935,
+     4388
+    ],
+    [
+     "Punkt auf 4424 m",
+     61.37336,
+     -141.80693,
+     4424
+    ],
+    [
+     "Punkt auf 4473 m",
+     61.3745,
+     -141.805,
+     4473
+    ],
+    [
+     "Punkt auf 4516 m",
+     61.37552,
+     -141.80374,
+     4516
+    ],
+    [
+     "Punkt auf 4521 m",
+     61.37666,
+     -141.80275,
+     4521
+    ],
+    [
+     "Punkt auf 4528 m",
+     61.377,
+     -141.8,
+     4528
+    ],
+    [
+     "Punkt auf 4596 m",
+     61.37772,
+     -141.7976,
+     4596
+    ],
+    [
+     "Punkt auf 4641 m",
+     61.37878,
+     -141.79608,
+     4641
+    ],
+    [
+     "Punkt auf 4670 m",
+     61.38,
+     -141.795,
+     4670
+    ],
+    [
+     "Punkt auf 4695 m",
+     61.38034,
+     -141.79238,
+     4695
+    ],
+    [
+     "Punkt auf 4712 m",
+     61.38069,
+     -141.78976,
+     4712
+    ],
+    [
+     "Westschulter",
+     61.3805,
+     -141.787,
+     4739
+    ],
+    [
+     "Punkt auf 4682 m",
+     61.38088,
+     -141.784,
+     4682
+    ],
+    [
+     "Punkt auf 4659 m",
+     61.38125,
+     -141.781,
+     4659
+    ],
+    [
+     "Punkt auf 4689 m",
+     61.38163,
+     -141.778,
+     4689
+    ],
+    [
+     "Punkt auf 4726 m",
+     61.382,
+     -141.775,
+     4726
+    ],
+    [
+     "Punkt auf 4749 m",
+     61.3826,
+     -141.771,
+     4749
+    ],
+    [
+     "Punkt auf 4755 m",
+     61.3832,
+     -141.767,
+     4755
+    ],
+    [
+     "Punkt auf 4783 m",
+     61.3837,
+     -141.764,
+     4783
+    ],
+    [
+     "Punkt auf 4815 m",
+     61.3842,
+     -141.761,
+     4815
+    ],
+    [
+     "Punkt auf 4897 m",
+     61.38436,
+     -141.75688,
+     4897
+    ],
+    [
+     "Gipfel Mount Bona",
+     61.38452,
+     -141.75276,
+     4998
+    ]
+   ],
+   "enden": [
+    3498,
+    3870,
+    4290,
+    4739
+   ]
+  }
+ },
+ "wegpunkte_grund": "Linien nach dem Höhenmodell auf Kämme, Sättel und Gletscher gelegt, Lager auf die Höhen der Berichte. Es gibt dort keine Wege in der Landkarte",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wasser_eben": false,
+ "namen_dazu": [
+  {
+   "name": "Mount Churchill",
+   "lat": 61.41911,
+   "lon": -141.71537,
+   "z": 4766
+  }
+ ],
+ "offen_punkte": [
+  "Höhe des Mount Bona. Die Kartenliste nennt 5.044 m, die Recherche 5.005 m. Beide Höhenmodelle messen 4.993 bis 4.999 m, gebaut ist mit 5.005 m. Der höchste Punkt liegt 233 m neben der Lage der Liste.",
+  "Gestein Andesit, brüchig (alter vergletscherter Schichtvulkan), nachgeschlagen aus dem Gedächtnis, nicht aus einer geologischen Karte. Baumgrenze 1.000 m und Firnlinie 2.000 m sind geschätzt.",
+  "Alle fünf Linien sind von Hand nach dem Höhenmodell gelegt, in der Landkarte gibt es dort keine Wege. Lager liegen auf den Höhen der Berichte (in Fuß).",
+  "Südgrat von 1955. Belegt ist nur ein neuer Weg von Süden. Angenommen ist der Aufstieg vom oberen Hawkins-Gletscher (Becken westlich des Kamms) in den Sattel zum University Peak und über den Südgrat. Die Recherche hatte den Einstieg im Becken östlich des Kamms, rund 1,7 km daneben.",
+  "Weg von 1930. Der Sattel auf dem Sporn ist die flache Firnmulde auf rund 3.960 m nördlich des Westgrats, die Lage ist geschätzt.",
+  "Landeplatz am Klutlan-Gletscher um 1,1 km talwärts auf 3.040 m gerückt (Bericht nennt 10.000 Fuß), Lager auf 3.810 m.",
+  "ArcticDEM hat zwei kaputte Rechtecke am University Peak und westlich davon, dort gelten die 30-m-Höhen (Schalter quelle_ohne).",
+  "Die Grenze hat im Süden zwei schmale Zungen auf den Gletschern (dort blankes Eis unter der Firnlinie, in der Übersicht hellblau) und im Westen ein gerades Stück über den Westgrat zum Aello Peak."
+ ]
+}
