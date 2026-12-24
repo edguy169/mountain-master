@@ -1,0 +1,299 @@
+{
+ "nr": 88,
+ "name": "Cordillera Blanca, Ranrapalca",
+ "ordner": "massiv_88_cordillera_blanca_ranrapalca",
+ "stueck": "96.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  88
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 4200,
+ "schneegrenze": 5000,
+ "gras_bis": 4750,
+ "hauptwind_grad": 61,
+ "gestein": {
+  "standard": "Granodiorit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Ranrapalca",
+   "lat": -9.41176,
+   "lon": -77.41685,
+   "z": 6162,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_RANRAPALCA",
+   "suche_m": 15,
+   "lage": "Lage der Landkarte, dort auf die echte Höhe gehoben"
+  },
+  {
+   "name": "Tocllaraju",
+   "lat": -9.34708,
+   "lon": -77.39709,
+   "z": 6034,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_TOCLLARAJU",
+   "suche_m": 15,
+   "lage": "Lage der Landkarte, dort auf die echte Höhe gehoben"
+  },
+  {
+   "name": "Vallunaraju",
+   "lat": -9.42124,
+   "lon": -77.45643,
+   "z": 5686,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_VALLUNARAJU",
+   "suche_m": 15,
+   "lage": "Lage der Landkarte, dort auf die echte Höhe gehoben"
+  },
+  {
+   "name": "Ishinca",
+   "lat": -9.39227,
+   "lon": -77.40622,
+   "z": 5530,
+   "id": "OBJ_ANDES_CORDILLERA_BLANCA_ISHINCA",
+   "suche_m": 15,
+   "lage": "Lage der Landkarte, dort auf die echte Höhe gehoben"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Ranrapalca, Nordwand": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_linien": [
+  [
+   [
+    -9.29,
+    -77.497
+   ],
+   [
+    -9.315,
+    -77.503
+   ],
+   [
+    -9.34,
+    -77.507
+   ],
+   [
+    -9.38,
+    -77.507
+   ],
+   [
+    -9.42,
+    -77.507
+   ],
+   [
+    -9.455,
+    -77.507
+   ],
+   [
+    -9.478,
+    -77.492
+   ],
+   [
+    -9.492,
+    -77.475
+   ],
+   [
+    -9.502,
+    -77.455
+   ],
+   [
+    -9.512,
+    -77.44
+   ]
+  ]
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Vallunaraju Sur",
+   "lat": -9.42455,
+   "lon": -77.45591,
+   "z": 5605,
+   "suche_m": 15
+  }
+ ],
+ "wegpunkte_neu": {
+  "MM_NEU_RANRAPALCA_WESTGRAT_1980": {
+   "punkte": [
+    [
+     "Aufstieg zum Sattel zum Ocshapalca",
+     -9.4127,
+     -77.4277,
+     5291
+    ],
+    [
+     "Sattel zwischen Ranrapalca und Ocshapalca",
+     -9.4096,
+     -77.4275,
+     5513
+    ],
+    [
+     "Unterer Westgrat",
+     -9.4092,
+     -77.426,
+     5599
+    ],
+    [
+     "Spaltenzone am Westgrat",
+     -9.4088,
+     -77.425,
+     5700
+    ],
+    [
+     "Mittlerer Westgrat",
+     -9.4089,
+     -77.424,
+     5771
+    ],
+    [
+     "Oberer Westgrat",
+     -9.409,
+     -77.423,
+     5824
+    ],
+    [
+     "Senkrechte Stufen",
+     -9.4087,
+     -77.422,
+     5869
+    ],
+    [
+     "Über den Stufen",
+     -9.4085,
+     -77.421,
+     5912
+    ],
+    [
+     "Gratschulter",
+     -9.4095,
+     -77.4195,
+     5966
+    ],
+    [
+     "Gipfelgrat",
+     -9.4108,
+     -77.418,
+     6064
+    ],
+    [
+     "Gipfel Ranrapalca",
+     -9.41176,
+     -77.41685,
+     6153
+    ]
+   ],
+   "enden": [
+    5513,
+    5869,
+    5966
+   ]
+  },
+  "ROUTE_VALLUNARAJU_ALTERNATE_RIDGE_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Refugio Llaca",
+     -9.43718,
+     -77.44791,
+     4470
+    ],
+    [
+     "Scharte zur Südostseite",
+     -9.42704,
+     -77.44625,
+     4901
+    ],
+    [
+     "Gletscher unter der Ostseite",
+     -9.4215,
+     -77.4485,
+     5047
+    ],
+    [
+     "Fuß der linken Rampe",
+     -9.4173,
+     -77.4515,
+     5207
+    ],
+    [
+     "Eisrampe",
+     -9.417,
+     -77.4535,
+     5295
+    ],
+    [
+     "Ausstieg auf den Nordgrat",
+     -9.4165,
+     -77.4556,
+     5493
+    ],
+    [
+     "Unterer Nordgrat",
+     -9.4181,
+     -77.456,
+     5505
+    ],
+    [
+     "Nordgrat",
+     -9.4192,
+     -77.4561,
+     5554
+    ],
+    [
+     "Oberer Nordgrat",
+     -9.4203,
+     -77.4562,
+     5643
+    ],
+    [
+     "Gipfel Vallunaraju Nord",
+     -9.42124,
+     -77.45643,
+     5676
+    ]
+   ],
+   "enden": [
+    5207,
+    5493
+   ]
+  }
+ },
+ "wegpunkte_grund": "von Hand nach Gelände und Landkarte gelegt",
+ "leichteste_frei_grund": {
+  "Ranrapalca, Nordwand": "Die Route „Nordwandroute von 1975“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a003": 4
+ },
+ "offen_punkte": [
+  "Gerechnet auf 5 m. Die Nachbarkarte 95.1 endet rund 10 km weiter nördlich, es gibt keine gemeinsame Naht und keine Überdeckung.",
+  "Baumgrenze 4200 m, Schneegrenze 5000 m und Granodiorit fest 2 sind von der Nachbarkarte 95.1 übernommen.",
+  "Im Westen und Süden ist die Karte mit einer Schnittlinie am Bergfuß bei rund 3500 bis 3900 m abgeschnitten, sonst liefe sie bis Huaraz und zum Río Santa (368 statt 245 km²). Die Linie quert dort Ausläufer ohne Ziel.",
+  "Alle vier Gipfel stehen auf der Lage der Landkarte und sind dort auf ihre echte Höhe gehoben (38 bis 119 m fehlten). Der Vallunaraju Sur ist als Nebengipfel auf 5605 m gehoben.",
+  "Der Tocllaraju steht in der Kartenliste 752 m neben der Landkarte, genommen ist die Landkarte.",
+  "Die Normalwege an Tocllaraju, Vallunaraju und Ishinca folgen den Spuren aus OpenStreetMap. Alle anderen Linien hat das Programm selbst gelegt, ihre Lage ist geschätzt.",
+  "Der Westgrat des Ranrapalca und der Nordgrat über die Eisrampe am Vallunaraju sind von Hand auf den Grat gelegt. Der Fuß der Rampe lag in der Recherche 2,5 km daneben und ist an der Ostseite unter dem Nordgrat geschätzt.",
+  "Die Route zum Vallunaraju Sur über den Mittelsattel meint den Nordgrat des Südgipfels. Die Prüfung misst vom Hauptgipfel aus und meldet sie deshalb als falsch.",
+  "Der Nordostgrat des Ishinca kommt im Modell von Nordnordwest, die Lage ist geschätzt.",
+  "Die Südwand des Vallunaraju führt nahe am Südgipfel vorbei zum Nordgipfel, so steht es in der Recherche, die Lage ist geschätzt.",
+  "Die Nordwand des Ranrapalca ist im Modell runder und flacher als in Wirklichkeit, weil es nur 30-m-Höhen gibt."
+ ]
+}

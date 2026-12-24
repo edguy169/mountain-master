@@ -1,0 +1,1211 @@
+{
+ "nr": 89,
+ "name": "Mount Kenya",
+ "ordner": "massiv_89_mount_kenya",
+ "stueck": "97.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  89
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32737,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "baumgrenze": 3300,
+ "schneegrenze": 4900,
+ "gras_bis": 4600,
+ "hauptwind_grad": 85,
+ "gestein": {
+  "standard": "Syenit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Batian",
+   "lat": -0.15252,
+   "lon": 37.309,
+   "z": 5199,
+   "id": "OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_BATIAN",
+   "suche_m": 40
+  },
+  {
+   "name": "Nelion",
+   "lat": -0.15294,
+   "lon": 37.30987,
+   "z": 5188,
+   "id": "OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_NELION",
+   "suche_m": 40
+  },
+  {
+   "name": "Point Lenana",
+   "lat": -0.15516,
+   "lon": 37.31776,
+   "z": 4985,
+   "id": "OBJ_AFRICA_EAST_AFRICA_POINT_LENANA",
+   "suche_m": 150
+  },
+  {
+   "name": "Point John",
+   "lat": -0.15856,
+   "lon": 37.30832,
+   "z": 4883,
+   "id": "OBJ_AFRICA_EAST_AFRICA_POINT_JOHN",
+   "suche_m": 60
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a013": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "wegpunkte_berichtigt": {
+  "ROUTE_POINT_LENANA_NARO_MORU_ROUTE|Mackinder's Camp": [
+   -0.16651,
+   37.296695,
+   4200
+  ],
+  "ROUTE_POINT_LENANA_NARO_MORU_ROUTE|Talschluss Teleki": [
+   -0.161857,
+   37.31139,
+   4600
+  ],
+  "ROUTE_POINT_LENANA_NARO_MORU_ROUTE|Austrian Hut": [
+   -0.15953,
+   37.31423,
+   4790
+  ],
+  "ROUTE_POINT_LENANA_NARO_MORU_ROUTE|Leitern unter dem Gipfel": [
+   -0.155382,
+   37.317607,
+   4950
+  ],
+  "ROUTE_POINT_LENANA_CHOGORIA_ROUTE|Minto's Hut": [
+   -0.145442,
+   37.343363,
+   4297
+  ],
+  "ROUTE_POINT_LENANA_CHOGORIA_ROUTE|Talschluss unter dem Schutt": [
+   -0.147114,
+   37.330652,
+   4450
+  ],
+  "ROUTE_POINT_LENANA_CHOGORIA_ROUTE|Simba Tarn": [
+   -0.149284,
+   37.323465,
+   4560
+  ],
+  "ROUTE_POINT_LENANA_SIRIMON_ROUTE|Shipton's Camp": [
+   -0.13919,
+   37.31465,
+   4236
+  ],
+  "ROUTE_POINT_LENANA_SIRIMON_ROUTE|Oberkante der Moränen": [
+   -0.145847,
+   37.318076,
+   4500
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Austrian Hut": [
+   -0.15953,
+   37.31423,
+   4790
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Ende des Lewisgletschers am Steinmann": [
+   -0.155704,
+   37.310664,
+   4830
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Einstieg mit orangem Zeichen": [
+   -0.154393,
+   37.311114,
+   4880
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Große Terrasse": [
+   -0.154212,
+   37.311159,
+   4900
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Fuß von Mackinder's Chimney": [
+   -0.154076,
+   37.311069,
+   4935
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Beginn der Ein-Uhr-Rinne": [
+   -0.153941,
+   37.311024,
+   4965
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Baillie's Biwak": [
+   -0.153624,
+   37.310485,
+   5040
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|De Graaf's Verschneidung": [
+   -0.153307,
+   37.31035,
+   5070
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Band unter der senkrechten Wand": [
+   -0.153172,
+   37.310215,
+   5115
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Amphitheater am Nelion": [
+   -0.153036,
+   37.310215,
+   5130
+  ],
+  "ROUTE_NELION_NELION_BATIAN_TRAVERSE_VIA_GATES_OF_MIST|Amphitheater am Nelion": [
+   -0.153036,
+   37.310215,
+   5130
+  ],
+  "ROUTE_NELION_NELION_BATIAN_TRAVERSE_VIA_GATES_OF_MIST|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_NELION_NELION_BATIAN_TRAVERSE_VIA_GATES_OF_MIST|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "ROUTE_NELION_NELION_BATIAN_TRAVERSE_VIA_GATES_OF_MIST|Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_NELION_ABSTIEG|Austrian Hut": [
+   -0.15953,
+   37.31423,
+   4790
+  ],
+  "MM_NEU_NELION_ABSTIEG|Fuß der Abseilpiste rechts vom Einstieg": [
+   -0.154393,
+   37.311114,
+   4880
+  ],
+  "MM_NEU_NELION_ABSTIEG|Ostquerung mit grüner Marke": [
+   -0.153669,
+   37.310799,
+   5015
+  ],
+  "MM_NEU_NELION_ABSTIEG|Baillie's Biwak": [
+   -0.153624,
+   37.310485,
+   5040
+  ],
+  "MM_NEU_NELION_ABSTIEG|Kante der roten Wand": [
+   -0.153036,
+   37.310215,
+   5130
+  ],
+  "MM_NEU_NELION_BROCHEREL_COULOIR|Fuß des Brocherel Couloirs": [
+   -0.154076,
+   37.311338,
+   4900
+  ],
+  "MM_NEU_NELION_BROCHEREL_COULOIR|Couloirmitte": [
+   -0.153624,
+   37.310485,
+   5040
+  ],
+  "MM_NEU_NELION_ESE_WAND|Fuß der Ostsüdostwand": [
+   -0.153715,
+   37.312236,
+   4880
+  ],
+  "MM_NEU_NELION_ESE_WAND|Wandmitte Ostsüdost": [
+   -0.153398,
+   37.31044,
+   5050
+  ],
+  "MM_NEU_NELION_AFRICAN_SKYLINE|Einstieg African Skyline": [
+   -0.153353,
+   37.311742,
+   4920
+  ],
+  "MM_NEU_NELION_AFRICAN_SKYLINE|Ostwandmitte": [
+   -0.15281,
+   37.310485,
+   5060
+  ],
+  "MM_NEU_NELION_NORDWAND|Fuß der Nordwand des Nelion": [
+   -0.150414,
+   37.310171,
+   4850
+  ],
+  "MM_NEU_NELION_NORDWAND|Wandmitte Nord": [
+   -0.151951,
+   37.310036,
+   5030
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Einstieg mit Kreuz im Kreis": [
+   -0.146796,
+   37.308464,
+   4600
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Hauptrinne": [
+   -0.147339,
+   37.308734,
+   4650
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Große Terrasse der Nordwand": [
+   -0.148107,
+   37.30806,
+   4730
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Amphitheater Nordwand": [
+   -0.14865,
+   37.308554,
+   4780
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Obere Biwakbänder": [
+   -0.149102,
+   37.308509,
+   4840
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Fuß des Firmin's Tower": [
+   -0.149509,
+   37.308509,
+   4900
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Spitze von Firmin's Tower": [
+   -0.150052,
+   37.308599,
+   4990
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Kerbe hinter dem Turm": [
+   -0.150142,
+   37.308419,
+   4980
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Kleines Amphitheater": [
+   -0.151227,
+   37.308194,
+   5060
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Biwakbänder am Westgrat": [
+   -0.151453,
+   37.308329,
+   5095
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Shipton's Notch": [
+   -0.152054,
+   37.30848,
+   5120
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Austrian Hut": [
+   -0.15953,
+   37.31423,
+   4790
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Ende des Lewisgletschers am Steinmann": [
+   -0.155704,
+   37.310664,
+   4830
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Einstieg mit orangem Zeichen": [
+   -0.154393,
+   37.311114,
+   4880
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Große Terrasse": [
+   -0.154212,
+   37.311159,
+   4900
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Fuß von Mackinder's Chimney": [
+   -0.154076,
+   37.311069,
+   4935
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Beginn der Ein-Uhr-Rinne": [
+   -0.153941,
+   37.311024,
+   4965
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Baillie's Biwak": [
+   -0.153624,
+   37.310485,
+   5040
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|De Graaf's Verschneidung": [
+   -0.153307,
+   37.31035,
+   5070
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Band unter der senkrechten Wand": [
+   -0.153172,
+   37.310215,
+   5115
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Amphitheater am Nelion": [
+   -0.153036,
+   37.310215,
+   5130
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "ROUTE_BATIAN_WEST_RIDGE|Joseph-Gletscher unter dem Firmin Col": [
+   -0.149418,
+   37.304107,
+   4800
+  ],
+  "ROUTE_BATIAN_WEST_RIDGE|Firmin Col": [
+   -0.150232,
+   37.304467,
+   4900
+  ],
+  "ROUTE_BATIAN_WEST_RIDGE|Petit Gendarme": [
+   -0.150775,
+   37.307566,
+   4990
+  ],
+  "ROUTE_BATIAN_WEST_RIDGE|Grand Gendarme": [
+   -0.151634,
+   37.308284,
+   5080
+  ],
+  "ROUTE_BATIAN_WEST_RIDGE|Vereinigung mit dem Nordostgrat": [
+   -0.151906,
+   37.308509,
+   5130
+  ],
+  "ROUTE_BATIAN_SOUTHWEST_RIDGE|Two Tarn Hut": [
+   -0.1569,
+   37.29868,
+   4480
+  ],
+  "ROUTE_BATIAN_SOUTHWEST_RIDGE|Platten am westlichen Darwin-Gletscher": [
+   -0.153126,
+   37.302805,
+   4700
+  ],
+  "ROUTE_BATIAN_SOUTHWEST_RIDGE|Scharte unter dem Grat": [
+   -0.153352,
+   37.306667,
+   4850
+  ],
+  "ROUTE_BATIAN_SOUTHWEST_RIDGE|Fuß des langen Pfeilers über dem Tyndall-Gletscher": [
+   -0.153036,
+   37.307655,
+   5000
+  ],
+  "ROUTE_BATIAN_SOUTHWEST_RIDGE|Ende des langen Pfeilers": [
+   -0.152765,
+   37.308239,
+   5080
+  ],
+  "ROUTE_BATIAN_DIAMOND_BUTTRESS_STANDARD|Fuß des Diamond Buttress": [
+   -0.154709,
+   37.308239,
+   4850
+  ],
+  "ROUTE_BATIAN_DIAMOND_BUTTRESS_STANDARD|Unterer Pfeiler": [
+   -0.153759,
+   37.308464,
+   5000
+  ],
+  "ROUTE_BATIAN_DIAMOND_BUTTRESS_STANDARD|Steile Mitte": [
+   -0.153045,
+   37.308723,
+   5100
+  ],
+  "ROUTE_BATIAN_EQUATOR_ROUTE|Fuß der Südwand links": [
+   -0.154166,
+   37.307071,
+   4830
+  ],
+  "ROUTE_BATIAN_EQUATOR_ROUTE|Untere Risse": [
+   -0.153533,
+   37.30761,
+   4960
+  ],
+  "ROUTE_BATIAN_EQUATOR_ROUTE|Oberes Risssystem": [
+   -0.152991,
+   37.308329,
+   5090
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Fuß des Nordostpfeilers": [
+   -0.151228,
+   37.312551,
+   4750
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Oberkante der unteren Wand": [
+   -0.152087,
+   37.311024,
+   4841
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Fuß des Grauen Pfeilers": [
+   -0.152313,
+   37.310844,
+   4920
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Schulter am Grauen Pfeiler": [
+   -0.152358,
+   37.310665,
+   4979
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Platte Catwalk": [
+   -0.152358,
+   37.310395,
+   5060
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Grat zwischen Nelion und Scharte": [
+   -0.152765,
+   37.309676,
+   5160
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "ROUTE_BATIAN_EAST_GATE_ROUTE|Fuß der Ostwand südlich": [
+   -0.153443,
+   37.311967,
+   4900
+  ],
+  "ROUTE_BATIAN_EAST_GATE_ROUTE|Mitte East Gate": [
+   -0.153127,
+   37.31053,
+   5040
+  ],
+  "ROUTE_BATIAN_EAST_GATE_ROUTE|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_BATIAN_EAST_GATE_ROUTE|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "ROUTE_BATIAN_EASTERN_GROOVE|Fuß der Ostverschneidung": [
+   -0.153081,
+   37.311742,
+   4900
+  ],
+  "ROUTE_BATIAN_EASTERN_GROOVE|Mitte Eastern Groove": [
+   -0.152448,
+   37.310485,
+   5050
+  ],
+  "ROUTE_BATIAN_EASTERN_GROOVE|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_BATIAN_EASTERN_GROOVE|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "ROUTE_BATIAN_EAST_FACE|Fuß der Ostwand am Krapf-Gletscher": [
+   -0.152637,
+   37.312615,
+   4822
+  ],
+  "ROUTE_BATIAN_EAST_FACE|Ende der am Vortag gelegten Seile": [
+   -0.153262,
+   37.311473,
+   4944
+  ],
+  "ROUTE_BATIAN_EAST_FACE|Unter dem Black Crack": [
+   -0.152765,
+   37.310126,
+   5165
+  ],
+  "ROUTE_BATIAN_EAST_FACE|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_BATIAN_EAST_FACE|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Austrian Hut": [
+   -0.15953,
+   37.31423,
+   4790
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Einstieg Südostwand": [
+   -0.154347,
+   37.311024,
+   4900
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Mackinder's Gendarme": [
+   -0.153805,
+   37.310889,
+   5000
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Amphitheater am Nelion": [
+   -0.153217,
+   37.31026,
+   5100
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Austrian Hut": [
+   -0.15953,
+   37.31423,
+   4790
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Einstieg Südostwand": [
+   -0.154347,
+   37.311024,
+   4900
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Zeltplatz nahe der Südkante": [
+   -0.15376,
+   37.310799,
+   5010
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Rippe über dem Diamond-Gletscher": [
+   -0.153996,
+   37.310191,
+   5030
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Diamond-Gletscher": [
+   -0.15309,
+   37.309445,
+   5100
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Two Tarn Hut": [
+   -0.1569,
+   37.29868,
+   4480
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Biwak am Fuß des Darwin-Gletschers": [
+   -0.155161,
+   37.306353,
+   4640
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Westwand des Nelion": [
+   -0.1548,
+   37.309317,
+   4880
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Rippe über dem Diamond-Gletscher": [
+   -0.153996,
+   37.310191,
+   5030
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Diamond-Gletscher": [
+   -0.15309,
+   37.309445,
+   5100
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "MM_NEU_BATIAN_DIAMOND_COULOIR|Fuß des Couloirs": [
+   -0.155161,
+   37.309092,
+   4800
+  ],
+  "MM_NEU_BATIAN_DIAMOND_COULOIR|Ende der ersten Eislänge": [
+   -0.15489,
+   37.309137,
+   4846
+  ],
+  "MM_NEU_BATIAN_DIAMOND_COULOIR|Unter dem großen Eisdach": [
+   -0.153505,
+   37.309293,
+   5050
+  ],
+  "MM_NEU_BATIAN_DIAMOND_COULOIR|Lippe des Diamond-Gletschers": [
+   -0.152932,
+   37.309161,
+   5110
+  ],
+  "MM_NEU_BATIAN_DIAMOND_COULOIR|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Biwakhöhle unten am Darwin-Gletscher": [
+   -0.156065,
+   37.308104,
+   4640
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Linke obere Ecke des Darwin-Gletschers": [
+   -0.155071,
+   37.309317,
+   4850
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Fuß des Eisfenster-Couloirs": [
+   -0.154664,
+   37.309407,
+   4910
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Eishöhle im Eisfenster": [
+   -0.153669,
+   37.309631,
+   5050
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Fuß des Diamond-Gletschers": [
+   -0.153217,
+   37.309272,
+   5060
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Scharte Gates of Mist": [
+   -0.152313,
+   37.309497,
+   5144
+  ],
+  "MM_NEU_BATIAN_SCOTT_BRAITHWAITE|Fuß der Nordostwand": [
+   -0.149916,
+   37.310395,
+   4780
+  ],
+  "MM_NEU_BATIAN_SCOTT_BRAITHWAITE|Gray Pillar": [
+   -0.15082,
+   37.309677,
+   4950
+  ],
+  "MM_NEU_BATIAN_SCOTT_BRAITHWAITE|Über dem Pfeiler": [
+   -0.15168,
+   37.309317,
+   5080
+  ],
+  "MM_NEU_BATIAN_NE_BUTTRESS|Fuß des Pfeilers Nordseite": [
+   -0.148334,
+   37.31044,
+   4700
+  ],
+  "MM_NEU_BATIAN_NE_BUTTRESS|Pfeilermitte": [
+   -0.14978,
+   37.309677,
+   4880
+  ],
+  "MM_NEU_BATIAN_NE_BUTTRESS|Pfeilerkopf": [
+   -0.151138,
+   37.309059,
+   5080
+  ],
+  "MM_NEU_BATIAN_TOWER_RIDGE|Tyndall-Gletscher links": [
+   -0.152177,
+   37.304287,
+   4650
+  ],
+  "MM_NEU_BATIAN_TOWER_RIDGE|Grat unter dem Lower Tower": [
+   -0.153126,
+   37.306847,
+   4880
+  ],
+  "MM_NEU_BATIAN_TOWER_RIDGE|Upper Tower": [
+   -0.152946,
+   37.308015,
+   5060
+  ],
+  "MM_NEU_BATIAN_TOWER_RIDGE|Einmündung Südwestgrat": [
+   -0.152539,
+   37.308464,
+   5130
+  ],
+  "MM_NEU_BATIAN_UNTRAVELLED_WORLD|Oberer Tyndall-Gletscher": [
+   -0.151589,
+   37.304332,
+   4700
+  ],
+  "MM_NEU_BATIAN_UNTRAVELLED_WORLD|Forel-Eisabbruch": [
+   -0.152041,
+   37.307206,
+   4900
+  ],
+  "MM_NEU_BATIAN_UNTRAVELLED_WORLD|Oberes Forel-Feld": [
+   -0.152312,
+   37.308104,
+   5050
+  ],
+  "MM_NEU_BATIAN_UNTRAVELLED_WORLD|Oberer Südwestgrat": [
+   -0.152403,
+   37.308643,
+   5180
+  ],
+  "MM_NEU_BATIAN_MISTY_MORNING|Fuß des Eiszapfen-Couloirs": [
+   -0.151408,
+   37.304691,
+   4700
+  ],
+  "MM_NEU_BATIAN_MISTY_MORNING|Couloirmitte": [
+   -0.151679,
+   37.307072,
+   4870
+  ],
+  "MM_NEU_BATIAN_MISTY_MORNING|Forel-Gletscher": [
+   -0.152358,
+   37.307925,
+   5020
+  ],
+  "MM_NEU_BATIAN_MISTY_MORNING|Oberer Südwestgrat": [
+   -0.152403,
+   37.308643,
+   5180
+  ],
+  "MM_NEU_BATIAN_WESTWAND|Tyndall-Gletscher unter der Westwand": [
+   -0.151498,
+   37.304916,
+   4680
+  ],
+  "MM_NEU_BATIAN_WESTWAND|Schneehang zwischen den Hängegletschern": [
+   -0.150775,
+   37.306982,
+   4880
+  ],
+  "MM_NEU_BATIAN_WESTWAND|Höhlenbiwak": [
+   -0.151634,
+   37.307925,
+   5000
+  ],
+  "MM_NEU_BATIAN_WESTWAND|Ausstiegsrinne West": [
+   -0.152041,
+   37.308419,
+   5110
+  ],
+  "MM_NEU_BATIAN_SPANISCHE_ROUTE|Einstieg Gray Wall": [
+   -0.147384,
+   37.309003,
+   4650
+  ],
+  "MM_NEU_BATIAN_SPANISCHE_ROUTE|Gray Wall": [
+   -0.148876,
+   37.309722,
+   4820
+  ],
+  "MM_NEU_BATIAN_SPANISCHE_ROUTE|Firmin's Tower von Osten": [
+   -0.150142,
+   37.309228,
+   4960
+  ],
+  "MM_NEU_BATIAN_SPANISCHE_ROUTE|Shipton's Notch": [
+   -0.152054,
+   37.30848,
+   5120
+  ],
+  "MM_NEU_BATIAN_BULGARENROUTE|Einstieg links vom Diamond Buttress": [
+   -0.154528,
+   37.307835,
+   4850
+  ],
+  "MM_NEU_BATIAN_BULGARENROUTE|Untere Plattenzone": [
+   -0.153737,
+   37.308218,
+   5000
+  ],
+  "MM_NEU_BATIAN_BULGARENROUTE|Treffpunkt mit der Direkten": [
+   -0.153046,
+   37.308627,
+   5100
+  ],
+  "MM_NEU_BATIAN_WYOMING|Einstieg Wyoming Route": [
+   -0.15489,
+   37.308598,
+   4830
+  ],
+  "MM_NEU_BATIAN_WYOMING|Unteres Drittel": [
+   -0.154031,
+   37.308778,
+   4980
+  ],
+  "MM_NEU_BATIAN_WYOMING|Oberes Drittel": [
+   -0.152991,
+   37.308868,
+   5100
+  ],
+  "ROUTE_POINT_JOHN_SOUTH_EAST_GULLY|Lewisgletscher unter Point John": [
+   -0.160407,
+   37.311338,
+   4620
+  ],
+  "ROUTE_POINT_JOHN_SOUTH_EAST_GULLY|Fuß der Südostrinne": [
+   -0.159638,
+   37.309676,
+   4660
+  ],
+  "ROUTE_POINT_JOHN_SOUTH_EAST_GULLY|Gabelung der Rinne": [
+   -0.159186,
+   37.308912,
+   4740
+  ],
+  "ROUTE_POINT_JOHN_SOUTH_EAST_GULLY|V Scharte am Grat": [
+   -0.158786,
+   37.308469,
+   4820
+  ],
+  "ROUTE_POINT_JOHN_POINT_JOHN_RIDGE_PEAK_TRAVERSE|Zinne am Südgrat des Nelion": [
+   -0.157965,
+   37.308553,
+   4850
+  ],
+  "ROUTE_POINT_JOHN_POINT_JOHN_RIDGE_PEAK_TRAVERSE|Scharte vor Point John": [
+   -0.157422,
+   37.308104,
+   4720
+  ],
+  "ROUTE_POINT_JOHN_POINT_JOHN_RIDGE_PEAK_TRAVERSE|Sehr schwere Rinne": [
+   -0.157874,
+   37.308059,
+   4790
+  ],
+  "MM_NEU_POINT_JOHN_ABSTIEG|Lewisgletscher unter Point John": [
+   -0.160407,
+   37.311338,
+   4620
+  ],
+  "MM_NEU_POINT_JOHN_ABSTIEG|Fuß der Südostrinne": [
+   -0.159638,
+   37.309676,
+   4660
+  ],
+  "MM_NEU_POINT_JOHN_ABSTIEG|Gabelung der Rinne": [
+   -0.159186,
+   37.308912,
+   4740
+  ],
+  "MM_NEU_POINT_JOHN_ABSTIEG|V Scharte am Grat": [
+   -0.158786,
+   37.308469,
+   4820
+  ],
+  "MM_NEU_POINT_JOHN_SUEDWESTWAND|Rechtes Ende der Südwestwand": [
+   -0.159185,
+   37.307251,
+   4640
+  ],
+  "MM_NEU_POINT_JOHN_SUEDWESTWAND|Ende der Schlüssellängen": [
+   -0.158981,
+   37.307572,
+   4730
+  ],
+  "MM_NEU_POINT_JOHN_SUEDWESTWAND|Südwestgrat": [
+   -0.15869,
+   37.307866,
+   4830
+  ],
+  "ROUTE_POINT_LENANA_NARO_MORU_ROUTE|Gipfel Point Lenana": [
+   -0.155072,
+   37.317896,
+   4985
+  ],
+  "ROUTE_POINT_LENANA_CHOGORIA_ROUTE|Gipfel Point Lenana": [
+   -0.155072,
+   37.317896,
+   4985
+  ],
+  "ROUTE_POINT_LENANA_SIRIMON_ROUTE|Gipfel Point Lenana": [
+   -0.155072,
+   37.317896,
+   4985
+  ],
+  "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE|Gipfel Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "MM_NEU_NELION_ABSTIEG|Gipfel Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "MM_NEU_NELION_BROCHEREL_COULOIR|Gipfel Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "MM_NEU_NELION_ESE_WAND|Gipfel Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "MM_NEU_NELION_AFRICAN_SKYLINE|Gipfel Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "MM_NEU_NELION_NORDWAND|Gipfel Nelion": [
+   -0.152765,
+   37.309946,
+   5188
+  ],
+  "ROUTE_BATIAN_NORTH_FACE_STANDARD_ROUTE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_SOUTHEAST_NELION_NORMAL_ROUTE_GATES_OF_MIST_TRAVERSE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_WEST_RIDGE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_SOUTHWEST_RIDGE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_DIAMOND_BUTTRESS_STANDARD|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_EQUATOR_ROUTE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_NELION_NORTHEAST_PILLAR|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_EAST_GATE_ROUTE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_EASTERN_GROOVE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_BATIAN_EAST_FACE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_ABSTIEG|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_MACKINDERS|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_SUEDWAND|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_DIAMOND_COULOIR|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_ICE_WINDOW|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_SCOTT_BRAITHWAITE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_NE_BUTTRESS|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_TOWER_RIDGE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_UNTRAVELLED_WORLD|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_MISTY_MORNING|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_WESTWAND|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_SPANISCHE_ROUTE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_BULGARENROUTE|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "MM_NEU_BATIAN_WYOMING|Gipfel Batian": [
+   -0.152358,
+   37.308913,
+   5199
+  ],
+  "ROUTE_POINT_JOHN_SOUTH_EAST_GULLY|Gipfel Point John": [
+   -0.158462,
+   37.308104,
+   4883
+  ],
+  "ROUTE_POINT_JOHN_POINT_JOHN_RIDGE_PEAK_TRAVERSE|Gipfel Point John": [
+   -0.158462,
+   37.308104,
+   4883
+  ],
+  "MM_NEU_POINT_JOHN_ABSTIEG|Gipfel Point John": [
+   -0.158462,
+   37.308104,
+   4883
+  ],
+  "MM_NEU_POINT_JOHN_SUEDWESTWAND|Gipfel Point John": [
+   -0.158462,
+   37.308104,
+   4883
+  ]
+ },
+ "orte_korrektur": {
+  "Austrian Hut": {
+   "lat": -0.15953,
+   "lon": 37.31423,
+   "z": 4796
+  },
+  "Mackinder's Camp": {
+   "lat": -0.16718,
+   "lon": 37.29698,
+   "z": 4173
+  },
+  "Shipton's Camp": {
+   "lat": -0.13919,
+   "lon": 37.31465,
+   "z": 4223
+  },
+  "Howell Hut": {
+   "lat": -0.152765,
+   "lon": 37.309946,
+   "z": 5188
+  },
+  "Lewisgletscher": {
+   "lat": -0.156736,
+   "lon": 37.311502,
+   "z": 4741
+  },
+  "Two Tarn Hut": {
+   "lat": -0.1569,
+   "lon": 37.29868,
+   "z": 4495
+  },
+  "Kami Hut": {
+   "lat": -0.14421,
+   "lon": 37.31058,
+   "z": 4442
+  },
+  "Gates of Mist": {
+   "lat": -0.152508,
+   "lon": 37.309461,
+   "z": 5166
+  },
+  "Gipfel Point Lenana": {
+   "lat": -0.155072,
+   "lon": 37.317896,
+   "z": 4985
+  },
+  "Gipfel Nelion": {
+   "lat": -0.152765,
+   "lon": 37.309946,
+   "z": 5188
+  },
+  "Gipfel Batian": {
+   "lat": -0.152358,
+   "lon": 37.308913,
+   "z": 5199
+  },
+  "Gipfel Point John": {
+   "lat": -0.158462,
+   "lon": 37.308104,
+   "z": 4883
+  }
+ },
+ "wegpunkte_grund": "Die Recherche liegt gegen das Gelände um bis zu 200 m versetzt, Lager und Hütten nach OpenStreetMap",
+ "wegpunkte_strahl": true,
+ "offen_punkte": [
+  "Für Kenia gibt es nur freie Höhen mit 30 m Abstand. Die Gipfel sind auf ihre echte Höhe gehoben, Rinnen, Türme und Bänder an Batian und Nelion sind darin nur grob zu sehen.",
+  "Batian und Nelion sind die beiden Spitzen im Gelände, die westliche ist der Batian. Die Landkarte zeigt den Nelion rund 100 m weiter südwestlich.",
+  "Point John steht im Gelände rund 80 m neben dem Punkt der Landkarte. Es gilt die Spitze im Gelände.",
+  "Die Wegpunkte der Recherche waren gegen das Gelände um bis zu 200 m versetzt. Sie sind gemeinsam mit den Gipfeln verschoben, der genaue Verlauf der Kletterrouten ist geschätzt.",
+  "Mackinder's Camp, Shipton's Camp, Austrian Hut, Kami Hut und Two Tarn Hut stehen am Punkt der Landkarte mit demselben oder ähnlichem Namen. Minto's Hut ist neben dem Aussichtspunkt Mintos View geschätzt.",
+  "Die Gletscher sind in den letzten Jahren stark geschrumpft. Die Umrisse stammen aus dem Gletscherarchiv und zeigen einen älteren, größeren Stand, vor allem am Lewisgletscher. Im heutigen Satellitenbild ist dort weniger Eis zu sehen.",
+  "Baumgrenze 3.300 m, Schneegrenze 4.900 m und das einheitliche Gestein Syenit sind geschätzt."
+ ],
+ "leichteste_frei_grund": {
+  "e01a013": "Die Routen „Nordwand Normalweg (Firmin-Hicks)“, „Westgrat“, „Tower Ridge“, „Untravelled World“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a013": 4
+ }
+}

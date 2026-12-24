@@ -1,0 +1,62 @@
+{
+ "nr": 78,
+ "name": "Kanadische Rockies, Mount Edith Cavell",
+ "ordner": "massiv_78_kanadische_rockies_mount_edith_cavell",
+ "stueck": "84.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  78
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2100,
+ "schneegrenze": 2700,
+ "hauptwind_grad": 278,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Quarzit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Edith Cavell",
+   "lat": 52.66722,
+   "lon": -118.05667,
+   "z": 3363,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_EDITH_CAVELL",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Höhen: Nur 15 % der Fläche haben genaue Laserhöhen von Kanada, der Berg selbst kommt aus 30 m groben Höhen. Der Gipfel ist um 15 m auf 3.363 m gehoben und liegt auf der höchsten Stelle dieser Höhen, 125 m neben der Angabe der Recherche.",
+  "Gestein: Quarzit nach der Recherche. Festigkeit normal ist geschätzt als Mittel aus festem Ostgrat und brüchiger Nordwand, die Schieferlagen der Nordwand sind nicht getrennt.",
+  "Baumgrenze 2100 m und Schneegrenze 2700 m sind geschätzt.",
+  "Routen: Alle Linien hat das Programm auf Grate, Rinnen und Wege gelegt. In der Nordwand ist die genaue Lage geschätzt, dort liegen sieben Routen auf rund 500 m Breite nebeneinander."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

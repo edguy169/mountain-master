@@ -81,7 +81,7 @@ public sealed partial class Spielkern
     private void BeendeExpedition(double reste) { if (Expedition is { } alt) { WerNochDraussenIst(alt, reste); Entlasse(alt); } VergissExpedition(); }
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
-    private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; x.GiltAlsUnmoeglich = (e, ohne) => _expeditionslinie is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; return x; }
+    private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
 
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)

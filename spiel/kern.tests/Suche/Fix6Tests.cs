@@ -177,12 +177,12 @@ public static class Fix6Tests
         Ist.Wahr(gefragt >= 2, "er wird gefragt");
     }
 
-    /// <summary>Fund 11: Teilt sich eine kleine Gruppe, hat danach nur ein Teil das Zelt.</summary>
+    /// <summary>Fund 11: Ein Zelt ist für zwei. Trennen sie sich, gibt es danach nicht mehr Zelte als vorher.</summary>
     [Pruefung("test")]
     public static void Fund_11_Ein_Zelt_bleibt_ein_Zelt()
     {
-        foreach (var (leute, gehen) in new[] { (2, 1), (3, 1), (3, 2), (4, 2), (4, 1) }) { using var l = NotfalltourTests.Eiger(5, leute, zelt: true); var n = (Berggruppe)Rufe(l.Tour, "Spalte", l.Gruppe, l.Gruppe.Lebende.Take(gehen).ToList())!; Ist.Gleich(1, new[] { l.Gruppe, n }.Count(g => g.Zelt), $"{leute} Leute, {gehen} gehen"); }
-        using var viele = NotfalltourTests.Eiger(5, 7, zelt: true); var z = (Berggruppe)Rufe(viele.Tour, "Spalte", viele.Gruppe, viele.Gruppe.Lebende.Take(3).ToList())!; Ist.Wahr(z.Zelt && viele.Gruppe.Zelt, "sieben Leute haben mehrere Zelte"); using var b = Geladen(viele.Kern); Ist.Gleich(Stand(viele.Kern), Stand(b), "auch im Spielstand");
+        foreach (var (leute, gehen, haben) in new[] { (2, 1, 1), (3, 1, 2), (4, 2, 2), (4, 1, 1), (4, 3, 1) }) { using var l = NotfalltourTests.Eiger(5, leute, zelt: true); var n = (Berggruppe)Rufe(l.Tour, "Spalte", l.Gruppe, l.Gruppe.Lebende.Take(gehen).ToList())!; Ist.Gleich(haben, new[] { l.Gruppe, n }.Count(g => g.Zelt), $"{leute} Leute, {gehen} gehen"); if (haben == 1 && gehen != leute - gehen) Ist.Gleich(gehen > leute - gehen, n.Zelt, "der größere Teil hat es"); }
+        using var viele = NotfalltourTests.Eiger(5, 7, zelt: true); var z = (Berggruppe)Rufe(viele.Tour, "Spalte", viele.Gruppe, viele.Gruppe.Lebende.Take(3).ToList())!; Ist.Wahr(z.Zelt && viele.Gruppe.Zelt, "sieben Leute haben vier Zelte, das reicht für drei und vier"); using var b = Geladen(viele.Kern); Ist.Gleich(Stand(viele.Kern), Stand(b), "auch im Spielstand");
     }
 
     /// <summary>Fund 12: Wer noch nachkommt, wenn es heimgeht, geht mit.</summary>
@@ -279,6 +279,20 @@ public static class Fix6Tests
     {
         using var k = KletterHilfe.Neu(1); var w = k.BeginneKarriere(new Karriereangaben(160)); var namen = w.Bestand.Lebende.ToDictionary(p => p.Nummer, p => p.Name); int Nr(string n) => namen.First(p => p.Value == n).Key; int a = Nr("Alberto Rabasa"), b = Nr("Ernesto Navales"), c = Nr("Roy Robson"), d = Nr("Joseph Fitch");
         Ist.Wahr(k.Seilpartner.Fest(a, b), "die feste Seilschaft gilt sofort"); Ist.Wahr(!k.Seilpartner.Fest(c, d), "Bekannte noch nicht"); using var g = Geladen(k); Ist.Wahr(g.Seilpartner.Fest(b, a), "auch nach dem Laden");
+    }
+
+    /// <summary>Nachtrag aus FIX-5b: Auch andere Teams mit Lagern kennen Rivalen, Zuschauer und den Block im Kopf, vor und nach dem Laden.</summary>
+    [Pruefung("test")]
+    public static void Andere_Teams_mit_Lagern_kennen_Rivalen_und_Zuschauer()
+    {
+        using var k = TeamHilfe.Kern(1966, 4); var tag = new DateOnly(1966, 7, 1); var x = k.BeginneMitAnderen(tag, false);
+        Team Lege(Zielart will) { var l = k.Zufallsteam(Guggi, 6, 1966, Vorlagenstufe.SehrGut).Select(q => { k.Koerperregeln.BeginneTour(k.Koerper(q.Nummer), k.Wuerfel, tag, 2300); var m = k.Mitglied(q.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack"), 6); m.Karte!.Lerne(Enumerable.Range(0, k.Gelaende!.N), 3); return m; }).ToArray(); return k.LegeExpeditionAn(l[0].Nummer, l, new HashSet<int>(), Guggi, tag, 40, will: will) ?? throw new PruefungFehlt("kein Platz für Lager"); }
+        void Stimmt(Expedition e, bool rivale, string wann)
+        {
+            Ist.Wahr(e.RivaleDa is not null && e.RivaleVorne is not null && e.ZuschauerBei is not null && e.GiltAlsUnmoeglich is not null, wann + ": alles ist verbunden"); Ist.Gleich(rivale, e.RivaleDa!(e), wann + ": Rivale"); Ist.Gleich(rivale, e.ZuschauerBei!(e, 0), wann + ": Leute in der Nähe"); Ist.Wahr(!e.RivaleVorne!(e), wann + ": keiner ist weiter oben"); Ist.Wahr(!e.GiltAlsUnmoeglich!(e, true), wann + ": die Jungfrau gilt nicht als unmöglich"); Ist.Wahr(e.Leute.All(e.HaeltFuerMoeglich), wann + ": sie trauen es sich zu");
+        }
+        var a = Lege(Zielart.AlsErster); Stimmt(a.Expedition!, false, "allein"); var b = Lege(Zielart.AlsErster); Stimmt(a.Expedition!, true, "zu zweit"); Stimmt(b.Expedition!, true, "die anderen"); for (int i = 0; i < 3; i++) k.NeuerTagAmBerg(x.Heute.AddDays(1));
+        using var g = Geladen(k); foreach (var t in g.Gemeinschaft!.Teams.Where(t => t.Expedition is not null)) Ist.Wahr(t.Expedition!.RivaleDa?.Invoke(t.Expedition) == true && t.Expedition.ZuschauerBei is not null && t.Expedition.GiltAlsUnmoeglich is not null, "auch nach dem Laden"); foreach (var q in new[] { k, g }) for (int i = 0; i < 4; i++) q.NeuerTagAmBerg(q.Gemeinschaft!.Heute.AddDays(1)); Ist.Gleich(Stand(k), Stand(g), "und es geht gleich weiter");
     }
 
     // ---- Der Suchlauf selbst ------------------------------------------------------------------------------------------------------------------------------------

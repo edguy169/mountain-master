@@ -48,3 +48,5 @@
 - **Kegel an gehobenen Gipfeln (Liste O, 25.12.2026, nicht geändert).** `hoehen_putzen.py`, `spitzen_kappe` ab Zeile 107 legt im ganzen Umkreis einen Kegel mit 58 Grad über die Wand und schüttet sie bei großem Umkreis zu. Vorschlag: höchstens 50 m. Umgehung: Umkreis 45 m setzen.
 - **`grenze.py` Zeile 148 (Liste N, 25.12.2026).** Liegt ein Punkt aus `grenze_punkte` außerhalb der groben Höhen, bricht es mit IndexError ab statt auf `grob_rand` hinzuweisen. Umgehung: `grob_rand` größer setzen.
 - **Vier freie Höhenquellen mit demselben Loch (Liste N).** Am Namcha Barwa zeigen NASA, Copernicus, ASTER und ALOS auf 3 mal 3 km ein Tal statt des Gipfels. `gipfel_heben` zieht dann auch den Nachbargipfel mit hoch. Geholfen haben `luecke_glatt` und `grat_nachformen`.
+
+- **Einzelner Vulkan mit mehr als zwei Zielen wird viel zu groß (Liste H, 25.12.2026, nicht geändert).** `neu.py` setzt `grenze_ring` nur bis zwei Ziele, am Mount Kenya kamen 844 km² heraus. Vorschlag: nach dem Abstand der Ziele entscheiden. Umgehung: `grenze_ring` von Hand.

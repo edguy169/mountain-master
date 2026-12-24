@@ -58,7 +58,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 225.1 Central Volcanic Zone, Monte Pissis | 2 | 448 | Copernicus 30 m |
 | [ ] | 246.1 Cordillera Occidental | 3 | 493 | Copernicus 30 m |
 | [ ] | 228.1 Central Mexican Volcanoes, Popocatépetl | 2 | 287 | Copernicus 30 m |
-| [ ] | 229.1 Central Mexican Volcanoes, Pico de Orizaba | 1 | 113 | Copernicus 30 m |
+| [x] | 229.1 Central Mexican Volcanoes, Pico de Orizaba | 1 | 113 | Copernicus 30 m |
 | [ ] | 230.1 Central Mexican Volcanoes, Nevado de Toluca | 1 | 113 | Copernicus 30 m |
 | [ ] | 231.1 Central Mexican Volcanoes, La Malinche | 1 | 113 | Copernicus 30 m |
 | [ ] | 279.1 Colima Volcanic Complex | 1 | 113 | Copernicus 30 m |
@@ -95,7 +95,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
 | [x] | 95.1 Cordillera Blanca, Huascarán Sur | 10 | 732 | Copernicus 30 m |
-| [ ] | 96.1 Cordillera Blanca, Ranrapalca | 4 | 245 | Copernicus 30 m |
+| [x] | 96.1 Cordillera Blanca, Ranrapalca | 4 | 245 | Copernicus 30 m |
 | [x] | 197.1 Cordillera Huayhuash | 3 | 172 | Copernicus 30 m |
 | [ ] | 117.1 Cordillera Real, Illimani | 1 | 113 | Copernicus 30 m |
 | [x] | 118.1 Cordillera Real, Huayna Potosí | 3 | 280 | Copernicus 30 m |
@@ -133,9 +133,9 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 81.1 Banff und Bow Valley | 3 | 551 | Kanada HRDEM, wo vorhanden |
 | [x] | 82.1 Kanadische Rockies, Mount Temple | 5 | 337 | Kanada HRDEM, wo vorhanden |
 | [x] | 83.1 Kanadische Rockies, North Twin Peak | 6 | 528 | Kanada HRDEM, wo vorhanden |
-| [ ] | 84.1 Kanadische Rockies, Mount Edith Cavell | 1 | 113 | Kanada HRDEM, wo vorhanden |
-| [ ] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
-| [ ] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
+| [x] | 84.1 Kanadische Rockies, Mount Edith Cavell | 1 | 113 | Kanada HRDEM, wo vorhanden |
+| [x] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
+| [x] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 226.1 Waddington Range | 4 | 178 | Kanada HRDEM, wo vorhanden |
 | [ ] | 165.1 Squamish / Sea-to-Sky | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 218.1 Mackenzie Mountains | 1 | 113 | ArcticDEM 2 m |
@@ -148,8 +148,8 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 201.1 Saint Elias Mountains, Mount Fairweather | 2 | 133 | ArcticDEM 2 m |
 | [x] | 202.1 Saint Elias Mountains, Mount Saint Elias | 1 | 113 | ArcticDEM 2 m |
 | [x] | 203.1 Saint Elias Mountains, Mount Blackburn | 1 | 113 | ArcticDEM 2 m |
-| [ ] | 204.1 Saint Elias Mountains, Mount Bona | 1 | 113 | ArcticDEM 2 m |
-| [ ] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
+| [x] | 204.1 Saint Elias Mountains, Mount Bona | 1 | 113 | ArcticDEM 2 m |
+| [x] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
 | [ ] | 206.1 Saint Elias Mountains, Mount Vancouver | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 267.1 Wrangell Mountains | 2 | 366 | ArcticDEM 2 m |
 | [x] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
@@ -218,7 +218,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 22.1 Hochschwab | 1 | 113 | Copernicus 30 m |
 | [x] | 37.1 Totes Gebirge | 2 | 138 | Copernicus 30 m |
 | [ ] | 62.1 Julische Alpen | 3 | 299 | Copernicus 30 m |
-| [ ] | 63.1 Steiner Alpen | 3 | 183 | Copernicus 30 m |
+| [x] | 63.1 Steiner Alpen | 3 | 183 | Copernicus 30 m |
 | [ ] | 19.1 Hohe Tauern, Hochalmspitze | 1 | 113 | Copernicus 30 m |
 | [ ] | 35.1 Rätikon | 2 | 145 | swissALTI3D 2 m, jenseits der Grenze Copernicus 30 m |
 | [ ] | 36.1 Silvretta | 1 | 113 | swissALTI3D 2 m, jenseits der Grenze Copernicus 30 m |
@@ -337,7 +337,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 97.1 Mount Kenya | 4 | 134 | Copernicus 30 m |
+| [x] | 97.1 Mount Kenya | 4 | 134 | Copernicus 30 m |
 | [ ] | 98.1 Drakensberg, Mont-aux-Sources | 1 | 113 | Copernicus 30 m |
 | [ ] | 99.1 Drakensberg, Giant's Castle | 2 | 382 | Copernicus 30 m |
 | [ ] | 100.1 Drakensberg, Champagne Castle | 1 | 113 | Copernicus 30 m |

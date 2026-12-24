@@ -1,0 +1,2417 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_BUGABOO_SPIRE_KAIN_ROUTE_SOUTH_RIDGE": [
+   {
+    "name": "Sattel zwischen Bugaboo und Snowpatch",
+    "lat": 50.740366,
+    "lon": -116.786495,
+    "z": 2733,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.741539,
+    "lon": -116.788474,
+    "z": 2917,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kamin mit dem Sprungbrett",
+    "lat": 50.742258,
+    "lon": -116.788612,
+    "z": 2930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.742437,
+    "lon": -116.788045,
+    "z": 2941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.743247,
+    "lon": -116.788041,
+    "z": 2974,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.744149,
+    "lon": -116.789454,
+    "z": 3026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.744869,
+    "lon": -116.79016,
+    "z": 3005,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.745049,
+    "lon": -116.790159,
+    "z": 3009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gendarm",
+    "lat": 50.745856,
+    "lon": -116.788738,
+    "z": 3110,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Südgipfel",
+    "lat": 50.746395,
+    "lon": -116.788452,
+    "z": 3185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_BUGABOO_SPIRE_NORTHEAST_RIDGE": [
+   {
+    "name": "Sattel zwischen Bugaboo und Crescent",
+    "lat": 50.74801,
+    "lon": -116.786177,
+    "z": 2903,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band am Gratfuß",
+    "lat": 50.74783,
+    "lon": -116.786319,
+    "z": 2960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.747381,
+    "lon": -116.786888,
+    "z": 3042,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.746932,
+    "lon": -116.787032,
+    "z": 3095,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Blockrinne im Grat",
+    "lat": 50.746573,
+    "lon": -116.787601,
+    "z": 3095,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_LEICHTESTER_WEG": [
+   {
+    "name": "Sattel zwischen Bugaboo und Snowpatch",
+    "lat": 50.740366,
+    "lon": -116.786495,
+    "z": 2733,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.741539,
+    "lon": -116.788474,
+    "z": 2917,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kamin mit dem Sprungbrett",
+    "lat": 50.742258,
+    "lon": -116.788612,
+    "z": 2930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.742437,
+    "lon": -116.788045,
+    "z": 2941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.743247,
+    "lon": -116.788041,
+    "z": 2974,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.744149,
+    "lon": -116.789454,
+    "z": 3026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.744869,
+    "lon": -116.79016,
+    "z": 3005,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.745049,
+    "lon": -116.790159,
+    "z": 3009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gendarm",
+    "lat": 50.745856,
+    "lon": -116.788738,
+    "z": 3110,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Südgipfel",
+    "lat": 50.746395,
+    "lon": -116.788452,
+    "z": 3185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_SNOWPATCH_ROUTE_SOUTHEAST_CORNER": [
+   {
+    "name": "Einstieg unter der Südostkante",
+    "lat": 50.734688,
+    "lon": -116.779577,
+    "z": 2640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.734058,
+    "lon": -116.779722,
+    "z": 2654,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.734419,
+    "lon": -116.780145,
+    "z": 2697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wiessner-Überhang",
+    "lat": 50.734959,
+    "lon": -116.780143,
+    "z": 2760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Linker Rand des Schneeflecks",
+    "lat": 50.735409,
+    "lon": -116.780708,
+    "z": 2870,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter der Gipfelwand",
+    "lat": 50.735681,
+    "lon": -116.781557,
+    "z": 2990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.736041,
+    "lon": -116.782122,
+    "z": 3065,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_SOUTHWEST_RIDGE_DIRECT": [
+   {
+    "name": "Südende der Westwand",
+    "lat": 50.735144,
+    "lon": -116.782976,
+    "z": 2860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Surfs-Up-Band",
+    "lat": 50.735142,
+    "lon": -116.782268,
+    "z": 2980,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kante über dem Band",
+    "lat": 50.735412,
+    "lon": -116.782125,
+    "z": 3030,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_LEICHTESTER_WEG": [
+   {
+    "name": "Einstieg unter der Südostkante",
+    "lat": 50.734688,
+    "lon": -116.779577,
+    "z": 2640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.734058,
+    "lon": -116.779722,
+    "z": 2654,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.734419,
+    "lon": -116.780145,
+    "z": 2697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wiessner-Überhang",
+    "lat": 50.734959,
+    "lon": -116.780143,
+    "z": 2760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Linker Rand des Schneeflecks",
+    "lat": 50.735409,
+    "lon": -116.780708,
+    "z": 2870,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter der Gipfelwand",
+    "lat": 50.735681,
+    "lon": -116.781557,
+    "z": 2990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_BUGABOO_SPIRE_COOPER_GRAN_ROUTE": [
+   {
+    "name": "Fuß der Ostwand",
+    "lat": 50.745584,
+    "lon": -116.787322,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.746392,
+    "lon": -116.786751,
+    "z": 2850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Balkonband",
+    "lat": 50.746572,
+    "lon": -116.786892,
+    "z": 2960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Verschneidung der Wandmitte",
+    "lat": 50.746573,
+    "lon": -116.787459,
+    "z": 3080,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg auf den Nordostgrat",
+    "lat": 50.746484,
+    "lon": -116.788026,
+    "z": 3170,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_BUGABOO_SPIRE_MIDNIGHT_ROUTE": [
+   {
+    "name": "Ansatz am früheren lehnenden Pfeiler",
+    "lat": 50.744955,
+    "lon": -116.787608,
+    "z": 2890,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Pendelstelle im Ecksystem",
+    "lat": 50.745225,
+    "lon": -116.788032,
+    "z": 3010,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg zum Nordostgrat",
+    "lat": 50.746305,
+    "lon": -116.788169,
+    "z": 3160,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_BUGABOO_SPIRE_DIVINE_INTERVENTION": [
+   {
+    "name": "Platte unter dem losen Kamin",
+    "lat": 50.746123,
+    "lon": -116.787036,
+    "z": 2870,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Treppenförmige Ecke",
+    "lat": 50.746483,
+    "lon": -116.787176,
+    "z": 3010,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Band",
+    "lat": 50.746394,
+    "lon": -116.787885,
+    "z": 3110,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Nordostpfeiler",
+    "lat": 50.746484,
+    "lon": -116.788026,
+    "z": 3160,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_SYMPOSIUM": [
+   {
+    "name": "Start links unter dem Balkonband",
+    "lat": 50.745314,
+    "lon": -116.787465,
+    "z": 2855,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schwarze Wasserstreifen",
+    "lat": 50.746483,
+    "lon": -116.787176,
+    "z": 3000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einmündung in die Cooper-Gran",
+    "lat": 50.746484,
+    "lon": -116.787743,
+    "z": 3090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_WEST_FACE_COOPER_PIGOU": [
+   {
+    "name": "Schuttkegel unter der Westwand",
+    "lat": 50.745322,
+    "lon": -116.792142,
+    "z": 2790,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Überhängender Kamin",
+    "lat": 50.74496,
+    "lon": -116.790726,
+    "z": 2940,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.74577,
+    "lon": -116.790864,
+    "z": 2940,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unter der Großen weißen Wand",
+    "lat": 50.746038,
+    "lon": -116.789729,
+    "z": 3030,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Westgrat beim Gendarm",
+    "lat": 50.746486,
+    "lon": -116.789019,
+    "z": 3120,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Südgipfel",
+    "lat": 50.746395,
+    "lon": -116.788452,
+    "z": 3185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_HOWSER_SPIRE_SOUTH_HOWSER_BECKEY_CHOUINARD_ROUTE": [
+   {
+    "name": "Fuß des Westpfeilers",
+    "lat": 50.726208,
+    "lon": -116.816029,
+    "z": 2650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.726385,
+    "lon": -116.814611,
+    "z": 2736,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.726563,
+    "lon": -116.813052,
+    "z": 2813,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sandige Bänder auf halber Höhe",
+    "lat": 50.72674,
+    "lon": -116.811493,
+    "z": 2930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.726379,
+    "lon": -116.810928,
+    "z": 2931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.726377,
+    "lon": -116.809794,
+    "z": 3057,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Große weiße Gipfelwand",
+    "lat": 50.726556,
+    "lon": -116.80866,
+    "z": 3120,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.727274,
+    "lon": -116.808232,
+    "z": 3211,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südturm",
+    "lat": 50.727273,
+    "lon": -116.80724,
+    "z": 3292,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_HOWSER_SPIRE_MAIN_HOWSER_WEST_FACE": [
+   {
+    "name": "Breiter Riss links vom tiefsten Punkt",
+    "lat": 50.730084,
+    "lon": -116.822106,
+    "z": 2520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730262,
+    "lon": -116.820972,
+    "z": 2706,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.73044,
+    "lon": -116.819696,
+    "z": 2866,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwakband am stumpfen Sporn",
+    "lat": 50.730619,
+    "lon": -116.818845,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730617,
+    "lon": -116.81757,
+    "z": 2982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730435,
+    "lon": -116.816154,
+    "z": 3088,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schrofen unter dem Gipfelgrat",
+    "lat": 50.730252,
+    "lon": -116.814738,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_HOWSER_SPIRE_THE_WARRIOR": [
+   {
+    "name": "Fuß der großen Verschneidung",
+    "lat": 50.729364,
+    "lon": -116.821967,
+    "z": 2540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729182,
+    "lon": -116.820126,
+    "z": 2831,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwakband der Warrior",
+    "lat": 50.728909,
+    "lon": -116.818285,
+    "z": 2880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729266,
+    "lon": -116.816442,
+    "z": 3062,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ausstieg auf den Gipfelgrat",
+    "lat": 50.729623,
+    "lon": -116.814599,
+    "z": 3340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_DIRECT_WEST_FACE": [
+   {
+    "name": "Bergschrund am Westwandfuß",
+    "lat": 50.730264,
+    "lon": -116.822389,
+    "z": 2500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730623,
+    "lon": -116.821396,
+    "z": 2599,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wasserfall und Schneefelder",
+    "lat": 50.73098,
+    "lon": -116.820261,
+    "z": 2750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730798,
+    "lon": -116.818561,
+    "z": 2914,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730525,
+    "lon": -116.81672,
+    "z": 3047,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Überhang unter dem Grat",
+    "lat": 50.730343,
+    "lon": -116.814879,
+    "z": 3250,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_ALL_ALONG_THE_WATCHTOWER": [
+   {
+    "name": "Bänder am vorspringenden Wandfuß",
+    "lat": 50.730444,
+    "lon": -116.821963,
+    "z": 2540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730711,
+    "lon": -116.820687,
+    "z": 2709,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwakband unter der weißen Ecke",
+    "lat": 50.731069,
+    "lon": -116.819269,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730886,
+    "lon": -116.817569,
+    "z": 2975,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730704,
+    "lon": -116.81587,
+    "z": 3097,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730343,
+    "lon": -116.815304,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ende der Hauptverschneidung",
+    "lat": 50.730073,
+    "lon": -116.815305,
+    "z": 3200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_LOST_IN_THE_TALUS": [
+   {
+    "name": "Wand rechts der Beckey-Chouinard",
+    "lat": 50.724678,
+    "lon": -116.815185,
+    "z": 2660,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.725664,
+    "lon": -116.813481,
+    "z": 2773,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Treffpunkt Beckey-Chouinard",
+    "lat": 50.72665,
+    "lon": -116.811635,
+    "z": 2910,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.726828,
+    "lon": -116.810218,
+    "z": 3085,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.727005,
+    "lon": -116.8088,
+    "z": 3174,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südturm",
+    "lat": 50.727273,
+    "lon": -116.80724,
+    "z": 3292,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_REAL_MESCALITO": [
+   {
+    "name": "Shooting-Gallery-Ecke unten",
+    "lat": 50.730714,
+    "lon": -116.822104,
+    "z": 2532,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730711,
+    "lon": -116.820545,
+    "z": 2735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kreuzung der Seventh-Rifle-Rinne",
+    "lat": 50.730798,
+    "lon": -116.818845,
+    "z": 2890,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730436,
+    "lon": -116.817146,
+    "z": 3023,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Risse der Direttissima",
+    "lat": 50.729983,
+    "lon": -116.815164,
+    "z": 3230,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_DODGING_DEANNA": [
+   {
+    "name": "Shooting-Gallery-Ecke unten",
+    "lat": 50.730714,
+    "lon": -116.822104,
+    "z": 2532,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730711,
+    "lon": -116.820545,
+    "z": 2735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730709,
+    "lon": -116.818987,
+    "z": 2891,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kamin rechts der Prow",
+    "lat": 50.730706,
+    "lon": -116.817428,
+    "z": 2990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730524,
+    "lon": -116.816012,
+    "z": 3092,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Dünne Schuppen an der Prow",
+    "lat": 50.730073,
+    "lon": -116.815164,
+    "z": 3220,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_VOODOO_CHILE": [
+   {
+    "name": "Rücken 400 m über dem Wandfuß",
+    "lat": 50.728457,
+    "lon": -116.81687,
+    "z": 2950,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.728815,
+    "lon": -116.815735,
+    "z": 3071,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rechte Schlusswand",
+    "lat": 50.729263,
+    "lon": -116.814458,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_SIMULATOR": [
+   {
+    "name": "Direkteinstieg rechts von Young Men on Fire",
+    "lat": 50.728825,
+    "lon": -116.821828,
+    "z": 2570,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.728912,
+    "lon": -116.820127,
+    "z": 2809,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.728999,
+    "lon": -116.818427,
+    "z": 2890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Anschluss an die Südwestwand",
+    "lat": 50.729086,
+    "lon": -116.816726,
+    "z": 3020,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729534,
+    "lon": -116.815307,
+    "z": 3207,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Umkehrpunkt am Gipfelzacken",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3405,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_SURF_S_UP": [
+   {
+    "name": "Einstieg rechts an der Westwand",
+    "lat": 50.735054,
+    "lon": -116.782977,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schlüsselquergang",
+    "lat": 50.735143,
+    "lon": -116.782551,
+    "z": 2930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Surfs-Up-Band",
+    "lat": 50.735142,
+    "lon": -116.782268,
+    "z": 2980,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Südschulter",
+    "lat": 50.736222,
+    "lon": -116.782404,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_BECKEY_MATHER_ROUTE": [
+   {
+    "name": "Fuß der Ostwand beim Elefantenrüssel",
+    "lat": 50.735045,
+    "lon": -116.778159,
+    "z": 2560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schwarzer Überhang",
+    "lat": 50.735407,
+    "lon": -116.779574,
+    "z": 2730,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende der steilen Unterwand",
+    "lat": 50.735408,
+    "lon": -116.779857,
+    "z": 2810,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schräge Platten oben",
+    "lat": 50.73586,
+    "lon": -116.781414,
+    "z": 2970,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_BUCKINGHAM_ROUTE": [
+   {
+    "name": "Gletscher unter dem Nordteil der Westwand",
+    "lat": 50.737034,
+    "lon": -116.783959,
+    "z": 2830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Markierung am Nordturm",
+    "lat": 50.737033,
+    "lon": -116.783534,
+    "z": 2890,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende des unteren Teils",
+    "lat": 50.736582,
+    "lon": -116.782828,
+    "z": 3000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordgipfel des Turms",
+    "lat": 50.736492,
+    "lon": -116.782545,
+    "z": 3060,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_BUGABOO_CORNER": [
+   {
+    "name": "Fuß der großen Ecke",
+    "lat": 50.737296,
+    "lon": -116.779849,
+    "z": 2620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kamine durch die Dächer",
+    "lat": 50.736938,
+    "lon": -116.780559,
+    "z": 2800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordschulter über der Ecke",
+    "lat": 50.73631,
+    "lon": -116.781412,
+    "z": 2970,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_KRAUS_MCCARTHY": [
+   {
+    "name": "Fuß der Westwand",
+    "lat": 50.736225,
+    "lon": -116.783963,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dach über der Rampe",
+    "lat": 50.736224,
+    "lon": -116.783538,
+    "z": 2915,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kamin zum Band",
+    "lat": 50.736222,
+    "lon": -116.782546,
+    "z": 3040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_MINOTAUR_DIRECT": [
+   {
+    "name": "Mulde am Fuß der Ostwand",
+    "lat": 50.736753,
+    "lon": -116.778151,
+    "z": 2555,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band über der fünften Länge",
+    "lat": 50.735856,
+    "lon": -116.779288,
+    "z": 2740,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte der Ostwand",
+    "lat": 50.736129,
+    "lon": -116.780988,
+    "z": 2890,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg zum Gipfelgrat",
+    "lat": 50.736131,
+    "lon": -116.781838,
+    "z": 3040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_SUNSHINE_CRACK": [
+   {
+    "name": "Fuß des Sonnenrisses",
+    "lat": 50.737386,
+    "lon": -116.77999,
+    "z": 2630,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Überhang im Riss",
+    "lat": 50.736848,
+    "lon": -116.780559,
+    "z": 2800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Flacherer Fels oben",
+    "lat": 50.736489,
+    "lon": -116.781269,
+    "z": 2940,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_WELCOME_TO_THE_MACHINE": [
+   {
+    "name": "Rampe unter der großen Felsnarbe",
+    "lat": 50.737295,
+    "lon": -116.77914,
+    "z": 2560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Absprung zum Band",
+    "lat": 50.737027,
+    "lon": -116.780133,
+    "z": 2750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dachlänge",
+    "lat": 50.736579,
+    "lon": -116.780844,
+    "z": 2860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_ATTACHMENT_THEORY": [
+   {
+    "name": "Einstieg links neben Beckey-Mather",
+    "lat": 50.734865,
+    "lon": -116.778443,
+    "z": 2565,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bananenriss",
+    "lat": 50.734958,
+    "lon": -116.780001,
+    "z": 2740,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schlüsseldächer",
+    "lat": 50.73523,
+    "lon": -116.78085,
+    "z": 2830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Variante am Schneefleck",
+    "lat": 50.7355,
+    "lon": -116.781274,
+    "z": 2950,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.735951,
+    "lon": -116.781981,
+    "z": 3058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_ABSTIEG": [
+   {
+    "name": "Sattel zwischen Bugaboo und Snowpatch",
+    "lat": 50.740366,
+    "lon": -116.786495,
+    "z": 2733,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.740908,
+    "lon": -116.787485,
+    "z": 2840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.741629,
+    "lon": -116.788615,
+    "z": 2915,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ende des Sprungbretts",
+    "lat": 50.742259,
+    "lon": -116.788896,
+    "z": 2915,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.742258,
+    "lon": -116.788329,
+    "z": 2935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.742437,
+    "lon": -116.788045,
+    "z": 2941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.743247,
+    "lon": -116.788041,
+    "z": 2974,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.744149,
+    "lon": -116.789454,
+    "z": 3026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.744869,
+    "lon": -116.79016,
+    "z": 3005,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.745408,
+    "lon": -116.78959,
+    "z": 3022,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Abseilstand am Gendarm",
+    "lat": 50.745586,
+    "lon": -116.788881,
+    "z": 3085,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.745855,
+    "lon": -116.788455,
+    "z": 3110,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südgipfel",
+    "lat": 50.746395,
+    "lon": -116.788452,
+    "z": 3185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_NORTHEAST_RIDGE_1946": [
+   {
+    "name": "Randspalte der Ostflanke",
+    "lat": 50.731499,
+    "lon": -116.807365,
+    "z": 2980,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.731501,
+    "lon": -116.808073,
+    "z": 3006,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.731771,
+    "lon": -116.808497,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.731773,
+    "lon": -116.809914,
+    "z": 3093,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.731776,
+    "lon": -116.811473,
+    "z": 3180,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Verwächteter Schneegrat",
+    "lat": 50.731957,
+    "lon": -116.811897,
+    "z": 3200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.731778,
+    "lon": -116.812748,
+    "z": 3247,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.73133,
+    "lon": -116.813458,
+    "z": 3310,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großer Gratturm",
+    "lat": 50.73061,
+    "lon": -116.813178,
+    "z": 3330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_NORTH_RIDGE_1946": [
+   {
+    "name": "Fuß des Nordgrats",
+    "lat": 50.733756,
+    "lon": -116.81274,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.734296,
+    "lon": -116.812738,
+    "z": 3050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.734386,
+    "lon": -116.813021,
+    "z": 3074,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.733489,
+    "lon": -116.814158,
+    "z": 3177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.73223,
+    "lon": -116.814163,
+    "z": 3266,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Querung zur Westseite",
+    "lat": 50.731869,
+    "lon": -116.813456,
+    "z": 3270,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.73088,
+    "lon": -116.813602,
+    "z": 3333,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nasser Kamin",
+    "lat": 50.730252,
+    "lon": -116.814313,
+    "z": 3350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_LEICHTESTER_WEG": [
+   {
+    "name": "Fuß des Nordgrats",
+    "lat": 50.733756,
+    "lon": -116.81274,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.734296,
+    "lon": -116.812738,
+    "z": 3050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.734386,
+    "lon": -116.813021,
+    "z": 3074,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.733489,
+    "lon": -116.814158,
+    "z": 3177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.73223,
+    "lon": -116.814163,
+    "z": 3266,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Querung zur Westseite",
+    "lat": 50.731869,
+    "lon": -116.813456,
+    "z": 3270,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.73088,
+    "lon": -116.813602,
+    "z": 3333,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nasser Kamin",
+    "lat": 50.730252,
+    "lon": -116.814313,
+    "z": 3350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_WEST_FACE_BECKEY": [
+   {
+    "name": "Geröllrinne in der Wandmitte",
+    "lat": 50.745681,
+    "lon": -116.791715,
+    "z": 2810,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bändersystem links",
+    "lat": 50.74523,
+    "lon": -116.790867,
+    "z": 2930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.74577,
+    "lon": -116.790864,
+    "z": 2930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.745949,
+    "lon": -116.79058,
+    "z": 2930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lange Trogrinne",
+    "lat": 50.746037,
+    "lon": -116.789446,
+    "z": 3060,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schmaler Westgrat",
+    "lat": 50.746216,
+    "lon": -116.788878,
+    "z": 3145,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_TUTTI_FRUTTI": [
+   {
+    "name": "Einstiegsplatten Nord",
+    "lat": 50.747656,
+    "lon": -116.789439,
+    "z": 2875,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Lose Blöcke in der oberen Wand",
+    "lat": 50.747114,
+    "lon": -116.788307,
+    "z": 3080,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_SHOOTING_GALLERY": [
+   {
+    "name": "Eröffnungsverschneidung",
+    "lat": 50.730624,
+    "lon": -116.822104,
+    "z": 2530,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730801,
+    "lon": -116.820545,
+    "z": 2725,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Seventh-Rifle-Rinne",
+    "lat": 50.731068,
+    "lon": -116.818844,
+    "z": 2880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730706,
+    "lon": -116.817145,
+    "z": 3012,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730343,
+    "lon": -116.815446,
+    "z": 3147,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_YOUNG_MEN_ON_FIRE": [
+   {
+    "name": "Fuß der rechten Westwandrisse",
+    "lat": 50.729274,
+    "lon": -116.821826,
+    "z": 2560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729182,
+    "lon": -116.820126,
+    "z": 2831,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.728999,
+    "lon": -116.818427,
+    "z": 2890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Obere Risse rechts",
+    "lat": 50.728907,
+    "lon": -116.816727,
+    "z": 3000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729444,
+    "lon": -116.815308,
+    "z": 3200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_SOUL_CINDERS": [
+   {
+    "name": "Einstieg Soul Cinders",
+    "lat": 50.724947,
+    "lon": -116.8149,
+    "z": 2660,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.725394,
+    "lon": -116.813624,
+    "z": 2769,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.725933,
+    "lon": -116.812771,
+    "z": 2806,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.726201,
+    "lon": -116.811637,
+    "z": 2861,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lange Fingerriss-Ecke",
+    "lat": 50.726648,
+    "lon": -116.81036,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.726915,
+    "lon": -116.8088,
+    "z": 3166,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südturm",
+    "lat": 50.727273,
+    "lon": -116.80724,
+    "z": 3292,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_HEY_KOOL_AID": [
+   {
+    "name": "Einstieg Hey Kool-Aid",
+    "lat": 50.729274,
+    "lon": -116.821826,
+    "z": 2560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729271,
+    "lon": -116.819984,
+    "z": 2841,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.729358,
+    "lon": -116.818,
+    "z": 2992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gemeinsame Längen mit Young Men on Fire",
+    "lat": 50.729355,
+    "lon": -116.816017,
+    "z": 3100,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729623,
+    "lon": -116.814882,
+    "z": 3288,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_ABSTIEG": [
+   {
+    "name": "Vowell Glacier beim Abstieg",
+    "lat": 50.731045,
+    "lon": -116.804533,
+    "z": 2970,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.731226,
+    "lon": -116.805382,
+    "z": 2970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730061,
+    "lon": -116.807371,
+    "z": 3045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Randspalte unter der Ostflanke",
+    "lat": 50.730242,
+    "lon": -116.80822,
+    "z": 3070,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730244,
+    "lon": -116.809637,
+    "z": 3111,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730247,
+    "lon": -116.811054,
+    "z": 3171,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730069,
+    "lon": -116.81233,
+    "z": 3274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SNOWPATCH_SPIRE_FLAMINGO_FLING": [
+   {
+    "name": "Einstieg Mitte der Westwand",
+    "lat": 50.735865,
+    "lon": -116.783965,
+    "z": 2845,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Breite Risse",
+    "lat": 50.736133,
+    "lon": -116.783255,
+    "z": 2950,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_WILDFLOWERS": [
+   {
+    "name": "Fuß der linksgerichteten Ecke",
+    "lat": 50.735775,
+    "lon": -116.783682,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberes Ende der Ecke",
+    "lat": 50.735863,
+    "lon": -116.782831,
+    "z": 2970,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_TOM_EGAN": [
+   {
+    "name": "Fuß des rechten Wandteils",
+    "lat": 50.737295,
+    "lon": -116.779423,
+    "z": 2600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.737028,
+    "lon": -116.780558,
+    "z": 2805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gelber Turm am Nordostgrat",
+    "lat": 50.73676,
+    "lon": -116.781693,
+    "z": 2960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_SENDERO_NORTE": [
+   {
+    "name": "Mitte am Fuß der Ostwand",
+    "lat": 50.734955,
+    "lon": -116.778017,
+    "z": 2555,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.735496,
+    "lon": -116.779148,
+    "z": 2673,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großes Band der Rissfolge",
+    "lat": 50.736038,
+    "lon": -116.78028,
+    "z": 2830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SNOWPATCH_SPIRE_ABSTIEG": [
+   {
+    "name": "Bugaboo-Snowpatch Col",
+    "lat": 50.739373,
+    "lon": -116.784232,
+    "z": 2750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.738925,
+    "lon": -116.785085,
+    "z": 2758,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.738205,
+    "lon": -116.784804,
+    "z": 2772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gletscher unter der Westwand",
+    "lat": 50.738024,
+    "lon": -116.78438,
+    "z": 2800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.738113,
+    "lon": -116.783954,
+    "z": 2850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß der Westwand",
+    "lat": 50.737394,
+    "lon": -116.783816,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Snowpatch Spire",
+    "lat": 50.736401,
+    "lon": -116.782262,
+    "z": 3084,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_NORTH_TOWER_1916": [
+   {
+    "name": "Vowell Glacier Ost",
+    "lat": 50.730686,
+    "lon": -116.804959,
+    "z": 2990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.731048,
+    "lon": -116.806375,
+    "z": 2990,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.73051,
+    "lon": -116.80751,
+    "z": 3026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730513,
+    "lon": -116.808786,
+    "z": 3067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730515,
+    "lon": -116.810061,
+    "z": 3115,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grateinschnitt unter dem Nordturm",
+    "lat": 50.729797,
+    "lon": -116.811339,
+    "z": 3220,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729711,
+    "lon": -116.813323,
+    "z": 3363,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BUGABOO_SPIRE_NORTH_FACE_KOR_SUHL": [
+   {
+    "name": "Fuß der Nordwand",
+    "lat": 50.747566,
+    "lon": -116.789723,
+    "z": 2880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweites Band der Nordwand",
+    "lat": 50.747294,
+    "lon": -116.788306,
+    "z": 3040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bugaboo Spire Nordgipfel",
+    "lat": 50.746485,
+    "lon": -116.78831,
+    "z": 3204,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_HOWSER_SPIRE_MAIN_HOWSER_WEST_BUTTRESS": [
+   {
+    "name": "Fuß des Westsporns am Nordturm",
+    "lat": 50.729634,
+    "lon": -116.821541,
+    "z": 2620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729632,
+    "lon": -116.820408,
+    "z": 2835,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.72981,
+    "lon": -116.819132,
+    "z": 2915,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.729449,
+    "lon": -116.818567,
+    "z": 2948,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sporn Mitte",
+    "lat": 50.729087,
+    "lon": -116.817151,
+    "z": 3000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.729534,
+    "lon": -116.815449,
+    "z": 3183,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOWSER_SPIRE_SPICY_RED_BEANS": [
+   {
+    "name": "Fuß links der Prow",
+    "lat": 50.730713,
+    "lon": -116.821962,
+    "z": 2540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.73071,
+    "lon": -116.819979,
+    "z": 2818,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Prow Mitte",
+    "lat": 50.730617,
+    "lon": -116.817995,
+    "z": 2950,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 50.730435,
+    "lon": -116.816579,
+    "z": 3060,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 50.730163,
+    "lon": -116.815163,
+    "z": 3203,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Howser Spire Nordturm",
+    "lat": 50.729981,
+    "lon": -116.813747,
+    "z": 3412,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {
+  "Snowpatch Spire|3084": [
+   50.736401,
+   -116.782262
+  ],
+  "Conrad Kain Hut|2230": [
+   50.73772,
+   -116.766525
+  ],
+  "Howser Spire|3412": [
+   50.729711,
+   -116.813323
+  ]
+ }
+}

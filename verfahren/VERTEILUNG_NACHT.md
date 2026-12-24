@@ -74,7 +74,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 225.1 Central Volcanic Zone, Monte Pissis, 448 km²
 - [ ] 246.1 Cordillera Occidental, 493 km²
 - [ ] 228.1 Central Mexican Volcanoes, Popocatépetl, 287 km²
-- [ ] 229.1 Central Mexican Volcanoes, Pico de Orizaba, 113 km²
+- [x] 229.1 Central Mexican Volcanoes, Pico de Orizaba, 113 km²
 - [ ] 230.1 Central Mexican Volcanoes, Nevado de Toluca, 113 km²
 - [ ] 231.1 Central Mexican Volcanoes, La Malinche, 113 km²
 - [ ] 279.1 Colima Volcanic Complex, 113 km²
@@ -106,7 +106,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 ## Liste C, Hohe Anden, Kaukasus, Altai, Krim
 
 - [x] 95.1 Cordillera Blanca, Huascarán Sur, 732 km²
-- [ ] 96.1 Cordillera Blanca, Ranrapalca, 245 km²
+- [x] 96.1 Cordillera Blanca, Ranrapalca, 245 km²
 - [x] 197.1 Cordillera Huayhuash, 172 km²
 - [x] 118.1 Cordillera Real, Huayna Potosí, 280 km²
 - [x] 119.1 Cordillera Real, Illampu, 162 km²
@@ -173,8 +173,8 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 201.1 Saint Elias Mountains, Mount Fairweather, 133 km², Gipfel weit weg: Mount Quincy Adams 4,4 km
 - [x] 202.1 Saint Elias Mountains, Mount Saint Elias, 113 km²
 - [x] 203.1 Saint Elias Mountains, Mount Blackburn, 113 km²
-- [ ] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
-- [ ] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
+- [x] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
+- [x] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
 - [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
 - [ ] 267.1 Wrangell Mountains, 366 km²
 - [x] 209.1 Baffin Island, Auyuittuq, 519 km²
@@ -193,9 +193,9 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 81.1 Banff und Bow Valley, 551 km²
 - [x] 82.1 Kanadische Rockies, Mount Temple, 337 km²
 - [x] 83.1 Kanadische Rockies, North Twin Peak, 528 km²
-- [ ] 84.1 Kanadische Rockies, Mount Edith Cavell, 113 km²
-- [ ] 198.1 Bugaboos, 148 km²
-- [ ] 215.1 Selkirk Mountains, 113 km²
+- [x] 84.1 Kanadische Rockies, Mount Edith Cavell, 113 km²
+- [x] 198.1 Bugaboos, 148 km²
+- [x] 215.1 Selkirk Mountains, 113 km²
 - [ ] 226.1 Waddington Range, 178 km²
 - [ ] 165.1 Squamish / Sea-to-Sky, 113 km²
 - [ ] 218.1 Mackenzie Mountains, 113 km²
@@ -227,7 +227,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 101.1 Tafelberg bei Kapstadt, 113 km²
 - [ ] 186.1 Hell’s Gate, Felsen
 - [ ] 257.1 Ndoto Mountains, 113 km²
-- [ ] 97.1 Mount Kenya, 134 km²
+- [x] 97.1 Mount Kenya, 134 km²
 - [ ] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
 - [ ] 99.1 Drakensberg, Giant's Castle, 382 km²
 - [ ] 100.1 Drakensberg, Champagne Castle, 113 km²
@@ -244,7 +244,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 22.1 Hochschwab, 113 km²
 - [x] 37.1 Totes Gebirge, 138 km²
 - [ ] 62.1 Julische Alpen, 299 km²
-- [ ] 63.1 Steiner Alpen, 183 km²
+- [x] 63.1 Steiner Alpen, 183 km²
 - [ ] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
 - [ ] 35.1 Rätikon, 145 km²
 - [ ] 36.1 Silvretta, 113 km²

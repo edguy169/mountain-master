@@ -10,6 +10,8 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 203.1 | Mount Blackburn | 272 | 81.791 | 11, 2 | 10,9 | ja, ja | 4 von 11 Routen deutlich neu gelegt, der Einstieg der Ostflanke lag 5 km daneben, Hauptgipfel 250 m | Höhen Alaska-Radar 5 m, Gipfel 4.987 statt 4.996 m. Granit im Kern eines alten Vulkans, kein junger Aschekegel. Kurzes gerades Stück der Grenze auf dem Kennicott-Gletscher |
 | 244.1 | Tasermiut (Nalumasortoq, Hermelnbjerg, Ulamertorsuaq, Ketil) | 148 | 71.958 | 28, 6 | 25 | ja, ja | alle 28 Linien neu gesetzt, 4 grob falsch. Hermelnbjerg lag in der Liste 4 km daneben, berichtigt | ohne Agdlerussakasit. Westwandrouten des Ulamertorsuaq enden auf dem Westgipfel. Senkrechte Wände an Nalumasortoq und Ketil sind in den Höhen geglättet |
 | 209.1 | Auyuittuq (Thor, Asgard, Odin, Tête Blanche) | 324 | 119.192 | 32, 8 | 40,5 | ja, ja | alle 32 Linien neu gesetzt. Beide Asgard-Türme 250 bis 400 m, Thor 530 m daneben, zwei Routen vertauscht. Liste berichtigt | In der Westwand des Thor fehlt den Höhen ein Stück von 600 mal 400 m, dort ist die Wand geschätzt. Parkhütten fehlen |
+| 204.1 | Mount Bona | 195 | 50.706 | 5, 2 | 8,9 | ja, ja | Einstieg des Südgrats 1,7 km auf der falschen Seite, Landeplatz 1,1 km gerückt | Höhe 5.005 m wie in der Recherche, die 5.044 m der Liste passen nicht zu den Messungen (4.999 m). Alter Vulkan aus Andesit. Grenze im Süden mit zwei schmalen Gletscherzungen |
+| 205.1 | Mount Lucania, Steele und Wood | 593 | 176.757 | 19, 6 | 23,9 | ja, ja | 1 als falsch gemeldet, angesehen, stimmt (nur der Name nennt Norden, die Route kommt von Westen). Linien hat das Programm gelegt, geschätzt | Höhen ArcticDEM, Gipfel 5.238 statt 5.226 m. Granit geschätzt |
 
 ## Hängt
 

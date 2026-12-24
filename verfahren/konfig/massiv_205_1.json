@@ -1,0 +1,74 @@
+{
+ "nr": 166,
+ "name": "Saint Elias Mountains, Mount Lucania",
+ "ordner": "massiv_166_saint_elias_mountains_mount_lucania",
+ "stueck": "205.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  166
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32607,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 1000,
+ "schneegrenze": 2100,
+ "hauptwind_grad": 227,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Lucania",
+   "lat": 61.021724,
+   "lon": -140.465387,
+   "z": 5226,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LUCANIA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 180 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Steele",
+   "lat": 61.09276,
+   "lon": -140.311018,
+   "z": 5073,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_STEELE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 60 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Wood",
+   "lat": 61.232431,
+   "lon": -140.511546,
+   "z": 4842,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_WOOD",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 64 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 10,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Sparsam gebaut. Alle Linien hat das Programm selbst auf Grate, Rinnen und Gletscher gelegt (im Mittel 650 m neben der Recherche), sie gelten als geschätzt.",
+  "Gestein als Granit angenommen (fest 1), Baumgrenze 1000 m und Firnlinie 2100 m geschätzt, nicht nachgeschlagen.",
+  "Höhen ganz aus ArcticDEM. Die Gipfel sind auf die höchsten Stellen gerückt (Lucania 180 m, Steele 60 m, Wood 64 m). Modell Lucania 5238 m (Liste 5226, Landkarte 5240), Steele 5062 m (echt 5073), Wood 4833 m (echt 4842).",
+  "Mount Steele, Westlicher Wulst der Nordflanke. Die Lageprüfung meldet die falsche Seite. Die Route beginnt laut Beschreibung 8 km westlich am Chitina Gletscher, steigt auf das Hochplateau und erreicht den Gipfel über den Südwestgrat. Das ist so richtig und bleibt.",
+  "Aurora Grat am Lucania und Ostnordostsporn am Wood liegen laut Prüfung etwas neben der genannten Himmelsrichtung, nicht von Hand berichtigt.",
+  "Die Grenze stößt an einer Stelle an den Rand der groben Höhen und läuft dort gerade."
+ ]
+}

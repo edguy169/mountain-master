@@ -12,6 +12,7 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Dre
 | 256.1 Black Canyon of the Gunnison | 54,3 | 36.699 | 21, 2 | 12,0 | ja, ja | North Chasm View Wall lag in der Kartenliste rund 1,7 km daneben an der Painted Wall, jetzt am Schluchtrand über der Nase (38,58262 / -107,70925); alle 19 Kletterrouten auf Wandfuß und Rand gesetzt, Air Voyage links statt rechts der Diagonal, Zeltplatz, Cruise Gully und Schlucht SOB gerückt, Wege am Rand auf Chasm View Trail und North Vista Trail gelegt | Abstand der Linien in beiden Wänden, Umriss des Quarzmonzonits und Sandstein ab 2.450 m geschätzt; Grenze von Hand mit 54 statt 113 km², Routen beginnen am Wandfuß und nicht am Fluss, kein Schnee und keine Lawinen |
 | 155.1 Warrumbungles | 100,6 | 12.487 | 15, 2 | 5,3 | ja, ja | Die von der Recherche geschätzten Punkte am Crater Bluff und Belougery Spire passten nicht zu Wandseite und Höhe, alle Linien sind jetzt auf ihre eigene Seite gelegt, die Wandfüße der Ostseite von 890 auf rund 940 bis 955 m berichtigt, Belougery Spire 1.057 statt 1.200 m. | Beide Türme und The Breadknife fehlten in den groben Höhen und sind nach Umriss und Schatten im Satellitenbild von Hand geformt, der Verlauf der Routen ist bis auf den Einstieg der Cornerstone Rib geschätzt, Gestein überall Trachyt. |
 | 164.1 Damaraland / Spitzkoppe | 75,3 | 5.671 | 11, 2 | 2,1 | ja, ja | Gipfel der Großen Spitzkoppe 430 m nach Süden gerückt (Schatten auf sechs Satellitenbildern), alle Routen am Berg neu gelegt, Beyond Plaisir an die Südseite der Pontokreihe gerückt. | Gipfelbau und Nordkuppe aus Schatten geformt, weil den freien Höhen 265 m fehlen, höchster Pontok 1.629 m nach OpenStreetMap, Lage von Pontok 3, alle Linien und die Grenze zwischen Sand und Kies geschätzt. |
+| 97.1 Mount Kenya | 140,2 | 18.784 | 35, 8 | 6,6 | ja, ja | Batian, Nelion und Point John in der Kartenliste auf die Spitzen im Gelände gerückt (bis 450 m), alle Wegpunkte der Recherche entsprechend mit verschoben (meist unter 250 m), Mackinder's Camp, Shipton's Camp (1,4 km), Austrian Hut, Kami Hut, Two Tarn Hut und Minto's Hut (2,7 km) nach OpenStreetMap gesetzt. | Der Verlauf der Kletterrouten ist im groben Gelände geschätzt, die Gletscher zeigen den älteren, größeren Stand aus dem Archiv, Gestein überall Syenit, Baumgrenze 3.300 m und Schneegrenze 4.900 m geschätzt. |
 
 ## Hängt
 
@@ -21,6 +22,7 @@ Bisher keine.
 
 - 164.1 Spitzkoppe: genaue Lage des höchsten Punkts. Die Karte legt ihn nach den Schatten 260 m südlich von OpenStreetMap.
 - 155.1 Warrumbungles: Einstiege am Crater Bluff und Belougery Spire, nur die Cornerstone Rib ist belegt.
+- 97.1 Mount Kenya: genaue Spitze des Batian (die Landkarte hat dort keinen Punkt) und die Größe des Lewisgletschers, im Archiv ist er größer als heute.
 
 ## Alte Karte Wadi Rum
 
