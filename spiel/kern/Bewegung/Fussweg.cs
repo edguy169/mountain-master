@@ -19,14 +19,14 @@ public static class Fussweg
 
     private static int[]? Rechne(Gelaende g, int von, int nach)
     {
-        if (von == nach) return new[] { von }; var b = g.Berg; var weit = new Dictionary<int, (double Weit, int Vor)> { [von] = (0, -1) }; var fertig = new HashSet<int>(); var offen = new PriorityQueue<int, double>(); offen.Enqueue(von, 0);
+        if (von == nach) return new[] { von }; var b = g.Berg; var weit = new double[g.N]; Array.Fill(weit, double.PositiveInfinity); weit[von] = 0; var vor = new int[g.N]; vor[von] = -1; var fertig = new bool[g.N]; var offen = new PriorityQueue<int, double>(); offen.Enqueue(von, 0);
         double Luft(int f) { double x = (double)g.X[f] - g.X[nach], y = (double)g.Y[f] - g.Y[nach]; return Math.Sqrt(x * x + y * y) / SchnellstensMJeStunde; }
         while (offen.TryDequeue(out int f, out _))
         {
-            if (!fertig.Add(f)) continue;
-            if (f == nach) { var l = new List<int>(); for (int x = f; x >= 0; x = weit[x].Vor) l.Add(x); l.Reverse(); return l.ToArray(); }
-            double w = weit[f].Weit, mf = Mal(g, f);
-            for (int s = b.NachbarVon[f]; s < b.NachbarVon[f + 1]; s++) { int n = b.Nachbar[s]; double neu = w + b.Stunden[s] * (mf + Mal(g, n)) / 2; if (!fertig.Contains(n) && (!weit.TryGetValue(n, out var alt) || neu < alt.Weit)) { weit[n] = (neu, f); offen.Enqueue(n, neu + Luft(n)); } }
+            if (fertig[f]) continue; fertig[f] = true;
+            if (f == nach) { var l = new List<int>(); for (int x = f; x >= 0; x = vor[x]) l.Add(x); l.Reverse(); return l.ToArray(); }
+            double w = weit[f], mf = Mal(g, f);
+            for (int s = b.NachbarVon[f]; s < b.NachbarVon[f + 1]; s++) { int n = b.Nachbar[s]; double neu = w + b.Stunden[s] * (mf + Mal(g, n)) / 2; if (!fertig[n] && neu < weit[n]) { weit[n] = neu; vor[n] = f; offen.Enqueue(n, neu + Luft(n)); } }
         }
         return null;
     }

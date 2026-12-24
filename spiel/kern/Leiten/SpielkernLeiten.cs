@@ -111,6 +111,12 @@ public sealed partial class Spielkern
         _etappe = t; _etappenauftrag = a; return t;
     }
 
+    /// <summary>Der Spieler nimmt eine Schmerztablette oder ein Aufputschmittel (P121), unterwegs aus der Medizin der Gruppe, sonst aus dem Lager. Falsch, wenn keine da ist.</summary>
+    public bool NimmTablette(Tablette was)
+    {
+        if (Bergtour is { Fertig: false } t) return t.NimmTablette(was); if (Expedition is not { } x || x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich) return false; bool ok = x.NimmTablette(ich, was, ich.Wo, 8); if (ok) NachEntscheidung(); return ok;
+    }
+
     /// <summary>
     /// Rechnet den Tag für alle. Ist der Spieler mit einer Gruppe unterwegs, muss seine Etappe vorher zu Ende sein. Kam sie erst an einem späteren Tag an, laufen im Rest der Expedition so viele Tage weiter.
     /// </summary>

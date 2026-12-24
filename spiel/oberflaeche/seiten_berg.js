@@ -68,8 +68,9 @@
         satz && d.gesicht.farbe ? h('div', '.fragekopf', null, [B.gesicht(d.gesicht, '.rundbild.g42'), h('p', '.hand', null, satz)]) : null,
         stelle ? d.stelle.umwege.map(function (u) { return h('button', '.moeglich', { bei: s(l, 'umweg', { nr: u.nr }), merk: 'umweg' + u.nr }, h('span', '.was', null, u.text)); }) : null,
         d.kann_fertig && !stelle ? tinte(d.fertig, s(l, 'zu_ende'), d.oben ? '' : '.haupt', false, 'fertig') : null,
+        d.oben && d.grund && !stelle ? h('p', '.ende-hier', null, d.grund) : null,
         stelle ? null : h('div', '.zweiknoepfe', null, [
-          tinte(d.grund || t(d.umplanen ? 'seite.linie_nehmen' : 'seite.linie_planen'), s(l, 'planen'), d.oben ? '.haupt' : '', !d.oben, 'planen'),
+          tinte(!d.oben && d.grund ? d.grund : t(d.umplanen ? 'seite.linie_nehmen' : 'seite.linie_planen'), s(l, 'planen'), d.oben ? '.haupt' : '', !d.oben, 'planen'),
           d.umplanen ? null : tinte(t('seite.linie_merken'), s(l, 'merken'), '', !d.felder, 'merken')
         ])
       ]))

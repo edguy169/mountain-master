@@ -69,7 +69,7 @@ public sealed class GanzeTour : IDisposable
                 default: throw new PruefungFehlt("Unerwartete Seite " + Hier);
             }
         }
-        Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); _aus?.WriteLine("    " + string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}"))); if (Zufall(3) == 0) { Klick("nachlesen"); Klick("schliessen"); } Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los");
+        Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); _aus?.WriteLine("    " + string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}"))); if (Zufall(3) == 0) Lade(); if (Zufall(2) == 0) { Klick("nachlesen"); Klick("schliessen"); } Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los");
     }
     private void TeileEin()
     {

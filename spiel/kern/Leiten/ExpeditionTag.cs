@@ -116,7 +116,7 @@ public sealed partial class Expedition
     private static double Eigen(Expeditionsteilnehmer x, IReadOnlyList<Expeditionsteilnehmer> t) => Math.Min(1, Tempo(x) / t.Where(o => o.M.Lebt).Select(Tempo).DefaultIfEmpty(1).Max());
     private void Geht(Expeditionsteilnehmer x, int von, int bis, double stunden, double uhr, double last, Etappenblick b)
     {
-        double a = HoeheVon(von), z = HoeheVon(bis); var s = new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = uhr % 24, Stunden = stunden, FeldVon = Lager[Math.Min(von, Letztes)].Feld, FeldBis = Lager[Math.Min(bis, Letztes)].Feld, HoeheVon = a, HoeheBis = z, Art = Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = last };
+        NimmtSchmerztablette(x, von, uhr); double a = HoeheVon(von), z = HoeheVon(bis); var s = new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = uhr % 24, Stunden = stunden, FeldVon = Lager[Math.Min(von, Letztes)].Feld, FeldBis = Lager[Math.Min(bis, Letztes)].Feld, HoeheVon = a, HoeheBis = z, Art = Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = last };
         double steil = z > a ? b.Steil : 0; var luft = Berg.Luft((a + z) / 2, Heute, uhr % 24); K.Bewege(x.M.Koerper, s with { Stunden = stunden * (1 - steil) }, luft, _w, Meldungen, true); if (steil > 0 && x.M.Lebt) K.Bewege(x.M.Koerper, s with { Stunden = stunden * steil, AmFixseil = true, Wert = (int)b.Schwerste }, luft, _w, Meldungen, true);
     }
     /// <summary>Erwischt es ihn auf dieser Etappe?</summary>

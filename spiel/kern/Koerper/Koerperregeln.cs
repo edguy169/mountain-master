@@ -153,7 +153,7 @@ public sealed partial class Koerperregeln
         if (tag is { } t) Altert(k, t);
         k.HoehenGlueck = ZieheHoehenGlueck(k.Wer[Faehigkeit.Hoehe], r);
         k.FrostGlueck = r.Uniform(_frostGlueckVon, _frostGlueckBis);
-        k.Naesse = 0; k.Durchnaesst = false;
+        k.Naesse = 0; k.Durchnaesst = false; k.HandschuhWeg = k.BrilleWeg = false;      // für jede Tour packt man neu
         if (ausgangspunktM is { } m) k.Anpassung = NachAnmarsch(k, m);
     }
 
@@ -316,6 +316,13 @@ public sealed partial class Koerperregeln
         Friere(k, stunden, platz.Kaelte, u, anteil, m, platz);
         PruefeRettung(k, u.Hoehe, m);
         HaeltDurch(k, stunden, u.Hoehe, platz.Kaelte, true, m);
+    }
+
+    /// <summary>In der Nacht gibt das Zelt nach, und er schläft weiter: Den Rest liegt er in den Resten, die für die Energie wie eine Windmauer und gegen die Kälte wie ein Biwaksack zählen (P118). Gerechnet nach <see cref="Schlafe"/>, das die Nacht im Zelt schon gutgeschrieben hat.</summary>
+    public void LiegtInDenResten(Koerper k, double stunden, in Rastplatz zelt, in Umgebung u, List<Koerpermeldung>? m = null)
+    {
+        if (k.Tot || stunden <= 0) return; var reste = new Rastplatz(Platzart.Windmauer, true, zelt.Schlafsack);
+        Nimm(k, Math.Max(0, NachtBringt(k, _nachtStunden, zelt, u, false) - NachtBringt(k, _nachtStunden, reste, u, false)) * Math.Min(1, stunden / _nachtStunden), m); Friere(k, stunden, reste.Kaelte, u, false, m, reste); HaeltDurch(k, stunden, u.Hoehe, reste.Kaelte, true, m);
     }
 
     /// <summary>Was ein ganzer Tag samt Nacht hier oben an Energie kostet (P61). Unter 7.000 m nichts.</summary>

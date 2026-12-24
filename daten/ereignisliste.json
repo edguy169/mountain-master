@@ -6200,34 +6200,6 @@
    ]
   },
   {
-   "nr": 328,
-   "regel": [
-    "P49",
-    "P96"
-   ],
-   "wo": "Am Berg",
-   "wann": "Einer geht zu schnell und lässt die anderen zurück",
-   "auswahl": [
-    "rufen",
-    "Tempo ausmachen",
-    "hinterher"
-   ],
-   "beispiel": "Von ihm sieht man nur noch die Spur",
-   "kennung": "berg.rennt_davon",
-   "gruppe": "Entscheidung",
-   "haeufig": false,
-   "leute": [
-    "wer",
-    "wen"
-   ],
-   "werte": [],
-   "person": [
-    "du",
-    "dich",
-    "er"
-   ]
-  },
-  {
    "nr": 329,
    "regel": [
     "P49"

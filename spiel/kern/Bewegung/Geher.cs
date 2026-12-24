@@ -56,7 +56,7 @@ public static class Teil
 {
     public const string Seil = "seil", Steigeisen = "steigeisen", Pickel = "pickel", Eisgeraete = "eisgeraete", Helm = "helm", Felssicherung = "felssicherung", Steigklemmen = "steigklemmen", Nachzug = "nachzug", Trittleitern = "trittleitern", Suchgeraet = "suchgeraet";
     /// <summary>Keine Teile vom Markt, sie können nur herunterfallen (P125).</summary>
-    public const string Hammer = "hammer", Handschuh = "handschuh";
+    public const string Hammer = "hammer", Handschuh = "handschuh", Brille = "brille";
 }
 
 /// <summary>Was jemand dabeihat, je Teil ein Stück.</summary>

@@ -15,14 +15,49 @@ Der Notfall ist fertig und hochgeladen. Keine Tour endet mehr mit „braucht Hil
 
 Nach dem Gesamtlauf habe ich den neuesten Stand geholt und nur diese beiden noch einmal laufen lassen, sie waren weiter rot. Unter Windows ist nichts gelaufen.
 
+## Nachtrag S4.4c, letzte Kleinigkeiten vor RED (24.12.2026)
+
+Alle fünf Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind gebaut. Der eine Gesamtlauf am Ende hatte 485 Prüfungen in Ordnung und 2 rote (gut 10 Minuten, unter Linux, Windows ungeprüft). Beide roten gehörten zu S6 und sind mit dessen neuestem Stand behoben (`In_der_Oberflaeche_steht_kein_Text`, `Tausende_zufaellige_Klicks…`). Nach dem Zusammenführen damit habe ich die betroffenen Prüfungen und diese beiden wiederholt, alle grün. 1.000 Touren je Route geben dieselben Zahlen wie in der Tabelle im Nachtrag S4.4b.
+
+| Nr. | Punkt | So ist es jetzt |
+|---|---|---|
+| 1 | Tabletten | Schmerztabletten nimmt, wer ab mittel verletzt ist und noch selbst gehen muss, eine am Tag. Das gilt auch an den grob gerechneten Tagen einer Expedition. Aufputschmittel nimmt nur ein Waghalsiger mit wenig Kraft kurz vor dem Ziel. Der Spieler nimmt sie, wann er will, und kann sich mit zu vielen vergiften. Jede kostet eine Einheit Medizin |
+| 2 | Schneebrille | Fällt nach einem Fehlversuch auf Schnee oder Eis etwas hinunter, ist es zu je einem Drittel Pickel, Handschuh oder Brille. Ohne Brille wird der Spieler an jedem sonnigen Tag auf Schnee einmal gewarnt, nach fünf Stunden brennen die Augen. Zur nächsten Tour hat jeder wieder eine, auch einen neuen Handschuh |
+| 3 | Einer rennt davon | Aus der Liste der Ereignisse und aus den Texten entfernt |
+| 4 | Last abnehmen | Der Stärkste nimmt dem Erschöpften die halbe Last ab, wenn er ihn mag oder die Gruppe führt. Das zählt in der Beziehung wie geholfen. Ist der andere erholt, trägt er wieder selbst, spätestens am Ende der Tour. Ist der Spieler der Stärkste, entscheidet er selbst |
+| 5 | Zelt in der Nacht | Gibt im Lager ein Zelt nach, wacht einer in 50 % der Fälle rechtzeitig auf, mit leichtem Schlaf in 60 %, mit tiefem in 39 %. Wer weiterschläft, liegt den Rest der Nacht in den Resten, das kostet Kraft und Wärme (P118) |
+
+**Annahmen im Nachtrag S4.4c**, die Zahlen stehen in `daten/entscheiden_am_berg.json`:
+
+| Was | Angenommen |
+|---|---|
+| Wenig Kraft und erschöpft | unter 25 Energie, wie beim Ereignis „erschöpft“ |
+| Das Ziel ist nah | höchstens 150 m tiefer |
+| Er hält die Gruppe auf | Er ist als Einziger erschöpft, dann rasten sie seinetwegen. Wer müde ist, geht im Spiel nicht langsamer, er braucht nur öfter Pause |
+| Er mag ihn | Sympathie über 50, das ist der Wert, bei dem jeder anfängt |
+| Last zurück | ab Energie 45 |
+| Last abnehmen in der Expedition | nur auf Etappen, die Stelle für Stelle gerechnet werden, nicht an grob gerechneten Tagen. Bei Aufputschmitteln ist es genauso |
+| Der Spieler überspringt die Tour | Dann entscheidet auch bei ihm der Charakter |
+| Zelt | Es gibt mitten in der Nacht nach, jeder wacht für sich auf. Wer wach wird, kommt bei den anderen unter |
+
+**Eine neue Frage**
+
+| Nr. | Worum es im Spiel geht | Jetzt | Vorschlag |
+|---|---|---|---|
+| 9 | **Medizin auf Touren ohne Expedition.** Eine Expedition gibt jeder Gruppe eine Einheit je Kopf mit. Auf einer Tour am Eiger oder in Yosemite hat niemand Medizin dabei, also gibt es dort keine Tabletten, und offene Wunden verbindet keiner | Keine | Jede Gruppe hat wie in der Expedition eine Einheit je Kopf dabei. Sie wiegt fast nichts (Tabelle der Vorräte) |
+
+**Für S6.** Die Seiten brauchen zwei Knöpfe: eine Tablette nehmen (`Spielkern.NimmTablette`, möglich wenn `Bergtour.KannTablette`) und Last abnehmen (`Bergtour.NimmLastAb`, möglich wenn `Bergtour.BrauchtHilfeMitLast` jemanden nennt).
+
+**Aufgefallen, nicht geändert.** Nach P130 zählen auch Ziehen und Sauerstoff teilen wie geholfen. Beim Ziehen geschieht das noch nicht. `Bergtour.HatGeholfen` ist dafür fertig zum Benutzen.
+
 ## Nachtrag S4.4b, Ereignisse am Berg (24.12.2026)
 
 Alle sechs Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind bearbeitet. Der eine Gesamtlauf am Ende war ganz grün, alle 481 Prüfungen in Ordnung (knapp 10 Minuten, unter Linux). Unter Windows ist nichts gelaufen. Danach kam S6.4 dazu. Mit dem neuesten Stand habe ich nur die betroffenen Prüfungen wiederholt, dabei ist eine rot, die zu S6 gehört: `In_der_Oberflaeche_steht_kein_Text` hält „berglinie offen“ in `seiten_tour.js` für einen Text.
 
 | Nr. | Punkt | Stand |
 |---|---|---|
-| 1 | Fehlende Ereignisse | Alle Zeilen Notfall, Bewegung am Berg sowie Körper und Lager aus beiden Tabellen in `BERICHT_S5a.md` sind angeschlossen, bis auf vier. Zu denen fehlt die Regel im Konzept, siehe Fragen 6 bis 8 |
-| 2 | Schlaf bei Gefahr in der Nacht | Bei einer Lawine wacht einer in 50 % der Fälle rechtzeitig auf, mit leichtem Schlaf in 60 %, mit tiefem in 39 %. Beim Zelt fehlt es noch, weil ein Zelt bisher nur in den Lagern kaputtgeht, und die gehören S4e |
+| 1 | Fehlende Ereignisse | Alle Zeilen Notfall, Bewegung am Berg sowie Körper und Lager aus beiden Tabellen in `BERICHT_S5a.md` sind angeschlossen, bis auf vier. Die kamen mit S4.4c dazu oder fielen weg |
+| 2 | Schlaf bei Gefahr in der Nacht | Bei einer Lawine wacht einer in 50 % der Fälle rechtzeitig auf, mit leichtem Schlaf in 60 %, mit tiefem in 39 %. Beim Zelt im Lager gilt es seit S4.4c |
 | 3 | Für tot gehalten und zurück | Feste 300 statt Berg mal 2, nur für den, der zurückkommt |
 | 4 | Zurück zum Ausgangspunkt | Die Tour endet erst dort. Der Weg kostet Zeit und Kraft und wird mit einem Ereignis erzählt. An The Nose sind es rund 1,7 km um den Berg herum |
 | 5 | Fernglas | Hilft in jeder Suchrunde. Wer vom Ausgangspunkt aus zu sehen ist, wird bei guter Sicht gleich gefunden. In 24 gestellten Fällen waren 16 zu sehen, 14 davon fand man in der ersten Runde |
@@ -120,12 +155,12 @@ Das sind kleine Zahlen. Sie zeigen, dass alles läuft, aber nicht, wie oft es im
 |---|---|---|---|
 | 1 | **Rettung aus großen Wänden.** Darf der Trupp auf dem leichten Weg hinauf und sich von oben zum Verletzten ablassen? Das Konzept sagt nur, dass er hochsteigt | Ja, und zwar in jedem Jahr. Ohne das starben an der Nose 1963 mit Können 6 von 1.000 Teams 18 statt 7 Leute, weil der Weg von unten zu gefährlich ist | So lassen, aber beim Eichen prüfen, ob es in den frühen Jahren länger dauern oder öfter scheitern soll |
 | 2 | **Tote am Berg.** Wann nehmen die anderen einen Toten mit? | Nur wenn genug Leute da sind, alle mitmachen, es nicht gefährlicher ist als eine normale Tour, und nicht über 7.000 m. Wo es eine Bergrettung gibt, holt sie erreichbare Tote | So lassen |
-| 3 | **Leichter Schlaf.** Wer leicht schläft, soll Gefahren 20 % eher merken. Wie oft man nachts überhaupt etwas merkt, steht nirgends | Mit S4.4b so gebaut wie vorgeschlagen, beim Zelt noch nicht | Geht nachts eine Lawine ab oder gibt das Zelt nach, wacht einer normal in der Hälfte der Fälle rechtzeitig auf, der leichte Schläfer in 60 %, der tiefe in 39 % |
+| 3 | **Leichter Schlaf.** Wer leicht schläft, soll Gefahren 20 % eher merken. Wie oft man nachts überhaupt etwas merkt, steht nirgends | Mit S4.4b und S4.4c so gebaut wie vorgeschlagen | Geht nachts eine Lawine ab oder gibt das Zelt nach, wacht einer normal in der Hälfte der Fälle rechtzeitig auf, der leichte Schläfer in 60 %, der tiefe in 39 % |
 | 4 | **Länder, die das Konzept nicht nennt.** Welche Rettung gibt es in Schweden, Mexiko oder Südafrika? | Wie in der ähnlichsten Gegend, die genannt ist (Liste unten) | So lassen |
 | 5 | **Wer glaubt wem?** Nach P130 halten die anderen einen nach einem Todesfall für schuldig oder unschuldig | Nur die Beziehung zwischen Retter und Gerettetem oder Zurückgelassenem ändert sich | Zusammen mit dem Leben zwischen den Touren bauen |
-| 6 | **Tabletten.** Schmerz- und Aufputschmittel wirken im Spiel schon, und zu viele vergiften. Wann jemand welche nimmt, steht nirgends, nur dass es sein Charakter entscheidet | Niemand nimmt welche | Schmerztabletten nimmt, wer ab mittel verletzt ist und noch selbst gehen muss, eine am Tag. Aufputschmittel nimmt nur ein Waghalsiger mit wenig Energie, wenn das Ziel nah ist. Der Spieler darf beides selbst wählen |
-| 7 | **Einer rennt davon.** Es gibt Sätze dafür, dass einer allein davonläuft, aber keine Regel, wann | Kommt nicht vor, die Gruppe bleibt zusammen oder teilt sich nach einer Entscheidung | Weglassen, das Teilen der Gruppe deckt es ab |
-| 8 | **Sonne auf Schnee.** Schneeblind wird man nur ohne Brille, und eine Brille geht im Spiel nie verloren | Kommt nicht vor | Reißt am Berg ein Teil ab (2 % nach einem Fehlversuch), kann es auf Schnee und Eis auch die Brille sein. Dann warnt das Ereignis davor |
+| 6 | **Tabletten.** Schmerz- und Aufputschmittel wirken im Spiel schon, und zu viele vergiften. Wann jemand welche nimmt, steht nirgends, nur dass es sein Charakter entscheidet | Mit S4.4c gebaut | Schmerztabletten nimmt, wer ab mittel verletzt ist und noch selbst gehen muss, eine am Tag. Aufputschmittel nimmt nur ein Waghalsiger mit wenig Energie, wenn das Ziel nah ist. Der Spieler darf beides selbst wählen |
+| 7 | **Einer rennt davon.** Es gibt Sätze dafür, dass einer allein davonläuft, aber keine Regel, wann | Mit S4.4c weggelassen | Weglassen, das Teilen der Gruppe deckt es ab |
+| 8 | **Sonne auf Schnee.** Schneeblind wird man nur ohne Brille, und eine Brille ging im Spiel nie verloren | Mit S4.4c gebaut | Reißt am Berg ein Teil ab (2 % nach einem Fehlversuch), kann es auf Schnee und Eis auch die Brille sein. Dann warnt das Ereignis davor |
 
 ## Annahmen
 
@@ -167,7 +202,8 @@ Im Code als ANNAHME markiert, die Zahlen stehen in `daten/notfall.json`.
 | Was | Wer |
 |---|---|
 | Die Frage im Notfall und die Meldungen zeigen (`Notfrage`, `AntworteNotfall`, `Notmeldungen`) | S6 |
-| Leichter und tiefer Schlaf, wenn nachts im Lager das Zelt nachgibt (`Koerper.WachtRechtzeitigAuf` ist fertig zum Benutzen) | S4e |
+| Medizin auf Touren ohne Expedition, Frage 9 | offen |
+| Knöpfe für Tabletten und Last abnehmen, siehe Nachtrag S4.4c | S6 |
 | Krankenhauspreise in den USA in Stufen | Leben zuhause |
 
 ## Abweichungen von den Vorlagen
@@ -194,6 +230,15 @@ Mit dem Nachtrag S4.4b dazu:
 | `kern/Koerper/`, `kern/Wert/` | Rechtzeitig wach, 300 Ruhm |
 | `daten/` (`koerper`, `tourwert`, `szenen`, `ereignisliste`), `texte/` | Zwei Zahlen, das neue Ereignis `berg.rueckweg` mit vier englischen Sätzen, drei doppelte Meldungen entfernt |
 
+Mit dem Nachtrag S4.4c dazu:
+
+| Datei | Warum |
+|---|---|
+| `kern/Entscheiden/BergtourHelfen.cs` (neu) | Tabletten, Last abnehmen, ohne Brille |
+| `kern/Leiten/ExpeditionNot.cs`, `ExpeditionLager.cs`, `ExpeditionTag.cs`, `SpielkernLeiten.cs` | Zelt in der Nacht, Tabletten in der Expedition |
+| `kern/Bewegung/UnterwegsWurf.cs`, `kern/Koerper/` | Brille geht verloren, Nacht in den Resten |
+| `daten/entscheiden_am_berg.json`, `ereignisliste.json`, `szenen.json`, `texte/berg.en.json` | Zahlen, ein Ereignis weniger, drei eingeordnet |
+
 ## Zum Nachrechnen
 
-In `spiel/kern.tests`, nach dem Bauen: `umkehr --zahl 1000` für die Tabelle oben, mit `--ohne-rettung` für die Spalte „vorher“. Die eigenen Prüfungen laufen mit `tests --filter Notfall`, `tests --filter Expeditionsnot`, `tests --filter SpalteTests` und `tests --filter EreignisTests`.
+In `spiel/kern.tests`, nach dem Bauen: `umkehr --zahl 1000` für die Tabelle oben, mit `--ohne-rettung` für die Spalte „vorher“. Die eigenen Prüfungen laufen mit `tests --filter Notfall`, `tests --filter Expeditionsnot`, `tests --filter SpalteTests` `tests --filter EreignisTests` und `tests --filter HelfenTests`.

@@ -1,6 +1,6 @@
 # Bericht S6, Oberfläche
 
-Stand 24.12.2026. Alle vier Pakete sind fertig und hochgeladen, die 3D-Ansicht (S6.3) steht unten in einem eigenen Abschnitt. Alles lief unter Linux mit Chrome und dem echten Kern. Das Fenster selbst ist nur übersetzt und lief noch nie unter Windows.
+Stand 24.12.2026. Alle fünf Pakete sind fertig und hochgeladen. S6.4 (die Seiten hängen am Spiel) steht gleich hier, die älteren Abschnitte darunter. Alles lief unter Linux mit Chrome und dem echten Kern. Das Fenster selbst ist nur übersetzt und lief noch nie unter Windows.
 
 ## Die Pakete
 
@@ -10,8 +10,13 @@ Stand 24.12.2026. Alle vier Pakete sind fertig und hochgeladen, die 3D-Ansicht (
 | S6.1 Vor der Tour | fertig | Start, Ziel, Team, vier Schritte für einen neuen Kletterer, Packliste, Profil, Menü, Einstellungen |
 | S6.2 Auf Tour | fertig | Expedition, Wer macht morgen was, Planung, Frage, Am Berg, Notfall, Rucksäcke, ganze Tour und Vorräte zum Nachlesen, Bericht |
 | S6.3 3D-Ansicht | fertig | Alle sieben Punkte, siehe Abschnitt S6.3 |
+| S6.4 Seiten am Spiel | fertig | Eine ganze Tour vom Start bis zum Bericht, siehe Abschnitt S6.4 |
 
-Alle Seiten zeigen feste Beispielwerte. Sie liegen nur unter `spiel/kern/Seiten/Beispiel/`, die Stelle für die echten Werte ist `ISeitenwerte`. Es gibt zwei Beispieltouren. Yosemite und Eiger zeigen die Nose, der Everest zeigt den Südsattel.
+Der Abschnitt zu S6.4 kommt mit dem Abschluss.
+
+# Ältere Abschnitte (S6.0 bis S6.3)
+
+Die Beispielwerte, von denen hier die Rede ist, gibt es seit S6.4 nicht mehr.
 
 ## Geprüft
 

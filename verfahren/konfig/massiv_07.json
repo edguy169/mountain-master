@@ -451,6 +451,7 @@
  "markant": [],
  "leichteste_frei": {
   "e02a056": 3,
+  "e02a128": 4,
   "Breithorn, Nordwestwand 4": 4,
   "La Ruinette, Nordwestwand": 4,
   "e05a069": 4,
@@ -469,6 +470,7 @@
  },
  "leichteste_frei_grund": {
   "e02a056": "Die Route „Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a128": "Die Route „Ostnordost-Grat von der Mischabelhütte (mit Überschreitung zum Nadelhorn)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Breithorn, Nordwestwand 4": "Die Route „Nordwand, Bethmann-Hollweg-Supersaxo-Route (Welzenbach-Route)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "La Ruinette, Nordwestwand": "Die Route „Nordwest-Eiswand (Arlettaz-Fellay)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e05a069": "Die Route „Südwestgrat vom Col de l'Évêque“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
@@ -796,6 +798,59 @@
    "lat": 46.0845339,
    "lon": 7.8957889,
    "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Fuß der Südflanke unter dem Sattel",
+   "z": 3950,
+   "lat": 45.93708,
+   "lon": 7.7631,
+   "grund": "auf die Ostseite des Mittelgipfels gesetzt, die Linie kam sonst von Westen"
+  },
+  {
+   "name": "Bergschrund unter dem Sattel",
+   "z": 3990,
+   "lat": 45.9375,
+   "lon": 7.7632,
+   "grund": "auf die Ostseite des Mittelgipfels gesetzt, die Linie kam sonst von Westen"
+  },
+  {
+   "name": "Sattel zwischen Ost und Mittelgipfel",
+   "z": 4022,
+   "lat": 45.937978,
+   "lon": 7.763329,
+   "grund": "auf die Ostseite des Mittelgipfels gesetzt, die Linie kam sonst von Westen"
+  },
+  {
+   "name": "Rippe über den Bändern",
+   "z": 4085,
+   "lat": 45.938625,
+   "lon": 7.7606,
+   "grund": "auf die Ostseite des Mittelgipfels gesetzt, die Linie kam sonst von Westen"
+  },
+  {
+   "name": "Schlussturm",
+   "z": 4140,
+   "lat": 45.938789,
+   "lon": 7.759183,
+   "grund": "auf die Ostseite des Mittelgipfels gesetzt, die Linie kam sonst von Westen"
+  },
+  {
+   "name": "Arbenbiwak",
+   "lat": 46.031358,
+   "lon": 7.6650617,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Solvayhütte (Notbiwak)",
+   "lat": 45.9786893,
+   "lon": 7.662978,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bergstation Mittelallalin",
+   "lat": 46.0576037,
+   "lon": 7.9051147,
+   "grund": "Lage nach OpenStreetMap"
   }
  ],
  "abschnitt_korrektur": [
@@ -813,6 +868,7 @@
  ],
  "leichteste_frei_netz": {
   "e02a056": 3,
+  "e02a128": 4,
   "e03a022": 4,
   "e05a016": 4,
   "e05a069": 4,

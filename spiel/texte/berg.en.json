@@ -1799,18 +1799,6 @@
   "6": {"person": "du", "text": "They look up at you. You look up too, as if there were somebody above you."},
   "7": {"person": "du", "text": "You kicked it loose. Out loud, you blame the mountain, and it does not object."}
  },
- "berg.rennt_davon": {
-  "1": {"person": "du", "text": "You are far ahead. When you stop to wait, nobody comes for a long time."},
-  "2": {"person": "du", "text": "You have been going at your own pace. {wen} has not, and will tell you so."},
-  "3": {"person": "du", "text": "You look round. {wen} is a dot. You had not meant to do that. Or perhaps a little."},
-  "4": {"person": "dich", "boden": "schnee", "text": "{wer} has gone off again. All you get to see of {wer} is footprints."},
-  "5": {"person": "dich", "text": "{wer} waits until you arrive, and then goes on at once. So {wer} has had a rest."},
-  "6": {"person": "dich", "text": "You are panting behind {wer} and have no breath left to say what you think."},
-  "7": {"person": "er", "text": "{wer} runs on ahead, and {wen} falls behind. That will lead to words tonight."},
-  "8": {"person": "er", "text": "{wer} is out of sight. {wen} has stopped trying to keep up."},
-  "9": {"person": "er", "text": "Between {wer} and {wen} there is by now a good piece of mountain."},
-  "10": {"person": "dich", "text": "{wer} pulls away from you again, bend by bend. You could shout, but for that you would need air."}
- },
  "berg.recht_behalten": {
   "1": {"person": "er", "spricht": true, "text": "I'm not saying anything. I'm only standing here, not saying anything."},
   "2": {"person": "er", "spricht": true, "text": "Well. There you are."},

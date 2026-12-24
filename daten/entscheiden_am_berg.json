@@ -199,6 +199,19 @@
   "danach": 0.01
  },
  "sauerstoffgeraet_flicken_je_punkt_ueberleben": 0.1,
+ "tabletten": {
+  "_": "Nachtrag S4.4c. Schmerztabletten ab mittel verletzt, eine am Tag, Aufputschmittel nur Waghalsige. ANNAHME: wenig Energie heißt unter 25 wie bei erschöpft, nah heißt höchstens so viele Meter unter dem Ziel",
+  "schmerz_ab_stufe": 2,
+  "aufputsch_unter_energie": 25,
+  "ziel_nah_m": 150
+ },
+ "last_abnehmen": {
+  "_": "Nachtrag S4.4c. ANNAHME: erschöpft heißt unter 25, mögen heißt Sympathie über dem Grundwert 50, zurück bekommt er seine Last ab 45",
+  "erschoepft_unter": 25,
+  "teil": 0.5,
+  "mag_ueber": 50,
+  "zurueck_ab": 45
+ },
  "seilschaft": {
   "fels_und_steiles_eis": [2, 3],
   "grat_und_firn": [2, 4],

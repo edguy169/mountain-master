@@ -94,12 +94,23 @@ public sealed partial class Expedition
             }
             bool flach = false; if (hier.Length == 0 && Da.Any(x => morgens.GetValueOrDefault(x.Nummer) == i && x.Wo != i) && Berg.Vorhersage(Heute, 3, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)).Contains(Phase.Sturm)) { flach = true; Melde("berg.zelte_flachgelegt", 8, i, werte: new[] { Ort(i) }); }
             var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach); if (neu is not { } n || alt is not { } a) continue;
-            if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
+            if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }); GibtNach(l, hier, a.Brauchbar, n.Kaputt - a.Kaputt); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
             else if (sturm && hier.Length > 0 && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { hier.MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben))!.Nummer });
             if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); foreach (var x in hier) x.Wo = i - 1; }
             else if (n.Angeschlagen > 0 && hier.Where(x => x.Heute is Tagwerk.Ruhen or Tagwerk.Frei).MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } fl && P.Lager.Regeln.KannFlicken(fl.M.Koerper.Koennen(Faehigkeit.Ueberleben))) Berg.FlickeZelt(l.Feld, fl.M.Koerper.Koennen(Faehigkeit.Ueberleben));
         }
     }
+    /// <summary>
+    /// Mitten in der Nacht geben Zelte nach. Wer rechtzeitig aufwacht, 50 %, mit leichtem Schlaf 60 %, mit tiefem 39 % (P15), zieht sich an und kommt bei den anderen unter. Wer weiterschläft, liegt bis zum Morgen in den Resten.
+    /// ANNAHME: Es trifft die zweite Hälfte der Nacht, und jeder wacht für sich auf.
+    /// </summary>
+    private void GibtNach(Expeditionslager l, Expeditionsteilnehmer[] hier, int zelte, int kaputt)
+    {
+        if (hier.Length == 0) return; var u = Berg.Luft(l.Hoehe, Heute, 3);
+        foreach (int z in Enumerable.Range(0, zelte).OrderBy(_ => _w.Random()).Take(kaputt).ToArray()) foreach (var x in hier.Skip(2 * z).Take(2))
+            if (x.M.Lebt && _w.Random() >= x.M.Koerper.WachtRechtzeitigAuf) { K.LiegtInDenResten(x.M.Koerper, HalbeNacht, new Rastplatz(Platzart.Zelt), u, Meldungen); if (!x.M.Lebt) Tot(x, Todesgrund.Krankheit, 5, hier); }
+    }
+    private const double HalbeNacht = 4;
     private const double VerschneitAbCm = 50;              // P118: darunter sieht man das Lager sofort
 
     /// <summary>Wer von unten hinaufschaut, warnt über Funk, wenn eine Gruppe heute durch eine Rinne oder unter einen Serac geht (P243). ANNAHME: Gewarnt wird, wo es so gefährlich ist, dass man auch selbst darüber reden würde, also ab 0,3 %.</summary>

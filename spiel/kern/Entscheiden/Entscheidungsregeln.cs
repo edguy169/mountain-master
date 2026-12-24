@@ -17,6 +17,25 @@ public enum Naehe : byte { Fremder, Bekannter, Team, Freund, Eng }
 /// <summary>Kann man noch etwas ausrichten?</summary>
 public enum HilfeAussicht : byte { Gut, Gering, Keine }
 
+/// <summary>Wann jemand von selbst Tabletten nimmt (P121, Nachtrag S4.4c).</summary>
+public sealed class Tablettenregeln
+{
+    public Stufe SchmerzAb { get; }
+    public double AufputschUnter { get; }
+    public double ZielNahM { get; }
+    public Tablettenregeln(JsonElement d) { SchmerzAb = (Stufe)d.GetProperty("schmerz_ab_stufe").GetInt32(); AufputschUnter = d.GetProperty("aufputsch_unter_energie").GetDouble(); ZielNahM = d.GetProperty("ziel_nah_m").GetDouble(); }
+}
+
+/// <summary>Wann einer dem anderen Last abnimmt (P130, Nachtrag S4.4c).</summary>
+public sealed class Lastregeln
+{
+    public double ErschoepftUnter { get; }
+    public double Teil { get; }
+    public double MagUeber { get; }
+    public double ZurueckAb { get; }
+    public Lastregeln(JsonElement d) { ErschoepftUnter = d.GetProperty("erschoepft_unter").GetDouble(); Teil = d.GetProperty("teil").GetDouble(); MagUeber = d.GetProperty("mag_ueber").GetDouble(); ZurueckAb = d.GetProperty("zurueck_ab").GetDouble(); }
+}
+
 /// <summary>Alle Zahlen zum Entscheiden am Berg aus daten/entscheiden_am_berg.json, einmal gelesen (P170).</summary>
 public sealed class Entscheidungsregeln
 {
@@ -24,6 +43,8 @@ public sealed class Entscheidungsregeln
     /// <summary>Chance je Tag im Einsatz, dass das Atemgerät ausfällt, und je Punkt Überleben, es zu flicken (P170).</summary>
     public double GeraetKaputt(int jahr) => jahr <= 1979 ? _geraet.Bis : _geraet.Danach;
     public double GeraetFlicken { get; }
+    public Tablettenregeln Tabletten { get; }
+    public Lastregeln Last { get; }
     private readonly (double Bis, double Danach) _geraet;
     public double JePunktZuSchwer { get; }
     public double JeFehlversuch { get; }
@@ -101,7 +122,7 @@ public sealed class Entscheidungsregeln
             return ((int)Math.Round(fe * 1000), an);
         }).ToArray();
         var v = d.GetProperty("suche_verirrt"); _verirrt = Namen(v, "grund", "orientierung", "bekannt", "stunde"); _verirrtWetter = Namen(v.GetProperty("wetter"), Wetternamen); _verirrtNacht = Z(v, "nacht");
-        GeraetFlicken = Z(d, "sauerstoffgeraet_flicken_je_punkt_ueberleben"); v = d.GetProperty("sauerstoffgeraet_kaputt_je_tag"); _geraet = (Z(v, "bis_1979"), Z(v, "danach"));
+        GeraetFlicken = Z(d, "sauerstoffgeraet_flicken_je_punkt_ueberleben"); Tabletten = new(d.GetProperty("tabletten")); Last = new(d.GetProperty("last_abnehmen")); v = d.GetProperty("sauerstoffgeraet_kaputt_je_tag"); _geraet = (Z(v, "bis_1979"), Z(v, "danach"));
         v = d.GetProperty("suche_vermisst"); _vermisst = Namen(v, "grund", "orientierung", "ueberleben", "ort_bekannt", "stunde", "stunden_max", "chance_min", "chance_max"); _vermisstWetter = Namen(v.GetProperty("wetter"), Wetternamen);
     }
 

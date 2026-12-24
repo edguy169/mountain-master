@@ -362,7 +362,7 @@ public static class FixTests
         }
         void Oft(int feld, double soll, string anderes, params (string, double)[] stand)
         {
-            var (was, fehl) = Zaehle(feld, 3, stand); double oft = was.Values.Sum() / (double)fehl; Console.WriteLine($"       {fehl} Fehlversuche, {oft:0.0%} verloren: {string.Join(", ", was.Select(x => x.Key + " " + x.Value))}"); Ist.Wahr(fehl > 5000, "genug Fehlversuche"); Nahe(soll, oft, 5 * Math.Sqrt(soll / fehl), "so oft"); Ist.Wahr(was.Keys.OrderBy(x => x).SequenceEqual(new[] { Teil.Handschuh, anderes }.OrderBy(x => x)), "was man in der Hand hat"); Nahe(.5, was[anderes] / (double)was.Values.Sum(), .12, "beides gleich oft");
+            var (was, fehl) = Zaehle(feld, 3, stand); double oft = was.Values.Sum() / (double)fehl; Console.WriteLine($"       {fehl} Fehlversuche, {oft:0.0%} verloren: {string.Join(", ", was.Select(x => x.Key + " " + x.Value))}"); Ist.Wahr(fehl > 5000, "genug Fehlversuche"); Nahe(soll, oft, 5 * Math.Sqrt(soll / fehl), "so oft"); Ist.Wahr(was.Keys.OrderBy(x => x).SequenceEqual((feld == eis ? new[] { Teil.Handschuh, Teil.Brille, anderes } : new[] { Teil.Handschuh, anderes }).OrderBy(x => x)), "was man in der Hand hat, auf Eis auch die Brille"); Nahe(feld == eis ? 1 / 3.0 : .5, was[anderes] / (double)was.Values.Sum(), .12, "beides gleich oft");
         }
         double taub = 0; for (double v = 1; v < 400 && taub == 0; v += 1) if (Zustand(j, 5, ("haende", v)).Koerper.TaubeHaende) taub = v; Ist.Wahr(taub > 0, "taube Hände");
         Oft(fels, .02, Teil.Hammer); Oft(eis, .02, Teil.Pickel); Oft(fels, .05, Teil.Hammer, ("haende", taub));

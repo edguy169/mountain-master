@@ -50,7 +50,8 @@ public sealed partial class Spielwerte
         _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); BisHeute(x.Heute);
     }
     /// <summary>Auch für die anderen Teams vergeht die Zeit.</summary>
-    private void BisHeute(DateOnly tag) => _kern.UntenBis(tag);
+    private void BisHeute(DateOnly tag) => _kern.UntenBis(tag, !_spult);
+    private bool _spult;
     private string NachTag() => Ex is not { Stand: Expeditionsstand.Laeuft } x || !Mich.M.Lebt || Mich.Heim ? Beende() : x.LagerFrage is not null ? Frage(LagerWeg) : Seitennamen.Expedition;
     private string Frage(string was) { _t.Frage = was; return Seitennamen.Frage; }
 
@@ -109,6 +110,10 @@ public sealed partial class Spielwerte
     public string Vorspulen(string wie)
     {
         if (!_t.Laeuft) return _kern.Ablauf.Seite; if (_t.Unterwegs) return Seitennamen.AmBerg;                       // am Berg vergeht Zeit nur mit den Szenen
+        _spult = true; try { return Spule(wie); } finally { _spult = false; if (_t.Laeuft && _kern.Gemeinschaft is { } g) _kern.HobbysKommen(g.Heute); }
+    }
+    private string Spule(string wie)
+    {
         if (Ex is null)
         {
             int tage = wie == "tag" ? 1 : wie == "woche" ? 7 : 14; for (int i = 0; i < tage; i++) { string s = TuUnten(Warten); if (s != Seitennamen.Expedition) return s; if (wie == "ereignis" && Aussichten(1)[0] == Phase.Gut) break; } return Seitennamen.Expedition;
@@ -192,9 +197,10 @@ public sealed partial class Spielwerte
     private void Teile(int wer, Tagwerk was, int nach, int gruppe = 0, bool ruhig = false, int mit = 0) { var x = Ex!.Von(wer); _t.VonHand.RemoveAll(h => h.Wer == wer); _t.VonHand.Add(new(wer, was, x.Wo, nach, gruppe, false, mit, false, ruhig)); }
     private static string Kennung(Tagwerk was, int nach) => $"{(int)was}_{nach}";
 
+    /// <summary>In einer großen Gruppe ist erst nur der erste gewählt, dazunehmen geht leichter als abwählen.</summary>
     public bool MorgenOeffnen(int gruppe)
     {
-        if (!_t.Laeuft || _t.Unterwegs || Ex is null || Gruppen().ElementAtOrDefault(gruppe) is not { Leute: not null } g) return false; _t.MorgenGruppe = gruppe; _t.MorgenLeute = g.Leute.Select(l => l.Nummer).ToList(); _t.MorgenAufgabe = Kennung(g.Was, g.Nach); _t.MorgenRuhig = g.Leute.All(l => _t.VonHand.Any(h => h.Wer == l.Nummer && h.Ruhig)); return true;
+        if (!_t.Laeuft || _t.Unterwegs || Ex is null || Gruppen().ElementAtOrDefault(gruppe) is not { Leute: not null } g) return false; _t.MorgenGruppe = gruppe; _t.MorgenLeute = g.Leute.Take(g.Leute.Count > 6 ? 1 : 6).Select(l => l.Nummer).ToList(); _t.MorgenAufgabe = Kennung(g.Was, g.Nach); _t.MorgenRuhig = g.Leute.All(l => _t.VonHand.Any(h => h.Wer == l.Nummer && h.Ruhig)); return true;
     }
     private List<Expeditionsteilnehmer> Morgengruppe => Ex is { } x && !_t.Unterwegs ? Gruppen().ElementAtOrDefault(_t.MorgenGruppe) is { Leute: { } l } ? l : x.Da.Take(1).ToList() : new();
 
@@ -278,6 +284,7 @@ public sealed partial class Spielwerte
         yield return Paar(T("szene.bericht_ausgang"), Gross(T(tot ? "szene.ausgang_tot" : x.Stand == Expeditionsstand.Laeuft ? "leiten.stand_ohne_ausweg" : Leitentexte.Schluessel(x.Stand))), tot ? "achtung" : ""); yield return Paar(T("szene.bericht_linie"), Zielname); yield return Paar(T("szene.bericht_dauer"), Tage(Math.Max(1, x.TagNr)));
         foreach (var g in x.Gipfel) yield return Paar(T("szene.bericht_gipfel"), T("seite.spiel_gipfel_wer", ("tag", Fmt.TagMonat(g.Tag)), ("wer", Wer(g.Leute))), "ok"); if (x.Gipfel.Count == 0) yield return Paar(T("szene.bericht_hoechster"), Fmt.Meter(x.Lager[Math.Clamp(x.NaechstesLager - 1, 0, x.Letztes)].Hoehe));
         var verletzt = x.Leute.Where(l => l.M.Lebt && l.M.Koerper.Leiden.Any(y => Koerperregeln.IstVerletzung(y.Art) || y.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen)).Select(l => T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", string.Join(", ", l.M.Koerper.Leiden.Where(y => Koerperregeln.IstVerletzung(y.Art) || y.Art is Zustandsart.ErfroreneFinger or Zustandsart.ErfroreneZehen).Select(y => T(Koerpertexte.Schluessel(y.Art))))))).ToArray(); yield return Paar(T("szene.bericht_verletzt"), verletzt.Length == 0 ? T("szene.niemand") : string.Join("; ", verletzt));
+        foreach (var h in _kern.AlleinHeim.DistinctBy(h => h.Nummer)) yield return Paar(T("seite.spiel_allein_heim"), h.Tage is { } t ? T("seite.spiel_allein_heim_da", ("wer", Wer(new[] { h.Nummer })), ("tage", Tage(t))) : T("seite.spiel_allein_heim_nicht", ("wer", Wer(new[] { h.Nummer }))), h.Tage is null ? "achtung" : "");
         foreach (var l in x.Leute.Where(l => !l.M.Lebt)) yield return Paar(T("szene.bericht_tot"), T("szene.wer_was", ("wer", l.Nummer == _t.Ich ? T("szene.du") : l.M.Wer.Name), ("was", T(Koerpertexte.Schluessel(l.M.Koerper.Ursache)))), "achtung");
     }
     private Expeditionsteilnehmer Mich2(Expedition x) => x.Leute.First(l => l.Nummer == _t.Ich);

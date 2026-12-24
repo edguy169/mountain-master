@@ -43,6 +43,8 @@ public sealed partial class Koerper
     public bool Durchnaesst { get; internal set; }
     /// <summary>Handschuh verloren, bis er Ersatz hat.</summary>
     public bool HandschuhWeg { get; set; }
+    /// <summary>Seine Schneebrille ist weg, bis zum Ende der Tour (P65, P125).</summary>
+    public bool BrilleWeg { get; set; }
     /// <summary>Er ist erfroren und weiß es noch nicht, weil er nichts spürt.</summary>
     public bool FrostUnbemerkt { get; internal set; }
 
@@ -127,6 +129,7 @@ public sealed partial class Koerper
         yield return ("haende", 0, () => FrostHaende, v => FrostHaende = v);
         yield return ("naesse", 0, () => Naesse, v => Naesse = v);
         yield return ("durchnaesst", 0, () => Durchnaesst ? 1 : 0, v => Durchnaesst = v != 0);
+        yield return ("brille_weg", 0, () => BrilleWeg ? 1 : 0, v => BrilleWeg = v != 0);
         yield return ("handschuh_weg", 0, () => HandschuhWeg ? 1 : 0, v => HandschuhWeg = v != 0);
         yield return ("frost_unbemerkt", 0, () => FrostUnbemerkt ? 1 : 0, v => FrostUnbemerkt = v != 0);
         yield return ("angepasst", 2500, () => Anpassung, v => Anpassung = v);

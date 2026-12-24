@@ -59,11 +59,14 @@ public sealed partial class Spielkern
     /// <summary>Die Tour ist vorbei, und mit ihr alle, die es nur dafür gab.</summary>
     public void BeendeMitAnderen() { if (Gemeinschaft is not { } x) return; foreach (var t in x.Teams.ToArray()) if (t.Art == Teamart.Hobby) Fort(t); x.Schluss(); Gemeinschaft = null; }
 
+    /// <summary>Die Freizeitgruppen dieses Tages.</summary>
+    internal void HobbysKommen(DateOnly tag) { var x = Gemeinschaft!; foreach (var z in Andrang.Heute(tag, new Zufall($"{Welt!.Wetter.Saat}|andrang|{Wetter.TagNr(tag)}"))) if (Hobbygruppe(z.Route, tag) is { } t) x.Nimm(t); }
+
     /// <summary>Morgens: Wer fertig ist, geht heim, neue Hobbygruppen kommen, Firmen und Expeditionen machen ihren Tag.</summary>
     public void NeuerTagAmBerg(DateOnly tag)
     {
         var x = Gemeinschaft ?? throw new InvalidOperationException("Es ist sonst niemand am Berg"); x.Heute = tag; x.RaeumeAuf(); Welt!.Spuren.RaeumeAuf(tag, 0);
-        if (_hobby) foreach (var z in Andrang.Heute(tag, new Zufall($"{Welt!.Wetter.Saat}|andrang|{Wetter.TagNr(tag)}"))) if (Hobbygruppe(z.Route, tag) is { } t) x.Nimm(t);
+        if (_hobby) HobbysKommen(tag);
         if (_firmen) RichteHer(x, tag); x.Tag(tag);
     }
 
