@@ -74,10 +74,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Erste Drahtseile",
-     "lat": 47.5592,
-     "lon": 14.6435,
-     "z": 1900,
+     "name": "Einstieg mit ersten Sicherungen",
+     "lat": 47.5589,
+     "lon": 14.644,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band über der ersten Steilstufe",
+     "lat": 47.5598,
+     "lon": 14.6415,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gugelgrats",
+     "lat": 47.5603,
+     "lon": 14.6385,
+     "z": 2180,
      "genau": "geschätzt"
     },
     {
@@ -99,12 +113,12 @@
     {
      "name": "Steig durch Latschen und Schutt",
      "von_z": 1699,
-     "bis_z": 1900,
+     "bis_z": 1850,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -113,9 +127,9 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
     },
     {
-     "name": "Felswand mit Drahtseilen",
-     "von_z": 1900,
-     "bis_z": 2296,
+     "name": "Bänder, Schuttstufen und kleine Wände",
+     "von_z": 1850,
+     "bis_z": 2000,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
@@ -124,19 +138,51 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
     },
     {
-     "name": "Gugelgrat",
-     "von_z": 2296,
-     "bis_z": 2369,
+     "name": "Breite steile Rinne mit Drahtseilen",
+     "von_z": 2000,
+     "bis_z": 2180,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
+    },
+    {
+     "name": "Gugelgrat und Westflanke",
+     "von_z": 2180,
+     "bis_z": 2296,
      "baustein": "Felsgrat",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
+    },
+    {
+     "name": "Ausgesetzte Bänder und Schutt",
+     "von_z": 2296,
+     "bis_z": 2369,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -148,15 +194,11 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/",
+    "https://www.bergsteigen.com/touren/klettern/hochtor-ueberschreitung-schneeloch-josefinenstieg/",
     "https://de.wikipedia.org/wiki/Hochtor_(Ennstaler_Alpen)"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt. Vor der Scharte geht es kurz auf und ab",
-   "gesucht": [
-    "Hochtor Gesäuse Nordwand Jahn-Zimmer Pfannl Nordwestgrat Erstbegehung Josefinensteig Schneeloch Peternschartengrat Routen",
-    "Hochtor 2369 Erstbesteigung Josefinensteig Heßhütte Normalweg Schwierigkeit Gesäuse Gestein Dachsteinkalk",
-    "Hochtor Gesäuse Erstbesteigung Jahr erstmals bestiegen Dachlgrat Pfannl Maischberger Erstbegehung Nordwestwand Hochtor",
-    "Josefinensteig Hochtor angelegt Jahr Erstbesteigung Hochtor Schneeloch Normalweg Geschichte Hess 1876"
-   ],
+   "gesucht": [],
    "vor_1963": true
   },
   {
@@ -183,10 +225,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Erste Drahtseile",
-     "lat": 47.5592,
-     "lon": 14.6435,
-     "z": 1900,
+     "name": "Einstieg mit ersten Sicherungen",
+     "lat": 47.5589,
+     "lon": 14.644,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band über der ersten Steilstufe",
+     "lat": 47.5598,
+     "lon": 14.6415,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gugelgrats",
+     "lat": 47.5603,
+     "lon": 14.6385,
+     "z": 2180,
      "genau": "geschätzt"
     },
     {
@@ -208,12 +264,12 @@
     {
      "name": "Steig durch Latschen und Schutt",
      "von_z": 1699,
-     "bis_z": 1900,
+     "bis_z": 1850,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -222,9 +278,9 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
     },
     {
-     "name": "Felswand mit Drahtseilen",
-     "von_z": 1900,
-     "bis_z": 2296,
+     "name": "Bänder, Schuttstufen und kleine Wände",
+     "von_z": 1850,
+     "bis_z": 2000,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
@@ -233,19 +289,51 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
     },
     {
-     "name": "Gugelgrat",
-     "von_z": 2296,
-     "bis_z": 2369,
+     "name": "Breite steile Rinne mit Drahtseilen",
+     "von_z": 2000,
+     "bis_z": 2180,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
+    },
+    {
+     "name": "Gugelgrat und Westflanke",
+     "von_z": 2180,
+     "bis_z": 2296,
      "baustein": "Felsgrat",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
+    },
+    {
+     "name": "Ausgesetzte Bänder und Schutt",
+     "von_z": 2296,
+     "bis_z": 2369,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -257,15 +345,11 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/",
-    "https://www.bergsteigen.com/touren/klettern/hochtor-ueberschreitung-schneeloch-josefinenstieg/"
+    "https://www.bergsteigen.com/touren/klettern/hochtor-ueberschreitung-schneeloch-josefinenstieg/",
+    "https://de.wikipedia.org/wiki/Hochtor_(Ennstaler_Alpen)"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
-   "gesucht": [
-    "Hochtor Gesäuse Nordwand Jahn-Zimmer Pfannl Nordwestgrat Erstbegehung Josefinensteig Schneeloch Peternschartengrat Routen",
-    "Hochtor 2369 Erstbesteigung Josefinensteig Heßhütte Normalweg Schwierigkeit Gesäuse Gestein Dachsteinkalk",
-    "Hochtor Gesäuse Erstbesteigung Jahr erstmals bestiegen Dachlgrat Pfannl Maischberger Erstbegehung Nordwestwand Hochtor",
-    "Josefinensteig Hochtor angelegt Jahr Erstbesteigung Hochtor Schneeloch Normalweg Geschichte Hess 1876"
-   ],
+   "gesucht": [],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_HOCHTOR_LEICHTESTER_WEG"
   },
@@ -300,10 +384,24 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Kar am Rinnerstein",
+     "lat": 47.551,
+     "lon": 14.624,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Beim Schneeloch",
      "lat": 47.556,
      "lon": 14.628,
      "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der gestuften Rinne",
+     "lat": 47.5585,
+     "lon": 14.6295,
+     "z": 2100,
      "genau": "geschätzt"
     },
     {
@@ -323,14 +421,14 @@
    ],
    "abschnitte": [
     {
-     "name": "Almweg",
+     "name": "Almweg am Wasserfall vorbei",
      "von_z": 860,
      "bis_z": 1229,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -339,14 +437,30 @@
      "quelle": "https://www.bergsteigerdoerfer.org/863-0-Johnsbach-ueber-das-Schneeloch-auf-das-Hochtor-2369-m.html"
     },
     {
-     "name": "Kar und Rinnerstein",
+     "name": "Latschen am Fuß des Rinnersteins",
      "von_z": 1229,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigerdoerfer.org/863-0-Johnsbach-ueber-das-Schneeloch-auf-das-Hochtor-2369-m.html"
+    },
+    {
+     "name": "Links am Schneeloch vorbei und Schutt",
+     "von_z": 1700,
      "bis_z": 1850,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -355,31 +469,47 @@
      "quelle": "https://www.bergsteigerdoerfer.org/863-0-Johnsbach-ueber-das-Schneeloch-auf-das-Hochtor-2369-m.html"
     },
     {
-     "name": "Gestufte Rinne und Bänder",
+     "name": "Steile Grasflanke und gestufte Rinne",
      "von_z": 1850,
-     "bis_z": 2300,
+     "bis_z": 2100,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigerdoerfer.org/863-0-Johnsbach-ueber-das-Schneeloch-auf-das-Hochtor-2369-m.html"
     },
     {
-     "name": "Kurzer Grat",
+     "name": "Riss und Rippe, Markierungen folgen",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigerdoerfer.org/863-0-Johnsbach-ueber-das-Schneeloch-auf-das-Hochtor-2369-m.html"
+    },
+    {
+     "name": "Kurze Kletterstelle am Südwestgrat",
      "von_z": 2300,
      "bis_z": 2369,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
@@ -392,13 +522,8 @@
     "https://www.bergsteigerdoerfer.org/863-0-Johnsbach-ueber-das-Schneeloch-auf-das-Hochtor-2369-m.html",
     "https://www.bergsteigen.com/touren/klettern/hochtor-ueberschreitung-schneeloch-josefinenstieg/"
    ],
-   "offen": "Eine andere Quelle nennt Johnsbacher Jäger um 1855 als erste",
-   "gesucht": [
-    "Hochtor Gesäuse Nordwand Jahn-Zimmer Pfannl Nordwestgrat Erstbegehung Josefinensteig Schneeloch Peternschartengrat Routen",
-    "Hochtor 2369 Erstbesteigung Josefinensteig Heßhütte Normalweg Schwierigkeit Gesäuse Gestein Dachsteinkalk",
-    "Hochtor Gesäuse Erstbesteigung Jahr erstmals bestiegen Dachlgrat Pfannl Maischberger Erstbegehung Nordwestwand Hochtor",
-    "Josefinensteig Hochtor angelegt Jahr Erstbesteigung Hochtor Schneeloch Normalweg Geschichte Hess 1876"
-   ],
+   "offen": "Eine andere Quelle nennt Johnsbacher Jäger um 1855 als erste. Höhen zwischen Koderboden und höchstem Punkt geschätzt",
+   "gesucht": [],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
@@ -430,6 +555,20 @@
      "lat": 47.5685,
      "lon": 14.63,
      "z": 1623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ennstaler Schritt",
+     "lat": 47.567,
+     "lon": 14.634,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Ennstaler Schritt",
+     "lat": 47.5668,
+     "lon": 14.6345,
+     "z": 1950,
      "genau": "geschätzt"
     },
     {
@@ -468,6 +607,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Felsrippe unter dem Hochtor",
+     "lat": 47.5625,
+     "lon": 14.633,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": 47.562,
+     "lon": 14.633,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Hochtor",
      "lat": 47.5619,
      "lon": 14.6325,
@@ -477,14 +630,14 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Zustieg zur Schlucht",
      "von_z": 1121,
      "bis_z": 1623,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -493,9 +646,9 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
     },
     {
-     "name": "Peternpfad mit Ennstaler Schritt",
+     "name": "Schlucht, Plattenstufen und kleiner Riss",
      "von_z": 1623,
-     "bis_z": 2040,
+     "bis_z": 1900,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -504,20 +657,20 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
     },
     {
-     "name": "Aufschwung zur Roßkuppe",
-     "von_z": 2040,
-     "bis_z": 2152,
-     "baustein": "Felsgrat",
+     "name": "Ennstaler Schritt, Schlüsselstelle",
+     "von_z": 1900,
+     "bis_z": 1950,
+     "baustein": "Platte",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
@@ -525,7 +678,39 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
     },
     {
-     "name": "Abstieg an der Westkante",
+     "name": "Steile Stufen und Band zur Scharte",
+     "von_z": 1950,
+     "bis_z": 2040,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
+    },
+    {
+     "name": "Nasse plattige Stufen auf die Roßkuppe",
+     "von_z": 2040,
+     "bis_z": 2152,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
+    },
+    {
+     "name": "Ausgesetzt an der Westseite hinab",
      "von_z": 2152,
      "bis_z": 2110,
      "baustein": "Felsgrat",
@@ -533,7 +718,7 @@
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
@@ -541,29 +726,13 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
     },
     {
-     "name": "Dachlgrat",
+     "name": "Flacher Dachlgrat mit kurzer Wand",
      "von_z": 2110,
      "bis_z": 2204,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 35,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
-    },
-    {
-     "name": "Kurze Wand hinab",
-     "von_z": 2204,
-     "bis_z": 2180,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -573,18 +742,66 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
     },
     {
-     "name": "Rinne zum Ostgrat",
+     "name": "Eben vom Dachl ins Schuttfeld",
+     "von_z": 2204,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
+    },
+    {
+     "name": "Gestufte Felsrippe links",
      "von_z": 2180,
-     "bis_z": 2369,
+     "bis_z": 2220,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
+    },
+    {
+     "name": "Breite Rinne zum Ostgrat",
+     "von_z": 2220,
+     "bis_z": 2320,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
+    },
+    {
+     "name": "Kurz hinab und letzter Anstieg",
+     "von_z": 2320,
+     "bis_z": 2369,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/"
     }
@@ -592,16 +809,12 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergsteigen.com/touren/klettern/hochtor-ueber-dachlgrat/",
+    "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=1210",
     "https://de.wikipedia.org/wiki/Hochtor_(Ennstaler_Alpen)"
    ],
-   "offen": "Hinter der Roßkuppe und dem Dachl geht es runter. Punkte geschätzt",
-   "gesucht": [
-    "Hochtor Gesäuse Nordwand Jahn-Zimmer Pfannl Nordwestgrat Erstbegehung Josefinensteig Schneeloch Peternschartengrat Routen",
-    "Hochtor 2369 Erstbesteigung Josefinensteig Heßhütte Normalweg Schwierigkeit Gesäuse Gestein Dachsteinkalk",
-    "Hochtor Gesäuse Erstbesteigung Jahr erstmals bestiegen Dachlgrat Pfannl Maischberger Erstbegehung Nordwestwand Hochtor",
-    "Josefinensteig Hochtor angelegt Jahr Erstbesteigung Hochtor Schneeloch Normalweg Geschichte Hess 1876"
-   ],
+   "offen": "Hinter der Roßkuppe und dem Dachl geht es runter. Punkte geschätzt. Unter dem Hochtor geht auch ein schmales Band rechts",
+   "gesucht": [],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
