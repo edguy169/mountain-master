@@ -471,7 +471,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 73.1 Kaukasus, Tebulosmta (1 Ziele, 2 Einträge)
 
-- [ ] Tebulosmta (4493 m), 2, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_TEBULOSMTA.json`
+- [x] Tebulosmta (4493 m), 2, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_TEBULOSMTA.json`
 
 ### Stück 72.1 Kaukasus, Mount Kazbek (1 Ziele, 3 Einträge)
 

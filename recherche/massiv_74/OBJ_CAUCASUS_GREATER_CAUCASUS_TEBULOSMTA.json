@@ -1,0 +1,708 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_TEBULOSMTA",
+ "name": "Tebulosmta",
+ "hoehe": 4493,
+ "lat": 42.57397,
+ "lon": 45.31469,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Tebulosmta",
+   "lat": 42.57397,
+   "lon": 45.31469,
+   "z": 4493,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+  },
+  {
+   "art": "ort",
+   "name": "Chone",
+   "lat": 42.57431,
+   "lon": 45.23699,
+   "z": 2068,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.snow-forecast.com/whiteroom/a-first-ski-descent-in-chechnyas-final-frontier"
+  },
+  {
+   "art": "scharte",
+   "name": "Uroschewi-Pass",
+   "lat": 42.5563,
+   "lon": 45.3021,
+   "z": 3759,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.5563&mlon=45.3021"
+  },
+  {
+   "art": "scharte",
+   "name": "Lichor-Sattel",
+   "lat": 42.5661,
+   "lon": 45.32347,
+   "z": 4020,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+  },
+  {
+   "art": "scharte",
+   "name": "Maisti-Sattel",
+   "lat": 42.5731,
+   "lon": 45.298,
+   "z": 3686,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TEBULOSMTA_SOUTH_GEORGIAN_RIDGE_NORMAL_ROUTE",
+   "name": "Südgrat von Tuschetien, georgischer Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Gottfried Merzbacher",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dorf Chone",
+     "lat": 42.57431,
+     "lon": 45.23699,
+     "z": 2068,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talschluss unter dem Kamm",
+     "lat": 42.561,
+     "lon": 45.275,
+     "z": 2723,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uroschewi-Pass",
+     "lat": 42.5563,
+     "lon": 45.3021,
+     "z": 3759,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgrat auf 4117 m",
+     "lat": 42.565,
+     "lon": 45.3085,
+     "z": 4117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tebulosmta",
+     "lat": 42.57397,
+     "lon": 45.31469,
+     "z": 4493,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg ab Chone",
+     "von_z": 2068,
+     "bis_z": 2723,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Schutt und Schnee zum Grenzkamm",
+     "von_z": 2723,
+     "bis_z": 3759,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Grat über dem Pass",
+     "von_z": 3759,
+     "bis_z": 4117,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Gipfelgrat mit Firn",
+     "von_z": 4117,
+     "bis_z": 4493,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/",
+    "https://georgianencyclopedia.ge/en/pdf-export/30959",
+    "https://www.openstreetmap.org/?mlat=42.5563&mlon=45.3021"
+   ],
+   "offen": "Erstbegehung von georgischer Seite 1892 (tripster), Merzbacher war 1892 am Tebulo (georgische Enzyklopädie). Dass beide über diese Linie gingen, ist angenommen. Verlauf, Abschnitte und Werte ganz geschätzt, kein Grad belegt.",
+   "gesucht": [
+    "Тебулосмта восхождение маршруты категория сложности по южному гребню первовосхождение",
+    "Tebulosmta first ascent Merzbacher route ridge climbing Tusheti Tebulo",
+    "თებულოს მთა first ascent Merzbacher 1891 Tebulos-mta climb history Tusheti",
+    "перевал Лихорский Тебулосмта восхождение отчет туристов с южного гребня категория 2Б"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TEBULOSMTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat von Tuschetien",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Gottfried Merzbacher",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dorf Chone",
+     "lat": 42.57431,
+     "lon": 45.23699,
+     "z": 2068,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talschluss unter dem Kamm",
+     "lat": 42.561,
+     "lon": 45.275,
+     "z": 2723,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uroschewi-Pass",
+     "lat": 42.5563,
+     "lon": 45.3021,
+     "z": 3759,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgrat auf 4117 m",
+     "lat": 42.565,
+     "lon": 45.3085,
+     "z": 4117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tebulosmta",
+     "lat": 42.57397,
+     "lon": 45.31469,
+     "z": 4493,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg ab Chone",
+     "von_z": 2068,
+     "bis_z": 2723,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Schutt und Schnee zum Grenzkamm",
+     "von_z": 2723,
+     "bis_z": 3759,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Grat über dem Pass",
+     "von_z": 3759,
+     "bis_z": 4117,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Gipfelgrat mit Firn",
+     "von_z": 4117,
+     "bis_z": 4493,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/",
+    "https://georgianencyclopedia.ge/en/pdf-export/30959",
+    "https://www.openstreetmap.org/?mlat=42.5563&mlon=45.3021"
+   ],
+   "offen": "Erstbegehung von georgischer Seite 1892 (tripster), Merzbacher war 1892 am Tebulo (georgische Enzyklopädie). Dass beide über diese Linie gingen, ist angenommen. Verlauf, Abschnitte und Werte ganz geschätzt, kein Grad belegt.",
+   "gesucht": [
+    "Тебулосмта восхождение маршруты категория сложности по южному гребню первовосхождение",
+    "Tebulosmta first ascent Merzbacher route ridge climbing Tusheti Tebulo",
+    "თებულოს მთა first ascent Merzbacher 1891 Tebulos-mta climb history Tusheti",
+    "перевал Лихорский Тебулосмта восхождение отчет туристов с южного гребня категория 2Б"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_TEBULOSMTA_SOUTH_GEORGIAN_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TEBULOSMTA_ABSTIEG",
+   "name": "Abstieg: Südgrat nach Chone",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Gottfried Merzbacher",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dorf Chone",
+     "lat": 42.57431,
+     "lon": 45.23699,
+     "z": 2068,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talschluss unter dem Kamm",
+     "lat": 42.561,
+     "lon": 45.275,
+     "z": 2723,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uroschewi-Pass",
+     "lat": 42.5563,
+     "lon": 45.3021,
+     "z": 3759,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgrat auf 4117 m",
+     "lat": 42.565,
+     "lon": 45.3085,
+     "z": 4117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tebulosmta",
+     "lat": 42.57397,
+     "lon": 45.31469,
+     "z": 4493,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg ab Chone",
+     "von_z": 2068,
+     "bis_z": 2723,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Schutt und Schnee zum Grenzkamm",
+     "von_z": 2723,
+     "bis_z": 3759,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Grat über dem Pass",
+     "von_z": 3759,
+     "bis_z": 4117,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    },
+    {
+     "name": "Gipfelgrat mit Firn",
+     "von_z": 4117,
+     "bis_z": 4493,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/",
+    "https://georgianencyclopedia.ge/en/pdf-export/30959",
+    "https://www.openstreetmap.org/?mlat=42.5563&mlon=45.3021"
+   ],
+   "offen": "Erstbegehung von georgischer Seite 1892 (tripster), Merzbacher war 1892 am Tebulo (georgische Enzyklopädie). Dass beide über diese Linie gingen, ist angenommen. Verlauf, Abschnitte und Werte ganz geschätzt, kein Grad belegt.",
+   "gesucht": [
+    "Тебулосмта восхождение маршруты категория сложности по южному гребню первовосхождение",
+    "Tebulosmta first ascent Merzbacher route ridge climbing Tusheti Tebulo",
+    "თებულოს მთა first ascent Merzbacher 1891 Tebulos-mta climb history Tusheti",
+    "перевал Лихорский Тебулосмта восхождение отчет туристов с южного гребня категория 2Б"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_TEBULOSMTA_SOUTH_GEORGIAN_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_TEBULOSMTA_NORTH_CHECHEN_DAGESTAN_RIDGE_ROUTE",
+   "name": "Nordrippe von tschetschenischer Seite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tal nördlich des Bergs",
+     "lat": 42.625,
+     "lon": 45.32,
+     "z": 2301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 3610 m",
+     "lat": 42.5924,
+     "lon": 45.3239,
+     "z": 3610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 4222 m",
+     "lat": 42.583,
+     "lon": 45.319,
+     "z": 4222,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tebulosmta",
+     "lat": 42.57397,
+     "lon": 45.31469,
+     "z": 4493,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Hänge zur Rippe",
+     "von_z": 2301,
+     "bis_z": 3610,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+    },
+    {
+     "name": "Nordrippe",
+     "von_z": 3610,
+     "bis_z": 4222,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4222,
+     "bis_z": 4493,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://experience.tripster.ru/articles/chechenskie-gory-kuda-poehat-za-vdohnovlyayushimi-vidami/",
+    "https://www.openstreetmap.org/?mlat=42.57397&mlon=45.31469"
+   ],
+   "offen": "Nur die Nordrippe als Geländeform (OpenStreetMap) und erfolglose Versuche von Tschetschenien aus (tripster) sind belegt. Eine gelungene Begehung ist nicht belegt. Linie, Abschnitte und Werte ganz geschätzt. Höhen am Höhenraster.",
+   "gesucht": [
+    "Тебулосмта гора Чечня первое восхождение альпинисты Грозный вершина Тебулос",
+    "классификатор маршрутов Восточный Кавказ Чечня Тебулосмта по северному гребню с ледника 3А 3Б перевал Лихорский",
+    "Тебулосмта восхождение маршруты категория сложности по южному гребню первовосхождение"
+   ]
+  },
+  {
+   "id": "MM_NEU_TEBULOSMTA_COULOIR_2025",
+   "name": "Couloir der Nordwestseite (Ski-Team 2025)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2025,
+   "erstbegeher": "Tom Grant, Aaron Rolph, Bine Žalohar",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "Firn um 45 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Dorf Chone",
+     "lat": 42.57431,
+     "lon": 45.23699,
+     "z": 2068,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zelt auf dem Grenzkamm (Maisti-Sattel)",
+     "lat": 42.5731,
+     "lon": 45.298,
+     "z": 3686,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg ins Couloir",
+     "lat": 42.5765,
+     "lon": 45.306,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir auf 4159 m",
+     "lat": 42.576,
+     "lon": 45.311,
+     "z": 4159,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tebulosmta",
+     "lat": 42.57397,
+     "lon": 45.31469,
+     "z": 4493,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg im Frühjahrsschnee zum Grenzkamm",
+     "von_z": 2068,
+     "bis_z": 3686,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.snow-forecast.com/whiteroom/a-first-ski-descent-in-chechnyas-final-frontier"
+    },
+    {
+     "name": "Querung zum Couloir",
+     "von_z": 3686,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.snow-forecast.com/whiteroom/a-first-ski-descent-in-chechnyas-final-frontier"
+    },
+    {
+     "name": "Schmales Couloir zwischen Fels und Eis",
+     "von_z": 3800,
+     "bis_z": 4159,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.snow-forecast.com/whiteroom/a-first-ski-descent-in-chechnyas-final-frontier"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 4159,
+     "bis_z": 4493,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.snow-forecast.com/whiteroom/a-first-ski-descent-in-chechnyas-final-frontier"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.snow-forecast.com/whiteroom/a-first-ski-descent-in-chechnyas-final-frontier",
+    "https://en.wikipedia.org/wiki/Tebulosmta"
+   ],
+   "offen": "Quellen nennen Couloir auf tschetschenischer Seite, Aufstieg über die Ostflanke (snow-forecast) und Abfahrt in der Nordwestwand (Wikipedia). Lage geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  }
+ ],
+ "bemerkung_fehlend": "Gestein ist nicht belegt. Russische Routenliste mit Graden nicht gefunden. Höhenraster zeigt am Gipfel 4468 m."
+}
