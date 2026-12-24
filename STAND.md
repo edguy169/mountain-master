@@ -53,7 +53,8 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | FIX-2 | Funde der Prüfungen beheben, Körper, Lager, Leute. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | FIX-3 | Funde der Prüfungen beheben, Spielstand, Seiten, Oberfläche. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | S6 | Programmieren, Oberfläche: alle Seiten, 3D-Ansicht, Anschluss an das Spiel. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.3 angenommen (24.12.2026). S6.4 (Seiten an das Spiel hängen) freigegeben, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
-| S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Fertig, geprüft und angenommen (24.12.2026), Fragen wie vorgeschlagen. S8.1b (Gefahren und Sätze) freigegeben |
+| S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Fertig, geprüft und angenommen (24.12.2026), Fragen wie vorgeschlagen |
+| S8b | Gefahren und Sätze der Abenteuer (S8.1b). Elf Gefahren, Schlitten und Kamel für Verletzte, Rettung an den Polen, 560 englische Sätze, 8.000 Durchläufe neu | Fertig (24.12.2026), Abnahme offen. Bericht `spiel/BERICHT_S8.md` mit den Fragen 19 bis 28, Eichen U1 bis U10. S8.2 (Seiten) wartet auf Freigabe |
 | FIX-W | Wetter an den Polen, auf Inlandeis und in stürmischen Gegenden. Auftrag `spiel/AUFTRAG_FIX.md` | Macht der Betreuer mit einem Agenten, seit 24.12.2026 |
 | FIX-5 | Funde aus RED-K Runde 2, drei Teile: a Am Berg (S4c), b Team und Expedition (S4e), c Rekorde und Szenen (S4d). Auftrag `spiel/AUFTRAG_FIX.md` | Freigegeben am 24.12.2026 |
 | RED 2 | Zwei Prüfungen für S4 und S5. Auftrag `spiel/AUFTRAG_RED.md`, Runde 2 | Freigegeben am 24.12.2026 |

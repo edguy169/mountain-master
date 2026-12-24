@@ -1,10 +1,31 @@
-# Bericht S8.1, Abenteuer ohne Klettern im Kern
+# Bericht S8.1 und S8.1b, Abenteuer ohne Klettern im Kern
 
-Stand 24.12.2026. Auftrag `spiel/AUFTRAG_S8.md`, Konzept v450 (P46, P331, P339, P344).
+Stand 24.12.2026. Auftrag `spiel/AUFTRAG_S8.md`, Konzept v450 (P46, P331, P339, P344). S8.1 ist angenommen, S8.1b (Gefahren und Sätze) liegt zur Abnahme vor.
 
-**Kurz:** Alle 20 Abenteuer laufen im Kern, mit und ohne Spieler, von Anfang bis Ende. Südpol, Taklamakan und Amazonas sind als Text durchgelaufen (`spiel/BERICHT_S8_TEXTE.md`). 8.000 Durchläufe sind gerechnet. Südpol, Taklamakan und Amazonas passen gut zu echten Zeiten, der Nordpol mit guten Leuten auch. Grönland quer, Neuseeland und vor allem Patagonien gehen zu schnell, vermutlich weil das Wetter dort zu mild ist (`spiel/EICHEN.md`, U1 bis U8).
+**Kurz:** Die elf Gefahren wirken jetzt, Verletzte kommen auf Schlitten oder Kamel mit, und alle Ereignisse haben englische Sätze. 8.000 Durchläufe sind neu gerechnet. Es sterben weiter wenige, auf den meisten Touren niemand oder einer von 1.000, am Amazonas 1,5 bis 3 von 100. Das passt grob zu echten Unglücken. Patagonien, Neuseeland und Grönland quer bleiben zu schnell, daran ändern die Gefahren kaum etwas (`spiel/EICHEN.md`, U2 bis U4).
 
-## Was jetzt geht
+## Neu mit S8.1b
+
+- **Flüsse, Wildwasser, offenes Wasser.** Wer sich gut zurechtfindet, entdeckt eine Furt oder eine feste Stelle und verliert nur eine Stunde. Sonst entscheidet die Gruppe, der Spieler wird gefragt: hindurch oder außen herum. Außen herum kostet am Fluss 8 Stunden Gehen, am offenen Wasser 4. Hindurch dauert eine Stunde. Im Fluss werden alle nass, und selten reißt es einen mit. Bei Regen doppelt so oft. Auf dünnem Eis bricht selten einer ein.
+- **Lawinen, Steinschlag, brechendes Eis** mit den Folgen vom Berg, samt Verschütten und Ausgraben. Lawinen gibt es nur mit Schnee, nach viel Neuschnee dreimal so oft. **Steile Stellen und Eis am Weg:** abrutschen oder ausrutschen, meist leicht verletzt.
+- **Drift.** Das Packeis schiebt sie jede Nacht zwischen 4 km zurück und 2 km vor.
+- **Tiere und Menschen** sind fast immer nur eine Szene, höchstens einmal in der Woche. Selten greift ein Tier an, oder sie werden ausgeraubt und verlieren ein Drittel von allem.
+- **Wer es kann, weicht aus.** Es zählt der Beste der Gruppe. Mit Können 9 passiert weniger als 60 % von dem, was mit Können 3 passiert.
+- **Verletzte.** Auf Schnee und Eis ziehen zwei Leute den Schlitten. In der Wüste sitzt der Verletzte auf einem Kamel.
+- **Kamele** sterben nach mehr als 10 Tagen ohne Wasser, jeden Tag jedes mit einem Drittel Chance.
+- **Dschungel.** Sturm ist dort nur Regen. Der Amazonas dauert dadurch 745 bis 934 statt 853 bis 1077 Tage, in echt 860.
+- **Rettung an den Polen** kommt selten, am Nordpol ab 1971, am Südpol und quer durch die Antarktis ab 1985.
+- **Sätze.** 560 englische Sätze in `spiel/texte/abenteuer.en.json`. Häufige Ereignisse haben mindestens 12 Fassungen, seltene mindestens 4. Jedes Tier und jede Sorte Leute hat eigene. Für Nebel, Hitze, Zelt, Regen und das Ende eines Sturms gibt es in der Wüste eigene Sätze, zum Teil auch im Dschungel. Fünf Läufe zum Lesen stehen in `spiel/BERICHT_S8_TEXTE.md`.
+
+Alle Zahlen stehen in `daten/abenteuer.json` unter `gefahr_regeln` und sind Startwerte.
+
+**Dabei gefunden und behoben**
+
+- In der Taklamakan verhungerten zuerst fast alle Gruppen mit Können 5. Starben die Kamele, pendelten sie wochenlang um denselben Brunnen. Jetzt machen sie zwischen zwei Brunnen keine Pause, wenn es für die Kamele knapp wird, lassen Essen zurück, das sie nicht tragen können, und gehen zum nächsten Wasser, egal in welcher Richtung. Dazu Frage 21.
+- Wer in Neuseeland oder am Amazonas aufgab, rechnete mit dem Weg bis ganz ans Ende. Jetzt ist er im nächsten Dorf draußen. Vorher blieb eine Gruppe bei einem Verletzten, bis alle verdurstet waren.
+- Wurde mitten am Fluss gespeichert, fehlten nach dem Laden Ereignisse vom selben Tag.
+
+## Was seit S8.1 geht
 
 - **Laden.** Alle 20 Karten mit Linie, Abschnitten, Orten, Stationen und grobem Gelände. Der Amazonas auf dem Fluss ist gestrichen, auch in der Massivliste. Grönland quer endet bei km 480.
 - **Ein Tag.** Höchstens 8 Stunden gehen, der Langsamste bestimmt das Tempo. Nach sechs Gehtagen eine Pause, Sturmtage werden ausgesessen und zählen als Pause. Tempo, Last, Energie, Erholung, Höhe, Wetter, Kälte, Hitze, Durst, Hunger, Krankheiten und Verletzungen kommen aus den Regeln vom Berg.
@@ -19,61 +40,86 @@ Stand 24.12.2026. Auftrag `spiel/AUFTRAG_S8.md`, Konzept v450 (P46, P331, P339, 
 
 Je Abenteuer 200 Durchläufe mit vier Leuten, alle Fähigkeiten 5 oder 8, ohne besondere Eigenschaften, ohne Spieler. Jahr ist das der echten Tour zum Vergleich. „Von bis“ lässt die schnellsten und langsamsten 5 % weg. Bei „Woran“ stehen die Toten aus 800 Leuten.
 
-| Abenteuer | Können | Tage, Mitte (von bis) | In echt | Am Ziel % | Tote von 100 Leuten | Sturmtage | Pausen | km je Gehtag | Woran |
-|---|---|---|---|---|---|---|---|---|---|
-| Südpol | 5 | 52 (52 bis 55) | 45 bis 69 | 100 | 0 | 1 | 6,7 | 25,1 |  |
-| Südpol | 8 | 44 (44 bis 46) | 45 bis 69 | 100 | 0 | 0,8 | 5,7 | 29,7 |  |
-| Nordpol | 5 | 94 (92 bis 94) | 52 bis 58 | 1 | 0 | 1,3 | 2,2 | 6,3 |  |
-| Nordpol | 8 | 48 (46 bis 51) | 52 bis 58 | 100 | 0 | 2,8 | 5,2 | 19,2 |  |
-| Antarktis quer | 5 | 168 (166 bis 172) |  | 58,5 | 6 | 2,9 | 15,9 | 23,6 | Kälte 48 |
-| Antarktis quer | 8 | 131 (129 bis 134) |  | 98,5 | 0,6 | 2,5 | 17 | 31,2 | Kälte 4, Verletzung 1 |
-| Grönland quer | 5 | 20 (20 bis 22) | 25 bis 49 | 100 | 0 | 0,7 | 1,9 | 26,9 |  |
-| Grönland quer | 8 | 16 (16 bis 18) | 25 bis 49 | 100 | 0 | 0,5 | 1,8 | 34,1 |  |
-| Grönland längs | 5 | 115 (113 bis 118) | 58 bis 93 | 100 | 0 | 4 | 14,4 | 25,4 |  |
-| Grönland längs | 8 | 89 (87 bis 93) | 58 bis 93 | 99,5 | 0,1 | 3,5 | 10,9 | 32,6 | Verletzung 1 |
-| Patagonien Süd, quer | 5 | 3 (3 bis 7) |  | 100 | 0 | 0,7 | 0 | 16 |  |
-| Patagonien Süd, quer | 8 | 2 (2 bis 5) |  | 100 | 0 | 0,4 | 0 | 24 |  |
-| Patagonien Süd, längs | 5 | 21 (18 bis 26) | 53 bis 98 | 100 | 0 | 4,1 | 1,4 | 25,5 |  |
-| Patagonien Süd, längs | 8 | 17 (15 bis 23) | 53 bis 98 | 100 | 0 | 3,4 | 1,2 | 30,8 |  |
-| Patagonien Nord | 5 | 6 (6 bis 11) | 14 | 100 | 0 | 1,3 | 0 | 23,3 |  |
-| Patagonien Nord | 8 | 5 (5 bis 10) | 14 | 100 | 0 | 1 | 0 | 28 |  |
-| Jostedalsbreen | 5 | 4 (4 bis 9) |  | 100 | 0 | 0,9 | 0 | 16,2 |  |
-| Jostedalsbreen | 8 | 3 (3 bis 7) |  | 100 | 0 | 0,6 | 0 | 21,6 |  |
-| Alaska und Yukon | 5 | 11 (11 bis 16) |  | 100 | 0 | 1,1 | 0,9 | 24,1 |  |
-| Alaska und Yukon | 8 | 9 (9 bis 13) |  | 99,5 | 0 | 0,8 | 0,8 | 30 |  |
-| Südgeorgien | 5 | 2 (2 bis 5) | 1,5 | 100 | 0 | 0,3 | 0 | 20,4 |  |
-| Südgeorgien | 8 | 2 (2 bis 5) | 1,5 | 100 | 0 | 0,3 | 0 | 20,5 |  |
-| Neuseeland | 5 | 47 (41 bis 60) | 79 bis 100 | 100 | 0 | 7,1 | 4,6 | 21,9 |  |
-| Neuseeland | 8 | 38 (33 bis 48) | 79 bis 100 | 100 | 0 | 6 | 3,5 | 27,5 |  |
-| Sahara West nach Ost | 5 | 353 (348 bis 362) | 270 bis 275 | 88 | 6 | 3,7 | 44,1 | 23,8 | Durst 48 |
-| Sahara West nach Ost | 8 | 296 (295 bis 300) | 270 bis 275 | 95,5 | 2 | 2,9 | 39 | 28,4 | Durst 16 |
-| Sahara Nord nach Süd | 5 | 101 (100 bis 105) |  | 100 | 0 | 0,6 | 13,7 | 25,3 |  |
-| Sahara Nord nach Süd | 8 | 86 (86 bis 87) |  | 100 | 0 | 0,5 | 11,7 | 29,9 |  |
-| Ténéré | 5 | 29 (28 bis 31) | 10 bis 11 | 100 | 0 | 0,2 | 3,8 | 24,3 |  |
-| Ténéré | 8 | 24 (24 bis 25) | 10 bis 11 | 100 | 0 | 0,2 | 2,9 | 29 |  |
-| Gobi | 5 | 92 (88 bis 100) |  | 99,5 | 0 | 4,7 | 11 | 26,1 |  |
-| Gobi | 8 | 78 (75 bis 85) |  | 98,5 | 0 | 3,8 | 9,2 | 30,7 |  |
-| Taklamakan | 5 | 63 (61 bis 66) | 59 | 99,5 | 0 | 1,4 | 7,9 | 23,2 |  |
-| Taklamakan | 8 | 53 (53 bis 56) | 59 | 100 | 0 | 1,2 | 6,7 | 27,3 |  |
-| Thar | 5 | 24 (23 bis 25) |  | 100 | 0 | 0,5 | 2,8 | 24,2 |  |
-| Thar | 8 | 19 (19 bis 21) |  | 100 | 0 | 0,4 | 1,9 | 29,1 |  |
-| Amazonas zu Fuß | 5 | 1077 (1028 bis 1243) | 860 | 97,4 | 0 | 157,7 | 119,7 | 7,6 |  |
-| Amazonas zu Fuß | 8 | 853 (812 bis 897) | 860 | 100 | 0 | 127,9 | 93,5 | 9,8 |  |
-| Grand Canyon | 5 | 3 (3 bis 5) |  | 100 | 0 | 0,2 | 0 | 22,4 |  |
-| Grand Canyon | 8 | 3 (3 bis 5) |  | 100 | 0 | 0,2 | 0 | 22,7 |  |
+| Abenteuer | Können | Tage, Mitte (von bis) | In echt | Am Ziel % | Tote von 100 Leuten | Gerettet von 100 | Sturmtage | Pausen | km je Gehtag | Woran |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Südpol | 5 | 52 (52 bis 55) | 45 bis 69 | 100 | 0 | 0 | 1 | 6,7 | 25,1 |  |
+| Südpol | 8 | 44 (44 bis 46) | 45 bis 69 | 100 | 0 | 0 | 0,8 | 5,7 | 29,7 |  |
+| Nordpol | 5 | 106 (102 bis 106) | 52 bis 58 | 1,5 | 0 | 0 | 1,5 | 2,4 | 6,1 |  |
+| Nordpol | 8 | 52 (50 bis 57) | 52 bis 58 | 97,9 | 0,1 | 1 | 3 | 5,8 | 18,4 | Ertrunken 1 |
+| Antarktis quer | 5 | 168 (166 bis 172) |  | 53,5 | 0 | 6 | 2,8 | 14,6 | 23,4 |  |
+| Antarktis quer | 8 | 131 (129 bis 134) |  | 97,5 | 0 | 2,5 | 2,5 | 17 | 31,1 |  |
+| Grönland quer | 5 | 20 (20 bis 23) | 25 bis 49 | 100 | 0 | 0 | 0,7 | 1,9 | 26,7 |  |
+| Grönland quer | 8 | 17 (16 bis 19) | 25 bis 49 | 100 | 0 | 0 | 0,6 | 1,8 | 32,5 |  |
+| Grönland längs | 5 | 115 (113 bis 118) | 58 bis 93 | 99 | 0,3 | 0 | 4 | 14,3 | 25,3 | Verletzung 2 |
+| Grönland längs | 8 | 89 (87 bis 93) | 58 bis 93 | 100 | 0 | 0 | 3,5 | 11 | 32,6 |  |
+| Patagonien Süd, quer | 5 | 3 (3 bis 7) |  | 100 | 0 | 0 | 0,7 | 0 | 15,9 |  |
+| Patagonien Süd, quer | 8 | 2 (2 bis 5) |  | 100 | 0 | 0 | 0,5 | 0 | 24 |  |
+| Patagonien Süd, längs | 5 | 21 (18 bis 26) | 53 bis 98 | 100 | 0 | 0 | 4,1 | 1,4 | 25,4 |  |
+| Patagonien Süd, längs | 8 | 17 (15 bis 23) | 53 bis 98 | 99,9 | 0,1 | 0 | 3,4 | 1,2 | 30,8 | Eisschlag 1 |
+| Patagonien Nord | 5 | 6 (6 bis 11) | 14 | 99,9 | 0,1 | 0 | 1,3 | 0 | 23,3 | Steinschlag 1 |
+| Patagonien Nord | 8 | 5 (5 bis 10) | 14 | 100 | 0 | 0 | 1 | 0 | 28 |  |
+| Jostedalsbreen | 5 | 4 (4 bis 9) |  | 100 | 0 | 0 | 0,9 | 0 | 16,1 |  |
+| Jostedalsbreen | 8 | 3 (3 bis 7) |  | 100 | 0 | 0 | 0,6 | 0 | 21,6 |  |
+| Alaska und Yukon | 5 | 11 (11 bis 16) |  | 100 | 0 | 0 | 1,1 | 0,9 | 23,9 |  |
+| Alaska und Yukon | 8 | 10 (9 bis 13) |  | 99,4 | 0,1 | 0 | 0,8 | 0,9 | 27,9 | Eisschlag 1 |
+| Südgeorgien | 5 | 2 (2 bis 5) | 1,5 | 100 | 0 | 0 | 0,3 | 0 | 20,3 |  |
+| Südgeorgien | 8 | 2 (2 bis 5) | 1,5 | 99,5 | 0 | 0 | 0,3 | 0 | 20,5 |  |
+| Neuseeland | 5 | 49 (43 bis 61) | 79 bis 100 | 97,9 | 1,1 | 0 | 7,2 | 4,8 | 21,4 | Ertrunken 3, Lawine 4, Verletzung 2 |
+| Neuseeland | 8 | 39 (34 bis 49) | 79 bis 100 | 98,9 | 0,1 | 0 | 6 | 3,6 | 26,7 | Lawine 1 |
+| Sahara West nach Ost | 5 | 354 (347 bis 361) | 270 bis 275 | 80,9 | 1,1 | 0 | 3,6 | 44,3 | 23,8 | Angriff 1, Durst 8 |
+| Sahara West nach Ost | 8 | 297 (295 bis 301) | 270 bis 275 | 94,3 | 0,1 | 0 | 2,9 | 39,8 | 28,3 | Angriff 1 |
+| Sahara Nord nach Süd | 5 | 102 (101 bis 105) |  | 99 | 0 | 0 | 0,6 | 13,7 | 25,2 |  |
+| Sahara Nord nach Süd | 8 | 87 (86 bis 88) |  | 99,4 | 0,1 | 0 | 0,5 | 11,7 | 29,7 | Angriff 1 |
+| Ténéré | 5 | 29 (28 bis 31) | 10 bis 11 | 100 | 0 | 0 | 0,2 | 3,8 | 24,3 |  |
+| Ténéré | 8 | 24 (24 bis 25) | 10 bis 11 | 100 | 0 | 0 | 0,2 | 2,9 | 29 |  |
+| Gobi | 5 | 93 (89 bis 103) |  | 99,4 | 0,1 | 0 | 4,8 | 11,3 | 25,7 | Ertrunken 1 |
+| Gobi | 8 | 79 (76 bis 88) |  | 99,4 | 0,1 | 0 | 3,9 | 9,5 | 30,2 | Ertrunken 1 |
+| Taklamakan | 5 | 58 (57 bis 62) | 59 | 90,5 | 0,5 | 0 | 1,3 | 2,9 | 22,2 | Durst 4 |
+| Taklamakan | 8 | 53 (53 bis 56) | 59 | 98,5 | 0 | 0 | 1,2 | 6,5 | 27,1 |  |
+| Thar | 5 | 23 (23 bis 26) |  | 100 | 0 | 0 | 0,5 | 2,8 | 24,3 |  |
+| Thar | 8 | 19 (19 bis 21) |  | 99,5 | 0 | 0 | 0,4 | 1,9 | 29,1 |  |
+| Amazonas zu Fuß | 5 | 934 (927 bis 982) | 860 | 84,4 | 3,1 | 9 | 0 | 124,2 | 7,7 | Angriff 7, Ertrunken 15, Sturz 3 |
+| Amazonas zu Fuß | 8 | 745 (743 bis 764) | 860 | 92 | 1,5 | 4,5 | 0 | 101,8 | 9,6 | Ertrunken 7, Angriff 4, Sturz 1 |
+| Grand Canyon | 5 | 3 (3 bis 5) |  | 100 | 0 | 0 | 0,2 | 0 | 21 |  |
+| Grand Canyon | 8 | 3 (3 bis 5) |  | 100 | 0 | 0 | 0,2 | 0 | 22,7 |  |
 
-Gerettet werden musste in diesen Läufen niemand, der Rest hat aufgegeben. Nordpol mit Können 5: Sie schaffen im Packeis nur 6 km am Tag und kehren fast alle um, weil das Essen nie reicht. Das ist glaubhaft, ohne Nachschub haben es in echt nur sehr gute Leute geschafft.
+Bei „Woran“ zählen Ertrunkene auch die, die im Packeis eingebrochen sind. Wer weder ankam noch starb oder gerettet wurde, hat aufgegeben. Nordpol mit Können 5: Sie schaffen im Packeis nur 6 km am Tag und kehren fast alle um, weil das Essen nie reicht. Das ist glaubhaft, ohne Nachschub haben es in echt nur sehr gute Leute geschafft.
+
+Gegenüber S8.1 fällt auf:
+
+- **Antarktis quer:** Mit Können 5 starben vorher 6 von 100, jetzt holt sie das Flugzeug.
+- **Sahara West nach Ost:** 1 statt 6 Tote von 100, weil sie jetzt auch zum Wasser vor ihnen gehen. Dafür geben mehr auf.
+- **Taklamakan mit Können 5:** 90 statt 99,5 % kommen durch, weil manchmal die Kamele sterben.
+- **Amazonas:** die gefährlichste Tour, durch die vielen Flüsse. Von 100 Leuten ertrinken 1 bis 2, und 5 bis 9 müssen gerettet werden.
+- **Südpol, Grönland quer, Ténéré, Thar, Grand Canyon:** in 200 Läufen kein Toter.
 
 Selbst nachrechnen: `MountainMaster.Tests abenteuer --zahl 200`, ein Lauf als Text `abenteuer --nur suedpol --koennen 5 --text`, Wetter `abenteuer --klima`.
 
-## Annahmen und Fragen
+## Neue Fragen aus S8.1b
 
 Das Konzept sagt dazu nichts. Gerechnet wird bis zur Entscheidung mit dem Vorschlag, wo nichts anderes dasteht.
 
 | Nr. | Worum es geht | Vorschlag |
 |---|---|---|
-| 1 | Für elf Gefahren der Karten gibt es keine Regel: Flüsse, Wildwasser, offenes Wasser, Drift, brechendes Eis, Lawinen, Steinschlag, steile Stellen, Eis am Weg, Tiere, Menschen. **Dort passiert zurzeit nichts** | Eine kleine Chance je Abschnitt und Stufe, dass etwas passiert, Lawinen, Steinschlag und brechendes Eis mit den Folgen vom Berg. Ein Fluss kostet einen Tag Umweg oder man geht hindurch und wird nass. Drift am Nordpol schiebt sie je Nacht ein paar Kilometer zurück. Tiere und Menschen nur als Szene |
-| 2 | Einen Verletzten auf dem Schlitten ziehen. Am Berg braucht es im Schnee 4 Helfer, im Flachen 6. Zu viert kann man also niemanden mitnehmen, der gar nicht mehr geht. **So wird gerechnet** | Auf Schnee und Eis mit Schlitten 2 Helfer, doppelt so lang |
+| 19 | Wie oft die elf Gefahren zuschlagen und wie schlimm es wird | Die Startwerte so lassen, bis das Wetter geeicht ist (U1 bis U4), dann noch einmal messen |
+| 20 | Fluss: fragt das Spiel jedes Mal? Am Amazonas liegt alle paar Tage einer im Weg | Ja bei jedem Fluss, aber in S8.2 eine Einstellung „immer außen herum“ oder „immer hindurch“ anbieten |
+| 21 | Wer ohne Kamele zweimal vom selben Brunnen losgeht und wieder umkehren muss, kommt zu Fuß nicht mehr weg | Er wartet 4 bis 12 Tage, dann kommen Hirten zum Tränken und nehmen ihn mit. Das Abenteuer ist gescheitert, aber niemand stirbt |
+| 22 | Wer die Last nicht mehr tragen kann, weil Kamele oder Leute fehlen | Sie lassen Essen zurück, aber nie mehr, als sie bis zum nächsten Ausweg entbehren können |
+| 23 | Ausgeraubt: wie viel ist weg? | Ein Drittel von Essen, Wasser, Medizin und Kamelen, in jedem zehnten Fall wird einer verletzt |
+| 24 | Ab wann fliegt jemand an die Pole? | Nordpol 1971 (erste Charterflüge ab Resolute), Südpol und Antarktis quer 1985 (steht so in der Karte) |
+| 25 | Auf Grönland kommt weiter niemand. In echt wurden 2010 bis 2012 rund 3 % der Gruppen auf dem Inlandeis ausgeflogen (williamcolgan.net) | Auch dort „selten“, ab dem Jahr, das eine kurze Recherche ergibt. **Zurzeit kommt niemand** |
+| 26 | Liegt in einer bewohnten Gegend einer fest, holt niemand Hilfe aus dem nächsten Dorf | Einer geht los und ist nach der doppelten Zeit mit Leuten zurück. **Zurzeit tragen sie ihn oder bleiben** |
+| 27 | Eisbären: Darf man ein Gewehr mitnehmen, und hilft es? | Gehört am Nordpol zur Ausrüstung, kostet und wiegt nichts Eigenes. Die Sätze gehen davon aus |
+| 28 | Die Namen der Orte kommen deutsch aus den Karten, etwa „Mittleres Packeis“, und stehen so in englischen Sätzen | Englische Namen in den Karten nachtragen, bevor S8.2 fertig wird |
+
+## Fragen aus S8.1, entschieden
+
+Alle gelten wie vorgeschlagen. 1, 2, 3, 13 und 18 sind mit S8.1b gebaut, von 4 fehlt noch der Preis der Kamele (S8.2).
+
+| Nr. | Worum es geht | Vorschlag |
+|---|---|---|
+| 1 | Für elf Gefahren der Karten gibt es keine Regel: Flüsse, Wildwasser, offenes Wasser, Drift, brechendes Eis, Lawinen, Steinschlag, steile Stellen, Eis am Weg, Tiere, Menschen. | Eine kleine Chance je Abschnitt und Stufe, dass etwas passiert, Lawinen, Steinschlag und brechendes Eis mit den Folgen vom Berg. Ein Fluss kostet einen Tag Umweg oder man geht hindurch und wird nass. Drift am Nordpol schiebt sie je Nacht ein paar Kilometer zurück. Tiere und Menschen nur als Szene |
+| 2 | Einen Verletzten auf dem Schlitten ziehen. Am Berg braucht es im Schnee 4 Helfer, im Flachen 6. Zu viert kann man also niemanden mitnehmen, der gar nicht mehr geht. | Auf Schnee und Eis mit Schlitten 2 Helfer, doppelt so lang |
 | 3 | Mit Kamelen gilt dasselbe | Ein Kamel trägt einen Verletzten statt 150 kg |
 | 4 | Preis, Futter und Tod von Kamelen fehlen, sie kosten und verbrauchen nichts | Preis je Kamel und Tag in S8.2, Futter und Wasser am Brunnen, ohne Wasser sterben sie nach rund 10 Tagen |
 | 5 | Gewicht von Schlitten und Ski fehlt | Nicht eigens zählen, es steckt im dreimal so viel |
@@ -91,49 +137,21 @@ Das Konzept sagt dazu nichts. Gerechnet wird bis zur Entscheidung mit dem Vorsch
 | 17 | Zum Südpol kommt man laut Recherche erst ab 1985, vorher fliegt dort niemand Bergsteiger hin | Das Spiel sagt es bei der Planung. Wer 1963 will, muss warten |
 | 18 | Rettung in der Antarktis und am Nordpol gibt es in der Tabelle nie | Ab den Jahren mit Flügen „selten“, sonst wie jetzt niemand |
 
-## Fehlende Sätze
+## Sätze
 
-Für alles, was es auch am Berg gibt, werden die vorhandenen Sätze benutzt. Sätze mit Bergwörtern (Wand, Gipfel, Grat und so weiter, Liste in `daten/abenteuer.json`) bleiben weg. Es fehlen die Sätze zu diesen Ereignissen, mit häufig viele Fassungen:
-
-| Kennung | Wann | Lücken | Häufig |
-|---|---|---|---|
-| `abenteuer.los` | Sie gehen am Start los, km ist die ganze Strecke | {ort}, {km} |  |
-| `abenteuer.tag_eis` | Ein ruhiger Tag auf Eis oder Schnee, km ist die Tagesstrecke | {km} | ja |
-| `abenteuer.tag_packeis` | Ein ruhiger Tag im Packeis | {km} | ja |
-| `abenteuer.tag_wueste` | Ein ruhiger Tag in der Wüste | {km} | ja |
-| `abenteuer.tag_dschungel` | Ein ruhiger Tag im Dschungel | {km} | ja |
-| `abenteuer.tag_land` | Ein ruhiger Tag über Geröll, Fels oder auf einem Weg | {km} | ja |
-| `abenteuer.kurzer_tag` | Sie hören früher auf, weil einer nicht mehr kann | {wer}, {km} | ja |
-| `abenteuer.abschnitt` | Der Boden ändert sich, ein neuer Abschnitt beginnt | {km} |  |
-| `abenteuer.ort` | Sie kommen an einem Punkt mit Namen vorbei | {ort} |  |
-| `abenteuer.nachschub` | Der bestellte Nachschub liegt da, tage ist, wie lange er reicht | {ort}, {tage} |  |
-| `abenteuer.dorf` | Ein Dorf, sie bekommen Essen | {tage} | ja |
-| `abenteuer.brunnen` | Ein Brunnen, die Kanister sind wieder voll |  | ja |
-| `abenteuer.wasser_knapp` | Das Wasser reicht nicht bis zum nächsten Brunnen |  |  |
-| `abenteuer.wasser_leer` | Kein Wasser mehr |  |  |
-| `abenteuer.sandsturm` | Sturm in der Wüste, sie bleiben liegen |  | ja |
-| `abenteuer.nachts_gehen` | Es ist zu heiß, ab jetzt gehen sie in der Nacht los |  |  |
-| `abenteuer.zweimal_gehen` | Die Last ist zu schwer, sie holen den Rest nach und gehen das Stück mehrmals |  |  |
-| `abenteuer.zieht_ihn` | Sie bringen einen mit, der nicht mehr gehen kann, zahl ist, wie viele helfen | {zahl} |  |
-| `abenteuer.aufgeben` | Sie geben auf und gehen zum nächsten Ort, von dem man wegkommt | {wer}, {ort} |  |
-| `abenteuer.aufgegeben` | Sie sind dort, das Abenteuer ist vorbei | {ort}, {tage} |  |
-| `abenteuer.halb` | Die Hälfte der Strecke ist geschafft |  |  |
-| `abenteuer.letzter_tag` | Heute können sie ankommen |  |  |
-| `abenteuer.ziel` | Sie sind am Ziel | {ort}, {tage} |  |
-| `abenteuer.erste` | Sie sind die Ersten, die das je geschafft haben | {ort} |  |
-
-Dazu wären eigene Fassungen gut für Nebel, Hitze und Zelt in der Wüste, denn die vom Berg klingen dort manchmal fremd.
+Für alles, was es auch am Berg gibt, werden weiter die vorhandenen Sätze benutzt. Sätze mit Bergwörtern (Wand, Gipfel, hinunter und so weiter, Liste in `daten/abenteuer.json`) bleiben weg. Wo danach zu wenig übrig war, gibt es eigene unter `abenteuer.berg_...`. Die Liste aller Ereignisse mit Anlass und Lücken steht in `kern/Abenteuer/Abenteuerereignis.cs`. Deutsch kommt mit S7.3, bis dahin zeigt auch das deutsche Spiel die englischen Sätze.
 
 ## Was die anderen brauchen
 
-- **S8.2 (Seiten).** `kern/Abenteuer/SpielkernAbenteuer.cs`: `Abenteuerliste`, `Abenteuerkarte(ziel)`, `AbenteuerAb` (ab wann man hinkommt), `BeginneAbenteuer`, `AbenteuerTag`, `AbenteuerBisEtwasPassiert`, `BeantworteAbenteuer`, `BeendeAbenteuer`. Offene Frage in `Abenteuer.Frage`, Sätze über `Abenteuererzaehler`. Gelände für die Ansicht mit `Abenteuerkarte.Kachel`.
+- **S8.2 (Seiten).** `kern/Abenteuer/SpielkernAbenteuer.cs`: `Abenteuerliste`, `Abenteuerkarte(ziel)`, `AbenteuerAb` (ab wann man hinkommt), `BeginneAbenteuer`, `AbenteuerTag`, `AbenteuerBisEtwasPassiert`, `BeantworteAbenteuer`, `BeendeAbenteuer`. Offene Frage in `Abenteuer.Frage`, Bei einem Fluss steht in `Frage.Worum`, welches Ereignis es ist, die Wahlen heißen dann `Hindurch` und `Umweg`. Sätze über `Abenteuererzaehler`. Gelände für die Ansicht mit `Abenteuerkarte.Kachel`.
 - **Leben zuhause.** Kosten für Flüge, Nachschub und Kamele rechnet noch niemand. Rettungseinsätze stehen wie am Berg in `Einsaetze`.
 - **World Mode.** Andere Leute können ein Abenteuer ohne Spieler machen, es braucht dafür nur ein eigenes `Abenteuer`.
 
 ## Geändert in fremden Ordnern
 
-- `kern/Bewegung`: Packeis und Dschungel als Boden, Zahlen in `daten/bewegung.json` und `daten/koerper.json`.
-- `kern/Koerper`: Wetter ohne Berg (`Umgebung.Von`), ab wann Hunger schwer ist (`HungerSchwerAb`).
+- `kern/Bewegung`: Packeis und Dschungel als Boden, Zahlen in `daten/bewegung.json` und `daten/koerper.json`. Neu mit S8.1b zwei Ursachen für Unfälle, Wasser und Angriff.
+- `kern/Koerper`: Wetter ohne Berg (`Umgebung.Von`), ab wann Hunger schwer ist (`HungerSchwerAb`). Neu zwei Todesursachen, ertrunken und Angriff, mit Texten und je vier Sätzen in `berg.en.json`.
+- `kern/Texte.cs`, `kern/Bergtexte.cs`: lesen auch `abenteuer.en.json`.
 - `kern/Entscheiden/BergtourSpeicher.cs`: Leute laden geht auch ohne Welt am Berg.
 - `kern/Wert/Wertregeln.cs`: feste Werte der 20 Abenteuer, das gestrichene gibt es nicht.
 - `kern/Spielkern.cs`, `kern/Daten/daten_pflicht.json`: das Abenteuer im Spielstand, die neue Datei.
@@ -142,15 +160,8 @@ An den vorhandenen Rechnungen ändert sich dadurch nichts, die Vergleiche mit de
 
 ## Geprüft
 
-Zwölf neue Prüfungen in `kern.tests/Abenteuer/`, alle grün: Zahlen aus P344, alle 20 Karten, alle 20 von Anfang bis Ende, Dauer am Südpol, Speichern und Laden, Wert und Rekorde, Vorräte, Aufgeben, Spalten, Wahl des Spielers, Rettung, Ereignisse und Sätze. Sie brauchen die Karten aus `mountain-master-maps`, ohne sie fallen die meisten aus.
+25 Prüfungen in `kern.tests/Abenteuer/`, alle grün. Neu sind acht für die Gefahren (Fluss mit Frage, Speichern mitten am Fluss, Drift, Kamele, Schlitten und Kamel, Dschungel, Rettung an den Polen, Können hilft) und fünf für die Sätze (genug Fassungen, Form, keiner doppelt, in jeder Gegend mindestens zwei, jedes Ereignis bekommt einen). Sie brauchen die Karten aus `mountain-master-maps`, ohne sie fallen die meisten aus.
 
-Ein Gesamtlauf: 499 grün, 7 rot. Von den roten sind fünf behoben und einzeln nachgeprüft:
+Die Prüfung der Höhen in der Fränkischen Schweiz erwartet jetzt 1 m und ist grün.
 
-- Drei, weil neue Dateien aus der Recherche (`bergwerte`, `orte`, danach `erstbesteigungen`, `tote_bis_1962`) nicht in der Pflichtliste standen. Sie sind eingetragen.
-- Eine, weil die Sätze der Abenteuer noch fehlen. Die Prüfung kennt sie jetzt als offen.
-- Eine an der Liste der Gegenden, die nur rot ist, wenn das Kartenprojekt über MM_KARTEN eingebunden ist.
-
-**Zwei sind noch rot und gehören nicht zu S8.1:**
-
-- Seiten (S6): Die Probe mit zufälligen Klicks bricht bei `profil/aendern` ohne Angaben ab („Sequence contains no elements“). Vermutlich seit der letzten Änderung am Namen (35a78ea).
-- Höhen: Die Prüfung erwartet in der Fränkischen Schweiz ein Gelände mit 2 m, die neue Karte hat 1 m. Die Prüfung muss nachgezogen werden.
+Ein Gesamtlauf am Ende: 554 grün, 1 rot. **Die rote gehört nicht zu S8:** Die Probe der Seiten (S6) mit zufälligen Klicks bricht bei `profil/aendern` ohne Angaben ab („Sequence contains no elements“). Das stand schon im Bericht zu S8.1.

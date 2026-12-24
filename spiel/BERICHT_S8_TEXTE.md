@@ -1,35 +1,35 @@
-# Drei Abenteuer als Text (S8.1)
+# Fünf Abenteuer als Text (S8.1b)
 
-Aus dem Kern, ohne Spieler. Die Leute heißen A bis D. Englische Sätze sind die vorhandenen vom Berg. Wo es noch keinen Satz gibt, steht in eckigen Klammern, was dort hinkommt, dahinter die Zahlen dazu (Nummer des Orts, Kilometer oder Tage).
+Aus dem Kern, ohne Spieler, jetzt mit allen englischen Sätzen. Die Leute heißen A bis D. Die Namen der Orte kommen noch deutsch aus den Karten (Frage 28 in `spiel/BERICHT_S8.md`). Ruhige Tage sind zusammengefasst, im Spiel gibt es auch für sie einen Satz. Vom Amazonas stehen hier nur die ersten 180 Tage, der ganze Lauf hat über 600 Zeilen.
 
 ## Südpol
 
 ```
 Auf Skiern zum Südpol, Können 5, 1130 km, los am 01.11.1990
   4 Leute, 76 Rationen, 0 kg Wasser, 0 Kamele, Nachschub an 3 Orten
-Tag 1, km 28, Weiter: [Sie gehen am Start los, km ist die ganze Strecke: 0, 1130] [Sie kommen an einem Punkt mit Namen vorbei: 1]
+Tag 1, km 28, Weiter: Everybody checks the straps one more time. Then nobody can think of anything else to check, and you go. Aufstieg bei den Wilson-Nunatakern. A name on the map, and now it has a floor and a wind.
   1 ruhige Tage, 28 km
-Tag 3, km 83, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 2] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 82]
+Tag 3, km 83, Weiter: Messpunkt 80,6 Grad Süd. You had imagined it bigger. You fold the map over. The next piece has less on it.
 Tag 4, km 112, Weiter: It begins to snow. The first flakes always look harmless.
   3 ruhige Tage, 58 km
-Tag 8, km 200, Weiter: The next one ahead of you turns grey, then pale, then into a voice.
-Tag 9, km 222, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 3] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 200]
+Tag 8, km 200, Weiter: Everything turns white and near. Sounds come from the wrong side.
+Tag 9, km 222, Weiter: Messpunkt 81,6 Grad Süd. You stand there for a moment, because you ought to. Then you go on. What was behind you is done. What comes now does not care about that.
   6 ruhige Tage, 114 km
-Tag 16, km 360, Weiter: [Der bestellte Nachschub liegt da, tage ist, wie lange er reicht: 4, 12] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 353]
+Tag 16, km 360, Weiter: The supplies are here. Erster Nachschub bei 83 Grad. You had not quite believed it until you had your hands on them. 353 km of this lie ahead. You decide not to work it out in days.
   7 ruhige Tage, 179 km
-Tag 24, km 570, Weiter: [Die Hälfte der Strecke ist geschafft]
-Tag 25, km 596, Weiter: [Der bestellte Nachschub liegt da, tage ist, wie lange er reicht: 5, 14] [Sie kommen an einem Punkt mit Namen vorbei: 6] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 583]
+Tag 24, km 570, Weiter: From today there is less in front of you than behind you. You share out a piece of chocolate on the strength of it.
+Tag 25, km 596, Weiter: Fresh food, and somebody has put in a bar of chocolate that is not on the list. You put a cross on the map. Thiel Corner Skiway. A new stretch begins. It looks just as long as the old one.
 Tag 26, km 596, Aussitzen: The storm is here. You cannot stand up straight in it, so you stop trying.
   1 ruhige Tage, 0 km
-Tag 28, km 618, Weiter: It is the silence that you notice first. The storm is over.
+Tag 28, km 618, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there.
   4 ruhige Tage, 90 km
-Tag 33, km 731, Weiter: Everything turns white and near. Sounds come from the wrong side.
+Tag 33, km 731, Weiter: The next one ahead of you turns grey, then pale, then into a voice.
   3 ruhige Tage, 45 km
-Tag 37, km 799, Weiter: [Der bestellte Nachschub liegt da, tage ist, wie lange er reicht: 7, 21] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 796]
+Tag 37, km 799, Weiter: Dritter Nachschub bei 87 Grad. A few crates, a flag, and you are rich. From here on it is something else. You had just got used to the last bit.
   11 ruhige Tage, 201 km
-Tag 49, km 1024, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 8] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 1019]
+Tag 49, km 1024, Weiter: This has to be it. Letzter Breitengrad (89 Grad). There is nothing here to argue with. The ground is changing. Your feet notice it before you do.
   3 ruhige Tage, 90 km
-Tag 53, km 1130, Weiter: [Sie sind am Ziel: 10, 53]
+Tag 53, km 1130, Weiter: If nothing happens, you will be there today. You do not say it out loud. Day 53, and you have done it. You look round for somebody to tell.
 Ende nach 53 Tagen: AmZiel 4 von 4
   A Probe: Ansehen 210, Ruhm 0, 
   B Probe: Ansehen 210, Ruhm 0, 
@@ -37,852 +37,277 @@ Ende nach 53 Tagen: AmZiel 4 von 4
   D Probe: Ansehen 210, Ruhm 0,
 ```
 
+## Nordpol, Können 8
+
+```
+Auf Skiern zum Nordpol, Können 8, 767 km, los am 27.02.1990
+  4 Leute, 198 Rationen, 0 kg Wasser, 0 Kamele, Nachschub an 0 Orten
+Tag 1, km 21, Weiter: 767 km. You say the number out loud once and then not again. Ende des Schelfeises. You stand there for a moment, because you ought to. Then you go on. The ground is changing. Your feet notice it before you do. A crack as wide as a street, and the sea is looking out of it. Grey ice, quick steps, and nobody turns round. On the other side you all begin to talk at once.
+Tag 2, km 39, Weiter: Fog in the light of the lamp. You are walking in a small bright room that moves along with you.
+Tag 3, km 55, Weiter: You follow the edge until the two sides meet. One big step, and it was nothing.
+Tag 4, km 73, Weiter: There is a thin grey skin on the water. You poke it with your pole, and the pole goes through. It cracks behind you, not under you. That is the better order.
+  1 ruhige Tage, 18 km
+Tag 6, km 110, Weiter: Tracks as big as plates. They run along beside yours for a while.
+  2 ruhige Tage, 16 km
+Tag 9, km 145, Weiter: Everything turns white and near. Sounds come from the wrong side.
+Tag 10, km 162, Weiter: Zone der Presseisrücken. You had imagined it bigger. You fold the map over. The next piece has less on it.
+Tag 11, km 181, Weiter: 4 km lost, lying down. You did not even dream anything good.
+  1 ruhige Tage, 16 km
+Tag 13, km 207, Weiter: The ice has come apart. On the other side it goes on, just as white, just as if nothing were wrong. The ice bends under you like a mattress. You shuffle, you do not breathe, and then you are over. Open water. It was not here yesterday, but then neither were you. You go across one by one, flat and wide, like frogs. It holds.
+  1 ruhige Tage, 0 km
+Tag 15, km 219, Weiter: The ice has carried you north while you were asleep. 2 km, as a present.
+  3 ruhige Tage, 57 km
+Tag 19, km 294, Weiter: It begins to snow. The first flakes always look harmless.
+Tag 20, km 315, Weiter: Fog. You can see your boots, and you are thankful for the boots.
+  1 ruhige Tage, 0 km
+Tag 22, km 334, Weiter: The ice stops. In front of you there is black water, and it is steaming. Grey ice, quick steps, and nobody turns round. On the other side you all begin to talk at once.
+  2 ruhige Tage, 39 km
+Tag 25, km 377, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. There it is again, the way, as if nothing had happened. You were not even far off.
+Tag 26, km 394, Weiter: Mittleres Packeis. A name on the map, and now it has a floor and a wind. The middle. There is no sign, no line, nothing. You stop for a moment all the same.
+  2 ruhige Tage, 20 km
+Tag 29, km 426, Weiter: A crack as wide as a street, and the sea is looking out of it. It cracks behind you, not under you. That is the better order.
+  1 ruhige Tage, 20 km
+Tag 31, km 467, Weiter: The view is gone, and with it the way.
+Tag 32, km 486, Weiter: It snows. Your shoulders turn white, and the way ahead does too.
+Tag 33, km 502, Weiter: Further along the ice is thick and white again. You knock on it, and it sounds right. From here on it is something else. You had just got used to the last bit.
+  3 ruhige Tage, 40 km
+Tag 37, km 555, Weiter: There is a thin grey skin on the water. You poke it with your pole, and the pole goes through. The ice bends under you like a mattress. You shuffle, you do not breathe, and then you are over.
+Tag 38, km 571, Weiter: The ice has come apart. On the other side it goes on, just as white, just as if nothing were wrong. You go across one by one, flat and wide, like frogs. It holds.
+  1 ruhige Tage, 20 km
+Tag 40, km 604, Weiter: You put a cross on the map. Nördliches Packeis.
+  2 ruhige Tage, 20 km
+Tag 43, km 617, Aussitzen: You cannot see it, you cannot hear yourself in it, and you cannot stay here.
+  1 ruhige Tage, 0 km
+Tag 45, km 632, Weiter: It is the silence that you notice first. The storm is over. Open water. It was not here yesterday, but then neither were you. Grey ice, quick steps, and nobody turns round. On the other side you all begin to talk at once.
+  2 ruhige Tage, 41 km
+Tag 48, km 684, Weiter: The ice stops. In front of you there is black water, and it is steaming. It cracks behind you, not under you. That is the better order.
+  1 ruhige Tage, 20 km
+Tag 50, km 718, Weiter: It rains sideways. The front of you is wet, and the back of you is waiting its turn. A crack as wide as a street, and the sea is looking out of it. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner. The ice bends under you like a mattress. You shuffle, you do not breathe, and then you are over. There is a thin grey skin on the water. You poke it with your pole, and the pole goes through. You go across one by one, flat and wide, like frogs. It holds.
+  2 ruhige Tage, 21 km
+Tag 53, km 754, Weiter: The ice has come apart. On the other side it goes on, just as white, just as if nothing were wrong. Grey ice, quick steps, and nobody turns round. On the other side you all begin to talk at once. Open water. It was not here yesterday, but then neither were you. It cracks behind you, not under you. That is the better order.
+Tag 54, km 767, Weiter: Everything you could see a minute ago is being covered up. The last day. You catch yourself walking faster and make yourself stop it. A block has jammed itself into the crack. It wobbles, and it carries you. That was it. All of it, on your own two feet. You look down at them, and they do not look like much. You are the first. It does not feel like history, it feels like blisters.
+Ende nach 54 Tagen: AmZiel 4 von 4
+  A Probe: Ansehen 1750, Ruhm 500, Berg Erster mal 5
+  B Probe: Ansehen 1750, Ruhm 500, Berg Erster mal 5
+  C Probe: Ansehen 1750, Ruhm 500, Berg Erster mal 5
+  D Probe: Ansehen 1750, Ruhm 500, Berg Erster mal 5
+```
+
 ## Taklamakan
 
 ```
-Durch die Taklamakan, Können 5, 1255 km, los am 21.09.1993
+Durch die Taklamakan, Können 5, 1255 km, los am 20.09.1993
   4 Leute, 301 Rationen, 260 kg Wasser, 4 Kamele, Nachschub an 0 Orten
-Tag 1, km 18, Weiter: [Sie gehen am Start los, km ist die ganze Strecke: 0, 1255] There should be a way on here. There is no way on here. There it is again, the way, as if nothing had happened. You were not even far off.
-Tag 2, km 42, Weiter: Rain. First a few drops, then all of them. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  6 ruhige Tage, 120 km
-Tag 9, km 185, Weiter: The rain has found the back of your neck and settles in.
-Tag 10, km 209, Weiter: [Ein Brunnen, die Kanister sind wieder voll]
+Tag 1, km 24, Weiter: You turn round after ten minutes. You can still see where you slept. That will not last.
   3 ruhige Tage, 72 km
-Tag 14, km 281, Pause: The next one ahead of you turns grey, then pale, then into a voice.
-  4 ruhige Tage, 96 km
-Tag 19, km 401, Weiter: [Ein Brunnen, die Kanister sind wieder voll]
-Tag 20, km 425, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 1] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 420] One pole is bent and a seam has opened. The tent stands, and it looks tired.
+Tag 5, km 120, Weiter: The dust hangs in the air and does not come down. The sun is a coin, and you can look straight at it.
+Tag 6, km 144, Weiter: Rain. You put out everything that has a rim. A is wet through, and the lips are turning blue. B is dripping from every corner. C's clothes stick and flap. There is not a dry thread left on C. D is wet through, and the lips are turning blue.
   3 ruhige Tage, 48 km
-Tag 24, km 496, Weiter: Rain. First a few drops, then all of them. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
+Tag 10, km 215, Weiter: A hole in the ground with a tin lid on it. It is the best address for a week in any direction.
+  5 ruhige Tage, 120 km
+Tag 16, km 359, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear.
+  1 ruhige Tage, 24 km
+Tag 18, km 407, Weiter: You hear the water before you see it. It is a small sound, and everybody has stopped talking.
+Tag 19, km 407, Aussitzen: The wind is moving the whole country a little further to the west, and it has begun with your tea. C is doing better and has started complaining about the food.
+  1 ruhige Tage, 0 km
+Tag 21, km 431, Weiter: It is over. You dig out your boots, then the pot, then the rest. Mazar Tagh am Hotan-Fluss. You had imagined it bigger. You fold the map over. The next piece has less on it.
+  1 ruhige Tage, 24 km
+Tag 23, km 479, Weiter: Fog, in the desert. You lick it off the tin cans, and it is not even a joke.
+  3 ruhige Tage, 72 km
+Tag 27, km 574, Weiter: Tal des Keriya-Flusses. A name on the map, and now it has a floor and a wind. A new stretch begins. It looks just as long as the old one.
+Tag 28, km 598, Weiter: Camels can do without water for a long time. You have just found out how long.
+Tag 29, km 619, Weiter: There is something dead in the well, but not very. You boil it.
+Tag 30, km 642, Weiter: Half way. You are glad, and then you understand what it means. All of that, once more. D's insides are on strike. There is not much one can do, except leave the way clear.
+  2 ruhige Tage, 47 km
+Tag 33, km 705, Weiter: You go on, I'll just stay here. No? Then we'll all stay here. D looks through you when you speak. The answer comes much later. D is up again. A bit thin, a bit loud, all there.
+  1 ruhige Tage, 10 km
+Tag 35, km 736, Weiter: Three drops fall in the dust, and each makes a little crater. Then a few million follow. A is dripping from every corner. B's clothes stick and flap. There is not a dry thread left on B. C is wet through, and the lips are turning blue. D is dripping from every corner.
+Tag 36, km 754, Weiter: The haze has eaten the horizon. You walk by the compass and feel as if you were standing still. This isn't it. I've been hoping it was for a while now, and it isn't. You are back on your line. It was one dune further over the entire time.
+  1 ruhige Tage, 21 km
+Tag 38, km 797, Weiter: Mitte der Wüste bei Tazhong. For weeks it was a word, and in five minutes it will be behind you.
+Tag 39, km 818, Weiter: Full cans. For the first time in days you do not count the sips.
+  8 ruhige Tage, 182 km
+Tag 48, km 1023, Weiter: The cans are full, and the load is murder. Nobody complains.
+Tag 49, km 1047, Weiter: This has to be it. Östliches Dünenmeer. There is nothing here to argue with. The ground is changing. Your feet notice it before you do.
+Tag 50, km 1070, Weiter: D is doing better and has started complaining about the food.
+Tag 51, km 1094, Weiter: It is raining in the desert. You stand there with your mouth open, and all of you look silly. A's clothes stick and flap. There is not a dry thread left on A. B is wet through, and the lips are turning blue. C is dripping from every corner. D's clothes stick and flap. There is not a dry thread left on D.
+Tag 52, km 1115, Weiter: Everything is yellow and near. The dunes have gone, and with them everything you were steering by. Wait. We've gone wrong. I don't know where, but we've gone wrong. There are the old tracks again, half filled with sand. You could kiss them, and one of you does. D's insides are on strike. There is not much one can do, except leave the way clear.
   2 ruhige Tage, 48 km
-Tag 27, km 568, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 2] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 560]
-  2 ruhige Tage, 24 km
-Tag 30, km 616, Weiter: [Ein Brunnen, die Kanister sind wieder voll]
-Tag 31, km 640, Weiter: Everything turns white and near. Sounds come from the wrong side. [Die Hälfte der Strecke ist geschafft]
-  4 ruhige Tage, 71 km
-Tag 36, km 711, Aussitzen: [Sturm in der Wüste, sie bleiben liegen]
-Tag 37, km 735, Weiter: It is the silence that you notice first. The storm is over. The rain has found the back of your neck and settles in. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-  1 ruhige Tage, 24 km
-Tag 39, km 782, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 3]
-Tag 40, km 806, Weiter: [Ein Brunnen, die Kanister sind wieder voll] C's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 41, km 830, Weiter: Fog. You can see your boots, and you are thankful for the boots.
-Tag 42, km 854, Weiter: C is doing better and has started complaining about the food.
-  8 ruhige Tage, 143 km
-Tag 51, km 1020, Weiter: Up, down, left and right all look the same. Milk. [Ein Brunnen, die Kanister sind wieder voll]
-Tag 52, km 1044, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 4] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 1030]
-  7 ruhige Tage, 143 km
-Tag 60, km 1211, Weiter: [Ein Brunnen, die Kanister sind wieder voll]
-  1 ruhige Tage, 24 km
-Tag 62, km 1255, Weiter: [Ein Brunnen, die Kanister sind wieder voll] [Sie sind am Ziel: 5, 62] [Sie sind die Ersten, die das je geschafft haben: 5]
-Ende nach 62 Tagen: AmZiel 4 von 4
+Tag 55, km 1179, Weiter: D cannot go on. You stop here, after 16 km. I'm all right. Just let me stand here for a bit. Just stand.
+  1 ruhige Tage, 10 km
+Tag 57, km 1211, Weiter: You drink until your belly is tight as a drum, and then you fill the cans.
+  2 ruhige Tage, 22 km
+Tag 60, km 1255, Weiter: The rope has cut grooves into the stone rim, as deep as a finger. You are not the first ones who were thirsty here. You fall round each other's necks, and all of you smell dreadful. From now on it says in the books that it was you. The books will leave out the socks.
+Ende nach 60 Tagen: AmZiel 4 von 4
   A Probe: Ansehen 1000, Ruhm 125, Berg Erster mal 5
   B Probe: Ansehen 1000, Ruhm 125, Berg Erster mal 5
   C Probe: Ansehen 1000, Ruhm 125, Berg Erster mal 5
   D Probe: Ansehen 1000, Ruhm 125, Berg Erster mal 5
 ```
 
-## Amazonas zu Fuß
+## Taklamakan, wenn die Kamele sterben
 
 ```
-Zu Fuß am Amazonas entlang, Können 5, 6200 km, los am 30.03.2008
+Durch die Taklamakan, Können 5, 1255 km, los am 22.09.1993
+  4 Leute, 301 Rationen, 260 kg Wasser, 4 Kamele, Nachschub an 0 Orten
+Tag 1, km 24, Weiter: Everybody checks the straps one more time. Then nobody can think of anything else to check, and you go.
+  2 ruhige Tage, 48 km
+Tag 4, km 72, Aussitzen: You keep your eyes shut, and still there is grit in them.
+  1 ruhige Tage, 0 km
+Tag 6, km 72, Aussitzen: Somebody laughs about nothing. Then everybody does. That is what waiting does to people.
+Tag 7, km 96, Weiter: The sky is back, and it is as blue as if it had nothing to do with any of it.
+  3 ruhige Tage, 72 km
+Tag 11, km 191, Weiter: Rain. You put out everything that has a rim. In the morning there is one lying there with its neck stretched out, and it does not get up for you or for anybody. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
+Tag 12, km 184, Umkehren: Everything is yellow and near. The dunes have gone, and with them everything you were steering by. It will not be enough. You count again, in case it helps. A shakes a head that has been shaking for days. It is over, and you are getting out. You eat as much as you can, and the rest stays here. It is the most miserable feast of your life. A says that it is all right. You look at A, and then you put up the tent. I'm all right. Just let me stand here for a bit. Just stand. B is at the end. Every step is a separate piece of work. C sways. You take hold of a sleeve, just in case. D looks through you when you speak. The answer comes much later.
+Tag 13, km 195, Umkehren: You add up the water and then the days, and you do not like what comes out.
+Tag 14, km 200, Umkehren: Full cans. For the first time in days you do not count the sips. From now on there are half rations. You cut the biscuit very exactly. A talks about dumplings. For an hour now. A's insides are on strike. There is not much one can do, except leave the way clear. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
+Tag 15, km 199, Umkehren: The cans are light. This morning you would have been glad about that. You stand between two heaps, and both of them are yours. One is behind you, and it has to come too.
+  1 ruhige Tage, 1 km
+Tag 17, km 200, Umkehren: There is something dead in the well, but not very. You boil it. A is doing better and has started complaining about the food.
+Tag 18, km 199, Umkehren: From now on every sip is counted, and everybody watches the counting.
+Tag 19, km 200, Umkehren: Twice you have set off from here, and twice you have come back. Now you stay by the water and wait for somebody. The cans are full, and the load is murder. Nobody complains.
+Tag 20, km 200, Warten: The sand is walking today. You are staying where you are.
+Tag 21, km 200, Warten: It is quiet. Sand trickles out of your sleeves, and that is the loudest thing there is.
+  5 ruhige Tage, 0 km
+Tag 27, km 200, Warten: They came to water the herd, and they leave with you on top of it. Nobody asks what you wanted out here. It would be hard to explain.
+Ende nach 27 Tagen: Aufgegeben 4 von 4
+```
+
+## Amazonas zu Fuß, der Anfang
+
+```
+Zu Fuß am Amazonas entlang, Können 5, 6200 km, los am 02.04.2008
   4 Leute, 33 Rationen, 0 kg Wasser, 0 Kamele, Nachschub an 0 Orten
-Tag 1, km 0, Aussitzen: [Sie gehen am Start los, km ist die ganze Strecke: 0, 6200]
-  3 ruhige Tage, 23 km
-Tag 5, km 23, Aussitzen: The storm is here. You cannot stand up straight in it, so you stop trying.
-  1 ruhige Tage, 0 km
-Tag 7, km 23, Aussitzen: You lie side by side like spoons in a drawer. When one turns over, all turn over.
-  1 ruhige Tage, 0 km
-Tag 9, km 23, Aussitzen: From now on there are half rations. You cut the biscuit very exactly.
-Tag 10, km 32, Weiter: It is the silence that you notice first. The storm is over. The food is running out. You all know it, and everybody chews more slowly. The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 12, km 47, Weiter: Rain. First a few drops, then all of them. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  1 ruhige Tage, 8 km
-Tag 14, km 62, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 8 km
-Tag 17, km 78, Weiter: D is doing better and has started complaining about the food. [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 38 km
-Tag 24, km 125, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 26, km 140, Weiter: The rain has found the back of your neck and settles in.
-  4 ruhige Tage, 24 km
-Tag 31, km 172, Weiter: [Ein Dorf, sie bekommen Essen: 9]
+Tag 1, km 8, Weiter: You set off. For the first hour everything squeaks, rubs or slips, and you stop at every corner of yourself to put it right. You sit still and sweat. You stand up and sweat. You give up trying to find a difference. It is too hot. From now on you sleep by day and walk by night, like everything else around here with any sense.
   2 ruhige Tage, 15 km
-Tag 34, km 194, Weiter: There should be a way on here. There is no way on here. There it is again, the way, as if nothing had happened. You were not even far off.
-Tag 35, km 202, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
+Tag 4, km 31, Weiter: The path is a stream, the stream is a river, and the river you would rather not think about. A's clothes stick and flap. There is not a dry thread left on A. B is wet through, and the lips are turning blue. C is dripping from every corner. D's clothes stick and flap. There is not a dry thread left on D.
+Tag 5, km 39, Weiter: A pickup, six men, and a machine gun with a blanket over it. They want cigarettes. You wish you smoked.
   2 ruhige Tage, 8 km
-Tag 38, km 218, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 39, km 226, Weiter: Rain. First a few drops, then all of them.
-  5 ruhige Tage, 31 km
-Tag 45, km 265, Weiter: [Ein Dorf, sie bekommen Essen: 9]
+Tag 8, km 55, Weiter: They think you are out of your minds, and they fill your bags to the top.
+  1 ruhige Tage, 8 km
+Tag 10, km 70, Weiter: There is a snake lying on the way, and it is the same colour as the way. You see it with your foot already in the air.
+  4 ruhige Tage, 24 km
+Tag 15, km 102, Weiter: You sleep under a roof and wake up because it is so quiet without the tent.
+Tag 16, km 110, Weiter: There are tracks leading into the water, and on the other side they come out again. You follow the goats.
+  1 ruhige Tage, 8 km
+Tag 18, km 125, Weiter: What you took for a root pulls itself in and is gone.
+  1 ruhige Tage, 8 km
+Tag 20, km 141, Weiter: Men with rifles are sitting under a tree. They look at your boots, then at your faces, and wave you on.
+  1 ruhige Tage, 0 km
+Tag 22, km 149, Weiter: The heat is wet in here. You do not so much walk through it as swim. Everybody here has a cousin further on who will help you. You write down all the cousins.
   2 ruhige Tage, 15 km
-Tag 48, km 288, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 51, km 304, Pause: The rain has found the back of your neck and settles in.
-Tag 52, km 312, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 15 km
-Tag 55, km 331, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] A is up again. A bit thin, a bit loud, all there.
-Tag 56, km 337, Weiter: A is at the end. Every step is a separate piece of work.
-  2 ruhige Tage, 8 km
-Tag 59, km 353, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 60, km 360, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 62, km 375, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear. B sways. You take hold of a sleeve, just in case.
-Tag 63, km 380, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B is doing better and has started complaining about the food.
-  1 ruhige Tage, 5 km
-Tag 65, km 385, Pause: A is up again. A bit thin, a bit loud, all there.
-Tag 66, km 394, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 67, km 401, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 68, km 409, Weiter: Rain. First a few drops, then all of them.
-  2 ruhige Tage, 16 km
-Tag 71, km 424, Aussitzen: You shout, and the wind takes the words out of your mouth and throws them away.
-  1 ruhige Tage, 0 km
-Tag 73, km 424, Aussitzen: Somebody laughs about nothing. Then everybody does. That is what waiting does to people.
-  1 ruhige Tage, 0 km
-Tag 75, km 424, Aussitzen: Half portions. The soup is the same, only there is more water in it. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 76, km 424, Aussitzen: You lay out everything that is left in a row. It is a short row.
-Tag 77, km 424, Aussitzen: You are stuck. You listen to the wind and learn to tell its voices apart. There is nothing left. You turn the bag inside out, and that was supper.
-  1 ruhige Tage, 0 km
-Tag 79, km 433, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. [Ein Dorf, sie bekommen Essen: 9]
-Tag 80, km 439, Weiter: The rain has found the back of your neck and settles in. [Sie hören früher auf, weil einer nicht mehr kann: A, 6] A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-Tag 81, km 443, Weiter: A looks through you when you speak. The answer comes much later. I'm all right. Just let me stand here for a bit. Just stand. B's insides are on strike. There is not much one can do, except leave the way clear. C is at the end. Every step is a separate piece of work. D sways. You take hold of a sleeve, just in case.
-  2 ruhige Tage, 15 km
-Tag 84, km 463, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 86, km 471, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 87, km 479, Weiter: Rain. First a few drops, then all of them.
-  2 ruhige Tage, 15 km
-Tag 90, km 502, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 8 km
-Tag 93, km 518, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 95, km 526, Aussitzen: This is no longer weather, this is an attack. One pole is bent and a seam has opened. The tent stands, and it looks tired.
-  1 ruhige Tage, 0 km
-Tag 97, km 526, Aussitzen: Another day of waiting. You have told yourself all the stories, some of them twice.
-  2 ruhige Tage, 0 km
-Tag 100, km 534, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. The rain has found the back of your neck and settles in. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D. B's insides are on strike. There is not much one can do, except leave the way clear. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 102, km 549, Weiter: B looks through you when you speak. The answer comes much later.
-Tag 103, km 553, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B is up again. A bit thin, a bit loud, all there. D's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 13 km
-Tag 106, km 567, Pause: D is doing better and has started complaining about the food.
-Tag 107, km 575, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  3 ruhige Tage, 23 km
-Tag 111, km 605, Weiter: I'm all right. Just let me stand here for a bit. Just stand.
-Tag 112, km 610, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: D, 5]
-Tag 113, km 610, Pause: Rain. First a few drops, then all of them.
-Tag 114, km 618, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 115, km 626, Weiter: The next one ahead of you turns grey, then pale, then into a voice.
-  1 ruhige Tage, 8 km
-Tag 117, km 641, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 119, km 657, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] A is at the end. Every step is a separate piece of work.
-Tag 120, km 657, Pause: A is up again. A bit thin, a bit loud, all there.
-Tag 121, km 657, Aussitzen: The storm hits like a door. You hold on to whatever there is.
-  1 ruhige Tage, 0 km
-Tag 123, km 657, Aussitzen: You sleep, you doze, you turn over. It is not even noon. You will eat half of what you want, and that was already half of what you need. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 124, km 657, Aussitzen: You shake the gas. There is not much in there that answers.
-Tag 125, km 657, Aussitzen: The food is finished. You keep looking at the place where it used to be. D's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 127, km 665, Weiter: It is the silence that you notice first. The storm is over. D is doing better and has started complaining about the food. [Ein Dorf, sie bekommen Essen: 9]
-Tag 128, km 669, Weiter: The rain has found the back of your neck and settles in. [Sie hören früher auf, weil einer nicht mehr kann: D, 4] A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-Tag 129, km 674, Weiter: D sways. You take hold of a sleeve, just in case.
-Tag 130, km 681, Weiter: A stands still and turns round slowly. That is not a good sign. You know this place. You could kiss the ground, but it is wet.
+Tag 25, km 172, Weiter: It rains as if somebody had tipped out a lake. You can hear it coming through the leaves a minute before.
   3 ruhige Tage, 16 km
-Tag 134, km 705, Weiter: [Ein Dorf, sie bekommen Essen: 9]
+Tag 29, km 196, Weiter: You walk along the bank until the noise lets up. This is the place. Everybody gets over. The whole village walks along with you as far as the last house. Then you are on your own again.
+Tag 30, km 202, Weiter: It is like breathing through a warm sponge. There is water in the way. You look for a bridge out of sheer habit. You are over. You empty your boots, and there is a small fish in one of them.
   1 ruhige Tage, 8 km
-Tag 136, km 720, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  3 ruhige Tage, 24 km
-Tag 140, km 743, Pause: Everything turns white and near. Sounds come from the wrong side.
-Tag 141, km 751, Weiter: Rain. First a few drops, then all of them. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 143, km 767, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  4 ruhige Tage, 24 km
-Tag 148, km 798, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 149, km 806, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 1] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 800]
-  5 ruhige Tage, 32 km
-Tag 155, km 847, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 156, km 847, Aussitzen: You cannot see it, you cannot hear yourself in it, and you cannot stay here.
-  1 ruhige Tage, 0 km
-Tag 158, km 847, Aussitzen: In here it is damp, narrow, and still a great deal better than out there. C's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 160, km 847, Aussitzen: C is up again. A bit thin, a bit loud, all there.
-  1 ruhige Tage, 0 km
-Tag 162, km 847, Aussitzen: You wait. It is the hardest work there is, and nobody sees you do it.
-Tag 163, km 854, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there.
-  1 ruhige Tage, 8 km
-Tag 165, km 870, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 166, km 878, Weiter: The rain has found the back of your neck and settles in. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-Tag 167, km 886, Weiter: C looks through you when you speak. The answer comes much later. C is doing better and has started complaining about the food.
-Tag 168, km 887, Weiter: Wait. We've gone wrong. I don't know where, but we've gone wrong. All at once everything fits again. Up is up, and the way goes where it should. [Sie hören früher auf, weil einer nicht mehr kann: C, 1]
-  1 ruhige Tage, 0 km
-Tag 170, km 896, Weiter: Fog. You can see your boots, and you are thankful for the boots. [Ein Dorf, sie bekommen Essen: 9]
-Tag 171, km 904, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  5 ruhige Tage, 32 km
-Tag 177, km 936, Aussitzen: Everything that is loose goes flying. You take care not to be loose.
-  1 ruhige Tage, 0 km
-Tag 179, km 944, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. From now on there are half rations. You cut the biscuit very exactly. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 181, km 960, Weiter: Rain. First a few drops, then all of them. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-  3 ruhige Tage, 24 km
-Tag 185, km 984, Pause: B's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 186, km 993, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-Tag 187, km 1000, Weiter: I'm all right. Just let me stand here for a bit. Just stand. B is up again. A bit thin, a bit loud, all there.
-Tag 188, km 1005, Weiter: Up, down, left and right all look the same. Milk. [Sie hören früher auf, weil einer nicht mehr kann: B, 5]
-  1 ruhige Tage, 8 km
-Tag 190, km 1021, Weiter: The rain has found the back of your neck and settles in.
+Tag 32, km 218, Weiter: It rains upwards as well in here. You did not know that it could.
+Tag 33, km 226, Weiter: A steep bit. You lean into it, take small steps, and do not look at what is under them.
   2 ruhige Tage, 8 km
-Tag 193, km 1037, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  5 ruhige Tage, 40 km
-Tag 199, km 1077, Aussitzen: The storm is here. You cannot stand up straight in it, so you stop trying.
-  1 ruhige Tage, 0 km
-Tag 201, km 1077, Aussitzen: Outside is noise, inside is boredom. You are grateful for the boredom.
-Tag 202, km 1077, Aussitzen: Half portions. The soup is the same, only there is more water in it.
-Tag 203, km 1077, Aussitzen: It will not be enough. You count again, in case it helps.
-Tag 204, km 1077, Aussitzen: The last crumbs are gone. From now on you live on what is on your ribs. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 205, km 1077, Aussitzen: You check the food again. It is the same as an hour ago. B's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 206, km 1086, Weiter: It is the silence that you notice first. The storm is over. The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-Tag 207, km 1093, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 7]
-Tag 208, km 1097, Weiter: B is at the end. Every step is a separate piece of work. B is doing better and has started complaining about the food.
-Tag 209, km 1103, Weiter: Rain. First a few drops, then all of them. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  3 ruhige Tage, 16 km
-Tag 213, km 1127, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 218, km 1167, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 0 km
-Tag 220, km 1176, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  3 ruhige Tage, 24 km
-Tag 224, km 1207, Weiter: The rain has found the back of your neck and settles in. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-  2 ruhige Tage, 8 km
-Tag 227, km 1224, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 234, km 1272, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 241, km 1312, Aussitzen: You shout, and the wind takes the words out of your mouth and throws them away. B's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 243, km 1312, Aussitzen: The storm has all the time in the world. You have not. You will eat half of what you want, and that was already half of what you need.
-Tag 244, km 1312, Aussitzen: The food is running out. You all know it, and everybody chews more slowly. B is up again. A bit thin, a bit loud, all there.
-Tag 245, km 1312, Aussitzen: There is nothing left. You turn the bag inside out, and that was supper. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-  1 ruhige Tage, 0 km
-Tag 247, km 1312, Aussitzen: You lie side by side like spoons in a drawer. When one turns over, all turn over.
-Tag 248, km 1321, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
+Tag 36, km 242, Weiter: They ask where you have come from. You tell them. They ask again.
+Tag 37, km 249, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
   1 ruhige Tage, 8 km
-Tag 250, km 1336, Weiter: Rain. First a few drops, then all of them. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-  2 ruhige Tage, 16 km
-Tag 253, km 1359, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. A calls out from the side. That is it, over there. You had been too far across all this time.
-  1 ruhige Tage, 0 km
-Tag 255, km 1368, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 257, km 1383, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  4 ruhige Tage, 24 km
-Tag 262, km 1416, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 263, km 1416, Aussitzen: This is no longer weather, this is an attack.
-  1 ruhige Tage, 0 km
-Tag 265, km 1424, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  3 ruhige Tage, 24 km
-Tag 269, km 1456, Weiter: The rain has found the back of your neck and settles in.
-Tag 270, km 1459, Weiter: There should be a way on here. There is no way on here. Got it. Over here. Don't ask me how we got over there.
-  1 ruhige Tage, 0 km
-Tag 272, km 1467, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 273, km 1475, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 276, km 1499, Weiter: Rain. First a few drops, then all of them.
-  2 ruhige Tage, 8 km
-Tag 279, km 1516, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 282, km 1536, Weiter: A stands still and turns round slowly. That is not a good sign. There it is again, the way, as if nothing had happened. You were not even far off.
-  1 ruhige Tage, 8 km
-Tag 284, km 1553, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 0 km
-Tag 286, km 1561, Weiter: The rain has found the back of your neck and settles in. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 288, km 1577, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 16 km
-Tag 291, km 1597, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B sways. You take hold of a sleeve, just in case. B is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 293, km 1606, Weiter: The view is gone, and with it the way. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 296, km 1624, Weiter: Wait. We've gone wrong. I don't know where, but we've gone wrong. You know this place. You could kiss the ground, but it is wet.
-Tag 297, km 1633, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 8 km
-Tag 300, km 1649, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 307, km 1697, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 309, km 1705, Aussitzen: The storm hits like a door. You hold on to whatever there is.
-  1 ruhige Tage, 0 km
-Tag 311, km 1705, Aussitzen: Somebody laughs about nothing. Then everybody does. That is what waiting does to people.
-  3 ruhige Tage, 0 km
-Tag 315, km 1714, Weiter: It is the silence that you notice first. The storm is over. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 318, km 1737, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 319, km 1745, Weiter: Rain. First a few drops, then all of them. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-Tag 320, km 1753, Weiter: B looks through you when you speak. The answer comes much later. D's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 321, km 1753, Pause: B is up again. A bit thin, a bit loud, all there.
-Tag 322, km 1762, Weiter: D is doing better and has started complaining about the food. [Ein Dorf, sie bekommen Essen: 9]
-Tag 323, km 1769, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 325, km 1785, Weiter: A is up again. A bit thin, a bit loud, all there.
-Tag 326, km 1790, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] I'm all right. Just let me stand here for a bit. Just stand.
-  1 ruhige Tage, 8 km
-Tag 328, km 1798, Pause: The rain has found the back of your neck and settles in.
-Tag 329, km 1806, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 2] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 1800] A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 332, km 1830, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 8 km
-Tag 334, km 1844, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. All at once everything fits again. Up is up, and the way goes where it should.
-  1 ruhige Tage, 0 km
-Tag 336, km 1852, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 341, km 1892, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 0 km
-Tag 343, km 1901, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 346, km 1924, Weiter: Rain. First a few drops, then all of them.
-  3 ruhige Tage, 16 km
-Tag 350, km 1949, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 351, km 1957, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  3 ruhige Tage, 24 km
-Tag 355, km 1989, Weiter: The rain has found the back of your neck and settles in.
-  1 ruhige Tage, 0 km
-Tag 357, km 1997, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 359, km 2012, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] C is at the end. Every step is a separate piece of work.
-Tag 360, km 2017, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: C, 5] C is doing better and has started complaining about the food.
-  2 ruhige Tage, 14 km
-Tag 363, km 2031, Aussitzen: You cannot see it, you cannot hear yourself in it, and you cannot stay here.
-  1 ruhige Tage, 0 km
-Tag 365, km 2031, Aussitzen: You are stuck. You listen to the wind and learn to tell its voices apart.
-Tag 366, km 2031, Aussitzen: From now on there are half rations. You cut the biscuit very exactly.
-Tag 367, km 2031, Aussitzen: You lay out everything that is left in a row. It is a short row.
-Tag 368, km 2031, Aussitzen: The food is finished. You keep looking at the place where it used to be. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 369, km 2031, Aussitzen: Another day of waiting. You have told yourself all the stories, some of them twice.
-  2 ruhige Tage, 0 km
-Tag 372, km 2039, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 374, km 2055, Weiter: Rain. First a few drops, then all of them. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  4 ruhige Tage, 24 km
-Tag 379, km 2087, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 380, km 2095, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 382, km 2110, Weiter: D sways. You take hold of a sleeve, just in case.
-Tag 383, km 2115, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Sie hören früher auf, weil einer nicht mehr kann: D, 5] D is up again. A bit thin, a bit loud, all there.
-  1 ruhige Tage, 5 km
-Tag 385, km 2121, Aussitzen: Everything that is loose goes flying. You take care not to be loose.
-  1 ruhige Tage, 0 km
-Tag 387, km 2129, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 392, km 2169, Weiter: The rain has found the back of your neck and settles in.
-  1 ruhige Tage, 0 km
-Tag 394, km 2177, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 395, km 2183, Weiter: There should be a way on here. There is no way on here. A calls out from the side. That is it, over there. You had been too far across all this time.
-  1 ruhige Tage, 8 km
-Tag 397, km 2199, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 400, km 2215, Pause: Rain. First a few drops, then all of them.
-Tag 401, km 2224, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 406, km 2264, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 408, km 2272, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 409, km 2279, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] C looks through you when you speak. The answer comes much later. C is doing better and has started complaining about the food.
-Tag 410, km 2284, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: C, 5]
-Tag 411, km 2292, Weiter: The rain has found the back of your neck and settles in.
-  3 ruhige Tage, 16 km
-Tag 415, km 2317, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 420, km 2356, Weiter: A stands still and turns round slowly. That is not a good sign. Got it. Over here. Don't ask me how we got over there. B's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 422, km 2364, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 423, km 2372, Weiter: I'm all right. Just let me stand here for a bit. Just stand. B is up again. A bit thin, a bit loud, all there.
-Tag 424, km 2376, Weiter: Rain. First a few drops, then all of them. [Sie hören früher auf, weil einer nicht mehr kann: B, 5]
-  1 ruhige Tage, 8 km
-Tag 426, km 2384, Aussitzen: The storm is here. You cannot stand up straight in it, so you stop trying.
-  1 ruhige Tage, 0 km
-Tag 428, km 2384, Aussitzen: You sleep, you doze, you turn over. It is not even noon.
-Tag 429, km 2384, Aussitzen: A's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 431, km 2384, Aussitzen: Half portions. The soup is the same, only there is more water in it. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 432, km 2393, Weiter: It is the silence that you notice first. The storm is over. You shake the gas. There is not much in there that answers. The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] A is doing better and has started complaining about the food. [Ein Dorf, sie bekommen Essen: 9]
-Tag 433, km 2400, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 3]
-  1 ruhige Tage, 8 km
-Tag 435, km 2414, Weiter: The rain has found the back of your neck and settles in. Wait. We've gone wrong. I don't know where, but we've gone wrong. There it is again, the way, as if nothing had happened. You were not even far off. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-  3 ruhige Tage, 16 km
-Tag 439, km 2439, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 441, km 2454, Weiter: A is up again. A bit thin, a bit loud, all there.
-Tag 442, km 2459, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] A is at the end. Every step is a separate piece of work.
-  1 ruhige Tage, 8 km
-Tag 444, km 2474, Weiter: Rain. First a few drops, then all of them. This isn't it. I've been hoping it was for a while now, and it isn't. You know this place. You could kiss the ground, but it is wet.
-  1 ruhige Tage, 0 km
-Tag 446, km 2482, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 449, km 2506, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 16 km
-Tag 452, km 2522, Pause: D is doing better and has started complaining about the food.
-Tag 453, km 2530, Weiter: The next one ahead of you turns grey, then pale, then into a voice. [Ein Dorf, sie bekommen Essen: 9]
-Tag 454, km 2530, Weiter: The rain has found the back of your neck and settles in. There should be a way on here. There is no way on here. It was not to the left, and it is not to the right either.
-Tag 455, km 2534, Weiter: All at once everything fits again. Up is up, and the way goes where it should.
-  4 ruhige Tage, 24 km
-Tag 460, km 2566, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 461, km 2575, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 462, km 2583, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 464, km 2598, Weiter: D sways. You take hold of a sleeve, just in case. D is up again. A bit thin, a bit loud, all there.
-Tag 465, km 2603, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: D, 5]
-  1 ruhige Tage, 0 km
-Tag 467, km 2611, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 468, km 2620, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 470, km 2635, Weiter: Rain. First a few drops, then all of them.
-  4 ruhige Tage, 24 km
-Tag 475, km 2668, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 476, km 2676, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] A's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 478, km 2691, Weiter: A looks through you when you speak. The answer comes much later.
-Tag 479, km 2696, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] A is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 481, km 2705, Weiter: The rain has found the back of your neck and settles in.
-Tag 482, km 2713, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 487, km 2745, Pause: Everything turns white and near. Sounds come from the wrong side.
-  1 ruhige Tage, 8 km
-Tag 489, km 2761, Weiter: Rain. First a few drops, then all of them. [Ein Dorf, sie bekommen Essen: 9]
-Tag 490, km 2769, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  5 ruhige Tage, 32 km
-Tag 496, km 2810, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 497, km 2817, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 500, km 2841, Weiter: The rain has found the back of your neck and settles in.
-  2 ruhige Tage, 8 km
-Tag 503, km 2858, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 505, km 2871, Weiter: A stands still and turns round slowly. That is not a good sign. A calls out from the side. That is it, over there. You had been too far across all this time.
-  1 ruhige Tage, 8 km
-Tag 507, km 2887, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 8 km
-Tag 510, km 2903, Weiter: I'm all right. Just let me stand here for a bit. Just stand. D is up again. A bit thin, a bit loud, all there. [Ein Dorf, sie bekommen Essen: 9]
-Tag 511, km 2908, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: D, 5]
-Tag 512, km 2916, Weiter: Rain. First a few drops, then all of them.
-  3 ruhige Tage, 16 km
-Tag 516, km 2940, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 517, km 2948, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 519, km 2964, Weiter: The rain has found the back of your neck and settles in.
-  4 ruhige Tage, 24 km
-Tag 524, km 2997, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 525, km 3005, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 527, km 3020, Weiter: B is at the end. Every step is a separate piece of work. B is doing better and has started complaining about the food.
-Tag 528, km 3025, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5]
-  2 ruhige Tage, 8 km
-Tag 531, km 3042, Weiter: Rain. First a few drops, then all of them. A's insides are on strike. There is not much one can do, except leave the way clear. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 15 km
-Tag 534, km 3062, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] A sways. You take hold of a sleeve, just in case. A is up again. A bit thin, a bit loud, all there.
-  3 ruhige Tage, 14 km
-Tag 538, km 3084, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 540, km 3100, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 541, km 3107, Weiter: [Die Hälfte der Strecke ist geschafft]
-  2 ruhige Tage, 8 km
-Tag 544, km 3124, Weiter: The rain has found the back of your neck and settles in.
-Tag 545, km 3132, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  5 ruhige Tage, 32 km
-Tag 551, km 3172, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 552, km 3181, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 553, km 3188, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 555, km 3204, Weiter: C looks through you when you speak. The answer comes much later.
-Tag 556, km 3209, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: C, 5] C is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 558, km 3217, Weiter: Fog. You can see your boots, and you are thankful for the boots.
-Tag 559, km 3225, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 560, km 3233, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 563, km 3254, Weiter: Wait. We've gone wrong. I don't know where, but we've gone wrong. Got it. Over here. Don't ask me how we got over there.
-  2 ruhige Tage, 8 km
-Tag 566, km 3271, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  3 ruhige Tage, 24 km
-Tag 570, km 3302, Weiter: Up, down, left and right all look the same. Milk. [Sie kommen an einem Punkt mit Namen vorbei: 4] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 3300]
-Tag 571, km 3302, Pause: Rain. First a few drops, then all of them.
-Tag 572, km 3311, Weiter: A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-Tag 573, km 3318, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. There it is again, the way, as if nothing had happened. You were not even far off. [Ein Dorf, sie bekommen Essen: 9]
-Tag 574, km 3326, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 577, km 3350, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 578, km 3350, Pause: The rain has found the back of your neck and settles in.
-  1 ruhige Tage, 8 km
-Tag 580, km 3366, Weiter: C is up again. A bit thin, a bit loud, all there. [Ein Dorf, sie bekommen Essen: 9]
-Tag 581, km 3371, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: C, 5] I'm all right. Just let me stand here for a bit. Just stand.
-Tag 582, km 3379, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] B's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 584, km 3394, Weiter: B is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 586, km 3403, Weiter: The view is gone, and with it the way.
-Tag 587, km 3411, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 588, km 3418, Weiter: There should be a way on here. There is no way on here. You know this place. You could kiss the ground, but it is wet.
-  1 ruhige Tage, 8 km
-Tag 590, km 3434, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  3 ruhige Tage, 16 km
-Tag 594, km 3458, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 599, km 3490, Pause: The next one ahead of you turns grey, then pale, then into a voice.
-  1 ruhige Tage, 8 km
-Tag 601, km 3507, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 604, km 3530, Weiter: Rain. First a few drops, then all of them.
-  1 ruhige Tage, 8 km
-Tag 606, km 3538, Pause: C's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 608, km 3555, Weiter: C is up again. A bit thin, a bit loud, all there. [Ein Dorf, sie bekommen Essen: 9]
-Tag 609, km 3559, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: C, 5] C is at the end. Every step is a separate piece of work.
-Tag 610, km 3567, Weiter: Everything turns white and near. Sounds come from the wrong side.
-Tag 611, km 3575, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 612, km 3583, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 613, km 3583, Pause: The rain has found the back of your neck and settles in.
-Tag 614, km 3592, Weiter: B is doing better and has started complaining about the food.
-Tag 615, km 3600, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  3 ruhige Tage, 24 km
-Tag 619, km 3631, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 621, km 3640, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 622, km 3648, Weiter: D is up again. A bit thin, a bit loud, all there. [Ein Dorf, sie bekommen Essen: 9]
-Tag 623, km 3648, Aussitzen: You shout, and the wind takes the words out of your mouth and throws them away.
-  1 ruhige Tage, 0 km
-Tag 625, km 3648, Aussitzen: In here it is damp, narrow, and still a great deal better than out there.
-Tag 626, km 3656, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  4 ruhige Tage, 32 km
-Tag 631, km 3696, Weiter: Rain. First a few drops, then all of them.
-  1 ruhige Tage, 0 km
-Tag 633, km 3704, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 635, km 3720, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  4 ruhige Tage, 24 km
-Tag 640, km 3753, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 647, km 3801, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 649, km 3813, Weiter: The rain has found the back of your neck and settles in. A stands still and turns round slowly. That is not a good sign. All at once everything fits again. Up is up, and the way goes where it should.
-Tag 650, km 3820, Weiter: Wait. We've gone wrong. I don't know where, but we've gone wrong. A calls out from the side. That is it, over there. You had been too far across all this time.
-  3 ruhige Tage, 16 km
-Tag 654, km 3845, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 655, km 3853, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 658, km 3869, Aussitzen: This is no longer weather, this is an attack.
-  1 ruhige Tage, 0 km
-Tag 660, km 3869, Aussitzen: You wait. It is the hardest work there is, and nobody sees you do it.
-  2 ruhige Tage, 0 km
-Tag 663, km 3877, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. You will eat half of what you want, and that was already half of what you need. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 665, km 3893, Weiter: Rain. First a few drops, then all of them. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-  2 ruhige Tage, 16 km
-Tag 668, km 3917, Weiter: Fog. You can see your boots, and you are thankful for the boots.
-  1 ruhige Tage, 0 km
-Tag 670, km 3925, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 677, km 3972, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. Got it. Over here. Don't ask me how we got over there. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 679, km 3988, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 8 km
-Tag 681, km 4004, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 5] [Der Boden ändert sich, ein neuer Abschnitt beginnt: 4000]
-  1 ruhige Tage, 8 km
-Tag 683, km 4012, Aussitzen: The storm hits like a door. You hold on to whatever there is.
-  1 ruhige Tage, 0 km
-Tag 685, km 4012, Aussitzen: Outside is noise, inside is boredom. You are grateful for the boredom.
-Tag 686, km 4012, Aussitzen: From now on there are half rations. You cut the biscuit very exactly.
-Tag 687, km 4021, Weiter: It is the silence that you notice first. The storm is over. It will not be enough. You count again, in case it helps. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 690, km 4044, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 692, km 4060, Weiter: C sways. You take hold of a sleeve, just in case.
-Tag 693, km 4060, Pause: The rain has found the back of your neck and settles in. C is doing better and has started complaining about the food.
-Tag 694, km 4069, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 695, km 4077, Weiter: A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  2 ruhige Tage, 16 km
-Tag 698, km 4100, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 8 km
-Tag 701, km 4117, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 703, km 4133, Weiter: Rain. First a few drops, then all of them.
-Tag 704, km 4141, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 706, km 4157, Weiter: B looks through you when you speak. The answer comes much later. B is up again. A bit thin, a bit loud, all there.
-  1 ruhige Tage, 0 km
-Tag 708, km 4165, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 711, km 4181, Weiter: There should be a way on here. There is no way on here. There it is again, the way, as if nothing had happened. You were not even far off. A's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 712, km 4189, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 713, km 4197, Weiter: I'm all right. Just let me stand here for a bit. Just stand.
-Tag 714, km 4197, Pause: A is doing better and has started complaining about the food.
-Tag 715, km 4205, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 716, km 4205, Aussitzen: You cannot see it, you cannot hear yourself in it, and you cannot stay here.
-  1 ruhige Tage, 0 km
-Tag 718, km 4205, Aussitzen: You check the food again. It is the same as an hour ago.
-Tag 719, km 4213, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-  5 ruhige Tage, 40 km
-Tag 725, km 4253, Pause: The rain has found the back of your neck and settles in.
-Tag 726, km 4262, Weiter: A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D. [Ein Dorf, sie bekommen Essen: 9]
-Tag 727, km 4262, Weiter: A stands still and turns round slowly. That is not a good sign. You look for a long time and find nothing that helps you.
-Tag 728, km 4269, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] You know this place. You could kiss the ground, but it is wet. D's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 16 km
-Tag 731, km 4289, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: D, 5] D is at the end. Every step is a separate piece of work. D is up again. A bit thin, a bit loud, all there.
-Tag 732, km 4289, Pause: Rain. First a few drops, then all of them.
-  1 ruhige Tage, 8 km
-Tag 734, km 4306, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  5 ruhige Tage, 32 km
-Tag 740, km 4346, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 741, km 4354, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 742, km 4354, Aussitzen: Everything that is loose goes flying. You take care not to be loose.
-  1 ruhige Tage, 0 km
-Tag 744, km 4354, Aussitzen: The storm has all the time in the world. You have not.
-  3 ruhige Tage, 0 km
-Tag 748, km 4354, Aussitzen: You lie side by side like spoons in a drawer. When one turns over, all turn over.
-  2 ruhige Tage, 0 km
-Tag 751, km 4362, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it.
-  2 ruhige Tage, 16 km
-Tag 754, km 4386, Weiter: The rain has found the back of your neck and settles in. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-Tag 755, km 4394, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 8 km
-Tag 758, km 4411, Weiter: B is doing better and has started complaining about the food. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 15 km
-Tag 761, km 4434, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 16 km
-Tag 764, km 4450, Pause: Rain. First a few drops, then all of them.
-Tag 765, km 4459, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 766, km 4467, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 16 km
-Tag 769, km 4487, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Sie hören früher auf, weil einer nicht mehr kann: A, 5] A is up again. A bit thin, a bit loud, all there.
-Tag 770, km 4492, Weiter: A sways. You take hold of a sleeve, just in case.
-Tag 771, km 4492, Aussitzen: The storm is here. You cannot stand up straight in it, so you stop trying.
-  1 ruhige Tage, 0 km
-Tag 773, km 4501, Weiter: It is the silence that you notice first. The storm is over. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 775, km 4517, Weiter: The rain has found the back of your neck and settles in.
-  1 ruhige Tage, 8 km
-Tag 777, km 4533, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 8 km
-Tag 780, km 4549, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 783, km 4573, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 8 km
-Tag 785, km 4589, Weiter: D looks through you when you speak. The answer comes much later. D is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 787, km 4597, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 792, km 4637, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 0 km
-Tag 794, km 4646, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 796, km 4653, Aussitzen: You shout, and the wind takes the words out of your mouth and throws them away.
-  1 ruhige Tage, 0 km
-Tag 798, km 4653, Aussitzen: Somebody laughs about nothing. Then everybody does. That is what waiting does to people.
-  3 ruhige Tage, 0 km
-Tag 802, km 4653, Aussitzen: You are stuck. You listen to the wind and learn to tell its voices apart.
-Tag 803, km 4653, Aussitzen: Half portions. The soup is the same, only there is more water in it. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 804, km 4662, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. The food is running out. You all know it, and everybody chews more slowly. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue. [Ein Dorf, sie bekommen Essen: 9]
-  3 ruhige Tage, 24 km
-Tag 808, km 4694, Weiter: Rain. First a few drops, then all of them.
-  1 ruhige Tage, 8 km
-Tag 810, km 4702, Pause: A's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 811, km 4710, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 813, km 4722, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] I'm all right. Just let me stand here for a bit. Just stand. A is up again. A bit thin, a bit loud, all there.
-  1 ruhige Tage, 5 km
-Tag 815, km 4736, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 8 km
-Tag 818, km 4752, Weiter: The rain has found the back of your neck and settles in. [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 825, km 4801, Weiter: Up, down, left and right all look the same. Milk. [Ein Dorf, sie bekommen Essen: 9]
-Tag 826, km 4808, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  3 ruhige Tage, 24 km
-Tag 830, km 4832, Aussitzen: This is no longer weather, this is an attack.
-  1 ruhige Tage, 0 km
-Tag 832, km 4832, Aussitzen: Another day of waiting. You have told yourself all the stories, some of them twice.
-  1 ruhige Tage, 0 km
-Tag 834, km 4832, Aussitzen: You will eat half of what you want, and that was already half of what you need. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 835, km 4832, Aussitzen: You lay out everything that is left in a row. It is a short row.
-Tag 836, km 4832, Aussitzen: You sleep, you doze, you turn over. It is not even noon. The last crumbs are gone. From now on you live on what is on your ribs.
-Tag 837, km 4832, Aussitzen: C's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 838, km 4841, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. [Ein Dorf, sie bekommen Essen: 9]
-Tag 839, km 4845, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: C, 4] C is at the end. Every step is a separate piece of work.
-Tag 840, km 4847, Weiter: C is doing better and has started complaining about the food.
-Tag 841, km 4853, Weiter: Rain. First a few drops, then all of them. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-Tag 842, km 4861, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  2 ruhige Tage, 8 km
-Tag 845, km 4877, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 848, km 4901, Weiter: [Sie kommen an einem Punkt mit Namen vorbei: 6] B's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 849, km 4908, Weiter: Wait. We've gone wrong. I don't know where, but we've gone wrong. All at once everything fits again. Up is up, and the way goes where it should.
-Tag 850, km 4916, Weiter: B sways. You take hold of a sleeve, just in case.
-Tag 851, km 4916, Pause: B is up again. A bit thin, a bit loud, all there.
-Tag 852, km 4924, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 853, km 4932, Weiter: The rain has found the back of your neck and settles in.
-  2 ruhige Tage, 16 km
-Tag 856, km 4953, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5]
-Tag 857, km 4958, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] B looks through you when you speak. The answer comes much later.
-  1 ruhige Tage, 0 km
-Tag 859, km 4966, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 13 km
-Tag 862, km 4986, Weiter: The view is gone, and with it the way.
-Tag 863, km 4993, Weiter: Rain. First a few drops, then all of them. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-Tag 864, km 4999, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. A calls out from the side. That is it, over there. You had been too far across all this time.
-  1 ruhige Tage, 0 km
-Tag 866, km 5007, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 30 km
-Tag 871, km 5037, Aussitzen: The storm hits like a door. You hold on to whatever there is.
-  1 ruhige Tage, 0 km
-Tag 873, km 5037, Aussitzen: In here it is damp, narrow, and still a great deal better than out there.
-  1 ruhige Tage, 0 km
-Tag 875, km 5037, Aussitzen: From now on there are half rations. You cut the biscuit very exactly. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 876, km 5037, Aussitzen: You shake the gas. There is not much in there that answers. B is doing better and has started complaining about the food.
-Tag 877, km 5037, Aussitzen: You wait. It is the hardest work there is, and nobody sees you do it. There is nothing left. You turn the bag inside out, and that was supper.
-Tag 878, km 5045, Weiter: It is the silence that you notice first. The storm is over. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 880, km 5060, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 7] I'm all right. Just let me stand here for a bit. Just stand. B is at the end. Every step is a separate piece of work. C sways. You take hold of a sleeve, just in case. D looks through you when you speak. The answer comes much later.
-  1 ruhige Tage, 8 km
-Tag 882, km 5073, Weiter: The next one ahead of you turns grey, then pale, then into a voice. There should be a way on here. There is no way on here. Got it. Over here. Don't ask me how we got over there. A's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 883, km 5081, Weiter: The rain has found the back of your neck and settles in. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-Tag 884, km 5081, Pause: A is up again. A bit thin, a bit loud, all there.
-Tag 885, km 5089, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 887, km 5105, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  4 ruhige Tage, 24 km
-Tag 892, km 5138, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 893, km 5145, Weiter: Rain. First a few drops, then all of them. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-  5 ruhige Tage, 32 km
-Tag 899, km 5186, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 900, km 5194, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  5 ruhige Tage, 32 km
-Tag 906, km 5234, Weiter: A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner. [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 913, km 5282, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Ein Dorf, sie bekommen Essen: 9]
-Tag 914, km 5282, Aussitzen: You cannot see it, you cannot hear yourself in it, and you cannot stay here.
-  1 ruhige Tage, 0 km
-Tag 916, km 5282, Aussitzen: Outside is noise, inside is boredom. You are grateful for the boredom.
-  3 ruhige Tage, 0 km
-Tag 920, km 5282, Aussitzen: You check the food again. It is the same as an hour ago. A's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 921, km 5290, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there.
+Tag 39, km 264, Weiter: I'm all right. Just let me stand here for a bit. Just stand.
+Tag 40, km 269, Weiter: You take the load off D, and even without it nothing goes any more. D is up again. A bit thin, a bit loud, all there.
+Tag 41, km 274, Weiter: The river has breathed out in the night, and now it all hangs in the branches. C's insides are on strike. There is not much one can do, except leave the way clear.
+Tag 42, km 274, Pause: Rain again. You no longer look for shelter, you look for somewhere to put the matches.
+Tag 43, km 283, Weiter: Nothing dries, nothing moves, and the sweat runs into your eyes and stays there. By noon nobody can think in this heat. You start walking when the light goes, and the bats come along. You find a place with a gravel bank in the middle. Two short bits of water instead of one long one. The oldest person in the village looks at your feet and calls for hot water.
+Tag 44, km 290, Weiter: C sways. You take hold of a sleeve, just in case. C is doing better and has started complaining about the food.
+Tag 45, km 293, Weiter: I've got nothing left. I looked.
   1 ruhige Tage, 7 km
-Tag 923, km 5302, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: A, 5] I'm all right. Just let me stand here for a bit. Just stand. A is doing better and has started complaining about the food.
+Tag 47, km 305, Weiter: A river, right across your way. It is brown and quick, and it is not on the map like this. You go in. The water takes hold of your knees, then of your belt, and then you are out on the other side. Somebody with a gun asks where you are going. You tell the truth, and all of them laugh.
+  2 ruhige Tage, 7 km
+Tag 50, km 320, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear. Food for 9 days. You haggle a little, because it is expected of you.
+  1 ruhige Tage, 7 km
+Tag 52, km 333, Weiter: A is up again. A bit thin, a bit loud, all there.
+Tag 53, km 338, Weiter: You sit still and sweat. You stand up and sweat. You give up trying to find a difference. You turn over your boot in the morning, as you do every morning. This time something falls out and leaves. A cannot go on. You stop here, after 4 km.
+Tag 54, km 345, Weiter: The rain drums on the leaves so loudly that you have to shout, so you say nothing.
+  2 ruhige Tage, 8 km
+Tag 57, km 361, Weiter: You eat until it hurts, and then somebody brings the main course.
+  3 ruhige Tage, 22 km
+Tag 61, km 391, Weiter: For a while you use your hands as well. Then it lies back again, and you are walking.
+Tag 62, km 398, Weiter: A snake as thick as your arm is digesting something. It would like to be left alone, and so would you.
+  1 ruhige Tage, 0 km
+Tag 64, km 406, Weiter: One of them speaks for the others. You never saw them, says the one, and you agree at once. C is doing better and has started complaining about the food. A village. The dogs come first, then the children, then somebody with bread.
+  1 ruhige Tage, 8 km
+Tag 66, km 421, Weiter: The river spreads out here and gets shallow. You go across, and it only comes up to your knees.
+  2 ruhige Tage, 15 km
+Tag 69, km 443, Weiter: The path is a stream, the stream is a river, and the river you would rather not think about. A snake crosses in front of you. It takes a long time, because there is a lot of it.
+  1 ruhige Tage, 0 km
+Tag 71, km 451, Weiter: Somebody gives you a chair. You had forgotten what it is like to have something at your back.
+  6 ruhige Tage, 39 km
+Tag 78, km 498, Weiter: The heat is wet in here. You do not so much walk through it as swim. The sun has won. You leave the days to it and take the nights. The shop has got sardines, batteries and one pair of rubber boots. You take the sardines.
+Tag 79, km 506, Weiter: It rains as if somebody had tipped out a lake. You can hear it coming through the leaves a minute before. C's insides are on strike. There is not much one can do, except leave the way clear.
+Tag 80, km 514, Weiter: A dry little hiss from under the stone you wanted to sit on. You stay standing.
+  1 ruhige Tage, 7 km
+Tag 82, km 526, Weiter: C says that it is all right. You look at C, and then you put up the tent. C is at the end. Every step is a separate piece of work. C is up again. A bit thin, a bit loud, all there.
+  2 ruhige Tage, 5 km
+Tag 85, km 539, Weiter: People. You notice that you have been talking too loudly for days.
+  5 ruhige Tage, 39 km
+Tag 91, km 578, Pause: It rains upwards as well in here. You did not know that it could.
+Tag 92, km 586, Weiter: It lifts its head, it looks at your ankle, and it decides against it. You buy what there is. There is rice, and there is more rice.
+Tag 93, km 594, Weiter: This is a tax, they say. The tax is whatever they can carry. Half portions. The soup is the same, only there is more water in it. A licks out a tin that has been licked out before. B talks about dumplings. For an hour now. C licks out a tin that has been licked out before. D talks about dumplings. For an hour now.
+  1 ruhige Tage, 8 km
+Tag 95, km 610, Weiter: They have a rope across the track, and at the end of the rope there is a boy with a rifle. In the end the rope goes down.
+Tag 96, km 616, Weiter: You throw a stick in and watch it go. It goes very fast. Sideways, one foot, then the other foot, the pole on the upstream side. You are across, and everything is wet.
+  2 ruhige Tage, 8 km
+Tag 99, km 633, Weiter: It is like breathing through a warm sponge. They think you are out of your minds, and they fill your bags to the top.
+Tag 100, km 639, Weiter: The river has more water in it than anybody told you. You listen, and you hear stones rolling along the bottom. The water pushes at your hips like a crowd. You lean against it, and it lets you through.
+  2 ruhige Tage, 15 km
+Tag 103, km 662, Weiter: Something thin and green hangs in front of your face, and it is not a creeper.
+Tag 104, km 670, Weiter: Rain again. You no longer look for shelter, you look for somewhere to put the matches.
+  1 ruhige Tage, 0 km
+Tag 106, km 678, Weiter: You stand on the bank. The other side looks just like this one, only better. You are over. You empty your boots, and there is a small fish in one of them. You sleep under a roof and wake up because it is so quiet without the tent.
+  1 ruhige Tage, 8 km
+Tag 108, km 692, Weiter: There is water in the way. You look for a bridge out of sheer habit. You go in. The water takes hold of your knees, then of your belt, and then you are out on the other side.
+  2 ruhige Tage, 16 km
+Tag 111, km 715, Weiter: The rain drums on the leaves so loudly that you have to shout, so you say nothing.
+  1 ruhige Tage, 0 km
+Tag 113, km 722, Weiter: A river, right across your way. It is brown and quick, and it is not on the map like this. Sideways, one foot, then the other foot, the pole on the upstream side. You are across, and everything is wet. Everybody here has a cousin further on who will help you. You write down all the cousins.
+  4 ruhige Tage, 31 km
+Tag 118, km 761, Weiter: Nothing dries, nothing moves, and the sweat runs into your eyes and stays there. You turn the day round. At dusk you put on your boots and say good morning. The snake was in the shade first. You look for some other shade.
+  1 ruhige Tage, 0 km
+Tag 120, km 768, Weiter: The path is a stream, the stream is a river, and the river you would rather not think about. There are tracks leading into the water, and on the other side they come out again. You follow the goats. The whole village walks along with you as far as the last house. Then you are on your own again.
+Tag 121, km 776, Weiter: Steam comes out of the ground, out of the leaves, out of you.
+  1 ruhige Tage, 8 km
+Tag 123, km 791, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear.
+  1 ruhige Tage, 8 km
+Tag 125, km 806, Weiter: You sit still and sweat. You stand up and sweat. You give up trying to find a difference. This has to be it. Pucallpa. There is nothing here to argue with. The ground is changing. Your feet notice it before you do. You throw a stick in and watch it go. It goes very fast. The water pushes at your hips like a crowd. You lean against it, and it lets you through. A is doing better and has started complaining about the food.
+  1 ruhige Tage, 0 km
+Tag 127, km 815, Weiter: D's insides are on strike. There is not much one can do, except leave the way clear. They ask where you have come from. You tell them. They ask again.
+  1 ruhige Tage, 8 km
+Tag 129, km 830, Weiter: D looks through you when you speak. The answer comes much later.
+Tag 130, km 835, Weiter: D falls asleep in the middle of a sentence. You finish the day without the sentence. D is up again. A bit thin, a bit loud, all there.
   1 ruhige Tage, 5 km
-Tag 925, km 5316, Weiter: The rain has found the back of your neck and settles in. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-Tag 926, km 5324, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
+Tag 132, km 848, Weiter: The mist sits in the trees and drips. You cannot tell where the forest ends and the air begins.
   1 ruhige Tage, 0 km
-Tag 928, km 5333, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 929, km 5340, Weiter: B is up again. A bit thin, a bit loud, all there.
-Tag 930, km 5345, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B is at the end. Every step is a separate piece of work.
-Tag 931, km 5345, Aussitzen: Everything that is loose goes flying. You take care not to be loose.
-  1 ruhige Tage, 0 km
-Tag 933, km 5353, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it. The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 8 km
-Tag 935, km 5370, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 936, km 5378, Weiter: Rain. First a few drops, then all of them. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D.
-  3 ruhige Tage, 16 km
-Tag 940, km 5402, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-Tag 941, km 5402, Aussitzen: The storm is here. You cannot stand up straight in it, so you stop trying.
-  1 ruhige Tage, 0 km
-Tag 943, km 5402, Aussitzen: The storm has all the time in the world. You have not.
-Tag 944, km 5410, Weiter: It is the silence that you notice first. The storm is over. Half portions. The soup is the same, only there is more water in it. [Ein Dorf, sie bekommen Essen: 9]
-Tag 945, km 5418, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 16 km
-Tag 948, km 5439, Weiter: [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B sways. You take hold of a sleeve, just in case. B is doing better and has started complaining about the food.
-  1 ruhige Tage, 5 km
-Tag 950, km 5444, Aussitzen: You shout, and the wind takes the words out of your mouth and throws them away. A's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 952, km 5444, Aussitzen: You lie side by side like spoons in a drawer. When one turns over, all turn over.
-Tag 953, km 5444, Aussitzen: You will eat half of what you want, and that was already half of what you need. A is up again. A bit thin, a bit loud, all there.
-Tag 954, km 5444, Aussitzen: It will not be enough. You count again, in case it helps.
-Tag 955, km 5444, Aussitzen: The food is finished. You keep looking at the place where it used to be. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-Tag 956, km 5444, Aussitzen: Somebody laughs about nothing. Then everybody does. That is what waiting does to people.
-Tag 957, km 5453, Weiter: The wind drops, as if somebody had turned a tap. You look at each thing and wonder that it is still there. [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 960, km 5476, Weiter: The rain has found the back of your neck and settles in. A is dripping from every corner. B is wet through, and the lips are turning blue. C's clothes stick and flap. There is not a dry thread left on C. D is dripping from every corner.
-  3 ruhige Tage, 16 km
-Tag 964, km 5501, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 967, km 5524, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  3 ruhige Tage, 16 km
-Tag 971, km 5549, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 972, km 5549, Aussitzen: This is no longer weather, this is an attack.
-  1 ruhige Tage, 0 km
-Tag 974, km 5549, Aussitzen: You are stuck. You listen to the wind and learn to tell its voices apart.
-  3 ruhige Tage, 0 km
-Tag 978, km 5557, Weiter: The storm has moved on. It has left a lot of snow behind, and it did not ask where to put it.
-  4 ruhige Tage, 32 km
-Tag 983, km 5597, Weiter: Rain. First a few drops, then all of them. A is wet through, and the lips are turning blue. B's clothes stick and flap. There is not a dry thread left on B. C is dripping from every corner. D is wet through, and the lips are turning blue.
-  1 ruhige Tage, 0 km
-Tag 985, km 5606, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 987, km 5621, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 988, km 5629, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 8 km
-Tag 990, km 5642, Weiter: The rain has found the back of your neck and settles in. [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B is doing better and has started complaining about the food.
-  1 ruhige Tage, 0 km
-Tag 992, km 5642, Aussitzen: The storm hits like a door. You hold on to whatever there is.
-  1 ruhige Tage, 0 km
-Tag 994, km 5642, Aussitzen: Another day of waiting. You have told yourself all the stories, some of them twice. From now on there are half rations. You cut the biscuit very exactly.
-Tag 995, km 5642, Aussitzen: The food is running out. You all know it, and everybody chews more slowly.
-Tag 996, km 5642, Aussitzen: The last crumbs are gone. From now on you live on what is on your ribs. A talks about dumplings. For an hour now. B licks out a tin that has been licked out before. C talks about dumplings. For an hour now. D licks out a tin that has been licked out before.
-  1 ruhige Tage, 0 km
-Tag 998, km 5651, Weiter: It is the silence that you notice first. The storm is over. A's clothes stick and flap. There is not a dry thread left on A. B is dripping from every corner. C is wet through, and the lips are turning blue. D's clothes stick and flap. There is not a dry thread left on D. [Ein Dorf, sie bekommen Essen: 9]
+Tag 134, km 857, Weiter: The oldest person in the village looks at your feet and calls for hot water.
+Tag 135, km 864, Weiter: You walk along the bank until the noise lets up. This is the place. Everybody gets over.
   3 ruhige Tage, 23 km
-Tag 1002, km 5682, Weiter: Rain. First a few drops, then all of them.
-  2 ruhige Tage, 8 km
-Tag 1005, km 5699, Weiter: [Ein Dorf, sie bekommen Essen: 9]
+Tag 139, km 896, Weiter: A's insides are on strike. There is not much one can do, except leave the way clear.
+  1 ruhige Tage, 0 km
+Tag 141, km 904, Weiter: It rains as if somebody had tipped out a lake. You can hear it coming through the leaves a minute before. A is wet through, and the lips are turning blue. B is dripping from every corner. C's clothes stick and flap. There is not a dry thread left on C. D is wet through, and the lips are turning blue. A is doing better and has started complaining about the food. Food for 9 days. You haggle a little, because it is expected of you.
+Tag 142, km 912, Weiter: The river has more water in it than anybody told you. You listen, and you hear stones rolling along the bottom. You are over. You empty your boots, and there is a small fish in one of them.
+  5 ruhige Tage, 32 km
+Tag 148, km 952, Weiter: White between the trunks. The next tree steps forward only when you are about to walk into it. You eat until it hurts, and then somebody brings the main course.
+Tag 149, km 960, Weiter: It rains upwards as well in here. You did not know that it could.
+  5 ruhige Tage, 32 km
+Tag 155, km 1000, Weiter: A village. The dogs come first, then the children, then somebody with bread.
+Tag 156, km 1008, Weiter: The heat is wet in here. You do not so much walk through it as swim. It is too hot. From now on you sleep by day and walk by night, like everything else around here with any sense. There is a shed skin across the path, thin as paper and longer than you are.
   1 ruhige Tage, 8 km
-Tag 1007, km 5714, Weiter: B's insides are on strike. There is not much one can do, except leave the way clear.
-  2 ruhige Tage, 16 km
-Tag 1010, km 5735, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Sie hören früher auf, weil einer nicht mehr kann: B, 5] B is up again. A bit thin, a bit loud, all there.
-  1 ruhige Tage, 0 km
-Tag 1012, km 5744, Weiter: The rain has found the back of your neck and settles in. [Ein Dorf, sie bekommen Essen: 9]
-  4 ruhige Tage, 32 km
-Tag 1017, km 5783, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 0 km
-Tag 1019, km 5792, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 1021, km 5807, Weiter: Rain. First a few drops, then all of them.
-  2 ruhige Tage, 16 km
-Tag 1024, km 5832, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  1 ruhige Tage, 0 km
-Tag 1026, km 5840, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  3 ruhige Tage, 24 km
-Tag 1030, km 5870, Weiter: A stands still and turns round slowly. That is not a good sign. There it is again, the way, as if nothing had happened. You were not even far off.
-Tag 1031, km 5878, Weiter: C's insides are on strike. There is not much one can do, except leave the way clear. D's insides are on strike. There is not much one can do, except leave the way clear.
-  1 ruhige Tage, 0 km
-Tag 1033, km 5886, Weiter: C is doing better and has started complaining about the food. D is up again. A bit thin, a bit loud, all there. [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 1035, km 5902, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
-  3 ruhige Tage, 24 km
-Tag 1039, km 5926, Pause: The rain has found the back of your neck and settles in.
-Tag 1040, km 5934, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  6 ruhige Tage, 40 km
-Tag 1047, km 5983, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  1 ruhige Tage, 8 km
-Tag 1049, km 5993, Weiter: Wait. We've gone wrong. I don't know where, but we've gone wrong. You know this place. You could kiss the ground, but it is wet. A's insides are on strike. There is not much one can do, except leave the way clear.
-Tag 1050, km 5999, Weiter: This isn't it. I've been hoping it was for a while now, and it isn't. All at once everything fits again. Up is up, and the way goes where it should.
-Tag 1051, km 6007, Weiter: A looks through you when you speak. The answer comes much later. A is doing better and has started complaining about the food.
-Tag 1052, km 6012, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Sie hören früher auf, weil einer nicht mehr kann: A, 5]
-  1 ruhige Tage, 0 km
-Tag 1054, km 6021, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 1057, km 6044, Weiter: Rain. First a few drops, then all of them.
-Tag 1058, km 6051, Weiter: There should be a way on here. There is no way on here. A calls out from the side. That is it, over there. You had been too far across all this time.
-  2 ruhige Tage, 8 km
-Tag 1061, km 6068, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-  2 ruhige Tage, 16 km
-Tag 1064, km 6091, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los]
+Tag 158, km 1024, Weiter: Rain again. You no longer look for shelter, you look for somewhere to put the matches.
   3 ruhige Tage, 16 km
-Tag 1068, km 6116, Weiter: [Ein Dorf, sie bekommen Essen: 9]
-Tag 1069, km 6124, Weiter: The rain has found the back of your neck and settles in. D's insides are on strike. There is not much one can do, except leave the way clear.
+Tag 162, km 1049, Weiter: Somebody gives you a chair. You had forgotten what it is like to have something at your back.
+  5 ruhige Tage, 40 km
+Tag 168, km 1089, Pause: The rain drums on the leaves so loudly that you have to shout, so you say nothing.
+Tag 169, km 1097, Weiter: A is dripping from every corner. B's clothes stick and flap. There is not a dry thread left on B. C is wet through, and the lips are turning blue. D is dripping from every corner. The shop has got sardines, batteries and one pair of rubber boots. You take the sardines.
   1 ruhige Tage, 8 km
-Tag 1071, km 6139, Weiter: D is up again. A bit thin, a bit loud, all there.
-Tag 1072, km 6144, Weiter: The heat makes you slow and stupid. You drink, and it comes straight out again. [Es ist zu heiß, ab jetzt gehen sie in der Nacht los] [Sie hören früher auf, weil einer nicht mehr kann: D, 5]
-  2 ruhige Tage, 8 km
-Tag 1075, km 6161, Weiter: [Ein Dorf, sie bekommen Essen: 8]
-  4 ruhige Tage, 32 km
-Tag 1080, km 6200, Weiter: [Sie sind am Ziel: 7, 1080] [Sie sind die Ersten, die das je geschafft haben: 7]
-Ende nach 1080 Tagen: AmZiel 4 von 4
-  A Probe: Ansehen 2450, Ruhm 500, Berg Erster mal 5
-  B Probe: Ansehen 2450, Ruhm 500, Berg Erster mal 5
-  C Probe: Ansehen 2450, Ruhm 500, Berg Erster mal 5
-  D Probe: Ansehen 2450, Ruhm 500, Berg Erster mal 5
+Tag 171, km 1113, Weiter: It is like breathing through a warm sponge.
+  4 ruhige Tage, 24 km
+Tag 176, km 1145, Weiter: People. You notice that you have been talking too loudly for days.
+  1 ruhige Tage, 8 km
+Tag 178, km 1161, Weiter: Nothing dries, nothing moves, and the sweat runs into your eyes and stays there.
+  4 ruhige Tage, 24 km
+...
+Ende nach 933 Tagen: AmZiel 4 von 4
 ```
