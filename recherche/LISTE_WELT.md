@@ -1346,7 +1346,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 230.1 Central Mexican Volcanoes, Nevado de Toluca (1 Ziele, 3 Einträge)
 
-- [ ] Nevado de Toluca (4680 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_NEVADO_DE_TOLUCA.json`
+- [x] Nevado de Toluca (4680 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_NEVADO_DE_TOLUCA.json`
 
 ### Stück 231.1 Central Mexican Volcanoes, La Malinche (1 Ziele, 2 Einträge)
 
@@ -1354,7 +1354,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 279.1 Colima Volcanic Complex (1 Ziele, 2 Einträge)
 
-- [ ] Nevado de Colima (4260 m), 2, `recherche/massiv_227/OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_NEVADA_NEVADO_DE_COLIMA.json`
+- [x] Nevado de Colima (4260 m), 2, `recherche/massiv_227/OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_NEVADA_NEVADO_DE_COLIMA.json`
 
 ### Stück 256.1 Black Canyon of the Gunnison (2 Ziele, 5 Einträge)
 

@@ -1,0 +1,887 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_NEVADA_NEVADO_DE_COLIMA",
+ "name": "Nevado de Colima",
+ "hoehe": 4260,
+ "lat": 19.56278,
+ "lon": -103.60833,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit, brüchige Laven und Schutt",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/nevado-de-colima-east-ridge/169955"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "El Picacho (Westgipfel)",
+   "lat": 19.56278,
+   "lon": -103.60833,
+   "z": 4260,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mexiconewsdaily.com/?p=131585"
+  },
+  {
+   "art": "ort",
+   "name": "La Joya",
+   "lat": 19.57461,
+   "lon": -103.59578,
+   "z": 3500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_DE_COLIMA_LA_JOYA_NORMAL_ROUTE",
+   "name": "Normalweg von La Joya (Südhang)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 (stellenweise 4)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schranke an der Parkstraße",
+     "lat": 19.57461,
+     "lon": -103.59578,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antennen des Zivilschutzes",
+     "lat": 19.57306,
+     "lon": -103.60203,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Pfads vor den Kehren",
+     "lat": 19.55801,
+     "lon": -103.60327,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang",
+     "lat": 19.56008,
+     "lon": -103.60833,
+     "z": 4040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraxelei unter dem Gipfel",
+     "lat": 19.56177,
+     "lon": -103.60872,
+     "z": 4190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrstraße zu den Antennen",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Straße zum Beginn des Pfads",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Markierter Pfad über den Südhang",
+     "von_z": 3850,
+     "bis_z": 4040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Sand und Blöcke am Südhang",
+     "von_z": 4040,
+     "bis_z": 4190,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Letzte 60 m Kraxelei",
+     "von_z": 4190,
+     "bis_z": 4260,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/ruta-normal-normal-route/157168",
+    "https://mexiconewsdaily.com/?p=131585",
+    "https://www.lonelyplanet.com/mexico/western-central-highlands/parque-nacional-volcan-nevado-de-colima/attractions"
+   ],
+   "offen": "Erstbegehung unbekannt. Höhen aus dem Raster geschätzt.",
+   "gesucht": [
+    "Nevado de Colima climbing route La Joya Picacho north ridge Arenal summit 4260 route description",
+    "Seite geöffnet: https://summitpost.org/ruta-normal-normal-route/157168 (Ruta normal)",
+    "Seite geöffnet: https://mexiconewsdaily.com/?p=131585 (Picacho)"
+   ]
+  },
+  {
+   "id": "ROUTE_NEVADO_DE_COLIMA_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "etwa II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 19.56925,
+     "lon": -103.60833,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Mitte",
+     "lat": 19.56601,
+     "lon": -103.60863,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Stufen am unteren Grat",
+     "von_z": 3900,
+     "bis_z": 4080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282"
+    },
+    {
+     "name": "Felsiger Grat zum Gipfel",
+     "von_z": 4080,
+     "bis_z": 4260,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282",
+    "https://summitpost.org/ruta-normal-normal-route/157168"
+   ],
+   "offen": "Für einen Nordgrat fand sich keine Beschreibung. Linie, Grad und Höhen aus dem Gelände geschätzt.",
+   "gesucht": [
+    "Nevado de Colima cara norte arista norte escalada Picacho ruta alpinistas primer ascenso",
+    "Nevado de Colima north ridge climb",
+    "Nevado de Colima climbing route La Joya Picacho north ridge",
+    "Seite geöffnet: https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282 (North Ridge gesucht)",
+    "Seite geöffnet: https://summitpost.org/ruta-normal-normal-route/157168 (keine Nordroute beschrieben)"
+   ]
+  },
+  {
+   "id": "MM_NEU_COLIMA_OSTGRAT",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "SummitPost-Autor und Gefährten (März 2002), Name nicht genannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 19.56278,
+     "lon": -103.60461,
+     "z": 4040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz (Plateau)",
+     "lat": 19.56278,
+     "lon": -103.60661,
+     "z": 4160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwäche links der Gratkante zum Absatz",
+     "von_z": 4040,
+     "bis_z": 4160,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nevado-de-colima-east-ridge/169955"
+    },
+    {
+     "name": "Leichter Fels zum Gipfel",
+     "von_z": 4160,
+     "bis_z": 4260,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nevado-de-colima-east-ridge/169955"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/nevado-de-colima-east-ridge/169955"
+   ],
+   "offen": "Als Begehung im März 2002 beschrieben, ob es die erste war, ist offen. Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/nevado-de-colima-east-ridge/169955 (East Ridge)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_COLIMA_WESTRINNE",
+   "name": "Westrinne direkt (West Chute Direct)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 bis 4",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schranke an der Parkstraße",
+     "lat": 19.57461,
+     "lon": -103.59578,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Pfads vor den Kehren",
+     "lat": 19.55801,
+     "lon": -103.60327,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne",
+     "lat": 19.56106,
+     "lon": -103.61015,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Rinne",
+     "lat": 19.56201,
+     "lon": -103.6095,
+     "z": 4160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg wie am Normalweg",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Querung zum Fuß der Rinne",
+     "von_z": 3850,
+     "bis_z": 4060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Steile Schuttrinne",
+     "von_z": 4060,
+     "bis_z": 4160,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Ausstieg mit Kletterstellen",
+     "von_z": 4160,
+     "bis_z": 4260,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ruta-normal-normal-route/157168"
+   ],
+   "offen": "Als Variante des Normalwegs beschrieben. Lage der Rinne geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/ruta-normal-normal-route/157168 (West Chute Direct)",
+    "Nevado de Colima West Chute direct scramble"
+   ]
+  },
+  {
+   "id": "MM_NEU_COLIMA_WESTGRAT",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt; im Dezember 2002 begangen",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kletterei, etwa III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 19.56278,
+     "lon": -103.6152,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Westgrat",
+     "lat": 19.56286,
+     "lon": -103.61062,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gratrücken",
+     "von_z": 3930,
+     "bis_z": 4100,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282"
+    },
+    {
+     "name": "Gratzacken zum Gipfel",
+     "von_z": 4100,
+     "bis_z": 4260,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282"
+   ],
+   "offen": "Nur eine Begehung des Westgrats am 30.12.2002 im Tourenbuch belegt. Linie, Grad und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282 (West ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_COLIMA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südhang",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 (stellenweise 4)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schranke an der Parkstraße",
+     "lat": 19.57461,
+     "lon": -103.59578,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antennen des Zivilschutzes",
+     "lat": 19.57306,
+     "lon": -103.60203,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Pfads vor den Kehren",
+     "lat": 19.55801,
+     "lon": -103.60327,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang",
+     "lat": 19.56008,
+     "lon": -103.60833,
+     "z": 4040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraxelei unter dem Gipfel",
+     "lat": 19.56177,
+     "lon": -103.60872,
+     "z": 4190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrstraße zu den Antennen",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Straße zum Beginn des Pfads",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Markierter Pfad über den Südhang",
+     "von_z": 3850,
+     "bis_z": 4040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Sand und Blöcke am Südhang",
+     "von_z": 4040,
+     "bis_z": 4190,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Letzte 60 m Kraxelei",
+     "von_z": 4190,
+     "bis_z": 4260,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/ruta-normal-normal-route/157168",
+    "https://mexiconewsdaily.com/?p=131585",
+    "https://www.lonelyplanet.com/mexico/western-central-highlands/parque-nacional-volcan-nevado-de-colima/attractions"
+   ],
+   "offen": "Normalweg, gleiche Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/ruta-normal-normal-route/157168 (normal route)",
+    "Nevado de Colima ruta normal La Joya"
+   ],
+   "gleich_wie": "ROUTE_NEVADO_DE_COLIMA_LA_JOYA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_COLIMA_ABSTIEG",
+   "name": "Abstieg über den Südhang",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 (stellenweise 4)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schranke an der Parkstraße",
+     "lat": 19.57461,
+     "lon": -103.59578,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antennen des Zivilschutzes",
+     "lat": 19.57306,
+     "lon": -103.60203,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Pfads vor den Kehren",
+     "lat": 19.55801,
+     "lon": -103.60327,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang",
+     "lat": 19.56008,
+     "lon": -103.60833,
+     "z": 4040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraxelei unter dem Gipfel",
+     "lat": 19.56177,
+     "lon": -103.60872,
+     "z": 4190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel El Picacho",
+     "lat": 19.56278,
+     "lon": -103.60833,
+     "z": 4260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrstraße zu den Antennen",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Straße zum Beginn des Pfads",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Markierter Pfad über den Südhang",
+     "von_z": 3850,
+     "bis_z": 4040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Sand und Blöcke am Südhang",
+     "von_z": 4040,
+     "bis_z": 4190,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    },
+    {
+     "name": "Letzte 60 m Kraxelei",
+     "von_z": 4190,
+     "bis_z": 4260,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-normal-normal-route/157168"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/ruta-normal-normal-route/157168",
+    "https://mexiconewsdaily.com/?p=131585",
+    "https://www.lonelyplanet.com/mexico/western-central-highlands/parque-nacional-volcan-nevado-de-colima/attractions"
+   ],
+   "offen": "Üblicher Abstieg auf dem Normalweg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/ruta-normal-normal-route/157168 (descent)",
+    "Seite geöffnet: https://summitpost.org/nevado-de-colima-east-ridge/169955 (descend south)"
+   ],
+   "gleich_wie": "ROUTE_NEVADO_DE_COLIMA_LA_JOYA_NORMAL_ROUTE"
+  }
+ ]
+}

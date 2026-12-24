@@ -1,0 +1,1133 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_NEVADO_DE_TOLUCA",
+ "name": "Nevado de Toluca",
+ "hoehe": 4680,
+ "lat": 19.10194,
+ "lon": -99.7675,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Dazit, stark zerfallen, viel Sand und Geröll",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pico del Fraile",
+   "lat": 19.10194,
+   "lon": -99.7675,
+   "z": 4680,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/nevado-de-toluca/150251"
+  },
+  {
+   "art": "huette",
+   "name": "Schutzhaus an der Schranke",
+   "lat": 19.12139,
+   "lon": -99.74417,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555"
+  },
+  {
+   "art": "markant",
+   "name": "Laguna de la Luna",
+   "lat": 19.10472,
+   "lon": -99.75944,
+   "z": 4220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/east-ridge-std/168272"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NEVADO_DE_TOLUCA_PASO_DEL_QUETZAL_CRATER_ROUTE",
+   "name": "Normalweg durch den Krater und über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 1 bis 3",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schutzhaus an der Mautschranke",
+     "lat": 19.12139,
+     "lon": -99.74417,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedrige Stelle im Kraterrand",
+     "lat": 19.112,
+     "lon": -99.755,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagune Laguna de la Luna",
+     "lat": 19.10472,
+     "lon": -99.75944,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Südrand",
+     "lat": 19.10028,
+     "lon": -99.76306,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kraterrand",
+     "von_z": 4050,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Hinunter in den Krater zur Laguna de la Luna",
+     "von_z": 4300,
+     "bis_z": 4220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Sand und Geröll zur Scharte im Südrand",
+     "von_z": 4220,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Dem Kraterrand entlang zum höchsten Punkt",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/east-ridge-std/168272",
+    "https://www.summitpost.org/nevado-de-toluca/150251"
+   ],
+   "offen": "Erstbegehung unbekannt. Der Weg geht zwischendurch vom Kraterrand runter in den Krater. Höhen aus dem Raster geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/east-ridge-std/168272 (East ridge std)",
+    "Nevado de Toluca Pico del Fraile route Arista del Sol Paso del Quetzal climbing crater rim traverse summitpost",
+    "Seite geöffnet: https://www.summitpost.org/nevado-de-toluca/150251 (routes)"
+   ]
+  },
+  {
+   "id": "MM_NEU_TOLUCA_NE_NORDGRAT",
+   "name": "Nordosthänge und Nordgrat (Arista de Humboldt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkhütte",
+     "lat": 19.12139,
+     "lon": -99.74417,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pass an der Arista de Humboldt",
+     "lat": 19.11361,
+     "lon": -99.755,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westende des Lago del Sol",
+     "lat": 19.10833,
+     "lon": -99.75778,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Grat",
+     "lat": 19.10444,
+     "lon": -99.7675,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg nach Südsüdwest zum Pass",
+     "von_z": 4050,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555"
+    },
+    {
+     "name": "Abstieg zum Lago del Sol",
+     "von_z": 4300,
+     "bis_z": 4220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555"
+    },
+    {
+     "name": "Steiles Geröll zur Gratscharte",
+     "von_z": 4220,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555"
+    },
+    {
+     "name": "Am Grat nach Süden",
+     "von_z": 4500,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555",
+    "https://www.summitpost.org/nevado-de-toluca/150251"
+   ],
+   "offen": "Zwischendurch geht es runter zum See. Koordinaten aus dem Raster geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555 (Northeast slopes and north ridge)"
+   ]
+  },
+  {
+   "id": "ROUTE_NEVADO_DE_TOLUCA_CRATER_RIM_TRAVERSE",
+   "name": "Komplette Kraterrand-Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, AD-, Klasse 4",
+   "grad_uiaa": "II",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg bei den Campanarios",
+     "lat": 19.10806,
+     "lon": -99.75556,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höherer Campanario",
+     "lat": 19.10083,
+     "lon": -99.75889,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrand",
+     "lat": 19.10056,
+     "lon": -99.76278,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pico del Águila",
+     "lat": 19.11222,
+     "lon": -99.76861,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Nordostrand",
+     "lat": 19.11556,
+     "lon": -99.76056,
+     "z": 4350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den ersten Campanario",
+     "von_z": 4350,
+     "bis_z": 4420,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    },
+    {
+     "name": "Gratstrecke zum Südrand",
+     "von_z": 4420,
+     "bis_z": 4450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    },
+    {
+     "name": "55-m-Aufschwung zum Pico del Fraile",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    },
+    {
+     "name": "Burkart, Ordóñez, Peschel zum Águila",
+     "von_z": 4680,
+     "bis_z": 4620,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    },
+    {
+     "name": "Auslaufender Grat zum Nordostrand",
+     "von_z": 4620,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/complete-rim-traverse/156088",
+    "https://www.summitpost.org/nevado-de-toluca/150251"
+   ],
+   "offen": "Rundtour, geht über den Gipfel und wieder runter. Lage der Zacken aus dem Raster geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/complete-rim-traverse/156088 (Complete rim traverse)",
+    "Nevado de Toluca rim traverse Campanarios Aguila class 4",
+    "Nevado de Toluca cresta del cráter travesía Pico del Fraile escalada"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_NEVADO_DE_TOLUCA_PICO_DEL_FRAILE_RIDGE",
+   "name": "Grat zum Pico del Fraile vom Südosten",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kraxelei, etwa II",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unterer Lagunenrand",
+     "lat": 19.10444,
+     "lon": -99.76028,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südöstlicher Kraterrand",
+     "lat": 19.1,
+     "lon": -99.75944,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Fraile",
+     "lat": 19.10056,
+     "lon": -99.76528,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll aus dem Krater",
+     "von_z": 4230,
+     "bis_z": 4420,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Zackiger Südostgrat",
+     "von_z": 4420,
+     "bis_z": 4560,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    },
+    {
+     "name": "Letzter Aufschwung",
+     "von_z": 4560,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/complete-rim-traverse/156088"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/complete-rim-traverse/156088",
+    "https://summitpost.org/east-ridge-std/168272"
+   ],
+   "offen": "Alter Listeneintrag ohne eigene Beschreibung. Als Grat vom Südosten auf den Fraile geschätzt, Linie, Grad und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/complete-rim-traverse/156088 (Pico de Fraile)",
+    "Pico del Fraile ridge climb Nevado de Toluca route",
+    "Nevado de Toluca arista Pico del Fraile escalada ruta",
+    "Seite geöffnet: https://summitpost.org/east-ridge-std/168272 (south rim)",
+    "Seite geöffnet: https://www.summitpost.org/nevado-de-toluca/150251 (Pico del Fraile)"
+   ]
+  },
+  {
+   "id": "MM_NEU_TOLUCA_NW_CERRO_PRIETO",
+   "name": "Nordwestgrat über den Cerro Prieto",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parque de los Venados",
+     "lat": 19.13056,
+     "lon": -99.795,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldrand",
+     "lat": 19.11889,
+     "lon": -99.77583,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cerro Prieto",
+     "lat": 19.11667,
+     "lon": -99.77139,
+     "z": 4320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestlicher Kraterrand",
+     "lat": 19.10972,
+     "lon": -99.77056,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-with-scale-on-cerro-prieto/1063502"
+    },
+    {
+     "name": "Grasland zum Cerro Prieto",
+     "von_z": 4100,
+     "bis_z": 4320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-with-scale-on-cerro-prieto/1063502"
+    },
+    {
+     "name": "Nordwestgrat zum Kraterrand",
+     "von_z": 4320,
+     "bis_z": 4500,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-with-scale-on-cerro-prieto/1063502"
+    },
+    {
+     "name": "Am Rand zum Pico del Fraile",
+     "von_z": 4500,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-ridge-with-scale-on-cerro-prieto/1063502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/northwest-ridge-with-scale-on-cerro-prieto/1063502"
+   ],
+   "offen": "Höhen 3700, 4100, 4320 und 4680 m belegt, Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/northwest-ridge-with-scale-on-cerro-prieto/1063502 (Northwest ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_TOLUCA_BAAL_DREAM",
+   "name": "Baal Dream (Felskamin beim Fraile)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Aarón Albarrán, Héctor Bretón, Fher Vilchis (Februar 2005)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8/5.9 A1, 45 m",
+   "grad_uiaa": "VI A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lagune Laguna del Sol",
+     "lat": 19.10833,
+     "lon": -99.75778,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Felsturms",
+     "lat": 19.10278,
+     "lon": -99.76583,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Turm",
+     "lat": 19.1025,
+     "lon": -99.76639,
+     "z": 4565,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Turm",
+     "von_z": 4220,
+     "bis_z": 4520,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/baal-dream/164918"
+    },
+    {
+     "name": "Kamin, zwei Seillängen",
+     "von_z": 4520,
+     "bis_z": 4565,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/baal-dream/164918"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/baal-dream/164918"
+   ],
+   "offen": "Kurze Route auf einen Felsturm unter dem höchsten Punkt. Lage des Turms geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/baal-dream/164918 (Baal Dream)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TOLUCA_MATA_Y_PATATA",
+   "name": "Mata y Patata (Nordseite)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2017,
+   "erstbegeher": "Diego Montaño, Sergio Almada, Carlos Petersen (September 2017)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11 X A1, 3 Seillängen",
+   "grad_uiaa": "5.11 X A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unter der Nordwand",
+     "lat": 19.10389,
+     "lon": -99.76694,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand",
+     "lat": 19.10306,
+     "lon": -99.76694,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Fels",
+     "von_z": 4500,
+     "bis_z": 4560,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Obere Seillängen zum höchsten Punkt",
+     "von_z": 4560,
+     "bis_z": 4680,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+   ],
+   "offen": "Nur Nordseite, Länge, Grad, Jahr und Erstbegeher belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/ (Mata y Patata)",
+    "Nevado de Toluca Mata y Patata 5.11 Montaño Almada 2017"
+   ]
+  },
+  {
+   "id": "MM_NEU_TOLUCA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Krater und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 1 bis 3",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schutzhaus an der Mautschranke",
+     "lat": 19.12139,
+     "lon": -99.74417,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedrige Stelle im Kraterrand",
+     "lat": 19.112,
+     "lon": -99.755,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagune Laguna de la Luna",
+     "lat": 19.10472,
+     "lon": -99.75944,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Südrand",
+     "lat": 19.10028,
+     "lon": -99.76306,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kraterrand",
+     "von_z": 4050,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Hinunter in den Krater zur Laguna de la Luna",
+     "von_z": 4300,
+     "bis_z": 4220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Sand und Geröll zur Scharte im Südrand",
+     "von_z": 4220,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Dem Kraterrand entlang zum höchsten Punkt",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/east-ridge-std/168272",
+    "https://www.summitpost.org/nevado-de-toluca/150251"
+   ],
+   "offen": "Gilt als üblicher leichter Weg, gleiche Linie (zwischendurch runter in den Krater).",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/east-ridge-std/168272 (standard)",
+    "Nevado de Toluca easiest route summit"
+   ],
+   "gleich_wie": "ROUTE_NEVADO_DE_TOLUCA_PASO_DEL_QUETZAL_CRATER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TOLUCA_ABSTIEG",
+   "name": "Abstieg durch den Krater",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 1 bis 3",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schutzhaus an der Mautschranke",
+     "lat": 19.12139,
+     "lon": -99.74417,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedrige Stelle im Kraterrand",
+     "lat": 19.112,
+     "lon": -99.755,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagune Laguna de la Luna",
+     "lat": 19.10472,
+     "lon": -99.75944,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Südrand",
+     "lat": 19.10028,
+     "lon": -99.76306,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico del Fraile",
+     "lat": 19.10194,
+     "lon": -99.7675,
+     "z": 4680,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kraterrand",
+     "von_z": 4050,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Hinunter in den Krater zur Laguna de la Luna",
+     "von_z": 4300,
+     "bis_z": 4220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Sand und Geröll zur Scharte im Südrand",
+     "von_z": 4220,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    },
+    {
+     "name": "Dem Kraterrand entlang zum höchsten Punkt",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-std/168272"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/east-ridge-std/168272",
+    "https://www.summitpost.org/nevado-de-toluca/150251"
+   ],
+   "offen": "Abstieg auf dem Normalweg (auch über das steile Geröll zur Laguna), Wegpunkte in Aufstiegsrichtung. Zwischendurch geht es runter in den Krater.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/east-ridge-std/168272 (descent)",
+    "Seite geöffnet: https://summitpost.org/northeast-slopes-and-north-ridge-route/1045555 (descent)"
+   ],
+   "gleich_wie": "ROUTE_NEVADO_DE_TOLUCA_PASO_DEL_QUETZAL_CRATER_ROUTE"
+  }
+ ]
+}
