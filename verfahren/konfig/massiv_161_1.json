@@ -1,0 +1,2200 @@
+{
+ "nr": 127,
+ "name": "Devils Tower",
+ "ordner": "massiv_127_devils_tower",
+ "stueck": "161.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  127
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32613,
+ "hoehen": [
+  "usa_1m",
+  "usa",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 284,
+ "gestein": {
+  "standard": "Weicher Sand- und Tonstein (Sundance-Formation)",
+  "fest": 3,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Flussaue",
+    "gestein": "Flussablagerungen",
+    "fest": 3,
+    "z": [
+     0,
+     1178
+    ]
+   },
+   {
+    "name": "Rote Hänge am Fluss",
+    "gestein": "Roter Ton- und Sandstein (Spearfish-Formation)",
+    "fest": 3,
+    "z": [
+     1178,
+     1215
+    ]
+   },
+   {
+    "name": "Weißes Band",
+    "gestein": "Gips",
+    "fest": 2,
+    "z": [
+     1215,
+     1222
+    ]
+   },
+   {
+    "name": "Hulett-Felsstufe",
+    "gestein": "Sandstein (Hulett)",
+    "fest": 1,
+    "z": [
+     1245,
+     1267
+    ]
+   },
+   {
+    "name": "Geröllfuß",
+    "gestein": "Blockschutt aus Phonolith",
+    "fest": 2,
+    "umkreis": [
+     44.59048,
+     -104.7152,
+     340
+    ],
+    "z": [
+     1285,
+     1400
+    ]
+   },
+   {
+    "name": "Turm",
+    "gestein": "Phonolith",
+    "fest": 0,
+    "umkreis": [
+     44.5905,
+     -104.7152,
+     200
+    ],
+    "z": [
+     1351,
+     1700
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Devils Tower",
+   "lat": 44.590516,
+   "lon": -104.715186,
+   "z": 1559,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_DEVILS_TOWER",
+   "suche_m": 60
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "res": 4,
+ "bild_res": 8,
+ "laserscan": [
+  "USGS_1M_13_x52y494_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_13_x52y495_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_13_x51y494_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_13_x51y495_WY_FEMA_East_2019_D19.tif"
+ ],
+ "hoehen_name": "USGS 3DEP Laserscan mit 1 m (2019), auf 4 m gemittelt",
+ "nadeln": [],
+ "lawine_faktor": 0,
+ "grenze_punkte": [
+  {
+   "name": "Punkt 1",
+   "lat": 44.5545,
+   "lon": -104.749
+  },
+  {
+   "name": "Punkt 2",
+   "lat": 44.561,
+   "lon": -104.7517
+  },
+  {
+   "name": "Punkt 3",
+   "lat": 44.568,
+   "lon": -104.7545
+  },
+  {
+   "name": "Punkt 4",
+   "lat": 44.575,
+   "lon": -104.757
+  },
+  {
+   "name": "Punkt 5",
+   "lat": 44.58,
+   "lon": -104.7575
+  },
+  {
+   "name": "Punkt 6",
+   "lat": 44.5852,
+   "lon": -104.7574
+  },
+  {
+   "name": "Punkt 7",
+   "lat": 44.5885,
+   "lon": -104.754
+  },
+  {
+   "name": "Punkt 8",
+   "lat": 44.591,
+   "lon": -104.7507
+  },
+  {
+   "name": "Punkt 9",
+   "lat": 44.59347,
+   "lon": -104.74625
+  },
+  {
+   "name": "Punkt 10",
+   "lat": 44.5957,
+   "lon": -104.744
+  },
+  {
+   "name": "Punkt 11",
+   "lat": 44.599,
+   "lon": -104.7415
+  },
+  {
+   "name": "Punkt 12",
+   "lat": 44.6024,
+   "lon": -104.741
+  },
+  {
+   "name": "Punkt 13",
+   "lat": 44.604,
+   "lon": -104.735
+  },
+  {
+   "name": "Punkt 14",
+   "lat": 44.6055,
+   "lon": -104.728
+  },
+  {
+   "name": "Punkt 15",
+   "lat": 44.6045,
+   "lon": -104.718
+  },
+  {
+   "name": "Punkt 16",
+   "lat": 44.6035,
+   "lon": -104.7125
+  },
+  {
+   "name": "Punkt 17",
+   "lat": 44.6035,
+   "lon": -104.707
+  },
+  {
+   "name": "Punkt 18",
+   "lat": 44.6035,
+   "lon": -104.701
+  },
+  {
+   "name": "Punkt 19",
+   "lat": 44.603,
+   "lon": -104.6955
+  },
+  {
+   "name": "Punkt 20",
+   "lat": 44.6,
+   "lon": -104.692
+  },
+  {
+   "name": "Punkt 21",
+   "lat": 44.596,
+   "lon": -104.689
+  },
+  {
+   "name": "Punkt 22",
+   "lat": 44.592,
+   "lon": -104.69
+  },
+  {
+   "name": "Punkt 23",
+   "lat": 44.588,
+   "lon": -104.691
+  },
+  {
+   "name": "Punkt 24",
+   "lat": 44.584,
+   "lon": -104.694
+  },
+  {
+   "name": "Punkt 25",
+   "lat": 44.58,
+   "lon": -104.6975
+  },
+  {
+   "name": "Punkt 26",
+   "lat": 44.5772,
+   "lon": -104.703
+  },
+  {
+   "name": "Punkt 27",
+   "lat": 44.575,
+   "lon": -104.709
+  },
+  {
+   "name": "Punkt 28",
+   "lat": 44.5725,
+   "lon": -104.7143
+  },
+  {
+   "name": "Punkt 29",
+   "lat": 44.5685,
+   "lon": -104.7155
+  },
+  {
+   "name": "Punkt 30",
+   "lat": 44.5645,
+   "lon": -104.717
+  },
+  {
+   "name": "Punkt 31",
+   "lat": 44.561,
+   "lon": -104.7195
+  },
+  {
+   "name": "Punkt 32",
+   "lat": 44.558,
+   "lon": -104.723
+  },
+  {
+   "name": "Punkt 33",
+   "lat": 44.5555,
+   "lon": -104.729
+  },
+  {
+   "name": "Punkt 34",
+   "lat": 44.5542,
+   "lon": -104.7345
+  },
+  {
+   "name": "Punkt 35",
+   "lat": 44.5535,
+   "lon": -104.7415
+  }
+ ],
+ "orte_korrektur": {
+  "Meadows, Band unter dem Gipfel": {
+   "lat": 44.590047,
+   "lon": -104.714823,
+   "z": 1503
+  },
+  "Teachers Lounge": {
+   "lat": 44.59119,
+   "lon": -104.714654,
+   "z": 1454
+  },
+  "Gipfel Devils Tower": {
+   "lat": 44.590516,
+   "lon": -104.715186,
+   "z": 1558
+  }
+ },
+ "wegpunkte_grund": "Laserscan 1 m, Beschreibungen bei Mountain Project, SummitPost und National Park Service",
+ "offen_punkte": [
+  "Die Linien der Routen folgen dem Laserscan und den Beschreibungen (Mountain Project, SummitPost, National Park Service). Genaue Koordinaten gibt es nicht, einzelne Risse können um einige Meter daneben liegen.",
+  "Risse, die in Wahrheit nur wenige Meter nebeneinander liegen, wurden um einige Meter auseinandergerückt, weil die Felder der Karte breiter sind als eine Säule. Die Reihenfolge rund um den Turm stimmt.",
+  "Der Abstieg führt durch die Bowling Alley an der Südseite, eine der beiden üblichen Abseilpisten. Die andere endet auf dem Band am Fuß von Soler. Die Lage der Abseilstände ist geschätzt.",
+  "Broken Tree teilt sich in der Karte die schwerste Stelle mit New Wave und hat deshalb Schwierigkeit 6 statt 7.",
+  "Adventurous Daze liegt nach SummitPost an der Westwand (Beginn wie Tulgey Wood, Ende über McCarthy West Face), nicht an der Ostwand wie in der Recherche.",
+  "Casper College liegt nach Mountain Project am Pfeiler Belle Fourche Buttress und ist dort nur eine Seillänge lang. Der Weg vom Pfeilerkopf zum Gipfel ist geschätzt.",
+  "Die Meadows liegen im Laserscan auf rund 1.503 m, die Teachers Lounge auf rund 1.454 m. Die Recherche nannte 1.525 und 1.500 m.",
+  "The Window, Cave und Mr. Clean sind nur nach der Wandseite und den Nachbarrouten gelegt.",
+  "Die Holzpflockleiter steht nach Mountain Project vier Risse links von Walt Bailey Memorial. Ihr Fuß ist aus der Länge von rund 107 m geschätzt.",
+  "Die Gesteinsschichten rund um den Turm sind nach der Beschreibung des U.S. Geological Survey und den Farben im Satellitenbild nach Höhe eingeteilt. In Wahrheit liegen sie leicht gewölbt.",
+  "Festigkeit des Gesteins geschätzt, Turm fest, Hänge aus Ton und Sand brüchig.",
+  "Schnee und Lawinen sind abgeschaltet, im Winter liegt dort nur zeitweise Schnee.",
+  "Die Karte ist mit rund 21 km² kleiner als in der Kartenliste (113 km²). Dazu gehören der Turm, der Fluss und die Hügel bis ins nächste Tal.",
+  "Im Juni wird freiwillig auf das Klettern verzichtet, im Frühjahr sind Teile wegen brütender Falken gesperrt. Am Gelände ändert das nichts."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "ROUTE_DEVILS_TOWER_WIESSNER_ROUTE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.589809,
+     -104.71519,
+     1437
+    ],
+    [
+     "Punkt auf 1446 m",
+     44.589839,
+     -104.715184,
+     1446
+    ],
+    [
+     "Punkt auf 1456 m",
+     44.589866,
+     -104.715179,
+     1456
+    ],
+    [
+     "Kopf des Wiessner Risses",
+     44.589888,
+     -104.715175,
+     1466
+    ],
+    [
+     "Punkt auf 1475 m",
+     44.589912,
+     -104.71517,
+     1475
+    ],
+    [
+     "Stand 2",
+     44.589944,
+     -104.715164,
+     1486
+    ],
+    [
+     "Meadows",
+     44.589994,
+     -104.715154,
+     1500
+    ],
+    [
+     "Punkt auf 1504 m",
+     44.590047,
+     -104.714861,
+     1504
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590137,
+     -104.714709,
+     1510
+    ],
+    [
+     "Punkt auf 1529 m",
+     44.590209,
+     -104.714759,
+     1529
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590308,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1466,
+    1486,
+    1500
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_DURRANCE_ROUTE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.589706,
+     -104.715367,
+     1436
+    ],
+    [
+     "Punkt auf 1442 m",
+     44.589774,
+     -104.715356,
+     1442
+    ],
+    [
+     "Kopf der Leaning Column",
+     44.589816,
+     -104.715349,
+     1456
+    ],
+    [
+     "Kopf des Durrance Risses",
+     44.589844,
+     -104.715344,
+     1472
+    ],
+    [
+     "Kopf des Cussin Risses",
+     44.589858,
+     -104.715342,
+     1481
+    ],
+    [
+     "Schuppen",
+     44.589883,
+     -104.715338,
+     1492
+    ],
+    [
+     "Kopf des Chockstone Kamins",
+     44.589939,
+     -104.715329,
+     1507
+    ],
+    [
+     "Nach dem Sprungquergang",
+     44.589976,
+     -104.715239,
+     1501
+    ],
+    [
+     "Punkt auf 1509 m",
+     44.590029,
+     -104.71505,
+     1509
+    ],
+    [
+     "Meadows, rechter Riss",
+     44.590119,
+     -104.714747,
+     1507
+    ],
+    [
+     "Punkt auf 1523 m",
+     44.590191,
+     -104.714759,
+     1523
+    ],
+    [
+     "Punkt auf 1548 m",
+     44.59029,
+     -104.71486,
+     1548
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1456,
+    1472,
+    1481,
+    1492,
+    1507,
+    1501,
+    1507
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_SOLER": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590061,
+     -104.714293,
+     1428
+    ],
+    [
+     "Punkt auf 1440 m",
+     44.590064,
+     -104.714335,
+     1440
+    ],
+    [
+     "Punkt auf 1451 m",
+     44.590067,
+     -104.714377,
+     1451
+    ],
+    [
+     "Punkt auf 1464 m",
+     44.590071,
+     -104.714427,
+     1464
+    ],
+    [
+     "Hängestand",
+     44.590074,
+     -104.714471,
+     1476
+    ],
+    [
+     "Punkt auf 1488 m",
+     44.590078,
+     -104.714524,
+     1488
+    ],
+    [
+     "Band unter den Meadows",
+     44.590082,
+     -104.714584,
+     1495
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1476,
+    1495
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_ASSEMBLY_LINE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.591147,
+     -104.714634,
+     1458
+    ],
+    [
+     "Punkt auf 1470 m",
+     44.591127,
+     -104.714658,
+     1470
+    ],
+    [
+     "Punkt auf 1480 m",
+     44.591109,
+     -104.714679,
+     1480
+    ],
+    [
+     "Punkt auf 1493 m",
+     44.591089,
+     -104.714702,
+     1493
+    ],
+    [
+     "Ende der Handriss Verschneidung",
+     44.591069,
+     -104.714726,
+     1506
+    ],
+    [
+     "Punkt auf 1516 m",
+     44.591053,
+     -104.714744,
+     1516
+    ],
+    [
+     "Punkt auf 1525 m",
+     44.591039,
+     -104.714761,
+     1525
+    ],
+    [
+     "Punkt auf 1536 m",
+     44.591018,
+     -104.714786,
+     1536
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1506
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_WALT_BAILEY_MEMORIAL": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.589858,
+     -104.714691,
+     1441
+    ],
+    [
+     "Punkt auf 1453 m",
+     44.589879,
+     -104.714696,
+     1453
+    ],
+    [
+     "Kopf des Fingerrisses",
+     44.5899,
+     -104.7147,
+     1466
+    ],
+    [
+     "Punkt auf 1474 m",
+     44.589916,
+     -104.714704,
+     1474
+    ],
+    [
+     "Punkt auf 1483 m",
+     44.589935,
+     -104.714708,
+     1483
+    ],
+    [
+     "Ende der Route",
+     44.589984,
+     -104.714719,
+     1493
+    ],
+    [
+     "Meadows",
+     44.590065,
+     -104.71471,
+     1501
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1466,
+    1493,
+    1501
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_EL_CRACKO_DIABLO": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590208,
+     -104.714271,
+     1430
+    ],
+    [
+     "Punkt auf 1440 m",
+     44.590208,
+     -104.71431,
+     1440
+    ],
+    [
+     "Punkt auf 1451 m",
+     44.590208,
+     -104.714355,
+     1451
+    ],
+    [
+     "Stand 1",
+     44.590208,
+     -104.714398,
+     1462
+    ],
+    [
+     "Punkt auf 1475 m",
+     44.590208,
+     -104.714449,
+     1475
+    ],
+    [
+     "Punkt auf 1489 m",
+     44.590208,
+     -104.714489,
+     1489
+    ],
+    [
+     "Meadows",
+     44.590208,
+     -104.71453,
+     1503
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1462,
+    1503
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_MCCARTHY_WEST_FACE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590365,
+     -104.716088,
+     1420
+    ],
+    [
+     "Punkt auf 1430 m",
+     44.590365,
+     -104.716045,
+     1430
+    ],
+    [
+     "Punkt auf 1442 m",
+     44.590365,
+     -104.716011,
+     1442
+    ],
+    [
+     "Unter dem Stand",
+     44.590365,
+     -104.715982,
+     1454
+    ],
+    [
+     "Punkt auf 1463 m",
+     44.590365,
+     -104.715961,
+     1463
+    ],
+    [
+     "Punkt auf 1473 m",
+     44.590365,
+     -104.71594,
+     1473
+    ],
+    [
+     "Kopf der El Matador Säule",
+     44.590365,
+     -104.715915,
+     1485
+    ],
+    [
+     "Oberer Riss",
+     44.590379,
+     -104.715798,
+     1522
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1454,
+    1485,
+    1522
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_EL_MATADOR": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590233,
+     -104.716101,
+     1419
+    ],
+    [
+     "Stand 1",
+     44.590239,
+     -104.716015,
+     1434
+    ],
+    [
+     "Punkt auf 1445 m",
+     44.590241,
+     -104.71599,
+     1445
+    ],
+    [
+     "Punkt auf 1456 m",
+     44.590243,
+     -104.715968,
+     1456
+    ],
+    [
+     "Kopf der Spreizbox",
+     44.590245,
+     -104.715944,
+     1469
+    ],
+    [
+     "Stand 3",
+     44.590247,
+     -104.71591,
+     1486
+    ],
+    [
+     "Kamin unter dem Ende",
+     44.590261,
+     -104.715826,
+     1522
+    ],
+    [
+     "Punkt auf 1532 m",
+     44.590263,
+     -104.715803,
+     1532
+    ],
+    [
+     "Ende des Kamins",
+     44.590265,
+     -104.715767,
+     1541
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1434,
+    1469,
+    1486,
+    1522,
+    1541
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_HOLLYWOOD_VINE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.589835,
+     -104.714513,
+     1438
+    ],
+    [
+     "Punkt auf 1447 m",
+     44.589857,
+     -104.714522,
+     1447
+    ],
+    [
+     "Kopf der Spreizbox",
+     44.58988,
+     -104.714531,
+     1456
+    ],
+    [
+     "Punkt auf 1469 m",
+     44.589931,
+     -104.714552,
+     1469
+    ],
+    [
+     "Punkt auf 1473 m",
+     44.589947,
+     -104.714559,
+     1473
+    ],
+    [
+     "Ende der Route",
+     44.589947,
+     -104.714559,
+     1473
+    ],
+    [
+     "Meadows",
+     44.590037,
+     -104.714596,
+     1491
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1456,
+    1473,
+    1491
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_TULGEY_WOOD": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.59048,
+     -104.716051,
+     1420
+    ],
+    [
+     "Punkt auf 1429 m",
+     44.590478,
+     -104.716017,
+     1429
+    ],
+    [
+     "Punkt auf 1438 m",
+     44.590476,
+     -104.715989,
+     1438
+    ],
+    [
+     "Kopf der Säule",
+     44.590474,
+     -104.715963,
+     1447
+    ],
+    [
+     "Stand 2",
+     44.590471,
+     -104.715922,
+     1463
+    ],
+    [
+     "Punkt auf 1474 m",
+     44.590469,
+     -104.715895,
+     1474
+    ],
+    [
+     "Punkt auf 1485 m",
+     44.590467,
+     -104.715867,
+     1485
+    ],
+    [
+     "Kopf des breiten Risses",
+     44.590443,
+     -104.715784,
+     1518
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1447,
+    1463,
+    1518
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_NEW_WAVE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.591229,
+     -104.714362,
+     1399
+    ],
+    [
+     "Punkt auf 1411 m",
+     44.591204,
+     -104.714452,
+     1411
+    ],
+    [
+     "Stand 1",
+     44.591187,
+     -104.714513,
+     1425
+    ],
+    [
+     "Punkt auf 1436 m",
+     44.591176,
+     -104.714555,
+     1436
+    ],
+    [
+     "Punkt auf 1445 m",
+     44.591169,
+     -104.714582,
+     1445
+    ],
+    [
+     "Teachers Lounge",
+     44.591163,
+     -104.714603,
+     1450
+    ]
+   ],
+   "enden": [
+    1425
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_CAROL_S_CRACK": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590963,
+     -104.715644,
+     1419
+    ],
+    [
+     "Punkt auf 1427 m",
+     44.590946,
+     -104.71562,
+     1427
+    ],
+    [
+     "Punkt auf 1437 m",
+     44.590927,
+     -104.715594,
+     1437
+    ],
+    [
+     "Stand 1",
+     44.590909,
+     -104.715569,
+     1447
+    ],
+    [
+     "Punkt auf 1457 m",
+     44.590892,
+     -104.715546,
+     1457
+    ],
+    [
+     "Punkt auf 1467 m",
+     44.590878,
+     -104.715526,
+     1467
+    ],
+    [
+     "Punkt auf 1479 m",
+     44.590862,
+     -104.715504,
+     1479
+    ],
+    [
+     "Stand 2",
+     44.590846,
+     -104.715482,
+     1490
+    ],
+    [
+     "Punkt auf 1500 m",
+     44.590833,
+     -104.715463,
+     1500
+    ],
+    [
+     "Stand 3",
+     44.590821,
+     -104.715447,
+     1509
+    ],
+    [
+     "Punkt auf 1521 m",
+     44.59081,
+     -104.715431,
+     1521
+    ],
+    [
+     "Punkt auf 1533 m",
+     44.5908,
+     -104.715417,
+     1533
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1447,
+    1490,
+    1509
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_MR_CLEAN": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590653,
+     -104.715961,
+     1421
+    ],
+    [
+     "Haken unter dem Dach",
+     44.590643,
+     -104.715923,
+     1432
+    ],
+    [
+     "Punkt auf 1441 m",
+     44.590635,
+     -104.715892,
+     1441
+    ],
+    [
+     "Punkt auf 1454 m",
+     44.590625,
+     -104.715854,
+     1454
+    ],
+    [
+     "Punkt auf 1465 m",
+     44.590616,
+     -104.715819,
+     1465
+    ],
+    [
+     "Stand 2",
+     44.59061,
+     -104.715793,
+     1475
+    ],
+    [
+     "Punkt auf 1485 m",
+     44.590604,
+     -104.715771,
+     1485
+    ],
+    [
+     "Punkt auf 1495 m",
+     44.590598,
+     -104.715747,
+     1495
+    ],
+    [
+     "Stand 3",
+     44.590592,
+     -104.715725,
+     1504
+    ],
+    [
+     "Punkt auf 1530 m",
+     44.59056,
+     -104.715681,
+     1530
+    ],
+    [
+     "Punkt auf 1541 m",
+     44.590556,
+     -104.715654,
+     1541
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1432,
+    1475,
+    1504
+   ]
+  },
+  "ROUTE_DEVILS_TOWER_BELLE_FOURCHE_BUTTRESS": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590819,
+     -104.714051,
+     1418
+    ],
+    [
+     "Kleiner Block",
+     44.590793,
+     -104.714124,
+     1426
+    ],
+    [
+     "Punkt auf 1437 m",
+     44.590776,
+     -104.714173,
+     1437
+    ],
+    [
+     "Punkt auf 1448 m",
+     44.590763,
+     -104.71421,
+     1448
+    ],
+    [
+     "Band am Ende",
+     44.590748,
+     -104.714253,
+     1461
+    ]
+   ],
+   "enden": [
+    1426
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_ONE_WAY_SUNSET": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.59087,
+     -104.715836,
+     1419
+    ],
+    [
+     "Punkt auf 1431 m",
+     44.59083,
+     -104.715766,
+     1431
+    ],
+    [
+     "Punkt auf 1445 m",
+     44.590802,
+     -104.715719,
+     1445
+    ],
+    [
+     "Stand 1",
+     44.590779,
+     -104.715678,
+     1459
+    ],
+    [
+     "Punkt auf 1468 m",
+     44.590765,
+     -104.715655,
+     1468
+    ],
+    [
+     "Punkt auf 1478 m",
+     44.590753,
+     -104.715633,
+     1478
+    ],
+    [
+     "Stand 2",
+     44.590739,
+     -104.715611,
+     1490
+    ],
+    [
+     "Punkt auf 1500 m",
+     44.590729,
+     -104.715592,
+     1500
+    ],
+    [
+     "Stand 3",
+     44.59072,
+     -104.715577,
+     1509
+    ],
+    [
+     "Punkt auf 1520 m",
+     44.590711,
+     -104.715562,
+     1520
+    ],
+    [
+     "Stand 4",
+     44.590703,
+     -104.715548,
+     1530
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1459,
+    1490,
+    1509,
+    1530
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_MCCARTHY_NORTH_FACE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.591541,
+     -104.714854,
+     1402
+    ],
+    [
+     "Punkt auf 1414 m",
+     44.591449,
+     -104.714848,
+     1414
+    ],
+    [
+     "Punkt auf 1428 m",
+     44.591382,
+     -104.714845,
+     1428
+    ],
+    [
+     "Punkt auf 1442 m",
+     44.591323,
+     -104.714841,
+     1442
+    ],
+    [
+     "Unter dem Dach",
+     44.591278,
+     -104.714839,
+     1455
+    ],
+    [
+     "Punkt auf 1466 m",
+     44.591247,
+     -104.714837,
+     1466
+    ],
+    [
+     "Punkt auf 1479 m",
+     44.591214,
+     -104.714835,
+     1479
+    ],
+    [
+     "Punkt auf 1490 m",
+     44.591187,
+     -104.714834,
+     1490
+    ],
+    [
+     "Ende der Route",
+     44.591168,
+     -104.714833,
+     1501
+    ],
+    [
+     "Punkt auf 1508 m",
+     44.591156,
+     -104.714832,
+     1508
+    ],
+    [
+     "Punkt auf 1514 m",
+     44.591146,
+     -104.714831,
+     1514
+    ],
+    [
+     "Punkt auf 1524 m",
+     44.591127,
+     -104.71483,
+     1524
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1455,
+    1501
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_TAD": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590105,
+     -104.7143,
+     1430
+    ],
+    [
+     "Punkt auf 1441 m",
+     44.590108,
+     -104.714339,
+     1441
+    ],
+    [
+     "Punkt auf 1453 m",
+     44.590112,
+     -104.714389,
+     1453
+    ],
+    [
+     "Punkt auf 1467 m",
+     44.590116,
+     -104.714436,
+     1467
+    ],
+    [
+     "Stand 1",
+     44.590118,
+     -104.714469,
+     1478
+    ],
+    [
+     "Punkt auf 1488 m",
+     44.59012,
+     -104.714499,
+     1488
+    ],
+    [
+     "Band unter den Meadows",
+     44.590127,
+     -104.71459,
+     1502
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1478,
+    1502
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_PATENT_PENDING": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.591493,
+     -104.714523,
+     1394
+    ],
+    [
+     "Punkt auf 1407 m",
+     44.591401,
+     -104.714602,
+     1407
+    ],
+    [
+     "Stand 1",
+     44.591346,
+     -104.71465,
+     1420
+    ],
+    [
+     "Punkt auf 1429 m",
+     44.591318,
+     -104.714673,
+     1429
+    ],
+    [
+     "Punkt auf 1441 m",
+     44.591289,
+     -104.714698,
+     1441
+    ],
+    [
+     "Stand 2, Teachers Lounge",
+     44.591254,
+     -104.714728,
+     1453
+    ],
+    [
+     "Stand 3",
+     44.591153,
+     -104.714805,
+     1504
+    ],
+    [
+     "Punkt auf 1512 m",
+     44.591142,
+     -104.714815,
+     1512
+    ],
+    [
+     "Punkt auf 1529 m",
+     44.59112,
+     -104.714834,
+     1529
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1420,
+    1453,
+    1504
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_BROKEN_TREE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.591369,
+     -104.714351,
+     1396
+    ],
+    [
+     "Punkt auf 1408 m",
+     44.591315,
+     -104.714447,
+     1408
+    ],
+    [
+     "Stand 1",
+     44.591277,
+     -104.714515,
+     1421
+    ],
+    [
+     "Punkt auf 1432 m",
+     44.591254,
+     -104.714555,
+     1432
+    ],
+    [
+     "Punkt auf 1442 m",
+     44.591235,
+     -104.71459,
+     1442
+    ],
+    [
+     "Teachers Lounge",
+     44.591199,
+     -104.714654,
+     1456
+    ]
+   ],
+   "enden": [
+    1421
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_CASPER_COLLEGE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590675,
+     -104.714077,
+     1424
+    ],
+    [
+     "Punkt auf 1430 m",
+     44.590689,
+     -104.714141,
+     1430
+    ],
+    [
+     "Punkt auf 1444 m",
+     44.5907,
+     -104.714192,
+     1444
+    ],
+    [
+     "Punkt auf 1453 m",
+     44.590704,
+     -104.714214,
+     1453
+    ],
+    [
+     "Stand 1",
+     44.590712,
+     -104.714247,
+     1465
+    ],
+    [
+     "Meadows",
+     44.59071,
+     -104.71451,
+     1525
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1465,
+    1525
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_CAVE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590321,
+     -104.714255,
+     1416
+    ],
+    [
+     "Punkt auf 1433 m",
+     44.590311,
+     -104.714369,
+     1433
+    ],
+    [
+     "Punkt auf 1446 m",
+     44.590308,
+     -104.714409,
+     1446
+    ],
+    [
+     "Punkt auf 1459 m",
+     44.590305,
+     -104.714442,
+     1459
+    ],
+    [
+     "Stand 1",
+     44.590303,
+     -104.714466,
+     1471
+    ],
+    [
+     "Punkt auf 1480 m",
+     44.590301,
+     -104.714484,
+     1480
+    ],
+    [
+     "Punkt auf 1489 m",
+     44.5903,
+     -104.714501,
+     1489
+    ],
+    [
+     "Meadows",
+     44.590181,
+     -104.714545,
+     1506
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1471,
+    1506
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_WINDOW": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.590513,
+     -104.714225,
+     1423
+    ],
+    [
+     "Punkt auf 1435 m",
+     44.590512,
+     -104.714276,
+     1435
+    ],
+    [
+     "Punkt auf 1447 m",
+     44.590511,
+     -104.714318,
+     1447
+    ],
+    [
+     "Punkt auf 1460 m",
+     44.59051,
+     -104.714356,
+     1460
+    ],
+    [
+     "Punkt auf 1470 m",
+     44.590509,
+     -104.714383,
+     1470
+    ],
+    [
+     "Fenster",
+     44.590509,
+     -104.714416,
+     1483
+    ],
+    [
+     "Punkt auf 1493 m",
+     44.590508,
+     -104.714442,
+     1493
+    ],
+    [
+     "Punkt auf 1505 m",
+     44.590508,
+     -104.714468,
+     1505
+    ],
+    [
+     "Punkt auf 1515 m",
+     44.590507,
+     -104.71449,
+     1515
+    ],
+    [
+     "Meadows",
+     44.590507,
+     -104.714516,
+     1524
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1483,
+    1524
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_DEVILS_DELIGHT_DIRECT": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.589809,
+     -104.715107,
+     1434
+    ],
+    [
+     "Punkt auf 1446 m",
+     44.589844,
+     -104.715103,
+     1446
+    ],
+    [
+     "Punkt auf 1455 m",
+     44.589865,
+     -104.715101,
+     1455
+    ],
+    [
+     "Stand 1",
+     44.589884,
+     -104.715099,
+     1464
+    ],
+    [
+     "Stand 2",
+     44.589918,
+     -104.715096,
+     1479
+    ],
+    [
+     "Stand 3",
+     44.589949,
+     -104.715092,
+     1490
+    ],
+    [
+     "Meadows",
+     44.589981,
+     -104.715089,
+     1500
+    ],
+    [
+     "Punkt auf 1504 m",
+     44.590047,
+     -104.714861,
+     1504
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590137,
+     -104.714709,
+     1510
+    ],
+    [
+     "Punkt auf 1529 m",
+     44.590209,
+     -104.714759,
+     1529
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590308,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1464,
+    1479,
+    1490,
+    1500
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_ADVENTUROUS_DAZE": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.59053,
+     -104.716009,
+     1421
+    ],
+    [
+     "Punkt auf 1433 m",
+     44.590525,
+     -104.715966,
+     1433
+    ],
+    [
+     "Punkt auf 1448 m",
+     44.59052,
+     -104.715924,
+     1448
+    ],
+    [
+     "Stand 1",
+     44.590517,
+     -104.715891,
+     1460
+    ],
+    [
+     "Punkt auf 1469 m",
+     44.590514,
+     -104.71587,
+     1469
+    ],
+    [
+     "Punkt auf 1478 m",
+     44.590512,
+     -104.715846,
+     1478
+    ],
+    [
+     "Punkt auf 1487 m",
+     44.590509,
+     -104.715822,
+     1487
+    ],
+    [
+     "Meadows",
+     44.590481,
+     -104.71576,
+     1521
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1460,
+    1521
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_STAKE_LADDER": {
+   "punkte": [
+    [
+     "Einstieg",
+     44.589654,
+     -104.714827,
+     1398
+    ],
+    [
+     "Punkt auf 1412 m",
+     44.589727,
+     -104.714829,
+     1412
+    ],
+    [
+     "Punkt auf 1424 m",
+     44.589776,
+     -104.71483,
+     1424
+    ],
+    [
+     "Punkt auf 1438 m",
+     44.589826,
+     -104.714831,
+     1438
+    ],
+    [
+     "Punkt auf 1450 m",
+     44.589856,
+     -104.714832,
+     1450
+    ],
+    [
+     "Punkt auf 1463 m",
+     44.589886,
+     -104.714832,
+     1463
+    ],
+    [
+     "Punkt auf 1476 m",
+     44.589917,
+     -104.714833,
+     1476
+    ],
+    [
+     "Punkt auf 1487 m",
+     44.589949,
+     -104.714834,
+     1487
+    ],
+    [
+     "Ende der Leiter",
+     44.590019,
+     -104.714836,
+     1500
+    ],
+    [
+     "Punkt auf 1510 m",
+     44.590146,
+     -104.714671,
+     1510
+    ],
+    [
+     "Punkt auf 1531 m",
+     44.590218,
+     -104.714734,
+     1531
+    ],
+    [
+     "Punkt auf 1550 m",
+     44.590326,
+     -104.714897,
+     1550
+    ],
+    [
+     "Gipfel Devils Tower",
+     44.590516,
+     -104.715186,
+     1558
+    ]
+   ],
+   "enden": [
+    1500
+   ]
+  },
+  "MM_NEU_DEVILS_TOWER_ABSTIEG": {
+   "punkte": [
+    [
+     "Start oben am höchsten Punkt",
+     44.590516,
+     -104.715186,
+     1558
+    ],
+    [
+     "Punkt auf 1549 m",
+     44.590308,
+     -104.714872,
+     1549
+    ],
+    [
+     "Punkt auf 1529 m",
+     44.590209,
+     -104.714759,
+     1529
+    ],
+    [
+     "Punkt auf 1507 m",
+     44.590092,
+     -104.714823,
+     1507
+    ],
+    [
+     "Abseilhaken auf den Meadows",
+     44.589993,
+     -104.714975,
+     1504
+    ],
+    [
+     "Erster Stand",
+     44.589877,
+     -104.714975,
+     1469
+    ],
+    [
+     "Punkt auf 1459 m",
+     44.589861,
+     -104.714975,
+     1459
+    ],
+    [
+     "Punkt auf 1450 m",
+     44.589845,
+     -104.714975,
+     1450
+    ],
+    [
+     "Zweiter Stand",
+     44.589811,
+     -104.714975,
+     1435
+    ],
+    [
+     "Punkt auf 1425 m",
+     44.589774,
+     -104.714976,
+     1425
+    ],
+    [
+     "Punkt auf 1414 m",
+     44.589731,
+     -104.714976,
+     1414
+    ],
+    [
+     "Fuß der Bowling Alley",
+     44.589689,
+     -104.714976,
+     1404
+    ]
+   ],
+   "enden": [
+    1504,
+    1469,
+    1435
+   ]
+  }
+ },
+ "waende_auto": {
+  "steil": 60,
+  "hoch": 60,
+  "stueck": 12
+ },
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_DEVILS_TOWER_ABSTIEG",
+   "abschnitt": "Drittes Abseilen auf das bewaldete Band",
+   "setze": {
+    "name": "Drittes Abseilen zum Fuß der Bowling Alley"
+   },
+   "grund": "Abseilpiste durch die Bowling Alley laut Mountain Project"
+  }
+ ]
+}
