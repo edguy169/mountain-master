@@ -1,0 +1,1936 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_FAIRWEATHER",
+ "name": "Mount Fairweather",
+ "hoehe": 4671,
+ "lat": 58.90637,
+ "lon": -137.52611,
+ "gestein": [
+  {
+   "was": "Grate mit Bruchfels, stellenweise sehr faul",
+   "gestein": "gemischt, metamorph und Tiefengestein",
+   "fest": "sehr brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Fairweather",
+   "lat": 58.90637,
+   "lon": -137.52611,
+   "z": 4671,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Fairweather"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Fairweather-Gletscher unter dem Carpé-Grat",
+   "lat": 58.8592,
+   "lon": -137.5502,
+   "z": 1433,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+  },
+  {
+   "art": "lager",
+   "name": "Landeplatz Grand-Plateau-Gletscher",
+   "lat": 58.943,
+   "lon": -137.5235,
+   "z": 2959,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Carpé-Grat (10.500 Fuß)",
+   "lat": 58.8785,
+   "lon": -137.534,
+   "z": 3200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_CARP_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Carpé-Grat (Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Allen Carpé, Terris Moore",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 4, 5.0 AI3",
+   "grad_uiaa": "III, Eis 5",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz am Fuß des Grats (4.700 Fuß)",
+     "lat": 58.8592,
+     "lon": -137.5502,
+     "z": 1433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe und Felsrinne (5.700 Fuß)",
+     "lat": 58.8624,
+     "lon": -137.54816,
+     "z": 1737,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter den Felsen (rund 9.000 Fuß)",
+     "lat": 58.87425,
+     "lon": -137.53775,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (10.500 Fuß)",
+     "lat": 58.8785,
+     "lon": -137.534,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (12.200 Fuß)",
+     "lat": 58.88705,
+     "lon": -137.5274,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Falscher Gipfel (Südgipfel 13.820 Fuß)",
+     "lat": 58.89339,
+     "lon": -137.52357,
+     "z": 4166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel nach dem Südgipfel (13.600 Fuß)",
+     "lat": 58.89862,
+     "lon": -137.52252,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 unter der Eisnase (13.800 Fuß)",
+     "lat": 58.90128,
+     "lon": -137.52317,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg über der Eisnase",
+     "lat": 58.90384,
+     "lon": -137.52474,
+     "z": 4414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerampe rechts und Felsrinne (unterer 5. Grad nach US-Skala)",
+     "von_z": 1433,
+     "bis_z": 1737,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Schneefeld unter den Seracs, erster und zweiter Serac rechts umgangen, Felsband Grad 4 US",
+     "von_z": 1737,
+     "bis_z": 2743,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Steiles Schneefeld zum Fuß der Gratfelsen",
+     "von_z": 2743,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Quergang rechts und steile Schneerinne an der vierten Serac-Mauer vorbei",
+     "von_z": 3200,
+     "bis_z": 3719,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Steiler Schnee zum falschen Gipfel",
+     "von_z": 3719,
+     "bis_z": 4166,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Langer Quergang links hinab in den Sattel, große Wechten",
+     "von_z": 4166,
+     "bis_z": 4005,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Grat zum Lager unter der Eisnase",
+     "von_z": 4005,
+     "bis_z": 4150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Eisnase, drei Seillängen um 70 Grad, links",
+     "von_z": 4150,
+     "bis_z": 4414,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    },
+    {
+     "name": "Obere Firnfelder durch Spaltengewirr zum Gipfel",
+     "von_z": 4414,
+     "bis_z": 4671,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424",
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents",
+    "https://en.wikipedia.org/wiki/Mount_Fairweather"
+   ],
+   "gesucht": [
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "SummitPost Mount Fairweather route Carpe Ridge camps elevations Grand Plateau glacier",
+    "Seite geöffnet https://cascadeclimbers.com/forum/topic/107779-tr-mount-fairweather-carpe-ridge-50-ai-3-52424 (Carpé-Grat)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (Carpé-Grat)"
+   ],
+   "offen": "Weg nach einem Tourenbericht von 2024. Am Südgipfel geht es kurz runter in den Sattel. Sattel und Südgipfel liegen im Höhenraster etwas tiefer als die Fußangaben. Der Südgrat der Erstbegeher und der Carpé-Grat sind derselbe Grat. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Loren Adkins, Walter Gove, Paul Myhre, John Neal, Kent Stokes",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 4 (geschätzt)",
+   "grad_uiaa": "Fels IV, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg vom Sea-Otter-Gletscher",
+     "lat": 58.8695,
+     "lon": -137.6465,
+     "z": 1239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn des Westgrats, Lager 1 (5.300 Fuß)",
+     "lat": 58.87959,
+     "lon": -137.62082,
+     "z": 1615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Eisbruch (7.900 Fuß)",
+     "lat": 58.88708,
+     "lon": -137.60485,
+     "z": 2408,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf dem runden Rücken (9.100 Fuß)",
+     "lat": 58.89532,
+     "lon": -137.58399,
+     "z": 2774,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf einer kleinen Eiskuppe (11.600 Fuß)",
+     "lat": 58.90246,
+     "lon": -137.56544,
+     "z": 3536,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter (Westgipfel)",
+     "lat": 58.9069,
+     "lon": -137.552,
+     "z": 4045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Sattel vor dem Gipfelhang",
+     "lat": 58.9061,
+     "lon": -137.537,
+     "z": 4304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sporn vom Gletscher zum Westgrat",
+     "von_z": 1239,
+     "bis_z": 1615,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    },
+    {
+     "name": "Eisbruch auf dem Grat",
+     "von_z": 1615,
+     "bis_z": 2408,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    },
+    {
+     "name": "Runder Rücken mit der senkrechten 400-Fuß-Scharte aus losem Fels, mit Fixseilen umgangen",
+     "von_z": 2408,
+     "bis_z": 2774,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    },
+    {
+     "name": "Steiler Hang mit Wechten zur Eiskuppe",
+     "von_z": 2774,
+     "bis_z": 3536,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    },
+    {
+     "name": "Oberer Grat zur Westschulter",
+     "von_z": 3536,
+     "bis_z": 4045,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    },
+    {
+     "name": "Abstieg in den breiten Sattel",
+     "von_z": 4045,
+     "bis_z": 4304,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    },
+    {
+     "name": "Gipfelaufschwung, rund 2.300 Fuß",
+     "von_z": 4304,
+     "bis_z": 4671,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/",
+    "https://en.wikipedia.org/wiki/Mount_Fairweather"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-west-ridge-of-mount-fairweather/ (West Ridge 1968)",
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (West Ridge)"
+   ],
+   "offen": "Lagerhöhen und Scharte aus dem AAJ, Lage der Punkte am Höhenraster geschätzt, Grade geschätzt. Nach der Westschulter geht es kurz runter in den Sattel. Erste Versuche am Grat 1926 und 1930."
+  },
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_SOUTHEAST_RIDGE",
+   "name": "Ostsüdostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Michael Down, Alastair Foreman, Jim Haberl, Kevin Haberl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels IV, Eis 5 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Ostsüdostgrats am Gletscher",
+     "lat": 58.864,
+     "lon": -137.4913,
+     "z": 1926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 8.860 Fuß am unteren Gratarm",
+     "lat": 58.87501,
+     "lon": -137.50826,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager hinter einem Felsturm (11.300 Fuß)",
+     "lat": 58.88299,
+     "lon": -137.51386,
+     "z": 3444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Bergschrund (12.300 Fuß)",
+     "lat": 58.88575,
+     "lon": -137.51559,
+     "z": 3749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel (13.820 Fuß)",
+     "lat": 58.89339,
+     "lon": -137.52357,
+     "z": 4166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter der Eisnase",
+     "lat": 58.89862,
+     "lon": -137.52252,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinnen, Bruchfels, Wechten und Türme zum Vorgipfel",
+     "von_z": 1926,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+    },
+    {
+     "name": "Zackiger Grat, Hängegletscher und 450 m hohe Schnee- und Eiswand mit 50 Grad",
+     "von_z": 2700,
+     "bis_z": 3444,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+    },
+    {
+     "name": "Zacken und Wechten zum Bergschrund",
+     "von_z": 3444,
+     "bis_z": 3749,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+    },
+    {
+     "name": "Kurze Eisstufe, dann breite Hänge zum Südgipfel",
+     "von_z": 3749,
+     "bis_z": 4166,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+    },
+    {
+     "name": "Grat hinab in den Sattel",
+     "von_z": 4166,
+     "bis_z": 4005,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+    },
+    {
+     "name": "Eisnase des Carpé-Grats",
+     "von_z": 4005,
+     "bis_z": 4671,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/",
+    "https://en.wikipedia.org/wiki/Mount_Fairweather"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/ (East-Southeast Ridge)",
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Fairweather (1989 ESE Ridge)"
+   ],
+   "offen": "Als Südostgrat geführt, gemeint ist der Ostsüdostgrat von 1989. Grade geschätzt. Lage geschätzt. Am Ende kurz runter in den Sattel."
+  },
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_FAIRWEATHERQUINCY_ADAMS_TRAVERSE_LINE",
+   "name": "Überschreitung Quincy Adams zum Fairweather",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "James Wickwire, Greg Markov, Dusan Jagersky",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 3 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Quincy Adams (Beginn der Überschreitung)",
+     "lat": 58.90835,
+     "lon": -137.45173,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte westlich des Quincy Adams",
+     "lat": 58.90601,
+     "lon": -137.47013,
+     "z": 3843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkopf zwischen beiden Bergen",
+     "lat": 58.90622,
+     "lon": -137.4739,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel östlich des Ostgrats",
+     "lat": 58.90684,
+     "lon": -137.48521,
+     "z": 3771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf rund 4.150 m",
+     "lat": 58.90515,
+     "lon": -137.50375,
+     "z": 4155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Quincy Adams hinab in die Scharte",
+     "von_z": 4150,
+     "bis_z": 3843,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Kurzer Anstieg auf den Gratkopf",
+     "von_z": 3843,
+     "bis_z": 3940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Grat hinab in den Sattel",
+     "von_z": 3940,
+     "bis_z": 3771,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Aufschwung des Ostgrats",
+     "von_z": 3771,
+     "bis_z": 4155,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Oberer Ostgrat zum Gipfel",
+     "von_z": 4155,
+     "bis_z": 4671,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents",
+    "https://en.wikipedia.org/wiki/Mount_Fairweather"
+   ],
+   "gesucht": [
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "Fairweather 1973 East Ridge traverse from Quincy Adams Wickwire Markov Jagersky route AAJ 1974",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (East Ridge Traverse and Quincy Adams)"
+   ],
+   "offen": "Belegt sind Überschreitung, Jahr und Erstbegeher, der Abstieg lief über den Ost-Südgrat. Linie und Grade geschätzt. Die Überschreitung geht zuerst runter in die Scharten."
+  },
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_SOUTH_RIDGE_1931_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat 1931 (Weg der Erstbegeher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Allen Carpé, Terris Moore",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 4",
+   "grad_uiaa": "Eis 4 (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg vom Fairweather-Gletscher",
+     "lat": 58.857,
+     "lon": -137.551,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Lager am Südhang (1.520 m)",
+     "lat": 58.8601,
+     "lon": -137.5493,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager (2.740 m)",
+     "lat": 58.87455,
+     "lon": -137.53812,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 58.89339,
+     "lon": -137.52357,
+     "z": 4166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfelaufschwung",
+     "lat": 58.89862,
+     "lon": -137.52252,
+     "z": 4005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrand zum unteren Lager",
+     "von_z": 1400,
+     "bis_z": 1520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Westlichster Südsporn mit Eisbrüchen",
+     "von_z": 1520,
+     "bis_z": 2740,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Oberer Sporn zum Südgipfel",
+     "von_z": 2740,
+     "bis_z": 4166,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 4166,
+     "bis_z": 4005,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Gipfelaufschwung mit Eisnase",
+     "von_z": 4005,
+     "bis_z": 4671,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents",
+    "https://en.wikipedia.org/wiki/Mount_Fairweather",
+    "https://publications.americanalpineclub.org/articles/12193142600"
+   ],
+   "gesucht": [
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Fairweather (Lager 1931, Südgrat)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (South Ridge 1931)"
+   ],
+   "offen": "Es ist derselbe Grat wie der Carpé-Grat, hier mit den Lagerhöhen von 1931. Grade der Stellen 1931 nicht überliefert, geschätzt. Weg läuft vom Südgipfel kurz runter in den Sattel.",
+   "gleich_grat": "ROUTE_MOUNT_FAIRWEATHER_CARP_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Peter Metcalf, Henry Florschutz, Toby O’Brien, Lincoln Stoller",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F4 im Fels, sonst ohne Grad",
+   "grad_uiaa": "Fels IV, Eis 5",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Talschluss unter dem Grat (Desolation Valley)",
+     "lat": 58.8704,
+     "lon": -137.607,
+     "z": 1418,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager auf einem Sattel unter dem Grat (5.700 Fuß)",
+     "lat": 58.87967,
+     "lon": -137.5926,
+     "z": 1737,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager (9.200 Fuß)",
+     "lat": 58.8946,
+     "lon": -137.57036,
+     "z": 2804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager (12.300 Fuß)",
+     "lat": 58.9019,
+     "lon": -137.56014,
+     "z": 3749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Pyramide",
+     "lat": 58.9062,
+     "lon": -137.5338,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lawinenhänge zum Sattel",
+     "von_z": 1418,
+     "bis_z": 1737,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/"
+    },
+    {
+     "name": "Einstieg auf den Grat über ein rund 60 m hohes, sehr faules Felsband (F4)",
+     "von_z": 1737,
+     "bis_z": 2804,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/"
+    },
+    {
+     "name": "Schmaler Wechtengrat mit zwei senkrechten Scharten, Felsturm in der Nordseite umgangen, zwei steile Eislängen",
+     "von_z": 2804,
+     "bis_z": 3749,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/"
+    },
+    {
+     "name": "Sanfterer Grat um 25 Grad",
+     "von_z": 3749,
+     "bis_z": 4420,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/"
+    },
+    {
+     "name": "Gipfelpyramide im tiefen Pulver",
+     "von_z": 4420,
+     "bis_z": 4671,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/",
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents",
+    "https://en.wikipedia.org/wiki/Mount_Fairweather"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-southwest-ridge-of-fairweather/ (Southwest Ridge 1973)",
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (Southwest Ridge)"
+   ],
+   "offen": "Lagerhöhen und Stellen aus dem AAJ, Lage der Punkte am Höhenraster geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_FAIRWEATHER_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "James Wickwire, Greg Markov, Dusan Jagersky",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 3 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nördlich des Sattels zum Quincy Adams",
+     "lat": 58.918,
+     "lon": -137.492,
+     "z": 3476,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Quincy Adams und Fairweather",
+     "lat": 58.90645,
+     "lon": -137.49266,
+     "z": 3766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung des Ostgrats",
+     "lat": 58.90515,
+     "lon": -137.50375,
+     "z": 4155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": 58.90566,
+     "lon": -137.51501,
+     "z": 4336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat kurz vor dem höchsten Punkt",
+     "lat": 58.90615,
+     "lon": -137.52254,
+     "z": 4571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhang zum Sattel",
+     "von_z": 3476,
+     "bis_z": 3766,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Erster Aufschwung am Grat",
+     "von_z": 3766,
+     "bis_z": 4155,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Scharfer Grat mit Wechten",
+     "von_z": 4155,
+     "bis_z": 4336,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 4336,
+     "bis_z": 4571,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4571,
+     "bis_z": 4671,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents",
+    "https://americanalpineclub.org/publications/aaj/united-states-alaska-mount-fairweather-east-southeast-ridge-and-sabine/"
+   ],
+   "gesucht": [
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route",
+    "Fairweather 1973 East Ridge traverse from Quincy Adams Wickwire Markov Jagersky route AAJ 1974",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (East Ridge 1973)"
+   ],
+   "offen": "Name, Jahr und Erstbegeher belegt, der Verlauf im Einzelnen nicht. Linie auf dem Grat zwischen Quincy Adams und Fairweather geschätzt, Grade geschätzt."
+  },
+  {
+   "id": "MM_NEU_FAIRWEATHER_GRAND_PLATEAU",
+   "name": "Oberer Westgrat vom Grand-Plateau-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Walter Gove, Loren Adkins, Thomas Distler, George Fisher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2 bis 3",
+   "grad_uiaa": "Eis 3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Grand-Plateau-Gletscher (rund 9.000 Fuß)",
+     "lat": 58.943,
+     "lon": -137.5235,
+     "z": 2959,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal zwischen Hauptgipfel und Westgipfel, Lager um 11.000 Fuß",
+     "lat": 58.92351,
+     "lon": -137.55046,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat der Westschulter über dem Eisabbruch",
+     "lat": 58.91775,
+     "lon": -137.55536,
+     "z": 3765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel-Schulter",
+     "lat": 58.90843,
+     "lon": -137.54606,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat unter dem höchsten Punkt",
+     "lat": 58.90624,
+     "lon": -137.53164,
+     "z": 4492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Tal unter dem Westgipfel",
+     "von_z": 2959,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Steiler tiefer Schnee über dem Eisabbruch auf den Nordgrat",
+     "von_z": 3350,
+     "bis_z": 3765,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Nordgrat mit Spalten und brüchigen Schneebrücken, eine Spalte in der Ostwand umgangen",
+     "von_z": 3765,
+     "bis_z": 3968,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Vom Westgipfel hinab und auf den Gipfelgrat",
+     "von_z": 3968,
+     "bis_z": 4492,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4492,
+     "bis_z": 4671,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197839700",
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197839700 (Grand Plateau, 1977)",
+    "SummitPost Mount Fairweather route Carpe Ridge camps elevations Grand Plateau glacier",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (West Ridge upper part)"
+   ],
+   "offen": "Verlauf aus dem AAJ 1978, Lage der Punkte geschätzt. Heute der übliche Weg und Abstieg."
+  },
+  {
+   "id": "MM_NEU_FAIRWEATHER_SSW_RIDGE",
+   "name": "Südsüdwestgrat (Traverse Ridge)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Steven Gaskill, Keith Echelmeyer, Steven Ruhle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Grats am Fairweather-Gletscher",
+     "lat": 58.864,
+     "lon": -137.5594,
+     "z": 1764,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gratrücken",
+     "lat": 58.87444,
+     "lon": -137.55717,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Mittelteil",
+     "lat": 58.88639,
+     "lon": -137.55596,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung zur Gipfelschulter",
+     "lat": 58.90082,
+     "lon": -137.54761,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nahe der Westschulter",
+     "lat": 58.90602,
+     "lon": -137.53918,
+     "z": 4227,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 1764,
+     "bis_z": 2300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Flacher Mittelteil",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Steiler Aufschwung",
+     "von_z": 2600,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3500,
+     "bis_z": 4227,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4227,
+     "bis_z": 4671,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents",
+    "https://www.nps.gov/glba/learn/historyculture/fairweather.htm"
+   ],
+   "gesucht": [
+    "Gaskill Echelmeyer Ruhle 1975 Mount Fairweather SSPF Ridge first ascent AAJ 1976",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (Transverse Ridge 1975)",
+    "Mount Fairweather routes Carpe Ridge West Ridge Southeast Ridge first ascent American Alpine Journal new route"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Linie auf dem Südsüdwestsporn geschätzt, Grade geschätzt."
+  },
+  {
+   "id": "MM_NEU_FAIRWEATHER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Grand Plateau)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Walter Gove, Loren Adkins, Thomas Distler, George Fisher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2 bis 3",
+   "grad_uiaa": "Eis 3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Grand-Plateau-Gletscher (rund 9.000 Fuß)",
+     "lat": 58.943,
+     "lon": -137.5235,
+     "z": 2959,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal zwischen Hauptgipfel und Westgipfel, Lager um 11.000 Fuß",
+     "lat": 58.92351,
+     "lon": -137.55046,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat der Westschulter über dem Eisabbruch",
+     "lat": 58.91775,
+     "lon": -137.55536,
+     "z": 3765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel-Schulter",
+     "lat": 58.90843,
+     "lon": -137.54606,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat unter dem höchsten Punkt",
+     "lat": 58.90624,
+     "lon": -137.53164,
+     "z": 4492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Tal unter dem Westgipfel",
+     "von_z": 2959,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Steiler tiefer Schnee über dem Eisabbruch auf den Nordgrat",
+     "von_z": 3350,
+     "bis_z": 3765,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Nordgrat mit Spalten und brüchigen Schneebrücken, eine Spalte in der Ostwand umgangen",
+     "von_z": 3765,
+     "bis_z": 3968,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Vom Westgipfel hinab und auf den Gipfelgrat",
+     "von_z": 3968,
+     "bis_z": 4492,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4492,
+     "bis_z": 4671,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197839700",
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197839700 (Grand Plateau, 1977)",
+    "SummitPost Mount Fairweather route Carpe Ridge camps elevations Grand Plateau glacier",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (West Ridge upper part)"
+   ],
+   "offen": "Dieselbe Linie wie der obere Westgrat vom Grand-Plateau-Gletscher.",
+   "gleich_wie": "MM_NEU_FAIRWEATHER_GRAND_PLATEAU"
+  },
+  {
+   "id": "MM_NEU_FAIRWEATHER_ABSTIEG",
+   "name": "Abstieg zum Grand-Plateau-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Walter Gove, Loren Adkins, Thomas Distler, George Fisher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2 bis 3",
+   "grad_uiaa": "Eis 3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Grand-Plateau-Gletscher (rund 9.000 Fuß)",
+     "lat": 58.943,
+     "lon": -137.5235,
+     "z": 2959,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal zwischen Hauptgipfel und Westgipfel, Lager um 11.000 Fuß",
+     "lat": 58.92351,
+     "lon": -137.55046,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat der Westschulter über dem Eisabbruch",
+     "lat": 58.91775,
+     "lon": -137.55536,
+     "z": 3765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel-Schulter",
+     "lat": 58.90843,
+     "lon": -137.54606,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat unter dem höchsten Punkt",
+     "lat": 58.90624,
+     "lon": -137.53164,
+     "z": 4492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Fairweather",
+     "lat": 58.90637,
+     "lon": -137.52611,
+     "z": 4671,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Tal unter dem Westgipfel",
+     "von_z": 2959,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Steiler tiefer Schnee über dem Eisabbruch auf den Nordgrat",
+     "von_z": 3350,
+     "bis_z": 3765,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Nordgrat mit Spalten und brüchigen Schneebrücken, eine Spalte in der Ostwand umgangen",
+     "von_z": 3765,
+     "bis_z": 3968,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Vom Westgipfel hinab und auf den Gipfelgrat",
+     "von_z": 3968,
+     "bis_z": 4492,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4492,
+     "bis_z": 4671,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197839700"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197839700",
+    "https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197839700 (Grand Plateau, 1977)",
+    "SummitPost Mount Fairweather route Carpe Ridge camps elevations Grand Plateau glacier",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198102900/Mount-Fairweather-The-First-Ten-Ascents (West Ridge upper part)"
+   ],
+   "offen": "Üblicher Abstieg, auch von Begehern des Carpé-Grats. Auf der Aufstiegslinie zurück.",
+   "gleich_wie": "MM_NEU_FAIRWEATHER_GRAND_PLATEAU"
+  }
+ ]
+}
