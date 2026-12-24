@@ -107,8 +107,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (UKClimbing, 5 Einträge), AD- (SummitPost-Tourenbericht)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -341,9 +341,10 @@
     "https://summitpost.org/wetterhorn/150630",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/glecksteinhuette-sac-2147000118",
     "https://caingram.powweb.com/Europe/Bernese_oberland/wetterhorn_routes.htm",
-    "https://en.wikipedia.org/wiki/Mittelhorn"
+    "https://en.wikipedia.org/wiki/Mittelhorn",
+    "https://www.sac-cas.ch/de/die-alpen/zur-geschichte-der-fruehesten-wetterhornbesteigungen-8676/"
    ],
-   "offen": "Der Eintrag in daten/routen.json (Name mit Nordwestflanke und Westgrat, Jahr und Begeher Platzhalter) ist nicht belegt; Jahr und Begeher sind unbekannt. Belegt ist die übliche Linie: UKClimbing führt den Westgrat mit PD, bestiegen von der Glecksteinhütte oder der Dossenhütte, meist als Teil der Überschreitung der drei Wetterhörner. SummitPost beschreibt den Gleckstein-Anstieg zum Wettersattel (rund 3500 m), „das Mittelhorn lädt rechts ein“, der Grat sei leicht oder bei Eis und Wechte heikel, und ein Tourenbericht bewertet das Mittelhorn mit AD-: schwierige Randkluft, loser Fels am ausgesetzten Grat. Der Zugang ist hier wie beim Wetterhorn (Chrinnengletscher, Willsgrätli, Plateau, Wettersattel) gelegt, nach der Wetterhorn-Datei dieses Repos; die gelesenen Seiten sagen nur „über den Chrinnengletscher zum Wettersattel“. Der Wettersattel liegt im Raster auf 3452 m, im Spiel 3440 m, SummitPost nennt rund 3500 m. Die Nordwestflanke aus dem Namen der Vorlage ist nicht beschrieben; die Wegpunkte folgen dem Grat nach dem Raster. Grad II bis III und Randkluft sind aus PD und AD- abgeleitet. Das Raster liest den Gipfel 31 m zu niedrig; der Punkt „Willsgrätli, oberer Teil“ liegt im Raster 53 m tiefer (3080 m gegen 3133 m). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel, weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 m zu niedrig (Raster 3671 m gegen 3702 m am Gipfel).",
+   "offen": "Der Eintrag in daten/routen.json (Name mit Nordwestflanke und Westgrat, Jahr und Begeher Platzhalter) ist nicht belegt; Jahr und Begeher sind unbekannt. Belegt ist die übliche Linie: UKClimbing führt den Westgrat mit PD, bestiegen von der Glecksteinhütte oder der Dossenhütte, meist als Teil der Überschreitung der drei Wetterhörner. SummitPost beschreibt den Gleckstein-Anstieg zum Wettersattel (rund 3500 m), „das Mittelhorn lädt rechts ein“, der Grat sei leicht oder bei Eis und Wechte heikel, und ein Tourenbericht bewertet das Mittelhorn mit AD-: schwierige Randkluft, loser Fels am ausgesetzten Grat. Der Zugang ist hier wie beim Wetterhorn (Chrinnengletscher, Willsgrätli, Plateau, Wettersattel) gelegt, nach der Wetterhorn-Datei dieses Repos; die gelesenen Seiten sagen nur „über den Chrinnengletscher zum Wettersattel“. Der Wettersattel liegt im Raster auf 3452 m, im Spiel 3440 m, SummitPost nennt rund 3500 m. Die Nordwestflanke aus dem Namen der Vorlage ist nicht beschrieben; die Wegpunkte folgen dem Grat nach dem Raster. Grad II bis III und Randkluft sind aus PD und AD- abgeleitet. Das Raster liest den Gipfel 31 m zu niedrig; der Punkt „Willsgrätli, oberer Teil“ liegt im Raster 53 m tiefer (3080 m gegen 3133 m). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel, weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 m zu niedrig (Raster 3671 m gegen 3702 m am Gipfel). Nachtrag 1963. vor_1963 true, weil es die übliche Linie auf den seit 1845 bestiegenen Gipfel ist, meist als Teil der Überschreitung der Wetterhörner. Kein Jahr, weil die Angaben zum Weg der Erstbesteigung 1845 auseinandergehen.",
    "gesucht": [
     "Mittelhorn Wetterhorn Erstbesteigung Westgrat Wettersattel Nordwestflanke Route",
     "Mittelhorn 3704 Nordwand Erstbegehung Südostgrat Südsporn Gleckstein Glecksteinhütte",
@@ -361,9 +362,10 @@
     "Abruf https://en.wikipedia.org/wiki/Mittelhorn",
     "Treffer https://summitpost.org/wetterhorn/climbers-log/150630",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/glecksteinhuette-sac-2147000118",
-    "Treffer https://caingram.powweb.com/Europe/Bernese_oberland/wetterhorn_routes.htm"
+    "Treffer https://caingram.powweb.com/Europe/Bernese_oberland/wetterhorn_routes.htm",
+    "Mittelhorn Erstbesteigung 1845 Stanhope Templeman Speer Route Wettersattel Westgrat Rosenlaui"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
