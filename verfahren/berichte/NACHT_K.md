@@ -21,6 +21,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 175.1 | Adersbach und Teplitz | 748 | 12 | Beide Prüfungen ja. Recherche bis 900 m daneben. Orel, Martinská koruna, Goliáš und Kat fehlen in der Landkarte, Lage geschätzt. |
 | 170.1 | Mount Piddington | 151 | 17 | Beide Prüfungen ja. Wand nachgebaut, keine feinen Höhen frei erreichbar. |
 | 193.1 | Pfälzer Felsenland | 339 | 26 | Beide Prüfungen ja. Umrisse gerechnet, Routenlinien geschätzt. Der Teufelstisch sieht wie ein runder Klotz aus, nicht wie ein Tisch. |
+| 195.1 | Stolby bei Krasnojarsk | 242 | 14 | Beide Prüfungen ja. Beide Felsen nachgebaut, keine feinen Höhen frei erreichbar. |
 
 ## Hängt
 

@@ -136,7 +136,7 @@ def nachbau(K,nur=None,grad=None,form=None):
             neu.append(x);[J['linien'][q[0]].update(wand=x['kurz'],bei=[]) for q in g]
             if k==0 and not turm:
                 for q in gehen:
-                    ab=q[2] is not None and (R[q[0]].get('art')=='ABSTIEG' or q[0].endswith('ABSTIEG'));B=[-vor*(tief+14),-vor*tief*.6,-vor*6.];J['linien'][q[0]]=dict(hang=1,bei=[[round(float(v),1) for v in w+quer*(um_+(1 if ab else -1)*max(4,b/2*.9-14))] for w in (B[::-1] if ab else B)],fels=x['kurz'])
+                    ab=q[2] is not None and (R[q[0]].get('art')=='ABSTIEG' or q[0].endswith('ABSTIEG'));B=[-vor*(tief+14),-vor*tief*.6,-vor*6.];J['linien'][q[0]]=dict(hang=1,bei=[[round(float(v),1) for v in w+quer*(um_+(1 if ab else -1)*max(4,b/2*.9-20))] for w in (B[::-1] if ab else B)],fels=x['kurz'])
             print('%s: %s, %d Routen, Höhe %.0f m, Breite %.0f m, schaut nach %.0f Grad'%(x['kurz'],'Turm' if turm else 'Wand',len(g),h,b,az))
     J['felsen']=neu;t='Die Felsen sind nachgebaut, weil es keine feinen Höhen gibt. Einstiege und Wandhöhe stammen aus der Recherche, Form und Rückseite sind geschätzt.'
     if t not in J.setdefault('offen_punkte',[]):J['offen_punkte'].append(t)

@@ -285,7 +285,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 178.1 Böhmisches Paradies | 1 | Felsen | Copernicus 30 m |
 | [ ] | 168.1 Meteora | 1 | Felsen | Copernicus 30 m |
 | [ ] | 180.1 Cornwall | 2 | Felsen | Copernicus 30 m |
-| [ ] | 195.1 Stolby bei Krasnojarsk | 1 | Felsen | Copernicus 30 m |
+| [x] | 195.1 Stolby bei Krasnojarsk | 1 | Felsen | Copernicus 30 m |
 | [ ] | 194.1 Shawangunks | 1 | Felsen | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 196.1 Suesca | 1 | Felsen | Copernicus 30 m |
 | [ ] | 43.2 Ogawayama, Yaneiwa | 1 | Felsen | Copernicus 30 m |
