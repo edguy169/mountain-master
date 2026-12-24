@@ -113,7 +113,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne mit Klemmblock, Firn oder Eis",
+     "name": "Rinne mit Klemmblock, Firn oder Eis (großer Klemmblock bei etwa zwei Dritteln, Klasse 4)",
      "von_z": 4020,
      "bis_z": 4100,
      "baustein": "Rinne",
@@ -129,7 +129,7 @@
      "quelle": "https://www.mountainproject.com/route/105915083/underhill-couloir"
     },
     {
-     "name": "Kamin zur Scharte",
+     "name": "Kamin zur Scharte (oben rechts, statt Kamin links kurz 5.5 bis 5.6, rund 5 bis 8 m)",
      "von_z": 4100,
      "bis_z": 4197,
      "baustein": "Kamin",
@@ -145,7 +145,7 @@
      "quelle": "https://www.mountainproject.com/route/105915083/underhill-couloir"
     },
     {
-     "name": "Grat zum Gipfelblock",
+     "name": "Grat zum Gipfelblock (Klasse 3)",
      "von_z": 4197,
      "bis_z": 4261,
      "baustein": "Felsgrat",
@@ -161,7 +161,7 @@
      "quelle": "https://www.mountainproject.com/route/105915083/underhill-couloir"
     },
     {
-     "name": "Gipfelblock",
+     "name": "Gipfelblock (5.9)",
      "von_z": 4261,
      "bis_z": 4268,
      "baustein": "Platte",
@@ -180,13 +180,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105915083/underhill-couloir",
-    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://summitpost.org/underhill-couloir-right-hand/157684"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Weg der Erstbesteigung. Der Gipfelblock (5.8 bis 5.9) zählt mit, damals wurde er mit Schulterhilfe und Seil genommen.",
    "gesucht": [
+    "Thunderbolt Peak Underhill Couloir route description chockstone chimney pitches",
     "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
-    "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
-    "Thunderbolt Peak East Face Zig Zag route Secor East Couloir"
+    "Thunderbolt Peak Southwest Chute #1 route description summit block class 4 chimney"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -265,7 +266,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Lose Rinne mit zwei kurzen Kletterstellen",
+     "name": "Lose Rinne mit zwei kurzen Kletterstellen (Klemmblock rechts auf einem Band umgangen, Klasse 3)",
      "von_z": 3998,
      "bis_z": 4196,
      "baustein": "Rinne",
@@ -281,7 +282,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Blöcke zum Gipfelblock",
+     "name": "Blöcke zum Gipfelblock (halbe Seillänge aus der Scharte, Klasse 4)",
      "von_z": 4196,
      "bis_z": 4261,
      "baustein": "Leichter Fels",
@@ -297,7 +298,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Gipfelblock",
+     "name": "Gipfelblock (höchstens 4,5 m, 5.9, oder Seil darüberwerfen)",
      "von_z": 4261,
      "bis_z": 4268,
      "baustein": "Platte",
@@ -316,13 +317,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/thunderbolt-peak/150222",
-    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://summitpost.org/southwest-chute-number-1/155568"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gilt als leichtester Weg. Der Gipfelblock (5.8 bis 5.9) zählt mit, damals wurde er mit Schulterhilfe und Seil genommen.",
    "gesucht": [
+    "Thunderbolt Peak Southwest Chute #1 route description summit block class 4 chimney",
     "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
-    "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
-    "Thunderbolt Peak East Face Zig Zag route Secor East Couloir"
+    "Thunderbolt Peak Underhill Couloir route description chockstone chimney pitches"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -515,7 +517,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Querung aus der Scharte auf den Grat",
+     "name": "Querung aus der Scharte auf den Grat (rechte Scharte, Bänder Klasse 3 bis 4)",
      "von_z": 4013,
      "bis_z": 4075,
      "baustein": "Quergang",
@@ -531,7 +533,7 @@
      "quelle": "https://www.summitpost.org/route/161858/northwest-ridge.html"
     },
     {
-     "name": "Gratkante",
+     "name": "Gratkante (erst eine Wandstufe 5. Grades)",
      "von_z": 4075,
      "bis_z": 4180,
      "baustein": "Felsgrat",
@@ -547,7 +549,7 @@
      "quelle": "https://www.summitpost.org/route/161858/northwest-ridge.html"
     },
     {
-     "name": "Zacken mit Abseilstelle",
+     "name": "Zacken mit Abseilstelle (rund 18 m unter dem Zacken links auf Bänder)",
      "von_z": 4180,
      "bis_z": 4246,
      "baustein": "Felsgrat",
@@ -579,7 +581,7 @@
      "quelle": "https://www.summitpost.org/route/161858/northwest-ridge.html"
     },
     {
-     "name": "Gipfelblock",
+     "name": "Gipfelblock (5.8 bis 5.9)",
      "von_z": 4261,
      "bis_z": 4268,
      "baustein": "Platte",
@@ -602,9 +604,9 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Zwischen den Zacken wird einmal abgeseilt. Der Gipfelblock (5.8 bis 5.9) zählt mit, damals wurde er mit Schulterhilfe und Seil genommen.",
    "gesucht": [
-    "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
-    "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
-    "Thunderbolt Peak East Face Zig Zag route Secor East Couloir"
+    "Thunderbolt Peak Northwest Ridge route from Winchell col description 5.8 pitches",
+    "Thunderbolt Northwest Ridge Winchell Col headwall rappel gendarme trip report Secor 5.8",
+    "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1403,7 +1405,7 @@
      "quelle": "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088"
     },
     {
-     "name": "Gipfelblock von Thunderbolt, mit Hilfsgriff",
+     "name": "Gipfelblock von Thunderbolt, mit Hilfsgriff (5.8 bis 5.9)",
      "von_z": 4261,
      "bis_z": 4268,
      "baustein": "Platte",
@@ -1419,7 +1421,7 @@
      "quelle": "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088"
     },
     {
-     "name": "Abseilen in die Scharte",
+     "name": "Abseilen in die Scharte (oder Kamin Klasse 4 oder Stufe rund 5.6)",
      "von_z": 4268,
      "bis_z": 4162,
      "baustein": "Felsgrat",
@@ -1437,7 +1439,7 @@
      "hoehe_m": 106
     },
     {
-     "name": "Grat zum Starlight Peak",
+     "name": "Grat zum Starlight Peak (aus der Scharte 12 bis 15 m knapp unter der Schneide, Klasse 4)",
      "von_z": 4162,
      "bis_z": 4313,
      "baustein": "Felsgrat",
@@ -1453,7 +1455,7 @@
      "quelle": "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088"
     },
     {
-     "name": "Grat und Handriss zum North Palisade",
+     "name": "Grat und Handriss zum North Palisade (Scharte mit überhängendem Block)",
      "von_z": 4313,
      "bis_z": 4343,
      "baustein": "Riss",
@@ -1469,7 +1471,7 @@
      "quelle": "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088"
     },
     {
-     "name": "Abseilen in die U-Notch",
+     "name": "Abseilen in die U-Notch (oder Kamin 5.2 abklettern)",
      "von_z": 4343,
      "bis_z": 4240,
      "baustein": "Felsgrat",
@@ -1540,15 +1542,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/palisade-traverse-thunderbolt-to-sill-iv-5-9-a0/1096088",
-    "https://www.summitpost.org/thunderbolt-to-sill-traverse/378567"
+    "https://www.summitpost.org/thunderbolt-to-sill-traverse/378567",
+    "https://summitpost.org/traverse-from-thunderbolt/157074",
+    "https://summitpost.org/thunderbolt-to-sill-traverse/378567"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Grat geht immer wieder runter in Scharten und dann wieder rauf, dabei wird abgeseilt. Erste bekannte vollständige Begehung 1958.",
    "gesucht": [
-    "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
-    "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
-    "Thunderbolt Peak East Face Zig Zag route Secor East Couloir",
-    "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
-    "North Palisade west side chutes class 5 climbing route"
+    "Thunderbolt to Sill traverse Thunderbolt summit block rappel to notch toward Starlight description",
+    "Thunderbolt to Sill traverse North Palisade segment Starlight pitch description rappels",
+    "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1623,7 +1625,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Lose Rinne mit zwei kurzen Kletterstellen",
+     "name": "Lose Rinne mit zwei kurzen Kletterstellen (Klemmblock rechts auf einem Band umgangen, Klasse 3)",
      "von_z": 3998,
      "bis_z": 4196,
      "baustein": "Rinne",
@@ -1639,7 +1641,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Blöcke zum Gipfelblock",
+     "name": "Blöcke zum Gipfelblock (halbe Seillänge aus der Scharte, Klasse 4)",
      "von_z": 4196,
      "bis_z": 4261,
      "baustein": "Leichter Fels",
@@ -1655,7 +1657,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Gipfelblock",
+     "name": "Gipfelblock (höchstens 4,5 m, 5.9, oder Seil darüberwerfen)",
      "von_z": 4261,
      "bis_z": 4268,
      "baustein": "Platte",
@@ -1674,13 +1676,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/thunderbolt-peak/150222",
-    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://summitpost.org/southwest-chute-number-1/155568"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie die Southwest Chute.",
    "gesucht": [
+    "Thunderbolt Peak Southwest Chute #1 route description summit block class 4 chimney",
     "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
-    "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
-    "Thunderbolt Peak East Face Zig Zag route Secor East Couloir"
+    "Thunderbolt Peak Underhill Couloir route description chockstone chimney pitches"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_THUNDERBOLT_PEAK_SOUTHWEST_CHUTE_NORMAL_ROUTE"
@@ -1755,7 +1758,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Lose Rinne mit zwei kurzen Kletterstellen",
+     "name": "Lose Rinne mit zwei kurzen Kletterstellen (Klemmblock rechts auf einem Band umgangen, Klasse 3)",
      "von_z": 3998,
      "bis_z": 4196,
      "baustein": "Rinne",
@@ -1771,7 +1774,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Blöcke zum Gipfelblock",
+     "name": "Blöcke zum Gipfelblock (halbe Seillänge aus der Scharte, Klasse 4)",
      "von_z": 4196,
      "bis_z": 4261,
      "baustein": "Leichter Fels",
@@ -1787,7 +1790,7 @@
      "quelle": "https://www.summitpost.org/thunderbolt-peak/150222"
     },
     {
-     "name": "Gipfelblock",
+     "name": "Gipfelblock (höchstens 4,5 m, 5.9, oder Seil darüberwerfen)",
      "von_z": 4261,
      "bis_z": 4268,
      "baustein": "Platte",
@@ -1806,13 +1809,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/thunderbolt-peak/150222",
-    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://summitpost.org/southwest-chute-number-1/155568"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Rückweg in das Palisade Becken, am Klemmblock wird abgeseilt. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
+    "Thunderbolt Peak Southwest Chute #1 route description summit block class 4 chimney",
     "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
-    "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
-    "Thunderbolt Peak East Face Zig Zag route Secor East Couloir"
+    "Thunderbolt Peak Underhill Couloir route description chockstone chimney pitches"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
