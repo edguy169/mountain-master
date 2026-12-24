@@ -72,3 +72,22 @@ Gefunden bei S8.1 (`spiel/EICHEN.md`, U1, U2, U4). Der Fehler liegt in der Wette
 5. Vorlage in Python und Rechnung im Spiel bleiben gleich, die Probe zeigt das.
 
 Quellen je Zone in die Datei. Nur frei nutzbare Messdaten. Bericht `spiel/BERICHT_FIX_W.md`.
+
+# FIX-5, Funde aus RED-K Runde 2 (freigegeben am 24.12.2026)
+
+Alle Funde in `spiel/BERICHT_RED2_K.md` sind angenommen, dort stehen Stelle, Beispiel und Sollwert. Zwei gehören in den World Mode und werden hier nicht gebaut: C13 (weit entfernte Teams finden Tote, WM-E) und C28 (Können anderer als Spanne, WM2.2). Drei Chats gleichzeitig, jeder nur in seinen Ordnern. Funde aus RED-C kommen danach als eigener Nachtrag.
+
+| Teil | Chat | Funde | Ordner |
+|---|---|---|---|
+| FIX-5a Am Berg | S4c | B1, B2, B3, B4, B6 (auf Touren), B7, B8, C6 bis C12, C14 | `kern/Entscheiden`, `kern/Notfall`, `kern/Bewegung`, `kern/Koerper` |
+| FIX-5b Team und Expedition | S4e | B5, B6 (in der Expedition), C15 bis C27 | `kern/Leiten`, `kern/Lager` |
+| FIX-5c Rekorde und Szenen | S4d | A1, A2, C1 bis C5 | `kern/Wert`, `kern/Szenen`, `spiel/texte/berg.en.json`, `daten/namen_am_berg.json` |
+
+Dazu, schon früher entschieden:
+
+- **FIX-5a:** Auf Touren ohne Expedition hat jede Gruppe eine Einheit Medizin je Kopf dabei. Ziehen und Sauerstoff teilen zählen in der Beziehung wie geholfen (P130).
+- **FIX-5b, Rollen (P171, P120):** Kletterchef, Seilchef, Materialchef, Verbindung, Stellvertreter und Arzt vergeben, wechseln, nachrücken lassen. Das Gewicht der passenden Rolle in der Abstimmung braucht `BergtourEntscheiden.cs` Zeile 249, das ist ein kleiner Anschluss.
+- **FIX-5c, Erstbesteigungen:** Seit heute gibt es `daten/erstbesteigungen.json` (frei Ende 1962 und Jahr je Ziel) und `daten/bergwerte.json` (Berühmtheit je Ziel, 4.118 Ziele). Beide werden jetzt die Grundlage in `kern/Wert`, statt aus Kennung und Routenjahr zu raten. Eine Route ohne Jahr macht einen freien Gipfel nicht bestiegen. Prüfung: Anfang 1963 sind Lhotse Shar, Lhotse Middle, Cholatse und Taboche frei, Everest, Lhotse und Ama Dablam nicht.
+- **FIX-5c, Expedition erzählen:** Was der eigene Kletterer nicht erlebt, steht höchstens als Nachricht da, und nur, wenn sie ihn erreicht hat (Funk, Erzählung, Sicht), mit eigenem Satz in der dritten Person.
+
+Zu jedem Fund der Schwere A und B eine Prüfung, die ohne die Korrektur rot ist. Danach vergleichen: je 1.000 Touren Eiger, The Nose, Westflanke, 30 Expeditionen Everest. Der Agent für das Wetter (FIX-W) ändert gleichzeitig die Wetterwerte, deshalb vorher und nachher auf demselben Stand rechnen. Je Fund eine Zeile im Bericht: behoben, wo, womit geprüft. Bericht `spiel/BERICHT_FIX5a.md`, `5b`, `5c`.
