@@ -26,7 +26,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 |---|---|---|---|---|
 | M1 Europa | 1 | 31.1, 3.6, 36.1, 35.1, 17.1, 19.1, 22.1, 37.1 | 20 | 54 |
 | M2 Klettergärten weltweit | 1 | 38.1 | 8 | 18 |
-| M3 Afrika und Nahost | 2 | 101.1, 103.1, 164.1, 102.1, 99.1, 100.1, 98.1, 162.1, 97.1 | 13 | 51 |
+| M3 Afrika und Nahost | 2 | 101.1, 103.1, 164.1, 99.1, 100.1, 98.1, 162.1, 97.1 | 13 | 51 |
 | M4 Asien 1 | 2 | 107.1, 106.1, 105.1, 139.1, 140.1 | 24 | 93 |
 | M5 Asien 2 | 2 | 145.1, 144.1, 134.1, 138.1, 124.1, 87.1, 88.1 | 29 | 63 |
 | M6 Asien 3 | 2 | 135.1, 136.1 | 13 | 22 |
@@ -125,7 +125,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Great Spitzkoppe (1728 m), 10, `recherche/massiv_130/OBJ_SOUTHERN_AFRICA_DAMARALAND_GREAT_SPITZKOPPE.json`
 
-### Stück 102.1 Cederberg, Sneeuberg (1 Ziele, 0 Einträge)
+### Stück 103.1 Cederberg, Sneeuberg (1 Ziele, 0 Einträge)
 
 - [x] Sneeuberg (2027 m), 0, `recherche/massiv_92/NEU_Cederberg_Sneeuberg.json`
 
