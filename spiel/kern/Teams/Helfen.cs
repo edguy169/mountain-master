@@ -1,91 +1,89 @@
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Entscheiden;
-using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Notfall;
 
 namespace MountainMaster.Kern.AndereTeams;
 
-// Geht etwas schief, hält die Uhr an: Wer kann rechtzeitig da sein, wer bekommt es mit, wer will helfen (P116, P170)?
-public sealed partial class Gemeinschaft : IAndereHelfer
+/// <summary>Die anderen Teams als Helfer für den Notfall eines Teams (S4.4). Ob sie es sich trauen, rechnet der Notfall.</summary>
+public sealed class Teamhelfer : INotfallhelfer
 {
-    private readonly List<Notfall> _offen = new();
-    public IReadOnlyList<Notfall> Offen => _offen;
-    public void Erledigt(Notfall n) => _offen.Remove(n);
-    public void GehtHeim(Team team, Berggruppe gruppe) => team.Tour!.GehtHeim(gruppe);
-    /// <summary>Wer sich um Notfälle kümmert (S4c). Ohne Angabe bleiben sie in <see cref="Offen"/> stehen.</summary>
-    public Action<Notfall>? BeiNot { get; set; }
+    private readonly Gemeinschaft _x; private readonly Team _fuer;
+    internal Teamhelfer(Gemeinschaft x, Team fuer) { _x = x; _fuer = fuer; }
+    public bool HatFunk => _x.Teams.Any(t => t != _fuer && Gemeinschaft.Funkt(t));
+    public IEnumerable<Nothelfer> Helfer(Bergtour tour, Berggruppe ausserDieser, DateTime jetzt) => _x.WerKoennteHelfen(_fuer, ausserDieser, true).Select(h => new Nothelfer(h.Leute, h.Da));
+    public Mitglied? Finde(int nummer) => _x.Finde(nummer);
+}
 
-    private void Not(Team t, Berggruppe g, Bergtour tour, int ab)
+// Geht etwas schief, hält die Uhr an: Wer kann rechtzeitig da sein, wer bekommt es mit, wer will helfen (P116, P170)?
+public sealed partial class Gemeinschaft
+{
+    /// <summary>Wie eine Gruppe davon erfährt.</summary>
+    public enum Woher : byte { Nichts, Dabei, Rufweite, Sicht, Funk }
+    public sealed record Helfer(Team Team, Berggruppe Gruppe, IReadOnlyList<Mitglied> Leute, DateTime Da, Woher Woher, double Kraft);
+    /// <summary>Der Spieler ist nah genug und soll sagen, ob seine Gruppe hilft. Ohne Angabe entscheidet sein Kletterer selbst, wie alle.</summary>
+    public Func<Team, Berggruppe, Mitglied, bool>? FragtHilfe { get; set; }
+    public int Geholfen { get; private set; }
+    private readonly HashSet<(int Wer, int Opfer)> _gerufen = new();
+
+    internal static bool Funkt(Team t) => t.Expedition is not null ? t.AmBerg : t.Tour!.Gruppen.Any(g => g.Funk && g.Stand == Gruppenstand.Unterwegs);
+    internal Mitglied? Finde(int nr) => _teamVon.TryGetValue(nr, out var t) && t.Leute.FirstOrDefault(l => l.Nummer == nr) is { } m ? m : Zusammen.SelectMany(v => v.Gaeste).FirstOrDefault(l => l.Nummer == nr);
+
+    /// <summary>Wer es mitbekommt und hinkommt. Jede Gruppe wird für denselben Menschen nur einmal gefragt.</summary>
+    /// <param name="gerufen">Hilfe ist gerufen, dann zählt auch der Funk.</param>
+    internal IEnumerable<Helfer> WerKoennteHelfen(Team fuer, Berggruppe not, bool gerufen)
     {
-        if (_offen.Any(n => n.Gruppe == g)) return; int wer = g.Hilflos ?? (g.Lebende.FirstOrDefault()?.Nummer ?? -1); if (wer < 0) return; var m = g.Leute.First(l => l.Nummer == wer);
-        bool spalte = false; for (int i = ab; i < tour.Ereignisse.Count; i++) spalte |= tour.Ereignisse[i].Kennung == "berg.in_der_spalte" && tour.Ereignisse[i].Beteiligte.Contains(wer);
-        var n = new Notfall(t, g, wer, spalte || Koerperregeln.Schlimmste(m.Koerper) >= Stufe.Schwer ? Notart.Verletzt : Notart.Festgesessen, g.Feld, g.Jetzt); _offen.Add(n);
-        // Wer es hört, sagt etwas dazu. Ob jemand kommt, entscheidet die Rettung
-        foreach (var h in WerHilft(n))
+        if (not.Not is not { } n) return Array.Empty<Helfer>(); var r = new List<Helfer>();
+        foreach (var t in Teams)
         {
-            if (h.Team == Spieler) h.Team.Tour!.Melde(h.Gruppe, h.Woher is Hoert.Dabei or Hoert.Rufweite ? "berg.fremder_in_not" : "berg.notruf_gehoert");
-            else if (h.Wer.Count > 0) tour.Melde(g, "berg.hilfe_angeboten", new[] { h.Wer[0].Nummer }); else tour.Melde(g, "berg.hilfe_verweigert", new[] { h.Team.Sprecher(h.Gruppe).Nummer });
+            if (t == fuer || t.Fern || t.Tour is null) continue;
+            foreach (var g in t.Tour.Gruppen)
+            {
+                if (g.Stand != Gruppenstand.Unterwegs || g.Not is not null || g.Leute.Count == 0 || Zusammen.Any(v => v.Hilft && (v.A == g || v.B == g)) || _gerufen.Contains((g.Leute[0].Nummer, n.Wer))) continue; int hier = Ort(g, not.Jetzt); var woher = Hoert(t, fuer, hier, not.Feld, n.Wer, not.Jetzt, gerufen); if (woher == Woher.Nichts) continue;
+                var leute = g.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Koerper.EntscheidetMit && l.Koerper.Energie >= (t.Tour.Rettung?.Regeln.HelferEnergieAb ?? 25)).ToArray(); if (leute.Length == 0) continue; var (stunden, kraft) = Hin(g, leute, hier, not.Feld); if (stunden is not { } h) continue;
+                _gerufen.Add((g.Leute[0].Nummer, n.Wer)); var ab = g.Jetzt > not.Jetzt ? g.Jetzt : not.Jetzt; var h1 = new Helfer(t, g, leute, ab.AddHours(h), woher, kraft);
+                if (t == Spieler)
+                {
+                    t.Tour.Melde(g, woher is Woher.Dabei or Woher.Rufweite ? "berg.fremder_in_not" : "berg.notruf_gehoert");
+                    if (leute.Any(l => l.Spieler) && t.Tour.Spielweise != Spielweise.Ueberspringen && FragtHilfe?.Invoke(fuer, not, not.Leute.First(l => l.Nummer == n.Wer)) != true) continue;
+                }
+                r.Add(h1);
+            }
         }
-        BeiNot?.Invoke(n);
+        return r.OrderBy(h => h.Da);
+    }
+
+    /// <summary>Hört, sieht oder funkt man es (P116)?</summary>
+    private Woher Hoert(Team t, Team fuer, int hier, int dort, int opfer, DateTime wann, bool gerufen)
+    {
+        double weit = Abstand(hier, dort); if (hier == dort) return Woher.Dabei; if (weit <= R.RufweiteM) return Woher.Rufweite; if (gerufen && Funkt(t) && Funkt(fuer)) return Woher.Funk;
+        return weit <= _welt.Regeln.SichtHoechstensM && V.Lage(hier, wann) is { SchlechteSicht: false, Dunkel: false } && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(hier), dort) >= 0 ? Woher.Sicht : Woher.Nichts;
+    }
+
+    /// <summary>Der Weg zu ihm: auf der eigenen Linie vor oder zurück, sonst quer über den Berg, so weit sie ihn kennen. Gibt Stunden und Kraft, null wenn es keinen gibt.</summary>
+    private (double? Stunden, double Kraft) Hin(Berggruppe g, IReadOnlyList<Mitglied> leute, int hier, int dort)
+    {
+        if (hier == dort) return (0, 0); var felder = g.Weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToList(); int a = felder.IndexOf(hier), b = felder.IndexOf(dort); int[]? weg = null;
+        if (a >= 0 && b >= 0) { var l = new List<int>(); foreach (int f in felder.Skip(Math.Min(a, b)).Take(Math.Abs(a - b) + 1)) if (l.Count == 0 || l[^1] != f) l.Add(f); if (a > b) l.Reverse(); weg = l.ToArray(); }
+        else if (leute.Where(l => l.Karte is not null).MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung)) is { } l) weg = _welt.Wegsuche.Wege(l.Karte!, l.Blick, hier, dort, wieviele: 1, tag: Welt.Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt))).FirstOrDefault(x => x.Geht)?.Felder;
+        if (weg is null || weg.Length < 2) return (null, 0); for (int i = 1; i < weg.Length; i++) if (!_g.SindNachbarn(weg[i - 1], weg[i])) return (null, 0);
+        var p = V.Strecke(leute.Take(2).ToArray(), Weg.Ueber(_g, weg, _u.Regeln, _welt.Jahr.Steht, "hilfe"), g.Jetzt, _g.Z[dort] < _g.Z[hier], false); return (p.Stunden, p.EnergieAb[0].Max());
     }
 
     /// <summary>
-    /// Wer es mitbekommt, mit allen, die gehen würden. Die Liste nennt auch, wer es hört und nicht will, dann ist <see cref="Helfer.Wer"/> leer. Wer zu spät käme, steht nicht darin.
+    /// In dieser Gruppe ist jemand in Not. Wer in der Nähe ist, bekommt es auch ohne Funk mit. Wer kommt, lässt seinen eigenen Plan sein und geht danach mit ihr hinunter (P116).
     /// </summary>
-    public IReadOnlyList<Helfer> WerHilft(Notfall n)
+    private void PruefeNot(Team t, Berggruppe g)
     {
-        var r = new List<Helfer>(); var opfer = n.Gruppe.Leute.First(l => l.Nummer == n.Wer);
-        foreach (var t in Teams)
-            if (t.Tour is { } tour) foreach (var g in tour.Gruppen)
-            {
-                if (g == n.Gruppe || g.Stand is not (Gruppenstand.Unterwegs or Gruppenstand.AmZiel) || !g.Lebende.Any()) continue; int hier = Ort(g, n.Wann); var woher = Hoert_(t, g, hier, n); if (woher == Hoert.Nichts || n.Art == Notart.Verschuettet && woher != Hoert.Dabei) continue;
-                var (weg, stunden) = Hin(g, hier, n.Feld); if (weg is null) continue; double haelt = n.Art == Notart.Verschuettet ? 0 : 24 * L.Krise.HaeltDurch(_g.Z[n.Feld], n.Gruppe.Zelt ? Schutz.Zelt : opfer.Geher.Ausstattung.Hat("biwaksack") ? Schutz.Biwak : Schutz.Nichts, opfer.Rationen, Math.Min(4, (int)Koerperregeln.Schlimmste(opfer.Koerper)));
-                var aussicht = n.Art == Notart.Verschuettet ? HilfeAussicht.Gering : Entscheidung.Aussicht(haelt - (g.Jetzt > n.Wann ? (g.Jetzt - n.Wann).TotalHours : 0), stunden); if (aussicht == HilfeAussicht.Keine) continue;
-                r.Add(new(t, g, stunden, woher, Wollen(g, opfer, weg, stunden, aussicht), aussicht, weg));
-            }
-        return r.OrderBy(h => h.Wer.Count == 0).ThenBy(h => h.Stunden).ToArray();
-    }
-
-    /// <summary>Hört, sieht oder funkt man es (P116)? Funk haben nur Expeditionen, und jeder Spruch kommt nur mit einer Chance durch, die am Jahr hängt.</summary>
-    private Hoert Hoert_(Team t, Berggruppe g, int hier, Notfall n)
-    {
-        double weit = Abstand(hier, n.Feld); if (weit < 1 || hier == n.Feld) return Hoert.Dabei; if (weit <= R.RufweiteM) return Hoert.Rufweite;
-        if (weit <= _welt.Regeln.SichtHoechstensM && V.Lage(hier, n.Wann) is { SchlechteSicht: false, Dunkel: false } && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(hier), n.Feld) >= 0) return Hoert.Sicht;
-        if (Funkt(t) && Funkt(n.Team)) { var w = new Welt.FesterWurf($"{_welt.Wetter.Saat}|notruf|{n.Wer}|{Welt.Wetter.TagNr(DateOnly.FromDateTime(n.Wann))}"); for (int i = 0; i < L.Funkversuche; i++) if (w[t.Nr * 16L + i] < _welt.Jahr.FunkspruchKommtDurch) return Hoert.Funk; }
-        return Hoert.Nichts;
-    }
-    private static bool Funkt(Team t) => t.Expedition is not null || t.Tour?.Verlauf.Expedition == true;
-
-    /// <summary>Der Weg zu ihm: auf der eigenen Linie vor oder zurück, sonst quer über den Berg, so weit sie ihn kennen.</summary>
-    private (Weg? Weg, double Stunden) Hin(Berggruppe g, int hier, int dort)
-    {
-        var felder = g.Weg.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld).ToList(); int a = felder.IndexOf(hier), b = felder.IndexOf(dort); int[]? weg = null; if (hier == dort) return (g.Weg, 0);
-        if (a >= 0 && b >= 0) { weg = felder.Skip(Math.Min(a, b)).Take(Math.Abs(a - b) + 1).ToArray(); if (a > b) Array.Reverse(weg); weg = Ohne(weg); }
-        else if (g.Lebende.Where(l => l.Karte is not null).MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung)) is { } l) weg = _welt.Wegsuche.Wege(l.Karte!, l.Blick, hier, dort, wieviele: 1, tag: Welt.Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt))).FirstOrDefault(x => x.Geht)?.Felder;
-        if (weg is null || weg.Length < 2) return (null, 0); for (int i = 1; i < weg.Length; i++) if (!_g.SindNachbarn(weg[i - 1], weg[i])) return (null, 0);
-        var w = Weg.Ueber(_g, weg, _u.Regeln, _welt.Jahr.Steht, "hilfe"); return (w, V.Strecke(g.Lebende.Take(2).ToArray(), w, g.Jetzt, _g.Z[dort] < _g.Z[hier], false).Stunden);
-    }
-    private static int[] Ohne(int[] f) { var r = new List<int>(f.Length); foreach (int x in f) if (r.Count == 0 || r[^1] != x) r.Add(x); return r.ToArray(); }
-
-    /// <summary>Wer hingehen will. Es zählt seine Grenze für diesen Menschen, sein Ziel, das Wetter, seine Kraft und wie gefährlich der Weg ist (P170). Gewürfelt wird nichts.</summary>
-    private IReadOnlyList<Mitglied> Wollen(Berggruppe g, Mitglied opfer, Weg weg, double stunden, HilfeAussicht aussicht)
-    {
-        var leute = g.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Koerper.EntscheidetMit).ToArray(); if (leute.Length == 0) return leute; var alle = leute.Select(l => l.Jetzt(g.Jetzt)).ToArray(); var ja = new List<Mitglied>(); bool ab = weg.Stellen[^1].FeldBis is var z && _g.Z[z] < _g.Z[weg.Stellen[0].FeldVon];
-        for (int i = 0; i < leute.Length; i++)
+        if (g.Not is not { } n) return; var tour = t.Tour!; var alle = t.Fern || n.Art == Notart.Toter ? Array.Empty<Helfer>() : WerKoennteHelfen(t, g, false).ToArray();
+        foreach (var h in alle) if (tour.RuftAndere(g, h.Leute, h.Da) is null) tour.Melde(g, "berg.hilfe_verweigert", new[] { h.Team.Sprecher(h.Gruppe).Nummer });
+        // Alle, die gerade losgehen, auch die über Funk gerufenen, sind ab jetzt für nichts anderes mehr da
+        foreach (var (da, wer) in n.Kommen.ToArray())
         {
-            var seil = new[] { leute[i] }.Concat(leute.Where((_, k) => k != i)).Take(2).ToArray(); double chance = 0, energie = 1; double? summe = null; var wetter = V.Erwartet(g.Feld, g.Jetzt, g.Jetzt.AddHours(stunden), V.MerktStunden(leute)); bool geht = true;
-            if (stunden > 0) { double heil = 1; energie = 0; foreach (var st in weg.Stellen) { if (V.Stelle(seil, st, Technik.Ueblich, g.Jetzt, ab) is not { } x) { geht = false; break; } heil *= 1 - x.Schlimm[0]; energie += x.Energie[0]; if (x.Summe[0] is { } s && !(summe <= s)) summe = s; } chance = 1 - heil; }
-            if (!geht) continue; var m = new Moeglichkeit(Was.Weiter) { Stunden = stunden, Chance = chance, Summe = summe, Wetter = wetter, Nacht = g.Jetzt.AddHours(stunden) > V.Hell(g.Jetzt).Bis, Rueckweg = Math.Min(9, leute[i].Koerper.Energie / Math.Max(1, 2 * energie)) };
-            if (E.Hilft(alle[i], leute[i].Steht?.Invoke(opfer.Nummer) ?? Naehe.Fremder, leute[i].Ziel, new[] { m }, aussicht, alle) == 0) ja.Add(leute[i]);
+            if (!_teamVon.TryGetValue(wer[0], out var o) || o == t || o.Tour is null || Zusammen.Any(v => v.Hilft && v.Gaeste.Any(l => wer.Contains(l.Nummer))) || o.Tour.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Nummer == wer[0])) is not { } b) continue;
+            for (int i = Zusammen.Count - 1; i >= 0; i--) if (Zusammen[i].A == b || Zusammen[i].B == b) Trenne(Zusammen[i]);
+            var gehen = b.Leute.Where(l => wer.Contains(l.Nummer)).ToList(); if (gehen.Count == 0) continue; var trupp = b; if (b.Lebende.Any(l => !gehen.Contains(l))) { trupp = o.Tour.Teile(b, gehen); Bergtour.RedetNeu(b, b.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle); }
+            tour.Melde(g, "berg.hilfe_angeboten", new[] { gehen[0].Nummer }); double kraft = alle.FirstOrDefault(h => h.Gruppe == b)?.Kraft ?? 0; foreach (var l in gehen) l.Koerper.Energie = Math.Max(1, l.Koerper.Energie - kraft); if (_wo.Remove(trupp, out var alt)) Raeume(alt); o.Tour.Gruppen.Remove(trupp); Geholfen++;
+            var ver = tour.Verlauf; Zusammen.Add(new Verbund { TeamA = t, A = g, TeamB = o, B = trupp, Fest = true, Hilft = true, KommtUm = da, Gaeste = gehen, Stuecke = ver.Stuecke.Count, Gipfel = ver.Gipfel.Count, Vorfaelle = ver.Vorfaelle.Count, Rasten = ver.Rasten.Count });
         }
-        return ja;
-    }
-
-    /// <summary>Wer hilft, bricht seinen Plan ab (P116). Will nur ein Teil gehen, bleiben die anderen zurück und steigen ab. ANNAHME: Unter zwei Leuten geht nur, wer schon da ist, sonst kommt einer aus der Gruppe mit.</summary>
-    public Berggruppe Schicke(Helfer h)
-    {
-        if (h.Wer.Count == 0) throw new InvalidOperationException("Sie wollen nicht helfen"); var tour = h.Team.Tour!; var g = h.Gruppe; for (int i = Zusammen.Count - 1; i >= 0; i--) if (Zusammen[i].A == g || Zusammen[i].B == g) Trenne(Zusammen[i]);
-        var geht = h.Wer.ToList(); if (geht.Count == 1 && h.Stunden > 0) geht.AddRange(g.Lebende.Where(l => l != geht[0] && l.Koerper.Gehen.Kann == Kann.Selbst).Take(1));
-        var trupp = g.Lebende.All(geht.Contains) ? g : tour.Teile(g, geht); if (trupp != g) tour.GibtAuf(g); if (_wo.Remove(trupp, out var alt)) Raeume(alt);
-        if (h.Stunden > 0) tour.GehtHelfen(trupp, h.Weg); if (trupp.Stand == Gruppenstand.AmZiel) h.Team.Tour!.Melde(trupp, "berg.hilfe_angeboten", new[] { geht[0].Nummer }); return trupp;
     }
 }

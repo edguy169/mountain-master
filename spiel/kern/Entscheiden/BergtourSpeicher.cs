@@ -91,6 +91,8 @@ public sealed partial class Bergtour
         }
         if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); LadeNot(x, g); return g;
     }
-    internal static JsonObject Ruhend(Berggruppe g) { var o = Speichern(g, null); o["leute"] = new JsonArray(); o["seile"] = new JsonArray(); if (g.Fuehrer is null) o.Remove("fuehrer"); return o; }
-    internal Berggruppe AusRuhend(JsonObject o, IReadOnlyList<Mitglied> leute) => LadeGruppe(o, null, null, leute);
+    /// <summary>Eine Gruppe, die gerade nicht für sich unterwegs ist.</summary>
+    /// <param name="mitLeuten">Ihre Leute stehen sonst nirgends.</param>
+    internal static JsonObject Ruhend(Berggruppe g, bool mitLeuten) { var o = Speichern(g, null); o["seile"] = new JsonArray(); if (!mitLeuten) { o["leute"] = new JsonArray(); o.Remove("fuehrer"); } return o; }
+    internal Berggruppe AusRuhend(JsonObject o, IReadOnlyList<Mitglied>? leute, Func<int, Ausstattung, Geher> geher, Eigenschaften alle) => LadeGruppe(o, geher, alle, leute);
 }

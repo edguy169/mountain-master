@@ -37,13 +37,11 @@ public sealed partial class Bergtour
     internal void Bleibt(Berggruppe g, double stunden) => Ruhe(g, stunden, false);
     /// <summary>Etwas Neues ist passiert, sie reden darüber.</summary>
     internal static void RedetNeu(Berggruppe g, Lagenart worueber) { g.NeuEntscheiden = true; g.Anlass = worueber; }
-    /// <summary>Sie geben ihren Plan auf und gehen zurück, etwa weil sie helfen.</summary>
-    internal void GibtAuf(Berggruppe g) { if (!g.Abwaerts) KehreUm(g); }
     /// <summary>Eine Gruppe, die für eine Weile mit einer anderen am selben Seil ging, geht ab hier wieder für sich weiter.</summary>
     internal void Weiter(Berggruppe g, Berggruppe mit)
     {
         g.Weg = ReferenceEquals(mit.Weg, mit.Auf) ? g.Auf : mit.Umgekehrt ? g.Auf.Zurueck() : g.Ab; g.Stelle = Math.Min(mit.Stelle, g.Weg.Stellen.Count); g.Abwaerts = mit.Abwaerts; g.Umgekehrt = mit.Umgekehrt; g.ObenUm = mit.ObenUm; g.Jetzt = mit.Jetzt; g.TagFertig = mit.TagFertig; g.LetztesWetter = mit.LetztesWetter; g.LetzterKoerper = Koerperstand(g); g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; g.GefragtAn = -1;
-        if (!Gruppen.Contains(g)) Gruppen.Add(g);
+        g.Stand = mit.Stand; if (!Gruppen.Contains(g)) Gruppen.Add(g);
     }
 
     // ---- Fest zusammen und helfen ---------------------------------------------------------------------------------------------------------------------
@@ -57,7 +55,7 @@ public sealed partial class Bergtour
     /// <summary>Die Gäste gehen wieder. Ist niemand mehr da, gibt es die Gruppe nicht mehr.</summary>
     internal void Entlasse(Berggruppe g, IReadOnlyList<Mitglied> gaeste)
     {
-        foreach (var l in gaeste) { g.Leute.Remove(l); if (ReferenceEquals(g.Fuehrer, l)) g.Fuehrer = null; } g.Seile.Clear(); if (g.Leute.Count == 0) { Gruppen.Remove(g); return; }
+        foreach (var l in gaeste) { g.Leute.Remove(l); if (ReferenceEquals(g.Fuehrer, l)) g.Fuehrer = null; } g.Seile.Clear(); if (g.Leute.Count == 0) { Gruppen.Remove(g); return; } if (g.Stand != Gruppenstand.Unterwegs) return;
         g.PlanAuf = g.PlanAb = g.PlanZurueck = null; Plane(g, g.Gut); g.NachtFuer = -1; g.LetzterKoerper = Koerperstand(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle;
     }
     /// <summary>Noch eine Gruppe mit demselben Plan, für Leute, die sich in der Fremde geteilt haben.</summary>
@@ -66,22 +64,13 @@ public sealed partial class Bergtour
     internal Berggruppe Teile(Berggruppe g, IReadOnlyList<Mitglied> leute) => Spalte(g, leute);
 
     /// <summary>
-    /// Sie lassen alles stehen und gehen den Weg zu jemandem, der Hilfe braucht. Unterwegs kann ihnen alles passieren wie sonst auch. Kommen sie an, steht die Gruppe auf <see cref="Gruppenstand.AmZiel"/>, und mit <see cref="GehtHeim"/> geht es später zurück ins Tal.
-    /// ANNAHME: Ist der Spieler dabei, wird er auf dem Hinweg nicht gefragt, gefragt wurde er vorher.
+    /// Wer in Sicht- oder Rufweite ist, bekommt den Notfall auch ohne Funk mit (P116). Es gilt dieselbe Rechnung wie bei allen, die gerufen werden: Gefahr des Wegs gegen das, was jeder für diesen Menschen in Kauf nimmt.
     /// </summary>
-    internal void GehtHelfen(Berggruppe g, Weg weg)
+    /// <returns>Wer kommt und wann.</returns>
+    internal (DateTime Da, Mitglied[] Wer)? RuftAndere(Berggruppe g, IReadOnlyList<Mitglied> leute, DateTime da)
     {
-        bool hinunter = _g.Z[weg.Stellen[^1].FeldBis] < _g.Z[weg.Stellen[0].FeldVon]; var spielweise = Spielweise;
-        // Der Heimweg führt zurück an die Stelle, an der sie waren, und von dort hinunter
-        var hinab = g.Abwaerts ? g.Weg.Stellen.Skip(g.Stelle) : g.Auf.Zurueck().Stellen.Skip(g.Auf.Stellen.Count - g.Stelle); var tal = new List<int>(); foreach (int f in weg.Zurueck().Stellen.Concat(hinab).SelectMany(s => s.Glieder).Select(x => x.Feld)) if (tal.Count == 0 || tal[^1] != f) tal.Add(f); tal.Reverse();
-        var h = new Berggruppe { Nr = g.Nr, Auf = weg, Ab = weg, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Jetzt, Zelt = g.Zelt, NurHin = !hinunter, NurHinunter = hinunter, Fuehrer = g.Fuehrer };
-        h.Leute.AddRange(g.Leute); h.Weg = weg; h.Abwaerts = hinunter; h.Jetzt = g.Jetzt; h.TagFertig = g.TagFertig; h.LetztesWetter = g.LetztesWetter; Plane(h, g.Gut); h.LetzterKoerper = Koerperstand(h); int nr = Gruppen.IndexOf(g); Gruppen[nr] = h; int geht = 0; Spielweise = Spielweise.Ueberspringen;
-        try { while (h.Stand == Gruppenstand.Unterwegs && geht++ < 2000) Mach(h); } finally { Spielweise = spielweise; Gruppen[nr] = g; }
-        g.Leute.Clear(); g.Leute.AddRange(h.Leute); g.Fuehrer = h.Fuehrer; g.Jetzt = h.Jetzt; g.TagFertig = h.TagFertig; g.LetztesWetter = h.LetztesWetter; g.LetzterKoerper = h.LetzterKoerper; g.Seile.Clear(); g.Stand = h.Stand; g.Hilflos = h.Hilflos; g.ObenUm = null; g.Umkehrzeit = null; g.GefragtAn = -1; g.Schlafplatz.Clear();
-        bool da = h.Stand == Gruppenstand.AmZiel, nachbarn = true; for (int i = 1; i < tal.Count && nachbarn; i++) nachbarn = _g.SindNachbarn(tal[i - 1], tal[i]);
-        g.Auf = da && nachbarn && tal.Count > 1 ? Weg.Ueber(_g, tal, _u.Regeln, _welt.Jahr.Steht, "hilfe") : da && h.Umgekehrt ? weg.Zurueck() : weg; g.Weg = g.Auf; g.Abwaerts = g.Umgekehrt = false; g.Stelle = da ? g.Auf.Stellen.Count : Math.Min(h.Stelle, g.Auf.Stellen.Count - 1); g.PlanAuf = g.PlanZurueck = null; Plane(g, g.Gut);
+        if (g.Not is not { } n || Rettung is null || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } opfer || Hinauf(g, null) is not { } weg) return null; var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, Math.Max(0, (da - g.Jetzt).TotalHours) * 1.5); if (aussicht == HilfeAussicht.Keine) return null;
+        var gehen = leute.Where(m => { var p = m.Jetzt(g.Jetzt); return E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), m.Ziel, aussicht); }).ToArray(); if (gehen.Length < 2 && (gehen.Length == 0 || (da - g.Jetzt).TotalHours > .5)) return null;           // allein geht keiner weit
+        n.Kommen.Add((da, gehen.Select(m => m.Nummer).ToArray())); return (da, gehen);
     }
-
-    /// <summary>Die Hilfe ist vorbei, sie steigen ab.</summary>
-    internal void GehtHeim(Berggruppe g) { if (g.Stand != Gruppenstand.AmZiel) return; g.Stand = Gruppenstand.Unterwegs; KehreUm(g); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; }
 }

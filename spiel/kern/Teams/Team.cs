@@ -17,7 +17,7 @@ public enum Teamart : byte
 }
 
 /// <summary>Was ein Team hinter sich gebracht hat, wenn es nur in ganzen Etappen gerechnet wird (P93).</summary>
-public enum Etappenausgang : byte { Geschafft, Umgekehrt, Biwak, Verletzt, Tot, BrauchtHilfe, Gipfel, Zurueck }
+public enum Etappenausgang : byte { Geschafft, Umgekehrt, Biwak, Verletzt, Tot, InNot, Gipfel, Zurueck }
 public sealed record Etappenergebnis(DateTime Wann, int Feld, Etappenausgang Was, int[] Leute);
 
 /// <summary>Etwas ist heruntergekommen oder jemand eingebrochen. Davor kann man andere warnen (P167).</summary>
@@ -61,43 +61,9 @@ public sealed class Verbund
     public required Team TeamA { get; init; } public required Berggruppe A { get; init; }
     public required Team TeamB { get; init; } public required Berggruppe B { get; init; }
     public bool Fest { get; init; }
+    /// <summary>Sie helfen bei einem Notfall (P116). Ab dann sind sie da, null sobald sie angekommen sind.</summary>
+    public bool Hilft { get; init; } public DateTime? KommtUm { get; internal set; }
     /// <summary>Wer aus B gerade bei A mitgeht.</summary>
     internal List<Mitglied> Gaeste { get; init; } = new();
     internal int Stuecke, Gipfel, Vorfaelle, Rasten;       // ab hier gehört, was A aufschreibt, auch zu B
-}
-
-/// <summary>Jemand in Not und was man von ihm weiß (P116, P178).</summary>
-public enum Notart : byte
-{
-    /// <summary>Es geht um Minuten, nur wer direkt dabei ist.</summary>
-    Verschuettet,
-    /// <summary>In der Spalte oder schwer verletzt, es geht um Stunden.</summary>
-    Verletzt,
-    /// <summary>Oben festgesessen oder vermisst, es geht um Tage.</summary>
-    Festgesessen,
-}
-
-public enum Hoert : byte { Nichts, Dabei, Rufweite, Sicht, Funk }
-
-/// <param name="Stunden">So lange brauchen sie bis zu ihm.</param>
-/// <param name="Wer">Wer von ihnen gehen will.</param>
-/// <param name="Aussicht">Ob man noch etwas ausrichten kann.</param>
-public sealed record Helfer(Team Team, Berggruppe Gruppe, double Stunden, Hoert Woher, IReadOnlyList<Mitglied> Wer, HilfeAussicht Aussicht, Weg Weg);
-
-/// <summary>Ein Notfall in einem Team. S4c rechnet die Rettung, hier steht, wen es dafür gibt.</summary>
-public sealed record Notfall(Team Team, Berggruppe Gruppe, int Wer, Notart Art, int Feld, DateTime Wann);
-
-/// <summary>Andere Teams als Helfer. Das ist die Stelle, an der der Notfall (S4c) sie fragt.</summary>
-public interface IAndereHelfer
-{
-    /// <summary>Notfälle, um die sich noch niemand gekümmert hat.</summary>
-    IReadOnlyList<Notfall> Offen { get; }
-    /// <summary>Wer rechtzeitig da sein kann, es mitbekommt und helfen will, die Schnellsten zuerst.</summary>
-    IReadOnlyList<Helfer> WerHilft(Notfall n);
-    /// <summary>Sie geben ihren Plan auf und gehen zu ihm. Danach stehen sie bei ihm, und die Uhr dieser Leute ist so weit wie ihr Weg.</summary>
-    Berggruppe Schicke(Helfer h);
-    /// <summary>Wer geholfen hat, steigt von dort ab.</summary>
-    void GehtHeim(Team team, Berggruppe gruppe);
-    /// <summary>Der Notfall ist vorbei, so oder so.</summary>
-    void Erledigt(Notfall n);
 }

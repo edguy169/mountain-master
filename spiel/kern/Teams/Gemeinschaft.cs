@@ -32,22 +32,26 @@ public sealed partial class Gemeinschaft
         _u.Losgetreten = Losgetreten; v.DarfAnsSeil = DarfAnsSeil; v.FremdesZelt = FremdesZelt;
     }
     /// <summary>Niemand sonst ist mehr da.</summary>
-    internal void Schluss() { if (_u.Losgetreten == Losgetreten) _u.Losgetreten = null; V.DarfAnsSeil = null; V.FremdesZelt = null; foreach (var t in Teams) if (t.Tour is { } x) { x.Besetzt = null; x.SeilVon = null; } }
+    internal void Schluss() { if (_u.Losgetreten == Losgetreten) _u.Losgetreten = null; V.DarfAnsSeil = null; V.FremdesZelt = null; foreach (var t in Teams) Loest(t); }
+    private static void Loest(Team t) { foreach (var l in t.Leute) l.Steht = null; if (t.Tour is { } x) { x.Besetzt = null; x.SeilVon = null; x.Rettung?.Andere.RemoveAll(a => a is Teamhelfer); } }
 
     /// <summary>Ein Team ist jetzt am Berg.</summary>
     internal Team Nimm(Team t)
     {
-        Teams.Add(t); _naechstes = Math.Max(_naechstes, t.Nr + 1); if (t.Art == Teamart.Spieler) Spieler = t; foreach (var l in t.Leute) _teamVon[l.Nummer] = t;
-        if (t.Tour is { } x) { x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t.Art == Teamart.Hobby) x.Umweg = null; }
+        Teams.Add(t); _naechstes = Math.Max(_naechstes, t.Nr + 1); if (t.Art == Teamart.Spieler) Spieler = t; foreach (var l in t.Leute) { _teamVon[l.Nummer] = t; l.Steht = nr => Naehe(l.Nummer, nr); }
+        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) r.Andere.Add(new Teamhelfer(this, t)); x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t.Art == Teamart.Hobby) x.Umweg = null; }
         return t;
     }
+    /// <summary>Wer im selben Team ist, zählt als Team, wen man schon kennt, als Bekannter, alle anderen sind Fremde (P170).</summary>
+    private Naehe Naehe(int wer, int zu) => _teamVon.TryGetValue(wer, out var a) && _teamVon.TryGetValue(zu, out var b) && a != b ? KenntSich?.Invoke(wer, zu) == true ? Entscheiden.Naehe.Bekannter : Entscheiden.Naehe.Fremder : Entscheiden.Naehe.Team;
+    internal Func<int, int, bool>? KenntSich;
     internal int NaechsteNr => _naechstes;
     /// <summary>Die Tour des Spielers beginnt oder ist zu Ende.</summary>
     internal void SetzeSpieler(Team? neu)
     {
         if (Spieler is { } alt)
         {
-            foreach (var v in Zusammen.Where(v => v.TeamA == alt || v.TeamB == alt).ToArray()) Trenne(v); Teams.Remove(alt); foreach (var l in alt.Leute) _teamVon.Remove(l.Nummer); foreach (var g in alt.Tour!.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } _offen.RemoveAll(n => n.Team == alt); alt.Tour.Besetzt = null; alt.Tour.SeilVon = null; Spieler = null;
+            foreach (var v in Zusammen.Where(v => v.TeamA == alt || v.TeamB == alt).ToArray()) Trenne(v); Teams.Remove(alt); foreach (var l in alt.Leute) _teamVon.Remove(l.Nummer); foreach (var g in alt.Tour!.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } Loest(alt); Spieler = null;
         }
         if (neu is not null) Nimm(neu); V.Vergiss();
     }
@@ -85,12 +89,12 @@ public sealed partial class Gemeinschaft
 
     private void Rechne(Team t, Berggruppe g, bool nah)
     {
-        var tour = t.Tour!; int stuecke = tour.Verlauf.Stuecke.Count, meldungen = tour.Ereignisse.Count, stelle = g.Stelle, haken = _u.Fixseile.Anzahl; var weg = g.Weg; var beginn = g.Jetzt; var stand = g.Stand; double plan = stelle < weg.Stellen.Count ? g.Plan.StundenAb[stelle] - g.Plan.StundenAb[stelle + 1] : 0; _reserviert = null;
+        var tour = t.Tour!; int stuecke = tour.Verlauf.Stuecke.Count, meldungen = tour.Ereignisse.Count, stelle = g.Stelle, haken = _u.Fixseile.Anzahl; var weg = g.Weg; var beginn = g.Jetzt; double plan = stelle < weg.Stellen.Count ? g.Plan.StundenAb[stelle] - g.Plan.StundenAb[stelle + 1] : 0; _reserviert = null;
         tour.Schritt();
         Merke(t, g, tour, stuecke, beginn, plan); if (_u.Fixseile.Anzahl != haken) MerkeSeile(t);
         for (int i = meldungen; i < tour.Ereignisse.Count; i++) Gefahr(t, g, weg, stelle, tour.Ereignisse[i]);
         foreach (var x in tour.Gruppen) if (!_teamVon.ContainsKey(x.Leute.Count > 0 ? x.Leute[0].Nummer : 0)) foreach (var l in x.Leute) _teamVon[l.Nummer] = t;
-        if (g.Stand == Gruppenstand.BrauchtHilfe && stand != g.Stand) Not(t, g, tour, meldungen);
+        PruefeNot(t, g);
         PruefeVerbund(t, g, weg, stelle); if (nah && g.Stand == Gruppenstand.Unterwegs) Begegne(t, g); if (g.ObenUm is not null && g.Abwaerts && !g.Umgekehrt && ReferenceEquals(weg, g.Auf)) WarZuerstOben(t, g);
         if (t.Art != Teamart.Spieler) { tour.Ereignisse.Clear(); tour.Meldungen.Clear(); }          // gelesen wird nur, was der Spieler mitbekommt
         NachSchritt?.Invoke(t, g);
@@ -103,7 +107,7 @@ public sealed partial class Gemeinschaft
     {
         var tour = t.Tour!; var beginn = g.Jetzt; bool ab = g.Abwaerts; int tote = g.Leute.Count(l => !l.Lebt), schwer = tour.Verlauf.Vorfaelle.Count, rasten = tour.Verlauf.Rasten.Count; var leute = g.Leute.Select(l => l.Nummer).ToArray();
         do { int vorher = g.Stelle; var weg = g.Weg; Rechne(t, g, false); if (g.Stand != Gruppenstand.Unterwegs || !ReferenceEquals(weg, g.Weg) || g.Stelle > vorher && weg.Stellen[g.Stelle - 1].Ort >= 0) break; } while ((g.Jetzt - beginn).TotalHours < 4 && tour.Uhrzeit == g.Jetzt);
-        var was = g.Stand == Gruppenstand.BrauchtHilfe ? Etappenausgang.BrauchtHilfe : g.Stand == Gruppenstand.AlleTot || g.Leute.Count(l => !l.Lebt) > tote ? Etappenausgang.Tot : tour.Verlauf.Vorfaelle.Count > schwer ? Etappenausgang.Verletzt : g.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel ? Etappenausgang.Zurueck
+        var was = g.Not is not null || g.Stand == Gruppenstand.BrauchtHilfe ? Etappenausgang.InNot : g.Stand == Gruppenstand.AlleTot || g.Leute.Count(l => !l.Lebt) > tote ? Etappenausgang.Tot : tour.Verlauf.Vorfaelle.Count > schwer ? Etappenausgang.Verletzt : g.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel or Gruppenstand.Gerettet ? Etappenausgang.Zurueck
             : !ab && g.Abwaerts ? g.Umgekehrt ? Etappenausgang.Umgekehrt : Etappenausgang.Gipfel : tour.Verlauf.Rasten.Skip(rasten).Any(r => r.Biwak) ? Etappenausgang.Biwak : Etappenausgang.Geschafft;
         t.Ergebnisse.Add(new(g.Jetzt, g.Feld, was, leute));
     }
@@ -170,8 +174,8 @@ public sealed partial class Gemeinschaft
         var wann = l.Tag.ToDateTime(TimeOnly.MinValue).AddHours(l.Uhr); var wer = l.Wer.Count > 0 ? l.Wer[0] : -1;
         foreach (var t in Teams.ToArray()) if (t.Tour is { } tour) foreach (var g in tour.Gruppen.ToArray())
         {
-            if (g.Stand is not (Gruppenstand.Unterwegs or Gruppenstand.BrauchtHilfe) || g.Leute.Any(m => m.Nummer == wer)) continue;
-            int f = Ort(g, wann); if (_u.Erfasst(l, f)) { VonAnderenGetroffen++; tour.VonAnderenVerschuettet(g, f, wann); if (g.Stand == Gruppenstand.BrauchtHilfe) Not(t, g, tour, tour.Ereignisse.Count); }
+            if (g.Stand != Gruppenstand.Unterwegs || g.Leute.Any(m => m.Nummer == wer)) continue;
+            int f = Ort(g, wann); if (_u.Erfasst(l, f)) { VonAnderenGetroffen++; tour.VonAnderenVerschuettet(g, f, wann);  }
         }
     }
     public int VonAnderenGetroffen { get; private set; }

@@ -30,7 +30,7 @@ public sealed class Mitglied
     public Func<int, double>? Vertraut { get; set; }
     public Func<int, double>? Mag { get; set; }
     /// <summary>Wie nah er jemandem steht. Ohne Angabe sind alle aus der Gruppe das eigene Team.</summary>
-    public Func<int, Naehe>? Steht { get; init; }
+    public Func<int, Naehe>? Steht { get; set; }
 
     public Koerper Koerper => Geher.Koerper;
     public Kletterer Wer => Geher.Wer;

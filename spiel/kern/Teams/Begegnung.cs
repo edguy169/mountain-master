@@ -103,7 +103,7 @@ public sealed partial class Gemeinschaft
         double Gefahr(Mitglied[] seil, out Stueckblick? x) { x = V.Stueck(seil, g.Weg, g.Stelle, Technik.Ueblich, g.Jetzt, g.Abwaerts, g.Zelt); if (x is null) return 100; int i = Array.IndexOf(seil, chef); return E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Stunden = x.Stunden, Chance = x.Schlimm[i], Summe = x.Summe[i], Wetter = x.Wetter, Nacht = x.ImDunkeln, Rueckweg = Math.Min(9, chef.Koerper.Energie / rest) }, alle); }
         double allein = Gefahr(Seil(leute.Prepend(chef)), out _); var bester = b.Lebende.MaxBy(l => g.Naechste.Wert >= 3 ? Math.Max(l.Koerper.Koennen(Faehigkeit.Fels), l.Koerper.Koennen(Faehigkeit.Eis)) : l.Koerper.Koennen(Faehigkeit.Ausdauer)); if (bester is null) return null;
         double zusammen = Gefahr(Seil(new[] { chef, bester }.Concat(leute)), out _), schwach = 0; var sie = V.Stueck(b.Lebende.Take(3).ToArray(), b.Weg, b.Stelle, Technik.Ueblich, g.Jetzt, b.Abwaerts, b.Zelt); if (sie is not null) foreach (var s in sie.Summe) if (s is { } y) schwach = Math.Min(schwach, y);
-        double ihr = Math.Max(.01, Ende(b)), mein = Math.Max(.01, Ende(g)); return new(new(allein, Math.Min(allein, zusammen), grenze, mein / ihr, schwach, chef.Naehe(anderer.Nummer) is var n && chef.Steht is null ? Naehe.Fremder : n, chef.Ziel), zusammen < allein - 1, mein);
+        double ihr = Math.Max(.01, Ende(b)), mein = Math.Max(.01, Ende(g)); return new(new(allein, Math.Min(allein, zusammen), grenze, mein / ihr, schwach, chef.Naehe(anderer.Nummer) is var n && chef.Steht is null ? Entscheiden.Naehe.Fremder : n, chef.Ziel), zusammen < allein - 1, mein);
     }
 
     private void Verbinde(Team t, Berggruppe g, Team o, Berggruppe b, bool fest)
@@ -123,13 +123,14 @@ public sealed partial class Gemeinschaft
     /// <summary>Wie viel das Wort ihres Führers in der eigenen Gruppe zählt (P170).</summary>
     private double Gewicht(Team t, Berggruppe g) { var l = g.Lebende.ToArray(); var alle = l.Select(m => m.Jetzt(g.Jetzt)).ToArray(); var chef = t.Sprecher(g); int i = Array.IndexOf(l, chef); return i < 0 ? 0 : E.Stimme(alle[i], alle, Lagenart.NeueStelle, alle[i]); }
 
-    /// <summary>Zusammen geht man bis zum nächsten Lager, zur nächsten Hütte oder bis ins Tal, oder bis sich einer weigert.</summary>
+    /// <summary>Zusammen geht man bis zum nächsten Lager, zur nächsten Hütte oder bis ins Tal, oder bis sich einer weigert. Wer hilft, bleibt dabei, bis sie unten sind.</summary>
     private void PruefeVerbund(Team t, Berggruppe g, Weg weg, int stelle)
     {
         for (int i = Zusammen.Count - 1; i >= 0; i--)
         {
             var v = Zusammen[i]; if (v.A != g && v.B != g && !(v.Fest && v.TeamA == t)) continue;
-            bool platz = ReferenceEquals(weg, g.Weg) && g.Stelle > stelle && g.Stelle <= weg.Stellen.Count && weg.Stellen[g.Stelle - 1].Ort is >= 0 and var o && _g.Orte[o].Art is "huette" or "lager", vorbei = v.A.Stand != Gruppenstand.Unterwegs || !v.Fest && v.B.Stand != Gruppenstand.Unterwegs;
+            if (v.KommtUm is not null) { if (v.TeamA.Tour!.Gruppen.Any(x => x.Leute.Any(v.Gaeste.Contains))) v.KommtUm = null; else { if (v.A.Not is null || v.A.Stand != Gruppenstand.Unterwegs) Trenne(v); continue; } }
+            bool platz = !v.Hilft && ReferenceEquals(weg, g.Weg) && g.Stelle > stelle && g.Stelle <= weg.Stellen.Count && weg.Stellen[g.Stelle - 1].Ort is >= 0 and var o && _g.Orte[o].Art is "huette" or "lager", vorbei = v.A.Stand != Gruppenstand.Unterwegs || !v.Fest && v.B.Stand != Gruppenstand.Unterwegs;
             if (!v.Fest) { if (platz || vorbei || v.A.Abwaerts != v.B.Abwaerts || v.A.Umgekehrt != v.B.Umgekehrt || Abstand(v.A.Feld, v.B.Feld) > 2 * R.RufweiteM) Trenne(v); continue; }
             var bei = v.TeamA.Tour!.Gruppen.Where(x => x.Leute.Any(v.Gaeste.Contains)).ToArray(); if (platz && v.A == g || bei.Length != 1 || bei[0] != v.A || vorbei) Trenne(v);
         }
@@ -138,17 +139,18 @@ public sealed partial class Gemeinschaft
     private void Trenne(Verbund v)
     {
         Zusammen.Remove(v); var a = v.TeamA.Tour!; var b = v.TeamB.Tour!;
+        if (v.KommtUm is not null) { if (v.A.Jetzt > v.B.Jetzt) v.B.Jetzt = v.A.Jetzt; Bergtour.RedetNeu(v.B, v.B.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle); b.Gruppen.Add(v.B); return; }          // sie wurden nicht mehr gebraucht und kehren zu ihrem Plan zurück
         if (v.Fest)
         {
             var nr = v.Gaeste.Select(l => l.Nummer).ToHashSet(); var h = a.Verlauf; var n = b.Verlauf; bool Meins(IEnumerable<int> l) => l.Any(nr.Contains);
             n.Stuecke.AddRange(h.Stuecke.Skip(v.Stuecke).Where(s => Meins(s.Leute))); n.Gipfel.AddRange(h.Gipfel.Skip(v.Gipfel).Where(s => Meins(s.Leute))); n.Vorfaelle.AddRange(h.Vorfaelle.Skip(v.Vorfaelle).Where(s => nr.Contains(s.Kletterer))); n.Rasten.AddRange(h.Rasten.Skip(v.Rasten).Where(s => Meins(s.Leute)));
-            // Haben sie sich unterwegs geteilt, geht jeder dort weiter, wo er ist, und zählt trotzdem zu seinem Team
+            // Haben sie sich unterwegs geteilt oder kamen sie von einer anderen Route, geht jeder dort weiter, wo er ist, und zählt trotzdem zu seinem Team
             foreach (var bei in a.Gruppen.Where(x => x.Leute.Any(v.Gaeste.Contains)).ToArray())
             {
-                var meine = bei.Leute.Where(v.Gaeste.Contains).ToList(); var dort = v.B; if (b.Gruppen.Contains(dort)) dort = b.Neben(v.B); dort.Leute.Clear(); dort.Leute.AddRange(meine); a.Entlasse(bei, meine); b.Weiter(dort, bei);
+                var meine = bei.Leute.Where(v.Gaeste.Contains).ToList(); var dort = v.Hilft || b.Gruppen.Contains(v.B) ? b.Neben(bei) : v.B; dort.Leute.Clear(); dort.Leute.AddRange(meine); if (dort.Fuehrer is { } f && !meine.Contains(f)) dort.Fuehrer = null; a.Entlasse(bei, meine); b.Weiter(dort, bei);
             }
         }
-        if (v.A.Stand == Gruppenstand.Unterwegs && v.B.Stand == Gruppenstand.Unterwegs) { a.Melde(v.A, "berg.getrennt_weiter"); b.Melde(v.B, "berg.getrennt_weiter"); }
+        if (v.A.Stand == Gruppenstand.Unterwegs && v.B.Stand == Gruppenstand.Unterwegs && !v.Hilft) { a.Melde(v.A, "berg.getrennt_weiter"); b.Melde(v.B, "berg.getrennt_weiter"); }
     }
 
     // ---- Ein anderer war zuerst oben (P180, P280) --------------------------------------------------------------------------------------------------------------------

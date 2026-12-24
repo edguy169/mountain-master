@@ -29,7 +29,7 @@ public sealed partial class Spielkern
         Gemeinschaft?.Schluss(); _hobby = hobby; var x = Gemeinschaft = NeueGemeinschaft(Wuerfel); x.Heute = tag;
         SpielerDazu(); if (hobby) Andrang.LegeSpuren(tag); NeuerTagAmBerg(tag); return x;
     }
-    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, Firmenberg = Firmenberg, Fort = Fort };
+    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt };
     /// <summary>Beginnt oder endet die Tour des Spielers, etwa mit jeder Etappe einer Expedition, gilt ab da die neue.</summary>
     private void SpielerDazu()
     {
@@ -87,10 +87,12 @@ public sealed partial class Spielkern
         var x = Gemeinschaft!; var auf = Weg.Auf(Gelaende!, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var leute = koennen.Select(k => Hobbyleute.Person(Anlage, Kartei, Wuerfel, k, tag.Year).Nummer).ToArray();
         return Losgehen(x, Teamart.Hobby, Gruppe(leute, auf, Abstieg(r), tag, Zielgewicht.Normal, false, true), r, Zielart.Hinauf, 1);
     }
+    /// <summary>Rettung gibt es für alle, die Rechnung bekommt der Spieler nur für seine eigenen Leute.</summary>
+    private Notfall.Notfalldienst Teamdienst() => new(Notfallregeln, Rettungsdienst) { Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei };
     private Team Losgehen(Gemeinschaft x, Teamart art, Berggruppe g, Route r, Zielart will, double tage)
     {
         var tag = DateOnly.FromDateTime(g.Beginn); var gipfel = Gelaende!.OrteAmFeld(r.Felder[^1]).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
-        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = r.Felder[0], FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel) { Umweg = Umweg, Nutzt = NutzeAb, NutztNachts = NutzeNachts };
+        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = r.Felder[0], FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel) { Umweg = Umweg, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Teamdienst() };
         t.Beginne(g); t.Ereignisse.Clear(); return new Team { Nr = x.NaechsteNr, Art = art, Tour = t, Ziel = r.Ziel, Route = r.Id, Will = will, TageUebrig = tage };
     }
 
@@ -159,10 +161,10 @@ public sealed partial class Spielkern
             {
                 var linie = Linien.Linie.Aus(Gelaende!.Route(route)!); var karte = Karte(linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht), e["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray());
                 return (Leiten.Expedition.Laden(e, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, wuerfel, m => Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)), karte, linie);
-            }); Gemeinschaft = x;
+            }, (nr, a) => Geher(nr, a), Eigenschaften); foreach (var t in x.Teams) Beziehungen.Verbinde(t.Leute.ToArray()); Gemeinschaft = x;
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
-        Bergtour Mit(Bergtour t) { (t.Umweg, t.Nutzt, t.NutztNachts) = (Umweg, NutzeAb, NutzeNachts); return t; }
+        Bergtour Mit(Bergtour t) { (t.Umweg, t.Nutzt, t.NutztNachts, t.Rettung) = (Umweg, NutzeAb, NutzeNachts, Teamdienst()); return t; }
     }
 }

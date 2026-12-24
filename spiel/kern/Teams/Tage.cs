@@ -11,7 +11,7 @@ public sealed partial class Gemeinschaft
     /// <summary>Wer fertig ist, geht heim. Teams des Spielers bleiben mit ihrem Verlauf stehen.</summary>
     internal void RaeumeAuf()
     {
-        foreach (var t in Teams.Where(t => t.Art == Teamart.Hobby && !t.AmBerg && !_offen.Any(n => n.Team == t) && !Zusammen.Any(v => v.TeamA == t || v.TeamB == t)).ToArray())
+        foreach (var t in Teams.Where(t => t.Art == Teamart.Hobby && !t.AmBerg && !Zusammen.Any(v => v.TeamA == t || v.TeamB == t)).ToArray())
         {
             Teams.Remove(t); foreach (var l in t.Leute) _teamVon.Remove(l.Nummer); foreach (var g in t.Tour!.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } foreach (var k in _erlaubt.Keys.Where(k => k.Von == t.Nr || k.Wer == t.Nr).ToArray()) _erlaubt.Remove(k); Fort?.Invoke(t);
         }
@@ -73,19 +73,19 @@ public sealed partial class Gemeinschaft
             ["teams"] = new JsonArray(Teams.Select(t =>
             {
                 var o = new JsonObject { ["nr"] = t.Nr, ["art"] = (int)t.Art, ["ziel"] = t.Ziel, ["route"] = t.Route, ["will"] = (int)t.Will, ["fern"] = t.Fern, ["tage"] = t.TageUebrig, ["ergebnisse"] = new JsonArray(t.Ergebnisse.Select(e => (JsonNode?)new JsonObject { ["w"] = e.Wann, ["f"] = e.Feld, ["was"] = (int)e.Was, ["l"] = J(e.Leute) }).ToArray()), ["gefahren"] = new JsonArray(t.Gefahren.Select(e => (JsonNode?)new JsonObject { ["w"] = e.Wann, ["f"] = J(e.Felder), ["was"] = (int)e.Was }).ToArray()) };
-                if (t.Art != Teamart.Spieler && t.Tour is { } tour) { o["tour"] = tour.Speichern(); o["ruhend"] = new JsonArray(Zusammen.Where(v => v.Fest && v.TeamB == t).Select(v => (JsonNode?)Bergtour.Ruhend(v.B)).ToArray()); }
+                if (t.Art != Teamart.Spieler && t.Tour is { } tour) { o["tour"] = tour.Speichern(); o["ruhend"] = new JsonArray(Zusammen.Where(v => v.Fest && v.TeamB == t).Select(v => (JsonNode?)Bergtour.Ruhend(v.B, v.KommtUm is not null)).ToArray()); }
                 if (t.Expedition is { } x) { var e = x.Speichern(Bergtour.Speichern); e["stellen"] = J(t.Karte!.Lager[1..^1]); o["expedition"] = e; } return (JsonNode?)o;
             }).ToArray()),
-            ["zusammen"] = new JsonArray(Zusammen.Select(v => (JsonNode?)new JsonObject { ["a"] = Wo(v.A), ["b"] = v.Fest ? new JsonArray(Teams.IndexOf(v.TeamB), -1) : Wo(v.B), ["fest"] = v.Fest, ["gaeste"] = J(v.Gaeste.Select(l => l.Nummer)), ["ab"] = new JsonArray(v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) }).ToArray()),
+            ["zusammen"] = new JsonArray(Zusammen.Select(v => (JsonNode?)new JsonObject { ["a"] = Wo(v.A), ["b"] = v.Fest ? new JsonArray(Teams.IndexOf(v.TeamB), -1) : Wo(v.B), ["fest"] = v.Fest, ["hilft"] = v.Hilft, ["kommt"] = v.KommtUm is { } um ? JsonValue.Create(um) : null, ["gaeste"] = J(v.Gaeste.Select(l => l.Nummer)), ["ab"] = new JsonArray(v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) }).ToArray()),
             ["firmen"] = new JsonArray(Firmen.Select(f => (JsonNode?)f.Speichern()).ToArray()), ["belegt"] = new JsonArray(_wo.Values.Concat(_firmen).Select(B).ToArray()), ["vor"] = new JsonArray(_laesstVor.Select(p => (JsonNode?)new JsonArray(Wo(p.Key), p.Value)).ToArray()),
             ["seile"] = new JsonArray(_seile.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray()), ["erlaubt"] = new JsonArray(_erlaubt.Select(p => (JsonNode?)new JsonArray(p.Key.Von, p.Key.Wer, p.Value ? 1 : 0)).ToArray()),
             ["getroffen"] = new JsonArray(_getroffen.Select(p => (JsonNode?)new JsonArray(p.Key.Item1, p.Key.Item2, p.Value.DayNumber)).ToArray()), ["gesehen"] = new JsonArray(_gesehen.Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()), ["gefragt"] = new JsonArray(_gefragt.Select(p => (JsonNode?)new JsonArray(p.Item1, p.Item2)).ToArray()),
-            ["offen"] = new JsonArray(_offen.Select(n => (JsonNode?)new JsonObject { ["g"] = Wo(n.Gruppe), ["wer"] = n.Wer, ["art"] = (int)n.Art, ["feld"] = n.Feld, ["wann"] = n.Wann }).ToArray()),
+            ["gerufen"] = new JsonArray(_gerufen.Select(p => (JsonNode?)new JsonArray(p.Wer, p.Opfer)).ToArray()),
         };
     }
 
     /// <param name="tour">Baut eine Tour, null ist die des Spielers.</param>
-    internal void Laden(JsonObject o, Func<JsonObject?, Bergtour> tour, Func<JsonObject, string, (Expedition, Expeditionskarte, Linien.Linie)> expedition)
+    internal void Laden(JsonObject o, Func<JsonObject?, Bergtour> tour, Func<JsonObject, string, (Expedition, Expeditionskarte, Linien.Linie)> expedition, Func<int, Ausstattung, Geher> geher, Eigenschaften alle)
     {
         static int[] Z(JsonNode? x) => x!.AsArray().Select(y => y!.GetValue<int>()).ToArray(); Heute = DateOnly.FromDayNumber(o["heute"]!.GetValue<int>()); var ruhend = new Dictionary<int, Queue<JsonObject>>();
         foreach (var x in o["teams"]!.AsArray())
@@ -97,14 +97,16 @@ public sealed partial class Gemeinschaft
         Berggruppe? G(JsonNode? n) { if (n is null) return null; var z = Z(n); return z[0] < 0 || z[1] < 0 ? null : Teams[z[0]].Tour!.Gruppen[z[1]]; } Team T(JsonNode? n) => Teams[Z(n)[0]];
         foreach (var x in o["zusammen"]!.AsArray())
         {
-            bool fest = x!["fest"]!.GetValue<bool>(); var a = G(x["a"])!; var ab = Z(x["ab"]); var tb = T(x["b"]); var gaeste = Z(x["gaeste"]).Select(nr => T(x["a"]).Leute.First(l => l.Nummer == nr)).ToList(); var b = fest ? tb.Tour!.AusRuhend(ruhend[Teams.IndexOf(tb)].Dequeue(), gaeste) : G(x["b"])!; foreach (var l in gaeste) _teamVon[l.Nummer] = tb;
-            Zusammen.Add(new Verbund { TeamA = T(x["a"]), A = a, TeamB = tb, B = b, Fest = fest, Gaeste = gaeste, Stuecke = ab[0], Gipfel = ab[1], Vorfaelle = ab[2], Rasten = ab[3] });
+            bool fest = x!["fest"]!.GetValue<bool>(), kommt = x["kommt"] is not null; var a = G(x["a"])!; var ab = Z(x["ab"]); var tb = T(x["b"]); var nummern = Z(x["gaeste"]);
+            // Wer noch unterwegs zu ihnen ist, steht mit allem, was er hat, in seiner ruhenden Gruppe, die anderen sind schon dort
+            var gaeste = kommt ? null : nummern.Select(nr => T(x["a"]).Leute.First(l => l.Nummer == nr)).ToList(); var b = fest ? tb.Tour!.AusRuhend(ruhend[Teams.IndexOf(tb)].Dequeue(), gaeste, geher, alle) : G(x["b"])!; if (kommt) foreach (var l in b.Leute) l.Steht = nr => Naehe(l.Nummer, nr); foreach (int nr in nummern) _teamVon[nr] = tb;
+            Zusammen.Add(new Verbund { TeamA = T(x["a"]), A = a, TeamB = tb, B = b, Fest = fest, Hilft = x["hilft"]!.GetValue<bool>(), KommtUm = x["kommt"]?.GetValue<DateTime>(), Gaeste = gaeste ?? b.Leute.Where(l => nummern.Contains(l.Nummer)).ToList(), Stuecke = ab[0], Gipfel = ab[1], Vorfaelle = ab[2], Rasten = ab[3] });
         }
         foreach (var x in o["firmen"]!.AsArray()) Firmen.Add(Firmenteam.Laden(x!.AsObject()));
         foreach (var x in o["belegt"]!.AsArray()) { var g = G(x!["g"]); if (g is null && x["g"] is not null) continue; var b = new Belegung(g, x["von"]!.GetValue<DateTime>(), x["bis"]!.GetValue<DateTime>(), Z(x["f"]), x["k"]!.GetValue<bool>(), x["ab"]!.GetValue<bool>(), x["je"]!.GetValue<double>()); if (g is null) _firmen.Add(b); else _wo[g] = b; if (b.Klettert) Belege(b); }
         foreach (var x in o["vor"]!.AsArray()) if (G(x![0]) is { } g) _laesstVor[g] = x[1]!.GetValue<double>(); foreach (var x in o["seile"]!.AsArray()) { var z = Z(x); _seile[z[0]] = z[1]; } foreach (var x in o["erlaubt"]!.AsArray()) { var z = Z(x); _erlaubt[(z[0], z[1])] = z[2] != 0; }
         foreach (var x in o["getroffen"]!.AsArray()) { var z = Z(x); _getroffen[(z[0], z[1])] = DateOnly.FromDayNumber(z[2]); } foreach (var x in o["gesehen"]!.AsArray()) { var z = Z(x); _gesehen.Add((z[0], z[1])); } foreach (var x in o["gefragt"]!.AsArray()) { var z = Z(x); _gefragt.Add((z[0], z[1])); }
-        foreach (var x in o["offen"]!.AsArray()) if (G(x!["g"]) is { } g) _offen.Add(new(T(x["g"]), g, x["wer"]!.GetValue<int>(), (Notart)x["art"]!.GetValue<int>(), x["feld"]!.GetValue<int>(), x["wann"]!.GetValue<DateTime>()));
+        foreach (var x in o["gerufen"]!.AsArray()) { var z = Z(x); _gerufen.Add((z[0], z[1])); }
         var za = Z(o["zahl"]); (_naechstes, Getroffen, Gewartet, Vorgelassen, VonAnderenGetroffen) = (za[0], za[1], za[2], za[3], za[4]);
     }
 }
