@@ -311,7 +311,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 160.1 Tasmanien, Frenchmans Cap | 1 | 113 | Copernicus 30 m |
 | [x] | 217.1 Lord Howe Island | 1 | 113 | Copernicus 30 m |
 | [x] | 216.1 Sudirman Range | 2 | 148 | Copernicus 30 m |
-| [ ] | 286.1 Jayawijaya Mountains, Puncak Mandala | 1 | 113 | Copernicus 30 m |
+| [x] | 286.1 Jayawijaya Mountains, Puncak Mandala | 1 | 113 | Copernicus 30 m |
 | [x] | 287.1 Jayawijaya Mountains, Puncak Trikora | 1 | 113 | Copernicus 30 m |
 
 ## W15 Kaukasus, Altai, Japan, Krim, Huangshan
