@@ -1,0 +1,708 @@
+{
+ "ziel": "OBJ_HIMALAYA_HIMACHAL_HIMALAYA_DEO_TIBBA",
+ "name": "Deo Tibba",
+ "hoehe": 6001,
+ "lat": 32.19519,
+ "lon": 77.38273,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Deo Tibba",
+   "lat": 32.19519,
+   "lon": 77.38273,
+   "z": 6001,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Deo_Tibba"
+  },
+  {
+   "art": "scharte",
+   "name": "Duhangan-Pass",
+   "lat": 32.19489,
+   "lon": 77.37005,
+   "z": 5030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DEO_TIBBA_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg über Duhangan-Sattel und Plateau (1952)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "J. de V. Graaff, Clare Graaff, Pasang Dawa Lama, 1952",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Schnee und Gletscher, eine Rinne",
+   "grad_uiaa": "Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "firn",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chandra Tal",
+     "lat": 32.18406,
+     "lon": 77.36172,
+     "z": 4570,
+     "genau": "ca"
+    },
+    {
+     "name": "Duhangan-Pass",
+     "lat": 32.19489,
+     "lon": 77.37005,
+     "z": 5030,
+     "genau": "ca"
+    },
+    {
+     "name": "Malana-Plateau",
+     "lat": 32.19962,
+     "lon": 77.38061,
+     "z": 5480,
+     "genau": "ca"
+    },
+    {
+     "name": "Fuß der Gipfelkuppe",
+     "lat": 32.1975,
+     "lon": 77.382,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Deo Tibba",
+     "lat": 32.19519,
+     "lon": 77.38273,
+     "z": 6001,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Pass",
+     "von_z": 4570,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    },
+    {
+     "name": "Große Rinne zum Plateau",
+     "von_z": 5030,
+     "bis_z": 5480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+    },
+    {
+     "name": "Spaltiges Plateau",
+     "von_z": 5480,
+     "bis_z": 5750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    },
+    {
+     "name": "Langer Firnhang zur Kuppe",
+     "von_z": 5750,
+     "bis_z": 6001,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Deo_Tibba",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+   ],
+   "offen": "Ein späterer Bericht (HJ 67) nennt statt Pasang Dawa Lama K. E. Berrill und den Südostgrat (Piton-Grat). Eingetragen ist Nordwestgrat vom Duhangan-Pass.",
+   "gesucht": [
+    "Deo Tibba first ascent 1952 routes Duhangan col Watershed ridge",
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "Abruf https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/",
+    "Abruf https://en.wikipedia.org/wiki/Deo_Tibba"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DEO_TIBBA_SOUTH_FACE",
+   "name": "Eisbruch neben der Südwand (1965)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Mano Tandon, Adi Mistry, Passang Tshering, Ang Chottar, 1. Juni 1965",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; sehr steiler Eisbruch",
+   "grad_uiaa": "Eis 60 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "eis",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chander-Tal-Becken",
+     "lat": 32.18406,
+     "lon": 77.36172,
+     "z": 4570,
+     "genau": "ca"
+    },
+    {
+     "name": "Sturmlager unter der Wasserscheide",
+     "lat": 32.19184,
+     "lon": 77.37644,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band oben im Eisbruch",
+     "lat": 32.1915,
+     "lon": 77.3825,
+     "z": 5490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Firnfeld",
+     "lat": 32.1935,
+     "lon": 77.3845,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Deo Tibba",
+     "lat": 32.19519,
+     "lon": 77.38273,
+     "z": 6001,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4570,
+     "bis_z": 5180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/15/deo-tibba-2/"
+    },
+    {
+     "name": "Steiler enger Eisbruch",
+     "von_z": 5180,
+     "bis_z": 5490,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/15/deo-tibba-2/"
+    },
+    {
+     "name": "Flacher Übergang",
+     "von_z": 5490,
+     "bis_z": 5640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/15/deo-tibba-2/"
+    },
+    {
+     "name": "Hartes Eis zum Gipfel",
+     "von_z": 5640,
+     "bis_z": 6001,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/15/deo-tibba-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/26/15/deo-tibba-2/"
+   ],
+   "offen": "Die Südwand selbst wurde nicht geklettert, sondern die Eisrinne daneben. Höhen aus dem Bericht in Fuß, Lage geschätzt. Das Jahr folgt aus dem Jahrgang des Journals.",
+   "gesucht": [
+    "Deo Tibba first ascent 1952 routes Duhangan col Watershed ridge",
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Indrasan west ridge OR west face ascent 1970s 1980s American Alpine Journal Kulu new route",
+    "Abruf https://www.himalayanclub.org/hj/26/15/deo-tibba-2/",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "Abruf https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DEO_TIBBA_NORDWESTGRAT",
+   "name": "Nordwestgrat (Briten 1971)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Roger Brook, Pooley, Winter, 13. Juni 1971",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels IV, Eis 50 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager Jagatsukh",
+     "lat": 32.20989,
+     "lon": 77.35255,
+     "z": 4175,
+     "genau": "ca"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 32.21628,
+     "lon": 77.37505,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat Mitte",
+     "lat": 32.19851,
+     "lon": 77.37811,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordwestgrat",
+     "lat": 32.19712,
+     "lon": 77.38005,
+     "z": 5755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Deo Tibba",
+     "lat": 32.19519,
+     "lon": 77.38273,
+     "z": 6001,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4175,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5000,
+     "bis_z": 5480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5480,
+     "bis_z": 5755,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 5755,
+     "bis_z": 6001,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "offen": "Erste Überschreitung des Berges. Verlauf und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Deo Tibba first ascent 1952 routes Duhangan col Watershed ridge",
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%2034-38%20Johnson%20Indrasan.pdf",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DEO_TIBBA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "J. de V. Graaff, Clare Graaff, Pasang Dawa Lama, 1952",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Schnee und Gletscher, eine Rinne",
+   "grad_uiaa": "Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "firn",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chandra Tal",
+     "lat": 32.18406,
+     "lon": 77.36172,
+     "z": 4570,
+     "genau": "ca"
+    },
+    {
+     "name": "Duhangan-Pass",
+     "lat": 32.19489,
+     "lon": 77.37005,
+     "z": 5030,
+     "genau": "ca"
+    },
+    {
+     "name": "Malana-Plateau",
+     "lat": 32.19962,
+     "lon": 77.38061,
+     "z": 5480,
+     "genau": "ca"
+    },
+    {
+     "name": "Fuß der Gipfelkuppe",
+     "lat": 32.1975,
+     "lon": 77.382,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Deo Tibba",
+     "lat": 32.19519,
+     "lon": 77.38273,
+     "z": 6001,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Pass",
+     "von_z": 4570,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    },
+    {
+     "name": "Große Rinne zum Plateau",
+     "von_z": 5030,
+     "bis_z": 5480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+    },
+    {
+     "name": "Spaltiges Plateau",
+     "von_z": 5480,
+     "bis_z": 5750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    },
+    {
+     "name": "Langer Firnhang zur Kuppe",
+     "von_z": 5750,
+     "bis_z": 6001,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Deo_Tibba",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+   ],
+   "offen": "Üblicher Weg.",
+   "gesucht": [
+    "Deo Tibba first ascent 1952 routes Duhangan col Watershed ridge",
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "Abruf https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/",
+    "Abruf https://en.wikipedia.org/wiki/Deo_Tibba"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DEO_TIBBA_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DEO_TIBBA_ABSTIEG",
+   "name": "Üblicher Abstieg: Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "J. de V. Graaff, Clare Graaff, Pasang Dawa Lama, 1952",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Schnee und Gletscher, eine Rinne",
+   "grad_uiaa": "Eis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "firn",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chandra Tal",
+     "lat": 32.18406,
+     "lon": 77.36172,
+     "z": 4570,
+     "genau": "ca"
+    },
+    {
+     "name": "Duhangan-Pass",
+     "lat": 32.19489,
+     "lon": 77.37005,
+     "z": 5030,
+     "genau": "ca"
+    },
+    {
+     "name": "Malana-Plateau",
+     "lat": 32.19962,
+     "lon": 77.38061,
+     "z": 5480,
+     "genau": "ca"
+    },
+    {
+     "name": "Fuß der Gipfelkuppe",
+     "lat": 32.1975,
+     "lon": 77.382,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Deo Tibba",
+     "lat": 32.19519,
+     "lon": 77.38273,
+     "z": 6001,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Pass",
+     "von_z": 4570,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    },
+    {
+     "name": "Große Rinne zum Plateau",
+     "von_z": 5030,
+     "bis_z": 5480,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/"
+    },
+    {
+     "name": "Spaltiges Plateau",
+     "von_z": 5480,
+     "bis_z": 5750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    },
+    {
+     "name": "Langer Firnhang zur Kuppe",
+     "von_z": 5750,
+     "bis_z": 6001,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Deo_Tibba",
+    "https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Deo Tibba first ascent 1952 routes Duhangan col Watershed ridge",
+    "Indrasan 6221 first ascent 1962 Kyoto University route history",
+    "Abruf https://www.himalayanclub.org/hj/67/12/duhangan-valley-of-the-western-himalaya/",
+    "Abruf https://www.himalayanclub.org/hj/21/11/deo-tibba-and-indrasan-1958/",
+    "Abruf https://en.wikipedia.org/wiki/Deo_Tibba"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DEO_TIBBA_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
