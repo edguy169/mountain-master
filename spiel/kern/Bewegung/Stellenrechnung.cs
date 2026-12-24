@@ -209,8 +209,9 @@ public sealed class Stellenrechnung
     /// <summary>Stunden mit Haken, gesichert, samt Setzen. Neues Material ist schneller (P139).</summary>
     public double HakenStunden(Geher wer, Stelle st, Punktstand s, Geraet sicherung, Geraet leitern, bool stecken = false, bool neueLinie = false)
     {
-        int f = s.Feld;
-        return R.Haken.Stunden(stecken ? 0 : Risse(f), sicherung.Werte.HakenDauer) * st.LaengeM / 100 * R.SummeZeit(s.Summe) * (leitern.Angeschlagen ? R.LeiternAltZeit : 1) * (neueLinie ? R.Haken.NeueLinie : 1) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * wer.Koerper.Klettern.Zeit;
+        double je = 0; int f = s.Feld;
+        foreach (var g in st.Glieder) je += g.LaengeM / st.LaengeM * R.Haken.Stunden(stecken ? 0 : Risse(g.Feld), sicherung.Werte.HakenDauer);
+        return je * st.LaengeM / 100 * R.SummeZeit(s.Summe) * (leitern.Angeschlagen ? R.LeiternAltZeit : 1) * (neueLinie ? R.Haken.NeueLinie : 1) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * wer.Koerper.Klettern.Zeit;
     }
 
     /// <summary>
