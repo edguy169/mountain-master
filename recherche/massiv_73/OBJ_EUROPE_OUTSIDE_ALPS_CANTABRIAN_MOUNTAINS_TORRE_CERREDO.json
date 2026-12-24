@@ -1,0 +1,737 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_CANTABRIAN_MOUNTAINS_TORRE_CERREDO",
+ "name": "Torre Cerredo",
+ "hoehe": 2650,
+ "lat": 43.1979,
+ "lon": -4.8517,
+ "gestein": [
+  {
+   "was": "ganzer Gipfelaufbau",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://es.wikipedia.org/wiki/Torrecerredo"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Jou de Cerredo",
+   "lat": 43.1976,
+   "lon": -4.8495,
+   "z": 2390,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489"
+  },
+  {
+   "art": "scharte",
+   "name": "Horcada Arenera",
+   "lat": 43.1955,
+   "lon": -4.8475,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/ruta-normal-torre-cerredo/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Torre Cerredo",
+   "lat": 43.1979,
+   "lon": -4.8517,
+   "z": 2650,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Torre_Cerredo"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TORRE_CERREDO_JOU_DE_CERREDO_NORMAL_ROUTE",
+   "name": "Normalweg vom Jou de Cerredo (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Aymar de Saint-Saud, Paul Labrouche, Juan Suárez und François Salles, 30. Juli 1892",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD- (II+)",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Jou de Cerredo unter der Ostflanke",
+     "lat": 43.1976,
+     "lon": -4.8495,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Südostwand",
+     "lat": 43.19762,
+     "lon": -4.8507,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandflanke",
+     "lat": 43.19775,
+     "lon": -4.8513,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Cerredo",
+     "lat": 43.1979,
+     "lon": -4.8517,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Wandfuss",
+     "von_z": 2390,
+     "bis_z": 2460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489"
+    },
+    {
+     "name": "Gestufter Fels, Steinmännern nach",
+     "von_z": 2460,
+     "bis_z": 2560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/ruta-normal-torre-cerredo/"
+    },
+    {
+     "name": "Schlusswand mit kurzen Querungen",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.escaladaenasturias.es/ascension-a-torrecerredo-463.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Torre de Cerredo vías ascensión normal cara sur, cara norte, primera ascensión 1892 Saint-Saud, rutas de escalada",
+    "Torre Cerredo ruta normal desde Jou de Cerredo trepada II descripción cara sureste hitos",
+    "Torre Cerredo subida normal desde refugio Vega de Urriellu Horcada Arenera canal final dificultad"
+   ],
+   "quellen": [
+    "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489",
+    "https://www.escaladaenasturias.es/ascension-a-torrecerredo-463.html",
+    "https://es.wikipedia.org/wiki/Torrecerredo",
+    "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/ruta-normal-torre-cerredo/",
+    "https://www.esportselcim.com/grandes-espacios-picos-europa",
+    "https://www.desnivel.com/excursionismo/rutas/torrecerredo-rutas-de-ascenso/",
+    "https://www.summitpost.org/se-face-normal/156626"
+   ],
+   "offen": "Ob die Erstbesteiger genau hier oder über den Ostgrat gingen, ist in den Quellen nur vermutet. Eine Quelle nennt den 30. Juni. Meist II bis II+, eine Quelle nennt kurze Stellen III. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_CERREDO_ESPOLON_NORTE_1975",
+   "name": "Espolón Norte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Jaime Álvarez, Félix Bonales und Pedro Udaondo, 27. Juni 1975",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD- (V+)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Nordsporn",
+     "lat": 43.2006,
+     "lon": -4.85165,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische unter der Schulter",
+     "lat": 43.19975,
+     "lon": -4.8517,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Nordsporns",
+     "lat": 43.1992,
+     "lon": -4.8517,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Verschneidungen und Platten",
+     "lat": 43.19815,
+     "lon": -4.8517,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Cerredo",
+     "lat": 43.1979,
+     "lon": -4.8517,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gebrochener Fels zur Nische",
+     "von_z": 2360,
+     "bis_z": 2460,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://caracolesmajaras.blogspot.com/2024/11/torre-cerredo-espolon-norte-cuentas.html"
+    },
+    {
+     "name": "Rechts der Nische zur Schulter, Schlüsselstelle",
+     "von_z": 2460,
+     "bis_z": 2530,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.foropicos.net/viewtopic.php?t=31924"
+    },
+    {
+     "name": "Zwei lange Längen über Verschneidungen und Platten",
+     "von_z": 2530,
+     "bis_z": 2630,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.foropicos.net/viewtopic.php?t=31924"
+    },
+    {
+     "name": "Schlusskletterei zum Gipfel",
+     "von_z": 2630,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.foropicos.net/viewtopic.php?t=31924"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Espolón Norte Torre Cerredo 1975 Udaondo Álvarez Bonales reseña largos V+ escalada",
+    "Torrecerredo Espolón Norte escalada hombro nicho diedros placas croquis largo a largo",
+    "Espolón Norte Torre Cerredo aperturistas Udaondo historia 1975 1976 vía clásica Picos"
+   ],
+   "quellen": [
+    "http://www.foropicos.net/viewtopic.php?t=31924",
+    "http://caracolesmajaras.blogspot.com/2024/11/torre-cerredo-espolon-norte-cuentas.html",
+    "https://www.liebanaaventura.com/en/espolon-norte-de-torre-cerredo-climbing-with-guide-in-picos-de-europa-central-massif/",
+    "http://lagarafa.blogspot.com/2020/12/torrecerredo-espolon-norte.html"
+   ],
+   "offen": "Zwei Quellen nennen Juni 1976 statt 1975. Länge 260 bis 300 m. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TORRE_CERREDO_MALA_TIERRA",
+   "name": "Mala Tierra (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "Javier Sáenz und Ángel Bengoechea (Los Cholos), 1994",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c+ (eine Länge 7a genannt)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand links",
+     "lat": 43.1976,
+     "lon": -4.8548,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Westwand Mala Tierra",
+     "lat": 43.19775,
+     "lon": -4.8538,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Westwand",
+     "lat": 43.19785,
+     "lon": -4.8526,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Cerredo",
+     "lat": 43.1979,
+     "lon": -4.8517,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2270,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogs.desnivel.com/simonelias/2009/07/17/los-cholos/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://samuelgomezortega.blogspot.com/2016/09/picos-y-su-mala-tierra.html"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://samuelgomezortega.blogspot.com/2016/09/picos-y-su-mala-tierra.html"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mala Tierra Torre Cerredo cara oeste 1994 Los Cholos Sáenz Bengoechea vía largos grado",
+    "\"Mala Tierra\" Torre Cerredo Cholos escalada grado 7a largos pared oeste repetición",
+    "Torre de Cerredo vías ascensión normal cara sur, cara norte, primera ascensión 1892 Saint-Saud, rutas de escalada"
+   ],
+   "quellen": [
+    "https://fedme.es/cuarta-concentracion-del-equipo-masculino-de-alpinismo-de-la-fedme-en-picos-de-europa-asturias/",
+    "http://samuelgomezortega.blogspot.com/2016/09/picos-y-su-mala-tierra.html",
+    "https://blogs.desnivel.com/simonelias/2009/07/17/los-cholos/",
+    "https://www.thecrag.com/de/klettern/spain/oviedo-area/area/11155898622"
+   ],
+   "offen": "Verlauf in der Wand nicht gefunden, nur dass sie in der Westwand liegt. Abstieg zu Fuss vom Gipfel. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_CERREDO_NOMADAS_EN_TIERRA_DE_NADIE",
+   "name": "Nómadas en Tierra de Nadie (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": "Samuel Gómez Ortega, Eduardo Rodríguez de Deus und Rubén de Francisco, 2020",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+, 9 Längen, 400 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand Nómadas",
+     "lat": 43.1983,
+     "lon": -4.85485,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Westwand Nómadas",
+     "lat": 43.19825,
+     "lon": -4.8538,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Westwand Nómadas",
+     "lat": 43.1981,
+     "lon": -4.85265,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Cerredo",
+     "lat": 43.1979,
+     "lon": -4.8517,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 2260,
+     "bis_z": 2420,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://multilargo.com/zona/torre-cerredo"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2420,
+     "bis_z": 2560,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://multilargo.com/zona/torre-cerredo"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://samuelgomezortega.blogspot.com/2021/06/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Nómadas en Tierra de Nadie Torre Cerredo cara oeste 2020 Samuel Gómez nueva vía largos",
+    "Mala Tierra Torre Cerredo cara oeste 1994 Los Cholos Sáenz Bengoechea vía largos grado",
+    "Torre de Cerredo vías ascensión normal cara sur, cara norte, primera ascensión 1892 Saint-Saud, rutas de escalada"
+   ],
+   "quellen": [
+    "https://multilargo.com/zona/torre-cerredo",
+    "https://samuelgomezortega.blogspot.com/2021/06/",
+    "https://fedme.es/cuarta-concentracion-del-equipo-masculino-de-alpinismo-de-la-fedme-en-picos-de-europa-asturias/"
+   ],
+   "offen": "Verläuft laut erstem Bericht neben der Mala Tierra, genauer Verlauf nicht gefunden. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_CANTABRIAN_MOUNTAINS_TORRE_CERREDO_LEICHTESTER_WEG",
+   "name": "Normalweg (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Aymar de Saint-Saud, Paul Labrouche, Juan Suárez und François Salles, 30. Juli 1892",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD- (II+)",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Jou de Cerredo unter der Ostflanke",
+     "lat": 43.1976,
+     "lon": -4.8495,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Südostwand",
+     "lat": 43.19762,
+     "lon": -4.8507,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandflanke",
+     "lat": 43.19775,
+     "lon": -4.8513,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Cerredo",
+     "lat": 43.1979,
+     "lon": -4.8517,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Wandfuss",
+     "von_z": 2390,
+     "bis_z": 2460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489"
+    },
+    {
+     "name": "Gestufter Fels, Steinmännern nach",
+     "von_z": 2460,
+     "bis_z": 2560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/ruta-normal-torre-cerredo/"
+    },
+    {
+     "name": "Schlusswand mit kurzen Querungen",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.escaladaenasturias.es/ascension-a-torrecerredo-463.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Torre de Cerredo vías ascensión normal cara sur, cara norte, primera ascensión 1892 Saint-Saud, rutas de escalada"
+   ],
+   "quellen": [
+    "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489",
+    "https://www.escaladaenasturias.es/ascension-a-torrecerredo-463.html"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TORRE_CERREDO_JOU_DE_CERREDO_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_CANTABRIAN_MOUNTAINS_TORRE_CERREDO_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD-",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Jou de Cerredo unter der Ostflanke",
+     "lat": 43.1976,
+     "lon": -4.8495,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Südostwand",
+     "lat": 43.19762,
+     "lon": -4.8507,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandflanke",
+     "lat": 43.19775,
+     "lon": -4.8513,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Cerredo",
+     "lat": 43.1979,
+     "lon": -4.8517,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Wandfuss",
+     "von_z": 2390,
+     "bis_z": 2460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489"
+    },
+    {
+     "name": "Gestufter Fels, Steinmännern nach",
+     "von_z": 2460,
+     "bis_z": 2560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/ruta-normal-torre-cerredo/"
+    },
+    {
+     "name": "Schlusswand mit kurzen Querungen",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.escaladaenasturias.es/ascension-a-torrecerredo-463.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Torre de Cerredo vías ascensión normal cara sur, cara norte, primera ascensión 1892 Saint-Saud, rutas de escalada"
+   ],
+   "quellen": [
+    "https://mendikat.net/mount/torre-cerredo-leon-espana-and-asturias-espana/8489",
+    "https://www.escaladaenasturias.es/ascension-a-torrecerredo-463.html"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hinunter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TORRE_CERREDO_JOU_DE_CERREDO_NORMAL_ROUTE"
+  }
+ ]
+}

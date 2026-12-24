@@ -289,7 +289,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 69.1 Picos de Europa (2 Ziele, 26 Einträge)
 
 - [x] Picu Urriellu (2519 m), 22, `recherche/massiv_73/OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU.json`
-- [ ] Torre Cerredo (2650 m), 4, `recherche/massiv_73/OBJ_EUROPE_OUTSIDE_ALPS_CANTABRIAN_MOUNTAINS_TORRE_CERREDO.json`
+- [x] Torre Cerredo (2650 m), 4, `recherche/massiv_73/OBJ_EUROPE_OUTSIDE_ALPS_CANTABRIAN_MOUNTAINS_TORRE_CERREDO.json`
 
 ### Stück 60.1 Snowdonia (2 Ziele, 18 Einträge)
 
