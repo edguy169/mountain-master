@@ -1,0 +1,1143 @@
+{
+ "ziel": "NEU|Krakauer Jura|Mirów und Podlesice",
+ "name": "Mirów und Podlesice",
+ "hoehe": 465,
+ "lat": 50.5728,
+ "lon": 19.5302,
+ "bemerkung": "Ziel aus zwei Gebieten, rund 5 km voneinander. Als Lage steht der Góra Zborów bei Podlesice drin. Die Turnia Kukuczki liegt in Mirów.",
+ "gestein": [
+  {
+   "was": "Turnia Kukuczki und Góra Zborów",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://pl.wikipedia.org/wiki/Turnia_Kukuczki"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Góra Zborów",
+   "lat": 50.5728,
+   "lon": 19.5302,
+   "z": 465,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://geostanowiska.pgi.gov.pl/pdf/178"
+  },
+  {
+   "art": "markant",
+   "name": "Turnia Kukuczki",
+   "lat": 50.615537,
+   "lon": 19.482577,
+   "z": 400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+  },
+  {
+   "art": "markant",
+   "name": "Turnia nad Kaskadami",
+   "lat": 50.572899,
+   "lon": 19.527949,
+   "z": 446,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://topo.portalgorski.pl/droga,3288,Turnia-Nad-Kaskadami,Prawe-kaskady"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MIROW_NIEZNANA_RYSA",
+   "name": "Nieznana rysa",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV (Kurtyka)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nieznana rysa",
+     "lat": 50.615537,
+     "lon": 19.482577,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Nieznana rysa Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482587,
+     "z": 384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Nieznana rysa oben",
+     "lat": 50.615577,
+     "lon": 19.482597,
+     "z": 392,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 376,
+     "bis_z": 384,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 384,
+     "bis_z": 392,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+    "http://toprope.pl/index.php/topo/polska/626-turnia-kukuczki-mirow-toporejonu-wspinaczkowego-2014"
+   ],
+   "offen": "Belegt: Turnia Kukuczki in Mirów, IV, 16 m, ohne feste Sicherung bis auf zwei Haken. Laut toprope schon vor 1964 geklettert, Jahr und Erstbegeher unbekannt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "wspinanie.pl \"Nieznana rysa\" Turnia Kukuczki Mirów wycena długość",
+    "Nieznana rysa IV Mirów pierwsze przejście przed 1964 Kiełkowski przewodnik Turnia Kukuczki",
+    "\"Nieznana rysa\" Mirów skały droga na własnej asekuracji IV relacja"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 16
+  },
+  {
+   "id": "MM_NEU_MIROW_PRAWA_DEPRESJA",
+   "name": "Prawa depresja",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV (Kurtyka)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Prawa depresja",
+     "lat": 50.615537,
+     "lon": 19.482637,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Prawa depresja Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482647,
+     "z": 388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Prawa depresja oben",
+     "lat": 50.615577,
+     "lon": 19.482657,
+     "z": 400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne unten",
+     "von_z": 376,
+     "bis_z": 388,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Rinne oben",
+     "von_z": 388,
+     "bis_z": 400,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+    "http://toprope.pl/index.php/topo/polska/626-turnia-kukuczki-mirow-toporejonu-wspinaczkowego-2014"
+   ],
+   "offen": "Belegt: IV, 24 m, ohne feste Haken, Rinne laut Name. Laut toprope schon vor 1964 geklettert, Jahr und Erstbegeher unbekannt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "wspinanie.pl \"Prawa depresja\" Turnia Kukuczki Mirów",
+    "Prawa depresja Turnia Kukuczki historia zdobycia lata 50 taternicy Mirów",
+    "\"Prawa depresja\" IV Mirów Turnia Kukuczki trad 24 m relacja kurs"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 24
+  },
+  {
+   "id": "MM_NEU_MIROW_LEWA_DEPRESJA",
+   "name": "Lewa depresja",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. Surdel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+ (Kurtyka)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lewa depresja",
+     "lat": 50.615537,
+     "lon": 19.482517,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Lewa depresja Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482527,
+     "z": 389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Lewa depresja oben",
+     "lat": 50.615577,
+     "lon": 19.482537,
+     "z": 401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne unten",
+     "von_z": 376,
+     "bis_z": 389,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Rinne oben",
+     "von_z": 389,
+     "bis_z": 401,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+   ],
+   "offen": "Belegt: V+, 25 m, ohne feste Haken, theCrag nennt J. Surdel 1956 als Erschliesser. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Lewa depresja\" Surdel 1956 Turnia Kukuczki Mirów"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 25
+  },
+  {
+   "id": "MM_NEU_MIROW_KOMIN_KUKUCZKI",
+   "name": "Komin Kukuczki",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Jerzy Kukuczka",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+/1 (Kurtyka)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Komin Kukuczki",
+     "lat": 50.615537,
+     "lon": 19.482697,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Komin Kukuczki Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482707,
+     "z": 387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Komin Kukuczki oben",
+     "lat": 50.615577,
+     "lon": 19.482717,
+     "z": 398,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Kamin",
+     "von_z": 376,
+     "bis_z": 387,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Turnia_Kukuczki"
+    },
+    {
+     "name": "Oberer Riss",
+     "von_z": 387,
+     "bis_z": 398,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Turnia_Kukuczki"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pl.wikipedia.org/wiki/Turnia_Kukuczki",
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+    "https://wspinanie.pl/topo2/page,topo-droga,droga,2013.html"
+   ],
+   "offen": "Belegt: Riss und Kamin in der Ostwand, 22 m (theCrag 20 m), VI+/1. Widerspruch beim Jahr: Wikipedia 1975, theCrag 1970. Aufbau geschätzt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Kukuczka rysa 1975 Turnia Kukuczki Mirów wschodnia ściana droga nazwa wycena"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 22
+  },
+  {
+   "id": "MM_NEU_MIROW_RINGI_KURSOWE",
+   "name": "Ringi kursowe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Poloczek",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV (Kurtyka)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ringi kursowe",
+     "lat": 50.615537,
+     "lon": 19.482757,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Ringi kursowe Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482767,
+     "z": 384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Ringi kursowe oben",
+     "lat": 50.615577,
+     "lon": 19.482777,
+     "z": 392,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 376,
+     "bis_z": 384,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 384,
+     "bis_z": 392,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+    "http://toprope.pl/index.php/topo/polska/626-turnia-kukuczki-mirow-toporejonu-wspinaczkowego-2014"
+   ],
+   "offen": "Belegt: IV, 16 m, 11 Haken, P. Poloczek 2000. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Ringi kursowe\" Mirów Turnia Kukuczki Poloczek droga kursowa opis stanowisko"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 16
+  },
+  {
+   "id": "MM_NEU_MIROW_LANDRYNKOWA_MILOSC",
+   "name": "Landrynkowa miłość",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. Zaczkowski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI.3+/4 (Kurtyka)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Landrynkowa miłość",
+     "lat": 50.615537,
+     "lon": 19.482457,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Landrynkowa miłość Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482467,
+     "z": 383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Landrynkowa miłość Stand 2",
+     "lat": 50.615577,
+     "lon": 19.482477,
+     "z": 389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Landrynkowa miłość oben",
+     "lat": 50.615597,
+     "lon": 19.482487,
+     "z": 396,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegswand",
+     "von_z": 376,
+     "bis_z": 383,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 383,
+     "bis_z": 389,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 389,
+     "bis_z": 396,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+   ],
+   "offen": "Belegt: VI.3+/4, 20 m, 10 Haken, J. Zaczkowski 1989, als sehr lohnend bewertet. Lage der schwersten Stelle geschätzt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Landrynkowa miłość\" Turnia Kukuczki Mirów Zaczkowski droga opis"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 20
+  },
+  {
+   "id": "MM_NEU_MIROW_RUSALKA_NA_NAFCIE",
+   "name": "Rusałka na nafcie",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "erstbegeher": "T. Antecki",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ (Kurtyka)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Rusałka na nafcie",
+     "lat": 50.615537,
+     "lon": 19.482397,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Rusałka na nafcie Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482407,
+     "z": 384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Rusałka na nafcie Stand 2",
+     "lat": 50.615577,
+     "lon": 19.482417,
+     "z": 393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Rusałka na nafcie oben",
+     "lat": 50.615597,
+     "lon": 19.482427,
+     "z": 401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe unten",
+     "von_z": 376,
+     "bis_z": 384,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 384,
+     "bis_z": 393,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 393,
+     "bis_z": 401,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+    "http://toprope.pl/index.php/topo/polska/626-turnia-kukuczki-mirow-toporejonu-wspinaczkowego-2014"
+   ],
+   "offen": "Belegt: VI+ (toprope: VI), 25 m, 9 Haken, natürliche Begrenzung, T. Antecki 2009. Laut toprope Start über eine Route im Grad V. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Rusałka na nafcie\" Antecki Turnia Kukuczki przebieg drogi północna ściana"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 25
+  },
+  {
+   "id": "MM_NEU_MIROW_LEWE_KASKADY",
+   "name": "Lewe kaskady",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (Kurtyka)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lewe kaskady",
+     "lat": 50.572899,
+     "lon": 19.527889,
+     "z": 428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Lewe kaskady Stand 1",
+     "lat": 50.572919,
+     "lon": 19.527899,
+     "z": 435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Lewe kaskady oben",
+     "lat": 50.572939,
+     "lon": 19.527909,
+     "z": 442,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 428,
+     "bis_z": 435,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 435,
+     "bis_z": 442,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami",
+    "https://www.weld.pl/blog/akademia-tradu-jak-zaczac-wspinac-sie-na-wlasnej-asekuracji/"
+   ],
+   "offen": "Belegt: Turnia nad Kaskadami am Góra Zborów, VI, 14 m, ohne feste Haken. Eine Schule nennt sie eher VI+. Jahr und Erstbegeher unbekannt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Lewe kaskady\" Turnia nad Kaskadami Podlesice pierwsze przejście VI",
+    "Lewe kaskady Góra Zborów thecrag route setter rok VI trad",
+    "\"Lewe kaskady\" \"Prawe kaskady\" Turnia nad Kaskadami kto pierwszy poprowadził rok"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 14
+  },
+  {
+   "id": "MM_NEU_MIROW_PRAWE_KASKADY",
+   "name": "Prawe kaskady",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ (Kurtyka)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Prawe kaskady",
+     "lat": 50.572899,
+     "lon": 19.527949,
+     "z": 428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Prawe kaskady Stand 1",
+     "lat": 50.572919,
+     "lon": 19.527959,
+     "z": 434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Prawe kaskady oben",
+     "lat": 50.572939,
+     "lon": 19.527969,
+     "z": 441,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Stufe",
+     "von_z": 428,
+     "bis_z": 434,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami"
+    },
+    {
+     "name": "Obere Stufe",
+     "von_z": 434,
+     "bis_z": 441,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami",
+    "https://topo.portalgorski.pl/droga,3288,Turnia-Nad-Kaskadami,Prawe-kaskady",
+    "https://www.thecrag.com/en/climbing/poland/area/1856859963"
+   ],
+   "offen": "Belegt: VI+, 13 m, bekannter Klassiker des Felsens (theCrag drei Sterne). Jahr und Erstbegeher unbekannt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Prawe kaskady\" Turnia nad Kaskadami Góra Zborów droga opis przebieg",
+    "Prawe kaskady Góra Zborów klasyk historia pierwsze przejście lata 50 Turnia nad Kaskadami",
+    "\"Lewe kaskady\" \"Prawe kaskady\" Turnia nad Kaskadami kto pierwszy poprowadził rok"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 13
+  },
+  {
+   "id": "MM_NEU_MIROW_MYSI_TRAWERS",
+   "name": "Mysi trawers",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. Zommer",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ (Kurtyka)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mysi trawers",
+     "lat": 50.57313,
+     "lon": 19.52855,
+     "z": 428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Mysi trawers Stand 1",
+     "lat": 50.57315,
+     "lon": 19.52856,
+     "z": 434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Mysi trawers Stand 2",
+     "lat": 50.57317,
+     "lon": 19.52857,
+     "z": 443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia nad Kaskadami Mysi trawers oben",
+     "lat": 50.57319,
+     "lon": 19.52858,
+     "z": 448,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg",
+     "von_z": 428,
+     "bis_z": 434,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/route/3134875977"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 434,
+     "bis_z": 443,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/route/3134875977"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 443,
+     "bis_z": 448,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/route/3134875977"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/route/3134875977",
+    "https://pl.wikipedia.org/wiki/Turnia_nad_Kaskadami"
+   ],
+   "offen": "Belegt: VI+, 20 m, Quergang laut Name, W. Zommer 1954. Aufbau geschätzt. Lage am Fels, Aufbau und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "wspinanie.pl \"Mysi trawers\" Turnia nad Kaskadami Góra Zborów"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 20
+  },
+  {
+   "id": "MM_NEU_MIROW_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf die Turnia Kukuczki (Nieznana rysa)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV (Kurtyka)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nieznana rysa",
+     "lat": 50.615537,
+     "lon": 19.482577,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Nieznana rysa Stand 1",
+     "lat": 50.615557,
+     "lon": 19.482587,
+     "z": 384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Nieznana rysa oben",
+     "lat": 50.615577,
+     "lon": 19.482597,
+     "z": 392,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 376,
+     "bis_z": 384,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 384,
+     "bis_z": 392,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+    "http://toprope.pl/index.php/topo/polska/626-turnia-kukuczki-mirow-toporejonu-wspinaczkowego-2014"
+   ],
+   "offen": "Gleiche Linie wie Nieznana rysa. An den Młynarze bei Podlesice gibt es leichtere Wege ab III, sie sind nicht einzeln belegt.",
+   "gesucht": [],
+   "endet_unter_gipfel": true,
+   "laenge_m": 16,
+   "gleich_wie": "MM_NEU_MIROW_NIEZNANA_RYSA"
+  },
+  {
+   "id": "MM_NEU_MIROW_ABSTIEG",
+   "name": "Abseilen von der Turnia Kukuczki",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Turnia Kukuczki",
+     "lat": 50.615537,
+     "lon": 19.482577,
+     "z": 376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle Mitte",
+     "lat": 50.61555,
+     "lon": 19.482585,
+     "z": 388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turnia Kukuczki Gipfel",
+     "lat": 50.61556,
+     "lon": 19.48259,
+     "z": 400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen an festen Haken",
+     "von_z": 376,
+     "bis_z": 400,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/poland/area/3429015750",
+     "abseilen": true,
+     "hoehe_m": 24
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/poland/area/3429015750"
+   ],
+   "offen": "Nicht belegt. An den Sportrouten wird üblicherweise am Umlenkhaken abgelassen oder abgeseilt, Stelle und Länge geschätzt.",
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  }
+ ]
+}

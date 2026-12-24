@@ -569,7 +569,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 188.1 Krakauer Jura (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Mirów und Podlesice, 0, `recherche/massiv_153/NEU_Krakauer Jura_Mirów und Podlesice.json`
+- [x] Mirów und Podlesice, 0, `recherche/massiv_153/NEU_Krakauer Jura_Mirów und Podlesice.json`
 
 ### Stück 175.1 Adersbach und Teplitz (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
