@@ -1363,7 +1363,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 276.1 Sawatch Range (1 Ziele, 3 Einträge)
 
-- [ ] Mount of the Holy Cross (4270 m), 3, `recherche/massiv_224/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OF_THE_HOLY_CROSS.json`
+- [x] Mount of the Holy Cross (4270 m), 3, `recherche/massiv_224/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OF_THE_HOLY_CROSS.json`
 
 ### Stück 283.1 Guatemalan Highlands (1 Ziele, 2 Einträge)
 

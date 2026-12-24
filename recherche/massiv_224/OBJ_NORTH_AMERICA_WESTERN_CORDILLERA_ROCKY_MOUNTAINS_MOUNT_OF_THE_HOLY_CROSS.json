@@ -1,0 +1,1489 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OF_THE_HOLY_CROSS",
+ "name": "Mount of the Holy Cross",
+ "hoehe": 4270,
+ "lat": 39.46667,
+ "lon": -106.48194,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Gneis und Granit, viel Blockschutt",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 39.46667,
+   "lon": -106.48194,
+   "z": 4270,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150470"
+  },
+  {
+   "art": "ort",
+   "name": "Halfmoon Trailhead",
+   "lat": 39.50056,
+   "lon": -106.4325,
+   "z": 3145,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.14ers.com/route.php?route=holy3"
+  },
+  {
+   "art": "huette",
+   "name": "Notch-Mountain-Schutzhütte (Steinbau 1924)",
+   "lat": 39.46889,
+   "lon": -106.45917,
+   "z": 3983,
+   "genau": "geschätzt",
+   "baujahr": 1924,
+   "lager": null,
+   "quelle": "https://www.14ers.com/route.php?route=holy3"
+  },
+  {
+   "art": "lager",
+   "name": "Zeltplätze am East Cross Creek",
+   "lat": 39.48806,
+   "lon": -106.47056,
+   "z": 3252,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.summitpost.org/north-ridge/781025"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_OF_THE_HOLY_CROSS_NORTH_RIDGE_STANDARD_ROUTE",
+   "name": "Nordgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; erste belegte Besteigung des Bergs August 1873 (James Gardner, W. H. Holmes), deren Weg ist nicht belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 2",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfmoon Pass",
+     "lat": 39.49056,
+     "lon": -106.46167,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Cross Creek (Balkenbrücke)",
+     "lat": 39.48806,
+     "lon": -106.47056,
+     "z": 3252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze am Nordgrat",
+     "lat": 39.48,
+     "lon": -106.47611,
+     "z": 3535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken unter 12000 Fuß",
+     "lat": 39.47583,
+     "lon": -106.47889,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gratabschnitt",
+     "lat": 39.46778,
+     "lon": -106.48167,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte oben an der Angelica-Rinne",
+     "lat": 39.4675,
+     "lon": -106.48194,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Halfmoon Pass",
+     "von_z": 3145,
+     "bis_z": 3548,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steile Kehren runter zum Bach",
+     "von_z": 3548,
+     "bis_z": 3252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steiler Pfad durch den Wald",
+     "von_z": 3252,
+     "bis_z": 3535,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Tundra zum Gratrücken",
+     "von_z": 3535,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Langer Nordrücken mit Blockfeldern",
+     "von_z": 3650,
+     "bis_z": 4115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Flaches Stück zur Scharte",
+     "von_z": 4115,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Letzte Blöcke nach Osten hoch",
+     "von_z": 4176,
+     "bis_z": 4270,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/north-ridge/781025",
+    "https://summitpost.org/mountain/150470",
+    "https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross"
+   ],
+   "offen": "Zwischen Halfmoon Pass und dem Bach geht es runter. Wer diesen Weg zuerst ging, ist offen.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/north-ridge/781025 (North Ridge)",
+    "Seite geöffnet: https://summitpost.org/mountain/150470 (routes)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross (first ascent)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_OF_THE_HOLY_CROSS_HALO_RIDGE_TRAVERSE",
+   "name": "Halo Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "schwere Klasse 2",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiese unter dem Notch Mountain",
+     "lat": 39.48139,
+     "lon": -106.44722,
+     "z": 3535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Notch-Mountain-Hütte",
+     "lat": 39.46889,
+     "lon": -106.45917,
+     "z": 3983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 13248",
+     "lat": 39.46417,
+     "lon": -106.4625,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel, tiefster Punkt des Grats",
+     "lat": 39.455,
+     "lon": -106.47,
+     "z": 3944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Holy Cross Ridge (Punkt 13831)",
+     "lat": 39.45889,
+     "lon": -106.48583,
+     "z": 4215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Holy Cross",
+     "lat": 39.465,
+     "lon": -106.47944,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Trailhead zur Wiese",
+     "von_z": 3145,
+     "bis_z": 3535,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/route.php?route=holy3"
+    },
+    {
+     "name": "Weg und Blockhalden zur Hütte",
+     "von_z": 3535,
+     "bis_z": 3983,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/route.php?route=holy3"
+    },
+    {
+     "name": "Über die Kuppe 13248",
+     "von_z": 3983,
+     "bis_z": 4035,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/route.php?route=holy3"
+    },
+    {
+     "name": "Steile Blöcke über 13373 zum Sattel (Schlüsselstück)",
+     "von_z": 4035,
+     "bis_z": 3944,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/route.php?route=holy3"
+    },
+    {
+     "name": "Aufschwünge zur Holy Cross Ridge",
+     "von_z": 3944,
+     "bis_z": 4215,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/route.php?route=holy3"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 4215,
+     "bis_z": 4115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.14ers.com/route.php?route=holy3"
+    },
+    {
+     "name": "Schutthang zum höchsten Punkt",
+     "von_z": 4115,
+     "bis_z": 4270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/halo-ridge/781445"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.14ers.com/route.php?route=holy3",
+    "https://summitpost.org/halo-ridge/781445",
+    "https://summitpost.org/mountain/150470"
+   ],
+   "offen": "Erstbegehung unbekannt (die alte Liste nannte 1887 ohne Beleg). Der Grat geht mehrmals rauf und runter. Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.14ers.com/route.php?route=holy3 (Halo Ridge)",
+    "Seite geöffnet: https://summitpost.org/halo-ridge/781445 (Halo Ridge)",
+    "Seite geöffnet: https://summitpost.org/mountain/150470 (Halo Ridge)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_OF_THE_HOLY_CROSS_CROSS_COULOIR",
+   "name": "Cross Couloir (Ostrinne, das Kreuz)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; Fritiof Fryxell durchstieg die Rinne (Bericht 1933)",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad III, Firn bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfmoon Pass",
+     "lat": 39.49056,
+     "lon": -106.46167,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Cross Creek (Balkenbrücke)",
+     "lat": 39.48806,
+     "lon": -106.47056,
+     "z": 3252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patricia-See",
+     "lat": 39.47861,
+     "lon": -106.46861,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bowl-of-Tears-See",
+     "lat": 39.46611,
+     "lon": -106.47361,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Rinne über den Grashängen",
+     "lat": 39.46778,
+     "lon": -106.47694,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arme des Kreuzes",
+     "lat": 39.46667,
+     "lon": -106.48,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Halfmoon Pass",
+     "von_z": 3145,
+     "bis_z": 3548,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steile Kehren runter zum Bach",
+     "von_z": 3548,
+     "bis_z": 3252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Pfad am Biberteich vorbei zum See",
+     "von_z": 3252,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Blockfelder zum Bowl of Tears",
+     "von_z": 3450,
+     "bis_z": 3720,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Grashänge und kurze Kraxelei zum Einstieg",
+     "von_z": 3720,
+     "bis_z": 3920,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Lange Firnrinne",
+     "von_z": 3920,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Oberster steiler Teil",
+     "von_z": 4150,
+     "bis_z": 4270,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/cross-couloir/204209",
+    "https://summitpost.org/mountain/150470",
+    "https://www.tandfonline.com/doi/full/10.1080/08873630701822588"
+   ],
+   "offen": "Zustieg geht erst runter zum Bach. Wann die Rinne zuerst begangen wurde, ist offen (die alte Liste nannte 1930 ohne Beleg). Ski-Erstbefahrung 1977 durch Tom und Mike Carr.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/cross-couloir/204209 (Cross Couloir)",
+    "Cross Couloir Holy Cross first ascent 1928 OR 1933 first ski descent history climbers",
+    "\"Cross Couloir\" Holy Cross first climbed first ascent couloir 1930s mountaineers history Colorado Mountain Club"
+   ]
+  },
+  {
+   "id": "MM_NEU_HOLY_CROSS_ANGELICA",
+   "name": "Angelica Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Firn 40 bis 48 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfmoon Pass",
+     "lat": 39.49056,
+     "lon": -106.46167,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Cross Creek (Balkenbrücke)",
+     "lat": 39.48806,
+     "lon": -106.47056,
+     "z": 3252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patricia-See",
+     "lat": 39.47861,
+     "lon": -106.46861,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Rinne",
+     "lat": 39.47167,
+     "lon": -106.47806,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der schmalen Rinne",
+     "lat": 39.46917,
+     "lon": -106.47972,
+     "z": 3932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte oben an der Angelica-Rinne",
+     "lat": 39.4675,
+     "lon": -106.48194,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Halfmoon Pass",
+     "von_z": 3145,
+     "bis_z": 3548,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steile Kehren runter zum Bach",
+     "von_z": 3548,
+     "bis_z": 3252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Pfad am Biberteich vorbei zum See",
+     "von_z": 3252,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Grasrinne ins Becken",
+     "von_z": 3450,
+     "bis_z": 3760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angelica-couloir/158478"
+    },
+    {
+     "name": "Unteres Schneefeld",
+     "von_z": 3760,
+     "bis_z": 3932,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angelica-couloir/158478"
+    },
+    {
+     "name": "Schmale Angelica-Rinne",
+     "von_z": 3932,
+     "bis_z": 4176,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angelica-couloir/158478"
+    },
+    {
+     "name": "Nordgrat zum höchsten Punkt",
+     "von_z": 4176,
+     "bis_z": 4270,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angelica-couloir/158478"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/angelica-couloir/158478",
+    "https://summitpost.org/mountain/150470"
+   ],
+   "offen": "Höhen aus SummitPost (Einstieg 12900 Fuß, Scharte 13700 Fuß), Koordinaten geschätzt. Der Zustieg geht erst runter zum Bach.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/angelica-couloir/158478 (Angelica)",
+    "Seite geöffnet: https://summitpost.org/mountain/150470 (Angelica)"
+   ]
+  },
+  {
+   "id": "MM_NEU_HOLY_CROSS_TEARDROP",
+   "name": "Teardrop Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 bzw. Firn bis 45 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfmoon Pass",
+     "lat": 39.49056,
+     "lon": -106.46167,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Cross Creek (Balkenbrücke)",
+     "lat": 39.48806,
+     "lon": -106.47056,
+     "z": 3252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patricia-See",
+     "lat": 39.47861,
+     "lon": -106.46861,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bowl-of-Tears-See",
+     "lat": 39.46611,
+     "lon": -106.47361,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teardrop-Rinne unten",
+     "lat": 39.46444,
+     "lon": -106.47667,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Platte oben",
+     "lat": 39.46389,
+     "lon": -106.47917,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Holy Cross",
+     "lat": 39.465,
+     "lon": -106.47944,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Halfmoon Pass",
+     "von_z": 3145,
+     "bis_z": 3548,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steile Kehren runter zum Bach",
+     "von_z": 3548,
+     "bis_z": 3252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Pfad am Biberteich vorbei zum See",
+     "von_z": 3252,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Blockfelder zum Bowl of Tears",
+     "von_z": 3450,
+     "bis_z": 3720,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cross-couloir/204209"
+    },
+    {
+     "name": "Zum Fuß der Rinne",
+     "von_z": 3720,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/teardrop/158480"
+    },
+    {
+     "name": "Blöcke und Firn in der Rinne",
+     "von_z": 3850,
+     "bis_z": 4030,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/teardrop/158480"
+    },
+    {
+     "name": "Um die große Platte nach Süden hinaus",
+     "von_z": 4030,
+     "bis_z": 4115,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/teardrop/158480"
+    },
+    {
+     "name": "Kraxelei zum höchsten Punkt",
+     "von_z": 4115,
+     "bis_z": 4270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/teardrop/158480"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/teardrop/158480",
+    "https://summitpost.org/mountain/150470"
+   ],
+   "offen": "Koordinaten und Höhen in der Rinne geschätzt. Der Zustieg geht erst runter zum Bach.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/teardrop/158480 (Teardrop)",
+    "Seite geöffnet: https://summitpost.org/mountain/150470 (Teardrop)"
+   ]
+  },
+  {
+   "id": "MM_NEU_HOLY_CROSS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; erste belegte Besteigung des Bergs August 1873 (James Gardner, W. H. Holmes), deren Weg ist nicht belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 2",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfmoon Pass",
+     "lat": 39.49056,
+     "lon": -106.46167,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Cross Creek (Balkenbrücke)",
+     "lat": 39.48806,
+     "lon": -106.47056,
+     "z": 3252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze am Nordgrat",
+     "lat": 39.48,
+     "lon": -106.47611,
+     "z": 3535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken unter 12000 Fuß",
+     "lat": 39.47583,
+     "lon": -106.47889,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gratabschnitt",
+     "lat": 39.46778,
+     "lon": -106.48167,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte oben an der Angelica-Rinne",
+     "lat": 39.4675,
+     "lon": -106.48194,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Halfmoon Pass",
+     "von_z": 3145,
+     "bis_z": 3548,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steile Kehren runter zum Bach",
+     "von_z": 3548,
+     "bis_z": 3252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steiler Pfad durch den Wald",
+     "von_z": 3252,
+     "bis_z": 3535,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Tundra zum Gratrücken",
+     "von_z": 3535,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Langer Nordrücken mit Blockfeldern",
+     "von_z": 3650,
+     "bis_z": 4115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Flaches Stück zur Scharte",
+     "von_z": 4115,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Letzte Blöcke nach Osten hoch",
+     "von_z": 4176,
+     "bis_z": 4270,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/north-ridge/781025",
+    "https://summitpost.org/mountain/150470",
+    "https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, dazwischen geht es runter zum Bach.",
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross (easiest route)",
+    "Seite geöffnet: https://www.summitpost.org/north-ridge/781025 (standard)"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_OF_THE_HOLY_CROSS_NORTH_RIDGE_STANDARD_ROUTE"
+  },
+  {
+   "id": "MM_NEU_HOLY_CROSS_ABSTIEG",
+   "name": "Abstieg über den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; erste belegte Besteigung des Bergs August 1873 (James Gardner, W. H. Holmes), deren Weg ist nicht belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 2",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Halfmoon Trailhead",
+     "lat": 39.50056,
+     "lon": -106.4325,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halfmoon Pass",
+     "lat": 39.49056,
+     "lon": -106.46167,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Cross Creek (Balkenbrücke)",
+     "lat": 39.48806,
+     "lon": -106.47056,
+     "z": 3252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze am Nordgrat",
+     "lat": 39.48,
+     "lon": -106.47611,
+     "z": 3535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken unter 12000 Fuß",
+     "lat": 39.47583,
+     "lon": -106.47889,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gratabschnitt",
+     "lat": 39.46778,
+     "lon": -106.48167,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte oben an der Angelica-Rinne",
+     "lat": 39.4675,
+     "lon": -106.48194,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Holy Cross",
+     "lat": 39.46667,
+     "lon": -106.48194,
+     "z": 4270,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Halfmoon Pass",
+     "von_z": 3145,
+     "bis_z": 3548,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steile Kehren runter zum Bach",
+     "von_z": 3548,
+     "bis_z": 3252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Steiler Pfad durch den Wald",
+     "von_z": 3252,
+     "bis_z": 3535,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Tundra zum Gratrücken",
+     "von_z": 3535,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Langer Nordrücken mit Blockfeldern",
+     "von_z": 3650,
+     "bis_z": 4115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Flaches Stück zur Scharte",
+     "von_z": 4115,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    },
+    {
+     "name": "Letzte Blöcke nach Osten hoch",
+     "von_z": 4176,
+     "bis_z": 4270,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge/781025"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/north-ridge/781025",
+    "https://summitpost.org/mountain/150470",
+    "https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross"
+   ],
+   "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung. Oben nicht zu früh ins Cross-Creek-Tal runter.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/north-ridge/781025 (Descent)",
+    "Seite geöffnet: https://www.summitpost.org/angelica-couloir/158478 (descend North Ridge)"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_OF_THE_HOLY_CROSS_NORTH_RIDGE_STANDARD_ROUTE"
+  }
+ ]
+}
