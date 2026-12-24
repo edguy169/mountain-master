@@ -1,0 +1,320 @@
+{
+ "nr": 204,
+ "name": "Black Canyon of the Gunnison",
+ "ordner": "massiv_204_black_canyon_of_the_gunnison",
+ "stueck": "256.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  204
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32613,
+ "hoehen": [
+  "usa_1m",
+  "usa"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3400,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 246,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Quarzmonzonit am Vernal Mesa und an beiden Seiten von Chasm View",
+    "gestein": "Granit",
+    "fest": 1,
+    "umriss": [
+     [
+      38.5865,
+      -107.7125
+     ],
+     [
+      38.5835,
+      -107.703
+     ],
+     [
+      38.578,
+      -107.6985
+     ],
+     [
+      38.57,
+      -107.694
+     ],
+     [
+      38.564,
+      -107.696
+     ],
+     [
+      38.56,
+      -107.71
+     ],
+     [
+      38.559,
+      -107.742
+     ],
+     [
+      38.564,
+      -107.745
+     ],
+     [
+      38.5745,
+      -107.74
+     ],
+     [
+      38.5775,
+      -107.731
+     ],
+     [
+      38.5795,
+      -107.727
+     ],
+     [
+      38.5835,
+      -107.72
+     ]
+    ]
+   },
+   {
+    "name": "Sandstein auf den Hochflächen",
+    "gestein": "Sandstein",
+    "fest": 2,
+    "z": [
+     2450,
+     2800
+    ]
+   }
+  ],
+  "text": "Granit steht hier für den Vernal Mesa Quarzmonzonit, Umriss und Höhe der Sandsteindecke nach USGS Bulletin 1191 geschätzt."
+ },
+ "gipfel": [
+  {
+   "name": "North Chasm View Wall",
+   "lat": 38.58262,
+   "lon": -107.70925,
+   "z": 2358,
+   "id": "OBJ_NORTH_AMERICA_BLACK_CANYON_NORTH_CHASM_VIEW_WALL",
+   "suche_m": 12
+  },
+  {
+   "name": "Painted Wall",
+   "lat": 38.58072,
+   "lon": -107.73012,
+   "z": 2402,
+   "id": "OBJ_NORTH_AMERICA_BLACK_CANYON_PAINTED_WALL",
+   "suche_m": 12
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "laserscan": [
+  "USGS_1M_13_x25y428_CO_WestCentral_2019_A19.tif",
+  "USGS_1M_13_x25y427_CO_WestCentral_2019_A19.tif",
+  "USGS_1M_13_x25y429_CO_WestCentral_2019_A19.tif",
+  "USGS_1M_13_x26y428_CO_WestCentral_2019_A19.tif",
+  "USGS_1M_13_x26y427_CO_WestCentral_2019_A19.tif",
+  "USGS_1M_13_x26y429_CO_WestCentral_2019_A19.tif"
+ ],
+ "hoehen_name": "USGS 3DEP Laserscan mit 1 m (Colorado 2019), auf das Kartengitter gemittelt",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program (Laserscan 1 m)",
+ "grenze_linie": [
+  [
+   38.594,
+   -107.783
+  ],
+  [
+   38.607,
+   -107.7765
+  ],
+  [
+   38.617,
+   -107.7745
+  ],
+  [
+   38.614,
+   -107.755
+  ],
+  [
+   38.611,
+   -107.735
+  ],
+  [
+   38.609,
+   -107.715
+  ],
+  [
+   38.604,
+   -107.695
+  ],
+  [
+   38.597,
+   -107.685
+  ],
+  [
+   38.585,
+   -107.68
+  ],
+  [
+   38.57,
+   -107.676
+  ],
+  [
+   38.5575,
+   -107.6865
+  ],
+  [
+   38.553,
+   -107.7
+  ],
+  [
+   38.552,
+   -107.72
+  ],
+  [
+   38.556,
+   -107.735
+  ],
+  [
+   38.56,
+   -107.752
+  ],
+  [
+   38.564,
+   -107.775
+  ],
+  [
+   38.573,
+   -107.792
+  ],
+  [
+   38.585,
+   -107.7885
+  ]
+ ],
+ "routen_korrektur": [
+  {
+   "route": "MM_NEU_NCV_AIR_VOYAGE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_NCV_DIAGONAL",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "ROUTE_NORTH_CHASM_VIEW_HALLUCINOGEN_WALL",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "ROUTE_NORTH_CHASM_VIEW_THE_CRUISE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_NCV_SCENIC_CRUISE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_NCV_JOURNEY_HOME",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_NCV_LEISURE_CLIMB",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_PAINTED_SOUTHERN_ARETE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_PAINTED_JOURNEY_THROUGH_MIRKWOOD",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_PAINTED_SERPENT",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "ROUTE_PAINTED_WALL_DRAGON_ROUTE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_PAINTED_CLIMB_BOLD_OR_FLY",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "MM_NEU_PAINTED_ACT_I",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  },
+  {
+   "route": "ROUTE_PAINTED_WALL_NORTHERN_ARETE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet am Schluchtrand neben dem gewählten Zielpunkt, von dort geht man zu Fuß."
+  }
+ ],
+ "offen_punkte": [
+  "Grenze: Das Stück hat 54 km², in der Kartenliste waren 113 km² geschätzt. Weggelassen ist nur flache Hochfläche ohne Ziel. Beide Schluchtränder, der Fluss, Green Mountain und High Point liegen darin.",
+  "Beide Ziele sind Wände am Rand einer Hochfläche und keine Gipfel. Als Zielpunkt dient der Schluchtrand über der Wandmitte, im Laserscan 2.358 m an der North Chasm View Wall und 2.402 m an der Painted Wall. In der Kartenliste steht für die North Chasm View Wall 2.216 m und für die Painted Wall 0 m.",
+  "North Chasm View Wall: Die Reihenfolge der Routen von links nach rechts ist nach Mountain Project gesetzt, der Abstand der Linien ist geschätzt. The Nose und The Free Nose laufen oben sehr nah beieinander.",
+  "Painted Wall: Die Reihenfolge der Routen ist nach Mountain Project, dem American Alpine Journal 2021 und Mont Blanc Lines gesetzt, der Abstand der Linien ist geschätzt.",
+  "Einstiege: Die Routen beginnen am Wandfuß, der 50 bis 300 m über dem Fluss liegt. Die Cruise Gully und die Schlucht SOB sind als Orte eingetragen, der Weg durch sie hinunter ist keine eigene Route.",
+  "Gestein: Gneis mit Pegmatit an der Painted Wall und Quarzmonzonit (hier Granit genannt) bei Chasm View nach USGS Bulletin 1191. Der Umriss ist geschätzt, ebenso die Höhe von 2.450 m, ab der Sandstein auf den Hochflächen liegt.",
+  "Baumgrenze 3.400 m ist geschätzt und spielt keine Rolle, der höchste Punkt der Karte liegt weit darunter. Dauerhaften Schnee gibt es nicht, Lawinen sind keine angenommen.",
+  "Der leichte Weg zur Painted Wall folgt dem North Vista Trail, der letzte Teil über die Wiese zum Rand ist geschätzt."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "namen": {
+  "Green Mountain 8576": "Green Mountain"
+ }
+}
