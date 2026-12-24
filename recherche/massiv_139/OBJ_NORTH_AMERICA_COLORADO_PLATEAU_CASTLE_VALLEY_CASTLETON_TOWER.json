@@ -37,7 +37,7 @@
   }
  ],
  "bemerkung_orte": "Zeltplatz im Tal an der La Sal Loop Road, Höhe noch nicht erfasst.",
- "bemerkung_fehlend": "Noch nicht erfasst, aber belegt, sind zum Beispiel North Face, Sacred Ground, Black Sun, Stardust Cowboy, Burning Inside und The Ivory Tower. Jede braucht noch eine eigene Suche.",
+ "bemerkung_fehlend": "Bewusst weggelassen sind die Gürtelquerung Bjornstad Traverse, der Startweg Discrete Start to Black Sun, die alte erste Seillänge der North Face und der Boulder No Other Options.",
  "neue_ziele": [],
  "routen": [
   {
@@ -441,6 +441,957 @@
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Ed Webster",
+    "Buck Norden"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11- (YDS), 3 Seillängen",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg North Face",
+     "lat": 38.65146,
+     "lon": -109.36793,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand North Face",
+     "lat": 38.65142,
+     "lon": -109.36793,
+     "z": 1949,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand North Face",
+     "lat": 38.65137,
+     "lon": -109.36793,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Handriss in der Verschneidung, dann dünne Schuppe",
+     "von_z": 1909,
+     "bis_z": 1949,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717319/north-face"
+    },
+    {
+     "name": "Handriss mit kurzem breitem Stück",
+     "von_z": 1949,
+     "bis_z": 1990,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717319/north-face"
+    },
+    {
+     "name": "Breitere Risse zum Gipfel",
+     "von_z": 1990,
+     "bis_z": 2030,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717319/north-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717319/north-face",
+    "https://publications.americanalpineclub.org/articles/12197853003/North-America-United-States-Utah-Moab-Area"
+   ],
+   "offen": "Das AAJ 1978 berichtet von einer früheren Begehung der Nordwand mit technischen Mitteln durch unbekannte Franzosen, kurz vor Jim Dunn und Doug Snively, ohne Jahr. Ob das dieselbe Linie ist, ist offen. Das eingetragene Jahr gilt für Webster und Norden. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Castleton Tower North Face 5.11 first free ascent history Dunn Wiggins",
+    "Castleton North Face Webster Norden 1979 first free ascent French aid ascent 1976"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_SACRED_GROUND",
+   "name": "Sacred Ground",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": [
+    "Jay Smith"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b (YDS), 4 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sacred Ground",
+     "lat": 38.65145,
+     "lon": -109.368,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsames Band mit North Face",
+     "lat": 38.65141,
+     "lon": -109.36798,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über dem Dach",
+     "lat": 38.65137,
+     "lon": -109.368,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand vor der letzten Wand",
+     "lat": 38.65133,
+     "lon": -109.36799,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerriss und Wandkletterei",
+     "von_z": 1909,
+     "bis_z": 1940,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
+    },
+    {
+     "name": "Riss durch Kalkspat zum Dach",
+     "von_z": 1940,
+     "bis_z": 1970,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
+    },
+    {
+     "name": "Kurze Querung und Verschneidung",
+     "von_z": 1970,
+     "bis_z": 2000,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
+    },
+    {
+     "name": "Gebohrte Wand mit zwei schweren Stellen",
+     "von_z": 2000,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717517/sacred-ground"
+   ],
+   "offen": "Beginnt etwa 6 m rechts der North Face. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Sacred Ground Castleton Tower first ascent 5.12 route",
+    "Jay Smith Castleton new routes 1990s Burning Inside Hollowpoint Sacred Ground Climbing magazine history"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_IVORY_TOWER",
+   "name": "The Ivory Tower",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": [
+    "Sam Lightner Jr.",
+    "Chris Kalous"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13b (YDS), 4 Seillängen, 121 m",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ivory Tower",
+     "lat": 38.65142,
+     "lon": -109.36768,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand Ivory Tower",
+     "lat": 38.65139,
+     "lon": -109.3677,
+     "z": 1953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand Ivory Tower",
+     "lat": 38.65135,
+     "lon": -109.36774,
+     "z": 1985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band vor der letzten Länge",
+     "lat": 38.65131,
+     "lon": -109.36778,
+     "z": 2005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gebrochene Ecke, Piazriss und Querung zur Kante",
+     "von_z": 1920,
+     "bis_z": 1953,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+    },
+    {
+     "name": "Ausgesetzte Kante, schwerste Seillänge",
+     "von_z": 1953,
+     "bis_z": 1985,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+    },
+    {
+     "name": "Kante und schräger Riss",
+     "von_z": 1985,
+     "bis_z": 2005,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+    },
+    {
+     "name": "Zwei kurze Boulderstellen zum Gipfel",
+     "von_z": 2005,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/113802134/the-ivory-tower",
+    "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower"
+   ],
+   "offen": "Beginnt etwa 12 m links des North Chimney, Begehung 22.10.2012. Ob die Route genau am höchsten Punkt endet, ist nicht sicher gelesen. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "\"Ivory Tower\" Castleton Tower 5.13 free first ascent"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_BLACK_SUN",
+   "name": "Black Sun",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Ed Webster",
+    "Mark Hopkins",
+    "Leonard Coyne"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10b (YDS), 4 Seillängen, 106 m",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kor-Ingalls (Südseite)",
+     "lat": 38.6511,
+     "lon": -109.36786,
+     "z": 1916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band am Kreuzungspunkt Black Sun",
+     "lat": 38.65115,
+     "lon": -109.36778,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter dem ausgestellten Kamin",
+     "lat": 38.65117,
+     "lon": -109.36779,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf dem Block",
+     "lat": 38.6512,
+     "lon": -109.36782,
+     "z": 2004,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie Kor-Ingalls hinauf, dann nach rechts zum Band",
+     "von_z": 1916,
+     "bis_z": 1955,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+    },
+    {
+     "name": "Breiter Riss mit Wandgriffen",
+     "von_z": 1955,
+     "bis_z": 1975,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+    },
+    {
+     "name": "Ausgestellter Kamin mit breitem Riss, schwerste Stelle",
+     "von_z": 1975,
+     "bis_z": 2004,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+    },
+    {
+     "name": "Faustriss, Blöcke und Ausstieg zur Kor-Ingalls",
+     "von_z": 2004,
+     "bis_z": 2030,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717817/black-sun",
+    "https://www.mountainproject.com/route/105717946/burning-inside"
+   ],
+   "offen": "November 1977. Die Seite beschreibt Black Sun als Abzweig der Kor-Ingalls. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Black Sun Castleton Tower 5.10 first ascent route description"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_BURNING_INSIDE",
+   "name": "Burning Inside",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": [
+    "Jay Smith",
+    "Paul Teare",
+    "Bob Novellino"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11b (YDS), 4 Seillängen, 106 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Burning Inside",
+     "lat": 38.65112,
+     "lon": -109.36769,
+     "z": 1922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band am Kreuzungspunkt Black Sun",
+     "lat": 38.65115,
+     "lon": -109.36778,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter dem ausgestellten Kamin",
+     "lat": 38.65117,
+     "lon": -109.36779,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf dem Block",
+     "lat": 38.6512,
+     "lon": -109.36782,
+     "z": 2004,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Loser Fels in eine Nische, dünner Piazriss, schwerste Stelle",
+     "von_z": 1922,
+     "bis_z": 1955,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717946/burning-inside"
+    },
+    {
+     "name": "Faustriss und breiter Riss",
+     "von_z": 1955,
+     "bis_z": 1975,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717946/burning-inside"
+    },
+    {
+     "name": "Ausgestellter Kamin mit breitem Riss",
+     "von_z": 1975,
+     "bis_z": 2004,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717946/burning-inside"
+    },
+    {
+     "name": "Dünner Riss, Handquerung und vier Haken in der Wand",
+     "von_z": 2004,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717946/burning-inside"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717946/burning-inside"
+   ],
+   "offen": "Mai 1994. Zweite und dritte Seillänge gemeinsam mit Black Sun. Lockerer Fels in der letzten Länge. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "\"Burning Inside\" Castleton Tower route first ascent",
+    "Jay Smith Castleton new routes 1990s Burning Inside Hollowpoint Sacred Ground Climbing magazine history"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_STARDUST_COWBOY",
+   "name": "Stardust Cowboy",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Ed Webster",
+    "Chester Dreiman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11- (YDS), mit Hakenleiter, 121 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stardust Cowboy",
+     "lat": 38.6511,
+     "lon": -109.36778,
+     "z": 1916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band Stardust Cowboy",
+     "lat": 38.65113,
+     "lon": -109.36777,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Hakenleiter",
+     "lat": 38.65117,
+     "lon": -109.36773,
+     "z": 1978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Hakenleiter",
+     "lat": 38.65121,
+     "lon": -109.36773,
+     "z": 2002,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Riss mit dünnem Handklemmen",
+     "von_z": 1916,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+    },
+    {
+     "name": "Plattenkante und brüchige Piazschuppe",
+     "von_z": 1950,
+     "bis_z": 1978,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+    },
+    {
+     "name": "Hakenleiter",
+     "von_z": 1978,
+     "bis_z": 2002,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+    },
+    {
+     "name": "Querung in den North Chimney und Ausstieg",
+     "von_z": 2002,
+     "bis_z": 2030,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+   ],
+   "offen": "Die Seite nennt 3 Seillängen und beschreibt vier. Die Hakenleiter ist vielleicht nicht frei kletterbar, die Stufe dort ist geschätzt. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Stardust Cowboy Castleton Tower first ascent 5.11 route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_HOLLOWPOINT",
+   "name": "Hollowpoint",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Jay Smith",
+    "Paul Teare"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11d (YDS), 42 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hollowpoint",
+     "lat": 38.65112,
+     "lon": -109.36774,
+     "z": 1922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am zweiten Dach Hollowpoint",
+     "lat": 38.65114,
+     "lon": -109.36774,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle am Stardust Cowboy",
+     "lat": 38.65115,
+     "lon": -109.36775,
+     "z": 1964,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwere Stelle kurz über dem Boden, dann Fingerriss",
+     "von_z": 1922,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105718357/hollowpoint"
+    },
+    {
+     "name": "Unter dem Dach nach links, Tasche und Platten",
+     "von_z": 1950,
+     "bis_z": 1964,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105718357/hollowpoint"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105718357/hollowpoint"
+   ],
+   "offen": "Jahr nicht gefunden. Endet an einer Abseilstelle am Stardust Cowboy. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Hollowpoint Castleton Tower Jay Smith Paul Teare first ascent year",
+    "Jay Smith Castleton new routes 1990s Burning Inside Hollowpoint Sacred Ground Climbing magazine history",
+    "Hollowpoint 5.11d Castle Valley 1994 Jay Smith new route Castleton south face"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_THE_ARROWHEAD",
+   "name": "The Arrowhead",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Ed Webster",
+    "Chester Dreiman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+ (YDS), 2 Seillängen, 55 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Arrowhead",
+     "lat": 38.65112,
+     "lon": -109.36766,
+     "z": 1922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische am Band der Kor-Ingalls",
+     "lat": 38.65114,
+     "lon": -109.36767,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Arrowhead",
+     "lat": 38.65117,
+     "lon": -109.36768,
+     "z": 1975,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Um das Dach rechts herum, Handriss und breiter Riss",
+     "von_z": 1922,
+     "bis_z": 1945,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105718309/the-arrowhead"
+    },
+    {
+     "name": "Oberer Teil am abgelösten Block, Kamin (Lage geschätzt)",
+     "von_z": 1945,
+     "bis_z": 1975,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105718309/the-arrowhead"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105718309/the-arrowhead"
+   ],
+   "offen": "Endet an einer Abseilstelle unter dem Gipfel. Der Vorname von Dreiman stammt von der Seite zu Stardust Cowboy. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "The Arrowhead route Castleton Tower Webster Dreiman 1982 climb"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_CASTLETON_TOWER_LEICHTESTER_WEG",
