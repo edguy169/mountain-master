@@ -5,7 +5,7 @@ Stand 24.12.2026, Zwischenstand. Auftrag in `spiel/AUFTRAG_S1.md`.
 | Paket | Stand |
 |---|---|
 | S1.1 Gelände | fertig |
-| S1.2 Jahr und Stand der Welt | offen |
+| S1.2 Jahr und Stand der Welt | fertig |
 | S1.3 Wetter | offen |
 | S1.4 Eigene Karte | offen |
 
