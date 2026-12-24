@@ -1,0 +1,1935 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_ARTESONRAJU",
+ "name": "Artesonraju",
+ "hoehe": 6025,
+ "lat": -8.95211,
+ "lon": -77.63275,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "ort",
+   "name": "Laguna Artesoncocha",
+   "lat": -8.97728,
+   "lon": -77.64491,
+   "z": 4280,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager Paron",
+   "lat": -8.97,
+   "lon": -77.634,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/artesonraju/150268"
+  },
+  {
+   "art": "lager",
+   "name": "Lager Seite Santa Cruz",
+   "lat": -8.93,
+   "lon": -77.624,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Artesonraju",
+   "lat": -8.95211,
+   "lon": -77.63275,
+   "z": 6025,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Lage von Gipfel und Lagune nach OpenStreetMap, der Rest geschätzt. Das Höhenraster zeigt den Gipfel deutlich zu niedrig.",
+ "bemerkung_fehlend": "Gesteinsart in den gelesenen Texten nicht genannt. Variationen am Südostgrat ohne eigene Beschreibung sind nicht einzeln aufgenommen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE",
+   "name": "Südostwand (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 800 m, 45 bis 55 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Südostwand",
+     "lat": -8.9552,
+     "lon": -77.629,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südostwand",
+     "lat": -8.9535,
+     "lon": -77.6308,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 5350,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    },
+    {
+     "name": "Zwei steile Seillängen unter dem Gipfel",
+     "von_z": 5900,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/artesonraju/150268",
+    "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/",
+    "https://www.wikipedia.org/wiki/Artesonraju"
+   ],
+   "offen": "Erstbegehung dieser Wand unsicher. Ein Text nennt die Erstbesteiger von 1932 über diese Wand, Wikipedia über den Nordgrat. Seit 2014 oft nicht begehbar. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/artesonraju/150268 SE face",
+    "Seite geöffnet https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/ Southeast Face",
+    "Artesonraju southeast face route Paron camp first ascent 1932 north ridge"
+   ]
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Südostwand",
+     "lat": -8.9552,
+     "lon": -77.629,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südostwand",
+     "lat": -8.9535,
+     "lon": -77.6308,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.org/wiki/Artesonraju"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.org/wiki/Artesonraju"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.org/wiki/Artesonraju"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 5350,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.org/wiki/Artesonraju"
+    },
+    {
+     "name": "Zwei steile Seillängen unter dem Gipfel",
+     "von_z": 5900,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.org/wiki/Artesonraju"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.wikipedia.org/wiki/Artesonraju",
+    "https://summitpost.org/artesonraju/150268"
+   ],
+   "offen": "Gleich wie die Südostwand. Wikipedia nennt sie als leichtesten Weg.",
+   "gesucht": [
+    "Seite geöffnet https://www.wikipedia.org/wiki/Artesonraju easiest route",
+    "Artesonraju southeast face route Paron camp first ascent 1932 north ridge"
+   ],
+   "gleich_wie": "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_ABSTIEG",
+   "name": "Abstieg über die Südostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Südostwand",
+     "lat": -8.9552,
+     "lon": -77.629,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+    },
+    {
+     "name": "Abseilen über die Wand",
+     "von_z": 5200,
+     "bis_z": 6025,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/",
+     "abseilen": true,
+     "hoehe_m": 750
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/"
+   ],
+   "offen": "Abseilstrecke geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/ descent"
+   ]
+  },
+  {
+   "id": "ROUTE_ARTESONRAJU_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "Erwin Hein",
+    "Erwin Schneider"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D+, AI4 bis 5, 1100 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Seite Santa Cruz",
+     "lat": -8.93,
+     "lon": -77.624,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgletscher",
+     "lat": -8.9405,
+     "lon": -77.6305,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": -8.9455,
+     "lon": -77.6325,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband am Nordgrat",
+     "lat": -8.949,
+     "lon": -77.6328,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Santa Cruz",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/1019105"
+    },
+    {
+     "name": "Nordgletscher",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/1019105"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/1019105"
+    },
+    {
+     "name": "Steile Eisstufen am Grat",
+     "von_z": 5750,
+     "bis_z": 5920,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/1019105"
+    },
+    {
+     "name": "Brüchige Schneebrücke und Gipfelgrat",
+     "von_z": 5920,
+     "bis_z": 6025,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/1019105"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.wikipedia.org/wiki/Artesonraju",
+    "https://summitpost.org/north-ridge/1019105",
+    "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275"
+   ],
+   "offen": "19. August 1932 laut Wikipedia über den Nordgrat, andere Texte nennen die Südostwand. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.wikipedia.org/wiki/Artesonraju North Ridge 1932",
+    "Seite geöffnet https://summitpost.org/north-ridge/1019105 North Ridge",
+    "Artesonraju southeast face route Paron camp first ascent 1932 north ridge"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_ARTESONRAJU_SOUTHWEST_FACE",
+   "name": "Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 50 bis 80 Grad, 700 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwestwand",
+     "lat": -8.96,
+     "lon": -77.637,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwest",
+     "lat": -8.955,
+     "lon": -77.6353,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seracriegel",
+     "lat": -8.9535,
+     "lon": -77.6342,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/artesonraju/150268"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/artesonraju/150268"
+    },
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/artesonraju/150268"
+    },
+    {
+     "name": "Untere Südwestwand",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=115832"
+    },
+    {
+     "name": "Rinne durch die Seracs",
+     "von_z": 5700,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=115832"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5800,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=115832"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/artesonraju/150268",
+    "https://explorersweb.com/?p=115832"
+   ],
+   "offen": "Erstbegeher nicht gefunden. 13. Juli 1981 erste Skiabfahrt durch Chantriaux. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/artesonraju/150268 SW face",
+    "Seite geöffnet https://explorersweb.com/?p=115832 Southwest Face",
+    "Artesonraju south face OR southwest face new route AAJ first ascent"
+   ]
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_SUEDOSTGRAT",
+   "name": "Südostgrat (Koch und Gefährten)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Alfred Koch",
+    "Peter Gessner",
+    "Helmut Schmidt",
+    "Michl Steinbeis"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kerbe im Südostgrat",
+     "lat": -8.9548,
+     "lon": -77.629,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat der Gipfelpyramide",
+     "lat": -8.9533,
+     "lon": -77.631,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/"
+    },
+    {
+     "name": "Eishang und waagrechter Grat",
+     "von_z": 5200,
+     "bis_z": 5560,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/"
+    },
+    {
+     "name": "Untere Gipfelpyramide",
+     "von_z": 5560,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/"
+    },
+    {
+     "name": "Scharfer Schneegrat",
+     "von_z": 5800,
+     "bis_z": 6025,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/"
+   ],
+   "offen": "8. Juli, dritte Besteigung des Bergs, Bericht im Jahrbuch 1967. 15 Stunden ab Lager. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/ southeast ridge",
+    "Artesonraju 1965 Hartman Reiss Schatz Steiger route 1971 east ridge Janis Lowe Ortenburger"
+   ]
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007",
+   "name": "Südostkante, Variante rechts der Wand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, M5",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekegel über dem Felsband",
+     "lat": -8.956,
+     "lon": -77.6283,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereister Kamin",
+     "lat": -8.9543,
+     "lon": -77.6296,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-arete/372111"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-arete/372111"
+    },
+    {
+     "name": "Schneekegel",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-arete/372111"
+    },
+    {
+     "name": "Gemischte Seillängen",
+     "von_z": 5350,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-arete/372111"
+    },
+    {
+     "name": "Vereister Kamin",
+     "von_z": 5600,
+     "bis_z": 5700,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-arete/372111"
+    },
+    {
+     "name": "Steiler Firn zum Normalweg",
+     "von_z": 5700,
+     "bis_z": 6025,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-arete/372111"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/southeast-arete/372111"
+   ],
+   "offen": "Begeher nicht genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/southeast-arete/372111 2007 variant"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_OSTGRAT_1971",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": [
+    "Burt Janis",
+    "George Lowe",
+    "Mike Lowe",
+    "Leigh Ortenburger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 40 bis 50 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke unter dem Ostgrat",
+     "lat": -8.954,
+     "lon": -77.6272,
+     "z": 5360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": -8.9522,
+     "lon": -77.6288,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275"
+    },
+    {
+     "name": "Randkluft und steile Flanke",
+     "von_z": 5200,
+     "bis_z": 5650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5650,
+     "bis_z": 6025,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/",
+    "https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275",
+    "https://summitpost.org/artesonraju/150268"
+   ],
+   "offen": "Jahr und Namen aus dem Bericht zur Nordostwand. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://medium.com/santiasua/trip-report-cordillera-blanca-part-2-artesonraju-east-ridge-809bd4164275 East Ridge",
+    "Seite geöffnet https://summitpost.org/artesonraju/150268 E ridge",
+    "Artesonraju 1965 Hartman Reiss Schatz Steiger route 1971 east ridge Janis Lowe Ortenburger"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_NORDOSTRINNE_1965",
+   "name": "Nordostrinne (Hartman, Reiss, Schatz, Steiger)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": [
+    "Hartman",
+    "Reiss",
+    "Schatz",
+    "Steiger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager Seite Santa Cruz",
+     "lat": -8.93,
+     "lon": -77.624,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehänge im Nordosten",
+     "lat": -8.944,
+     "lon": -77.6255,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": -8.9485,
+     "lon": -77.6295,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Santa Cruz",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 5200,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 5550,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+   ],
+   "offen": "Nur als Nachbarroute genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/ 1965 route",
+    "Artesonraju 1965 Hartman Reiss Schatz Steiger route 1971 east ridge Janis Lowe Ortenburger"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_NORDOSTWAND_2000",
+   "name": "Nordostwand (Matalobos und Terrain)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": [
+    "Nemisio Matalobos",
+    "Angel Terrain"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 55 Grad, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Seite Santa Cruz",
+     "lat": -8.93,
+     "lon": -77.624,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehänge im Nordosten",
+     "lat": -8.944,
+     "lon": -77.6255,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe links der Rinne",
+     "lat": -8.949,
+     "lon": -77.6284,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Santa Cruz",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+    },
+    {
+     "name": "Rinne und Felsrippe",
+     "von_z": 5200,
+     "bis_z": 5550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+    },
+    {
+     "name": "Schnee und Eis zum Gipfel",
+     "von_z": 5550,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/"
+   ],
+   "offen": "Juni 2000. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-artesonraju-northeast-face/ Northeast Face 2000"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_SUEDWAND_1980",
+   "name": "Südwand (spanische Expedition)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Miguel Madoz",
+    "J. Alberdi",
+    "E. Emmanuel",
+    "J. Errea",
+    "J. Mediluce",
+    "A. Gorraiz",
+    "C. Ochoa",
+    "A. Romeo"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -8.9555,
+     "lon": -77.6322,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": -8.9537,
+     "lon": -77.6323,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5350,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+   ],
+   "offen": "16. Juli 1980. Kein Grad genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/ south face 1980",
+    "Artesonraju south face OR southwest face new route AAJ first ascent"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_RICHERMOZ_POUYE_1980",
+   "name": "Zwischen Südwand und Ostgrat (Richermoz und Pouye)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Bernard Richermoz",
+    "Frédéric Pouye"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -8.9555,
+     "lon": -77.6305,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak",
+     "lat": -8.9537,
+     "lon": -77.6305,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5200,
+     "bis_z": 5350,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Wand bis zum Biwak",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5700,
+     "bis_z": 6025,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/"
+   ],
+   "offen": "2. Juni 1980, ein Biwak. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-and-caraz-i-1980/ between south face and east ridge",
+    "Artesonraju south face OR southwest face new route AAJ first ascent"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ARTESONRAJU_TORDOYA_MORALES",
+   "name": "Südwand (Tordoya und Morales)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Américo Tordoya",
+    "B. Morales"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Artesoncocha",
+     "lat": -8.97728,
+     "lon": -77.64491,
+     "z": 4280,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Paron",
+     "lat": -8.97,
+     "lon": -77.634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paron Gletscher",
+     "lat": -8.961,
+     "lon": -77.6285,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd",
+     "lat": -8.9555,
+     "lon": -77.6336,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hartes Blaueis",
+     "lat": -8.9537,
+     "lon": -77.6334,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Artesonraju",
+     "lat": -8.95211,
+     "lon": -77.63275,
+     "z": 6025,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Lagune zum Moränenlager",
+     "von_z": 4280,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/"
+    },
+    {
+     "name": "Gletscher unter der Südseite",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/"
+    },
+    {
+     "name": "Weicher Schnee",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/"
+    },
+    {
+     "name": "Hartes Blaueis, 300 m",
+     "von_z": 5700,
+     "bis_z": 6025,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/"
+   ],
+   "offen": "20. August, Jahr nicht genannt, Bericht im Jahrbuch 1982. Ob eigene Linie, ist offen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/ Club Andino Peruano"
+   ]
+  }
+ ]
+}
