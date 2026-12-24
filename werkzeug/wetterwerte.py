@@ -1,4 +1,6 @@
 """Monatswerte der Wetterzonen aus Messdaten (P302). Schreibt niederschlag, sturm, wind und fenster_tage in daten/wetter.json.
+ERSTE STUFE (24.12.2026, erledigt). Das Ergebnis ist der Stand vor FIX-W. Danach kommt werkzeug/wettermessung.py, sie berichtigt Sturm, Wind und
+Temperatur an Stationen und taeglichem Wind. Diese Stufe nicht noch einmal schreiben lassen, sie rechnet auf den vorhandenen Werten weiter.
 Aufruf: python3 werkzeug/wetterwerte.py [--schreiben]
 Quellen, frei, NOAA PSL: Niederschlag GPCP 1991 bis 2020, Wind NCEP 1991 bis 2020 je Hoehe, Luftdruck NCEP je Tag (2012, 2014, 2016, 2018, 2020).
 - Niederschlag: Verlauf ueber das Jahr aus GPCP. Menge im Jahr wie im alten Stand, mindestens GPCP mal Hoehe (1 bis 1.500 m, 1,5 auf 4.000 m, 0,7 ab 7.000 m), hoechstens 2,5-mal GPCP.
@@ -53,7 +55,7 @@ def windms(a,b,h):
     for x in(u,v):
         y=np.array([bil(x[:,i],wla,wlo,a,b) for i in range(len(LV))])[::-1];o.append([np.interp(math.log(p),L,y[:,m]) for m in range(12)])
     return np.hypot(*np.array(o))
-HAND={'ALASKA_YUKON':(61,-141,4000),'AMAZON_BASIN':(-3,-62,100),'ANTARCTIC_INTERIOR_TRANSIT':(-85,-60,2500),'EUROPEAN_GLACIERS':(46.5,8.5,3000),'GOBI':(43,105,1200),'GRAND_CANYON':(36.1,-112.1,1500),'GREENLAND_ICE_SHEET':(70,-40,2500),'KARAKORAM':(36,76,6500),'NORTH_POLE':(89,0,0),'SAHARA_TRANSIT':(23,5,500),'SOUTH_GEORGIA_ANTARCTIC_TRANSIT':(-54.4,-36.7,1000),'SOUTH_POLE':(-89,0,2835),'TAKLAMAKAN':(39,83,1200),'TENERE':(18,11,500),'THAR_DESERT':(27,71,200),'YOSEMITE_VALLEY':(37.74,-119.57,2500)}
+HAND={'ALASKA_YUKON':(61,-141,4000),'AMAZON_BASIN':(-3,-62,100),'ANTARCTIC_INTERIOR_TRANSIT':(-85,-60,2500),'EUROPEAN_GLACIERS':(61.7,7.0,1700),'GOBI':(43,105,1200),'GRAND_CANYON':(36.1,-112.1,1500),'GREENLAND_ICE_SHEET':(70,-40,2500),'KARAKORAM':(36,76,6500),'NORTH_POLE':(89,0,0),'SAHARA_TRANSIT':(23,5,500),'SOUTH_GEORGIA_ANTARCTIC_TRANSIT':(-54.4,-36.7,1000),'SOUTH_POLE':(-89,0,2835),'TAKLAMAKAN':(39,83,1200),'TENERE':(18,11,500),'THAR_DESERT':(27,71,200),'YOSEMITE_VALLEY':(37.74,-119.57,2500)}
 LAGE.update({k:x for k,x in HAND.items() if k not in LAGE})
 bad=lambda N,S:np.clip(.05+.35*N+.3*S,0,.93)
 # wie stark haengt das Fenster im alten Stand am Anteil schlechter Tage (je Zone um den Mittelwert)

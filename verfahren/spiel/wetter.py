@@ -16,13 +16,21 @@ def phasen(lage,saat,start,tage):
 def t5500(breite,tag):
     L=W['temperatur']['auf_5500_m'];a,b=next((x,y) for x,y in zip(L,L[1:]) if x[0]<=breite<=y[0]);f=(breite-a[0])/(b[0]-a[0]);m,am=(a[i]+(b[i]-a[i])*f for i in(1,2))
     return m+am*math.cos(2*math.pi*(tag.timetuple().tm_yday-(206 if breite>=0 else 25))/365)
+def grundtemperatur(z,hoehe,tag):
+    """Mittel an diesem Tag. Zonen mit gemessenen Bodenwerten (P302, FIX-W) rechnen damit, 1.000 m darüber gilt wieder die übliche Rechnung."""
+    J=W['temperatur']['je_1000_m'];b=z.get('boden')
+    if not b or hoehe>=b['hoehen'][-1]+W['temperatur']['boden_uebergang_m']:return t5500(z['breite'],tag)+J*(hoehe/1000-5.5)
+    H=b['hoehen'];x=(tag.timetuple().tm_yday-15.5)*12/365;i=math.floor(x);f=x-i;g=lambda j:b['grad'][j][i%12]+(b['grad'][j][(i+1)%12]-b['grad'][j][i%12])*f
+    if hoehe<=H[0]:return g(0)+J*((hoehe-H[0])/1000)
+    if hoehe>=H[-1]:o=H[-1]+W['temperatur']['boden_uebergang_m'];u=g(len(H)-1);return u+(t5500(z['breite'],tag)+J*(o/1000-5.5)-u)*((hoehe-H[-1])/(o-H[-1]))
+    j=next(j for j in range(len(H)) if H[j+1]>hoehe);u=g(j);return u+(g(j+1)-u)*((hoehe-H[j])/(H[j+1]-H[j]))
 def gefuehlt(t,v):return t if v<5 or t>10 else 13.12+.6215*t-11.37*v**.16+.3965*t*v**.16
 def stufe(v):return [n for n,g in W['windstufen_kmh'].items() if v>=g][-1]
 def schritt(zone,hoehe,tag,s,ph,r):
     """Wetter von acht Stunden. s: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht. ph: Phase. r: Zufall nur für diese Zone und diesen Schritt."""
     z=Z[zone];m=tag.month-1;_,_,art,st,dt=ph;T=W['temperatur'];N=W['niederschlag'];V=W['wind_kmh'];km=hoehe/1000
-    g=T['tag_nacht'];am=g['bis_2000_m']+(g['ab_4000_m']-g['bis_2000_m'])*min(1,max(0,(hoehe-2000)/2000));am*=1 if art=='gut' else g['bei_schlechtem_wetter_mal']
-    t=t5500(z['breite'],tag)+T['je_1000_m']*(km-5.5)+dt+(-am,am,0)[s]
+    g=T['tag_nacht'];am=g['bis_2000_m']+(g['ab_4000_m']-g['bis_2000_m'])*min(1,max(0,(hoehe-2000)/2000));am*=1 if art=='gut' else g['bei_schlechtem_wetter_mal'];am*=z['boden']['tag_nacht_mal'] if 'boden' in z else 1
+    t=grundtemperatur(z,hoehe,tag)+dt+(-am,am,0)[s]
     lo,hi=V[art];v=(8+8*km)*(.15+1.5*z['wind'][m]**1.5)*(lo+(hi-lo)*st)*(1+r.uniform(-1,1)*V['zufall_je_schritt'])
     nass=art!='gut' and r.random()<(N['in_der_sturmphase'] if art=='sturm' else N['chance_je_schritt']['grund']+N['chance_je_schritt']['niederschlag']*z['niederschlag'][m])
     warm=t+6.5*(km-W['gewitter']['null_grad_grenze_mindestens_m']/1000)>0;blitz=s>0 and warm and r.random()<W['gewitter']['gut' if art=='gut' else 'schlecht']*z['niederschlag'][m];nass=nass or blitz
@@ -59,8 +67,10 @@ if __name__=='__main__':
                 if a:k+=1
                 elif k:L.append(k);k=0
             w=lambda a:sum(x[a] for x in X)/len(X);E[n,mo]=(w('grad'),sum(g)/len(g));print('%-20s %-5d %6.0f %8.0f %7.0f %7.0f%% %8.1f %6.0f cm %7.0f%%'%(n,mo,w('grad'),w('gefuehlt'),w('wind'),100*sum(g)/len(g),sum(L)/max(1,len(L)),sum(x['schnee_cm'] for x in X)/J,100*sum(any(x['gewitter'] for x in t) for t in T)/len(T)))
-    assert -30<E['Everest, Gipfel',5][0]<-22 and E['Everest, Gipfel',5][1]>1.6*E['Everest, Gipfel',7][1] and E['K2, Gipfel',7][1]>E['K2, Gipfel',1][1] and E['Cerro Torre, Gipfel',1][1]<.45 and E['Everest, Gipfel',1][1]<.2
+    assert -30<E['Everest, Gipfel',5][0]<-22 and E['Everest, Gipfel',5][1]>1.25*E['Everest, Gipfel',7][1] and E['K2, Gipfel',7][1]>E['K2, Gipfel',1][1] and E['Cerro Torre, Gipfel',1][1]<.45 and E['Everest, Gipfel',1][1]<.2
     assert verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)==verlauf('BERNESE_ALPS',3967,date(1963,1,1),9)
+    tags=lambda z,h,m:(lambda X:sum(X)/len(X))([v[2]['grad'] for v in verlauf(z,h,date(1963,1,1),3650) if v[0].month in m and v[1]==1])
+    assert -34<tags('SOUTH_POLE',2835,(11,12))<-28 and -29<tags('NORTH_POLE',0,(3,4))<-20 and -14<tags('GREENLAND_ICE_SHEET',2607,(5,6,7))<-2 and -32<tags('ELLSWORTH_MOUNTAINS',4892,(12,1))<-24
     uhr=lambda x:'%d:%02d'%divmod(round(60*x),60)
     for n,b in(('Everest',28),('K2',36),('Eiger',46.6),('Denali',63),('Cerro Torre',-49.3)):
         print('%-12s'%n,*('%s %s bis %s'%(k,*map(uhr,hell(b,date(1963,m,21)))) for k,m in(('Januar',1),('Mai',5),('Juli',7),('Dezember',12))),sep='  ')

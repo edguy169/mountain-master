@@ -145,6 +145,88 @@ public static class WetterTests
         Ist.Wahr(alt < jung * 1.6 + .002, "die alte Woche ist nicht langsamer"); Ist.Wahr(jung < Klick && alt < Klick, "eine Woche geht in einem Klick");
     }
 
+    // ---- FIX-W: gemessene Temperatur, Sturm und Wind ----------------------------------------------------------------------------------
+
+    /// <summary>Wind bis zum Ende zählt am ganzen Tag, die Temperatur um die Mittagszeit. Zehn Jahre, damit der Zufall klein bleibt.</summary>
+    private static (double Mittag, double Mittel, double Sturm, double Ab60, double Wind) Klima(string zone, double hoehe, int jahre, params int[] monate)
+    {
+        var w = Neu(11); int n = 0, s = 0, v60 = 0; double t = 0, m = 0, v = 0;
+        for (var d = new DateOnly(1963, 1, 1); d.Year < 1963 + jahre; d = d.AddDays(1))
+        {
+            if (!monate.Contains(d.Month)) continue;
+            var x = w.Tag(zone, hoehe, d); n++; t += x[1].Grad; m += x.Average(y => y.Grad); v += x.Average(y => y.WindKmh);
+            if (x.Any(y => y.WindKmh >= 60)) v60++;
+            if (x.Any(y => y.WindKmh >= 60 || y.Phase == Phase.Sturm)) s++;
+        }
+        return (t / n, m / n, (double)s / n, (double)v60 / n, v / n);
+    }
+
+    [Pruefung]
+    public static void An_den_Polen_und_auf_Inlandeis_so_kalt_wie_gemessen()
+    {
+        foreach (var (was, zone, hoehe, monate, von, bis) in new[]
+        {
+            ("Nordpol im März und April", "NORTH_POLE", 0.0, new[] { 3, 4 }, -28.0, -21.0), ("Südpol im November und Dezember", "SOUTH_POLE", 2835, new[] { 11, 12 }, -34, -28), ("Südpol im Juli", "SOUTH_POLE", 2835, new[] { 7 }, -63, -56),
+            ("Grönland, Summit im Juli", "GREENLAND_ICE_SHEET", 3207, new[] { 7 }, -13, -7), ("Grönland, Summit im Januar", "GREENLAND_ICE_SHEET", 3207, new[] { 1 }, -43, -36), ("Alert im Januar", "ELLESMERE_ISLAND", 65, new[] { 1 }, -32, -26),
+            ("Gipfel des Mount Vinson im Dezember und Januar", "ELLSWORTH_MOUNTAINS", 4892, new[] { 12, 1 }, -33, -24), ("Gipfel des Denali im Juni", "ALASKA_RANGE", 6190, new[] { 6 }, -28, -18),
+        })
+        {
+            double t = Klima(zone, hoehe, 10, monate).Mittel;
+            Ist.Wahr(t > von && t < bis, $"{was}: {t:0.0} Grad, gemessen zwischen {von} und {bis}");
+        }
+        Ist.Wahr(Klima("NORTH_POLE", 0, 10, 3, 4).Mittag < -15, "auch mittags bleibt es am Nordpol im Frühling kalt");
+        Ist.Wahr(Klima("GREENLAND_ICE_SHEET", 2607, 10, 5, 6, 7).Mittag < 0, "in der Mitte Grönlands taut es mittags im Mittel nicht");
+    }
+
+    [Pruefung]
+    public static void Vom_Eis_auf_den_Berg_ohne_Sprung()
+    {
+        var w = Neu(3);
+        foreach (string zone in w.Zonen.Where(z => w.Zone(z).Boden is not null))
+            foreach (int monat in new[] { 1, 4, 7, 10 })
+                for (double h = 0; h < 6000; h += 25)
+                {
+                    double a = w.Schritt(zone, h, new DateOnly(1970, monat, 14), 2).Grad, b = w.Schritt(zone, h + 25, new DateOnly(1970, monat, 14), 2).Grad;
+                    Ist.Wahr(Math.Abs(a - b) < 1.2, $"{zone} im Monat {monat} zwischen {h} und {h + 25} m springt es von {a} auf {b} Grad");
+                }
+    }
+
+    [Pruefung]
+    public static void Patagonien_stuermt_mehr_als_die_Haelfte_der_Tage_mit_kurzen_Fenstern()
+    {
+        foreach (var (zone, hoehe) in new[] { ("CHALTEN_MASSIF", 2730.0), ("SOUTHERN_PATAGONIAN_ICEFIELD", 1850), ("NORTHERN_PATAGONIAN_ICEFIELD", 1450), ("TORRES_DEL_PAINE", 2600), ("CORDILLERA_DARWIN", 2370) })
+        {
+            double s = Klima(zone, hoehe, 10, 11, 12, 1, 2).Sturm;
+            Ist.Wahr(s > .5 && s < .75, $"{zone}: Sturm an {s:P0} der Tage im Sommer, gemessen rund 60 %");
+            Ist.Wahr(Neu().Zone(zone).FensterTage.Max() < 3, "die Fenster bleiben kurz");
+        }
+    }
+
+    [Pruefung]
+    public static void Sturm_und_Wind_passen_in_jeder_Zone_zur_Messung()
+    {
+        var zonen = JahrTests.Daten["wetter"].GetProperty("zonen"); var w = Neu(); int n = 0; double summe = 0;
+        foreach (var p in zonen.EnumerateObject())
+        {
+            if (p.Value.GetProperty("breite").GetDouble() is > -22 and < 22) continue;       // in den Tropen heißt Sturm Gewitter
+            var me = p.Value.GetProperty("messung"); double soll = me.GetProperty("sturmtage").EnumerateArray().Average(x => x.GetDouble()), wind = me.GetProperty("wind_kmh").EnumerateArray().Average(x => x.GetDouble());
+            var k = Klima(p.Name, me.GetProperty("hoehe").GetDouble(), 4, Enumerable.Range(1, 12).ToArray());
+            Ist.Wahr(Math.Abs(k.Sturm - soll) < .25, $"{p.Name}: Sturm an {k.Sturm:P0} der Tage, gemessen {soll:P0}");
+            Ist.Wahr(k.Wind < wind * 1.7 + 5 && k.Wind > wind * .6 - 5, $"{p.Name}: im Mittel {k.Wind:0} km/h, gemessen {wind:0}");
+            // Orkney liegt am weitesten daneben, es teilt sich die Stürme mit den schottischen Bergen
+            summe += Math.Abs(k.Sturm - soll); n++;
+        }
+        Ist.Wahr(summe / n < .06, $"im Mittel {summe / n:P1} daneben");
+    }
+
+    [Pruefung]
+    public static void Am_Eiger_gibt_es_auch_im_Sommer_ab_und_zu_einen_Sturmtag()
+    {
+        double sommer = Klima(Eiger, 3450, 30, 5, 6, 7, 8).Ab60 * 30.7, winter = Klima(Eiger, 3450, 30, 12, 1, 2).Ab60 * 30;
+        Ist.Wahr(sommer > .3 && sommer < 2.5, $"{sommer:0.0} Tage im Monat ab 60 km/h, am Jungfraujoch gemessen 1,1");
+        Ist.Wahr(winter > 4 && winter < 9, $"im Winter {winter:0.0}, am Jungfraujoch gemessen 6,5");
+    }
+
     [Pruefung]
     public static void Runden_wie_Python()
     {

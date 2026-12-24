@@ -21,6 +21,13 @@ public static class Umkehrtouren
         new(Probetouren.Alle[3], Zielgewicht.Gross, 6, 4, 6), new(Probetouren.Alle[0], Zielgewicht.Gross, 6, 4, 6), new(Probetouren.Alle[1], Zielgewicht.Gross, 6, 4, 4), new(Probetouren.Alle[2], Zielgewicht.Normal, 4, 2, 2),
     };
 
+    /// <summary>Fitz Roy und Cerro Torre, nur auf Verlangen (umkehr --nur Patagonien), Auftrag FIX-W. Hinunter seilen sie über den Aufstieg ab.</summary>
+    public static readonly Fall[] Patagonien =
+    {
+        new(new("Patagonien, Fitz Roy Supercanaleta 1985", "massiv_10_fitz_roy_cerro_torre", "ROUTE_FITZ_ROY_SUPERCANALETA", "ROUTE_FITZ_ROY_SUPERCANALETA", 1985, Schwerpunkt.EisMixed, Vorlagenstufe.SehrGut, (1, 2), 3, 24, false), Zielgewicht.Gross, 7, 6, 5),
+        new(new("Patagonien, Cerro Torre Compresor 1985", "massiv_10_fitz_roy_cerro_torre", "MM_NEU_CERRO_TORRE_VIA_DEL_COMPRESOR", "MM_NEU_CERRO_TORRE_VIA_DEL_COMPRESOR", 1985, Schwerpunkt.EisMixed, Vorlagenstufe.SehrGut, (1, 2), 3, 24, false), Zielgewicht.Gross, 7, 6, 5),
+    };
+
     /// <summary>Erst suchen, wobei sich keiner weigert (P341), --ohne-erst rechnet die alte Regel.</summary>
     public static bool ErstAnders = true;
     /// <summary>Zum Vergleich so wie vor S4.4: Wer Hilfe braucht, für den endet die Tour.</summary>
@@ -37,7 +44,7 @@ public static class Umkehrtouren
     public static Mitglied[] Leute(Fall f, WeltAmBerg welt, int stufe, Zufall w, int anzahl = 2)
     {
         var kern = KletterHilfe.Kern; var kartei = new Kartei(); var t = f.Tour; bool wand = t.Wand;
-        var teile = BewegungHilfe.Alles.Where(x => x is not Teil.Suchgeraet && (wand || x is not (Teil.Nachzug or Teil.Trittleitern or Teil.Steigklemmen)) && (t.Gegend == Ort.Eiger || x is not (Teil.Steigeisen or Teil.Pickel or Teil.Eisgeraete))).Append("biwaksack").Append("schlafsack").Concat(wand ? new[] { "schlafplatz" } : Array.Empty<string>()).ToArray();
+        var teile = BewegungHilfe.Alles.Where(x => x is not Teil.Suchgeraet && (wand || x is not (Teil.Nachzug or Teil.Trittleitern or Teil.Steigklemmen)) && (t.Gegend != Ort.Yosemite || x is not (Teil.Steigeisen or Teil.Pickel or Teil.Eisgeraete))).Append("biwaksack").Append("schlafsack").Concat(wand ? new[] { "schlafplatz" } : Array.Empty<string>()).ToArray();
         return Enumerable.Range(0, anzahl).Select(_ =>
         {
             Kletterer k; lock (kern) k = NeuerKletterer.AusVorlage(kern.Anlage, kartei, w, new Vorlage(t.Wer, (Vorlagenstufe)Math.Max(4, stufe)), t.Jahr, false, wieAndere: true).Fertig(kartei, w);
@@ -88,7 +95,7 @@ public static class Umkehrtouren
 
     public static void Tabelle(int zahl, TextWriter aus, string nur = "", int? stufe = null)
     {
-        foreach (var f in Alle.Where(f => f.Tour.Name.Contains(nur)))
+        foreach (var f in Alle.Concat(nur.Contains("Patagonien") ? Patagonien : Array.Empty<Fall>()).Where(f => f.Tour.Name.Contains(nur)))
             foreach (int st in stufe is int s ? new[] { s } : new[] { f.Passend, f.Schwach })
             {
                 var uhr = Stopwatch.StartNew(); var l = new Ausgegangen[zahl]; Parallel.For(0, zahl, new ParallelOptions { MaxDegreeOfParallelism = Environment.ProcessorCount }, i => { var eine = Stopwatch.StartNew(); using var wecker = new Timer(_ => aus.WriteLine($"   LANGSAM: Tour {i} rechnet schon {eine.Elapsed.TotalSeconds:0} s"), null, 15000, 15000); l[i] = Lauf(f, i, st); l[i].Tour = null!; l[i].Gruppe = null!; }); double M(IEnumerable<double> x) { var y = x.OrderBy(z => z).ToArray(); return y.Length == 0 ? 0 : y[y.Length / 2]; }

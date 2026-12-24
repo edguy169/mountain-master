@@ -18,7 +18,14 @@ public readonly record struct Wetterschritt(double Grad, int WindKmh, Windstufe 
 public readonly record struct Wetterphase(double Von, double Bis, Phase Art, double Staerke, double Grad);
 
 /// <summary>Eine Wetterzone aus daten/wetter.json.</summary>
-public sealed record Wetterzone(string Id, string Lage, double Breite, double[] FensterTage, double[] Niederschlag, double[] Sturm, double[] Wind);
+public sealed record Wetterzone(string Id, string Lage, double Breite, double[] FensterTage, double[] Niederschlag, double[] Sturm, double[] Wind)
+{
+    /// <summary>Gemessene Monatswerte am Boden, null wo die übliche Rechnung passt (FIX-W).</summary>
+    public Bodenwerte? Boden { get; init; }
+}
+
+/// <summary>Gemessene Temperatur je Monat auf einigen Höhen, von unten nach oben. TagNachtMal: Am Pol geht die Sonne nicht jeden Tag auf und unter, dort gibt es kaum einen Unterschied.</summary>
+public sealed record Bodenwerte(double[] Hoehen, double[][] Grad, double TagNachtMal);
 
 /// <summary>
 /// Das Wetter der Welt (S1.3, P302). Es hängt nur an der Welt (Saat) und am Datum, wird also nie gespeichert und kommt beim Neuladen wieder genauso heraus.
@@ -39,7 +46,7 @@ public sealed class Wetter
     // Zahlen aus daten/wetter.json
     private readonly double _pGrund, _pNiederschlag, _pSturm, _sturmMal;
     private readonly (double Breite, double Mittel, double Hub)[] _auf5500;
-    private readonly double _je1000, _guteGrad, _schlechteGrad, _zufallPhase, _tagNachtTief, _tagNachtHoch, _tagNachtMal;
+    private readonly double _je1000, _guteGrad, _schlechteGrad, _zufallPhase, _tagNachtTief, _tagNachtHoch, _tagNachtMal, _bodenUebergang;
     private readonly (double Von, double Bis)[] _windMal;
     private readonly double _windZufall;
     private readonly double[] _windAb;
@@ -58,7 +65,7 @@ public sealed class Wetter
         var t = daten.GetProperty("temperatur");
         _auf5500 = t.GetProperty("auf_5500_m").EnumerateArray().Select(e => (e[0].GetDouble(), e[1].GetDouble(), e[2].GetDouble())).ToArray();
         _je1000 = t.GetProperty("je_1000_m").GetDouble(); _guteGrad = t.GetProperty("gute_phase").GetDouble(); _schlechteGrad = t.GetProperty("schlechte_phase").GetDouble();
-        _zufallPhase = t.GetProperty("zufall_je_phase").GetDouble();
+        _zufallPhase = t.GetProperty("zufall_je_phase").GetDouble(); _bodenUebergang = t.TryGetProperty("boden_uebergang_m", out var ueber) ? ueber.GetDouble() : 1000;
         var tn = t.GetProperty("tag_nacht");
         _tagNachtTief = tn.GetProperty("bis_2000_m").GetDouble(); _tagNachtHoch = tn.GetProperty("ab_4000_m").GetDouble(); _tagNachtMal = tn.GetProperty("bei_schlechtem_wetter_mal").GetDouble();
         var w = daten.GetProperty("wind_kmh");
@@ -77,7 +84,10 @@ public sealed class Wetter
         foreach (var p in daten.GetProperty("zonen").EnumerateObject())
         {
             double[] Monate(string name) => p.Value.GetProperty(name).EnumerateArray().Select(e => e.GetDouble()).ToArray();
-            var z = new Wetterzone(p.Name, p.Value.GetProperty("grosswetterlage").GetString()!, p.Value.GetProperty("breite").GetDouble(), Monate("fenster_tage"), Monate("niederschlag"), Monate("sturm"), Monate("wind"));
+            var z = new Wetterzone(p.Name, p.Value.GetProperty("grosswetterlage").GetString()!, p.Value.GetProperty("breite").GetDouble(), Monate("fenster_tage"), Monate("niederschlag"), Monate("sturm"), Monate("wind"))
+            {
+                Boden = p.Value.TryGetProperty("boden", out var bo) ? new Bodenwerte(bo.GetProperty("hoehen").EnumerateArray().Select(e => e.GetDouble()).ToArray(), bo.GetProperty("grad").EnumerateArray().Select(g => g.EnumerateArray().Select(e => e.GetDouble()).ToArray()).ToArray(), bo.GetProperty("tag_nacht_mal").GetDouble()) : null
+            };
             _zonen.Add(z.Id, z);
             if (!_lagen.TryGetValue(z.Lage, out var l)) _lagen.Add(z.Lage, l = new Lage(this, z.Lage));
             l.Zonen.Add(z);
@@ -212,7 +222,8 @@ public sealed class Wetter
         bool gut = ph.Art == Phase.Gut;
         double am = _tagNachtTief + (_tagNachtHoch - _tagNachtTief) * Math.Min(1, Math.Max(0, (hoehe - 2000) / 2000));
         am *= gut ? 1 : _tagNachtMal;
-        double t = Auf5500(z.Breite, tag) + _je1000 * (km - 5.5) + ph.Grad + (schritt == 0 ? -am : schritt == 1 ? am : 0);
+        if (z.Boden is { } boden) am *= boden.TagNachtMal;
+        double t = Grundtemperatur(z, hoehe, tag) + ph.Grad + (schritt == 0 ? -am : schritt == 1 ? am : 0);
         var (lo, hi) = _windMal[(int)ph.Art];
         double v = (8 + 8 * km) * (.15 + 1.5 * Math.Pow(z.Wind[m], 1.5)) * (lo + (hi - lo) * ph.Staerke) * (1 + r.Uniform(-1, 1) * _windZufall);
         bool nass = !gut && r.Random() < (ph.Art == Phase.Sturm ? _nassSturm : _nassGrund + _nassMal * z.Niederschlag[m]);
@@ -238,6 +249,29 @@ public sealed class Wetter
 
     /// <summary>Den ganzen Tag trocken, ohne Nebel und unter 60 km/h.</summary>
     public static bool GuterTag(IEnumerable<Wetterschritt> tag) => tag.All(x => x.SchneeCm + x.RegenMm == 0 && !x.Nebel && x.WindKmh < 60);
+
+    /// <summary>
+    /// Temperatur im Mittel an diesem Tag. Über Eis und in engen kalten Tälern liegt die kälteste Luft am Boden, dort gelten die gemessenen Monatswerte der Zone, dazwischen gleichmäßig.
+    /// Ragt ein Berg darüber hinaus, geht es auf 1.000 m in die übliche Rechnung über (P302, FIX-W).
+    /// </summary>
+    private double Grundtemperatur(Wetterzone z, double hoehe, DateOnly tag)
+    {
+        if (z.Boden is not { } b || hoehe >= b.Hoehen[^1] + _bodenUebergang) return Auf5500(z.Breite, tag) + _je1000 * (hoehe / 1000 - 5.5);
+        var h = b.Hoehen;
+        double x = (tag.DayOfYear - 15.5) * 12 / 365, unten = Math.Floor(x), f = x - unten;
+        int m = ((int)unten + 12) % 12, n = (m + 1) % 12;
+        double G(int j) => b.Grad[j][m] + (b.Grad[j][n] - b.Grad[j][m]) * f;
+        if (hoehe <= h[0]) return G(0) + _je1000 * ((hoehe - h[0]) / 1000);
+        if (hoehe >= h[^1])
+        {
+            double o = h[^1] + _bodenUebergang, g = G(h.Length - 1);
+            return g + (Auf5500(z.Breite, tag) + _je1000 * (o / 1000 - 5.5) - g) * ((hoehe - h[^1]) / (o - h[^1]));
+        }
+        int k = 0;
+        while (h[k + 1] <= hoehe) k++;
+        double u = G(k);
+        return u + (G(k + 1) - u) * ((hoehe - h[k]) / (h[k + 1] - h[k]));
+    }
 
     /// <summary>Temperatur auf 5.500 m im Mittel an diesem Tag.</summary>
     private double Auf5500(double breite, DateOnly tag)
