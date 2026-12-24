@@ -864,7 +864,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 131.1 Colombian Andes, Pico Simón Bolívar (2 Ziele, 4 Einträge)
 
-- [ ] Pico Simón Bolívar (5720 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_PICO_SIMON_BOLIVAR.json`
+- [x] Pico Simón Bolívar (5720 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_PICO_SIMON_BOLIVAR.json`
 - [x] Pico Cristóbal Colón (5712 m), 2, `recherche/massiv_102/OBJ_ANDES_COLOMBIAN_ANDES_PICO_CRISTOBAL_COLON.json`
 
 ### Stück 91.1 Bariloche mit Frey, Cerro Catedral (1 Ziele, 0 Einträge)
