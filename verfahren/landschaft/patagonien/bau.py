@@ -51,6 +51,21 @@ class Massiv:
         else:
             s.z=np.load(s.A+'z.npy').astype('f4');s.aus=np.zeros(s.z.shape,bool)
         s.ny,s.nx=s.z.shape;s.T=Transformer.from_crs(4326,s.K['epsg'],always_xy=True);s.TI=Transformer.from_crs(s.K['epsg'],4326,always_xy=True)
+    def dichte(s):
+        """Raster: wie viele recherchierte Routen in der Nähe (30 m) laufen, nur an den Bergen selbst (bis 700 m vom Gipfel)"""
+        if not hasattr(s,'_dichte'):
+            q=np.zeros(s.z.shape,'u1')
+            for D in s.recherche_alle():
+                gx,gy=s.lokal(D['lat'],D['lon'])
+                for r in D.get('routen',[]):
+                    if str(r['name']).startswith(LEICHT_ABSTIEG):continue
+                    P=[p_ for p_ in (s.lokal(p['lat'],p['lon']) for p in r['wegpunkte']) if math.hypot(p_[0]-gx,p_[1]-gy)<700];m=np.zeros(s.z.shape,'u1') if False else None
+                    if len(P)<2:continue
+                    A_=np.array(P)/s.res;i0,j0=np.floor(A_[:,::-1].min(0)).astype(int)-10;i1,j1=np.ceil(A_[:,::-1].max(0)).astype(int)+11;i0,j0=max(i0,0),max(j0,0);i1,j1=min(i1,s.ny),min(j1,s.nx)
+                    if i1<=i0 or j1<=j0:continue
+                    m=np.zeros((i1-i0,j1-j0),'u1');cv2.polylines(m,[np.round(A_-[j0,i0]).astype(np.int32).reshape(-1,1,2)],False,1,int(60/s.res));q[i0:i1,j0:j1]+=m
+            s._dichte=q
+        return s._dichte
     def raster(s,a,k=1):
         """Ausschnitt eines Rasters des ganzen Stuecks (k-mal groeber als das Gitter) in der Groesse des Fensters, naechster Wert"""
         i0,i1,j0,j1=s.fen if s.fen else (0,s.ny,0,s.nx);r=np.minimum(np.arange(i0,i1)//k,a.shape[0]-1);c=np.minimum(np.arange(j0,j1)//k,a.shape[1]-1);return np.asarray(a[r[0]:r[-1]+1,c[0]:c[-1]+1])[np.ix_(r-r[0],c-c[0])]
@@ -186,7 +201,7 @@ class Massiv:
         for i,fl in enumerate(s.K['gestein'].get('flaechen',[])):
             if fl.get('wand')==W['name']:
                 m=(sm>=fl['s'][0])&(sm<=fl['s'][1])&(WZ>=fl['z'][0])&(WZ<=fl['z'][1]);kl[m&~ar]+=32*(i+1);gest[m]=i+1;fest[m]=fl.get('fest',1)
-        kl[~g]=0;S=np.where(kl==16,60,45).astype('f4');lab=np.zeros(WX.shape,np.int32)
+        kl[~g]=0;S=np.where(kl==16,60,45).astype('f4');dq=s.dichte()[np.clip(np.round(np.nan_to_num(WY)/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(WX)/res).astype(int),0,s.nx-1)];S[dq>=5]=27;lab=np.zeros(WX.shape,np.int32)      # wo fünf oder mehr echte Routen nebeneinander liegen, kennt man den Fels genauer: kleinere Felder
         # kein Schachbrett: die Felder folgen den senkrechten Risssystemen des Gesteins, dafuer wird der Ort fuer das Zusammenwachsen leicht verzogen
         vz=rausch(sm/38,WZ/26,s.K['nr']+3)-.5;vs=rausch(sm/30,WZ/95,s.K['nr']+5)-.5;tx=tan[None,:,0]+0*WZ;ty=tan[None,:,1]+0*WZ
         n=L.felder(nv,nu,f32(np.nan_to_num(WX)+tx*vs*34),f32(np.nan_to_num(WY)+ty*vs*34),f32(WZ*.85+vz*26),f32(cx/ln),f32(cy/ln),f32(cz/ln),np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,1.0,6,10)
@@ -209,6 +224,7 @@ class Massiv:
             bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7);st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))      # die Hoehe einer Wand zaehlt ueber die Grenze der Einheit hinweg, gebaut wird nur der eigene Teil
             if not n:break
             idx=np.arange(1,n+1);hz=np.r_[0,ndi.maximum(s.zhi,lab,idx)-ndi.minimum(s.zlo,lab,idx)];ii,jj=np.nonzero((hz>=A['hoch'])[lab]&(lab>0)&~s.aus);angr=cv2.dilate(s.aus.astype('u1'),np.ones((5,5),'u1'))>0 if s.aus.any() else s.aus
+            if not len(ii):break      # keine hohe Wand in dieser Einheit
             reg=lab[ii,jj];o=np.argsort(reg,kind='stable');ii,jj,reg=ii[o],jj[o],reg[o];gr=np.r_[0,np.flatnonzero(np.diff(reg))+1,len(reg)];stk=[]
             for a_,b_ in zip(gr[:-1],gr[1:]):
                 i_,j_=ii[a_:b_],jj[a_:b_];w_=win[i_,j_];rest=np.ones(len(i_),bool);kl=np.zeros(len(i_),int);mitten=[]
@@ -276,7 +292,7 @@ class Massiv:
     def bauen(s):
         s.bauen_form();s.bauen_routen()
     def bauen_routen(s):
-        s.routen_felder();s.waende_sperren()
+        s.routen_felder();s.waende_sperren();s.gipfel_sperren()
     def bauen_form(s):
         K=s.K;res=s.res;s.gelaende();s.W=[w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
@@ -309,7 +325,7 @@ class Massiv:
         if 'spalten' in s.gf:      # wo sich die Gefahr aendert, beginnt ein neues Feld: Spaltenstufe und Randkluft
             gz=s.eis&(s.boden<7);kl[gz]+=32*s.gf['spalten'][gz].astype(np.int32)+128*s.gf['randkluft'][gz].astype(np.int32)
         kl[s.maske]=0
-        S=np.clip(300-(s.steil-10)*10,100,300);S[s.boden==0]=100;S[s.grat]=100;S[s.boden==8]=150;S[s.boden==7]=300;S[s.weitab]=300
+        S=np.clip(300-(s.steil-10)*10,100,300);S[s.boden==0]=100;S[s.grat]=100;S[s.boden==8]=150;S[s.boden==7]=300;S[s.weitab]=300;S[(s.dichte()>=5)&(s.steil>40)]=45;S[(s.dichte()>=9)&(s.steil>40)]=28
         xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);pix=res/np.maximum(s.n[2],.08);lab=np.zeros(s.z.shape,np.int32)
         n0=L.felder(s.ny,s.nx,f32(xx),f32(yy),f32(s.z),s.n[0],s.n[1],s.n[2],np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,.8,5,6);s.lab=lab;s.n0=n0;print('Gelaendefelder',n0,flush=True)
         off=n0
@@ -485,7 +501,32 @@ class Massiv:
             sub=sorted((-len(wt(o['name'])&wt(r['name'])),-len(set(w_)&{(p['lat'],p['lon']) for p in o['wegpunkte']}),o.get('art')=='ATTEMPT',n_,o['id']) for n_,o in enumerate(D['routen']) if not str(o['name']).startswith(LEICHT_ABSTIEG) and 2*len(set(w_)&{(p['lat'],p['lon']) for p in o['wegpunkte']})>=len(w_))
             sub=sub[0][-1] if sub and sub[0][0]<0 else None
             return sub or next((o['id'] for o in D['routen'] if o is not r and not str(o['name']).startswith(LEICHT_ABSTIEG) and sorted((p['lat'],p['lon']) for p in o['wegpunkte'])==sorted(w_)),None)
+        def faecher(D):
+            """In der Recherche liegen die Zwischenpunkte vieler Routen einer Wand genau auf demselben Strahl vom Gipfel zum Wandfuß, weil nur die Höhe bekannt ist. Damit sie nicht alle dieselbe Linie
+            bekommen, stehen Routen auf demselben Strahl nebeneinander (höchstens 18 m Abstand, zusammen höchstens 230 m breit). Punkte, die drei oder mehr Routen teilen, bleiben. Ergebnis: seitlicher Versatz je Route und Punkt"""
+            gx,gy=s.lokal(D['lat'],D['lon']);zahl={};str_={}
+            R_=[r for r in D.get('routen',[]) if not folgt(D,r)]
+            for r in R_:
+                for p in {(p['lat'],p['lon'],p['z']) for p in r['wegpunkte']}:zahl[p]=zahl.get(p,0)+1
+            for r in R_:
+                for p in r['wegpunkte']:
+                    k=(p['lat'],p['lon'],p['z']);x,y=s.lokal(p['lat'],p['lon']);d=math.hypot(x-gx,y-gy)
+                    if zahl[k]<=2 and 8<d<700 and p.get('genau')!='belegt':str_.setdefault(int(round(math.degrees(math.atan2(x-gx,gy-y))/4)),{}).setdefault(r['id'],[]).append((k,d))
+            out={}
+            for q_,g_ in str_.items():
+                n_=len(g_)
+                if n_<2:continue
+                ab_=min(18.,230./n_)
+                for i_,(rid,P_) in enumerate(sorted(g_.items())):
+                    v_=((i_//2+1)*(1 if i_%2 else -1) if i_ else 0)*ab_
+                    for k,d in P_:out[(rid,k)]=max(-.7,min(.7,v_*min(1.,d/60.)/d))      # Drehung um den Gipfel im Bogenmaß
+            return out
+        def drehen(D,r,p,fa_):
+            x,y=s.lokal(p['lat'],p['lon']);w_=fa_.get((r['id'],(p['lat'],p['lon'],p['z'])))
+            if not w_:return x,y
+            gx,gy=s.lokal(D['lat'],D['lon']);c_,s_=math.cos(w_),math.sin(w_);return gx+(x-gx)*c_-(y-gy)*s_,gy+(x-gx)*s_+(y-gy)*c_
         for D in s.recherche_alle():
+            fa_=faecher(D) if s.turm.any() else {}
             for r in D.get('routen',[]):
                 if D['ziel'] in hand and r.get('verlauf')!='gelaende':continue
                 f_=folgt(D,r)
@@ -496,7 +537,7 @@ class Massiv:
                 if f_:folgen.append((D,r,f_));continue
                 gel=r.get('verlauf')=='gelaende';wp=[];korr=0;weg_=0;wpn=[];n_wp=len(r['wegpunkte'])
                 for i_,p in enumerate(r['wegpunkte']):
-                    x,y=s.lokal(p['lat'],p['lon']);zw=float(p['z']);i,j=int(round(y/res)),int(round(x/res))
+                    x,y=drehen(D,r,p,fa_);zw=float(p['z']);i,j=int(round(y/res)),int(round(x/res))
                     if not(0<=i<s.ny and 0<=j<s.nx):wp.append((x,y,zw,float(i_)));wpn.append(p);continue      # liegt in einer anderen Einheit
                     if s.turm.any() and abs(float(s.zbei([x],[y])[0])-zw)>12:      # an den nachgeformten Türmen: auf demselben Strahl vom Gipfel aus an die Stelle mit dieser Höhe. So bleibt jede Route auf ihrer Seite des Turms
                         gx_,gy_=s.lokal(D['lat'],D['lon']);d_=math.hypot(x-gx_,y-gy_)
@@ -605,7 +646,7 @@ class Massiv:
                     if g in fertig or g in rest or (F['art'][g] in (0,3) and g!=fb):continue
                     p_=(float(F['x'][g]),float(F['y'][g]),float(F['z'][g]));ab_=float(bm.query(p_)[0])
                     if ab_>breit and g!=fb:continue
-                    k=1+(6. if g in meiden and g!=fb else 0.)+(2.5*((g*7919+locker*104729+sum(map(ord,r['id']))*31)%1000)/1000. if locker else 0.)+(3. if (p_[2]<xyz[2]-5)==auf and abs(p_[2]-xyz[2])>5 else 0.)+ab_/breit;e_=d+k*math.dist(p_,xyz)
+                    k=1+((6.+5.*locker) if g in meiden and g!=fb else 0.)+(2.5*((g*7919+locker*104729+sum(map(ord,r['id']))*31)%1000)/1000. if locker else 0.)+(3. if (p_[2]<xyz[2]-5)==auf and abs(p_[2]-xyz[2])>5 else 0.)+ab_/breit;e_=d+k*math.dist(p_,xyz)
                     if e_<dist.get(g,1e18):dist[g]=e_;vor[g]=f;heapq.heappush(hp,(e_,g))
             if fb not in vor:
                 if os.environ.get('MM_DBG'):print('   neben',r['name'][:40],breit,'kein Weg',a,b,len(ket),flush=True)
@@ -618,7 +659,7 @@ class Massiv:
             if os.environ.get('MM_DBG'):print('   neben',r['name'][:40],breit,'eigen',len(eig),'von',len(neu),'Länge %.0f %.0f steil %.0f %.0f'%(la,ln,sa,sn),flush=True)
             alle_ket=[frozenset(o[2]) for o in alle if o is not q and o[0]['ziel']==D['ziel']]
             if locker:      # an kleinen Wänden mit vielen Routen: ein eigenes Feld oder eine eigene Mischung der Felder reicht (P336)
-                if frozenset(ket[:a]+neu+ket[b+1:]) in alle_ket or not .45*la<=ln<=2.2*la or abs(sa-sn)>25:return None
+                if frozenset(ket[:a]+neu+ket[b+1:]) in alle_ket or not .45*la<=ln<=2.8*la or abs(sa-sn)>25:return None
             elif len(eig)<2 or not .6*la<=ln<=1.6*la or abs(sa-sn)>15:return None      # Laenge und Steilheit muessen passen
             n_=len(neu);ti=np.interp(np.arange(n_)/max(n_-1,1),np.linspace(0,1,b-a+1),tk[a:b+1]).tolist();sj=np.interp(np.arange(n_)/max(n_-1,1),np.linspace(0,1,b-a+1),sek[a:b+1]).round().astype(sek.dtype)
             pk=[wandpunkt(f) for f in neu];vorn=[i_ for i_,t_ in enumerate(tl) if t_<tk[a]];hint=[i_ for i_,t_ in enumerate(tl) if t_>tk[b]]
@@ -635,7 +676,7 @@ class Massiv:
             """legt eine Route auf eine eigene Linie in der Naehe oder nimmt sie aus der Karte"""
             nonlocal alle
             i_=next(n_ for n_,o in enumerate(alle) if o is q);meiden=set().union(*[set(o[2]) for o in alle if o is not q]) if len(alle)>1 else set();n_=q[1].get('_versuch',0)
-            for breit,lo_ in ((60.,0),(120.,0),(250.,0))+tuple((b_,l_) for l_ in range(1,9) for b_ in (90.,180.)):
+            for breit,lo_ in ((60.,0),(120.,0),(250.,0))+tuple((b_,l_) for l_ in range(1,9) for b_ in (90.,180.,300.)):
                 if n_>0 and (breit,lo_) in q[1].get('_probiert',()):continue
                 q[1]['_probiert']=q[1].get('_probiert',())+((breit,lo_),);n_+=1;q2=neben(q,meiden,breit,lo_)
                 if q2 is not None:q2[1]['_versuch']=n_;alle[i_]=q2;s.verschoben=[v_ for v_ in s.verschoben if v_[0]!=q[1]['id']]+[(q[1]['id'],q[1]['name'],D_ziel(q),grund)];return
@@ -685,6 +726,13 @@ class Massiv:
                 if a.get('gefahr')=='stein':      # markante Stelle mit Steinschlag (REGELN Abschnitt 4)
                     lv=3 if a.get('markant') else 2
                     if F['gefahr_stein'][f]<lv:F['gefahr_stein'][f]=lv;F['stein'][f]=max(float(F['stein'][f]),STEIN[lv-1]*1.05)
+                if a.get('gefahr')=='serac':      # bekannte Stelle mit Eisschlag (Eispilze, hängende Seracs)
+                    lv=3 if a.get('markant') else 2
+                    if F['gefahr_serac'][f]<lv:F['gefahr_serac'][f]=lv;F['serac'][f]=max(float(F['serac'][f]),SERAC[lv-1]*1.05)
+                if a.get('gefahr')=='spalten' and F['gletscher'][f]:      # bekannte Spalten, wo die Messung keine zeigt (zu kleiner Gletscher), dazu die Randkluft
+                    lv=2 if a.get('markant') else 1
+                    if F['spalten'][f]<lv:F['spalten'][f]=lv;F['spalten_richtung'][f]=(int(F['richtung'][f])*2+90)%180 if F['richtung'][f]<180 else 90;F['h_spalten'][f]=3
+                    if a.get('baustein')=='Randkluft':F['randkluft'][f]=1
                 if we>0 and wf==0:      # reines Eis
                     if b not in (1,2,3,4,5,6,7,8,9):b=6 if st>=50 else 4
                     if b in (1,2,3,4,5,6) and not eisb:F['boden'][f]=4
@@ -803,6 +851,73 @@ class Massiv:
                 if o.get('dienst'):e['dienst']=o['dienst']
                 s.orte.append(e)
         print('Routen über Felder',len(alle),'verschoben',s.verschoben,'aus der Karte',s.raus,'Umwege um Wanderwege',getattr(s,'umwege',0),'Gehfelder zu Kletterfeldern',s.geh_zu_klettern,'Orte',len(s.orte),'schwerste Stelle passt nicht',s.routen_warn,flush=True)
+    # ---------- kein Gipfel zu leicht ----------
+    def gipfel_sperren(s):
+        """waende_sperren prüft jede Wand für sich. An einer Nadel führt der leichteste Weg aber über Scharten, Absätze und Stücke verschiedener Routen, der Cerro Torre ging so mit einer 5.
+        Deshalb hier dasselbe für jeden Zielgipfel: kein Weg vom Fuß zum Gipfel ist leichter als seine leichteste echte Route. Gesucht wird das kleinste Band von Feldern rund um den Gipfel,
+        das alle leichteren Wege trennt. Felder auf echten Routen kommen nur dazu, wenn jede Route darauf mindestens so schwer ist"""
+        from scipy.sparse import coo_matrix
+        from scipy.sparse.csgraph import maximum_flow,breadth_first_order
+        F=s.F;n=s.nf;P=np.asarray(s.P);W=lambda:np.maximum(F['fels'],F['eis']).astype(int);mf=np.full(n,99);me=np.full(n,99);INF=10**6
+        for r in s.routen_out:
+            ab=np.zeros(len(r['felder']),bool)
+            for a_ in r['abschnitte']:
+                if a_.get('abseilen') and a_['felder_bis']>=a_['felder_von']:ab[a_['felder_von']:a_['felder_bis']+1]=True
+            k=np.array(r['felder'],int)[~ab] if len(r['felder']) else np.zeros(0,int);mf[k]=np.minimum(mf[k],int(r.get('wert_fels') or 0));me[k]=np.minimum(me[k],int(r.get('wert_eis') or 0))
+        route=F['routen']>0;fest_=np.zeros(n,bool)
+        for o in s.orte:
+            if o['art']!='gipfel':fest_[int(o['feld'])]=True
+        s.gipfel_werte=[]
+        auftrag=[(D,None) for D in s.recherche_alle()]
+        while auftrag:
+            D,soll_=auftrag.pop(0);gp=next((o for o in s.orte if o['art']=='gipfel' and any(g_['name']==o['name'] and g_.get('id')==D['ziel'] for g_ in s.K['gipfel'])),None)
+            if gp is None:continue
+            L_=[r for r in D['routen'] if r.get('art')!='ATTEMPT' and not str(r['name']).startswith('Üblicher Abstieg') and not r.get('endet_unter_gipfel') and abs(float(r['wegpunkte'][-1]['z'])-D['hoehe'])<=15 and (r.get('wert_fels') or r.get('wert_eis'))]
+            if not L_:continue
+            L_+=[r for r in D['routen'] if str(r['name']).startswith(('Leichtester Weg','Leichteste Route'))];soll=min(max(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0)) for r in L_) if soll_ is None else soll_;zi=int(gp['feld']);w=W();nah=np.hypot(F['x']-gp['x'],F['y']-gp['y'])<1500;frei=(w<soll)&nah;frei[zi]=True;gx,gy=gp['x'],gp['y']
+            st=F['steil'].astype(int);eis_=F['fels']==0;c=np.full(n,INF)
+            k_=~route&(F['art']==2)&(st>=70);c[k_]=np.where(eis_[k_],25,10)      # abseits der Routen: glatter Fels ab 70 Grad
+            g5=np.array([int(wert_fels(np.array([float(v)]),np.array([5]))[0]) for v in range(91)])[np.clip(st,0,90)];k_=~route&(F['art']==2)&(st<70)&(st>=50)&(g5>=soll);c[k_]=np.where(eis_[k_],30,12)
+            hoch=np.maximum(soll-w,0);k_=route&(((F['fels']>0)&(mf>=soll)&(st>=48))|((F['fels']==0)&(F['eis']>0)&(me>=soll)&(st>=48)));c[k_]=14+4*hoch[k_]
+            k_=route&(F['fels']==0)&(F['eis']>0)&(me<soll)&(mf>=soll)&(st>=55);c[k_]=26+4*hoch[k_]      # Eis auf einer Felsroute wird kombiniertes Gelände
+            c[(F['z']<gp['z']-1100)|fest_]=INF;c[zi]=INF;k_=c<INF;c[k_]+=(4*np.clip(np.hypot(F['x']-gx,F['y']-gy)[k_]/400.,0,2)).astype(int)
+            quelle=frei&(np.hypot(F['x']-gx,F['y']-gy)>1200)
+            if s.einheit:quelle|=frei&s._randfeld()
+            ids=np.flatnonzero(frei);nr_=np.full(n,-1);nr_[ids]=np.arange(len(ids));m=len(ids);e=P[frei[P[:,0]]&frei[P[:,1]]];a_,b_=nr_[e[:,0]],nr_[e[:,1]];S_,T_=2*m,2*m+1;q=nr_[np.flatnonzero(quelle)]
+            i_=np.r_[2*np.arange(m),2*a_+1,2*b_+1,np.full(len(q),S_),[2*nr_[zi]+1]];j_=np.r_[2*np.arange(m)+1,2*b_,2*a_,2*q,[T_]];v_=np.r_[c[ids],np.full(2*len(a_)+len(q)+1,INF)].astype(np.int32);v_[nr_[zi]]=INF
+            G=coo_matrix((v_,(i_,j_)),shape=(2*m+2,2*m+2)).tocsr();fl=maximum_flow(G,S_,T_)
+            if fl.flow_value==0:s.gipfel_werte.append((gp['name'],soll,0,'passt'));continue
+            if fl.flow_value>=INF:
+                s.gipfel_werte.append((gp['name'],soll,-1,'geht nicht'))
+                if soll>3:auftrag.insert(0,(D,soll-1))      # liegt eine leichtere Route so im Weg, dass sich die Berge nicht ganz schützen lassen, dann so weit wie möglich
+                if os.environ.get('MM_DBG'):      # der Weg, der sich nicht sperren lässt
+                    nb={}
+                    for x_,y_ in e.tolist():
+                        if c[x_]>=INF and c[y_]>=INF:nb.setdefault(x_,[]).append(y_);nb.setdefault(y_,[]).append(x_)
+                    vor={zi:None};fr=[zi];zl=None
+                    for x_ in fr:
+                        if quelle[x_]:zl=x_;break
+                        for y_ in nb.get(x_,()):
+                            if y_ not in vor:vor[y_]=x_;fr.append(y_)
+                    while zl is not None:print('   ',gp['name'],zl,'z %d st %d fels %d eis %d art %d boden %d route %d mf %d me %d ort %d grat %d'%(F['z'][zl],st[zl],F['fels'][zl],F['eis'][zl],F['art'][zl],F['boden'][zl],F['routen'][zl],mf[zl],me[zl],fest_[zl],F['grat'][zl]),[r['name'][:22] for r in s.routen_out if zl in r['felder']][:4]);zl=vor[zl]
+                continue
+            R=(G-fl.flow).tocsr();R.data=np.maximum(R.data,0);R.eliminate_zeros();da=np.zeros(2*m+2,bool);da[breadth_first_order(R,S_,return_predecessors=False)]=True;band=ids[da[2*np.arange(m)]&~da[2*np.arange(m)+1]]
+            for f in band.tolist():
+                b=int(F['baustein'][f]);t_=int(st[f])
+                if route[f]:
+                    if F['fels'][f]==0 and me[f]>=soll:F['eis'][f]=soll;F['baustein'][f]=b if b in (7,8,9) else 8;continue
+                    if F['fels'][f]==0:F['boden'][f]=0;F['baustein'][f]=19 if F['eis'][f]>0 else 16;F['anteil_eis'][f]=50 if F['eis'][f]>0 else 0;F['h_griffe'][f]=3
+                    F['fels'][f]=soll;F['griffe'][f]=max(int(F['griffe'][f]),4 if t_<75 else 3)
+                else:
+                    g_=5 if t_>=70 else next(g for g in (3,4,5) if int(wert_fels(np.array([float(t_)]),np.array([g]))[0])>=soll);F['griffe'][f]=g_;F['fels'][f]=int(wert_fels(np.array([float(t_)]),np.array([g_]))[0]);F['eis'][f]=0;F['anteil_eis'][f]=0;F['boden'][f]=0;F['h_griffe'][f]=3;F['h_fels'][f]=2
+                b=int(F['baustein'][f])
+                if (b in (10,4,5,6,8,9,3) and F['fels'][f]>0) or (b in (13,15) and not route[f]):F['baustein'][f]=16 if t_>=60 else 12
+                F['haken'][f]=0 if F['fels'][f]<6 else 4 if (F['griffe'][f]==5 and t_>=70 and not route[f]) else max(1,min(int(F['haken'][f]) or 2,2 if int(F['baustein'][f]) in (13,15) else 3))
+            s.gipfel_werte.append((gp['name'],soll,len(band),'davon auf Routen %d'%int(route[band].sum())))
+        print('Gipfel gesperrt (Name, Vergleichswert, Felder)',s.gipfel_werte,flush=True)
+    def _randfeld(s):
+        """Felder am Rand der Einheit: von dort könnte ein Weg aus der Nachbareinheit kommen"""
+        q=np.zeros(s.nf,bool);r=cv2.dilate(s.aus.astype('u1'),np.ones((3,3),'u1'))>0;r&=~s.aus;l=np.where(s.maske,s.masken_feld,s.lab)[r];l=l[(l>=0)&(l<s.nf)];q[l]=True;return q
     # ---------- keine Wand zu leicht ----------
     def wandname(s,w):      # wie in widerspruch.py: der Name der ersten Ansicht, sonst das Kuerzel
         a=w['W'].get('ansichten');return (a[0]['name'] if a else w['kurz']) if a is not None else w['name']
@@ -1258,6 +1373,13 @@ class Massiv:
         if not hasattr(s,'_rech'):
             import glob
             s._rech=[json.load(open(f,encoding='utf8')) for f in sorted(glob.glob(os.path.join(H,'..','..','..','recherche','massiv_%02d'%s.K['nr'],'*.json')))]
+            for q in s.K.get('wegpunkte_route',[]):      # eigene Linie für eine einzelne Route (Konfig, mit Grund)
+                for D in s._rech:
+                    for r in D['routen']:
+                        if r['id']==q['route']:
+                            for p,v_ in zip(r['wegpunkte'],q['punkte']):
+                                if v_ is None:continue
+                                la,lo,z_=v_;p['lat'],p['lon'],p['z'],p['genau']=la,lo,z_,'geschätzt'
             for q in s.K.get('abschnitt_korrektur',[]):      # Abschnitte, die nicht zum Gelände passen (Konfig, mit Grund)
                 for D in s._rech:
                     for r in D['routen']:
@@ -1274,6 +1396,11 @@ class Massiv:
                                     for k_ in ('von_z','bis_z'):
                                         if a[k_]==p['z']:a[k_]=q['z_neu']
                     if q:p['lat'],p['lon']=q['lat'],q['lon'];p['z']=q.get('z_neu',p['z'])
+            lw=s.K.get('lager_wert',{})      # wie gut man an den bekannten Lagern der Recherche liegt (0 bis 3)
+            for D in s._rech:
+                for o in D.get('orte',[]):
+                    if o.get('lager') is None and o['name'] in lw:o['lager']=lw[o['name']]
+            if s.K.get('orte_dazu'):s._rech.append(dict(ziel='ORTE',name='Orte im Tal',lat=s.K['orte_dazu'][0]['lat'],lon=s.K['orte_dazu'][0]['lon'],hoehe=0,routen=[],orte=[dict(o) for o in s.K['orte_dazu']]))      # Dorf, Zeltplätze und Pässe ohne Berg
         return s._rech
     def feld_bei(s,i,j):
         if not s.maske[i,j]:return s.lab[i,j]

@@ -215,7 +215,7 @@ def bau_einheit(nr,e,nur_routen=False):
     if nur_routen:M,vorher=pickle.load(open(roh,'rb'));t0-=vorher;M.K=konfig(nr)
     else:
         M=B.Massiv(nr,einheit=e);M.bauen_form();M.felsfarbe=felsfarbe(M);M.felsfarbe_da=True
-        for k in ('bild','n','zlo','zhi','eis','gf','weitab','richt','grat','boden','_rech','turm_eis','pilz'):M.__dict__.pop(k,None)      # nur fuer die Form gebraucht
+        for k in ('bild','n','zlo','zhi','eis','gf','weitab','richt','grat','boden','_rech','turm_eis','pilz','_dichte'):M.__dict__.pop(k,None)      # nur fuer die Form gebraucht
         pickle.dump((M,time.time()-t0),open(roh,'wb'),protocol=4)
     M.bauen_routen();res=M.res;i0,i1,j0,j1=M.fen;dx,dy=j0*res,i0*res
     ids=np.where(M.maske,M.masken_feld,M.lab).astype(np.int32);ids[M.aus]=-1;W=[]

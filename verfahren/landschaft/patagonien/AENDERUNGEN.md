@@ -19,3 +19,11 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgem
 | `bau.py`, Werte auf der Route | Der Wert eines Abschnitts gilt nur, so weit die Steilheit des Felds dazu passt. Die schwerste Stelle liegt auf einem steilen Feld | Sonst stand auf einem flachen Absatz mitten in der Wand eine 8 | ja |
 | `packung.py` | Stufen nie kleiner als 0 | Sehr kleine Ausschnitte haben nur zwei Stufen | ja |
 | `nebengipfel.py`, `stueck.py` | Gipfel außerhalb des Rasters überspringen, Quellenangaben aus der Konfig (`hoehen_hinweis`, `gletscher_name`) | Ausschnitt, andere Quellen als in der Schweiz | ja |
+| `gefahren.py` | Abbruch der Wechten: Nord und Süd waren vertauscht (`30*(-np.cos(na))*-1` heißt jetzt `30*(-np.cos(na))`) | Fehler im gemeinsamen Programm, dort seit 24.12.2026, 14:10 Uhr behoben | ja, schon übernommen |
+| `bau.py`, `waende_auto` | Einheit ganz ohne hohe Wand bricht nicht mehr ab | Flaches Land bei El Chaltén | ja |
+| `stueck.py`, `einheiten` | `einheit_nah_km` und `einheit_gruppe_km`: nur Berge nah beieinander kommen zusammen in eine Einheit | Mit allen Zustiegen war die Einheit 372 km² groß, der Speicher reichte nicht | ja |
+| `bau.py`, `dichte` | Kleinere Felder, wo fünf oder mehr echte Routen auf 60 m nebeneinander laufen | An der Ostwand der Guillaumet liegen 20 Routen auf 200 m Breite, sonst hat nicht jede ein eigenes Feld | ja |
+| `bau.py`, `faecher` | Routen, deren geschätzte Zwischenpunkte auf demselben Strahl liegen, stehen nebeneinander (höchstens 18 m Abstand) | In der Recherche ist oft nur die Höhe bekannt, die Lage steht dann auf einer Linie | ja, für Türme |
+| `bau.py`, `gipfel_sperren` | Kein Weg vom Fuß zu einem Zielgipfel ist leichter als seine leichteste echte Route, auch nicht über Scharten und Stücke mehrerer Routen. Gesperrt wird das kleinste Band von Feldern | `waende_sperren` prüft jede Wand für sich. Der Cerro Torre ging über Umwege mit einer 5, jetzt mit 7 | ja, wichtig für alle Berge ohne leichten Weg |
+| `bau.py`, `recherche_alle` | `lager_wert` und `orte_dazu` aus der Konfig | Die Recherche gibt den Lagern keinen Wert, und Dorf und Zeltplätze gehören zu keinem Berg | ja |
+| `bau.py`, `setze` | Nennt die Recherche Eisschlag oder Spalten, bekommen die Felder mindestens Stufe 2, markant 3 (Spalten 1 und 2) | Bisher nur für Lawinen und Steinschlag | ja |
