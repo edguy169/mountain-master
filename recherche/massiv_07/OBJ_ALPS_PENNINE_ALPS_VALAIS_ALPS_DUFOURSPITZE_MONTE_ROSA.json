@@ -1024,8 +1024,8 @@
    "wichtig": "C",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD, III ohne Fixseil (SummitPost)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -1162,16 +1162,21 @@
    "quellen": [
     "https://summitpost.org/dufourspitze-italian-normal-route/877959",
     "https://www.summitpost.org/nw-flank-west-ridge/155780",
-    "https://EN.wikipedia.com/wiki/Dufourspitze"
+    "https://EN.wikipedia.com/wiki/Dufourspitze",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2017_files/AJ%202017%20254-256%20Russell%20100%20Years%20Ago.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/die-erstbesteigung-der-dufourspitze-vor-100-jahren-6901/"
    ],
-   "offen": "Silbersattel-Zentralcouloir: nach dem Namen die Rinne vom Silbersattel zum Gipfel, die SummitPost-Seite zur italienischen Normalroute führt den Aufstieg „Dufourspitze vom Silbersattel“ mit AD, III ohne Fixseil (AD- mit Seil), 1 bis 2 Stunden, der Zustieg ist der gleiche wie beim Normalweg bis zur Satteltole. Nach Wikipedia führten die ersten Annäherungsversuche an den Gipfel vom Gornergletscher über den Silbersattel (4510 m). Die Route ist hier als Nordrinne angenommen, in der SummitPost-Seite zur Westgrat-Route heißt sie „north chute“ mit Fixseilen, die 2016 durch Steinschlag beschädigt wurden. Die Platzhalterliste nennt 1881 und einen Namen, beides ist nicht bestätigt, Jahr und Erstbegeher sind unbekannt. Die Linie des Sattelanstiegs, Zwischenhöhen und Neigungen sind geschätzt, die Höhe der Satteltole stammt aus SummitPost. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Silbersattel-Zentralcouloir: nach dem Namen die Rinne vom Silbersattel zum Gipfel, die SummitPost-Seite zur italienischen Normalroute führt den Aufstieg „Dufourspitze vom Silbersattel“ mit AD, III ohne Fixseil (AD- mit Seil), 1 bis 2 Stunden, der Zustieg ist der gleiche wie beim Normalweg bis zur Satteltole. Nach Wikipedia führten die ersten Annäherungsversuche an den Gipfel vom Gornergletscher über den Silbersattel (4510 m). Die Route ist hier als Nordrinne angenommen, in der SummitPost-Seite zur Westgrat-Route heißt sie „north chute“ mit Fixseilen, die 2016 durch Steinschlag beschädigt wurden. Die Platzhalterliste nennt 1881 und einen Namen, beides ist nicht bestätigt, Jahr und Erstbegeher sind unbekannt. Die Linie des Sattelanstiegs, Zwischenhöhen und Neigungen sind geschätzt, die Höhe der Satteltole stammt aus SummitPost. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true. Das Alpine Journal berichtet rückblickend von einer Partie, die 1917 vom Silbersattel auf den Gipfelgrat über dem Grenzsattel stieg und zur Dufourspitze ging. Den Silbersattel erreichte man schon 1847.",
    "gesucht": [
     "Dufourspitze Südostgrat Cresta Signal Margherita Colle Gnifetti Zumsteinspitze Grat Route Beschreibung",
     "Dufourspitze Normalweg Monte Rosa Hütte Grenzgletscher Satteltal Westgrat Erstbesteigung 1855 Routen",
     "Abruf https://summitpost.org/dufourspitze-italian-normal-route/877959",
-    "Abruf https://www.summitpost.org/nw-flank-west-ridge/155780"
+    "Abruf https://www.summitpost.org/nw-flank-west-ridge/155780",
+    "Monte Rosa Dufourspitze Silbersattel Couloir erste Begehung 1878 Zentralcouloir Erstbegeher",
+    "Dufourspitze from Silbersattel first ascent couloir 1874 first climbed via Silbersattel ridge Monte Rosa history",
+    "Monte Rosa Silbersattel Couloir Fixseile Dufourspitze Aufstieg erstmals 19. Jahrhundert Geschichte Silbersattelroute"
    ],
-   "vor_1963": null
+   "vor_1963": true
   }
  ]
 }
