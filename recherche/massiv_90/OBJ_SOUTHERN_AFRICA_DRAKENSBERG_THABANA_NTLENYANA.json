@@ -55,37 +55,51 @@
    "wegpunkte": [
     {
      "name": "Grenzposten Sani Top",
-     "lat": -29.5852,
-     "lon": 29.289,
-     "z": 2874,
+     "lat": -29.58468,
+     "lon": 29.28807,
+     "z": 2878,
      "genau": "geschätzt"
     },
     {
-     "name": "Fluss Sani oberhalb des Passes",
-     "lat": -29.565,
-     "lon": 29.283,
-     "z": 2876,
+     "name": "Sani Fluss an den Trittsteinen",
+     "lat": -29.576,
+     "lon": 29.287,
+     "z": 2875,
      "genau": "geschätzt"
     },
     {
-     "name": "Rücken Richtung Sehonghong",
-     "lat": -29.545,
-     "lon": 29.277,
-     "z": 3088,
+     "name": "Steinmann an der Gratnase",
+     "lat": -29.54889,
+     "lon": 29.25694,
+     "z": 2902,
      "genau": "geschätzt"
     },
     {
-     "name": "Furt im Sehonghong-Tal",
-     "lat": -29.525,
-     "lon": 29.275,
-     "z": 2987,
+     "name": "Furt durch den Mangaung",
+     "lat": -29.53694,
+     "lon": 29.25194,
+     "z": 2815,
      "genau": "geschätzt"
     },
     {
-     "name": "Breiter Gipfelrücken",
-     "lat": -29.485,
-     "lon": 29.27,
-     "z": 3274,
+     "name": "Pass ins Sehonghong Tal",
+     "lat": -29.5064,
+     "lon": 29.26,
+     "z": 3239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sehonghong Fluss",
+     "lat": -29.49083,
+     "lon": 29.25472,
+     "z": 3077,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Pass",
+     "lat": -29.475,
+     "lon": 29.255,
+     "z": 3270,
      "genau": "geschätzt"
     },
     {
@@ -98,9 +112,26 @@
    ],
    "abschnitte": [
     {
-     "name": "Entlang des Sani-Flusses",
-     "von_z": 2874,
-     "bis_z": 2876,
+     "name": "Eben vom Grenzposten zum Fluss",
+     "von_z": 2878,
+     "bis_z": 2875,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 3,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+     "laenge_m": 1000
+    },
+    {
+     "name": "Höhenlinie nach Nordwesten um die Gratnase",
+     "von_z": 2875,
+     "bis_z": 2902,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -111,28 +142,13 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+     "laenge_m": 5000
     },
     {
-     "name": "Aufstieg über den ersten Rücken",
-     "von_z": 2876,
-     "bis_z": 3088,
-     "baustein": "Weg und Geröll",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 15,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
-    },
-    {
-     "name": "Abstieg ins Sehonghong-Tal",
-     "von_z": 3088,
-     "bis_z": 2987,
+     "name": "Seitental hinab zur Furt",
+     "von_z": 2902,
+     "bis_z": 2815,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -143,12 +159,28 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     },
     {
-     "name": "Langer Anstieg auf den Gipfelrücken",
-     "von_z": 2987,
-     "bis_z": 3274,
+     "name": "Steil durch das Seitental zum Pass",
+     "von_z": 2815,
+     "bis_z": 3239,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
+    },
+    {
+     "name": "Abstieg und Querung des Sehonghong",
+     "von_z": 3239,
+     "bis_z": 3077,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -159,37 +191,54 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     },
     {
-     "name": "Breiter Rücken zum Gipfel",
-     "von_z": 3274,
-     "bis_z": 3482,
+     "name": "Anstieg am Gegenhang zum letzten Pass",
+     "von_z": 3077,
+     "bis_z": 3270,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 17,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
+    },
+    {
+     "name": "Bogen um den Vorgipfel, Steinrücken und Gipfelfelsen",
+     "von_z": 3270,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+    "https://www.travelblog.org/Africa/Lesotho/Sani-Top/blog-964672.html",
     "https://www.summitpost.org/thaba-ntlenyana/988876",
-    "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run",
     "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/55778-thabana-ntlenyana-from-sani-top.html?start=10",
     "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
    ],
-   "offen": "Der Weg geht zwischendurch runter ins Tal. Das Jahr 1963 in unserer Liste ist nicht belegt. Wegpunkte nach der Beschreibung am Raster geschätzt. Erste bekannte Besteigung des Gipfels März 1951 (Desmond Watkins und Begleiter), auf welchem Weg ist nicht gefunden.",
+   "offen": "Der Weg geht zwischendurch runter in zwei Täler, rund 850 Höhenmeter Anstieg auf 15 bis 16 km je Richtung. Wegpunkte nach zwei Tourenberichten an der Höhenkarte gesetzt. Kein markierter Weg, streckenweise Hirtenpfade. Das Jahr 1963 in unserer Liste ist nicht belegt. Erste bekannte Besteigung März 1951 (Desmond Watkins und Begleiter), ihr Weg ist nicht gefunden.",
    "gesucht": [
-    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
-    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
-    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+    "Thabana Ntlenyana from Sani Top hike report route description cairn saddle river crossing km altitude",
+    "Thabana Ntlenyana hike from Sani mountain lodge Black Mountain Hodgson's Peaks route guide distance waypoints",
+    "Thabana Ntlenyana GPS track Sani Top Mangaung valley Sehonghong river pass to summit"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
@@ -211,24 +260,45 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Mohlesi-Tal",
-     "lat": -29.455,
-     "lon": 29.235,
-     "z": 3115,
+     "name": "Lager im Mohlesi Tal",
+     "lat": -29.46803,
+     "lon": 29.32352,
+     "z": 2828,
      "genau": "geschätzt"
     },
     {
-     "name": "Westlicher Mohlesi-Rücken",
-     "lat": -29.462,
-     "lon": 29.25,
-     "z": 3200,
+     "name": "Talschluss unter dem Rücken",
+     "lat": -29.47781,
+     "lon": 29.30706,
+     "z": 2957,
      "genau": "geschätzt"
     },
     {
-     "name": "Sattel westlich des Gipfels",
-     "lat": -29.466,
-     "lon": 29.26,
-     "z": 3337,
+     "name": "Auf dem Mohlesi Rücken",
+     "lat": -29.482,
+     "lon": 29.3,
+     "z": 3168,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höcker auf dem Mohlesi Rücken",
+     "lat": -29.48278,
+     "lon": 29.28833,
+     "z": 3312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": -29.47778,
+     "lon": 29.27278,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem Gipfel",
+     "lat": -29.47,
+     "lon": 29.2715,
+     "z": 3388,
      "genau": "geschätzt"
     },
     {
@@ -241,64 +311,112 @@
    ],
    "abschnitte": [
     {
-     "name": "Aus dem Tal auf den Rücken",
-     "von_z": 3115,
-     "bis_z": 3200,
+     "name": "Flach talaufwärts",
+     "von_z": 2828,
+     "bis_z": 2957,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 14,
+     "steil_grad": 5,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+     "quelle": "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html"
     },
     {
-     "name": "Rücken zum Sattel",
-     "von_z": 3200,
-     "bis_z": 3337,
+     "name": "Aus dem Tal auf den Rücken",
+     "von_z": 2957,
+     "bis_z": 3168,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 20,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+     "quelle": "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html"
+    },
+    {
+     "name": "Rücken nach Westen",
+     "von_z": 3168,
+     "bis_z": 3312,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html"
+    },
+    {
+     "name": "Rücken zum Südgipfel",
+     "von_z": 3312,
+     "bis_z": 3465,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html"
+    },
+    {
+     "name": "Hinab in den Sattel",
+     "von_z": 3465,
+     "bis_z": 3388,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html"
     },
     {
      "name": "Gipfelkuppe",
-     "von_z": 3337,
+     "von_z": 3388,
      "bis_z": 3482,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 15,
+     "steil_grad": 10,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+     "quelle": "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Thabana_Ntlenyana",
+    "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/3779-thabana-ntlenyana-via-sani.html",
     "https://www.summitpost.org/thaba-ntlenyana/988876"
    ],
-   "offen": "Verlauf nirgends genau beschrieben, nur der Mohlesi-Rücken ist belegt. Wegpunkte geschätzt. Das Jahr 1950 in unserer Liste ist erfunden.",
+   "offen": "Vom Südgipfel geht es kurz runter in den Sattel. Das Lager ist mit Koordinaten belegt, der Rücken über den Südgipfel (3465 m) als sehr leicht beschrieben. Die Zwischenpunkte auf dem Rücken sind an der Höhenkarte gesetzt. Das Jahr 1950 in unserer Liste ist erfunden.",
    "gesucht": [
-    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
-    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
-    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+    "Thabana Ntlenyana Mohlesi valley ridge ascent hike",
+    "Thabana Ntlenyana Mohlesi ridge route from Mohlesi valley trip report summit from west saddle",
+    "Mohlesi river Lesotho hike Thabana Ntlenyana south peak ridge camp kraal ascent report"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
@@ -321,37 +439,51 @@
    "wegpunkte": [
     {
      "name": "Grenzposten Sani Top",
-     "lat": -29.5852,
-     "lon": 29.289,
-     "z": 2874,
+     "lat": -29.58468,
+     "lon": 29.28807,
+     "z": 2878,
      "genau": "geschätzt"
     },
     {
-     "name": "Fluss Sani oberhalb des Passes",
-     "lat": -29.565,
-     "lon": 29.283,
-     "z": 2876,
+     "name": "Sani Fluss an den Trittsteinen",
+     "lat": -29.576,
+     "lon": 29.287,
+     "z": 2875,
      "genau": "geschätzt"
     },
     {
-     "name": "Rücken Richtung Sehonghong",
-     "lat": -29.545,
-     "lon": 29.277,
-     "z": 3088,
+     "name": "Steinmann an der Gratnase",
+     "lat": -29.54889,
+     "lon": 29.25694,
+     "z": 2902,
      "genau": "geschätzt"
     },
     {
-     "name": "Furt im Sehonghong-Tal",
-     "lat": -29.525,
-     "lon": 29.275,
-     "z": 2987,
+     "name": "Furt durch den Mangaung",
+     "lat": -29.53694,
+     "lon": 29.25194,
+     "z": 2815,
      "genau": "geschätzt"
     },
     {
-     "name": "Breiter Gipfelrücken",
-     "lat": -29.485,
-     "lon": 29.27,
-     "z": 3274,
+     "name": "Pass ins Sehonghong Tal",
+     "lat": -29.5064,
+     "lon": 29.26,
+     "z": 3239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sehonghong Fluss",
+     "lat": -29.49083,
+     "lon": 29.25472,
+     "z": 3077,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Pass",
+     "lat": -29.475,
+     "lon": 29.255,
+     "z": 3270,
      "genau": "geschätzt"
     },
     {
@@ -364,9 +496,26 @@
    ],
    "abschnitte": [
     {
-     "name": "Entlang des Sani-Flusses",
-     "von_z": 2874,
-     "bis_z": 2876,
+     "name": "Eben vom Grenzposten zum Fluss",
+     "von_z": 2878,
+     "bis_z": 2875,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 3,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+     "laenge_m": 1000
+    },
+    {
+     "name": "Höhenlinie nach Nordwesten um die Gratnase",
+     "von_z": 2875,
+     "bis_z": 2902,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -377,28 +526,13 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+     "laenge_m": 5000
     },
     {
-     "name": "Aufstieg über den ersten Rücken",
-     "von_z": 2876,
-     "bis_z": 3088,
-     "baustein": "Weg und Geröll",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 15,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
-    },
-    {
-     "name": "Abstieg ins Sehonghong-Tal",
-     "von_z": 3088,
-     "bis_z": 2987,
+     "name": "Seitental hinab zur Furt",
+     "von_z": 2902,
+     "bis_z": 2815,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -409,12 +543,28 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     },
     {
-     "name": "Langer Anstieg auf den Gipfelrücken",
-     "von_z": 2987,
-     "bis_z": 3274,
+     "name": "Steil durch das Seitental zum Pass",
+     "von_z": 2815,
+     "bis_z": 3239,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
+    },
+    {
+     "name": "Abstieg und Querung des Sehonghong",
+     "von_z": 3239,
+     "bis_z": 3077,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -425,37 +575,54 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     },
     {
-     "name": "Breiter Rücken zum Gipfel",
-     "von_z": 3274,
-     "bis_z": 3482,
+     "name": "Anstieg am Gegenhang zum letzten Pass",
+     "von_z": 3077,
+     "bis_z": 3270,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 17,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
+    },
+    {
+     "name": "Bogen um den Vorgipfel, Steinrücken und Gipfelfelsen",
+     "von_z": 3270,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+    "https://www.travelblog.org/Africa/Lesotho/Sani-Top/blog-964672.html",
     "https://www.summitpost.org/thaba-ntlenyana/988876",
-    "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run",
     "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/55778-thabana-ntlenyana-from-sani-top.html?start=10",
     "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
    ],
    "offen": "Der Weg geht zwischendurch runter ins Tal. Das Jahr 1963 in unserer Liste ist nicht belegt. Wegpunkte nach der Beschreibung am Raster geschätzt. Erste bekannte Besteigung des Gipfels März 1951 (Desmond Watkins und Begleiter), auf welchem Weg ist nicht gefunden.",
    "gesucht": [
-    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
-    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
-    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+    "Thabana Ntlenyana from Sani Top hike report route description cairn saddle river crossing km altitude",
+    "Thabana Ntlenyana hike from Sani mountain lodge Black Mountain Hodgson's Peaks route guide distance waypoints",
+    "Thabana Ntlenyana GPS track Sani Top Mangaung valley Sehonghong river pass to summit"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
@@ -479,37 +646,51 @@
    "wegpunkte": [
     {
      "name": "Grenzposten Sani Top",
-     "lat": -29.5852,
-     "lon": 29.289,
-     "z": 2874,
+     "lat": -29.58468,
+     "lon": 29.28807,
+     "z": 2878,
      "genau": "geschätzt"
     },
     {
-     "name": "Fluss Sani oberhalb des Passes",
-     "lat": -29.565,
-     "lon": 29.283,
-     "z": 2876,
+     "name": "Sani Fluss an den Trittsteinen",
+     "lat": -29.576,
+     "lon": 29.287,
+     "z": 2875,
      "genau": "geschätzt"
     },
     {
-     "name": "Rücken Richtung Sehonghong",
-     "lat": -29.545,
-     "lon": 29.277,
-     "z": 3088,
+     "name": "Steinmann an der Gratnase",
+     "lat": -29.54889,
+     "lon": 29.25694,
+     "z": 2902,
      "genau": "geschätzt"
     },
     {
-     "name": "Furt im Sehonghong-Tal",
-     "lat": -29.525,
-     "lon": 29.275,
-     "z": 2987,
+     "name": "Furt durch den Mangaung",
+     "lat": -29.53694,
+     "lon": 29.25194,
+     "z": 2815,
      "genau": "geschätzt"
     },
     {
-     "name": "Breiter Gipfelrücken",
-     "lat": -29.485,
-     "lon": 29.27,
-     "z": 3274,
+     "name": "Pass ins Sehonghong Tal",
+     "lat": -29.5064,
+     "lon": 29.26,
+     "z": 3239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sehonghong Fluss",
+     "lat": -29.49083,
+     "lon": 29.25472,
+     "z": 3077,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Pass",
+     "lat": -29.475,
+     "lon": 29.255,
+     "z": 3270,
      "genau": "geschätzt"
     },
     {
@@ -522,9 +703,26 @@
    ],
    "abschnitte": [
     {
-     "name": "Entlang des Sani-Flusses",
-     "von_z": 2874,
-     "bis_z": 2876,
+     "name": "Eben vom Grenzposten zum Fluss",
+     "von_z": 2878,
+     "bis_z": 2875,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 3,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+     "laenge_m": 1000
+    },
+    {
+     "name": "Höhenlinie nach Nordwesten um die Gratnase",
+     "von_z": 2875,
+     "bis_z": 2902,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -535,28 +733,13 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+     "laenge_m": 5000
     },
     {
-     "name": "Aufstieg über den ersten Rücken",
-     "von_z": 2876,
-     "bis_z": 3088,
-     "baustein": "Weg und Geröll",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 15,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
-    },
-    {
-     "name": "Abstieg ins Sehonghong-Tal",
-     "von_z": 3088,
-     "bis_z": 2987,
+     "name": "Seitental hinab zur Furt",
+     "von_z": 2902,
+     "bis_z": 2815,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -567,12 +750,28 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     },
     {
-     "name": "Langer Anstieg auf den Gipfelrücken",
-     "von_z": 2987,
-     "bis_z": 3274,
+     "name": "Steil durch das Seitental zum Pass",
+     "von_z": 2815,
+     "bis_z": 3239,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
+    },
+    {
+     "name": "Abstieg und Querung des Sehonghong",
+     "von_z": 3239,
+     "bis_z": 3077,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -583,37 +782,54 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     },
     {
-     "name": "Breiter Rücken zum Gipfel",
-     "von_z": 3274,
-     "bis_z": 3482,
+     "name": "Anstieg am Gegenhang zum letzten Pass",
+     "von_z": 3077,
+     "bis_z": 3270,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 17,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
+    },
+    {
+     "name": "Bogen um den Vorgipfel, Steinrücken und Gipfelfelsen",
+     "von_z": 3270,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.summitpost.org/thabana-ntlenyana-little-beautiful-mountain/700346",
+    "https://www.travelblog.org/Africa/Lesotho/Sani-Top/blog-964672.html",
     "https://www.summitpost.org/thaba-ntlenyana/988876",
-    "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run",
     "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/55778-thabana-ntlenyana-from-sani-top.html?start=10",
     "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
    ],
    "offen": "Der Weg geht zwischendurch runter ins Tal. Rückweg, Wegpunkte in Aufstiegsrichtung.",
    "gesucht": [
-    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
-    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
-    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+    "Thabana Ntlenyana from Sani Top hike report route description cairn saddle river crossing km altitude",
+    "Thabana Ntlenyana hike from Sani mountain lodge Black Mountain Hodgson's Peaks route guide distance waypoints",
+    "Thabana Ntlenyana GPS track Sani Top Mangaung valley Sehonghong river pass to summit"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
