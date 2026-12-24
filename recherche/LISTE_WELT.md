@@ -697,7 +697,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 79.1 Kanadische Rockies, Mount Robson (1 Ziele, 10 Einträge)
 
-- [ ] Mount Robson (3954 m), 10, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ROBSON.json`
+- [x] Mount Robson (3954 m), 10, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ROBSON.json`
 
 ### Stück 174.1 Sierra Madre Oriental (1 Ziele, 2 Einträge)
 
