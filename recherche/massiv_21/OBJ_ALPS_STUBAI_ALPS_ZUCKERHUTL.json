@@ -75,9 +75,9 @@
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
    "grad_original": "PD+, II",
-   "grad_uiaa": "II",
-   "wert_fels": 3,
-   "wert_eis": 2,
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -85,11 +85,11 @@
      "name": "Pfaffenjoch",
      "lat": 46.9605,
      "lon": 11.14,
-     "z": 3208,
+     "z": 3207,
      "genau": "geschätzt"
     },
     {
-     "name": "Sulzenauferner",
+     "name": "Sulzenauferner unter der Nordwand",
      "lat": 46.966,
      "lon": 11.15,
      "z": 3260,
@@ -103,10 +103,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ostgrat",
+     "name": "Beginn der Felsen",
      "lat": 46.9645,
-     "lon": 11.1555,
-     "z": 3430,
+     "lon": 11.1556,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 46.9642,
+     "lon": 11.1544,
+     "z": 3470,
      "genau": "geschätzt"
     },
     {
@@ -114,86 +121,103 @@
      "lat": 46.9644,
      "lon": 11.1536,
      "z": 3507,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Sulzenauferner",
-     "von_z": 3208,
+     "name": "Nach Ostsüdost unter der Nordwand vorbei",
+     "von_z": 3207,
      "bis_z": 3260,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     },
     {
-     "name": "Ansteigend in den Sattel",
+     "name": "Leicht ansteigend in den Sattel",
      "von_z": 3260,
      "bis_z": 3344,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
-    },
-    {
-     "name": "Firnrest zum Fels",
-     "von_z": 3344,
-     "bis_z": 3430,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     },
     {
-     "name": "Ostgrat und Südflanke",
-     "von_z": 3430,
-     "bis_z": 3507,
-     "baustein": "Leichter Fels",
-     "fels": 3,
+     "name": "Flache Reste des Firngrats",
+     "von_z": 3344,
+     "bis_z": 3420,
+     "baustein": "Firngrat",
+     "fels": 0,
      "eis": 1,
-     "steil_grad": 50,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    },
+    {
+     "name": "Brüchiger Ostgrat mit roten Punkten",
+     "von_z": 3420,
+     "bis_z": 3470,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    },
+    {
+     "name": "Durch die Südflanke zum höchsten Punkt",
+     "von_z": 3470,
+     "bis_z": 3507,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478",
     "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/",
+    "https://summitpost.org/mountain/150532",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478",
     "https://www.summitpost.org/mountain/150532"
    ],
    "offen": "Ob 1863 dieser Grat oder die Pfaffenschneide zuerst begangen wurde, sagen die Quellen verschieden. Punkte geschätzt",
    "gesucht": [
-    "Zuckerhütl Erstbesteigung 1863 Pfaffensattel Ostgrat Nordwand Westgrat Sulzenauferner Anstiege Erstbegehung",
-    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Schwierigkeit Sulzenauferner Sulzenauhütte Aufstieg Beschreibung",
-    "Zuckerhütl Nordwand Eiswand Erstbegehung Pfaffenschneide Westgrat Schwierigkeit III Hildesheimer Hütte"
+    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Beschreibung Höhen Sulzenauferner",
+    "Zuckerhütl Pfaffensattel east ridge ascent description grade metres",
+    "Zuckerhütl Ostgrat vom Pfaffensattel Firnflanke Fels Tourenbericht Schneide"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -209,8 +233,8 @@
    "frei_bis_1962": true,
    "grad_original": "PD+, II",
    "grad_uiaa": "II",
-   "wert_fels": 3,
-   "wert_eis": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -218,11 +242,11 @@
      "name": "Pfaffenjoch",
      "lat": 46.9605,
      "lon": 11.14,
-     "z": 3208,
+     "z": 3207,
      "genau": "geschätzt"
     },
     {
-     "name": "Sulzenauferner",
+     "name": "Sulzenauferner unter der Nordwand",
      "lat": 46.966,
      "lon": 11.15,
      "z": 3260,
@@ -236,10 +260,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ostgrat",
+     "name": "Beginn der Felsen",
      "lat": 46.9645,
-     "lon": 11.1555,
-     "z": 3430,
+     "lon": 11.1556,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 46.9642,
+     "lon": 11.1544,
+     "z": 3470,
      "genau": "geschätzt"
     },
     {
@@ -247,88 +278,107 @@
      "lat": 46.9644,
      "lon": 11.1536,
      "z": 3507,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Sulzenauferner",
-     "von_z": 3208,
+     "name": "Nach Ostsüdost unter der Nordwand vorbei",
+     "von_z": 3207,
      "bis_z": 3260,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     },
     {
-     "name": "Ansteigend in den Sattel",
+     "name": "Leicht ansteigend in den Sattel",
      "von_z": 3260,
      "bis_z": 3344,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
-    },
-    {
-     "name": "Firnrest zum Fels",
-     "von_z": 3344,
-     "bis_z": 3430,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     },
     {
-     "name": "Ostgrat und Südflanke",
-     "von_z": 3430,
-     "bis_z": 3507,
-     "baustein": "Leichter Fels",
-     "fels": 3,
+     "name": "Flache Reste des Firngrats",
+     "von_z": 3344,
+     "bis_z": 3420,
+     "baustein": "Firngrat",
+     "fels": 0,
      "eis": 1,
-     "steil_grad": 50,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    },
+    {
+     "name": "Brüchiger Ostgrat mit roten Punkten",
+     "von_z": 3420,
+     "bis_z": 3470,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    },
+    {
+     "name": "Durch die Südflanke zum höchsten Punkt",
+     "von_z": 3470,
+     "bis_z": 3507,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478",
-    "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/",
+    "https://summitpost.org/mountain/150532",
+    "https://www.summitpost.org/mountain/150532"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
    "gesucht": [
-    "Zuckerhütl Erstbesteigung 1863 Pfaffensattel Ostgrat Nordwand Westgrat Sulzenauferner Anstiege Erstbegehung",
-    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Schwierigkeit Sulzenauferner Sulzenauhütte Aufstieg Beschreibung",
-    "Zuckerhütl Nordwand Eiswand Erstbegehung Pfaffenschneide Westgrat Schwierigkeit III Hildesheimer Hütte"
+    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Beschreibung Höhen Sulzenauferner",
+    "Zuckerhütl Pfaffensattel east ridge ascent description grade metres",
+    "Zuckerhütl Ostgrat vom Pfaffensattel Firnflanke Fels Tourenbericht Schneide"
    ],
    "vor_1963": true,
-   "jahr_genau": "wahrscheinlich"
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_ZUCKERHUTL_PFAFFENSATTEL_EAST_RIDGE_NORMAL_ROUTE"
   },
   {
    "id": "MM_NEU_ZUCKERHUTL_ABSTIEG",
@@ -341,8 +391,8 @@
    "frei_bis_1962": null,
    "grad_original": "PD+, II",
    "grad_uiaa": "II",
-   "wert_fels": 3,
-   "wert_eis": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -350,11 +400,11 @@
      "name": "Pfaffenjoch",
      "lat": 46.9605,
      "lon": 11.14,
-     "z": 3208,
+     "z": 3207,
      "genau": "geschätzt"
     },
     {
-     "name": "Sulzenauferner",
+     "name": "Sulzenauferner unter der Nordwand",
      "lat": 46.966,
      "lon": 11.15,
      "z": 3260,
@@ -368,10 +418,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ostgrat",
+     "name": "Beginn der Felsen",
      "lat": 46.9645,
-     "lon": 11.1555,
-     "z": 3430,
+     "lon": 11.1556,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke",
+     "lat": 46.9642,
+     "lon": 11.1544,
+     "z": 3470,
      "genau": "geschätzt"
     },
     {
@@ -379,69 +436,85 @@
      "lat": 46.9644,
      "lon": 11.1536,
      "z": 3507,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Sulzenauferner",
-     "von_z": 3208,
+     "name": "Nach Ostsüdost unter der Nordwand vorbei",
+     "von_z": 3207,
      "bis_z": 3260,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     },
     {
-     "name": "Ansteigend in den Sattel",
+     "name": "Leicht ansteigend in den Sattel",
      "von_z": 3260,
      "bis_z": 3344,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
-    },
-    {
-     "name": "Firnrest zum Fels",
-     "von_z": 3344,
-     "bis_z": 3430,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
     },
     {
-     "name": "Ostgrat und Südflanke",
-     "von_z": 3430,
+     "name": "Flache Reste des Firngrats",
+     "von_z": 3344,
+     "bis_z": 3420,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    },
+    {
+     "name": "Brüchiger Ostgrat mit roten Punkten",
+     "von_z": 3420,
+     "bis_z": 3470,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/"
+    },
+    {
+     "name": "Durch die Südflanke zum höchsten Punkt",
+     "von_z": 3470,
      "bis_z": 3507,
      "baustein": "Leichter Fels",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 50,
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
@@ -451,13 +524,15 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/",
-    "https://www.summitpost.org/mountain/150532"
+    "https://www.summitpost.org/mountain/150532",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10478",
+    "https://summitpost.org/mountain/150532"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Zuckerhütl Erstbesteigung 1863 Pfaffensattel Ostgrat Nordwand Westgrat Sulzenauferner Anstiege Erstbegehung",
-    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Schwierigkeit Sulzenauferner Sulzenauhütte Aufstieg Beschreibung",
-    "Zuckerhütl Nordwand Eiswand Erstbegehung Pfaffenschneide Westgrat Schwierigkeit III Hildesheimer Hütte"
+    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Beschreibung Höhen Sulzenauferner",
+    "Zuckerhütl Pfaffensattel east ridge ascent description grade metres",
+    "Zuckerhütl Ostgrat vom Pfaffensattel Firnflanke Fels Tourenbericht Schneide"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_ZUCKERHUTL_LEICHTESTER_WEG"
@@ -473,7 +548,7 @@
    "frei_bis_1962": true,
    "grad_original": "Hochtour, II",
    "grad_uiaa": "II",
-   "wert_fels": 3,
+   "wert_fels": 2,
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "gletscher",
@@ -591,7 +666,7 @@
      "von_z": 3430,
      "bis_z": 3507,
      "baustein": "Leichter Fels",
-     "fels": 3,
+     "fels": 2,
      "eis": 1,
      "steil_grad": 50,
      "griffe": 2,
@@ -605,14 +680,15 @@
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.almenrausch.at/touren/detail/zuckerhuetl-eistour-3505-m-vom-schaufeljoch/",
     "https://www.bergsteigen.com/touren/hochtour/zuckerhuetl-normalweg/",
     "https://www.summitpost.org/mountain/150532"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Der Gletscher ist nur als sehr spaltige Skiabfahrt beschrieben, der Aufstieg nicht. Punkte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "Zuckerhütl Erstbesteigung 1863 Pfaffensattel Ostgrat Nordwand Westgrat Sulzenauferner Anstiege Erstbegehung",
-    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Schwierigkeit Sulzenauferner Sulzenauhütte Aufstieg Beschreibung",
-    "Zuckerhütl Nordwand Eiswand Erstbegehung Pfaffenschneide Westgrat Schwierigkeit III Hildesheimer Hütte"
+    "Zuckerhütl von der Sulzenauhütte über Sulzenauferner Pfaffensattel Aufstieg",
+    "Sulzenauhütte Zuckerhütl Sulzenau glacier route Peiljoch Lübecker Weg ascent",
+    "Zuckerhütl Sulzenauferner Spalten Anstieg Sulzenauhütte Hochtour Höhenmeter Gletscherbruch"
    ],
    "vor_1963": true
   },
@@ -625,10 +701,10 @@
    "erstbegeher": "Josef Anton Specht mit Alois Tanzer und Pankraz Gleinser",
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
-   "grad_original": "III, brüchig",
-   "grad_uiaa": "III",
-   "wert_fels": 4,
-   "wert_eis": 2,
+   "grad_original": "II bis III, brüchig",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -640,10 +716,24 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Gaisbach unter dem Gletscherschliff",
+     "lat": 46.958,
+     "lon": 11.129,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Pfaffenjoch",
      "lat": 46.9605,
      "lon": 11.14,
-     "z": 3208,
+     "z": 3207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte südlich des Pfaffenkogels",
+     "lat": 46.9615,
+     "lon": 11.1462,
+     "z": 3375,
      "genau": "geschätzt"
     },
     {
@@ -665,86 +755,117 @@
      "lat": 46.9644,
      "lon": 11.1536,
      "z": 3507,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Joch",
+     "name": "Hinab über steile Gletscherschliffe mit Seilen",
      "von_z": 2899,
-     "bis_z": 3208,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 2850,
+     "baustein": "Leichter Fels",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/150532"
-    },
-    {
-     "name": "Blockgrat",
-     "von_z": 3208,
-     "bis_z": 3498,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 1,
-     "steil_grad": 45,
-     "griffe": 2,
      "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/150532"
-    },
-    {
-     "name": "Abstieg in die Scharte",
-     "von_z": 3498,
-     "bis_z": 3420,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/150532"
+     "quelle": "https://www.bergwelten.com/t/b/48187"
     },
     {
-     "name": "Westgrat",
+     "name": "Pfaffenferner zum Joch",
+     "von_z": 2850,
+     "bis_z": 3207,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/48187"
+    },
+    {
+     "name": "Sulzenauferner nach Osten und Süden",
+     "von_z": 3207,
+     "bis_z": 3375,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/48187"
+    },
+    {
+     "name": "Felsrippe und große Blöcke mit kurzer Stufe",
+     "von_z": 3375,
+     "bis_z": 3498,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/48187"
+    },
+    {
+     "name": "Verbindungsgrat hinab in die Scharte",
+     "von_z": 3498,
+     "bis_z": 3420,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/48187"
+    },
+    {
+     "name": "Kurzer steiler Westgrat und Blöcke",
      "von_z": 3420,
      "bis_z": 3507,
      "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 1,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/150532"
+     "quelle": "https://www.bergwelten.com/t/b/48187"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.bergwelten.com/t/b/48187",
+    "https://summitpost.org/pfaffenschneide/160544",
     "https://www.summitpost.org/mountain/150532",
-    "https://www.bergkranz.at/fileadmin/userdaten/pdf/seven-smmits.pdf",
-    "https://www.bergwelten.com/t/b/48187"
+    "https://www.bergkranz.at/fileadmin/userdaten/pdf/seven-smmits.pdf"
    ],
-   "offen": "Zwischen Schneide und höchstem Punkt geht es runter. Grad geschätzt. Punkte geschätzt",
+   "offen": "Nach einem Felssturz im August 2025 wird derzeit abgeraten. Lage der Punkte teils geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Zuckerhütl Erstbesteigung 1863 Pfaffensattel Ostgrat Nordwand Westgrat Sulzenauferner Anstiege Erstbegehung",
-    "Zuckerhütl Normalweg Pfaffensattel Ostgrat Schwierigkeit Sulzenauferner Sulzenauhütte Aufstieg Beschreibung",
-    "Zuckerhütl Nordwand Eiswand Erstbegehung Pfaffenschneide Westgrat Schwierigkeit III Hildesheimer Hütte"
+    "Zuckerhütl Pfaffenschneide Grat Hildesheimer Hütte Kletterei Scharte Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
