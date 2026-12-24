@@ -102,7 +102,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Hoher Dachstein (2995 m), 7, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_HOHER_DACHSTEIN.json`
 - [x] Großer Donnerkogel (2054 m), 3, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GROSSER_DONNERKOGEL.json`
 - [x] Strichkogel (2034 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_STRICHKOGEL.json`
-- [ ] Gosauer Mandl (2011 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GOSAUER_MANDL.json`
+- [x] Gosauer Mandl (2011 m), 2, `recherche/massiv_25/OBJ_ALPS_DACHSTEIN_MOUNTAINS_GOSAUER_MANDL.json`
 
 ## Stück 21.1 Gesäuse und Hochschwab, Planspitze (2 Ziele, 7 Einträge)
 

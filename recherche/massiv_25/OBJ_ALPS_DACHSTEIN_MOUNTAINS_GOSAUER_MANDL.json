@@ -1,0 +1,532 @@
+{
+ "ziel": "OBJ_ALPS_DACHSTEIN_MOUNTAINS_GOSAUER_MANDL",
+ "name": "Gosauer Mandl",
+ "hoehe": 2011,
+ "lat": 47.5188,
+ "lon": 13.486,
+ "gestein": [
+  {
+   "was": "Ganzer Gosaukamm",
+   "gestein": "Dachstein-Riffkalk",
+   "fest": "normal",
+   "quelle": "https://de.m.wikipedia.org/wiki/Dachsteingebirge"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gosauer Mandl",
+   "lat": 47.5188,
+   "lon": 13.486,
+   "z": 2011,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+  },
+  {
+   "art": "huette",
+   "name": "Gablonzer Hütte",
+   "lat": 47.5324,
+   "lon": 13.4781,
+   "z": 1550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/t/ks/44253"
+  },
+  {
+   "art": "huette",
+   "name": "Stuhlalm",
+   "lat": 47.5055,
+   "lon": 13.4778,
+   "z": 1462,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
+  }
+ ],
+ "bemerkung_orte": "Die genaue Lage des Gosauer Mandls ließ sich nicht klären, Koordinaten sind nur ein Platzhalter im Kamm.",
+ "bemerkung_fehlend": "Keine Quelle beschreibt einen Weg auf das Mandl, nur die Erstbesteigung 1913 durch Preuß ist genannt.",
+ "routen": [
+  {
+   "id": "ROUTE_GOSAUER_MANDL_NORMAL_ROUTE",
+   "name": "Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1913,
+   "erstbegeher": "Paul Preuß",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stuhlalm",
+     "lat": 47.5055,
+     "lon": 13.4778,
+     "z": 1462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefenkarriedel",
+     "lat": 47.511,
+     "lon": 13.481,
+     "z": 1675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter dem Mandl",
+     "lat": 47.517,
+     "lon": 13.4852,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gosauer Mandl",
+     "lat": 47.5188,
+     "lon": 13.486,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Almweg",
+     "von_z": 1462,
+     "bis_z": 1675,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    },
+    {
+     "name": "Steig ins Kar",
+     "von_z": 1675,
+     "bis_z": 1880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    },
+    {
+     "name": "Felsaufbau",
+     "von_z": 1880,
+     "bis_z": 2011,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788",
+    "https://de.wikipedia.org/wiki/Paul_Preu%C3%9F_(Alpinist)"
+   ],
+   "offen": "Lage, Linie und Grad nicht belegt, alles geschätzt",
+   "gesucht": [
+    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
+    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
+    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
+    "\"Gosauer Mandl\" 2011 m Gosaukamm",
+    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
+    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
+    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
+    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GOSAUER_MANDL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf das Mandl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Paul Preuß",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stuhlalm",
+     "lat": 47.5055,
+     "lon": 13.4778,
+     "z": 1462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefenkarriedel",
+     "lat": 47.511,
+     "lon": 13.481,
+     "z": 1675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter dem Mandl",
+     "lat": 47.517,
+     "lon": 13.4852,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gosauer Mandl",
+     "lat": 47.5188,
+     "lon": 13.486,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Almweg",
+     "von_z": 1462,
+     "bis_z": 1675,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    },
+    {
+     "name": "Steig ins Kar",
+     "von_z": 1675,
+     "bis_z": 1880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    },
+    {
+     "name": "Felsaufbau",
+     "von_z": 1880,
+     "bis_z": 2011,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788",
+    "https://de.wikipedia.org/wiki/Paul_Preu%C3%9F_(Alpinist)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
+    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
+    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
+    "\"Gosauer Mandl\" 2011 m Gosaukamm",
+    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
+    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
+    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
+    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GOSAUER_MANDL_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stuhlalm",
+     "lat": 47.5055,
+     "lon": 13.4778,
+     "z": 1462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefenkarriedel",
+     "lat": 47.511,
+     "lon": 13.481,
+     "z": 1675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter dem Mandl",
+     "lat": 47.517,
+     "lon": 13.4852,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gosauer Mandl",
+     "lat": 47.5188,
+     "lon": 13.486,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Almweg",
+     "von_z": 1462,
+     "bis_z": 1675,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    },
+    {
+     "name": "Steig ins Kar",
+     "von_z": 1675,
+     "bis_z": 1880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    },
+    {
+     "name": "Felsaufbau",
+     "von_z": 1880,
+     "bis_z": 2011,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788",
+    "https://www.jewiki.net/wiki/Paul_Preu%C3%9F"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
+    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
+    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
+    "\"Gosauer Mandl\" 2011 m Gosaukamm",
+    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
+    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
+    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
+    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_GOSAUER_MANDL_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_GOSAUER_MANDL_GOSAUKAMM_RIDGE_TRAVERSE_LINE",
+   "name": "Gratlinie im Gosaukamm",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gablonzer Hütte",
+     "lat": 47.5324,
+     "lon": 13.4781,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Donnerkogel",
+     "lat": 47.5242,
+     "lon": 13.4812,
+     "z": 2054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinriesenkogel",
+     "lat": 47.5222,
+     "lon": 13.484,
+     "z": 2008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Mandl",
+     "lat": 47.52,
+     "lon": 13.4852,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gosauer Mandl",
+     "lat": 47.5188,
+     "lon": 13.486,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Donnerkogel",
+     "von_z": 1550,
+     "bis_z": 2054,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+    },
+    {
+     "name": "Grat zum Steinriesenkogel",
+     "von_z": 2054,
+     "bis_z": 2008,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 2008,
+     "bis_z": 1920,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+    },
+    {
+     "name": "Aufschwung zum Mandl",
+     "von_z": 1920,
+     "bis_z": 2011,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+   ],
+   "offen": "Ganze Linie geschätzt. Zwischen den Gipfelpunkten geht es runter",
+   "gesucht": [
+    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
+    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
+    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
+    "\"Gosauer Mandl\" 2011 m Gosaukamm",
+    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
+    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
+    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
+    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+   ],
+   "vor_1963": true
+  }
+ ]
+}
