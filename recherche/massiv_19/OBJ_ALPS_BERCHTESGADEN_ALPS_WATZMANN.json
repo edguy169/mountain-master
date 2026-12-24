@@ -1,0 +1,1668 @@
+{
+ "ziel": "OBJ_ALPS_BERCHTESGADEN_ALPS_WATZMANN",
+ "name": "Watzmann",
+ "hoehe": 2713,
+ "lat": 47.55444,
+ "lon": 12.92194,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Dachsteinkalk und Dolomit",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Watzmann Mittelspitze",
+   "lat": 47.55444,
+   "lon": 12.92194,
+   "z": 2713,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+  },
+  {
+   "art": "huette",
+   "name": "Watzmannhaus",
+   "lat": 47.5711,
+   "lon": 12.9342,
+   "z": 1930,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+  },
+  {
+   "art": "markant",
+   "name": "Hocheck",
+   "lat": 47.55558,
+   "lon": 12.9227,
+   "z": 2651,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+  },
+  {
+   "art": "markant",
+   "name": "Südspitze",
+   "lat": 47.5477,
+   "lon": 12.9174,
+   "z": 2712,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+  }
+ ],
+ "bemerkung_orte": "Das Höhenraster zeigt die Gipfel etwas zu niedrig. Wandpunkte geschätzt.",
+ "bemerkung_fehlend": "Frankfurter Weg, Polenweg und Franz-Rasp-Gedächtnisweg fehlen (Jahr und Verlauf nicht gefunden).",
+ "routen": [
+  {
+   "id": "ROUTE_WATZMANN_HOCHECK_NORMAL_APPROACH",
+   "name": "Normalweg vom Watzmannhaus zum Hocheck",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher des Weges nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Steig mit Seilsicherung B",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Watzmannhaus",
+     "lat": 47.5711,
+     "lon": 12.9342,
+     "z": 1930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "lat": 47.5654,
+     "lon": 12.9257,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter unter dem Hocheck",
+     "lat": 47.5622,
+     "lon": 12.9255,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig über Geröll",
+     "von_z": 1930,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Platten mit Drahtseilen",
+     "von_z": 2250,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Schrofen zum Hocheck",
+     "von_z": 2420,
+     "bis_z": 2651,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Watzmann",
+    "https://gipfelfieber.com/die-watzmann-ueberschreitung/"
+   ],
+   "offen": "Endet am Nordgipfel, nicht am höchsten Punkt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WATZMANN_WATZMANN_TRAVERSE",
+   "name": "Watzmann-Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Johann Grill (Kederbacher) und Johann Punz",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "II, Klettersteig B",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Watzmannhaus",
+     "lat": 47.5711,
+     "lon": 12.9342,
+     "z": 1930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "lat": 47.5654,
+     "lon": 12.9257,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mittelspitze",
+     "lat": 47.55444,
+     "lon": 12.92194,
+     "z": 2713,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefste Gratscharte vor der Südspitze",
+     "lat": 47.551,
+     "lon": 12.9192,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Watzmann Südspitze",
+     "lat": 47.5477,
+     "lon": 12.9174,
+     "z": 2712,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Grat",
+     "von_z": 1930,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Normalweg zum Hocheck",
+     "von_z": 2250,
+     "bis_z": 2651,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Grat zur Mittelspitze",
+     "von_z": 2651,
+     "bis_z": 2713,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Abklettern im Grat",
+     "von_z": 2713,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Grat zur Südspitze",
+     "von_z": 2600,
+     "bis_z": 2712,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Watzmann",
+    "https://www.bergsteigerschule-watzmann.de/die-watzmann-ueberschreitung-auf-dem-watzmanngrat",
+    "https://gipfelfieber.com/die-watzmann-ueberschreitung/"
+   ],
+   "offen": "Zwischen Mittelspitze und Südspitze geht es leicht runter. Endet an der Südspitze",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WATZMANN_EAST_FACE_BERCHTESGADENER_WEG",
+   "name": "Berchtesgadener Weg (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "Josef Aschauer und Hellmuth Schuster (28. September 1947)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III+, rund 3000 m Kletterlänge",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eiskapelle",
+     "lat": 47.5467,
+     "lon": 12.9455,
+     "z": 935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg über der Eiskapelle",
+     "lat": 47.5468,
+     "lon": 12.94,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz über der Wasserfallwand",
+     "lat": 47.547,
+     "lon": 12.9345,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder in Wandmitte",
+     "lat": 47.548,
+     "lon": 12.928,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakschachtel",
+     "lat": 47.5478,
+     "lon": 12.9225,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht unter der Südspitze",
+     "lat": 47.5477,
+     "lon": 12.919,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Watzmann Südspitze",
+     "lat": 47.5477,
+     "lon": 12.9174,
+     "z": 2712,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen und Geröll zum Einstieg",
+     "von_z": 935,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Platten der Wasserfallwand",
+     "von_z": 1150,
+     "bis_z": 1450,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Lange Bänder",
+     "von_z": 1450,
+     "bis_z": 1900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Stufen zur Biwakschachtel",
+     "von_z": 1900,
+     "bis_z": 2380,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2380,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Ausstieg zur Südspitze",
+     "von_z": 2550,
+     "bis_z": 2712,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275",
+    "https://www.bergsteigen.com/touren/klettern/watzmann-ostwand-berchtesgadener-weg/",
+    "https://www.summitpost.org/watzmann/150412"
+   ],
+   "offen": "Punkte geschätzt. Endet an der Südspitze",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WATZMANN_KEDERBACHERWEG",
+   "name": "Kederbacherweg (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1881,
+   "erstbegeher": "Johann Grill (Kederbacher) mit Otto Schück",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV-",
+   "grad_uiaa": "IV-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eiskapelle",
+     "lat": 47.5467,
+     "lon": 12.9455,
+     "z": 935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": 47.5465,
+     "lon": 12.9395,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Schöllhornkar",
+     "lat": 47.5455,
+     "lon": 12.931,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schöllhorneis",
+     "lat": 47.5465,
+     "lon": 12.9255,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schöllhornplatte",
+     "lat": 47.5473,
+     "lon": 12.922,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandzone unter der Südspitze",
+     "lat": 47.5476,
+     "lon": 12.919,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Watzmann Südspitze",
+     "lat": 47.5477,
+     "lon": 12.9174,
+     "z": 2712,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Kare",
+     "von_z": 935,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Querung ins Schöllhornkar",
+     "von_z": 1150,
+     "bis_z": 1650,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Schutt und Altschnee",
+     "von_z": 1650,
+     "bis_z": 1980,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Randkluft und Platte",
+     "von_z": 1980,
+     "bis_z": 2250,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Bänder nach oben",
+     "von_z": 2250,
+     "bis_z": 2520,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Ausstiegskamine",
+     "von_z": 2520,
+     "bis_z": 2712,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Watzmann",
+    "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275",
+    "https://www.summitpost.org/watzmann/150412"
+   ],
+   "offen": "Die Quellen nennen Mai und Juni 1881. Punkte geschätzt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WATZMANN_SALZBURGER_WEG",
+   "name": "Salzburger Weg (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "erstbegeher": "Hans und Hermann Feichtner, Viktor Raitmayr und Ludwig Schifferer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "V, 2800 m",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eiskapelle",
+     "lat": 47.5467,
+     "lon": 12.9455,
+     "z": 935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg wie Kederbacherweg",
+     "lat": 47.5464,
+     "lon": 12.9392,
+     "z": 1160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schöllhornkar beim Salzburger Pfeiler",
+     "lat": 47.546,
+     "lon": 12.927,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Salzburger Pfeilers",
+     "lat": 47.5468,
+     "lon": 12.9238,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsrinnen",
+     "lat": 47.5475,
+     "lon": 12.9195,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Watzmann Südspitze",
+     "lat": 47.5477,
+     "lon": 12.9174,
+     "z": 2712,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kederbacher unterer Teil",
+     "von_z": 935,
+     "bis_z": 1160,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Gras und Schrofen",
+     "von_z": 1160,
+     "bis_z": 1850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Salzburger Pfeiler",
+     "von_z": 1850,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Kare und Stufen",
+     "von_z": 2150,
+     "bis_z": 2500,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Ausstieg zur Südspitze",
+     "von_z": 2500,
+     "bis_z": 2712,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275",
+    "https://www.geiselstein.com/blog/watzmann-berchtesgadener-alpen-2712m-e-wand-salzburger-weg-5-12-sl-watzmannueberschreitung"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WATZMANN_MUENCHNER_WEG",
+   "name": "Münchner Weg (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1929,
+   "erstbegeher": "Fritz Thiersch",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Eiskapelle",
+     "lat": 47.5467,
+     "lon": 12.9455,
+     "z": 935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg südlich der Eiskapelle",
+     "lat": 47.5455,
+     "lon": 12.9405,
+     "z": 1130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südliches Kar",
+     "lat": 47.5448,
+     "lon": 12.932,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandgürtel in Höhenmitte",
+     "lat": 47.5455,
+     "lon": 12.925,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Südspitze",
+     "lat": 47.547,
+     "lon": 12.9195,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Watzmann Südspitze",
+     "lat": 47.5477,
+     "lon": 12.9174,
+     "z": 2712,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Gräben",
+     "von_z": 935,
+     "bis_z": 1130,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Untere Wandstufen",
+     "von_z": 1130,
+     "bis_z": 1600,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Schräge Bänder",
+     "von_z": 1600,
+     "bis_z": 2000,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Obere Plattenzone",
+     "von_z": 2000,
+     "bis_z": 2480,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    },
+    {
+     "name": "Gipfelschrofen",
+     "von_z": 2480,
+     "bis_z": 2712,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/watzmann/area/319435275",
+    "https://kletterinsel.de/watzmann-ostwand/"
+   ],
+   "offen": "Verlauf in den Quellen nicht beschrieben, Punkte geschätzt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WATZMANN_HOCHECK_EAST_PILLAR_1970",
+   "name": "Hocheck-Ostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Richard Goedeke, W. Burgdorf und R. Niess",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+ bis VI-, 700 m",
+   "grad_uiaa": "VI-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Spitze des Schuttkegels",
+     "lat": 47.5593,
+     "lon": 12.929,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Schuttterrasse",
+     "lat": 47.5592,
+     "lon": 12.9268,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 47.5591,
+     "lon": 12.925,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2030,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/berchtesgaden/kletterroute/bambi.html"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 2300,
+     "bis_z": 2520,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/berchtesgaden/kletterroute/bambi.html"
+    },
+    {
+     "name": "Kamm und Band zum Hocheck",
+     "von_z": 2520,
+     "bis_z": 2651,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/berchtesgaden/kletterroute/bambi.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/berchtesgaden/kletterroute/bambi.html",
+    "https://sebastian-steude.de/topos_watzmann.html",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=19373"
+   ],
+   "offen": "Endet am Hocheck",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WATZMANN_HOCHECK_EAST_WALL_PFEILERWANDFUEHRE_1972",
+   "name": "Pfeilerwandführe (Hocheck-Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "Thaller und Niedernberger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI-",
+   "grad_uiaa": "VI-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Pfeilerwandführe",
+     "lat": 47.5584,
+     "lon": 12.9285,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte am Pfeiler",
+     "lat": 47.5585,
+     "lon": 12.9266,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 47.5587,
+     "lon": 12.9244,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattige Wand",
+     "von_z": 2050,
+     "bis_z": 2280,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089"
+    },
+    {
+     "name": "Risse an der Pfeilerwand",
+     "von_z": 2280,
+     "bis_z": 2560,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089"
+    },
+    {
+     "name": "Grat zum Hocheck",
+     "von_z": 2560,
+     "bis_z": 2651,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089",
+    "https://sebastian-steude.de/topos_watzmann.html"
+   ],
+   "offen": "Endet am Hocheck. Lage geschätzt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WATZMANN_HOCHECK_EAST_WALL_AUF_EWIGE_FREUNDSCHAFT_1987",
+   "name": "Auf ewige Freundschaft (Hocheck-Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "Martin Grziwatsch und Eduard Birnbacher (20. September 1987)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, 600 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der Pfeilerwandführe",
+     "lat": 47.5581,
+     "lon": 12.9288,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung am ersten Stand und Rissreihe",
+     "lat": 47.5581,
+     "lon": 12.927,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Begrenzungspfeiler",
+     "lat": 47.5584,
+     "lon": 12.9252,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse",
+     "von_z": 2030,
+     "bis_z": 2230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089"
+    },
+    {
+     "name": "Direkte Risse zum Pfeiler",
+     "von_z": 2230,
+     "bis_z": 2460,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089"
+    },
+    {
+     "name": "Pfeiler zum Grat",
+     "von_z": 2460,
+     "bis_z": 2651,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=50089",
+    "https://sebastian-steude.de/topos_watzmann.html"
+   ],
+   "offen": "Endet am Hocheck. Lage geschätzt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WATZMANN_WIEDERROUTE",
+   "name": "Wiederroute (Ostwand der Mittelspitze)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "vermutlich nach Wieder benannt, Erstbegeher nicht sicher belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III-",
+   "grad_uiaa": "III-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Watzmannkar",
+     "lat": 47.5548,
+     "lon": 12.928,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiederband",
+     "lat": 47.5543,
+     "lon": 12.9262,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Band",
+     "lat": 47.554,
+     "lon": 12.9243,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Watzmann Mittelspitze",
+     "lat": 47.55444,
+     "lon": 12.92194,
+     "z": 2713,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsstufen",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/wiederroute-watzmann-mittelspitze-ostwand-kleine-ostwand/"
+    },
+    {
+     "name": "Schräge Bänder",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/wiederroute-watzmann-mittelspitze-ostwand-kleine-ostwand/"
+    },
+    {
+     "name": "Rinne und Stufen zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2713,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/wiederroute-watzmann-mittelspitze-ostwand-kleine-ostwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/wiederroute-watzmann-mittelspitze-ostwand-kleine-ostwand/",
+    "https://bergsteigen.com/fileadmin/userdaten/import/topos/watzmann_wiederroute_topo_kopie.pdf",
+    "https://sebastian-steude.de/topos_watzmann.html"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_WATZMANN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über das Hocheck",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1800,
+   "erstbegeher": "Valentin Stanič (Erstbesteigung der Mittelspitze, Weg nicht sicher belegt)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Klettersteig B",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Watzmannhaus",
+     "lat": 47.5711,
+     "lon": 12.9342,
+     "z": 1930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "lat": 47.5654,
+     "lon": 12.9257,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Watzmann Mittelspitze",
+     "lat": 47.55444,
+     "lon": 12.92194,
+     "z": 2713,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig zum Grat",
+     "von_z": 1930,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Seilgesicherter Weg zum Hocheck",
+     "von_z": 2250,
+     "bis_z": 2651,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Grat zur Mittelspitze",
+     "von_z": 2651,
+     "bis_z": 2713,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Watzmann",
+    "https://gipfelfieber.com/die-watzmann-ueberschreitung/"
+   ],
+   "offen": "Ob Stanič diese Linie ging, ist nicht belegt",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_WATZMANN_ABSTIEG",
+   "name": "Üblicher Abstieg über das Hocheck zum Watzmannhaus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klettersteig B",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Watzmannhaus",
+     "lat": 47.5711,
+     "lon": 12.9342,
+     "z": 1930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "lat": 47.5654,
+     "lon": 12.9257,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocheck",
+     "lat": 47.559,
+     "lon": 12.9235,
+     "z": 2651,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Watzmann Mittelspitze",
+     "lat": 47.55444,
+     "lon": 12.92194,
+     "z": 2713,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig zum Grat",
+     "von_z": 1930,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Seilgesicherter Weg zum Hocheck",
+     "von_z": 2250,
+     "bis_z": 2651,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    },
+    {
+     "name": "Grat zur Mittelspitze",
+     "von_z": 2651,
+     "bis_z": 2713,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Watzmann"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Watzmann",
+    "https://gipfelfieber.com/die-watzmann-ueberschreitung/"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Watzmann Ostwand Kederbacherweg 1881 Berchtesgadener Weg 1947 Salzburger Weg 1923 Münchner Weg Frankfurter Weg Erstbegeher",
+    "Watzmann Überschreitung Erstbegehung Hocheck Mittelspitze Südspitze 1800 Stanič 1832 Ostwand Wiederroute Frankfurter Weg Gerade Ostwand",
+    "Hocheck Ostwand Pfeilerwandführe \"Auf ewige Freundschaft\" Watzmann Kletterroute Erstbegeher Ostpfeiler 1970",
+    "Watzmann Ostwand Münchner Weg Frankfurter Weg Wiederroute Franz Rasp Routen Erstbegehung Jahr Südspitze Winterbegehung"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_WATZMANN_LEICHTESTER_WEG"
+  }
+ ]
+}
