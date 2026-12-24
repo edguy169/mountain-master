@@ -200,8 +200,8 @@ public sealed partial class Unterwegs
             {
                 var k = plan.Leute[i];
                 if (lauf?.IstOben(k.Wer) == true) continue;
-                // Bis es klappt oder er aufgibt: p klappt, q stürzt, der Rest sind Fehlversuche
-                double tot = k.Sturz * k.Ausgang.TotGesamt, c = Math.Clamp(1 - k.Klappt - tot, 0, 1), n = c >= 1 ? hoechstens : (1 - Math.Pow(c, hoechstens)) / (1 - c), p = k.Klappt * n;
+                // Bis es klappt, er aufgibt oder schwer verletzt ist: p klappt, der Rest sind Fehlversuche
+                double aus = k.Sturz * k.Ausgang.Schlimm, c = Math.Clamp(1 - k.Klappt - aus, 0, 1), n = c >= 1 ? hoechstens : (1 - Math.Pow(c, hoechstens)) / (1 - c), p = k.Klappt * n;
                 double stuerze = k.Sturz * n + k.Griff * p;
                 klappt *= k.Klappt * (1 - k.Griff); ende *= p; fehl += Math.Max(0, n - p);
                 if (wie.AmFixseil) { seil[i] = k.Griff * k.Ausgang.Schlimm; seilTot[i] = k.Griff * k.Ausgang.TotGesamt; continue; }
