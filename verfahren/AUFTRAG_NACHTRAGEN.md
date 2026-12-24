@@ -15,6 +15,8 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Kommt nur eine Route dazu, fäll
 4. **Harlin-Direttissima.** Sie weicht 189 m von der Senkrechten unter dem Gipfel ab, erlaubt sind 171 m. Mit der Recherche vergleichen und nur berichtigen, wenn die Quellen eine geradere Linie zeigen.
 5. **Heller, zackiger Streifen am Fuß der rechten Wand am El Capitan** in der 3D-Ansicht (`beispielbilder/schritt_4c/Steiles_Gelaende_ElCapitan_vorher_nachher_v1.jpg`). Nachsehen, ob das Netz dort neben dem Gelände liegt, und beheben, wenn es nur die Ansicht betrifft.
 
+6. **Wechten am Eiger, Nord und Süd vertauscht (Nachtrag 14:10 Uhr).** Beim Everest fiel auf, dass `gefahren.py` den Abbruch einer Wechte auf der falschen Seite des Grats suchte. Im Programm ist es seit 14:10 Uhr berichtigt. In den fertigen Karten nur die Werte neu rechnen, die daran hängen (was unter einer Wechte liegt), und je Feld nachtragen, ohne die Karte neu zu bauen. Im Bericht steht, wie viele Felder und Routen sich dadurch ändern.
+
 ## Regeln
 
 Wie in `verfahren/AUFTRAG_SPEICHER.md`. Nicht von sich aus anhalten, Fragen mit Vorschlag in den Bericht. Wandnetze bleiben bei 4 m. Fertig heißt, beide Prüfungen sagen bei Yosemite und Eiger ja, die Prüfungen im Spiel sind grün, `STAND.md` ist gepflegt und alles ist oben. Im Bericht stehen Zeit je Nachtrag, neue Felder, geänderte Felder und das Ergebnis des zweiten Tests.
