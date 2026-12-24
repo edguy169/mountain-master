@@ -108,7 +108,7 @@ if __name__=='__main__':
     a=sys.argv[2:]
     if a[0]=='uebersicht':uebersicht(NR,a[1])
     elif a[0] in('wand','berg'):
-        o=next((o for o in Daten(NR).orte if o['art']=='gipfel' and a[2].lower() in o['name'].lower()),None)
-        if o is None:raise SystemExit('Kein Gipfel „%s“'%a[2])
+        D_=Daten(NR);o=next((o for g in (True,False) for o in D_.orte if (o['art']=='gipfel')==g and a[2].lower() in o['name'].lower()),None) or next((dict(x=p['x'],y=p['y'],z=p['z']) for r in D_.routen for p in r['wegpunkte'] if a[2].lower() in p['name'].lower() and p.get('x') is not None),None)      # erst Gipfel, dann Hütten und Orte, dann Wegpunkte der Routen
+        if o is None:raise SystemExit('Kein Gipfel, Ort oder Wegpunkt „%s“'%a[2])
         w=float(a[3]);e=float(a[4]) if len(a)>4 else 3500.;br=float(a[5]) if len(a)>5 else 2600.;r=np.radians(w);blick(NR,'vorn' if a[0]=='wand' else '3d',a[1],o['x']+np.sin(r)*250,o['y']-np.cos(r)*250,o['z']-br*.28,(w+180)%360,e,br)
     else:blick(NR,a[0],a[1],*map(float,a[2:]))

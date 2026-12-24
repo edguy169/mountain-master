@@ -44,6 +44,30 @@ Probe an einem Ausschnitt, ohne die Karte anzufassen: `ausschnitt.py KARTE p1 S�
 
 `lagen.py` ohne Angaben zeigt alle Befehle. Die Recherche wird nie geändert, alles steht in der Konfig oder in `konfig/lage_…json`, `konfig/wegpunkte_…json`. Reihenfolge: `liste` (was passt nicht?), `rechnen`, `karte` ansehen, einzelne Punkte mit `setzen`, für Wände `wand` und die Zeilen in `lage_…json` (siehe `lage.py`), Normalwege mit `wege`.
 
+**So sieht es aus**
+
+```
+setzen.json   {"grund":"nach Führer und Landkarte",
+               "punkte":{"Nasskamm":[47.7115,15.6643], "KENNUNG|Einstieg":[47.70,15.68,1500]},      ein Punkt für alle Routen oder für eine
+               "orte":{"Waxriegelhaus":[47.69,15.71]},
+               "routen":{"KENNUNG":{"punkte":[["Einstieg",47.70,15.68],["Gipfel",47.69,15.69]],"enden":[1]}}}      ganze Linie neu, enden: Nummer des Punkts am Ende jedes Abschnitts
+Konfig        "abschnitt_korrektur":[{"route":"KENNUNG","abschnitt":"Name des Abschnitts","setze":{"gefahr_stufe":1},"grund":"..."}]      setze auch: fels, eis, baustein, name, fest
+              "folgt_route":{"KENNUNG":null}      Verweis aufheben, die Route behält ihre eigene Linie. Mit einer Kennung statt null folgt sie dieser
+              "grenze_punkte":[{"name":"Preiner Gscheid","lat":47.676,"lon":15.724,"art":"pass"}, ...]      Grenze von Hand, rundherum, art pass oder tal
+              "gipfel_dazu":[{"name":"Pico Norte","lat":-16.6375,"lon":-67.7889,"z":6403,"suche_m":100}]      Nebengipfel, der in groben Höhen zu niedrig ist
+Bilder        bilder.py KARTE wand w.jpg "NAME" GRAD ENTFERNUNG BREITE      NAME ist Gipfel, Hütte oder Wegpunkt. Breite Wände brauchen rund 4300 und 4200
+```
+
+**Erfahrung aus der Probe (Rax, Mount Adams, Illimani)**
+
+- Die Lagen der Recherche sind geschätzt und lagen bis 1,6 km daneben, auch auf der falschen Bergseite. Alle drei Karten wurden mit `setzen` oder `wege` von Hand gelegt, das dauerte 8 bis 12 Minuten je Karte. Wege und Steige: `wege`. Wände: `setzen` mit `routen` und `enden`.
+- `rechnen` schreibt `konfig/wegpunkte_…json`, und die geht vor `setzen` mit `routen`. Wer von Hand setzt, lässt `rechnen` weg oder löscht diese Datei.
+- `lagen.py gipfel` prüft nur die Ziele der Karte. Nebengipfel, Lager und Pässe aus der Recherche selbst mit der Landkarte vergleichen (`karte … bild`).
+- Zacken an einer Gratroute: Der Abschnitt mit dem Baustein Felsgrat springt auf ein Gratfeld daneben. Mit `abschnitt_korrektur` den Baustein auf „Leichter Fels“ stellen.
+- Ein Grat, der als markant und mit Steinschlag beschrieben ist, bekommt überall Stufe 3. Abhilfe `gefahr_stufe`.
+- `karte.py` ändert auch `massive/index.json` im eigenen Klon. Diese Datei nie hochladen.
+- Mehrere Agenten: jeder ein eigener Klon. Vom Kartenprojekt reicht `git clone --depth 1 --filter=blob:none --no-checkout`, dann `git sparse-checkout set --no-cone '/*.json' '/*.md'` und fertige Nachbarn dazu, sonst sind es 5 GB je Klon.
+
 ## Landschaften (`landschaft` in der Konfig, Werte in `landschaften.json`)
 
 | Name | Für |

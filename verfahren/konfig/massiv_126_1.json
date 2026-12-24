@@ -1,0 +1,121 @@
+{
+ "nr": 100,
+ "name": "Southern Washington Cascades, Mount Adams",
+ "ordner": "massiv_100_southern_washington_cascades_mount_adams",
+ "stueck": "126.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  100
+ ],
+ "landschaft": [
+  "sierra",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  8,
+  9
+ ],
+ "baumgrenze": 2000,
+ "schneegrenze": 2600,
+ "hauptwind_grad": 262,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 2000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ],
+  "gebiete": [
+   {
+    "name": "Zersetzter Gipfelkern",
+    "gestein": "Andesit",
+    "fest": 3,
+    "umkreis": [
+     46.2045,
+     -121.491,
+     1300
+    ],
+    "z": [
+     3150,
+     3900
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Adams",
+   "lat": 46.20241,
+   "lon": -121.49089,
+   "z": 3742,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_ADAMS",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "res": 5,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "gras_bis": 2350,
+  "eis_heute": false
+ },
+ "grob_rand": [
+  0.1,
+  0.12,
+  0.1,
+  0.12
+ ],
+ "orte_korrektur": {
+  "Lunch Counter": {
+   "lat": 46.1802,
+   "lon": -121.4847,
+   "z": 2860
+  }
+ },
+ "offen_punkte": [
+  "Gestein: Der Kegel besteht überwiegend aus Andesit, der Kern unter dem Gipfel ist durch Gase und Hitze zu weichem Material zersetzt (USGS, https://usgs.gov/volcanoes/mount-adams/science/geology-and-history-mount-adams und https://www.usgs.gov/publications/three-dimensional-geophysical-mapping-rock-alteration-and-water-content-mount-adams, https://en.wikipedia.org/wiki/Pahto). Die Festigkeit brüchig und ab 3150 m rund um den Gipfel sehr brüchig ist geschätzt, ebenso der Umriss des zersetzten Kerns.",
+  "Baumgrenze 2000 m: aus den Satellitenbildern abgelesen (zwischen 1900 und 2000 m verschwindet der Wald), eine Zahl aus der Literatur wurde nicht gefunden.",
+  "Schneegrenze 2600 m: geschätzt nach der mittleren Höhe der Gletscher im Archiv (2550 m).",
+  "Gletscher: Umrisse aus dem Gletscherarchiv (23 km²). Heute ist das Eis kleiner, nach https://en.wikipedia.org/wiki/Pahto 16 km² im Jahr 2006. Für die Zeit des Spiels passt der ältere, größere Umriss besser, deshalb nicht auf das heutige Eis beschnitten.",
+  "Lunch Counter: In der Recherche auf 3156 m am falschen Rücken. Nach https://summitpost.org/south-spur/155590 liegt er auf rund 9250 Fuß (2820 m), gesetzt zwischen die Lagerplätze der Landkarte auf 2860 m.",
+  "Victory Ridge: Verlauf nach dem Bericht im AAJ 1963, die genaue Lage in der Wand bleibt geschätzt.",
+  "North Cleaver: Steinschlag am oberen Grat auf Stufe 1 gesetzt (geschätzt). Auf der Kammhöhe kommt wenig von oben, nach https://summitpost.org/north-ridge-north-cleaver/550764 ist der Grat lose, aber nur Class 2 bis 3."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_MOUNT_ADAMS_NORTH_CLEAVER",
+   "abschnitt": "Steiler oberer Grat mit Schrofen",
+   "setze": {
+    "gefahr_stufe": 1
+   },
+   "grund": "Loser Blockgrat, aber auf der Kammhöhe kommt wenig von oben. Die Route ist nach SummitPost Class 2 bis 3 und wird oft begangen, deshalb nicht durchgehend die höchste Stufe."
+  }
+ ]
+}

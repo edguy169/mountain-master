@@ -24,7 +24,8 @@ def offen(k,K,O,selbst):
     if g:T.append('- **Gipfel gerückt.** '+' '.join('%s (%s).'%(q['name'],q['lage']) for q in g))
     if K.get('gipfel_dazu'):T.append('- **Nebengipfel angehoben**, weil sie in den Höhen fehlten: '+', '.join('%s %d m'%(q['name'],q['z']) for q in K['gipfel_dazu'])+'.')
     if K.get('tuerme'):T.append('- **Türme nachgeformt**, weil sie in den Höhen fehlen: '+', '.join('%s %d m'%(q['name'],q['z']) for q in K['tuerme'])+'. Umriss und Wände sind geschätzt.')
-    T.append('- **Wegpunkte.** %d Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.'%neu)
+    if not neu and os.path.exists(os.path.join(laden.V,'konfig','lage_%s.json'%k)):T.append('- **Wegpunkte.** Die Linien sind von Hand auf Wege der Landkarte und das Gelände gelegt (konfig/lage_%s.json). Die Recherche selbst ist unverändert.'%k)
+    else:T.append('- **Wegpunkte.** %d Punkte der Recherche sind am Gelände neu gesetzt, sie lagen geschätzt daneben. Die Recherche selbst ist unverändert.'%neu)
     if K.get('lawine_faktor'):T.append('- **Lawinen.** Die Anzeige zählt mit dem Faktor %s. %s'%(str(K['lawine_faktor']).replace('.',','),K.get('lawine_faktor_grund','')))
     B=lies('routen_bericht.json') or {}
     if B.get('verschoben'):T.append('- **Eigene Linie daneben**, weil sie im Modell auf einer anderen Route lag: '+', '.join(q[1] for q in B['verschoben'])+'.')

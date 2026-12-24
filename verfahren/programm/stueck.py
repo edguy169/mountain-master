@@ -516,11 +516,17 @@ def zusammen(nr,nur=None):
     dq=[F[k][Q[:,1]].astype('f8')-F[k][Q[:,0]] for k in 'xyz']
     P=np.concatenate(PP+[Q]);Pl=np.concatenate(PL+[np.clip(np.sqrt(dq[0]**2+dq[1]**2+dq[2]**2),1,65535).astype('u2')]);Pdz=np.concatenate(PZ+[np.clip(np.round(dq[2]),-32768,32767).astype('i2')]);print('Paare ueber Grenzen der Einheiten',len(Q),flush=True)
     routen,raus,verschoben=routen_verbinden(routen,P,F,raus,verschoben)
-    RW={r['id']:[p['name'] for p in r['wegpunkte']] for D_ in recherche(K) for r in D_['routen']}      # G9: Routen aus mehreren Einheiten hatten ihre Wegpunkte mehrfach und durcheinander, jetzt in der Reihenfolge der Recherche
+    RW={r['id']:[(p['name'],p['z']) for p in r['wegpunkte']] for D_ in recherche(K) for r in D_['routen']}      # G9: Routen aus mehreren Einheiten hatten ihre Wegpunkte mehrfach und durcheinander, jetzt in der Reihenfolge der Recherche
     for r in routen:
         w_={}
-        for p in r['wegpunkte']:w_.setdefault(p['name'],p)
-        if len(w_)<len(r['wegpunkte']) and r['id'] in RW:r['wegpunkte']=[w_[n_] for n_ in RW[r['id']] if n_ in w_]
+        for p in r['wegpunkte']:w_.setdefault(p['name'],{}).setdefault((round(p['x']),round(p['y'])),p)
+        if len(w_)<len(r['wegpunkte']) and r['id'] in RW:      # mehrere Punkte können gleich heißen („Zwischenpunkt“), dann entscheidet die Höhe, und jeder wird nur einmal genommen
+            neu_=[]
+            for n_,z_ in RW[r['id']]:
+                if not w_.get(n_):continue
+                k_=min(w_[n_],key=lambda q:abs((w_[n_][q].get('z') or 0)-z_));neu_.append(w_[n_][k_])
+                if len(w_[n_])>1:del w_[n_][k_]
+            r['wegpunkte']=neu_
     json.dump(dict(raus=raus,verschoben=verschoben),open(A+'routen_bericht.json','w'),ensure_ascii=False,indent=1)
     # 3. Rand des Stuecks (P312): Felder an der Grenze, das Nachbarstueck und (sobald es gebaut ist) das Nachbarfeld
     st=str(K['stueck']);KA=karten();SK={s['nr']:s for g_ in KA['gebiete'] for s in g_['stuecke']};nb=[n_['stueck'] for n_ in SK[st].get('nachbarn',[])]

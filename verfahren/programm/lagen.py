@@ -80,7 +80,7 @@ class Lagen:
         kasten=[float(v) for v in x] if len(x)>=4 else None;L=s.liste(None if kasten else x[0],True)
         if not kasten and not L:raise SystemExit('Kein Berg „%s“'%x[0])
         if fertig:R={r['id']:r for r in json.load(open(os.path.join(laden.MASSIVE,s.K['ordner'],'routen.json'),encoding='utf8'))};L=[(D,[(i,n,[(y/s.res,x_/s.res,'') for x_,y,_ in R[i]['linie']]) for i,n,P in q if i in R]) for D,q in L]
-        if kasten:i0,j0=s.rc(kasten[2],kasten[1]);i1,j1=s.rc(kasten[0],kasten[3]);fn='kasten'
+        if kasten:i0,j0=s.rc(kasten[2],kasten[1]);i1,j1=s.rc(kasten[0],kasten[3]);fn='kasten_%.3f_%.3f'%(kasten[0],kasten[1])
         else:
             D,q=L[0];I=np.array([p[:2] for _,_,P in q for p in P]);g=s.rc(D['lat'],D['lon']);I=I[np.hypot(I[:,0]-g[0],I[:,1]-g[1])*s.res<7000];r=300/s.res;i0,i1,j0,j1=I[:,0].min()-r,I[:,0].max()+r,I[:,1].min()-r,I[:,1].max()+r;fn=D['name'].split(' (')[0].replace(' ','_').replace('/','_')
         R=[(n,P) for _,q in L for _,n,P in q if any(i0<=p[0]<=i1 and j0<=p[1]<=j1 for p in P)];s.zeichnen(i0,i1,j0,j1,R+[n for n in namen if i0<n[1][0][0]<i1 and j0<n[1][0][1]<j1],s.A+'lage/%s%s.jpg'%(fn,'_fertig' if fertig else ''),bild)
@@ -121,6 +121,7 @@ class Lagen:
         def id_(k):
             if k in alle:return k
             c=[i for i in alle if i.endswith(k) and not(alle[i][1].get('folgt') or alle[i][1].get('gleich_wie'))]
+            if not c and any(i.endswith(k) for i in alle):raise SystemExit('Kennung %s ist nur ein Verweis auf eine andere Route (folgt), sie braucht keine Punkte. Zeile löschen, oder mit folgt_route {"KENNUNG": null} in der Konfig den Verweis aufheben'%k)
             if len(c)!=1:raise SystemExit('Kennung %s passt auf %s'%(k,c or 'keine Route'))
             return c[0]
         B={};O={};N={}

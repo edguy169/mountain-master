@@ -46,7 +46,13 @@ def verweise(K,R):
         for r in D['routen']:
             if r['id'] in fo:r['folgt']=fo[r['id']];continue
             if not ist_leicht(r) or r.get('folgt') or r.get('gleich_wie') or not echt or not r['wegpunkte']:continue
-            b=max(echt,key=lambda o:(o.get('art')!='ATTEMPT',len(pk(o)&pk(r))/len(pk(r)),len(wt(o['name'])&wt(r['name'])),-len(pk(o))))
+            mx=lambda o,k:max([a.get(k) or 0 for a in o.get('abschnitte') or []] or [0]);mehr=lambda o:max(mx(o,'fels')-mx(r,'fels'),mx(o,'eis')-mx(r,'eis'))      # um so viel ist die Route schwerer als der gesuchte leichte Weg
+            halb=[o for o in echt if 2*len(pk(o)&pk(r))>=len(pk(r))]
+            if halb and 'bstieg' not in r['name']:      # der leichteste Weg folgt keiner deutlich schwereren Route (an der Rax wurde ein Klettersteig daraus). Beim Abseilen über eine schwere Route ist das dagegen richtig
+                halb=[o for o in halb if mehr(o)<2]
+                if not halb:print('Leichtester Weg behält seine eigene Linie, alle Routen mit denselben Punkten sind schwerer:',D.get('name'),'|',r['name'],flush=True);continue
+            if not halb:continue
+            b=max(halb,key=lambda o:(o.get('art')!='ATTEMPT',-max(0,mehr(o)) if 'bstieg' not in r['name'] else 0,len(pk(o)&pk(r))/len(pk(r)),len(wt(o['name'])&wt(r['name'])),-len(pk(o))))
             if 2*len(pk(b)&pk(r))>=len(pk(r)):r['folgt']=b['id']
 STEIN=re.compile(r'steinschl|bergsturz|felssturz|brüchig|morsch|schlechtem fels|\blose|locker|schutt|geröll|rinne|schlucht|couloir|goulotte|flaschenhals|eisschlauch',re.I)
 def steinschlag(K,R):

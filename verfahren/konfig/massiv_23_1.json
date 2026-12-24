@@ -1,0 +1,4379 @@
+{
+ "nr": 26,
+ "name": "Gesäuse und Hochschwab, Heukuppe (Rax)",
+ "ordner": "massiv_26_gesaeuse_und_hochschwab_heukuppe_rax",
+ "stueck": "23.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  26
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "oesterreich",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 2750,
+ "hauptwind_grad": 288,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Werfener Schichten am Fuß, Süden und Westen",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "z": [
+     0,
+     1200
+    ],
+    "umriss": [
+     [
+      47.64,
+      15.62
+     ],
+     [
+      47.707,
+      15.62
+     ],
+     [
+      47.707,
+      15.662
+     ],
+     [
+      47.695,
+      15.664
+     ],
+     [
+      47.69,
+      15.7
+     ],
+     [
+      47.692,
+      15.73
+     ],
+     [
+      47.7,
+      15.78
+     ],
+     [
+      47.7,
+      15.83
+     ],
+     [
+      47.64,
+      15.83
+     ]
+    ],
+    "quelle": "Erläuterungen zur Geologischen Karte des Rax-Gebiets 1936 (weicher Sockel unter dem Kalk). Obergrenze 1200 m geschätzt nach dem Knick im Gelände"
+   },
+   {
+    "name": "Gamseckwände und Kahlmäuer",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umriss": [
+     [
+      47.692,
+      15.669
+     ],
+     [
+      47.7045,
+      15.675
+     ],
+     [
+      47.7045,
+      15.684
+     ],
+     [
+      47.6995,
+      15.681
+     ],
+     [
+      47.692,
+      15.677
+     ]
+    ],
+    "z": [
+     1350,
+     1870
+    ],
+    "quelle": "Kletterführer Leichte Klettertouren Steirische Raxseite, stellenweise brüchig"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Heukuppe (Rax)",
+   "lat": 47.689022,
+   "lon": 15.689442,
+   "z": 2007,
+   "id": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 131 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Preiner Gscheid",
+   "lat": 47.67576,
+   "lon": 15.72361,
+   "art": "pass"
+  },
+  {
+   "name": "Raxental",
+   "lat": 47.6635,
+   "lon": 15.7088,
+   "art": "tal"
+  },
+  {
+   "name": "Raxental unten",
+   "lat": 47.6558,
+   "lon": 15.683,
+   "art": "tal"
+  },
+  {
+   "name": "Kapellen",
+   "lat": 47.6465,
+   "lon": 15.632,
+   "art": "tal"
+  },
+  {
+   "name": "Altenberg an der Rax",
+   "lat": 47.677,
+   "lon": 15.6446,
+   "art": "tal"
+  },
+  {
+   "name": "Altenbergtal hinten",
+   "lat": 47.6995,
+   "lon": 15.6535,
+   "art": "tal"
+  },
+  {
+   "name": "Nasskamm",
+   "lat": 47.71148,
+   "lon": 15.66426,
+   "art": "pass"
+  },
+  {
+   "name": "Reißtal",
+   "lat": 47.722,
+   "lon": 15.668,
+   "art": "tal"
+  },
+  {
+   "name": "Hinternaßwald",
+   "lat": 47.739,
+   "lon": 15.6683,
+   "art": "tal"
+  },
+  {
+   "name": "Naßwald",
+   "lat": 47.763,
+   "lon": 15.7,
+   "art": "tal"
+  },
+  {
+   "name": "Singerin",
+   "lat": 47.7665,
+   "lon": 15.735,
+   "art": "tal"
+  },
+  {
+   "name": "Weichtalhaus",
+   "lat": 47.7505,
+   "lon": 15.765,
+   "art": "tal"
+  },
+  {
+   "name": "Kaiserbrunn",
+   "lat": 47.737,
+   "lon": 15.791,
+   "art": "tal"
+  },
+  {
+   "name": "Hirschwang",
+   "lat": 47.7065,
+   "lon": 15.809,
+   "art": "tal"
+  },
+  {
+   "name": "Edlach",
+   "lat": 47.69,
+   "lon": 15.8,
+   "art": "tal"
+  },
+  {
+   "name": "Prein an der Rax",
+   "lat": 47.679,
+   "lon": 15.763,
+   "art": "tal"
+  }
+ ],
+ "grob_rand": [
+  0.05,
+  0.1,
+  0.07,
+  0.13
+ ],
+ "gras_bis": 1950,
+ "grenze_regel": "Tallinie rund um den Raxstock, über die Kämme nur am Preiner Gscheid und am Nasskamm",
+ "orte_zusatz": [
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Ottohaus",
+   "lat": 47.71321,
+   "lon": 15.76214,
+   "z": 1643,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": 1892,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Habsburghaus",
+   "lat": 47.71337,
+   "lon": 15.69863,
+   "z": 1785,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Neue Seehütte",
+   "lat": 47.70316,
+   "lon": 15.72756,
+   "z": 1644,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Gloggnitzer Hütte",
+   "lat": 47.72968,
+   "lon": 15.72903,
+   "z": 1551,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": 1934,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Raxalm Berggasthof",
+   "lat": 47.71707,
+   "lon": 15.77847,
+   "z": 1546,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Reißtalerhütte",
+   "lat": 47.68031,
+   "lon": 15.70438,
+   "z": 1445,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": 1888,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Gamseckerhütte",
+   "lat": 47.70471,
+   "lon": 15.66907,
+   "z": 1326,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+   "art": "huette",
+   "name": "Wolfgang-Dirnbacher-Hütte",
+   "lat": 47.71976,
+   "lon": 15.73988,
+   "z": 1476,
+   "lager": 3,
+   "genau": "belegt",
+   "baujahr": 2018,
+   "quelle": "OpenStreetMap"
+  }
+ ],
+ "orte_korrektur": {
+  "Heukuppe": {
+   "lat": 47.688987,
+   "lon": 15.689473,
+   "z": 2006
+  },
+  "Karl-Ludwig-Haus": {
+   "lat": 47.68861,
+   "lon": 15.70407,
+   "z": 1803
+  },
+  "Waxriegelhaus": {
+   "lat": 47.68716,
+   "lon": 15.71818,
+   "z": 1361
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Preiner Gscheid",
+     47.67604,
+     15.72166,
+     1080
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.676367,
+     15.721682,
+     1082
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.676572,
+     15.721116,
+     1095
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.676989,
+     15.720825,
+     1106
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.677436,
+     15.720649,
+     1116
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.677868,
+     15.720474,
+     1125
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.678332,
+     15.72008,
+     1140
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.678746,
+     15.719811,
+     1151
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.67941,
+     15.719357,
+     1169
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.680067,
+     15.719146,
+     1183
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.680581,
+     15.718994,
+     1191
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.681056,
+     15.718634,
+     1201
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.681555,
+     15.718367,
+     1212
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.682353,
+     15.718157,
+     1224
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.68307,
+     15.718224,
+     1232
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.68386,
+     15.717768,
+     1231
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.684317,
+     15.717523,
+     1255
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.684641,
+     15.717734,
+     1277
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.68507,
+     15.717867,
+     1288
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.685516,
+     15.71782,
+     1301
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.686054,
+     15.717973,
+     1326
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.686436,
+     15.718359,
+     1346
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.686765,
+     15.718321,
+     1350
+    ],
+    [
+     "Waxriegelhaus",
+     47.687043,
+     15.718021,
+     1358
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.687215,
+     15.717375,
+     1353
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.687503,
+     15.716653,
+     1341
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.687658,
+     15.71594,
+     1335
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.687459,
+     15.715394,
+     1340
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.688062,
+     15.714334,
+     1365
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.688425,
+     15.713811,
+     1377
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.688878,
+     15.713165,
+     1395
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.689206,
+     15.712695,
+     1409
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.689328,
+     15.712067,
+     1426
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.689395,
+     15.711428,
+     1447
+    ],
+    [
+     "Siebenbrunnenkessel",
+     47.689526,
+     15.71062,
+     1478
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.689589,
+     15.710094,
+     1497
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.689717,
+     15.709496,
+     1524
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.689818,
+     15.709004,
+     1547
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.689937,
+     15.708334,
+     1578
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.690045,
+     15.707843,
+     1600
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.690215,
+     15.707214,
+     1628
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.690334,
+     15.706569,
+     1656
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.690148,
+     15.70607,
+     1679
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.68983,
+     15.705909,
+     1699
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.689396,
+     15.706151,
+     1715
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.68921,
+     15.706156,
+     1725
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.689453,
+     15.705585,
+     1731
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.689686,
+     15.704999,
+     1738
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.690132,
+     15.704724,
+     1747
+    ],
+    [
+     "Törl",
+     47.690533,
+     15.704143,
+     1768
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.690036,
+     15.703949,
+     1776
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.689564,
+     15.703615,
+     1788
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.688974,
+     15.704095,
+     1799
+    ],
+    [
+     "Karl-Ludwig-Haus",
+     47.688679,
+     15.704251,
+     1803
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.688577,
+     15.703738,
+     1803
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.688294,
+     15.703172,
+     1801
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.687975,
+     15.702233,
+     1804
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.687779,
+     15.701493,
+     1811
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.68769,
+     15.700795,
+     1822
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.687617,
+     15.700023,
+     1838
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.687691,
+     15.699328,
+     1851
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.687586,
+     15.6987,
+     1870
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.687372,
+     15.698208,
+     1887
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.687151,
+     15.697535,
+     1905
+    ],
+    [
+     "Zwischenpunkt 60",
+     47.687,
+     15.69681,
+     1921
+    ],
+    [
+     "Zwischenpunkt 61",
+     47.686971,
+     15.696137,
+     1931
+    ],
+    [
+     "Zwischenpunkt 62",
+     47.686958,
+     15.695355,
+     1936
+    ],
+    [
+     "Zwischenpunkt 63",
+     47.687278,
+     15.694814,
+     1947
+    ],
+    [
+     "Zwischenpunkt 64",
+     47.687557,
+     15.694237,
+     1958
+    ],
+    [
+     "Zwischenpunkt 65",
+     47.687884,
+     15.693559,
+     1966
+    ],
+    [
+     "Zwischenpunkt 66",
+     47.688201,
+     15.692893,
+     1972
+    ],
+    [
+     "Zwischenpunkt 67",
+     47.688354,
+     15.691992,
+     1979
+    ],
+    [
+     "Zwischenpunkt 68",
+     47.688515,
+     15.691148,
+     1988
+    ],
+    [
+     "Zwischenpunkt 69",
+     47.688649,
+     15.690351,
+     1996
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1358,
+    1478,
+    1768,
+    1803
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_REISSTALERSTEIG": {
+   "punkte": [
+    [
+     "Preiner Gscheid",
+     47.67604,
+     15.72166,
+     1080
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.675902,
+     15.720992,
+     1085
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.675909,
+     15.720323,
+     1094
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.675955,
+     15.719356,
+     1104
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.675904,
+     15.718714,
+     1109
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.675905,
+     15.717945,
+     1117
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.676224,
+     15.717392,
+     1128
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.676555,
+     15.71685,
+     1141
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.677006,
+     15.716434,
+     1157
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.677286,
+     15.715902,
+     1168
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.677512,
+     15.715317,
+     1179
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.677877,
+     15.714805,
+     1194
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.678174,
+     15.714108,
+     1209
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.678574,
+     15.713618,
+     1222
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.678767,
+     15.712986,
+     1235
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.678992,
+     15.712307,
+     1256
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.679174,
+     15.711692,
+     1271
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.679475,
+     15.710966,
+     1290
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.679235,
+     15.710319,
+     1303
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.678869,
+     15.709835,
+     1317
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.678393,
+     15.709784,
+     1328
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.678387,
+     15.709353,
+     1341
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.678614,
+     15.708766,
+     1354
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.678815,
+     15.707996,
+     1365
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.679021,
+     15.707353,
+     1379
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.679444,
+     15.70756,
+     1393
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.679562,
+     15.706955,
+     1409
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.679766,
+     15.70619,
+     1425
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.679919,
+     15.705525,
+     1433
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.680163,
+     15.704927,
+     1441
+    ],
+    [
+     "Bei der Reißtalerhütte",
+     47.680187,
+     15.704066,
+     1440
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.680355,
+     15.703327,
+     1449
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.680544,
+     15.702642,
+     1463
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.680878,
+     15.702005,
+     1474
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.681138,
+     15.70152,
+     1485
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.681099,
+     15.700857,
+     1498
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.681081,
+     15.70012,
+     1505
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.681374,
+     15.699268,
+     1516
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.681571,
+     15.699387,
+     1533
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.681835,
+     15.699378,
+     1551
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.682312,
+     15.699193,
+     1577
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.682593,
+     15.699188,
+     1599
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.682514,
+     15.699829,
+     1616
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.682831,
+     15.699757,
+     1629
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.683226,
+     15.69918,
+     1640
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.683504,
+     15.698737,
+     1662
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.683486,
+     15.698142,
+     1672
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.683803,
+     15.698097,
+     1693
+    ],
+    [
+     "Einstieg am gelben Pfeil",
+     47.684478,
+     15.697737,
+     1730
+    ],
+    [
+     "Über der ersten Steilstufe",
+     47.684787,
+     15.697584,
+     1767
+    ],
+    [
+     "Beginn der Eisenleitern",
+     47.684839,
+     15.697344,
+     1792
+    ],
+    [
+     "Block mit Kreuz und Steigbuch",
+     47.685194,
+     15.697993,
+     1827
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.685543,
+     15.697693,
+     1849
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.685706,
+     15.697375,
+     1870
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.685661,
+     15.696938,
+     1888
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.685833,
+     15.696729,
+     1904
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.686144,
+     15.696252,
+     1922
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.686452,
+     15.695769,
+     1930
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.68687,
+     15.695305,
+     1935
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.687053,
+     15.694672,
+     1941
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.687224,
+     15.694025,
+     1946
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.687499,
+     15.693496,
+     1954
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.687807,
+     15.692971,
+     1962
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.688106,
+     15.692467,
+     1970
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.688432,
+     15.691607,
+     1983
+    ],
+    [
+     "Zwischenpunkt 60",
+     47.688584,
+     15.690696,
+     1992
+    ],
+    [
+     "Zwischenpunkt 61",
+     47.688791,
+     15.689889,
+     2002
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1440,
+    1730,
+    1767,
+    1792,
+    1827
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_GRETCHENSTEIG": {
+   "punkte": [
+    [
+     "Preiner Gscheid",
+     47.67604,
+     15.72166,
+     1080
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.675902,
+     15.720992,
+     1085
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.675909,
+     15.720323,
+     1094
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.675955,
+     15.719356,
+     1104
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.675904,
+     15.718714,
+     1109
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.675905,
+     15.717945,
+     1117
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.676224,
+     15.717392,
+     1128
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.676555,
+     15.71685,
+     1141
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.677006,
+     15.716434,
+     1157
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.677286,
+     15.715902,
+     1168
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.677512,
+     15.715317,
+     1179
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.677877,
+     15.714805,
+     1194
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.678174,
+     15.714108,
+     1209
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.678574,
+     15.713618,
+     1222
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.678767,
+     15.712986,
+     1235
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.678992,
+     15.712307,
+     1256
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.679174,
+     15.711692,
+     1271
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.679475,
+     15.710966,
+     1290
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.679235,
+     15.710319,
+     1303
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.678869,
+     15.709835,
+     1317
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.678393,
+     15.709784,
+     1328
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.678387,
+     15.709353,
+     1341
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.678614,
+     15.708766,
+     1354
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.678815,
+     15.707996,
+     1365
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.679021,
+     15.707353,
+     1379
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.679444,
+     15.70756,
+     1393
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.679562,
+     15.706955,
+     1409
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.679766,
+     15.70619,
+     1425
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.679919,
+     15.705525,
+     1433
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.680163,
+     15.704927,
+     1441
+    ],
+    [
+     "Bei der Reißtalerhütte",
+     47.680187,
+     15.704066,
+     1440
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.680166,
+     15.704886,
+     1441
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.679919,
+     15.705525,
+     1433
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.679811,
+     15.706085,
+     1428
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.680077,
+     15.70593,
+     1445
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.680379,
+     15.705474,
+     1462
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.680537,
+     15.706014,
+     1478
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.680734,
+     15.70621,
+     1491
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.680986,
+     15.70627,
+     1506
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.681245,
+     15.705911,
+     1523
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.681569,
+     15.7056,
+     1540
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.681851,
+     15.705429,
+     1556
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.68201,
+     15.705044,
+     1578
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.682345,
+     15.704892,
+     1597
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.682524,
+     15.704504,
+     1621
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.682829,
+     15.70426,
+     1638
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.683154,
+     15.703834,
+     1655
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.683439,
+     15.70317,
+     1672
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.68365,
+     15.703295,
+     1689
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.683957,
+     15.703465,
+     1711
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.684201,
+     15.703293,
+     1727
+    ],
+    [
+     "Einstieg Gretchensteig",
+     47.68438,
+     15.702974,
+     1737
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.684611,
+     15.703398,
+     1763
+    ],
+    [
+     "Beginn des Blockgrats",
+     47.684826,
+     15.70303,
+     1782
+    ],
+    [
+     "Ausstieg am Blockgrat",
+     47.685151,
+     15.7032,
+     1824
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.685543,
+     15.702826,
+     1827
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.685578,
+     15.702146,
+     1838
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.685821,
+     15.701219,
+     1859
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.685998,
+     15.700408,
+     1881
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.686076,
+     15.699646,
+     1899
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.686124,
+     15.69894,
+     1908
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.686366,
+     15.698119,
+     1917
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.686565,
+     15.697227,
+     1924
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.686853,
+     15.696234,
+     1932
+    ],
+    [
+     "Zwischenpunkt 60",
+     47.686923,
+     15.695491,
+     1935
+    ],
+    [
+     "Zwischenpunkt 61",
+     47.687278,
+     15.694814,
+     1947
+    ],
+    [
+     "Zwischenpunkt 62",
+     47.687557,
+     15.694237,
+     1958
+    ],
+    [
+     "Zwischenpunkt 63",
+     47.687884,
+     15.693559,
+     1966
+    ],
+    [
+     "Zwischenpunkt 64",
+     47.688201,
+     15.692893,
+     1972
+    ],
+    [
+     "Zwischenpunkt 65",
+     47.688354,
+     15.691992,
+     1979
+    ],
+    [
+     "Zwischenpunkt 66",
+     47.688515,
+     15.691148,
+     1988
+    ],
+    [
+     "Zwischenpunkt 67",
+     47.688649,
+     15.690351,
+     1996
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1440,
+    1737,
+    1782,
+    1824
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_KARL_KANTNER_STEIG": {
+   "punkte": [
+    [
+     "Preiner Gscheid",
+     47.67604,
+     15.72166,
+     1080
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.676367,
+     15.721682,
+     1082
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.676572,
+     15.721116,
+     1095
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.676989,
+     15.720825,
+     1106
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.677436,
+     15.720649,
+     1116
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.677868,
+     15.720474,
+     1125
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.678332,
+     15.72008,
+     1140
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.678746,
+     15.719811,
+     1151
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.67941,
+     15.719357,
+     1169
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.680067,
+     15.719146,
+     1183
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.680581,
+     15.718994,
+     1191
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.681056,
+     15.718634,
+     1201
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.681555,
+     15.718367,
+     1212
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.682353,
+     15.718157,
+     1224
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.68307,
+     15.718224,
+     1232
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.68386,
+     15.717768,
+     1231
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.684317,
+     15.717523,
+     1255
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.684641,
+     15.717734,
+     1277
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.68507,
+     15.717867,
+     1288
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.685516,
+     15.71782,
+     1301
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.686054,
+     15.717973,
+     1326
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.686436,
+     15.718359,
+     1346
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.686765,
+     15.718321,
+     1350
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.687043,
+     15.718021,
+     1358
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.687215,
+     15.717375,
+     1353
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.687503,
+     15.716653,
+     1341
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.687658,
+     15.71594,
+     1335
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.687459,
+     15.715394,
+     1340
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.688062,
+     15.714334,
+     1365
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.688425,
+     15.713811,
+     1377
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.688878,
+     15.713165,
+     1395
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.689206,
+     15.712695,
+     1409
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.689328,
+     15.712067,
+     1426
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.689395,
+     15.711428,
+     1447
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.689511,
+     15.710931,
+     1467
+    ],
+    [
+     "Siebenbrunnenkessel",
+     47.689544,
+     15.710561,
+     1480
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.68941,
+     15.710209,
+     1496
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.688893,
+     15.709979,
+     1520
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.688471,
+     15.709769,
+     1533
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.688147,
+     15.709443,
+     1550
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.687818,
+     15.709047,
+     1568
+    ],
+    [
+     "Felsnische mit ersten Sicherungen",
+     47.688184,
+     15.708847,
+     1603
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.688283,
+     15.708455,
+     1625
+    ],
+    [
+     "Versicherte Rinne hinter der Felsrippe",
+     47.688264,
+     15.707924,
+     1655
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.687976,
+     15.707592,
+     1687
+    ],
+    [
+     "Ende der versicherten Rinne",
+     47.687716,
+     15.707199,
+     1710
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.688146,
+     15.706778,
+     1723
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.687998,
+     15.706384,
+     1740
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.687656,
+     15.706074,
+     1758
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.687757,
+     15.705378,
+     1792
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.688165,
+     15.705016,
+     1798
+    ],
+    [
+     "Karl-Ludwig-Haus",
+     47.688679,
+     15.704251,
+     1803
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.688577,
+     15.703738,
+     1803
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.688294,
+     15.703172,
+     1801
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.687975,
+     15.702233,
+     1804
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.687779,
+     15.701493,
+     1811
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.68769,
+     15.700795,
+     1822
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.687617,
+     15.700023,
+     1838
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.687691,
+     15.699328,
+     1851
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.687586,
+     15.6987,
+     1870
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.687372,
+     15.698208,
+     1887
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.687151,
+     15.697535,
+     1905
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.687,
+     15.69681,
+     1921
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.686971,
+     15.696137,
+     1931
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.686958,
+     15.695355,
+     1936
+    ],
+    [
+     "Zwischenpunkt 60",
+     47.687278,
+     15.694814,
+     1947
+    ],
+    [
+     "Zwischenpunkt 61",
+     47.687557,
+     15.694237,
+     1958
+    ],
+    [
+     "Zwischenpunkt 62",
+     47.687884,
+     15.693559,
+     1966
+    ],
+    [
+     "Zwischenpunkt 63",
+     47.688201,
+     15.692893,
+     1972
+    ],
+    [
+     "Zwischenpunkt 64",
+     47.688354,
+     15.691992,
+     1979
+    ],
+    [
+     "Zwischenpunkt 65",
+     47.688515,
+     15.691148,
+     1988
+    ],
+    [
+     "Zwischenpunkt 66",
+     47.688649,
+     15.690351,
+     1996
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1480,
+    1603,
+    1655,
+    1710
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_WILDES_GAMSECK": {
+   "punkte": [
+    [
+     "Nasskamm",
+     47.71148,
+     15.66426,
+     1209
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.711093,
+     15.665194,
+     1216
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.710623,
+     15.666038,
+     1225
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.710617,
+     15.666889,
+     1230
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.710523,
+     15.667927,
+     1233
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.710334,
+     15.668893,
+     1250
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.70967,
+     15.669695,
+     1262
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.709096,
+     15.670347,
+     1269
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.708664,
+     15.67106,
+     1281
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.708114,
+     15.671145,
+     1290
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.707337,
+     15.67096,
+     1298
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.70685,
+     15.670222,
+     1305
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.706485,
+     15.669802,
+     1309
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.706674,
+     15.670257,
+     1316
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.705834,
+     15.670065,
+     1321
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.705366,
+     15.669635,
+     1331
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.704869,
+     15.669465,
+     1328
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.704234,
+     15.669011,
+     1336
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.703672,
+     15.668963,
+     1345
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.703162,
+     15.668954,
+     1359
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.702658,
+     15.668891,
+     1375
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.702142,
+     15.66885,
+     1392
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.701582,
+     15.668646,
+     1414
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.701229,
+     15.668752,
+     1428
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.70082,
+     15.668703,
+     1449
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.700343,
+     15.6683,
+     1473
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.700014,
+     15.668305,
+     1487
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.700019,
+     15.669065,
+     1503
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.700229,
+     15.669847,
+     1526
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.700372,
+     15.670491,
+     1542
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.700443,
+     15.671089,
+     1559
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.700237,
+     15.671788,
+     1572
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.700172,
+     15.672379,
+     1586
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.700068,
+     15.673131,
+     1608
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.700001,
+     15.67385,
+     1626
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.699917,
+     15.674376,
+     1642
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.699695,
+     15.675009,
+     1662
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.699795,
+     15.675685,
+     1672
+    ],
+    [
+     "Einstieg am Felsgrat",
+     47.699632,
+     15.676076,
+     1682
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.699448,
+     15.676385,
+     1694
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.699327,
+     15.676633,
+     1714
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.699208,
+     15.676931,
+     1717
+    ],
+    [
+     "Scharte nach der Schuttrinne",
+     47.699252,
+     15.677042,
+     1722
+    ],
+    [
+     "Unter dem Kamin",
+     47.698998,
+     15.677079,
+     1753
+    ],
+    [
+     "Band über dem Kamin",
+     47.698969,
+     15.677411,
+     1788
+    ],
+    [
+     "Blockiger Turm",
+     47.699005,
+     15.677762,
+     1822
+    ],
+    [
+     "Scharte nach dem blockigen Turm",
+     47.698955,
+     15.677928,
+     1827
+    ],
+    [
+     "Ausstieg auf die Hochfläche",
+     47.698896,
+     15.67836,
+     1850
+    ],
+    [
+     "Gamseck",
+     47.698937,
+     15.678725,
+     1856
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.698451,
+     15.678959,
+     1854
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.698023,
+     15.679274,
+     1854
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.697578,
+     15.679495,
+     1854
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.697024,
+     15.679737,
+     1842
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.696609,
+     15.679467,
+     1845
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.696181,
+     15.679208,
+     1848
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.695577,
+     15.679168,
+     1850
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.695214,
+     15.679598,
+     1860
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.694455,
+     15.680618,
+     1881
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.693601,
+     15.68147,
+     1902
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.692613,
+     15.682577,
+     1911
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.691817,
+     15.683737,
+     1926
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.691259,
+     15.684586,
+     1939
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.69056,
+     15.685769,
+     1959
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.69015,
+     15.686382,
+     1972
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.689702,
+     15.687044,
+     1987
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.689514,
+     15.687924,
+     2000
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.689174,
+     15.688874,
+     2004
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1682,
+    1722,
+    1753,
+    1788,
+    1822,
+    1827,
+    1850,
+    1856
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_INTHALERBAND": {
+   "punkte": [
+    [
+     "Nasskamm",
+     47.71148,
+     15.66426,
+     1209
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.711093,
+     15.665194,
+     1216
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.710623,
+     15.666038,
+     1225
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.710617,
+     15.666889,
+     1230
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.710523,
+     15.667927,
+     1233
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.710334,
+     15.668893,
+     1250
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.70967,
+     15.669695,
+     1262
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.709096,
+     15.670347,
+     1269
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.708664,
+     15.67106,
+     1281
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.708114,
+     15.671145,
+     1290
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.707337,
+     15.67096,
+     1298
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.70685,
+     15.670222,
+     1305
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.706485,
+     15.669802,
+     1309
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.706674,
+     15.670257,
+     1316
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.705834,
+     15.670065,
+     1321
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.705366,
+     15.669635,
+     1331
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.704869,
+     15.669465,
+     1328
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.704234,
+     15.669011,
+     1336
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.703672,
+     15.668963,
+     1345
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.703162,
+     15.668954,
+     1359
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.702658,
+     15.668891,
+     1375
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.702142,
+     15.66885,
+     1392
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.701582,
+     15.668646,
+     1414
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.701229,
+     15.668752,
+     1428
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.70082,
+     15.668703,
+     1449
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.700343,
+     15.6683,
+     1473
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.700014,
+     15.668305,
+     1487
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.700019,
+     15.669065,
+     1503
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.700229,
+     15.669847,
+     1526
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.700372,
+     15.670491,
+     1542
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.700443,
+     15.671089,
+     1559
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.700237,
+     15.671788,
+     1572
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.700172,
+     15.672379,
+     1586
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.700068,
+     15.673131,
+     1608
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.700001,
+     15.67385,
+     1626
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.699917,
+     15.674376,
+     1642
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.699695,
+     15.675009,
+     1662
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.699795,
+     15.675685,
+     1672
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.699632,
+     15.676076,
+     1682
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.699686,
+     15.676771,
+     1667
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.699719,
+     15.677451,
+     1652
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.699992,
+     15.678095,
+     1638
+    ],
+    [
+     "Wandfuß unter dem Wilden Gamseck",
+     47.700243,
+     15.678829,
+     1627
+    ],
+    [
+     "Einstiegstafel vor der Schlucht",
+     47.69995,
+     15.67884,
+     1663
+    ],
+    [
+     "Rasige Einbuchtung",
+     47.699899,
+     15.678999,
+     1682
+    ],
+    [
+     "Nische über den Platten",
+     47.699819,
+     15.679077,
+     1705
+    ],
+    [
+     "Steigbuch am breiten Band",
+     47.70012,
+     15.679629,
+     1714
+    ],
+    [
+     "Über dem Spannaglriss",
+     47.700028,
+     15.679675,
+     1761
+    ],
+    [
+     "Markantes Felsentor",
+     47.699745,
+     15.679585,
+     1815
+    ],
+    [
+     "Zwischenpunkt auf der Hochfläche",
+     47.699591,
+     15.679701,
+     1843
+    ],
+    [
+     "Gamseck",
+     47.698937,
+     15.678725,
+     1856
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.698451,
+     15.678959,
+     1854
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.698023,
+     15.679274,
+     1854
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.697578,
+     15.679495,
+     1854
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.697024,
+     15.679737,
+     1842
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.696609,
+     15.679467,
+     1845
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.696181,
+     15.679208,
+     1848
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.695577,
+     15.679168,
+     1850
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.695214,
+     15.679598,
+     1860
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.694455,
+     15.680618,
+     1881
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.693601,
+     15.68147,
+     1902
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.692613,
+     15.682577,
+     1911
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.691817,
+     15.683737,
+     1926
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.691259,
+     15.684586,
+     1939
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.69056,
+     15.685769,
+     1959
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.69015,
+     15.686382,
+     1972
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.689702,
+     15.687044,
+     1987
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.689514,
+     15.687924,
+     2000
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.689174,
+     15.688874,
+     2004
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1663,
+    1682,
+    1705,
+    1714,
+    1761,
+    1815
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_KAHLMAEUERGRAT": {
+   "punkte": [
+    [
+     "Nasskamm",
+     47.71148,
+     15.66426,
+     1209
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.711093,
+     15.665194,
+     1216
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.710623,
+     15.666038,
+     1225
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.710617,
+     15.666889,
+     1230
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.710523,
+     15.667927,
+     1233
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.710334,
+     15.668893,
+     1250
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.70967,
+     15.669695,
+     1262
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.709096,
+     15.670347,
+     1269
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.708664,
+     15.67106,
+     1281
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.708114,
+     15.671145,
+     1290
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.707337,
+     15.67096,
+     1298
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.70685,
+     15.670222,
+     1305
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.706485,
+     15.669802,
+     1309
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.706674,
+     15.670257,
+     1316
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.705834,
+     15.670065,
+     1321
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.705366,
+     15.669635,
+     1331
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.704869,
+     15.669465,
+     1328
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.704234,
+     15.669011,
+     1336
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.703672,
+     15.668963,
+     1345
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.703162,
+     15.668954,
+     1359
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.702658,
+     15.668891,
+     1375
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.702142,
+     15.66885,
+     1392
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.701582,
+     15.668646,
+     1414
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.701229,
+     15.668752,
+     1428
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.70082,
+     15.668703,
+     1449
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.700343,
+     15.6683,
+     1473
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.700014,
+     15.668305,
+     1487
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.700019,
+     15.669065,
+     1503
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.700229,
+     15.669847,
+     1526
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.700372,
+     15.670491,
+     1542
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.700443,
+     15.671089,
+     1559
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.700237,
+     15.671788,
+     1572
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.700172,
+     15.672379,
+     1586
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.700068,
+     15.673131,
+     1608
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.700001,
+     15.67385,
+     1626
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.699917,
+     15.674376,
+     1642
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.699695,
+     15.675009,
+     1662
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.699795,
+     15.675685,
+     1672
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.699632,
+     15.676076,
+     1682
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.699686,
+     15.676771,
+     1667
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.699719,
+     15.677451,
+     1652
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.699992,
+     15.678095,
+     1638
+    ],
+    [
+     "Wandfuß unter dem Wilden Gamseck",
+     47.700243,
+     15.678829,
+     1627
+    ],
+    [
+     "Punkt am Wandfuß",
+     47.70051,
+     15.679339,
+     1624
+    ],
+    [
+     "Punkt am Wandfuß 2",
+     47.701013,
+     15.679804,
+     1604
+    ],
+    [
+     "Rasiger Vorsprung am Einstieg",
+     47.701321,
+     15.680099,
+     1605
+    ],
+    [
+     "Latschenbusch am Grat",
+     47.701249,
+     15.680273,
+     1625
+    ],
+    [
+     "Gratschneide über der Rinne",
+     47.70094,
+     15.680253,
+     1665
+    ],
+    [
+     "Unter dem Kamin",
+     47.700716,
+     15.680175,
+     1691
+    ],
+    [
+     "Steigbuch über dem Kamin",
+     47.700589,
+     15.680194,
+     1722
+    ],
+    [
+     "Zwischenpunkt am Grat",
+     47.700463,
+     15.680171,
+     1744
+    ],
+    [
+     "Kleine Höhle",
+     47.700336,
+     15.680128,
+     1761
+    ],
+    [
+     "Felsentor",
+     47.700154,
+     15.680022,
+     1800
+    ],
+    [
+     "Ausstieg auf die Hochfläche",
+     47.699916,
+     15.679956,
+     1832
+    ],
+    [
+     "Gamseck",
+     47.698937,
+     15.678725,
+     1856
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.698451,
+     15.678959,
+     1854
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.698023,
+     15.679274,
+     1854
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.697578,
+     15.679495,
+     1854
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.697024,
+     15.679737,
+     1842
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.696609,
+     15.679467,
+     1845
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.696181,
+     15.679208,
+     1848
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.695577,
+     15.679168,
+     1850
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.695214,
+     15.679598,
+     1860
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.694455,
+     15.680618,
+     1881
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.693601,
+     15.68147,
+     1902
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.692613,
+     15.682577,
+     1911
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.691817,
+     15.683737,
+     1926
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.691259,
+     15.684586,
+     1939
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.69056,
+     15.685769,
+     1959
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.69015,
+     15.686382,
+     1972
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.689702,
+     15.687044,
+     1987
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.689514,
+     15.687924,
+     2000
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.689174,
+     15.688874,
+     2004
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1605,
+    1625,
+    1665,
+    1691,
+    1722,
+    1761,
+    1800,
+    1832
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_TURNERBERGSTEIGERWEG": {
+   "punkte": [
+    [
+     "Nasskamm",
+     47.71148,
+     15.66426,
+     1209
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.711093,
+     15.665194,
+     1216
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.710623,
+     15.666038,
+     1225
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.710617,
+     15.666889,
+     1230
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.710523,
+     15.667927,
+     1233
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.710334,
+     15.668893,
+     1250
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.70967,
+     15.669695,
+     1262
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.709096,
+     15.670347,
+     1269
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.708664,
+     15.67106,
+     1281
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.708114,
+     15.671145,
+     1290
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.707337,
+     15.67096,
+     1298
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.70685,
+     15.670222,
+     1305
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.706485,
+     15.669802,
+     1309
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.706674,
+     15.670257,
+     1316
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.705834,
+     15.670065,
+     1321
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.705366,
+     15.669635,
+     1331
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.704869,
+     15.669465,
+     1328
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.704234,
+     15.669011,
+     1336
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.703672,
+     15.668963,
+     1345
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.703162,
+     15.668954,
+     1359
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.702658,
+     15.668891,
+     1375
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.702142,
+     15.66885,
+     1392
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.701582,
+     15.668646,
+     1414
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.701229,
+     15.668752,
+     1428
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.70082,
+     15.668703,
+     1449
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.700343,
+     15.6683,
+     1473
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.700014,
+     15.668305,
+     1487
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.700019,
+     15.669065,
+     1503
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.700229,
+     15.669847,
+     1526
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.700372,
+     15.670491,
+     1542
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.700443,
+     15.671089,
+     1559
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.700237,
+     15.671788,
+     1572
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.700172,
+     15.672379,
+     1586
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.700068,
+     15.673131,
+     1608
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.700001,
+     15.67385,
+     1626
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.699917,
+     15.674376,
+     1642
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.699695,
+     15.675009,
+     1662
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.699795,
+     15.675685,
+     1672
+    ],
+    [
+     "Einstieg des Wilden Gamsecks",
+     47.699632,
+     15.676076,
+     1682
+    ],
+    [
+     "Schuttfeld",
+     47.698975,
+     15.676345,
+     1673
+    ],
+    [
+     "Fuß des Felssporns mit Gedenktafel",
+     47.69856,
+     15.67629,
+     1661
+    ],
+    [
+     "Gratschneide",
+     47.69848,
+     15.676489,
+     1705
+    ],
+    [
+     "Felsturm am Grat",
+     47.698591,
+     15.676607,
+     1719
+    ],
+    [
+     "Scharte hinter dem Turm",
+     47.698658,
+     15.676774,
+     1728
+    ],
+    [
+     "Nische mit Steigbuch",
+     47.698607,
+     15.677023,
+     1761
+    ],
+    [
+     "Über dem überhängenden Kamin",
+     47.698544,
+     15.677106,
+     1773
+    ],
+    [
+     "Kleiner Felsgrat",
+     47.698531,
+     15.677406,
+     1799
+    ],
+    [
+     "Ausstieg auf die Hochfläche",
+     47.698618,
+     15.677807,
+     1814
+    ],
+    [
+     "Gamseck",
+     47.698937,
+     15.678725,
+     1856
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.698451,
+     15.678959,
+     1854
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.698023,
+     15.679274,
+     1854
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.697578,
+     15.679495,
+     1854
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.697024,
+     15.679737,
+     1842
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.696609,
+     15.679467,
+     1845
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.696181,
+     15.679208,
+     1848
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.695577,
+     15.679168,
+     1850
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.695214,
+     15.679598,
+     1860
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.694455,
+     15.680618,
+     1881
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.693601,
+     15.68147,
+     1902
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.692613,
+     15.682577,
+     1911
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.691817,
+     15.683737,
+     1926
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.691259,
+     15.684586,
+     1939
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.69056,
+     15.685769,
+     1959
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.69015,
+     15.686382,
+     1972
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.689702,
+     15.687044,
+     1987
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.689514,
+     15.687924,
+     2000
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.689174,
+     15.688874,
+     2004
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1661,
+    1719,
+    1728,
+    1761,
+    1773,
+    1799,
+    1814
+   ]
+  },
+  "MM_NEU_HEUKUPPE_RAX_BERGSTEIGERKLUBWEG": {
+   "punkte": [
+    [
+     "Almgasthof Moassa",
+     47.67753,
+     15.67349,
+     1170
+    ],
+    [
+     "Zwischenpunkt 1",
+     47.677849,
+     15.673046,
+     1170
+    ],
+    [
+     "Zwischenpunkt 2",
+     47.678232,
+     15.67324,
+     1181
+    ],
+    [
+     "Zwischenpunkt 3",
+     47.678601,
+     15.673521,
+     1192
+    ],
+    [
+     "Zwischenpunkt 4",
+     47.67927,
+     15.675003,
+     1245
+    ],
+    [
+     "Zwischenpunkt 5",
+     47.680427,
+     15.677442,
+     1286
+    ],
+    [
+     "Zwischenpunkt 6",
+     47.68073,
+     15.678005,
+     1291
+    ],
+    [
+     "Zwischenpunkt 7",
+     47.6813,
+     15.679142,
+     1319
+    ],
+    [
+     "Zwischenpunkt 8",
+     47.681695,
+     15.679512,
+     1336
+    ],
+    [
+     "Zwischenpunkt 9",
+     47.682088,
+     15.679378,
+     1348
+    ],
+    [
+     "Zwischenpunkt 10",
+     47.682551,
+     15.679688,
+     1355
+    ],
+    [
+     "Zwischenpunkt 11",
+     47.682912,
+     15.679438,
+     1362
+    ],
+    [
+     "Zwischenpunkt 12",
+     47.683577,
+     15.678878,
+     1377
+    ],
+    [
+     "Zwischenpunkt 13",
+     47.684086,
+     15.678683,
+     1389
+    ],
+    [
+     "Zwischenpunkt 14",
+     47.684531,
+     15.678369,
+     1400
+    ],
+    [
+     "Zwischenpunkt 15",
+     47.685018,
+     15.6784,
+     1410
+    ],
+    [
+     "Zwischenpunkt 16",
+     47.685493,
+     15.678467,
+     1419
+    ],
+    [
+     "Zwischenpunkt 17",
+     47.686063,
+     15.678253,
+     1432
+    ],
+    [
+     "Zwischenpunkt 18",
+     47.686163,
+     15.678408,
+     1440
+    ],
+    [
+     "Zwischenpunkt 19",
+     47.685846,
+     15.678882,
+     1447
+    ],
+    [
+     "Zwischenpunkt 20",
+     47.686261,
+     15.678848,
+     1459
+    ],
+    [
+     "Zwischenpunkt 21",
+     47.68663,
+     15.67854,
+     1467
+    ],
+    [
+     "Zwischenpunkt 22",
+     47.686936,
+     15.677988,
+     1476
+    ],
+    [
+     "Zwischenpunkt 23",
+     47.687276,
+     15.677932,
+     1488
+    ],
+    [
+     "Zwischenpunkt 24",
+     47.687785,
+     15.677827,
+     1490
+    ],
+    [
+     "Zwischenpunkt 25",
+     47.688232,
+     15.677844,
+     1485
+    ],
+    [
+     "Zwischenpunkt 26",
+     47.688674,
+     15.677607,
+     1487
+    ],
+    [
+     "Zwischenpunkt 27",
+     47.688985,
+     15.677171,
+     1486
+    ],
+    [
+     "Zwischenpunkt 28",
+     47.689439,
+     15.676886,
+     1488
+    ],
+    [
+     "Zwischenpunkt 29",
+     47.689771,
+     15.676358,
+     1491
+    ],
+    [
+     "Zwischenpunkt 30",
+     47.689698,
+     15.675655,
+     1499
+    ],
+    [
+     "Zwischenpunkt 31",
+     47.68998,
+     15.675341,
+     1519
+    ],
+    [
+     "Zwischenpunkt 32",
+     47.690199,
+     15.674935,
+     1540
+    ],
+    [
+     "Zwischenpunkt 33",
+     47.690427,
+     15.675521,
+     1552
+    ],
+    [
+     "Zwischenpunkt 34",
+     47.690531,
+     15.674839,
+     1568
+    ],
+    [
+     "Zwischenpunkt 35",
+     47.690735,
+     15.674506,
+     1592
+    ],
+    [
+     "Zwischenpunkt 36",
+     47.690994,
+     15.67392,
+     1608
+    ],
+    [
+     "Zwischenpunkt 37",
+     47.691363,
+     15.673551,
+     1624
+    ],
+    [
+     "Unter den steinernen Manndln",
+     47.691833,
+     15.673867,
+     1644
+    ],
+    [
+     "Kessel",
+     47.692428,
+     15.67284,
+     1551
+    ],
+    [
+     "Kessel 2",
+     47.692793,
+     15.671867,
+     1496
+    ],
+    [
+     "Um den Gratfuß",
+     47.693081,
+     15.671382,
+     1483
+    ],
+    [
+     "Wo die Latschen den Fels erreichen",
+     47.69332,
+     15.671474,
+     1504
+    ],
+    [
+     "Nische mit markantem Felskopf",
+     47.693492,
+     15.671423,
+     1533
+    ],
+    [
+     "Rasiger Absatz",
+     47.693581,
+     15.671567,
+     1560
+    ],
+    [
+     "Breites Schuttband",
+     47.693658,
+     15.671754,
+     1586
+    ],
+    [
+     "Felsturm mit Abseilhaken",
+     47.693708,
+     15.671857,
+     1601
+    ],
+    [
+     "Scharte nach dem Felsturm",
+     47.693707,
+     15.672079,
+     1611
+    ],
+    [
+     "Felsband über dem Riss",
+     47.693615,
+     15.672322,
+     1623
+    ],
+    [
+     "Gratscharte mit Felskopf",
+     47.693793,
+     15.67268,
+     1642
+    ],
+    [
+     "Felsenfenster",
+     47.693579,
+     15.673388,
+     1681
+    ],
+    [
+     "Oberster Altenbergersteig",
+     47.693433,
+     15.674319,
+     1702
+    ],
+    [
+     "Zwischenpunkt 38",
+     47.693077,
+     15.674805,
+     1711
+    ],
+    [
+     "Zwischenpunkt 39",
+     47.692625,
+     15.675374,
+     1726
+    ],
+    [
+     "Zwischenpunkt 40",
+     47.692878,
+     15.675601,
+     1742
+    ],
+    [
+     "Zwischenpunkt 41",
+     47.692989,
+     15.676033,
+     1763
+    ],
+    [
+     "Zwischenpunkt 42",
+     47.693099,
+     15.676678,
+     1778
+    ],
+    [
+     "Zwischenpunkt 43",
+     47.693245,
+     15.677311,
+     1794
+    ],
+    [
+     "Zwischenpunkt 44",
+     47.693191,
+     15.678007,
+     1810
+    ],
+    [
+     "Zwischenpunkt 45",
+     47.693546,
+     15.677585,
+     1827
+    ],
+    [
+     "Zwischenpunkt 46",
+     47.693629,
+     15.678097,
+     1839
+    ],
+    [
+     "Zwischenpunkt 47",
+     47.693977,
+     15.678516,
+     1848
+    ],
+    [
+     "Zwischenpunkt 48",
+     47.69457,
+     15.678828,
+     1851
+    ],
+    [
+     "Zwischenpunkt 49",
+     47.695273,
+     15.679038,
+     1850
+    ],
+    [
+     "Gamseckweg auf der Hochfläche",
+     47.695577,
+     15.679168,
+     1850
+    ],
+    [
+     "Zwischenpunkt 50",
+     47.695214,
+     15.679598,
+     1860
+    ],
+    [
+     "Zwischenpunkt 51",
+     47.694455,
+     15.680618,
+     1881
+    ],
+    [
+     "Zwischenpunkt 52",
+     47.693601,
+     15.68147,
+     1902
+    ],
+    [
+     "Zwischenpunkt 53",
+     47.692613,
+     15.682577,
+     1911
+    ],
+    [
+     "Zwischenpunkt 54",
+     47.691817,
+     15.683737,
+     1926
+    ],
+    [
+     "Zwischenpunkt 55",
+     47.691259,
+     15.684586,
+     1939
+    ],
+    [
+     "Zwischenpunkt 56",
+     47.69056,
+     15.685769,
+     1959
+    ],
+    [
+     "Zwischenpunkt 57",
+     47.69015,
+     15.686382,
+     1972
+    ],
+    [
+     "Zwischenpunkt 58",
+     47.689702,
+     15.687044,
+     1987
+    ],
+    [
+     "Zwischenpunkt 59",
+     47.689514,
+     15.687924,
+     2000
+    ],
+    [
+     "Zwischenpunkt 60",
+     47.689174,
+     15.688874,
+     2004
+    ],
+    [
+     "Gipfel Heukuppe",
+     47.688986,
+     15.689473,
+     2006
+    ]
+   ],
+   "enden": [
+    1504,
+    1533,
+    1560,
+    1586,
+    1601,
+    1611,
+    1623,
+    1642,
+    1681,
+    1702
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lage auf die Wege der Landkarte (OpenStreetMap) und auf Grate und Rinnen im 1-m-Geländemodell gelegt, nach dem Führer „Leichte Klettertouren Steirische Raxseite“",
+ "offen_punkte": [
+  "Gestein nach https://austria-forum.org/af/AustriaWiki/Rax und den Erläuterungen zur Geologischen Karte des Rax-Gebiets 1936 (opac.geologie.ac.at), Wettersteinkalk auf einem Sockel aus Werfener Schichten. Die Obergrenze des Sockels ist geschätzt.",
+  "Baumgrenze 1600 m, Latschen bis rund 1950 m. Die Krummholzstufe beginnt auf der Rax bei rund 1550 m und reicht bis etwa 1910 m (Mitteilungen Naturwiss. Verein Steiermark 100, zobodat.at).",
+  "Schneegrenze 2750 m ist geschätzt nach der geografischen Breite, auf der Rax liegt kein Gletscher.",
+  "Kahlmäuergrat und Inthalerband liegen nach dem Führer links (nordöstlich) vom Wilden Gamseck über dem Reißtal, die Recherche hatte sie rechts davon. Der Verlauf in der Wand ist geschätzt, der Einstieg des Inthalerbands stammt aus OpenStreetMap.",
+  "Turnerbergsteigerweg nach dem Führer 50 m rechts vom Einstieg des Wilden Gamsecks, der Punkt in OpenStreetMap liegt 700 m weiter südwestlich und passt nicht zur Beschreibung.",
+  "Bergsteigerklubweg liegt am Grat der Altenberger Wand. Er beginnt beim Almgasthof Moassa im Altenberger Tal statt am Nasskamm, weil der Altenbergersteig von dort kommt. Höhen dadurch rund 150 m tiefer als in der Recherche.",
+  "Der Nasskamm liegt bei 47.7115, 15.6643 (Wegweiser in OpenStreetMap), die Recherche hatte ihn 1,6 km zu weit südlich."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "folgt_route": {
+  "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG": null,
+  "MM_NEU_HEUKUPPE_RAX_ABSTIEG": "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG"
+ },
+ "lager_wert": {
+  "Karl-Ludwig-Haus": 3,
+  "Waxriegelhaus": 3
+ },
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_HEUKUPPE_RAX_BERGSTEIGERKLUBWEG",
+   "abschnitt": "Knapp links des Grates zur Nische",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Der Abschnitt läuft neben der Gratschneide, sonst springt die Linie auf ein entferntes Gratfeld"
+  },
+  {
+   "route": "MM_NEU_HEUKUPPE_RAX_KAHLMAEUERGRAT",
+   "abschnitt": "Stufen und rechte Gratflanke",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Der Abschnitt läuft neben der Gratschneide, sonst springt die Linie auf ein entferntes Gratfeld"
+  }
+ ]
+}
