@@ -8,10 +8,12 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 201.1 | Mount Fairweather | 198 | 78.385 | 11, 5 | 22 | ja, ja | 13 Punkte auf 4 Routen, bis 900 m daneben. In der Kartenliste lag der Quincy Adams 4,4 km falsch, berichtigt | Höhen ArcticDEM, Gipfel 4.668 statt 4.671 m. Schiefer, sehr brüchig. Alle Linien geschätzt, es gibt dort keine Wege in der Landkarte |
 | 200.1 | Mount Logan und King Peak | 808 | 236.245 | 21, 4 | 35,5 | ja, ja | 75 von 102 Punkten gerückt, der weiteste 2,3 km. Südsüdwestgrat lag 4 km daneben, vier Lager auf falschen Graten | Höhen ArcticDEM 99 %, Gipfel 5.953 statt 5.959 m. Granodiorit. Zehn Nebengipfel benannt. Nordseite und King Peak folgen den geschätzten Lagen |
 | 203.1 | Mount Blackburn | 272 | 81.791 | 11, 2 | 10,9 | ja, ja | 4 von 11 Routen deutlich neu gelegt, der Einstieg der Ostflanke lag 5 km daneben, Hauptgipfel 250 m | Höhen Alaska-Radar 5 m, Gipfel 4.987 statt 4.996 m. Granit im Kern eines alten Vulkans, kein junger Aschekegel. Kurzes gerades Stück der Grenze auf dem Kennicott-Gletscher |
+| 244.1 | Tasermiut (Nalumasortoq, Hermelnbjerg, Ulamertorsuaq, Ketil) | 148 | 71.958 | 28, 6 | 25 | ja, ja | alle 28 Linien neu gesetzt, 4 grob falsch. Hermelnbjerg lag in der Liste 4 km daneben, berichtigt | ohne Agdlerussakasit. Westwandrouten des Ulamertorsuaq enden auf dem Westgipfel. Senkrechte Wände an Nalumasortoq und Ketil sind in den Höhen geglättet |
+| 209.1 | Auyuittuq (Thor, Asgard, Odin, Tête Blanche) | 324 | 119.192 | 32, 8 | 40,5 | ja, ja | alle 32 Linien neu gesetzt. Beide Asgard-Türme 250 bis 400 m, Thor 530 m daneben, zwei Routen vertauscht. Liste berichtigt | In der Westwand des Thor fehlt den Höhen ein Stück von 600 mal 400 m, dort ist die Wand geschätzt. Parkhütten fehlen |
 
 ## Hängt
 
-Bisher keine.
+- **Agdlerussakasit** (gehört laut Liste zu 244.1) steht laut Recherche rund 26 km südlich am Torssukatak-Sund und passt nicht auf die Karte Tasermiut. Er braucht ein eigenes Stück, siehe Frage 1.
 
 ## Fehler im Programm
 
@@ -20,9 +22,11 @@ Bisher keine.
 | ArcticDEM und REMA zählen die Höhe nicht über dem Meer | Karten in Grönland lagen 44 m zu hoch, Ellesmere 24 m, Antarktis ebenso betroffen | wird an jeder Karte mit den 30-m-Höhen auf Meereshöhe berichtigt, gemessen an vier Bergen |
 | Das Alaska-Radar meldet auch in Kanada volle Deckung, ist dort aber nur grob aufgefüllt, und hat am Saint Elias ein kaputtes Stück | verwaschene Nordwände, Stufen | diese Karten nehmen nur ArcticDEM (Schalter `hoehen`), im Programm nicht geändert |
 | ArcticDEM hat am Logan zwei rechteckige Stücke, die bis 1.000 m falsch liegen | falsche Südwand | neuer Schalter `quelle_ohne`, dort füllt die nächste Quelle. Die Karte Logan ist schon richtig gebaut |
+| `lagen.py gipfel` bricht ab, wenn Gipfel der Landkarte nur teils eine Höhe haben | Gipfel von Hand geprüft | behoben |
 | `lagen.py rechnen` überdeckt von Hand gesetzte Punkte ohne Meldung | gesetzte Lagen gehen verloren | wird umgangen, steht als Hinweis im Auftrag der Agenten |
 | Für Baffin und Ellesmere fehlten die Gletscherdaten | Karten ohne Eis | die richtigen Gletscherdaten sind eingetragen |
 
 ## Fragen mit Vorschlag
 
-Bisher keine.
+1. **Eigenes Stück für Agdlerussakasit?** Der Berg mit der Thumbnail-Wand steht weit weg von den anderen vier. Vorschlag: ein eigenes kleines Stück anlegen, seine Lage vorher am Höhenmodell prüfen.
+2. **Höhe des Ketil?** Die Liste sagt 1.715 m, Landkarten nennen 2.003 m, gemessen sind 1.747 m. Gebaut ist der Messwert, die Soll-Höhe der Karte ist dafür auf 1.747 gesetzt. Vorschlag: so lassen.

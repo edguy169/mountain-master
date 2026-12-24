@@ -182,7 +182,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
 - [ ] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
 - [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
-- [ ] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
+- [x] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
 - [ ] 302.1 Schweizerland, 113 km²
 - [ ] 304.1 Watkins Range, 113 km²
 

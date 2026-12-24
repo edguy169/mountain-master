@@ -1,0 +1,1220 @@
+{
+ "nr": 196,
+ "name": "Südgrönland, Tasermiut",
+ "ordner": "massiv_196_suedgroenland_tasermiut",
+ "stueck": "244.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  196
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32623,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 5,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8
+ ],
+ "baumgrenze": 100,
+ "schneegrenze": 1200,
+ "hauptwind_grad": 269,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Nalumasortoq",
+   "lat": 60.38508,
+   "lon": -44.46483,
+   "z": 2046,
+   "id": "OBJ_ARCTIC_GREENLAND_NALUMASORTOQ",
+   "suche_m": 150
+  },
+  {
+   "name": "Hermelnbjerg",
+   "lat": 60.35428,
+   "lon": -44.44323,
+   "z": 1912,
+   "id": "OBJ_ARCTIC_GREENLAND_HERMELNBJERG",
+   "suche_m": 150
+  },
+  {
+   "name": "Ulamertorsuaq",
+   "lat": 60.36691,
+   "lon": -44.51653,
+   "z": 1831,
+   "id": "OBJ_ARCTIC_GREENLAND_ULAMERTORSUAQ",
+   "suche_m": 150
+  },
+  {
+   "name": "Ketil",
+   "lat": 60.41031,
+   "lon": -44.50018,
+   "z": 1747,
+   "id": "OBJ_ARCTIC_GREENLAND_KETIL",
+   "suche_m": 150,
+   "lage": "Höhe aus ArcticDEM. Die Kartenliste nennt 1715 m, Landkarten nennen 2003 m, diese Höhe gibt es in keinem der beiden Höhenmodelle"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Ulamertorsuaq, Südostwand 2": 7,
+  "e03a032": 4
+ },
+ "hinweise_hoehen": [
+  "Höhen: ArcticDEM v4.1, Polar Geospatial Center (CC BY 4.0), auf Meereshöhe berichtigt",
+  "Meereshöhe abgeglichen mit Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 700,
+ "res": 5,
+ "routen_korrektur": [
+  {
+   "route": "ROUTE_ULAMERTORSUAQ_SOUTH_FACE_MOBY_DICK",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet auf dem Westgipfel über der großen Westwand (im Höhenmodell rund 1640 m). Der höchste Punkt des Bergs liegt 1,7 km weiter südöstlich"
+  },
+  {
+   "route": "MM_NEU_ULAMERTORSUAQ_ABSTIEG",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet auf dem Westgipfel über der großen Westwand (im Höhenmodell rund 1640 m). Der höchste Punkt des Bergs liegt 1,7 km weiter südöstlich"
+  },
+  {
+   "route": "ROUTE_ULAMERTORSUAQ_WAR_AND_POETRY",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet auf dem Westgipfel über der großen Westwand (im Höhenmodell rund 1640 m). Der höchste Punkt des Bergs liegt 1,7 km weiter südöstlich"
+  },
+  {
+   "route": "MM_NEU_ULAMERTORSUAQ_NORDWEST_1978",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet auf dem Westgipfel über der großen Westwand (im Höhenmodell rund 1640 m). Der höchste Punkt des Bergs liegt 1,7 km weiter südöstlich"
+  },
+  {
+   "route": "MM_NEU_ULAMERTORSUAQ_PITERAQ",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet auf dem Westgipfel über der großen Westwand (im Höhenmodell rund 1640 m). Der höchste Punkt des Bergs liegt 1,7 km weiter südöstlich"
+  },
+  {
+   "route": "MM_NEU_ULAMERTORSUAQ_QUAJANAQ",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Route endet auf dem Westgipfel über der großen Westwand (im Höhenmodell rund 1640 m). Der höchste Punkt des Bergs liegt 1,7 km weiter südöstlich"
+  }
+ ],
+ "orte_korrektur": {
+  "Nalumasortoq|Lager am Wandfuß": {
+   "lat": 60.3815,
+   "lon": -44.479,
+   "z": 897
+  },
+  "Ketil|Lager am Wandfuß": {
+   "lat": 60.4212,
+   "lon": -44.5225,
+   "z": 565
+  },
+  "Ulamertorsuaq|Lager am Wandfuß": {
+   "lat": 60.3762,
+   "lon": -44.5565,
+   "z": 587
+  },
+  "Hermelnbjerg|Lager am Wandfuß": {
+   "lat": 60.37391,
+   "lon": -44.43754,
+   "z": 1097
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_HERMELNBJERG_FIRST_ASCENT_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Gletscher unter dem Grat",
+     60.37391,
+     -44.43754,
+     1097
+    ],
+    [
+     "Scharte im Nordostgrat",
+     60.3625,
+     -44.433,
+     1265
+    ],
+    [
+     "Große Rinne",
+     60.3605,
+     -44.4375,
+     1392
+    ],
+    [
+     "Unter dem Gendarm",
+     60.358,
+     -44.4412,
+     1637
+    ],
+    [
+     "Höchster Punkt",
+     60.35428,
+     -44.44323,
+     1912
+    ]
+   ],
+   "enden": [
+    1265,
+    1392,
+    1637
+   ]
+  },
+  "MM_NEU_HERMELNBJERG_RAMBLIN_MAN": {
+   "punkte": [
+    [
+     "Fuß der Nordwestwand",
+     60.36,
+     -44.4738,
+     765
+    ],
+    [
+     "Das Auge",
+     60.3593,
+     -44.4698,
+     1081
+    ],
+    [
+     "Schlüsselband",
+     60.3585,
+     -44.4668,
+     1380
+    ],
+    [
+     "Westgipfel",
+     60.3577,
+     -44.4644,
+     1800
+    ]
+   ],
+   "enden": [
+    1081,
+    1380
+   ]
+  },
+  "MM_NEU_HERMELNBJERG_FAYETTE": {
+   "punkte": [
+    [
+     "Gletscher unter der Ostwand",
+     60.35,
+     -44.4275,
+     1063
+    ],
+    [
+     "Fuß der großen Verschneidung",
+     60.35,
+     -44.4318,
+     1341
+    ],
+    [
+     "Wandbiwak",
+     60.35,
+     -44.435,
+     1513
+    ],
+    [
+     "Südgipfel",
+     60.35,
+     -44.4385,
+     1718
+    ]
+   ],
+   "enden": [
+    1341,
+    1513
+   ]
+  },
+  "MM_NEU_HERMELNBJERG_ABSTIEG": {
+   "punkte": [
+    [
+     "Scharte im Nordostgrat",
+     60.3625,
+     -44.433,
+     1265
+    ],
+    [
+     "Große Rinne",
+     60.3605,
+     -44.4375,
+     1392
+    ],
+    [
+     "Unter dem Gendarm",
+     60.358,
+     -44.4412,
+     1637
+    ],
+    [
+     "Höchster Punkt",
+     60.35428,
+     -44.44323,
+     1912
+    ]
+   ],
+   "enden": [
+    1392,
+    1637
+   ]
+  },
+  "ROUTE_KETIL_SOUTH_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Kar unter der Südwand",
+     60.4026,
+     -44.503,
+     983
+    ],
+    [
+     "Untere Kamine",
+     60.4052,
+     -44.502,
+     1171
+    ],
+    [
+     "Oberes Band",
+     60.408,
+     -44.5008,
+     1444
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1171,
+    1444
+   ]
+  },
+  "MM_NEU_KETIL_SUEDWAND_DIREKT": {
+   "punkte": [
+    [
+     "Einstieg Südwand Mitte",
+     60.4026,
+     -44.5,
+     966
+    ],
+    [
+     "Wandmitte",
+     60.4053,
+     -44.4998,
+     1217
+    ],
+    [
+     "Obere Südwand",
+     60.4082,
+     -44.4998,
+     1457
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1217,
+    1457
+   ]
+  },
+  "ROUTE_KETIL_GREAT_DIHEDRAL": {
+   "punkte": [
+    [
+     "Fuß der Westwand",
+     60.4205,
+     -44.5215,
+     612
+    ],
+    [
+     "Gabelung der Verschneidung",
+     60.4197,
+     -44.5195,
+     824
+    ],
+    [
+     "Kopf des grauen Pfeilers",
+     60.4178,
+     -44.5165,
+     1250
+    ],
+    [
+     "Grat unter dem höchsten Punkt",
+     60.4143,
+     -44.5098,
+     1471
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    824,
+    1250,
+    1471
+   ]
+  },
+  "MM_NEU_KETIL_KATALANEN": {
+   "punkte": [
+    [
+     "Fuß der Westwand rechts",
+     60.4208,
+     -44.5198,
+     637
+    ],
+    [
+     "Rechter Ast der Verschneidung",
+     60.4195,
+     -44.5178,
+     1049
+    ],
+    [
+     "Zickzackdach",
+     60.418,
+     -44.515,
+     1280
+    ],
+    [
+     "Grat der Katalanen",
+     60.4141,
+     -44.5092,
+     1420
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1049,
+    1280,
+    1420
+   ]
+  },
+  "MM_NEU_KETIL_PIOLA": {
+   "punkte": [
+    [
+     "Einstieg links der großen Verschneidung",
+     60.4188,
+     -44.5235,
+     708
+    ],
+    [
+     "Linke Wandmitte",
+     60.4172,
+     -44.519,
+     1110
+    ],
+    [
+     "Linke Oberwand",
+     60.4152,
+     -44.512,
+     1431
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1110,
+    1431
+   ]
+  },
+  "MM_NEU_KETIL_TURBO": {
+   "punkte": [
+    [
+     "Kamine links unten",
+     60.4028,
+     -44.506,
+     994
+    ],
+    [
+     "Großes Y",
+     60.4055,
+     -44.5045,
+     1192
+    ],
+    [
+     "Unter der Schlusswand",
+     60.4085,
+     -44.502,
+     1483
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1192,
+    1483
+   ]
+  },
+  "MM_NEU_KETIL_FRANZOSEN_2004": {
+   "punkte": [
+    [
+     "Einstieg Südwand rechts",
+     60.4028,
+     -44.496,
+     952
+    ],
+    [
+     "Rechte Wandmitte",
+     60.4055,
+     -44.4972,
+     1216
+    ],
+    [
+     "Rechte Oberwand",
+     60.4082,
+     -44.4985,
+     1456
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1216,
+    1456
+   ]
+  },
+  "MM_NEU_KETIL_ABSTIEG": {
+   "punkte": [
+    [
+     "Einstieg Südwand rechts",
+     60.4028,
+     -44.496,
+     952
+    ],
+    [
+     "Rechte Wandmitte",
+     60.4055,
+     -44.4972,
+     1216
+    ],
+    [
+     "Rechte Oberwand",
+     60.4082,
+     -44.4985,
+     1456
+    ],
+    [
+     "Höchster Punkt",
+     60.41031,
+     -44.50018,
+     1747
+    ]
+   ],
+   "enden": [
+    1216,
+    1456
+   ]
+  },
+  "ROUTE_NALUMASORTOQ_SOUTH_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Kar unter der Südwand",
+     60.3792,
+     -44.4672,
+     1183
+    ],
+    [
+     "Unterer Wandteil",
+     60.3803,
+     -44.464,
+     1489
+    ],
+    [
+     "Oberer Wandteil",
+     60.3816,
+     -44.4622,
+     1812
+    ],
+    [
+     "Höchster Punkt",
+     60.38508,
+     -44.46483,
+     2046
+    ]
+   ],
+   "enden": [
+    1489,
+    1812
+   ]
+  },
+  "ROUTE_NALUMASORTOQ_LEFT_PILLAR": {
+   "punkte": [
+    [
+     "Fuß des linken Pfeilers",
+     60.386,
+     -44.477,
+     1153
+    ],
+    [
+     "Unterer Pfeiler",
+     60.3861,
+     -44.4735,
+     1318
+    ],
+    [
+     "Bananenband",
+     60.3861,
+     -44.47,
+     1530
+    ],
+    [
+     "Kopf des linken Pfeilers",
+     60.3861,
+     -44.4672,
+     1815
+    ]
+   ],
+   "enden": [
+    1318,
+    1530
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_NON_CE_DUE": {
+   "punkte": [
+    [
+     "Fuß des rechten Pfeilers",
+     60.3818,
+     -44.4728,
+     1189
+    ],
+    [
+     "Schneeband unten",
+     60.3822,
+     -44.4705,
+     1357
+    ],
+    [
+     "Große Verschneidung",
+     60.3827,
+     -44.468,
+     1635
+    ],
+    [
+     "Kopf des rechten Pfeilers",
+     60.3832,
+     -44.4655,
+     1832
+    ]
+   ],
+   "enden": [
+    1357,
+    1635
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_LA_CURA": {
+   "punkte": [
+    [
+     "Einstieg unter dem mittleren Pfeiler",
+     60.3836,
+     -44.4722,
+     1361
+    ],
+    [
+     "Der Bogen",
+     60.3839,
+     -44.4703,
+     1490
+    ],
+    [
+     "Obere Südwand",
+     60.3843,
+     -44.4687,
+     1623
+    ],
+    [
+     "Kopf des mittleren Pfeilers",
+     60.3846,
+     -44.4672,
+     1766
+    ]
+   ],
+   "enden": [
+    1490,
+    1623
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_CHEESE_FINGER": {
+   "punkte": [
+    [
+     "Fuß des mittleren Pfeilers West",
+     60.3846,
+     -44.4765,
+     1082
+    ],
+    [
+     "Westseite Mitte",
+     60.3847,
+     -44.4728,
+     1321
+    ],
+    [
+     "Unter dem Pfeilerkopf",
+     60.3847,
+     -44.4695,
+     1594
+    ],
+    [
+     "Kopf des mittleren Pfeilers",
+     60.3846,
+     -44.4672,
+     1766
+    ]
+   ],
+   "enden": [
+    1321,
+    1594
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_CONSPIRACY_PLANET": {
+   "punkte": [
+    [
+     "Einstieg rechts am rechten Pfeiler",
+     60.381,
+     -44.4715,
+     1140
+    ],
+    [
+     "Wandmitte rechts",
+     60.3818,
+     -44.469,
+     1394
+    ],
+    [
+     "Oberes Dach",
+     60.3826,
+     -44.467,
+     1703
+    ],
+    [
+     "Kopf des rechten Pfeilers",
+     60.3832,
+     -44.4655,
+     1832
+    ]
+   ],
+   "enden": [
+    1394,
+    1703
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_EKSTRA_LAGRET": {
+   "punkte": [
+    [
+     "Einstieg rechts der Britenroute",
+     60.3855,
+     -44.4768,
+     1110
+    ],
+    [
+     "Schräger Riss",
+     60.3857,
+     -44.473,
+     1348
+    ],
+    [
+     "Bananenband",
+     60.3861,
+     -44.47,
+     1530
+    ],
+    [
+     "Kopf des linken Pfeilers",
+     60.3861,
+     -44.4672,
+     1815
+    ]
+   ],
+   "enden": [
+    1348,
+    1530
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_PEDO_DE_PLACER": {
+   "punkte": [
+    [
+     "Einstieg links der Pfeiler",
+     60.3872,
+     -44.4755,
+     1272
+    ],
+    [
+     "Wandmitte links",
+     60.3872,
+     -44.4725,
+     1339
+    ],
+    [
+     "Unter dem Ausstieg",
+     60.3872,
+     -44.4695,
+     1514
+    ],
+    [
+     "Kopf links der Pfeiler",
+     60.3872,
+     -44.4672,
+     1673
+    ]
+   ],
+   "enden": [
+    1339,
+    1514
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Talgrund im Südwesten",
+     60.379,
+     -44.472,
+     978
+    ],
+    [
+     "Südsattel",
+     60.3722,
+     -44.454,
+     1502
+    ],
+    [
+     "Gratschulter im Osten",
+     60.378,
+     -44.4542,
+     1696
+    ],
+    [
+     "Höchster Punkt",
+     60.38508,
+     -44.46483,
+     2046
+    ]
+   ],
+   "enden": [
+    1502,
+    1696
+   ]
+  },
+  "MM_NEU_NALUMASORTOQ_ABSTIEG": {
+   "punkte": [
+    [
+     "Fuß des linken Pfeilers",
+     60.386,
+     -44.477,
+     1153
+    ],
+    [
+     "Unterer Pfeiler",
+     60.3861,
+     -44.4735,
+     1318
+    ],
+    [
+     "Bananenband",
+     60.3861,
+     -44.47,
+     1530
+    ],
+    [
+     "Kopf des linken Pfeilers",
+     60.3861,
+     -44.4672,
+     1815
+    ]
+   ],
+   "enden": [
+    1318,
+    1530
+   ]
+  },
+  "ROUTE_ULAMERTORSUAQ_SOUTH_FACE_MOBY_DICK": {
+   "punkte": [
+    [
+     "Einstieg am Wandfuß",
+     60.376,
+     -44.5538,
+     699
+    ],
+    [
+     "Plattenzone",
+     60.3756,
+     -44.5505,
+     987
+    ],
+    [
+     "Schwarzer Mann",
+     60.3752,
+     -44.5482,
+     1129
+    ],
+    [
+     "Säule mit Rissen",
+     60.3748,
+     -44.5462,
+     1495
+    ],
+    [
+     "Westgipfel",
+     60.3741,
+     -44.5442,
+     1642
+    ]
+   ],
+   "enden": [
+    987,
+    1129,
+    1495
+   ]
+  },
+  "ROUTE_ULAMERTORSUAQ_WAR_AND_POETRY": {
+   "punkte": [
+    [
+     "Einstiegsbänder",
+     60.3735,
+     -44.556,
+     827
+    ],
+    [
+     "Querung nach rechts",
+     60.3736,
+     -44.5525,
+     978
+    ],
+    [
+     "Lange Verschneidung",
+     60.3738,
+     -44.5495,
+     1281
+    ],
+    [
+     "Ausstieg aus der Verschneidung",
+     60.374,
+     -44.5465,
+     1607
+    ],
+    [
+     "Westgipfel",
+     60.3741,
+     -44.5442,
+     1642
+    ]
+   ],
+   "enden": [
+    978,
+    1281,
+    1607
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_WESTWAND_1977": {
+   "punkte": [
+    [
+     "Kar im Südwesten",
+     60.3672,
+     -44.5345,
+     874
+    ],
+    [
+     "Unterer Wandteil",
+     60.367,
+     -44.529,
+     1121
+    ],
+    [
+     "Oberer Wandteil",
+     60.3669,
+     -44.524,
+     1577
+    ],
+    [
+     "Höchster Punkt",
+     60.36691,
+     -44.51653,
+     1838
+    ]
+   ],
+   "enden": [
+    1121,
+    1577
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_NORDWEST_1978": {
+   "punkte": [
+    [
+     "Kar im Nordwesten",
+     60.38,
+     -44.555,
+     734
+    ],
+    [
+     "Untere Nordwestwand",
+     60.3795,
+     -44.552,
+     914
+    ],
+    [
+     "Obere Nordwestwand",
+     60.3788,
+     -44.549,
+     1234
+    ],
+    [
+     "Westgipfel",
+     60.3741,
+     -44.5442,
+     1642
+    ]
+   ],
+   "enden": [
+    914,
+    1234
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_PITERAQ": {
+   "punkte": [
+    [
+     "Einstieg zwischen den Klassikern",
+     60.3748,
+     -44.5545,
+     783
+    ],
+    [
+     "Untere Steilwand",
+     60.3746,
+     -44.551,
+     1057
+    ],
+    [
+     "Schmale Rissreihe",
+     60.3744,
+     -44.5478,
+     1364
+    ],
+    [
+     "Westgipfel",
+     60.3741,
+     -44.5442,
+     1642
+    ]
+   ],
+   "enden": [
+    1057,
+    1364
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_KEEP_PANIC": {
+   "punkte": [
+    [
+     "Gletscher unter dem Nordgipfel",
+     60.3895,
+     -44.5265,
+     733
+    ],
+    [
+     "Biwak unter dem Gletscherrand",
+     60.3868,
+     -44.5255,
+     904
+    ],
+    [
+     "Großer Überhang",
+     60.3835,
+     -44.5247,
+     1117
+    ],
+    [
+     "Nordgipfel",
+     60.3799,
+     -44.5244,
+     1770
+    ]
+   ],
+   "enden": [
+    904,
+    1117
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_QUJANAQ": {
+   "punkte": [
+    [
+     "Fuß des Südostpfeilers",
+     60.3778,
+     -44.5175,
+     1062
+    ],
+    [
+     "Pfeilermitte",
+     60.3785,
+     -44.52,
+     1228
+    ],
+    [
+     "Oberer Pfeiler",
+     60.3792,
+     -44.5222,
+     1420
+    ],
+    [
+     "Nordgipfel",
+     60.3799,
+     -44.5244,
+     1770
+    ]
+   ],
+   "enden": [
+    1228,
+    1420
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_QUAJANAQ": {
+   "punkte": [
+    [
+     "Einstieg wie Moby Dick",
+     60.3766,
+     -44.5535,
+     653
+    ],
+    [
+     "Neue Linie links",
+     60.3764,
+     -44.5498,
+     908
+    ],
+    [
+     "Oberwand links",
+     60.376,
+     -44.5468,
+     1219
+    ],
+    [
+     "Westgipfel",
+     60.3741,
+     -44.5442,
+     1642
+    ]
+   ],
+   "enden": [
+    908,
+    1219
+   ]
+  },
+  "MM_NEU_ULAMERTORSUAQ_ABSTIEG": {
+   "punkte": [
+    [
+     "Einstieg am Wandfuß",
+     60.376,
+     -44.5538,
+     699
+    ],
+    [
+     "Plattenzone",
+     60.3756,
+     -44.5505,
+     987
+    ],
+    [
+     "Schwarzer Mann",
+     60.3752,
+     -44.5482,
+     1129
+    ],
+    [
+     "Säule mit Rissen",
+     60.3748,
+     -44.5462,
+     1495
+    ],
+    [
+     "Westgipfel",
+     60.3741,
+     -44.5442,
+     1642
+    ]
+   ],
+   "enden": [
+    987,
+    1129,
+    1495
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach dem Höhenmodell und den Beschreibungen von Hand in die richtige Wand gelegt, die Punkte der Recherche waren geschätzt",
+ "leichteste_frei_grund": {
+  "Ulamertorsuaq, Südostwand 2": "Die Routen „Nordwestwand Nordgipfel, Keep Panic Please“, „Südostpfeiler Nordgipfel, Qujanaq“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 7. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a032": "Die Route „Südwand der Erstbesteiger“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a035": 7,
+  "e03a032": 4
+ },
+ "gipfel_heben": true,
+ "namen": {
+  "Ulamertorsuaq": "Ulamertorsuaq Westgipfel"
+ },
+ "offen_punkte": [
+  "Agdlerussakasit fehlt auf dieser Karte. Der Berg steht laut Recherche bei 60,136 Nord und 44,527 West am Torssukatak-Sund nahe Kap Farvel, rund 26 km südlich des Ulamertorsuaq. Die Lage der Kartenliste (60,350 und 44,550) ist falsch, dort steht kein Berg dieses Namens. Er braucht ein eigenes Stück.",
+  "Hermelnbjerg liegt bei 60,3543 Nord und 44,4432 West, dort misst das Höhenmodell genau 1912 m. Die Lage der Kartenliste lag 4 km daneben in einem Tal.",
+  "Ulamertorsuaq hat drei Gipfel. Der höchste (im Modell 1839 m, in Karten 1858 m, Liste 1831 m) liegt 1,7 km südöstlich der berühmten Westwand. Die Westwand gehört zum Westgipfel, der im Modell nur 1642 m hoch ist. Moby Dick, War and Poetry, Piteraq, Quajanaq, die Nordwestwand der Tiroler und das Abseilen enden deshalb auf dem Westgipfel und nicht auf dem höchsten Punkt. Die Wand ist im Modell rund 900 m hoch, die Recherche nennt 1100 m.",
+  "Der Weg der Erstbesteiger von 1977 am Ulamertorsuaq ist als einzige Route auf den höchsten Punkt gelegt, durch dessen Westflanke aus dem Kar. Das ist eine Annahme, die Quellen nennen nur Westwand und 850 m.",
+  "Der Nordgipfel des Ulamertorsuaq ist der Gipfel mit 1772 m im Modell (Recherche 1760 m). Keep Panic Please liegt in seiner Nordflanke, Qujanaq an seiner Südostseite. Die Lage der Recherche war 1,1 km zu weit westlich.",
+  "Ketil steht in der Liste mit 1715 m, das Höhenmodell misst am Gipfel 1747 m, dieser Wert ist eingetragen. Landkarten nennen 2003 m. Diese Höhe gibt es in keinem der beiden Höhenmodelle, der höchste Punkt des ganzen Stocks ist ein schmaler Turm 800 m nordwestlich mit 1813 m. Ob er der eigentliche Gipfel ist, bleibt offen.",
+  "Am Turm nordwestlich des Ketil fehlen dem ArcticDEM in der senkrechten Westwand die Messwerte, dort ist ein gerader Streifen von 200 mal 600 m nur glatt überbrückt. Copernicus hat an derselben Stelle ebenfalls nichts. Die Westwandrouten führen deshalb aus dem Nordwestkar zum Sattel zwischen Turm und Gipfel und über den Grat, so wie es die Abschnitte der Recherche beschreiben.",
+  "Eine falsche Grube im ArcticDEM (50 mal 350 m, bis auf Meereshöhe) am Fuß der Ketil-Westseite bei 60,4178 Nord und 44,5252 West ist von Hand glatt gefüllt.",
+  "Die Pfeiler des Nalumasortoq sind im Höhenmodell geglättet, die Wand steigt dort gleichmäßig mit rund 55 Grad statt senkrecht. Der Gipfel ist um 31 m auf 2046 m gehoben. Zwischen den Gipfeln des Ulamertorsuaq gibt es einige glatte Flächen und gerade Kanten aus überbrückten Lücken.",
+  "Alle Wegpunkte sind von Hand nach Höhenmodell und Beschreibung gesetzt. Die Punkte der Recherche waren geschätzt. Belegt sind jeweils Berg, Wand und Pfeiler, nicht die genaue Linie.",
+  "Leichtester Weg am Nalumasortoq über die Hochfläche im Süden und den Südostgrat gelegt, belegt ist nur Südsattel und Ostgrat.",
+  "Die Südwand des Ketil ist im Modell 760 m hoch und im Mittel nur rund 45 Grad steil, die Quellen nennen 1000 m.",
+  "Baumgrenze 100 m (nur Birken und Weidengebüsch an den Ufern), Wiese bis 700 m, Schneegrenze 1200 m, Granit fest. Das sind Schätzwerte für Südgrönland.",
+  "Die vier Lager am Wandfuß sind geschätzt und auf flachen Boden unter die Wände gesetzt."
+ ],
+ "quelle_ohne": {
+  "arktis": [
+   [
+    60.416,
+    -44.5275,
+    60.4197,
+    -44.523
+   ]
+  ]
+ }
+}
