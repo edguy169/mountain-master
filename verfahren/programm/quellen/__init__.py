@@ -66,6 +66,7 @@ def hoehen(K,A,B,ziel,form,res,dom=None):
         fehlt=None if z is None else np.isnan(z)&(da if da is not None else True)
         if fehlt is not None and not fehlt.any():break
         M=modul(name);f=A+'roh_%s.npy'%name
+        if os.path.exists(f) and np.load(f,mmap_mode='r').shape!=tuple(form):os.remove(f)      # die Grenze wurde geändert, die alten Höhen passen nicht mehr zum Gitter
         if not os.path.exists(f):
             bereich=da
             if fehlt is not None:      # nur wo noch etwas fehlt, dazu ein Streifen von rund 400 m zum Angleichen
@@ -92,7 +93,7 @@ def hoehen(K,A,B,ziel,form,res,dom=None):
 # Kästen (Süd, West, Nord, Ost) nur grob. Zu viel schadet nicht: wo eine Quelle nichts hat, gilt die nächste. Reihenfolge ist die Güte
 GEBIETE=[('grossbritannien',(49.8,-8.7,61.0,1.8)),('schweiz',(45.8,5.9,47.85,10.5)),('frankreich',(41.3,-1.9,49.2,9.6)),('spanien',(35.9,-9.4,43.9,4.4)),('frankreich_alt',(41.3,-1.9,49.2,9.6)),('aosta',(45.45,6.78,46.0,7.95)),('oesterreich',(46.35,9.5,49.05,17.2)),('slowenien',(45.4,13.35,46.9,16.65)),('slowakei',(47.7,16.8,49.65,22.6)),('suedtirol_fels',(46.2,10.35,47.1,12.5)),('trentino',(45.65,10.4,46.55,11.97)),
  ('venetien',(45.6,11.0,46.7,13.1)),('lombardei',(45.3,8.5,46.65,10.65)),('piemont',(44.05,6.6,46.5,9.0)),('bayern',(47.25,9.9,50.6,13.9)),('italien5',(36.6,6.6,47.1,18.6)),('italien',(36.6,6.6,47.1,18.6)),('norwegen',(57.9,4.4,71.3,31.2)),
- ('alaska',(51.,-180.,71.5,-130.)),('usa',(24.,-125.,49.4,-66.)),('kanada',(41.6,-141.,70.,-52.)),('neuseeland',(-47.6,166.,-34.,179.)),('japan',(24.,122.,45.7,146.)),('arktis',(60.,-180.,84.,180.)),('antarktis',(-90.,-180.,-60.,180.)),('spanien',(27.5,-18.4,29.5,-13.3))]
+ ('alaska',(51.,-180.,71.5,-130.)),('usa',(24.,-125.,49.4,-66.)),('kanada',(41.6,-141.,70.,-52.)),('neuseeland',(-47.6,166.,-34.,179.)),('neuseeland_8m',(-47.6,166.,-34.,179.)),('japan',(24.,122.,45.7,146.)),('arktis',(60.,-180.,84.,180.)),('antarktis',(-90.,-180.,-60.,180.)),('spanien',(27.5,-18.4,29.5,-13.3))]
 def vorschlag(la0,lo0,la1,lo1):
     """Quellen für einen Kasten, die beste zuerst, am Ende immer Copernicus"""
     o=[n for n,(s,w,n_,e) in GEBIETE if la1>=s and la0<=n_ and lo1>=w and lo0<=e];return [n for n in dict.fromkeys(o)]+['copernicus']
