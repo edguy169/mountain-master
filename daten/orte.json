@@ -4423,6 +4423,556 @@
    ],
    "aus": "P81",
    "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_GARMISCH",
+   "name": "Garmisch",
+   "land": "Deutschland",
+   "lage": [
+    47.492,
+    11.095
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_NUERNBERG",
+   "name": "Nürnberg",
+   "land": "Deutschland",
+   "lage": [
+    49.453,
+    11.077
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SALZBURG",
+   "name": "Salzburg",
+   "land": "Österreich",
+   "lage": [
+    47.8,
+    13.045
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_KUFSTEIN",
+   "name": "Kufstein",
+   "land": "Österreich",
+   "lage": [
+    47.583,
+    12.169
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_WIEN",
+   "name": "Wien",
+   "land": "Österreich",
+   "lage": [
+    48.208,
+    16.373
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BOZEN",
+   "name": "Bozen",
+   "land": "Italien",
+   "lage": [
+    46.498,
+    11.355
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_CORTINA",
+   "name": "Cortina",
+   "land": "Italien",
+   "lage": [
+    46.537,
+    12.135
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LECCO",
+   "name": "Lecco",
+   "land": "Italien",
+   "lage": [
+    45.856,
+    9.397
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_TURIN",
+   "name": "Turin",
+   "land": "Italien",
+   "lage": [
+    45.07,
+    7.687
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_GRENOBLE",
+   "name": "Grenoble",
+   "land": "Frankreich",
+   "lage": [
+    45.188,
+    5.725
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_DENVER",
+   "name": "Denver",
+   "land": "USA",
+   "lage": [
+    39.739,
+    -104.99
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LOS_ANGELES",
+   "name": "Los Angeles",
+   "land": "USA",
+   "lage": [
+    34.052,
+    -118.244
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SAN_FRANCISCO",
+   "name": "San Francisco",
+   "land": "USA",
+   "lage": [
+    37.775,
+    -122.419
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BISHOP",
+   "name": "Bishop",
+   "land": "USA",
+   "lage": [
+    37.364,
+    -118.395
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LONDON",
+   "name": "London",
+   "land": "Großbritannien",
+   "lage": [
+    51.507,
+    -0.128
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SHEFFIELD",
+   "name": "Sheffield",
+   "land": "Großbritannien",
+   "lage": [
+    53.381,
+    -1.47
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_MANCHESTER",
+   "name": "Manchester",
+   "land": "Großbritannien",
+   "lage": [
+    53.481,
+    -2.242
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_GLASGOW",
+   "name": "Glasgow",
+   "land": "Großbritannien",
+   "lage": [
+    55.861,
+    -4.25
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_PARIS",
+   "name": "Paris",
+   "land": "Frankreich",
+   "lage": [
+    48.857,
+    2.352
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LYON",
+   "name": "Lyon",
+   "land": "Frankreich",
+   "lage": [
+    45.764,
+    4.836
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_MAILAND",
+   "name": "Mailand",
+   "land": "Italien",
+   "lage": [
+    45.464,
+    9.19
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_MADRID",
+   "name": "Madrid",
+   "land": "Spanien",
+   "lage": [
+    40.417,
+    -3.703
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BARCELONA",
+   "name": "Barcelona",
+   "land": "Spanien",
+   "lage": [
+    41.387,
+    2.17
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BILBAO",
+   "name": "Bilbao",
+   "land": "Spanien",
+   "lage": [
+    43.263,
+    -2.935
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_STUTTGART",
+   "name": "Stuttgart",
+   "land": "Deutschland",
+   "lage": [
+    48.776,
+    9.183
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_KOELN",
+   "name": "Köln",
+   "land": "Deutschland",
+   "lage": [
+    50.938,
+    6.96
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BERLIN",
+   "name": "Berlin",
+   "land": "Deutschland",
+   "lage": [
+    52.52,
+    13.405
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_DRESDEN",
+   "name": "Dresden",
+   "land": "Deutschland",
+   "lage": [
+    51.05,
+    13.737
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_GRAZ",
+   "name": "Graz",
+   "land": "Österreich",
+   "lage": [
+    47.07,
+    15.44
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BERN",
+   "name": "Bern",
+   "land": "Schweiz",
+   "lage": [
+    46.948,
+    7.447
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_GENF",
+   "name": "Genf",
+   "land": "Schweiz",
+   "lage": [
+    46.204,
+    6.143
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_KRAKAU",
+   "name": "Krakau",
+   "land": "Polen",
+   "lage": [
+    50.065,
+    19.945
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_WARSCHAU",
+   "name": "Warschau",
+   "land": "Polen",
+   "lage": [
+    52.23,
+    21.012
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_KATHMANDU",
+   "name": "Kathmandu",
+   "land": "Nepal",
+   "lage": [
+    27.717,
+    85.324
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_TOKIO",
+   "name": "Tokio",
+   "land": "Japan",
+   "lage": [
+    35.69,
+    139.692
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_OSAKA",
+   "name": "Osaka",
+   "land": "Japan",
+   "lage": [
+    34.694,
+    135.502
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_NAGOYA",
+   "name": "Nagoya",
+   "land": "Japan",
+   "lage": [
+    35.181,
+    136.906
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_MOSKAU",
+   "name": "Moskau",
+   "land": "Russland",
+   "lage": [
+    55.756,
+    37.617
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LENINGRAD",
+   "name": "Leningrad",
+   "land": "Russland",
+   "lage": [
+    59.934,
+    30.335
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SEATTLE",
+   "name": "Seattle",
+   "land": "USA",
+   "lage": [
+    47.606,
+    -122.332
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_NEW_YORK",
+   "name": "New York",
+   "land": "USA",
+   "lage": [
+    40.713,
+    -74.006
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_VANCOUVER",
+   "name": "Vancouver",
+   "land": "Kanada",
+   "lage": [
+    49.283,
+    -123.121
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_CALGARY",
+   "name": "Calgary",
+   "land": "Kanada",
+   "lage": [
+    51.045,
+    -114.072
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_TORONTO",
+   "name": "Toronto",
+   "land": "Kanada",
+   "lage": [
+    43.653,
+    -79.383
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_OSLO",
+   "name": "Oslo",
+   "land": "Norwegen",
+   "lage": [
+    59.914,
+    10.752
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BERGEN",
+   "name": "Bergen",
+   "land": "Norwegen",
+   "lage": [
+    60.391,
+    5.322
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_STOCKHOLM",
+   "name": "Stockholm",
+   "land": "Schweden",
+   "lage": [
+    59.329,
+    18.069
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_PRAG",
+   "name": "Prag",
+   "land": "Tschechien",
+   "lage": [
+    50.076,
+    14.438
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BRUENN",
+   "name": "Brünn",
+   "land": "Tschechien",
+   "lage": [
+    49.195,
+    16.607
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BRATISLAVA",
+   "name": "Bratislava",
+   "land": "Slowakei",
+   "lage": [
+    48.149,
+    17.107
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
   }
  ],
  "bergregionen": []
