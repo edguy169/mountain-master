@@ -57,7 +57,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 31.1 Cottische Alpen (2 Ziele, 0 Einträge)
 
 - [x] Monviso (3841 m), 0, `recherche/massiv_36/NEU_Cottische Alpen_Monviso.json`
-- [ ] Rocca Provenzale (2402 m), 0, `recherche/massiv_36/NEU_Cottische Alpen_Rocca Provenzale.json`
+- [x] Rocca Provenzale (2402 m), 0, `recherche/massiv_36/NEU_Cottische Alpen_Rocca Provenzale.json`
 
 ### Stück 3.6 Urner Alpen, Wendenstöcke (5 Ziele, 27 Einträge)
 
