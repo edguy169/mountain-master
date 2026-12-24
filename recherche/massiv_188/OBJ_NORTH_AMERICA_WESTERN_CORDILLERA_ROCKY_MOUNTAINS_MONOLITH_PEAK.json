@@ -1,0 +1,941 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MONOLITH_PEAK",
+ "name": "Monolith Peak",
+ "hoehe": 3718,
+ "lat": 42.7547,
+ "lon": -109.1782,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monolith",
+   "lat": 42.7547,
+   "lon": -109.1782,
+   "z": 3718,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/"
+  },
+  {
+   "art": "see",
+   "name": "Papoose Lake",
+   "lat": 42.76643,
+   "lon": -109.17106,
+   "z": 3010,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/wisdom-tooth-and-monolith-north-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_MONOLITH_PEAK_NORTH_FACE",
+   "name": "North Face (Gran-Hudson-Tompkins)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Art Gran",
+    "John Hudson",
+    "Douglas Tompkins"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Kaminreihe",
+     "lat": 42.7578,
+     "lon": -109.1788,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der sieben Anfangslängen",
+     "lat": 42.757,
+     "lon": -109.1787,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Kamine",
+     "lat": 42.756,
+     "lon": -109.1786,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rampe",
+     "lat": 42.7553,
+     "lon": -109.1784,
+     "z": 3685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sieben Seillängen Risse und Ecken",
+     "von_z": 3260,
+     "bis_z": 3440,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    },
+    {
+     "name": "Vier lange Kaminlängen",
+     "von_z": 3440,
+     "bis_z": 3620,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    },
+    {
+     "name": "Handriss",
+     "von_z": 3620,
+     "bis_z": 3685,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    },
+    {
+     "name": "Steile Rampe zum Plateau",
+     "von_z": 3685,
+     "bis_z": 3718,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/",
+    "https://americanalpineclub.org/publications/aaj/wisdom-tooth-and-monolith-north-face/",
+    "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/"
+   ],
+   "gesucht": [
+    "Monolith Peak Wind River Range climbing routes first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/ (AAJ 2026)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/wisdom-tooth-and-monolith-north-face/ (AAJ 1981)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/ (AAJ 2018)",
+    "\"Infinite Jest\" Monolith Wind River first ascent; Monolith 1963 first ascent north face chimney Tompkins Gran Hudson AAJ 1964"
+   ],
+   "offen": "Belegt: 1963, erste Besteigung des Monolith, Kaminreihe in der Nordwand (eigentlich Nordostseite). Eine Wiederholung 1980 fand sieben Längen 5.6 bis 5.8, rund 180 m Kamine, einen Handriss 5.9 und eine steile Rampe. Lage und Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MX_MONOLITH_PEAK_WEST_COULOIR",
+   "name": "West Couloir (nur Spielliste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der westlichen Rinne",
+     "lat": 42.7574,
+     "lon": -109.1842,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge der Rinne",
+     "lat": 42.7564,
+     "lon": -109.183,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttrinne unten",
+     "von_z": 3400,
+     "bis_z": 3540,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Firn und Fels oben",
+     "von_z": 3540,
+     "bis_z": 3718,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+   ],
+   "gesucht": [
+    "Monolith Peak Cirque of the Towers north face couloir west couloir Discovery Children of the Sun route first ascent",
+    "\"Monolith\" Wind River Range peak elevation coordinates Big Sandy Mountain Dog Tooth Papoose Lake west couloir",
+    "Monolith Peak Wind River Range climbing routes first ascent",
+    "Seite geöffnet https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route (Northwest Face)",
+    "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)"
+   ],
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Ein Bericht erwähnt eine steile Abstiegsrinne neben dem Monolith, sagt aber nicht, dass sie diese ist. Verlauf ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONOLITH_PEAK_NORTHWEST_FACE",
+   "name": "Northwest Face (Beckey-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Jerry Fuller"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9+",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestsporns",
+     "lat": 42.7576,
+     "lon": -109.1812,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nase unten",
+     "lat": 42.7569,
+     "lon": -109.1809,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellängen",
+     "lat": 42.756,
+     "lon": -109.1804,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Sporn mit Felsknöpfen",
+     "lat": 42.7554,
+     "lon": -109.1796,
+     "z": 3670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nase hinauf und leicht links",
+     "von_z": 3300,
+     "bis_z": 3430,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-monolith-northwest-face/"
+    },
+    {
+     "name": "Risse",
+     "von_z": 3430,
+     "bis_z": 3580,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-monolith-northwest-face/"
+    },
+    {
+     "name": "Zwei heikle Schlüssellängen",
+     "von_z": 3580,
+     "bis_z": 3670,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-monolith-northwest-face/"
+    },
+    {
+     "name": "Felsknöpfe zum Plateau",
+     "von_z": 3670,
+     "bis_z": 3718,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-monolith-northwest-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-monolith-northwest-face/",
+    "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-monolith-northwest-face/ (AAJ 1967)",
+    "Seite geöffnet https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route (Northwest Face)",
+    "Monolith Peak Wind River Range climbing routes first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)",
+    "\"Infinite Jest\" Monolith Wind River first ascent; Monolith 1963 first ascent north face chimney Tompkins Gran Hudson AAJ 1964"
+   ],
+   "offen": "Belegt: 9. September (AAJ 1967, also 1966), Pfeiler rechts der langen Kaminreihe, Längen 5.8 und 5.9, zwei heikle Stellen rund 120 m unter dem Ausstieg, 37 Haken und ein Bohrhaken. Lage und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MONOLITH_PEAK_DISCOVERY",
+   "name": "Discovery",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Sam Lightner Jr.",
+    "Mike Lilygren",
+    "Shep Vail",
+    "Alex Bridgewater"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.13a",
+   "grad_uiaa": "9",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand links",
+     "lat": 42.7576,
+     "lon": -109.1762,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glatter Bauch in der fünften Länge",
+     "lat": 42.7569,
+     "lon": -109.1764,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stemmstelle in der zwölften Länge",
+     "lat": 42.7559,
+     "lon": -109.1768,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Ecke",
+     "lat": 42.7554,
+     "lon": -109.1772,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen und glatter Bauch",
+     "von_z": 3250,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/"
+    },
+    {
+     "name": "Risse und Wandkletterei",
+     "von_z": 3380,
+     "bis_z": 3580,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/"
+    },
+    {
+     "name": "Feine Stemmstelle",
+     "von_z": 3580,
+     "bis_z": 3660,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/"
+    },
+    {
+     "name": "Ecke und Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3718,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/",
+    "https://gripped.com/?p=31933"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/discovery-a-30-year-dream-comes-true-in-the-wind-rivers/ (AAJ 2018)",
+    "Monolith Peak Wind River Range climbing routes first ascent",
+    "Monolith Peak Cirque of the Towers north face couloir west couloir Discovery Children of the Sun route first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)",
+    "\"Infinite Jest\" Monolith 14 pitches 5.11 aid first ascent Wind River"
+   ],
+   "offen": "Belegt: von 2015 bis 2018 eingerichtet, 2018 frei in Teilen, 2019 erstmals am Stück frei durch Mankovich, Krum und Matyjasik; 15 Seillängen, etwa 490 m, IV 5.13a. Lage und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MONOLITH_PEAK_CHILDREN_OF_THE_SUN",
+   "name": "Children of the Sun (erst 1988 genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2022,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Maximilian Barlerin",
+    "Keiko Tanaka"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.13-",
+   "grad_uiaa": "9",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand rechts",
+     "lat": 42.75775,
+     "lon": -109.1775,
+     "z": 3255,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haarrisse zwischen Dächern",
+     "lat": 42.757,
+     "lon": -109.17755,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler gebrochener Riss",
+     "lat": 42.7563,
+     "lon": -109.17765,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goldene Wand mit Naht",
+     "lat": 42.7557,
+     "lon": -109.1779,
+     "z": 3610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Feine Risse durch Dächer",
+     "von_z": 3255,
+     "bis_z": 3400,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    },
+    {
+     "name": "Steiler gebrochener Riss",
+     "von_z": 3400,
+     "bis_z": 3510,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    },
+    {
+     "name": "Goldene Wand, Schlüssellänge",
+     "von_z": 3510,
+     "bis_z": 3610,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 3610,
+     "bis_z": 3718,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/ (AAJ 2026)",
+    "Monolith Peak Cirque of the Towers north face couloir west couloir Discovery Children of the Sun route first ascent",
+    "\"Infinite Jest\" Monolith Wind River first ascent; Monolith 1963 first ascent north face chimney Tompkins Gran Hudson AAJ 1964",
+    "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)",
+    "Monolith Peak Wind River Range climbing routes first ascent"
+   ],
+   "offen": "Belegt: im August 2022 technisch als \"1988\" (VI 5.12+ A3), 2024 von Barlerin mit Birdwell und Richardson frei; 14 Seillängen, VI 5.13-, deutlich rechts von Discovery. Lage und Höhen sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MONOLITH_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über das Plateau vom Dog Tooth)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lizard Head Meadows",
+     "lat": 42.776,
+     "lon": -109.19,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang unter dem Dog Tooth",
+     "lat": 42.767,
+     "lon": -109.1885,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Dog Tooth Peak",
+     "lat": 42.762,
+     "lon": -109.1865,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Plateau",
+     "lat": 42.758,
+     "lon": -109.182,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiesen und Schutt",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Blockhang",
+     "von_z": 3650,
+     "bis_z": 3770,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Plateau nach Süden",
+     "von_z": 3770,
+     "bis_z": 3710,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Flach zum höchsten Punkt",
+     "von_z": 3710,
+     "bis_z": 3718,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route (Northwest Face)",
+    "\"Monolith\" Wind River Range peak elevation coordinates Big Sandy Mountain Dog Tooth Papoose Lake west couloir",
+    "Monolith Peak Wind River Range climbing routes first ascent",
+    "Monolith Peak Cirque of the Towers north face couloir west couloir Discovery Children of the Sun route first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)"
+   ],
+   "offen": "Belegt ist nur: Der leichteste Abstieg führt am Gipfel des Dog Tooth Peak vorbei und über die Lizard Head Meadows. Als Aufstieg in Gegenrichtung angenommen; Linie und Höhen geschätzt. Vom Dog Tooth geht es zum Monolith etwas runter."
+  },
+  {
+   "id": "MM_NEU_MONOLITH_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (Plateau und Lizard Head Meadows)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lizard Head Meadows",
+     "lat": 42.776,
+     "lon": -109.19,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutthang unter dem Dog Tooth",
+     "lat": 42.767,
+     "lon": -109.1885,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Dog Tooth Peak",
+     "lat": 42.762,
+     "lon": -109.1865,
+     "z": 3770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Plateau",
+     "lat": 42.758,
+     "lon": -109.182,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelplateau Monolith",
+     "lat": 42.7547,
+     "lon": -109.1782,
+     "z": 3718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wiesen und Schutt",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Blockhang",
+     "von_z": 3650,
+     "bis_z": 3770,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Plateau nach Süden",
+     "von_z": 3770,
+     "bis_z": 3710,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    },
+    {
+     "name": "Flach zum höchsten Punkt",
+     "von_z": 3710,
+     "bis_z": 3718,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route (Northwest Face)",
+    "\"Monolith\" Wind River Range peak elevation coordinates Big Sandy Mountain Dog Tooth Papoose Lake west couloir",
+    "Monolith Peak Wind River Range climbing routes first ascent",
+    "Monolith Peak Cirque of the Towers north face couloir west couloir Discovery Children of the Sun route first ascent",
+    "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)"
+   ],
+   "offen": "Belegt: am Dog Tooth Peak vorbei und über die Lizard Head Meadows zurück. Linie und Höhen geschätzt. Vom Monolith zum Dog Tooth geht es erst hinauf, dann runter.",
+   "gleich_wie": "MM_NEU_MONOLITH_PEAK_LEICHTESTER_WEG"
+  }
+ ]
+}
