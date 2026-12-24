@@ -1,0 +1,1204 @@
+{
+ "ziel": "OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN",
+ "name": "Gletscherhorn",
+ "hoehe": 3982,
+ "lat": 46.51278,
+ "lon": 7.96778,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gletscherhorn",
+   "lat": 46.51278,
+   "lon": 7.96778,
+   "z": 3982,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gletscherhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Hollandiahütte (SAC Bern)",
+   "lat": 46.4775,
+   "lon": 7.9618,
+   "z": 3238,
+   "genau": "geschätzt",
+   "baujahr": 1907,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Hollandia_Hut"
+  },
+  {
+   "art": "huette",
+   "name": "Konkordiahütte (SAC)",
+   "lat": 46.503,
+   "lon": 8.005,
+   "z": 2850,
+   "genau": "geschätzt",
+   "baujahr": 1877,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/h/konkordiahuette"
+  },
+  {
+   "art": "huette",
+   "name": "Rottalhütte (SAC)",
+   "lat": 46.51859,
+   "lon": 7.94846,
+   "z": 2755,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergwelten.com/h/hollandiahuette"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Ebnefluh und Gletscherhorn",
+   "lat": 46.51,
+   "lon": 7.96,
+   "z": 3760,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ebnefluh"
+  },
+  {
+   "art": "markant",
+   "name": "Ebnefluh",
+   "lat": 46.50806,
+   "lon": 7.95306,
+   "z": 3961,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ebnefluh"
+  }
+ ],
+ "bemerkung_orte": "Orte. Gipfel nach Wikipedia und Massivliste (46,51278 / 7,96778), Höhe 3982 m (andere Quellen 3983 m). Hollandiahütte 3238 bis 3240 m (SAC, Wikipedia), Lage und Baujahr 1907 aus der Datei zum Aletschhorn übernommen, nicht selbst gelesen. Konkordiahütte 2850 m, Hütte seit 1877 am heutigen Standort (Bergwelten), Lage aus anderen Dateien übernommen. Rottalhütte 2755 m, Lage und Höhe aus der Datei zur Jungfrau übernommen, Baujahr nicht gelesen. Der Sattel zwischen Ebnefluh und Gletscherhorn liegt bei etwa 3760 m (Ebnefluh 3961 m minus 201 m Schartenhöhe nach Wikipedia), die Lage ist nach dem Raster geschätzt. Zum Gestein steht in keiner gelesenen Quelle etwas.",
+ "bemerkung_fehlend": "Nicht eingetragen ist eine Linie über die Nordseite zum Lauitor und der Anstieg über die Nordostseite vom Kranzbergfirn, weil keine Quelle eine Linie nennt. Offen sind Grade aller drei Linien, Jahr und Begeher des Südostgrats, die genaue Linie der Nordwestwand und ob es weitere Wandrouten gibt (die Lauterbrunnen-Wand ist laut Wikipedia seit den 1930er Jahren ein Eiskletterziel). Die hikr-Seite zum Gletscherhorn ließ sich nicht abrufen, das AV-Jahrbuch 1933 mit dem Wandfoto ebenfalls nicht, und der Aufsatz in „Die Alpen“ 1933 ist nur als Verweis in der SAC-Liste bekannt.",
+ "routen": [
+  {
+   "id": "ROUTE_GLETSCHERHORN_WEST_RIDGE",
+   "name": "Westgrat (von der Hollandiahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1867,
+   "erstbegeher": "James John Hornby mit dem Führer Christian Lauener",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Schwierige Hochtour (SAC nach mountainfieldguide, ohne Buchstabengrad)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hollandiahütte",
+     "lat": 46.4775,
+     "lon": 7.9618,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn nördlich der Hütte",
+     "lat": 46.4796,
+     "lon": 7.9625,
+     "z": 3256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn, Mulde",
+     "lat": 46.484,
+     "lon": 7.964,
+     "z": 3153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, untere Stufe",
+     "lat": 46.4904,
+     "lon": 7.9661,
+     "z": 3272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, Mitte",
+     "lat": 46.4969,
+     "lon": 7.9683,
+     "z": 3423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter der Südflanke",
+     "lat": 46.5048,
+     "lon": 7.969,
+     "z": 3504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.5073,
+     "lon": 7.966,
+     "z": 3632,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5093,
+     "lon": 7.9615,
+     "z": 3714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Westgrats",
+     "lat": 46.51,
+     "lon": 7.96,
+     "z": 3753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, unterer Teil",
+     "lat": 46.5107,
+     "lon": 7.9616,
+     "z": 3815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, oberer Teil",
+     "lat": 46.5121,
+     "lon": 7.9647,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfel",
+     "lat": 46.5124,
+     "lon": 7.9656,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gletscherhorn",
+     "lat": 46.51278,
+     "lon": 7.96778,
+     "z": 3982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte in die Mulde des Aletschfirns",
+     "von_z": 3240,
+     "bis_z": 3153,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gletscher nach Norden bis unter die Südflanke",
+     "von_z": 3153,
+     "bis_z": 3504,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 3504,
+     "bis_z": 3753,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Westgrat, unterer Teil im Fels",
+     "von_z": 3753,
+     "bis_z": 3815,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Westgrat, Fels im Wechsel mit Firn",
+     "von_z": 3815,
+     "bis_z": 3915,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3915,
+     "bis_z": 3982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainfieldguide.com/gletscherhorn/",
+    "https://en.wikipedia.org/wiki/Gletscherhorn",
+    "https://en.wikipedia.org/wiki/Hollandia_Hut",
+    "https://www.bergwelten.com/h/hollandiahuette",
+    "https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "offen": "Belegt ist nach mountainfieldguide die Erstbesteigung am 15. August 1867 durch James John Hornby mit dem Führer Christian Lauener über den Westgrat; die Seite nennt den Westgrat und den Südostgrat als die zwei klassischen Normalwege, der Westgrat gilt dort als schwierige Hochtour des SAC, mit langem Gletscherzugang, der von der Hollandiahütte beginnen kann. Nur diese eine Seite nennt Jahr und Begeher, deshalb steht das Jahr als wahrscheinlich. Die Hollandiahütte (3240 m) ist laut Wikipedia und Bergwelten der Ausgangspunkt für das Gletscherhorn. Der Name in daten/routen.json lautet „West Ridge“ mit Jahr 1895, „Georges Garcia“, „gewürfelt“ und „first_success_year 1930“; das ist ein Platzhalter und nicht belegt. Der Sattel am Fuß des Grats liegt nach Wikipedia (Ebnefluh, Schartenhöhe 201 m unter 3961 m) bei etwa 3760 m, das passt zum Raster. Die Hütte gab es 1867 nicht. Der Weg geht zwischendurch runter (von der Hütte in die Mulde des Aletschfirns). Die Linie ist nach dem Raster geschätzt, ebenso Neigungen, Fels- und Eisanteile und der Grad III; Rang 4 angenommen (kleine Gruppe mit Führer). Die beiden obersten Punkte weichen vom Raster um 33 und 57 m ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen.",
+   "gesucht": [
+    "Gletscherhorn 3982 Erstbesteigung Route Normalweg Rottalhütte Schwierigkeit",
+    "Gletscherhorn Nordwestwand Welzenbach 1932 Gletscherhorn Nordwand Erstbegehung Route",
+    "Gletscherhorn summitpost Ebnefluh Mittaghorn Gletscherhorn Normalroute Rottalsattel Lauitor",
+    "Gletscherhorn Berner Alpen 3982 m Wikipedia Lauterbrunnen Breithorn Erstbesteigung",
+    "Gletscherhorn Lauterbrunnen Wall Nordwestwand Lauitor Aletsch Gletscherhorn Route Hollandiahütte",
+    "\"Gletscherhorn\" 3982 Bernese Alps mountain first ascent Lauterbrunnen Wall summitpost",
+    "sac-cas.ch sac-route-portal Gletscherhorn Hollandiahütte alpinism Rottalsattel Normalweg Gletscherhorn 3982",
+    "hikr Gletscherhorn Hollandiahütte Westgrat ZS Gletscherhorn Südostgrat Konkordiahütte Tourenbericht",
+    "Abruf https://mountainfieldguide.com/gletscherhorn/",
+    "Abruf https://en.wikipedia.org/wiki/Ebnefluh",
+    "Treffer https://en.wikipedia.org/wiki/Gletscherhorn",
+    "Treffer https://en.wikipedia.org/wiki/Hollandia_Hut",
+    "Treffer https://www.bergwelten.com/h/hollandiahuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_GLETSCHERHORN_FROM_KONKORDIAH_TTE_NORTHEAST_SOUTHEAST_FLANKS",
+   "name": "Südostgrat (von der Konkordiahütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schwierige Hochtour (SAC nach mountainfieldguide, ohne Buchstabengrad)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Konkordiahütte",
+     "lat": 46.503,
+     "lon": 8.005,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn westlich der Hütte",
+     "lat": 46.5028,
+     "lon": 7.9996,
+     "z": 2996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherhornfirn, Ebene",
+     "lat": 46.5022,
+     "lon": 7.9862,
+     "z": 3019,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, Aufstieg",
+     "lat": 46.502,
+     "lon": 7.9809,
+     "z": 3153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Südostgrat",
+     "lat": 46.5017,
+     "lon": 7.9755,
+     "z": 3269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 46.5016,
+     "lon": 7.9728,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, unterer Teil",
+     "lat": 46.5053,
+     "lon": 7.9729,
+     "z": 3433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Mitte",
+     "lat": 46.5096,
+     "lon": 7.9722,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, oberer Teil",
+     "lat": 46.5107,
+     "lon": 7.9705,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, Aufschwung",
+     "lat": 46.5118,
+     "lon": 7.9688,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat unter dem Gipfel",
+     "lat": 46.5124,
+     "lon": 7.968,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gletscherhorn",
+     "lat": 46.51278,
+     "lon": 7.96778,
+     "z": 3982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte auf den Aletschfirn",
+     "von_z": 2850,
+     "bis_z": 2996,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gletscher bis zum Fuß des Südostgrats",
+     "von_z": 2996,
+     "bis_z": 3308,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Südostgrat, Firngrat",
+     "von_z": 3308,
+     "bis_z": 3626,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Südostgrat, Fels im Wechsel mit Firn",
+     "von_z": 3626,
+     "bis_z": 3830,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gipfelaufbau, Felsgrat",
+     "von_z": 3830,
+     "bis_z": 3982,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainfieldguide.com/gletscherhorn/",
+    "https://www.bergwelten.com/h/konkordiahuette",
+    "https://en.wikipedia.org/wiki/Gletscherhorn"
+   ],
+   "offen": "Belegt sind der Name und eine grobe Einstufung. mountainfieldguide nennt den Südostgrat als zweiten klassischen Normalweg, er trenne den Gletscherhornfirn vom Kranzbergfirn und gelte als schwierige Hochtour; ein Jahr und Begeher der ersten Begehung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json lautet „From Konkordiahütte / Northeast-Southeast Flanks“ mit Jahr 1867, „Ulrich Frei“, „gewürfelt“; er ist nicht belegt, ich ordne ihn dem Südostgrat von der Konkordiahütte zu, weil der Name die Konkordiahütte und die Südostseite nennt (die Nordostflanke habe ich nicht gefunden). Die Konkordiahütte steht seit 1877 am heutigen Standort (Bergwelten, 2850 m). Die Linie ist nach dem Raster geschätzt (Grat im Raster südlich des Gipfels von rund 3300 m bis 3850 m), ebenso Neigungen, Fels- und Eisanteile und der Grad III. Die beiden obersten Punkte weichen vom Raster um 17 und 50 m ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen.",
+   "gesucht": [
+    "Gletscherhorn 3982 Erstbesteigung Route Normalweg Rottalhütte Schwierigkeit",
+    "Gletscherhorn Nordwestwand Welzenbach 1932 Gletscherhorn Nordwand Erstbegehung Route",
+    "Gletscherhorn summitpost Ebnefluh Mittaghorn Gletscherhorn Normalroute Rottalsattel Lauitor",
+    "Gletscherhorn Berner Alpen 3982 m Wikipedia Lauterbrunnen Breithorn Erstbesteigung",
+    "Gletscherhorn Lauterbrunnen Wall Nordwestwand Lauitor Aletsch Gletscherhorn Route Hollandiahütte",
+    "\"Gletscherhorn\" 3982 Bernese Alps mountain first ascent Lauterbrunnen Wall summitpost",
+    "sac-cas.ch sac-route-portal Gletscherhorn Hollandiahütte alpinism Rottalsattel Normalweg Gletscherhorn 3982",
+    "hikr Gletscherhorn Hollandiahütte Westgrat ZS Gletscherhorn Südostgrat Konkordiahütte Tourenbericht",
+    "Abruf https://mountainfieldguide.com/gletscherhorn/",
+    "Treffer https://www.bergwelten.com/h/konkordiahuette",
+    "Treffer https://en.wikipedia.org/wiki/Gletscherhorn"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GLETSCHERHORN_NORTHWEST_FACE_WELZENBACH",
+   "name": "Nordwestwand (Welzenbach, Schulze, Drexel, von der Rottalhütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Willo Welzenbach, Erich Schulze und Alfred Drexel (9. und 10. September 1932)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad genannt (mountainfieldguide: die Nordseite sei viel anspruchsvoller als die Normalwege)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rottalhütte",
+     "lat": 46.51859,
+     "lon": 7.94846,
+     "z": 2755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher am Fuß der Wand",
+     "lat": 46.5192,
+     "lon": 7.9515,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "lat": 46.519,
+     "lon": 7.9571,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wand, Randkluft",
+     "lat": 46.518,
+     "lon": 7.9582,
+     "z": 2906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand, unterer Teil",
+     "lat": 46.517,
+     "lon": 7.9593,
+     "z": 3106,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand, Mitte",
+     "lat": 46.516,
+     "lon": 7.9604,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand, obere Hälfte",
+     "lat": 46.515,
+     "lon": 7.9615,
+     "z": 3502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand, oberer Teil",
+     "lat": 46.514,
+     "lon": 7.9626,
+     "z": 3721,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "lat": 46.5134,
+     "lon": 7.9641,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": 46.513,
+     "lon": 7.9648,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gletscherhorn",
+     "lat": 46.51278,
+     "lon": 7.96778,
+     "z": 3982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Wandfuß",
+     "von_z": 2755,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_064.1933-web.pdf"
+    },
+    {
+     "name": "Randkluft und Eisflanke",
+     "von_z": 2800,
+     "bis_z": 2906,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_064.1933-web.pdf"
+    },
+    {
+     "name": "Untere Wand, steiles Eis",
+     "von_z": 2906,
+     "bis_z": 3360,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Mittlere Wand, Fels mit Schnee und Eis",
+     "von_z": 3360,
+     "bis_z": 3721,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Obere Wand zum Grat",
+     "von_z": 3721,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3900,
+     "bis_z": 3982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/",
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_064.1933-web.pdf",
+    "https://mountainfieldguide.com/gletscherhorn/",
+    "https://extension.wikiwand.com/en/Lauterbrunnen_Wall"
+   ],
+   "offen": "Belegt sind Name, Jahr und Begeher. Die SAC-Liste der neuen Bergfahrten in den Schweizer Alpen führt für das Gletscherhorn (3982 m) die Route „Über die Nordwestwand“ durch Welzenbach, Schulze und Drexel am 9. und 10. September 1932 mit Beitrag in „Die Alpen“ 1933, Seiten 46 bis 50, mit Wegbild; die Schreibung des ersten Namens in der Zusammenfassung des Abrufwerkzeugs war „Weizenbach“, gemeint ist sehr wahrscheinlich Welzenbach. Das AV-Jahrbuch 1933 hat ein Bild „Gletscherhorn-Nordwestwand, Blick gegen das Lauitor“ (nur die Bildunterschrift stand in einem Suchergebnis, das Heft ließ sich nicht abrufen). Nach der Seite zur Lauterbrunnen-Wand ist die Wand seit den 1930er Jahren ein Eiskletterziel (Feuz, von Allmen, Welzenbach). Wandhöhe, Grad, Linie und Schwierigkeiten stehen in keiner gelesenen Quelle. Nach dem Raster steigt die Wand vom Gletscher auf rund 2850 m bis zum Gipfelaufbau auf etwa 3880 m, also rund 1000 Höhenmeter; die Linie ist als gerade Fallinie angenommen und die Rottalhütte als Ausgangspunkt geschätzt (sie liegt im Raster unter der Wand). Neigungen, Fels- und Eisanteile und der Grad V sind geschätzt; für Rang 4 gilt dasselbe, Rang und freies Klettern sind nicht belegt. Die Rottalhütte weicht vom Raster um 50 m ab (Hüttenhöhe 2755 m gegen 2805 m im Raster). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen.",
+   "gesucht": [
+    "Gletscherhorn 3982 Erstbesteigung Route Normalweg Rottalhütte Schwierigkeit",
+    "Gletscherhorn Nordwestwand Welzenbach 1932 Gletscherhorn Nordwand Erstbegehung Route",
+    "Gletscherhorn summitpost Ebnefluh Mittaghorn Gletscherhorn Normalroute Rottalsattel Lauitor",
+    "Gletscherhorn Berner Alpen 3982 m Wikipedia Lauterbrunnen Breithorn Erstbesteigung",
+    "Gletscherhorn Lauterbrunnen Wall Nordwestwand Lauitor Aletsch Gletscherhorn Route Hollandiahütte",
+    "\"Gletscherhorn\" 3982 Bernese Alps mountain first ascent Lauterbrunnen Wall summitpost",
+    "sac-cas.ch sac-route-portal Gletscherhorn Hollandiahütte alpinism Rottalsattel Normalweg Gletscherhorn 3982",
+    "hikr Gletscherhorn Hollandiahütte Westgrat ZS Gletscherhorn Südostgrat Konkordiahütte Tourenbericht",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/",
+    "Abruf https://mountainfieldguide.com/gletscherhorn/",
+    "Abruf https://extension.wikiwand.com/en/Lauterbrunnen_Wall",
+    "Treffer https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_064.1933-web.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GLETSCHERHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat von der Hollandiahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1867,
+   "erstbegeher": "James John Hornby mit dem Führer Christian Lauener",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schwierige Hochtour (SAC nach mountainfieldguide, ohne Buchstabengrad)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hollandiahütte",
+     "lat": 46.4775,
+     "lon": 7.9618,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn nördlich der Hütte",
+     "lat": 46.4796,
+     "lon": 7.9625,
+     "z": 3256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn, Mulde",
+     "lat": 46.484,
+     "lon": 7.964,
+     "z": 3153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, untere Stufe",
+     "lat": 46.4904,
+     "lon": 7.9661,
+     "z": 3272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, Mitte",
+     "lat": 46.4969,
+     "lon": 7.9683,
+     "z": 3423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter der Südflanke",
+     "lat": 46.5048,
+     "lon": 7.969,
+     "z": 3504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.5073,
+     "lon": 7.966,
+     "z": 3632,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5093,
+     "lon": 7.9615,
+     "z": 3714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Westgrats",
+     "lat": 46.51,
+     "lon": 7.96,
+     "z": 3753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, unterer Teil",
+     "lat": 46.5107,
+     "lon": 7.9616,
+     "z": 3815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, oberer Teil",
+     "lat": 46.5121,
+     "lon": 7.9647,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfel",
+     "lat": 46.5124,
+     "lon": 7.9656,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gletscherhorn",
+     "lat": 46.51278,
+     "lon": 7.96778,
+     "z": 3982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte in die Mulde des Aletschfirns",
+     "von_z": 3240,
+     "bis_z": 3153,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gletscher nach Norden bis unter die Südflanke",
+     "von_z": 3153,
+     "bis_z": 3504,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 3504,
+     "bis_z": 3753,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Westgrat, unterer Teil im Fels",
+     "von_z": 3753,
+     "bis_z": 3815,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Westgrat, Fels im Wechsel mit Firn",
+     "von_z": 3815,
+     "bis_z": 3915,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3915,
+     "bis_z": 3982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainfieldguide.com/gletscherhorn/",
+    "https://en.wikipedia.org/wiki/Gletscherhorn",
+    "https://en.wikipedia.org/wiki/Hollandia_Hut",
+    "https://www.bergwelten.com/h/hollandiahuette",
+    "https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "offen": "Der Westgrat ist der einzige Weg mit belegter Erstbesteigung und gilt hier als leichtester Weg; der Südostgrat ist nach mountainfieldguide gleichwertig als Normalweg beschrieben, ohne dass eine Quelle einen Unterschied nennt. Annahme: Wegpunkte und Abschnitte wie der Westgrat. Belegt ist nach mountainfieldguide die Erstbesteigung am 15. August 1867 durch James John Hornby mit dem Führer Christian Lauener über den Westgrat; die Seite nennt den Westgrat und den Südostgrat als die zwei klassischen Normalwege, der Westgrat gilt dort als schwierige Hochtour des SAC, mit langem Gletscherzugang, der von der Hollandiahütte beginnen kann. Nur diese eine Seite nennt Jahr und Begeher, deshalb steht das Jahr als wahrscheinlich. Die Hollandiahütte (3240 m) ist laut Wikipedia und Bergwelten der Ausgangspunkt für das Gletscherhorn. Der Name in daten/routen.json lautet „West Ridge“ mit Jahr 1895, „Georges Garcia“, „gewürfelt“ und „first_success_year 1930“; das ist ein Platzhalter und nicht belegt. Der Sattel am Fuß des Grats liegt nach Wikipedia (Ebnefluh, Schartenhöhe 201 m unter 3961 m) bei etwa 3760 m, das passt zum Raster. Die Hütte gab es 1867 nicht. Der Weg geht zwischendurch runter (von der Hütte in die Mulde des Aletschfirns). Die Linie ist nach dem Raster geschätzt, ebenso Neigungen, Fels- und Eisanteile und der Grad III; Rang 4 angenommen (kleine Gruppe mit Führer). Die beiden obersten Punkte weichen vom Raster um 33 und 57 m ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen.",
+   "gesucht": [
+    "Gletscherhorn 3982 Erstbesteigung Route Normalweg Rottalhütte Schwierigkeit",
+    "Gletscherhorn Nordwestwand Welzenbach 1932 Gletscherhorn Nordwand Erstbegehung Route",
+    "Gletscherhorn summitpost Ebnefluh Mittaghorn Gletscherhorn Normalroute Rottalsattel Lauitor",
+    "Gletscherhorn Berner Alpen 3982 m Wikipedia Lauterbrunnen Breithorn Erstbesteigung",
+    "Gletscherhorn Lauterbrunnen Wall Nordwestwand Lauitor Aletsch Gletscherhorn Route Hollandiahütte",
+    "\"Gletscherhorn\" 3982 Bernese Alps mountain first ascent Lauterbrunnen Wall summitpost",
+    "sac-cas.ch sac-route-portal Gletscherhorn Hollandiahütte alpinism Rottalsattel Normalweg Gletscherhorn 3982",
+    "hikr Gletscherhorn Hollandiahütte Westgrat ZS Gletscherhorn Südostgrat Konkordiahütte Tourenbericht",
+    "Abruf https://mountainfieldguide.com/gletscherhorn/",
+    "Abruf https://en.wikipedia.org/wiki/Ebnefluh",
+    "Treffer https://en.wikipedia.org/wiki/Gletscherhorn",
+    "Treffer https://en.wikipedia.org/wiki/Hollandia_Hut",
+    "Treffer https://www.bergwelten.com/h/hollandiahuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_GLETSCHERHORN_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_GLETSCHERHORN_ABSTIEG",
+   "name": "Üblicher Abstieg (Westgrat zurück zur Hollandiahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1867,
+   "erstbegeher": "James John Hornby mit dem Führer Christian Lauener",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schwierige Hochtour (SAC nach mountainfieldguide, ohne Buchstabengrad)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hollandiahütte",
+     "lat": 46.4775,
+     "lon": 7.9618,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn nördlich der Hütte",
+     "lat": 46.4796,
+     "lon": 7.9625,
+     "z": 3256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aletschfirn, Mulde",
+     "lat": 46.484,
+     "lon": 7.964,
+     "z": 3153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, untere Stufe",
+     "lat": 46.4904,
+     "lon": 7.9661,
+     "z": 3272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher, Mitte",
+     "lat": 46.4969,
+     "lon": 7.9683,
+     "z": 3423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter der Südflanke",
+     "lat": 46.5048,
+     "lon": 7.969,
+     "z": 3504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang",
+     "lat": 46.5073,
+     "lon": 7.966,
+     "z": 3632,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang, oberer Teil",
+     "lat": 46.5093,
+     "lon": 7.9615,
+     "z": 3714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Westgrats",
+     "lat": 46.51,
+     "lon": 7.96,
+     "z": 3753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, unterer Teil",
+     "lat": 46.5107,
+     "lon": 7.9616,
+     "z": 3815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat, oberer Teil",
+     "lat": 46.5121,
+     "lon": 7.9647,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unter dem Gipfel",
+     "lat": 46.5124,
+     "lon": 7.9656,
+     "z": 3915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gletscherhorn",
+     "lat": 46.51278,
+     "lon": 7.96778,
+     "z": 3982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte in die Mulde des Aletschfirns",
+     "von_z": 3240,
+     "bis_z": 3153,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gletscher nach Norden bis unter die Südflanke",
+     "von_z": 3153,
+     "bis_z": 3504,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Firnhang zum Sattel",
+     "von_z": 3504,
+     "bis_z": 3753,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Westgrat, unterer Teil im Fels",
+     "von_z": 3753,
+     "bis_z": 3815,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wind",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Westgrat, Fels im Wechsel mit Firn",
+     "von_z": 3815,
+     "bis_z": 3915,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3915,
+     "bis_z": 3982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/gletscherhorn/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainfieldguide.com/gletscherhorn/",
+    "https://en.wikipedia.org/wiki/Gletscherhorn",
+    "https://en.wikipedia.org/wiki/Hollandia_Hut",
+    "https://www.bergwelten.com/h/hollandiahuette",
+    "https://en.wikipedia.org/wiki/Ebnefluh"
+   ],
+   "offen": "Als Abstieg gilt der Weg der Erstbesteigung zurück über den Westgrat zur Hollandiahütte; in keiner gelesenen Quelle steht ein eigener Abstiegsweg, ein Abstieg über den Südostgrat zur Konkordiahütte ist denkbar und hier nicht eingetragen. Die Abschnitte gelten in Gegenrichtung. Belegt ist nach mountainfieldguide die Erstbesteigung am 15. August 1867 durch James John Hornby mit dem Führer Christian Lauener über den Westgrat; die Seite nennt den Westgrat und den Südostgrat als die zwei klassischen Normalwege, der Westgrat gilt dort als schwierige Hochtour des SAC, mit langem Gletscherzugang, der von der Hollandiahütte beginnen kann. Nur diese eine Seite nennt Jahr und Begeher, deshalb steht das Jahr als wahrscheinlich. Die Hollandiahütte (3240 m) ist laut Wikipedia und Bergwelten der Ausgangspunkt für das Gletscherhorn. Der Name in daten/routen.json lautet „West Ridge“ mit Jahr 1895, „Georges Garcia“, „gewürfelt“ und „first_success_year 1930“; das ist ein Platzhalter und nicht belegt. Der Sattel am Fuß des Grats liegt nach Wikipedia (Ebnefluh, Schartenhöhe 201 m unter 3961 m) bei etwa 3760 m, das passt zum Raster. Die Hütte gab es 1867 nicht. Der Weg geht zwischendurch runter (von der Hütte in die Mulde des Aletschfirns). Die Linie ist nach dem Raster geschätzt, ebenso Neigungen, Fels- und Eisanteile und der Grad III; Rang 4 angenommen (kleine Gruppe mit Führer). Die beiden obersten Punkte weichen vom Raster um 33 und 57 m ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen.",
+   "gesucht": [
+    "Gletscherhorn 3982 Erstbesteigung Route Normalweg Rottalhütte Schwierigkeit",
+    "Gletscherhorn Nordwestwand Welzenbach 1932 Gletscherhorn Nordwand Erstbegehung Route",
+    "Gletscherhorn summitpost Ebnefluh Mittaghorn Gletscherhorn Normalroute Rottalsattel Lauitor",
+    "Gletscherhorn Berner Alpen 3982 m Wikipedia Lauterbrunnen Breithorn Erstbesteigung",
+    "Gletscherhorn Lauterbrunnen Wall Nordwestwand Lauitor Aletsch Gletscherhorn Route Hollandiahütte",
+    "\"Gletscherhorn\" 3982 Bernese Alps mountain first ascent Lauterbrunnen Wall summitpost",
+    "sac-cas.ch sac-route-portal Gletscherhorn Hollandiahütte alpinism Rottalsattel Normalweg Gletscherhorn 3982",
+    "hikr Gletscherhorn Hollandiahütte Westgrat ZS Gletscherhorn Südostgrat Konkordiahütte Tourenbericht",
+    "Abruf https://mountainfieldguide.com/gletscherhorn/",
+    "Abruf https://en.wikipedia.org/wiki/Ebnefluh",
+    "Treffer https://en.wikipedia.org/wiki/Gletscherhorn",
+    "Treffer https://en.wikipedia.org/wiki/Hollandia_Hut",
+    "Treffer https://www.bergwelten.com/h/hollandiahuette"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_GLETSCHERHORN_LEICHTESTER_WEG"
+  }
+ ]
+}
