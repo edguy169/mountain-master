@@ -1,0 +1,4184 @@
+{
+ "ziel": "OBJ_ALPS_URI_ALPS_WENDENSTOCKE",
+ "name": "Wendenstöcke",
+ "hoehe": 3042,
+ "lat": 46.76167,
+ "lon": 8.38047,
+ "gestein": [
+  {
+   "was": "Wandfluchten",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/inwyler-bielmeier/667938"
+  },
+  {
+   "was": "Grashänge und Gesimse am Zustieg",
+   "gestein": "Gras und Schutt",
+   "fest": "brüchig",
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gross Wendenstock",
+   "lat": 46.76167,
+   "lon": 8.38047,
+   "z": 3042,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Tällistock",
+   "lat": 46.7462,
+   "lon": 8.3245,
+   "z": 2579,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mähren",
+   "lat": 46.7575,
+   "lon": 8.3678,
+   "z": 2970,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pfaffenhuet",
+   "lat": 46.7601,
+   "lon": 8.3756,
+   "z": 3009,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Reissend Nollen",
+   "lat": 46.7665,
+   "lon": 8.4005,
+   "z": 3003,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+  },
+  {
+   "art": "ort",
+   "name": "Wendenalp",
+   "lat": 46.745,
+   "lon": 8.393,
+   "z": 1780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbegehung-im-titlisgebiet-11999/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_WENDENSTOCKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Gross Wendenstock von Norden (Verlauf angenommen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wendenalp",
+     "lat": 46.745,
+     "lon": 8.393,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wendensattel Ost",
+     "lat": 46.761,
+     "lon": 8.394,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn auf der Nordseite",
+     "lat": 46.765,
+     "lon": 8.385,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wendenstock",
+     "lat": 46.76167,
+     "lon": 8.38047,
+     "z": 3042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Grashänge und Schutt",
+     "von_z": 1780,
+     "bis_z": 2560,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Quergang auf der Nordseite",
+     "von_z": 2560,
+     "bis_z": 2760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Nordflanke zum Gipfel",
+     "von_z": 2760,
+     "bis_z": 3042,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": "Keine gelesene Quelle beschreibt den leichtesten Weg. Vollständig geschätzt: die Wände zeigen nach Süden, die Rückseite ist flacher.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_ABSTIEG",
+   "name": "Abstieg von den Wandrouten (Abseilen) und zu Fuß zur Wendenalp",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wendenalp",
+     "lat": 46.745,
+     "lon": 8.393,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wendensattel Ost",
+     "lat": 46.761,
+     "lon": 8.394,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn auf der Nordseite",
+     "lat": 46.765,
+     "lon": 8.385,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gross Wendenstock",
+     "lat": 46.76167,
+     "lon": 8.38047,
+     "z": 3042,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Grashänge und Schutt",
+     "von_z": 1780,
+     "bis_z": 2560,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Quergang auf der Nordseite",
+     "von_z": 2560,
+     "bis_z": 2760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Nordflanke zum Gipfel",
+     "von_z": 2760,
+     "bis_z": 3042,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": "Die meisten Seilschaften seilen über die Routen ab. Hier als Gegenweg zum leichtesten Aufstieg geschätzt.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_WENDENSTOCKE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_TALLISTOCK_SOUTH_WALL_NIEDERMANNOHNGEMACH",
+   "name": "Tällistock South Wall – Niedermann–Ohngemach",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Max Niedermann und Dietmar Ohngemach",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Niedermann-Ohngemach",
+     "lat": 46.744,
+     "lon": 8.3241,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Niedermann-Ohngemach",
+     "lat": 46.7447,
+     "lon": 8.3238,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Niedermann-Ohngemach",
+     "lat": 46.7455,
+     "lon": 8.3236,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Niedermann-Ohngemach",
+     "lat": 46.7462,
+     "lon": 8.3233,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Juli 1959, linke Flanke eines Pfeilers. Grad nicht genannt, V+ geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_TALLISTOCK_SOUTH_WALL_INWYLERRICHARD",
+   "name": "Tällistock South Wall – Inwyler–Richard",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1959,
+   "erstbegeher": "Sepp Inwyler und Willi Richard",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Inwyler-Richard",
+     "lat": 46.744,
+     "lon": 8.3271,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Inwyler-Richard",
+     "lat": 46.7447,
+     "lon": 8.3268,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Inwyler-Richard",
+     "lat": 46.7455,
+     "lon": 8.3266,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Inwyler-Richard",
+     "lat": 46.7462,
+     "lon": 8.3263,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Kamin oben",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "September 1959, Pfeiler ganz rechts in der Wand. Grad nicht genannt, V+ geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_INWYLERBIELMEIER",
+   "name": "Inwyler–Bielmeier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Sepp Inwyler und Sepp Bielmeier",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "6a (6b), 450 m, 15 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Inwyler-Bielmeier",
+     "lat": 46.744,
+     "lon": 8.3253,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Inwyler-Bielmeier",
+     "lat": 46.7447,
+     "lon": 8.325,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Inwyler-Bielmeier",
+     "lat": 46.7455,
+     "lon": 8.3248,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Inwyler-Bielmeier",
+     "lat": 46.7462,
+     "lon": 8.3245,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2150,
+     "bis_z": 2280,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Quergang Mitte",
+     "von_z": 2280,
+     "bis_z": 2420,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Kamin oben",
+     "von_z": 2420,
+     "bis_z": 2550,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://summitpost.org/inwyler-bielmeier/667938",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": "Zwei Tage in der Wand. Vereister Ausstiegskamin im Frühjahr. Erste Begehung mit Haken, frei 6b (VII). Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_TALLISTOCK_VOIE_DES_WELSCHES",
+   "name": "Tällistock – Voie des Welsches",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "P.A. Steiner und P. Maillefer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (6c)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Voie des Welsches",
+     "lat": 46.744,
+     "lon": 8.3259,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Voie des Welsches",
+     "lat": 46.7447,
+     "lon": 8.3256,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Voie des Welsches",
+     "lat": 46.7455,
+     "lon": 8.3254,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Voie des Welsches",
+     "lat": 46.7462,
+     "lon": 8.3251,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Friends 1 bis 3. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_TALLISTOCK_MEN_AT_WORK",
+   "name": "Tällistock – Men at Work",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "P.A. Steiner und P. Maillefer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7b)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Men at Work",
+     "lat": 46.744,
+     "lon": 8.3265,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Men at Work",
+     "lat": 46.7447,
+     "lon": 8.3262,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Men at Work",
+     "lat": 46.7455,
+     "lon": 8.326,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Men at Work",
+     "lat": 46.7462,
+     "lon": 8.3257,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2150,
+     "bis_z": 2280,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2280,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2420,
+     "bis_z": 2550,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Mit Bohrhaken, Abseilen ohne Gipfel. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_MARTIFLUCK",
+   "name": "Marti–Flück",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "G. Flück und P. Marti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b/A2 (7c)",
+   "grad_uiaa": "IX",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Marti-Flück",
+     "lat": 46.744,
+     "lon": 8.3247,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Marti-Flück",
+     "lat": 46.7447,
+     "lon": 8.3244,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Marti-Flück",
+     "lat": 46.7455,
+     "lon": 8.3242,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Marti-Flück",
+     "lat": 46.7462,
+     "lon": 8.3239,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Mit A2 begangen, frei 7c. Friends 1 bis 3. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_TORAH",
+   "name": "Torah",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7c), 100 Bohrhaken",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Torah",
+     "lat": 46.744,
+     "lon": 8.3235,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Torah",
+     "lat": 46.7447,
+     "lon": 8.3232,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Torah",
+     "lat": 46.7455,
+     "lon": 8.323,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Torah",
+     "lat": 46.7462,
+     "lon": 8.3227,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_TALMUD",
+   "name": "Talmud",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b/A1 (7a), 400 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Talmud",
+     "lat": 46.744,
+     "lon": 8.3277,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Talmud",
+     "lat": 46.7447,
+     "lon": 8.3274,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Talmud",
+     "lat": 46.7455,
+     "lon": 8.3272,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Talmud",
+     "lat": 46.7462,
+     "lon": 8.3269,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Abseilpiste, 100 Bohrhaken. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster. Abschnittsfolge nur aus Grad und Wandbild geschätzt, gleich angesetzt wie die genannte Route.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_WENDENSTOCKE_TALLISTOCK_VOIE_DES_WELSCHES"
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_POLYBE",
+   "name": "Polybe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "(7a), 450 m, obligatorischer Grad unleserlich",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Polybe",
+     "lat": 46.744,
+     "lon": 8.3229,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Polybe",
+     "lat": 46.7447,
+     "lon": 8.3226,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Polybe",
+     "lat": 46.7455,
+     "lon": 8.3224,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Polybe",
+     "lat": 46.7462,
+     "lon": 8.3221,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2150,
+     "bis_z": 2280,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand Mitte",
+     "von_z": 2280,
+     "bis_z": 2420,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2420,
+     "bis_z": 2550,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "95 Bohrhaken, Abseilpiste. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_VRENLI",
+   "name": "Vrenli",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (8a), 500 m, 22 Seillängen",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Vrenli",
+     "lat": 46.755,
+     "lon": 8.3687,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Vrenli",
+     "lat": 46.7558,
+     "lon": 8.3684,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Vrenli",
+     "lat": 46.7565,
+     "lon": 8.3682,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Vrenli",
+     "lat": 46.7573,
+     "lon": 8.3679,
+     "z": 2950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2470,
+     "bis_z": 2630,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand Mitte",
+     "von_z": 2630,
+     "bis_z": 2790,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2790,
+     "bis_z": 2950,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Französisch 8a als IX+ bis X- gerechnet. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_MAHREN_ZYKLOPENAUGE",
+   "name": "Mähren – Zyklopenauge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "P. Lechner, M. Pitelka und T. Ulrich",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b+, 500 m",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Zyklopenauge",
+     "lat": 46.755,
+     "lon": 8.3699,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Zyklopenauge",
+     "lat": 46.7558,
+     "lon": 8.3696,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Zyklopenauge",
+     "lat": 46.7565,
+     "lon": 8.3694,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Zyklopenauge",
+     "lat": 46.7573,
+     "lon": 8.3691,
+     "z": 2950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2470,
+     "bis_z": 2630,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang Mitte",
+     "von_z": 2630,
+     "bis_z": 2790,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2790,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Eine der längsten und ausgesetztesten Routen des Massivs. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_MILCHSUPPE",
+   "name": "Milchsuppe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "P. Schoch und F. Humm",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (6c), 350 m, 12 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Milchsuppe",
+     "lat": 46.755,
+     "lon": 8.3675,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Milchsuppe",
+     "lat": 46.7556,
+     "lon": 8.3673,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Milchsuppe",
+     "lat": 46.7561,
+     "lon": 8.3671,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Milchsuppe",
+     "lat": 46.7567,
+     "lon": 8.3669,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2470,
+     "bis_z": 2640,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2640,
+     "bis_z": 2820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Steinschlag. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster. Abschnittsfolge nur aus Grad und Wandbild geschätzt, gleich angesetzt wie die genannte Route.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_WENDENSTOCKE_TALLISTOCK_VOIE_DES_WELSCHES"
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_VULTURE",
+   "name": "Vulture",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (7b), 7 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Vulture",
+     "lat": 46.755,
+     "lon": 8.3693,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Vulture",
+     "lat": 46.7554,
+     "lon": 8.3692,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Vulture",
+     "lat": 46.7557,
+     "lon": 8.369,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Vulture",
+     "lat": 46.7561,
+     "lon": 8.3689,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2470,
+     "bis_z": 2580,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 2580,
+     "bis_z": 2700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Rückweg über Vrenli. Höhe des Einstiegs in der Wand unbekannt, hier am Wandfuß angesetzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_THORWAECHTER",
+   "name": "Thorwächter",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "erstbegeher": "R. Baidinger und K. Ochsner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b A0 (7a), 11 Seillängen, 59 Bohrhaken",
+   "grad_uiaa": "VIII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Thorwächter",
+     "lat": 46.755,
+     "lon": 8.3663,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Thorwächter",
+     "lat": 46.7555,
+     "lon": 8.3661,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Thorwächter",
+     "lat": 46.7561,
+     "lon": 8.3659,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Thorwächter",
+     "lat": 46.7566,
+     "lon": 8.3657,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2470,
+     "bis_z": 2640,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2640,
+     "bis_z": 2800,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_TRACHSEL_ROUTE",
+   "name": "Trachsel Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Hanspeter Trachsel und M. Brechbühl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a/A1 (6b), 600 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Trachsel-Route",
+     "lat": 46.757,
+     "lon": 8.3762,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Trachsel-Route",
+     "lat": 46.758,
+     "lon": 8.376,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Trachsel-Route",
+     "lat": 46.759,
+     "lon": 8.3759,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Trachsel-Route",
+     "lat": 46.76,
+     "lon": 8.3757,
+     "z": 2980,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung unten",
+     "von_z": 2420,
+     "bis_z": 2610,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Riss Mitte",
+     "von_z": 2610,
+     "bis_z": 2790,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2790,
+     "bis_z": 2980,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Mit Haken eröffnet, erste freie Begehung H. Bühler 1983. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_PFAFFENHUET_SONNENKONIG",
+   "name": "Pfaffenhuet – Sonnenkönig",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "R. Baidinger und K. Ochsner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (eine Länge 6c), 23 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sonnenkönig",
+     "lat": 46.757,
+     "lon": 8.3768,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Sonnenkönig",
+     "lat": 46.758,
+     "lon": 8.3766,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Sonnenkönig",
+     "lat": 46.759,
+     "lon": 8.3765,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Sonnenkönig",
+     "lat": 46.76,
+     "lon": 8.3763,
+     "z": 2980,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2420,
+     "bis_z": 2610,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2610,
+     "bis_z": 2790,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2790,
+     "bis_z": 2980,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Heute ein Klassiker. Friends 1 bis 1,5. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_PFAFFENHUET_PASSION",
+   "name": "Pfaffenhuet – Passion",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "K. Ochsner im Alleingang",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b/A0 (6c), 10 Seillängen, 56 Bohrhaken",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Passion",
+     "lat": 46.757,
+     "lon": 8.375,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Passion",
+     "lat": 46.7575,
+     "lon": 8.3749,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Passion",
+     "lat": 46.7581,
+     "lon": 8.3748,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Passion",
+     "lat": 46.7586,
+     "lon": 8.3747,
+     "z": 2720,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2420,
+     "bis_z": 2570,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Verschneidung oben",
+     "von_z": 2570,
+     "bis_z": 2720,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_PFAFFENHUET_EL_CONDOR_PASA",
+   "name": "Pfaffenhuet – El condor pasa",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "R. Baidinger und K. Ochsner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b/A1 (7a), 300 m, 11 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg El condor pasa",
+     "lat": 46.757,
+     "lon": 8.3774,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel El condor pasa",
+     "lat": 46.7575,
+     "lon": 8.3773,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel El condor pasa",
+     "lat": 46.7581,
+     "lon": 8.3772,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg El condor pasa",
+     "lat": 46.7586,
+     "lon": 8.3771,
+     "z": 2720,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2420,
+     "bis_z": 2570,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2570,
+     "bis_z": 2720,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "1991 bis 1992 eröffnet. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster. Abschnittsfolge nur aus Grad und Wandbild geschätzt, gleich angesetzt wie die genannte Route.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_WENDENSTOCKE_MARTIFLUCK"
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_GORY",
+   "name": "Góry",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (7a), 9 Seillängen, 60 Bohrhaken",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Góry",
+     "lat": 46.757,
+     "lon": 8.3738,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Góry",
+     "lat": 46.7575,
+     "lon": 8.3737,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Góry",
+     "lat": 46.758,
+     "lon": 8.3736,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Góry",
+     "lat": 46.7585,
+     "lon": 8.3735,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2420,
+     "bis_z": 2560,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2560,
+     "bis_z": 2700,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_VOIE_DU_FRERE",
+   "name": "Voie du frère",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "erstbegeher": "V. Sprüngli und M. Piola",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (6c), 9 Seillängen, 76 Bohrhaken",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Voie du frère",
+     "lat": 46.757,
+     "lon": 8.3786,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Voie du frère",
+     "lat": 46.7575,
+     "lon": 8.3785,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Voie du frère",
+     "lat": 46.758,
+     "lon": 8.3784,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Voie du frère",
+     "lat": 46.7585,
+     "lon": 8.3783,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2420,
+     "bis_z": 2510,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Quergang Mitte",
+     "von_z": 2510,
+     "bis_z": 2610,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2610,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_GROSS_WENDENSTOCK_LANCELOT",
+   "name": "Gross Wendenstock – Lancelot",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (7b), 10 Seillängen, 60 Bohrhaken",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lancelot",
+     "lat": 46.758,
+     "lon": 8.3817,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Lancelot",
+     "lat": 46.7587,
+     "lon": 8.3815,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Lancelot",
+     "lat": 46.7595,
+     "lon": 8.3812,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Lancelot",
+     "lat": 46.7602,
+     "lon": 8.381,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2650,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Heute ein Klassiker. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_GROSS_WENDENSTOCK_LEGACY",
+   "name": "Gross Wendenstock – Legacy",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7c), 70 Bohrhaken",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Legacy",
+     "lat": 46.758,
+     "lon": 8.3823,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Legacy",
+     "lat": 46.7589,
+     "lon": 8.382,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Legacy",
+     "lat": 46.7597,
+     "lon": 8.3818,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Legacy",
+     "lat": 46.7606,
+     "lon": 8.3815,
+     "z": 2850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2500,
+     "bis_z": 2680,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2680,
+     "bis_z": 2850,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Länge nicht genannt, 350 m geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_GROSS_WENDENSTOCK_IBICUS",
+   "name": "Gross Wendenstock – Ibicus",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6bc/A1 (7c), 10 Seillängen, 70 Bohrhaken",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ibicus",
+     "lat": 46.758,
+     "lon": 8.3811,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Ibicus",
+     "lat": 46.7587,
+     "lon": 8.3809,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Ibicus",
+     "lat": 46.7595,
+     "lon": 8.3806,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Ibicus",
+     "lat": 46.7602,
+     "lon": 8.3804,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dach und Überhang unten",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2650,
+     "bis_z": 2800,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_GROSS_WENDENSTOCK_JEDNICKA_N_1",
+   "name": "Gross Wendenstock – Jednicka n° 1",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "T. und R. Ulrich, M. Pitelka und D. Weibel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7c)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Jednicka n° 1",
+     "lat": 46.758,
+     "lon": 8.3829,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Jednicka n° 1",
+     "lat": 46.7589,
+     "lon": 8.3826,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Jednicka n° 1",
+     "lat": 46.7597,
+     "lon": 8.3824,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Jednicka n° 1",
+     "lat": 46.7606,
+     "lon": 8.3821,
+     "z": 2850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2500,
+     "bis_z": 2620,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2620,
+     "bis_z": 2730,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2730,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Erste freie Begehung Beat Kammerlander 1992. Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_GROSS_WENDENSTOCK_CHARTA",
+   "name": "Gross Wendenstock – Charta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (7b), 60 Bohrhaken",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Charta",
+     "lat": 46.758,
+     "lon": 8.3805,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Charta",
+     "lat": 46.7588,
+     "lon": 8.3803,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Charta",
+     "lat": 46.7596,
+     "lon": 8.38,
+     "z": 2710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Charta",
+     "lat": 46.7604,
+     "lon": 8.3798,
+     "z": 2820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2500,
+     "bis_z": 2660,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2660,
+     "bis_z": 2820,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Rechts der Route Aureus. Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_GROSS_WENDENSTOCK_STRADA_DEL_SOLE",
+   "name": "Gross Wendenstock – Strada del sole",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "P. Lechner, H. Willener und M. Anderegg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7b), 7 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Strada del sole",
+     "lat": 46.758,
+     "lon": 8.3835,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Strada del sole",
+     "lat": 46.7585,
+     "lon": 8.3833,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Strada del sole",
+     "lat": 46.7591,
+     "lon": 8.3832,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Strada del sole",
+     "lat": 46.7596,
+     "lon": 8.383,
+     "z": 2710,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Quergang oben",
+     "von_z": 2600,
+     "bis_z": 2710,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": "Sehr ausgesetzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_QUERSCHLAEGER",
+   "name": "Querschläger",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "erstbegeher": "P. Lechner, B. Lechner und M. Pitelka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7ab), 8 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Querschläger",
+     "lat": 46.758,
+     "lon": 8.3799,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Querschläger",
+     "lat": 46.7586,
+     "lon": 8.3797,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Querschläger",
+     "lat": 46.7591,
+     "lon": 8.3796,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Querschläger",
+     "lat": 46.7597,
+     "lon": 8.3794,
+     "z": 2720,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang unten",
+     "von_z": 2500,
+     "bis_z": 2610,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2610,
+     "bis_z": 2720,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Friends 1 bis 2. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_KLEIN_WENDENSTOCK_LAS_AGUAS_DEL_INFERNO",
+   "name": "Klein Wendenstock – Las aguas del inferno",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Michel Piola und Daniel Anker",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b+ (7a), 550 m, 16 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Las aguas del inferno",
+     "lat": 46.76,
+     "lon": 8.3873,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Las aguas del inferno",
+     "lat": 46.7605,
+     "lon": 8.3862,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Las aguas del inferno",
+     "lat": 46.7609,
+     "lon": 8.3851,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Las aguas del inferno",
+     "lat": 46.7614,
+     "lon": 8.384,
+     "z": 2850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2350,
+     "bis_z": 2520,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Verschneidung Mitte",
+     "von_z": 2520,
+     "bis_z": 2680,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2680,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Bei Gewitter gefährlich. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_REISSEND_NOLLEN_SOUTHEAST_PILLAR_GROSSKEUSEN",
+   "name": "Reissend Nollen Southeast Pillar – Gross–Keusen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Etienne Gross und Walter Keusen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Gradangabe, freie Kletterei mit Haken und Strickleitern, rund 900 m",
+   "grad_uiaa": "A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südostpfeiler Gross-Keusen",
+     "lat": 46.7625,
+     "lon": 8.4028,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Südostpfeiler Gross-Keusen",
+     "lat": 46.7637,
+     "lon": 8.4026,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Südostpfeiler Gross-Keusen",
+     "lat": 46.765,
+     "lon": 8.4025,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südostpfeiler Gross-Keusen",
+     "lat": 46.7662,
+     "lon": 8.4023,
+     "z": 2980,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 2280,
+     "bis_z": 2510,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbegehung-im-titlisgebiet-11999/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2510,
+     "bis_z": 2750,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbegehung-im-titlisgebiet-11999/"
+    },
+    {
+     "name": "Verschneidung oben",
+     "von_z": 2750,
+     "bis_z": 2980,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbegehung-im-titlisgebiet-11999/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/eine-erstbegehung-im-titlisgebiet-11999/",
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "12. bis 15. August 1976 mit Biwaks. Höhe 900 m aus unscharfem Text. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_ROSCHTIGRABEN",
+   "name": "Röschtigraben",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Nicolas Zambetti, Julien Zambetti und Silvan Schüpbach",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8a+ (7b obligatorisch), 700 m, 23 Seillängen",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Röschtigraben",
+     "lat": 46.7625,
+     "lon": 8.401,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Röschtigraben",
+     "lat": 46.7637,
+     "lon": 8.4008,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Röschtigraben",
+     "lat": 46.7649,
+     "lon": 8.4007,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Röschtigraben",
+     "lat": 46.7661,
+     "lon": 8.4005,
+     "z": 2960,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2280,
+     "bis_z": 2510,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/roeschtigraben-25306/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2510,
+     "bis_z": 2730,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/roeschtigraben-25306/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2730,
+     "bis_z": 2960,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/roeschtigraben-25306/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/roeschtigraben-25306/",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": "Eröffnet 2008 bis 2011, erste freie Begehung Schüpbach Oktober 2012. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_REISSEND_NOLLEN_KLEOPATRA",
+   "name": "Reissend Nollen – Kleopatra",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "B. Pfaffen und F. Tscherrig",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (6c bis 8a)",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kleopatra",
+     "lat": 46.7625,
+     "lon": 8.4004,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Kleopatra",
+     "lat": 46.7635,
+     "lon": 8.4003,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Kleopatra",
+     "lat": 46.7645,
+     "lon": 8.4001,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Kleopatra",
+     "lat": 46.7655,
+     "lon": 8.4,
+     "z": 2850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2280,
+     "bis_z": 2470,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang Mitte",
+     "von_z": 2470,
+     "bis_z": 2660,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 2660,
+     "bis_z": 2850,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": "Erste freie Begehung Beat Kammerlander 1992. Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_REISSEND_NOLLEN_BATMAN",
+   "name": "Reissend Nollen – Batman",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "H. und U. Bühler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7bc), 6 Seillängen, 60 Bohrhaken",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Batman",
+     "lat": 46.7625,
+     "lon": 8.4016,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Batman",
+     "lat": 46.7629,
+     "lon": 8.4015,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Batman",
+     "lat": 46.7633,
+     "lon": 8.4015,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Batman",
+     "lat": 46.7637,
+     "lon": 8.4014,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dach und Überhang unten",
+     "von_z": 2280,
+     "bis_z": 2390,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2390,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.sac-cas.ch/de/die-alpen/die-wendenstoecke-12717/"
+   ],
+   "offen": " Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_REISSEND_NOLLEN_TRASH",
+   "name": "Reissend Nollen – Trash",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7bc), 80 Bohrhaken",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Trash",
+     "lat": 46.7625,
+     "lon": 8.3998,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Trash",
+     "lat": 46.7632,
+     "lon": 8.3997,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Trash",
+     "lat": 46.764,
+     "lon": 8.3996,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Trash",
+     "lat": 46.7647,
+     "lon": 8.3995,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2280,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand Mitte",
+     "von_z": 2420,
+     "bis_z": 2560,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2560,
+     "bis_z": 2700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster. Abschnittsfolge nur aus Grad und Wandbild geschätzt, gleich angesetzt wie die genannte Route.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_WENDENSTOCKE_VRENLI"
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_REISSEND_NOLLEN_PAIN_KILLER",
+   "name": "Reissend Nollen – Pain-killer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7b), 100 Bohrhaken",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pain-killer",
+     "lat": 46.7625,
+     "lon": 8.4022,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Pain-killer",
+     "lat": 46.7634,
+     "lon": 8.4021,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Pain-killer",
+     "lat": 46.7643,
+     "lon": 8.4019,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Pain-killer",
+     "lat": 46.7652,
+     "lon": 8.4018,
+     "z": 2800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2280,
+     "bis_z": 2450,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2450,
+     "bis_z": 2630,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2630,
+     "bis_z": 2800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_WENDENSTOCKE_REISSEND_NOLLEN_DINGO",
+   "name": "Reissend Nollen – Dingo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "K. Ochsner und P. Abegglen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7c)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dingo",
+     "lat": 46.7625,
+     "lon": 8.3992,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Dingo",
+     "lat": 46.7632,
+     "lon": 8.3991,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Dingo",
+     "lat": 46.7638,
+     "lon": 8.399,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Dingo",
+     "lat": 46.7645,
+     "lon": 8.3989,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung unten",
+     "von_z": 2280,
+     "bis_z": 2460,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2460,
+     "bis_z": 2650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Erste freie Begehung Abegglen 1991. Länge geschätzt. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_ROCKMANTIC",
+   "name": "Rockmantic",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7bc), 20 Seillängen, 120 Bohrhaken",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Rockmantic",
+     "lat": 46.7625,
+     "lon": 8.4034,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Rockmantic",
+     "lat": 46.7636,
+     "lon": 8.4033,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Rockmantic",
+     "lat": 46.7647,
+     "lon": 8.4031,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Rockmantic",
+     "lat": 46.7658,
+     "lon": 8.403,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2280,
+     "bis_z": 2490,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Verschneidung Mitte",
+     "von_z": 2490,
+     "bis_z": 2690,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Steile Wand oben",
+     "von_z": 2690,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Jahr nicht genannt, sicher nach 1980. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_VIRUS",
+   "name": "Virus",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Claude und Yves Remy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (7bc), 20 Seillängen, 120 Bohrhaken",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Virus",
+     "lat": 46.7625,
+     "lon": 8.3986,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Virus",
+     "lat": 46.7636,
+     "lon": 8.3985,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Virus",
+     "lat": 46.7647,
+     "lon": 8.3983,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Virus",
+     "lat": 46.7658,
+     "lon": 8.3982,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand unten",
+     "von_z": 2280,
+     "bis_z": 2490,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Platte Mitte",
+     "von_z": 2490,
+     "bis_z": 2690,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Dach und Überhang oben",
+     "von_z": 2690,
+     "bis_z": 2900,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+   ],
+   "offen": "Jahr nicht genannt, sicher nach 1980. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster. Abschnittsfolge nur aus Grad und Wandbild geschätzt, gleich angesetzt wie die genannte Route.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_WENDENSTOCKE_ROSCHTIGRABEN"
+  },
+  {
+   "id": "MM_NEU_WENDENSTOCKE_SPASSPARTOUT",
+   "name": "Spasspartout",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "R. Baidinger und K. Ochsner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6ab",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Spasspartout",
+     "lat": 46.7625,
+     "lon": 8.404,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Drittel Spasspartout",
+     "lat": 46.7629,
+     "lon": 8.404,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Drittel Spasspartout",
+     "lat": 46.7632,
+     "lon": 8.4039,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Spasspartout",
+     "lat": 46.7636,
+     "lon": 8.4039,
+     "z": 2480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte unten",
+     "von_z": 2280,
+     "bis_z": 2380,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 2380,
+     "bis_z": 2480,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
+    "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
+   ],
+   "offen": "Klassiker am Vorbau des Reissend Nollen. Verlauf, Koordinaten und Abschnitte geschätzt, Turmfuß und Höhen nach Höhenraster.",
+   "gesucht": [
+    "Wendenstöcke Klettern Sonnenkönig Vrenli Lancelot Routen Überblick",
+    "Tällistock Südwand 1959 Niedermann Ohngemach Inwyler Richard Erstbegehung Pfeiler",
+    "Wendenstöcke Pfaffenhuet Trachsel-Route Reissend Nollen Südostpfeiler Gross Keusen Höhe",
+    "Titlis Südwand Südostpfeiler 1960 Jurassier Erstbegehung Tümi Handstreich Grassenbiwak",
+    "Abruf SAC Die Alpen Wendenstöcke 12717 und 12719"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Die Turmlagen sind nach dem Höhenraster gesetzt, es liest die Spitzen bis 120 m zu tief.",
+ "bemerkung_fehlend": "Nicht eingetragen: Todo o nada und Eiserner Vorhang (laut Artikel unfertig) sowie neuere Routen, die nur mit Namen in Kletterlisten stehen (theCrag zählt 64)."
+}

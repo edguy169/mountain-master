@@ -65,7 +65,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Galenstock (3586 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Galenstock.json`
 - [x] Titlis (3238 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Titlis.json`
 - [x] Salbitschijen (2981 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Salbitschijen.json`
-- [ ] Wendenstöcke (3042 m), 27, `recherche/massiv_31/OBJ_ALPS_URI_ALPS_WENDENSTOCKE.json`
+- [x] Wendenstöcke (3042 m), 27, `recherche/massiv_31/OBJ_ALPS_URI_ALPS_WENDENSTOCKE.json`
 
 ### Stück 36.1 Silvretta (1 Ziele, 2 Einträge)
 
