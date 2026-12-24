@@ -1,0 +1,741 @@
+{
+ "ziel": "OBJ_KARAKORAM_BATURA_MUZTAGH_SHISPARE",
+ "name": "Shispare",
+ "hoehe": 7611,
+ "lat": 36.43984,
+ "lon": 74.68066,
+ "gestein": [
+  {
+   "was": "Zugangspfeiler am Ostgrat",
+   "gestein": "Fels und Eis, Gesteinsart nicht genannt",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Shispare"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Shispare",
+   "lat": 36.43984,
+   "lon": 74.68066,
+   "z": 7611,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Shispare"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Passu-Gletscher (4200 m)",
+   "lat": 36.47028,
+   "lon": 74.73583,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SHISPARE_EASTSOUTHEAST_RIDGE_PASSU_GLACIER_ROUTE",
+   "name": "Ostgrat über den Pfeiler am Passu-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "polnisch-deutsche Expedition unter Janusz Kurczab, 21.7.1974 (sieben Gipfelgänger)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Eis 55 Grad, Fels IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "lat": 36.47028,
+     "lon": 74.73583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler über dem Passu-Gletscher (5600 m)",
+     "lat": 36.45028,
+     "lon": 74.72028,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf 6100 m",
+     "lat": 36.44111,
+     "lon": 74.70472,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgrat auf 6600 m",
+     "lat": 36.42972,
+     "lon": 74.69722,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Schlusshang (7050 m)",
+     "lat": 36.43389,
+     "lon": 74.68806,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shispare",
+     "lat": 36.43984,
+     "lon": 74.68066,
+     "z": 7611,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler auf den Ostgrat",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Langer Gratabschnitt",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Eisgrat",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Shispare"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199529402"
+    },
+    {
+     "name": "Schlusshang zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7611,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199529402"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Shispare",
+    "https://publications.americanalpineclub.org/articles/13201214599",
+    "https://publications.americanalpineclub.org/articles/12199529402",
+    "https://gripped.com/routes/new-2700-metre-alpine-line-karakorums-shispare/"
+   ],
+   "offen": "1500 m Fixseil am Zugang und Grat. Ein Teilnehmer, Heinz Borchers, starb in einer Lawine. Wiederholt 1994 von japanischer Mannschaft. Der Grat heißt je nach Quelle Südost- oder Nordostgrat.",
+   "gesucht": [
+    "Shispare northwest face 2019 Hiraide Nakajima new route, 2017 attempt; first ascent 1974 Polish German route camps east ridge",
+    "Shispare 1994 Japanese Komono southwest ridge Passu second ascent; 2013 attempt; other routes",
+    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+   ]
+  },
+  {
+   "id": "MM_NEU_SHISPARE_NORDOSTWAND_SHUKRIYA",
+   "name": "Nordostwand (Shukriya)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Kazuya Hiraide und Kenro Nakajima (Japan), 18. bis 22.8.2017",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6 WI5, 2700 m",
+   "grad_uiaa": "Eis WI5, Fels M6",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "lat": 36.47028,
+     "lon": 74.73583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand (4900 m)",
+     "lat": 36.45639,
+     "lon": 74.70944,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand auf 5900 m",
+     "lat": 36.44694,
+     "lon": 74.69194,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand auf 6800 m",
+     "lat": 36.44444,
+     "lon": 74.68583,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shispare",
+     "lat": 36.43984,
+     "lon": 74.68066,
+     "z": 7611,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbruch zum Wandfuß",
+     "von_z": 4400,
+     "bis_z": 4900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 4900,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=97846"
+    },
+    {
+     "name": "Mittlere Wand mit Schlüsselstellen",
+     "von_z": 5900,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/routes/new-2700-metre-alpine-line-karakorums-shispare/"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 6800,
+     "bis_z": 7611,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214599",
+    "https://gripped.com/routes/new-2700-metre-alpine-line-karakorums-shispare/",
+    "https://explorersweb.com/?p=97846"
+   ],
+   "offen": "Alpinstil, Abstieg über den Ostgrat und den Nordsporn. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Shispare northwest face 2019 Hiraide Nakajima new route, 2017 attempt; first ascent 1974 Polish German route camps east ridge",
+    "Shispare 1994 Japanese Komono southwest ridge Passu second ascent; 2013 attempt; other routes",
+    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+   ]
+  },
+  {
+   "id": "MM_NEU_SHISPARE_SUEDWESTWAND_VERSUCH",
+   "name": "Südwestwand (Versuche)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "Kazuya Hiraide und Kei Taniguchi; 2012 Hiraide mit Takuya Mitoro",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Eis 65 Grad",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basis unter der Südwestwand (4300 m)",
+     "lat": 36.42222,
+     "lon": 74.64528,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand auf 5350 m",
+     "lat": 36.4325,
+     "lon": 74.65972,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt unter dem Eisturm (5700 m)",
+     "lat": 36.43472,
+     "lon": 74.66722,
+     "z": 5700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang zur Wand",
+     "von_z": 4300,
+     "bis_z": 4800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=97846"
+    },
+    {
+     "name": "Untere Südwestwand",
+     "von_z": 4800,
+     "bis_z": 5350,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=97846"
+    },
+    {
+     "name": "Bis unter den Eisturm",
+     "von_z": 5350,
+     "bis_z": 5700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=97846"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/?p=97846"
+   ],
+   "offen": "Versuch. 2012 Umkehr auf 5350 m wegen Wetter, 2013 auf 5700 m wegen eines Eisturms. Lage in der Wand geschätzt.",
+   "gesucht": [
+    "Shispare northwest face 2019 Hiraide Nakajima new route, 2017 attempt; first ascent 1974 Polish German route camps east ridge",
+    "Shispare 1994 Japanese Komono southwest ridge Passu second ascent; 2013 attempt; other routes",
+    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+   ]
+  },
+  {
+   "id": "MM_NEU_SHISPARE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "polnisch-deutsche Expedition unter Janusz Kurczab, 21.7.1974 (sieben Gipfelgänger)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Eis 55 Grad, Fels IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "lat": 36.47028,
+     "lon": 74.73583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler über dem Passu-Gletscher (5600 m)",
+     "lat": 36.45028,
+     "lon": 74.72028,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf 6100 m",
+     "lat": 36.44111,
+     "lon": 74.70472,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgrat auf 6600 m",
+     "lat": 36.42972,
+     "lon": 74.69722,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Schlusshang (7050 m)",
+     "lat": 36.43389,
+     "lon": 74.68806,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shispare",
+     "lat": 36.43984,
+     "lon": 74.68066,
+     "z": 7611,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler auf den Ostgrat",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Langer Gratabschnitt",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Eisgrat",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Shispare"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199529402"
+    },
+    {
+     "name": "Schlusshang zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7611,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199529402"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Shispare",
+    "https://publications.americanalpineclub.org/articles/13201214599",
+    "https://publications.americanalpineclub.org/articles/12199529402",
+    "https://gripped.com/routes/new-2700-metre-alpine-line-karakorums-shispare/"
+   ],
+   "offen": "Die ersten beiden Besteigungen gingen über diesen Grat.",
+   "gesucht": [
+    "Shispare northwest face 2019 Hiraide Nakajima new route, 2017 attempt; first ascent 1974 Polish German route camps east ridge",
+    "Shispare 1994 Japanese Komono southwest ridge Passu second ascent; 2013 attempt; other routes",
+    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+   ],
+   "gleich_wie": "ROUTE_SHISPARE_EASTSOUTHEAST_RIDGE_PASSU_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SHISPARE_ABSTIEG",
+   "name": "Abstieg: Ostgrat und Nordsporn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Linie über den Ostgrat",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern und Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "lat": 36.47028,
+     "lon": 74.73583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler über dem Passu-Gletscher (5600 m)",
+     "lat": 36.45028,
+     "lon": 74.72028,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf 6100 m",
+     "lat": 36.44111,
+     "lon": 74.70472,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgrat auf 6600 m",
+     "lat": 36.42972,
+     "lon": 74.69722,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Schlusshang (7050 m)",
+     "lat": 36.43389,
+     "lon": 74.68806,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shispare",
+     "lat": 36.43984,
+     "lon": 74.68066,
+     "z": 7611,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen am Sporn zum Gletscher",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599",
+     "abseilen": true,
+     "hoehe_m": 800
+    },
+    {
+     "name": "Grat zurück",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Abklettern am Eisgrat",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Oberer Grat hinab",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    },
+    {
+     "name": "Vom Gipfel zum Grat",
+     "von_z": 7050,
+     "bis_z": 7611,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214599"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214599"
+   ],
+   "offen": "Abseilhöhe geschätzt.",
+   "gesucht": [
+    "Shispare northwest face 2019 Hiraide Nakajima new route, 2017 attempt; first ascent 1974 Polish German route camps east ridge",
+    "Shispare 1994 Japanese Komono southwest ridge Passu second ascent; 2013 attempt; other routes",
+    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+   ]
+  }
+ ]
+}
