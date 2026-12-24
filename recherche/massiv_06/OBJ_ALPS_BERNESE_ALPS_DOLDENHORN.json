@@ -248,10 +248,10 @@
    "name": "Ostgrat vom Fründenjoch",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1923,
+   "erstbegeher": "E. und O. Bürki am 5. August 1923",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "nicht angegeben, schwierige Felskletterei bis Punkt 3484, danach Schnee und Eis (SummitPost); technisch deutlich anspruchsvoller als die klassischen Routen, selten begangen (SAC)",
    "grad_uiaa": "V (geschätzt)",
    "wert_fels": 5,
@@ -343,18 +343,22 @@
     "https://www.summitpost.org/doldenhorn/150727",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
     "https://www.ukclimbing.com/logbook/crag.php?id=3299",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/doldenhorn-504/alpinism",
+    "https://de.wikipedia.org/wiki/Doldenhorn",
+    "https://www.sac-cas.ch/de/die-alpen/die-doldenhorngruppe-4727/"
    ],
-   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930 oder 1905, Christian Petit) war gewürfelt und wird nicht übernommen. SummitPost beschreibt die Linie (von der Fründenhütte über das Fründenjoch, 2983 m, über den felsigen Ostgrat zu Punkt 3484, dann Schnee- oder Eisgrat zum Gipfel, 8 bis 10 Stunden), UKC nennt ihn einen schwierigen Ostgrat mit Fels zu Beginn und Eis zum Schluss. Einen Grad nennt keine Quelle, der Wert V für den Fels ist aus den Worten schwierig und deutlich anspruchsvoller geschätzt, die Lagen und die Höhe des Joches (2983 m, Wikipedia und SummitPost) sind aus dem Höhengitter angepasst. Punkt 3484 liegt dicht am Gipfel. Der Name des Punkts heißt auf der Galletgrat-Seite 3430 m, siehe dort. Abstieg über den Normalweg. vor_1963 ist offen.",
+   "offen": "Die Angabe der alten Liste (1930 oder 1905, Christian Petit) war gewürfelt und wird nicht übernommen. SummitPost beschreibt die Linie (von der Fründenhütte über das Fründenjoch, 2983 m, über den felsigen Ostgrat zu Punkt 3484, dann Schnee- oder Eisgrat zum Gipfel, 8 bis 10 Stunden), UKC nennt ihn einen schwierigen Ostgrat mit Fels zu Beginn und Eis zum Schluss. Einen Grad nennt keine Quelle, der Wert V für den Fels ist aus den Worten schwierig und deutlich anspruchsvoller geschätzt, die Lagen und die Höhe des Joches (2983 m, Wikipedia und SummitPost) sind aus dem Höhengitter angepasst. Punkt 3484 liegt dicht am Gipfel. Der Name des Punkts heißt auf der Galletgrat-Seite 3430 m, siehe dort. Abstieg über den Normalweg. Nachtrag 1963. Erste Begehung des Ostgrats am 5. August 1923 durch E. und O. Bürki (Wikipedia, SAC Die Alpen).",
    "gesucht": [
     "Doldenhorn Ostgrat Fründenjoch Doldenhorn East Ridge route difficulty first ascent",
     "Doldenhorn Ostgrat Erstbegehung Fründenjoch Punkt 3484 Wikipedia Doldenhorn Besteigungsgeschichte",
     "Doldenhorn Nordwand Neigung Grad Eiswand Fründenhütte Bachmann Plietz 1934 Tourenbericht",
     "Abruf https://www.summitpost.org/doldenhorn/150727",
     "Abruf https://www.ukclimbing.com/logbook/crag.php?id=3299",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/504/archive",
+    "Doldenhorn Ostgrat Fründenjoch Erstbegehung Jahr Erstbesteigungsgeschichte Ostgrat"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_DOLDENHORN_NORTH_FACE",
