@@ -54,3 +54,13 @@ Als Erstes das Programm aus `verfahren/landschaft/khumbu/` nach `verfahren/lands
 ## Bericht
 
 `verfahren/berichte/<auftrag>.md`, je Karte Felder, Routen, MB, Bauzeit, Ergebnis beider Prüfungen, Annahmen, Fragen mit Vorschlag, dazu drei Bilder in `beispielbilder/<auftrag>/`.
+
+# Nachtrag vom 24.12.2026, gilt für alle Karten
+
+1. **Lagen aus der Recherche sind geschätzt und oft falsch.** Am Mont Blanc lagen ganze Nordwände auf der Südseite und Hütten 1 bis 3 km daneben, in den Écrins war es ähnlich. Die beiden Prüfungen merken das nicht. Deshalb bei jeder Karte nachsehen, ob jede Route auf der Bergseite liegt, die ihr Name oder ihre Beschreibung nennt, und ob jede Hütte an ihrem Platz steht (Landkarte). Falsche Lagen in der Wegdatei der Karte berichtigen, die Recherche bleibt. Im Bericht steht, wie viele falsch waren.
+2. **Steinschlag.** Die Angabe hoch aus der Recherche gilt nur, wo der Fels brüchig heißt, die Stelle eine Rinne ist oder die Gefahr dort eigens beschrieben ist. Sonst zählt die Rechnung aus dem Gelände.
+3. **Gemeinsames Bauprogramm.** Es bekommt dafür eine Prüfregel (Himmelsrichtung im Namen gegen die Seite, Hütten gegen die Landkarte), sucht Karten nach dem Ordner statt nach der Nummer und lässt Wanderwege auf Gletschern weg. Damit werden alle fertigen Karten einmal nachgeprüft. Für die französischen Alpen und das Aostatal gelten die Laserhöhen aus G1.
+
+# Abnahme G1, G3, G6 und Ränder der Fränkischen Schweiz
+
+24.12.2026. Mont Blanc, Écrins, Tuolumne und die berichtigte Fränkische Schweiz sind angesehen. Alle Fragen in den Berichten g1, G3 und g6 gelten wie vorgeschlagen.

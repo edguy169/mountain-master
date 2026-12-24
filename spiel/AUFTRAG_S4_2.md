@@ -56,3 +56,7 @@ Konzept P39, P303, P325 und Kapitel 4. Texte liegen in `spiel/texte/berg.en.json
 ## Bericht
 
 `spiel/BERICHT_<Teil>.md`, Fragen mit Vorschlag, Annahmen markiert, Unrealistisches in `spiel/EICHEN.md`.
+
+## Nachtrag S4d vom 24.12.2026, kurze Routen für andere Teams
+
+In `SpielkernTeams.cs` fehlen beim Anlegen der Touren an zwei Stellen (Losgehen und Laden) `InDerWand = InDerWand, Eintragen = TrageLinieEin`. Ohne das seilen andere Teams am Ende einer kurzen Route nicht ab. Kurze Routen kommen aus `KurzeRoutenFuer(wer, wand, nurEinTag)`, siehe `spiel/BERICHT_S4b.md`, Abschnitt „Was S4d aufruft“. Dazu eine Prüfung, in der ein anderes Team eine kurze Route klettert, speichert, lädt und wieder unten ankommt.
