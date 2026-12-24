@@ -724,3 +724,24 @@ SUCHEN_5 = {
 for _r in NEU:
     for _q in SUCHEN_5.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_6 = {
+ "Genesis": [
+  "Genesis El Capitan 1989 Englekirk Brand aid route line"
+ ],
+ "The Prophet": [
+  "The Prophet Houlding pitch names Devil's Dyno El Capitan topo",
+  "The Prophet El Cap second ascent Trotter Stanhope pitches A1 Beauty"
+ ],
+ "Hockey Night in Canada": [
+  "Hockey Night in Canada El Capitan 1980 Beckham Flavelle route"
+ ],
+ "Neptune": [
+  "Neptune El Capitan newest aid route first ascent line pitches Tom Evans"
+ ],
+ "The Direct Line (Platinum Wall)": [
+  "The Direct Line Platinum Wall pitch by pitch Rob Miller Muir roof traverse"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_6.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
