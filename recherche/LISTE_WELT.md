@@ -1166,7 +1166,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 250.1 Kongur Tagh (2 Ziele, 4 Einträge)
 
 - [x] Kongur Tagh (7649 m), 2, `recherche/massiv_201/OBJ_PAMIR_KONGUR_SHAN_KONGUR_TAGH.json`
-- [ ] Kongur Tiube (7530 m), 2, `recherche/massiv_201/OBJ_PAMIR_KONGUR_SHAN_KONGUR_TIUBE.json`
+- [x] Kongur Tiube (7530 m), 2, `recherche/massiv_201/OBJ_PAMIR_KONGUR_SHAN_KONGUR_TIUBE.json`
 
 ### Stück 245.1 Academy of Sciences Range (3 Ziele, 6 Einträge)
 
