@@ -450,13 +450,12 @@
  "waende": [],
  "markant": [],
  "leichteste_frei": {
-  "e01a161": 4,
   "e02a056": 3,
-  "Breithorn, Roccia Nera, Südwand": 2,
   "Breithorn, Nordwestwand 4": 4,
-  "e05a070": 4,
-  "e05a103": 3,
-  "e05a107": 4,
+  "La Ruinette, Nordwestwand": 4,
+  "e05a069": 4,
+  "e05a102": 3,
+  "e09a027": 4,
   "e09a080": 4,
   "Dent Blanche, Nordwestwand 7": 4,
   "Matterhorn, Südwand": 5,
@@ -465,29 +464,26 @@
   "e11a105": 4,
   "e11a107": 4,
   "e11a233": 6,
-  "e14a096": 3,
-  "e16a019": 5,
-  "e16a021": 2
+  "e14a091": 4,
+  "e16a019": 5
  },
  "leichteste_frei_grund": {
-  "e01a161": "Die Route „Cresta Signal (Ost-Nordost-Grat)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e02a056": "Die Route „Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Breithorn, Roccia Nera, Südwand": "Die Route „Leichtester Weg: Grat von der Roccia Nera über den Gendarm“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Breithorn, Nordwestwand 4": "Die Route „Nordwand, Bethmann-Hollweg-Supersaxo-Route (Welzenbach-Route)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a070": "Die Route „Südwestgrat vom Col de l'Évêque“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a103": "Die Route „Südgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a107": "Die Route „Nordwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "La Ruinette, Nordwestwand": "Die Route „Nordwest-Eiswand (Arlettaz-Fellay)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a069": "Die Route „Südwestgrat vom Col de l'Évêque“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a102": "Die Route „Südgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e09a027": "Die Route „Westgrat (Arête de Ferpècle)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e09a080": "Die Route „Viereselsgrat (Arête des Quatre Ânes, Ostgrat) vom Mountet“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Dent Blanche, Nordwestwand 7": "Die Route „Nordwestwand, Deo Gratias“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Matterhorn, Südwand": "Die Routen „Liongrat (Südwestgrat) vom Rifugio Carrel“, „Zmuttgrat (Nordwestgrat) vom Lonza-Biwak“, „Furggengrat (Südostgrat) komplett über die Überhänge“, „Nordwand, Schmid-Route“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
-  "Matterhorn, Ostwand 3": "Die Route „Furggengrat (Südostgrat) komplett über die Überhänge“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Matterhorn, Ostwand 3": "Die Routen „Furggengrat (Südostgrat) komplett über die Überhänge“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
   "e11a103": "Die Route „Arbengrat (Westsüdwestgrat) vom Arbenbiwak“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e11a105": "Die Route „Furggengrat (Südostgrat) komplett über die Überhänge“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e11a107": "Die Route „Arbengrat (Westsüdwestgrat) vom Arbenbiwak“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e11a233": "Die Route „Südwand, Couloir dell'Enjambée (Barmasse-Rinne)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e14a096": "Die Route „Nordnordwestgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e16a019": "Die Route „Westwand, Route Theytaz“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e16a021": "Die Route „Bishorn und Weisshorn, Überschreitung über den Südwestgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "e14a091": "Die Route „Rothorngrat (Südwestgrat)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e16a019": "Die Route „Westwand, Route Theytaz“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "grenze_punkte": [
   {
@@ -816,13 +812,12 @@
   }
  ],
  "leichteste_frei_netz": {
-  "e01a161": 4,
   "e02a056": 3,
-  "e03a012": 2,
   "e03a022": 4,
-  "e05a070": 4,
-  "e05a103": 3,
-  "e05a107": 4,
+  "e05a016": 4,
+  "e05a069": 4,
+  "e05a102": 3,
+  "e09a027": 4,
   "e09a080": 4,
   "e09a277": 4,
   "e11a000": 5,
@@ -831,9 +826,8 @@
   "e11a105": 4,
   "e11a107": 4,
   "e11a233": 6,
-  "e14a096": 3,
-  "e16a019": 5,
-  "e16a021": 2
+  "e14a091": 4,
+  "e16a019": 5
  },
  "eisbruch_ab_grad": 11,
  "eisbruch_wert": 3,
@@ -850,7 +844,8 @@
    "name": "Wandmitte",
    "richtung": 38,
    "art": "wand",
-   "grund": "Nordostwand, lag auf der Nordwestseite"
+   "grund": "Nordostwand, lag auf der Nordwestseite",
+   "route": "Merci"
   },
   {
    "ziel": "DENT_BLANCHE",
@@ -1187,6 +1182,83 @@
    "richtung": 255,
    "art": "wand",
    "grund": "Westflanke, lag am Nordgrat"
+  },
+  {
+   "ziel": "LENZSPITZE",
+   "name": "Fuß der Nordostwand",
+   "richtung": 40,
+   "art": "wand",
+   "grund": "Dreieselswand, lag am Ostgrat"
+  },
+  {
+   "ziel": "LENZSPITZE",
+   "name": "Wandmitte",
+   "richtung": 38,
+   "art": "wand",
+   "grund": "Dreieselswand, lag am Ostgrat"
+  },
+  {
+   "ziel": "MONT_COLLON",
+   "name": "Fuß des Südostsporns",
+   "richtung": 140,
+   "art": "grat",
+   "grund": "Südostsporn, die Mitte lag südlich"
+  },
+  {
+   "ziel": "MONT_COLLON",
+   "name": "Spornmitte",
+   "richtung": 140,
+   "art": "grat",
+   "grund": "Südostsporn, die Mitte lag südlich"
+  },
+  {
+   "ziel": "OBER_GABELHORN",
+   "name": "Fuß der Nordwand",
+   "richtung": 10,
+   "art": "wand",
+   "grund": "Nordwand, der Fuß lag östlich unter der Wellenkuppe"
+  },
+  {
+   "ziel": "OBER_GABELHORN",
+   "name": "Wandmitte",
+   "richtung": 10,
+   "art": "wand",
+   "grund": "Nordwand, der Fuß lag östlich unter der Wellenkuppe"
+  },
+  {
+   "ziel": "BISHORN",
+   "name": "Fuß der Nordostwand",
+   "richtung": 40,
+   "art": "wand",
+   "grund": "Nordostwand, lag am Nordgrat"
+  },
+  {
+   "ziel": "BISHORN",
+   "name": "Wandmitte",
+   "richtung": 40,
+   "art": "wand",
+   "grund": "Nordostwand, lag am Nordgrat"
+  },
+  {
+   "ziel": "ALPHUBEL",
+   "name": "Obergrat des Rotgrats",
+   "richtung": 247,
+   "art": "grat",
+   "grund": "Rotgrat, oben lag die Linie südlich"
+  },
+  {
+   "ziel": "MATTERHORN",
+   "name": "Einstieg Machetto-Route",
+   "richtung": 160,
+   "art": "wand",
+   "grund": "Südostpfeiler, der Einstieg lag südwestlich"
+  },
+  {
+   "ziel": "MATTERHORN",
+   "name": "Machetto-Route, Pfeilermitte",
+   "richtung": 140,
+   "art": "wand",
+   "grund": "Südostpfeiler, der Einstieg lag südwestlich"
   }
  ]
 }

@@ -177,5 +177,39 @@
  ],
  "eisbruch_ab_grad": 11,
  "eisbruch_wert": 3,
- "leichteste_frei_netz": {}
+ "leichteste_frei_netz": {},
+ "wegpunkte_richtung": [
+  {
+   "ziel": "FLETSCHHORN",
+   "name": "Fuß der Nordwand",
+   "richtung": 5,
+   "art": "wand",
+   "grund": "Wienerroute in der Nordwand, lag am Nordostgrat",
+   "route": "Wiener"
+  },
+  {
+   "ziel": "FLETSCHHORN",
+   "name": "Felsinsel",
+   "richtung": 2,
+   "art": "wand",
+   "grund": "Wienerroute in der Nordwand, lag am Nordostgrat",
+   "route": "Wiener"
+  },
+  {
+   "ziel": "FLETSCHHORN",
+   "name": "Serac unter dem Nordwestgrat",
+   "richtung": 350,
+   "art": "wand",
+   "grund": "Wienerroute in der Nordwand, lag am Nordostgrat",
+   "route": "Wiener"
+  },
+  {
+   "ziel": "FLETSCHHORN",
+   "name": "Ausstieg zum Nordwestgrat",
+   "richtung": 335,
+   "art": "wand",
+   "grund": "Wienerroute in der Nordwand, lag am Nordostgrat",
+   "route": "Wiener"
+  }
+ ]
 }

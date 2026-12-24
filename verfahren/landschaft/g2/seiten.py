@@ -26,7 +26,7 @@ for r in R:
     d=np.hypot(x[ob]-g['x'],y[ob]-g['y']);ob=ob[d>40] if (d>40).sum()>=2 else ob;vx,vy=x[ob].mean()-g['x'],-(y[ob].mean()-g['y']);az=math.degrees(math.atan2(vx,vy))%360
     a=np.radians(F['richtung'][k[ob]].astype(float)*2);ha=math.degrees(math.atan2(np.sin(a).mean(),np.cos(a).mean()))%360
     ab=min(du(az,q[0]) for q in w);hb=min(du(ha,q[0]) for q in w);wand='grat' not in w[0][1] and 'rippe' not in w[0][1]
-    s_=(ab>50 and (not wand or hb>45)) or (wand and hb>75) or ab>80
+    s_=ab>32 or (wand and hb>60)
     n+=1
     if s_ or '-v' in sys.argv:print('%s %-24s | %-60s | soll %s | liegt vom Gipfel aus %3.0f, Hang schaut %3.0f'%('!!' if s_ else '  ',r['ziel'].split('ALPS_')[-1].split('|')[-1][:24],r['name'][:60],sorted({q[0] for q in w}),az,ha))
 print('Routen mit Himmelsrichtung',n)

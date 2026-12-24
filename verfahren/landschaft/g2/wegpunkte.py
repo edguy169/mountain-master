@@ -77,8 +77,8 @@ def rechnen(nr):
             if not D['ziel'].endswith(q['ziel']):continue
             for r in D['routen']:
                 for p in r['wegpunkte']:
-                    if p['name']==q['name']:seite[(D['ziel'],p['name'],p['z'])]=richtung(kg[D['ziel']],p['z'],q['richtung'],q['art']=='grat')
-    fehlt=[(q['ziel'],q['name']) for q in G.K.get('wegpunkte_richtung',[]) if not any(k[0].endswith(q['ziel']) and k[1]==q['name'] for k in seite)]
+                    if p['name']==q['name'] and q.get('route','') in r['name']:seite[(r['id'],p['name'],p['z'])]=richtung(kg[D['ziel']],p['z'],q['richtung'],q['art']=='grat')
+    fehlt=[(q['ziel'],q['name']) for q in G.K.get('wegpunkte_richtung',[]) if not any(k[1]==q['name'] for k in seite)]
     if fehlt:print('ohne Treffer in der Recherche',fehlt)
     for D in RE:
         for p in [p for r in D['routen'] for p in r['wegpunkte']]+D.get('orte',[]):
@@ -92,7 +92,7 @@ def rechnen(nr):
     gesetzt=dict(fest);n_alt=0;schlecht=[]
     ordn=sorted([(({'A':0,'B':1,'C':2}[r['stufe']],0 if r.get('linie_art')=='grat' else 1),D,r) for D in RE for r in D['routen']],key=lambda q:q[0])
     for _,D,r in ordn:
-        wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[seite.get((D['ziel'],p['name'],p['z'])) or gesetzt.get((p['name'],p['z'])) for p in wp]
+        wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[seite.get((r['id'],p['name'],p['z'])) or gesetzt.get((p['name'],p['z'])) for p in wp]
         # Wendepunkte (zwischendurch mehr als 40 m bergab) brauchen einen Platz, sonst findet der Weg sie nicht: nächste Stelle mit ihrer Höhe, auf Graten auf dem Grat
         def nahe(p,grat,weit=80):
             i,j=G.ij(p['lat'],p['lon']);a=G.z[i-weit-10:i+weit+11,j-weit-10:j+weit+11];t=(a-cv2.blur(a,(11,11)))[10:-10,10:-10];a=a[10:-10,10:-10];yy,xx=np.indices(a.shape);d=np.hypot(yy-weit,xx-weit)*G.r;k=d+np.maximum(np.abs(a-p['z'])-6,0)*15-(np.clip(t,0,12)*25 if grat else 0);q=np.unravel_index(k.argmin(),k.shape);return i-weit+int(q[0]),j-weit+int(q[1])
