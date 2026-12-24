@@ -1,0 +1,852 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_ROCHER_DE_LA_TOURNETTE",
+ "name": "Rocher de la Tournette",
+ "hoehe": 4677,
+ "lat": 45.83278,
+ "lon": 6.85944,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "nicht belegt",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Rocher de la Tournette",
+   "lat": 45.83278,
+   "lon": 6.85944,
+   "z": 4677,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Rocher_de_la_Tournette"
+  },
+  {
+   "art": "markant",
+   "name": "Standort der Quintino-Sella-Hütte",
+   "lat": 45.81764,
+   "lon": 6.85597,
+   "z": 3363,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte unter dem Eishang",
+   "lat": 45.82236,
+   "lon": 6.85736,
+   "z": 3660,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+  },
+  {
+   "art": "markant",
+   "name": "Schneeschulter",
+   "lat": 45.83069,
+   "lon": 6.86069,
+   "z": 4450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 4.677 m und Koordinate aus Wikipedia (45,83278 N, 6,85944 E), in daten/massivliste.json dieselbe. Die Höhen der Hütte (3.363 m), der Scharte (3.660 m), des Felsgrat-Beginns (3.900 m) und der Schulter (4.450 m) stammen von SummitPost, die Lage von Gitterpunkten dieser Höhen. Für die Quintino-Sella-Hütte gibt es keinen Eintrag in daten/lager_und_huetten.json, sie steht deshalb als markanter Punkt. Das Baujahr der Hütte steht in keiner gelesenen Quelle.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Gesteinsart und Felsgüte, Längen der Abschnitte, ein zweiter Bericht zum Sporn (nur SummitPost und Wikipedia), Erstbegeher im Wortlaut der Daten (Roussel und Bell passen nicht zu den Quellen), Zeit des Schneehangs zwischen Schulter und Gipfel. Der Rocher de la Tournette liegt auf der Goûter-Route zum Mont Blanc (Bosses-Grat), dort steht kein eigener Anstieg in den Daten.",
+ "routen": [
+  {
+   "id": "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_HISTORIC_ROUTE_1872",
+   "name": "Tournette-Sporn, Erstbegehung 1872",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1872,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Thomas Stuart Kennedy mit Jean Antoine Carrel und Johann Fischer, 2. Juli 1872",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- II/III (SummitPost), AD (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem steilen Eishang (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.85736,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherplateau unter dem Sporn (Lage geschätzt)",
+     "lat": 45.82347,
+     "lon": 6.85847,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des ersten Felsgrats am rechten Rand des Sporns (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82458,
+     "lon": 6.85958,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Felsgrats (Lage geschätzt)",
+     "lat": 45.82791,
+     "lon": 6.86019,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.83069,
+     "lon": 6.86069,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rocher de la Tournette (Koordinate nach Wikipedia)",
+     "lat": 45.83278,
+     "lon": 6.85944,
+     "z": 4677,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Nordosten über einen steilen vereisten Hang zur Scharte (traversieren möglich, Teilwerte geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Über das obere Plateau des Mont-Blanc-Gletschers, Spalten (Werte geschätzt)",
+     "von_z": 3660,
+     "bis_z": 3860,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang zwischen Sporn und Felsrücken, Randkluft überqueren",
+     "von_z": 3860,
+     "bis_z": 3900,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Langer Felsgrat am rechten Rand des Sporns, leicht II bis III, bei Vereisung heikel",
+     "von_z": 3900,
+     "bis_z": 4450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang oberhalb der Schulter (Teilhöhe geschätzt)",
+     "von_z": 4450,
+     "bis_z": 4560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Kleine Felsstufe durch eine verschneite Rinne, dann Schneehang (Teilhöhe geschätzt)",
+     "von_z": 4560,
+     "bis_z": 4620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Felsrinne zum Gipfel der Tournette",
+     "von_z": 4620,
+     "bis_z": 4677,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/160072/tournette-spur.html",
+    "https://www.summitpost.org/view_object.php?object_id=160072",
+    "https://en.wikipedia.org/wiki/Rocher_de_la_Tournette",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "gesucht": [
+    "Rocher de la Tournette Mont Blanc Tournette Spur route Bosses ridge Vallot hut Grands Mulets first ascent 1872",
+    "Abruf https://www.summitpost.org/route/160072/tournette-spur.html",
+    "Abruf https://en.wikipedia.org/wiki/Rocher_de_la_Tournette"
+   ],
+   "offen": "Nur SummitPost und Wikipedia stehen dahinter. SummitPost nennt den Sporn D-, II/III, gemischt, rund 1.500 m ab der Quintino-Sella-Hütte (3.363 m), 7 bis 9 Stunden bei guten Bedingungen, Start gegen 2 Uhr, Wikipedia nennt AD. Ab dem Gipfel der Tournette ist der Mont Blanc nach SummitPost in rund 20 Minuten erreicht. Erstbegeher nach SummitPost und Wikipedia sind Thomas Stuart Kennedy mit Jean Antoine Carrel und Johann Fischer am 2. Juli 1872, über die Westseite des Mont Blanc. Die Namen in daten/routen.json (Guillaume Roussel, Michael Bell) stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Länge und Wandhöhe der einzelnen Abschnitte sind nicht angegeben, die Teilhöhen im Mittelstück sind geschätzt, die Gesteinsart und die Felsgüte stehen nirgends (Eintrag normal geschätzt). Der Zugang zur Hütte ist nicht aufgenommen (7 bis 8 Stunden von Plan Combal, auch vom Rifugio Gonella über den Dôme-Gletscher möglich, nachmittags steinschlaggefährdet)."
+  },
+  {
+   "id": "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_FIRST_WINTER_ASCENT_1888",
+   "name": "Tournette-Sporn, erste Winterbegehung 1888",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1888,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Vittorio, Corradino und Alessandro Sella mit Emile Rey, Jean Joseph, Daniel und Baptiste Maquignaz, 5. Januar 1888",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- II/III (SummitPost), AD (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem steilen Eishang (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.85736,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherplateau unter dem Sporn (Lage geschätzt)",
+     "lat": 45.82347,
+     "lon": 6.85847,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des ersten Felsgrats am rechten Rand des Sporns (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82458,
+     "lon": 6.85958,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Felsgrats (Lage geschätzt)",
+     "lat": 45.82791,
+     "lon": 6.86019,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.83069,
+     "lon": 6.86069,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rocher de la Tournette (Koordinate nach Wikipedia)",
+     "lat": 45.83278,
+     "lon": 6.85944,
+     "z": 4677,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Nordosten über einen steilen vereisten Hang zur Scharte (traversieren möglich, Teilwerte geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Über das obere Plateau des Mont-Blanc-Gletschers, Spalten (Werte geschätzt)",
+     "von_z": 3660,
+     "bis_z": 3860,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang zwischen Sporn und Felsrücken, Randkluft überqueren",
+     "von_z": 3860,
+     "bis_z": 3900,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Langer Felsgrat am rechten Rand des Sporns, leicht II bis III, bei Vereisung heikel",
+     "von_z": 3900,
+     "bis_z": 4450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang oberhalb der Schulter (Teilhöhe geschätzt)",
+     "von_z": 4450,
+     "bis_z": 4560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Kleine Felsstufe durch eine verschneite Rinne, dann Schneehang (Teilhöhe geschätzt)",
+     "von_z": 4560,
+     "bis_z": 4620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Felsrinne zum Gipfel der Tournette",
+     "von_z": 4620,
+     "bis_z": 4677,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/160072/tournette-spur.html",
+    "https://www.summitpost.org/view_object.php?object_id=160072",
+    "https://en.wikipedia.org/wiki/Rocher_de_la_Tournette",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "gesucht": [
+    "Rocher de la Tournette Mont Blanc Tournette Spur route Bosses ridge Vallot hut Grands Mulets first ascent 1872",
+    "Abruf https://www.summitpost.org/route/160072/tournette-spur.html",
+    "Abruf https://en.wikipedia.org/wiki/Rocher_de_la_Tournette"
+   ],
+   "offen": "Winterbegehung derselben Linie (SummitPost: die sehr schnelle Gruppe brauchte einen Tag von der Quintino-Sella-Hütte bis zur Grands-Mulets-Hütte). Die Namen in daten/routen.json (Michael Bell) stimmen mit keiner gelesenen Quelle überein. Nur SummitPost und Wikipedia stehen dahinter. SummitPost nennt den Sporn D-, II/III, gemischt, rund 1.500 m ab der Quintino-Sella-Hütte (3.363 m), 7 bis 9 Stunden bei guten Bedingungen, Start gegen 2 Uhr, Wikipedia nennt AD. Ab dem Gipfel der Tournette ist der Mont Blanc nach SummitPost in rund 20 Minuten erreicht. Erstbegeher nach SummitPost und Wikipedia sind Thomas Stuart Kennedy mit Jean Antoine Carrel und Johann Fischer am 2. Juli 1872, über die Westseite des Mont Blanc. Die Namen in daten/routen.json (Guillaume Roussel, Michael Bell) stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Länge und Wandhöhe der einzelnen Abschnitte sind nicht angegeben, die Teilhöhen im Mittelstück sind geschätzt, die Gesteinsart und die Felsgüte stehen nirgends (Eintrag normal geschätzt). Der Zugang zur Hütte ist nicht aufgenommen (7 bis 8 Stunden von Plan Combal, auch vom Rifugio Gonella über den Dôme-Gletscher möglich, nachmittags steinschlaggefährdet).",
+   "gleich_wie": "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_HISTORIC_ROUTE_1872"
+  },
+  {
+   "id": "MM_NEU_ROCHER_DE_LA_TOURNETTE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Tournette-Sporn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1872,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Thomas Stuart Kennedy mit Jean Antoine Carrel und Johann Fischer, 2. Juli 1872",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- II/III (SummitPost), AD (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem steilen Eishang (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.85736,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherplateau unter dem Sporn (Lage geschätzt)",
+     "lat": 45.82347,
+     "lon": 6.85847,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des ersten Felsgrats am rechten Rand des Sporns (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82458,
+     "lon": 6.85958,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Felsgrats (Lage geschätzt)",
+     "lat": 45.82791,
+     "lon": 6.86019,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.83069,
+     "lon": 6.86069,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rocher de la Tournette (Koordinate nach Wikipedia)",
+     "lat": 45.83278,
+     "lon": 6.85944,
+     "z": 4677,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Nordosten über einen steilen vereisten Hang zur Scharte (traversieren möglich, Teilwerte geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Über das obere Plateau des Mont-Blanc-Gletschers, Spalten (Werte geschätzt)",
+     "von_z": 3660,
+     "bis_z": 3860,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang zwischen Sporn und Felsrücken, Randkluft überqueren",
+     "von_z": 3860,
+     "bis_z": 3900,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Langer Felsgrat am rechten Rand des Sporns, leicht II bis III, bei Vereisung heikel",
+     "von_z": 3900,
+     "bis_z": 4450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang oberhalb der Schulter (Teilhöhe geschätzt)",
+     "von_z": 4450,
+     "bis_z": 4560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Kleine Felsstufe durch eine verschneite Rinne, dann Schneehang (Teilhöhe geschätzt)",
+     "von_z": 4560,
+     "bis_z": 4620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Felsrinne zum Gipfel der Tournette",
+     "von_z": 4620,
+     "bis_z": 4677,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/160072/tournette-spur.html",
+    "https://www.summitpost.org/view_object.php?object_id=160072",
+    "https://en.wikipedia.org/wiki/Rocher_de_la_Tournette",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "gesucht": [
+    "Rocher de la Tournette Mont Blanc Tournette Spur route Bosses ridge Vallot hut Grands Mulets first ascent 1872",
+    "Abruf https://www.summitpost.org/route/160072/tournette-spur.html",
+    "Abruf https://en.wikipedia.org/wiki/Rocher_de_la_Tournette"
+   ],
+   "offen": "Der leichteste Weg auf die Tournette ist nach Wikipedia der Bosses-Grat der Goûter-Route, er steht nicht als eigener Eintrag, die Linie wiederholt den Sporn. Nur SummitPost und Wikipedia stehen dahinter. SummitPost nennt den Sporn D-, II/III, gemischt, rund 1.500 m ab der Quintino-Sella-Hütte (3.363 m), 7 bis 9 Stunden bei guten Bedingungen, Start gegen 2 Uhr, Wikipedia nennt AD. Ab dem Gipfel der Tournette ist der Mont Blanc nach SummitPost in rund 20 Minuten erreicht. Erstbegeher nach SummitPost und Wikipedia sind Thomas Stuart Kennedy mit Jean Antoine Carrel und Johann Fischer am 2. Juli 1872, über die Westseite des Mont Blanc. Die Namen in daten/routen.json (Guillaume Roussel, Michael Bell) stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Länge und Wandhöhe der einzelnen Abschnitte sind nicht angegeben, die Teilhöhen im Mittelstück sind geschätzt, die Gesteinsart und die Felsgüte stehen nirgends (Eintrag normal geschätzt). Der Zugang zur Hütte ist nicht aufgenommen (7 bis 8 Stunden von Plan Combal, auch vom Rifugio Gonella über den Dôme-Gletscher möglich, nachmittags steinschlaggefährdet).",
+   "gleich_wie": "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_HISTORIC_ROUTE_1872"
+  },
+  {
+   "id": "MM_NEU_ROCHER_DE_LA_TOURNETTE_ABSTIEG",
+   "name": "Üblicher Abstieg, Bosses-Grat zur Goûter-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- II/III (SummitPost), AD (Wikipedia)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem steilen Eishang (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.85736,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherplateau unter dem Sporn (Lage geschätzt)",
+     "lat": 45.82347,
+     "lon": 6.85847,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des ersten Felsgrats am rechten Rand des Sporns (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.82458,
+     "lon": 6.85958,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Felsgrats (Lage geschätzt)",
+     "lat": 45.82791,
+     "lon": 6.86019,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.83069,
+     "lon": 6.86069,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rocher de la Tournette (Koordinate nach Wikipedia)",
+     "lat": 45.83278,
+     "lon": 6.85944,
+     "z": 4677,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Nordosten über einen steilen vereisten Hang zur Scharte (traversieren möglich, Teilwerte geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Über das obere Plateau des Mont-Blanc-Gletschers, Spalten (Werte geschätzt)",
+     "von_z": 3660,
+     "bis_z": 3860,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang zwischen Sporn und Felsrücken, Randkluft überqueren",
+     "von_z": 3860,
+     "bis_z": 3900,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Langer Felsgrat am rechten Rand des Sporns, leicht II bis III, bei Vereisung heikel",
+     "von_z": 3900,
+     "bis_z": 4450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Schneehang oberhalb der Schulter (Teilhöhe geschätzt)",
+     "von_z": 4450,
+     "bis_z": 4560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Kleine Felsstufe durch eine verschneite Rinne, dann Schneehang (Teilhöhe geschätzt)",
+     "von_z": 4560,
+     "bis_z": 4620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    },
+    {
+     "name": "Felsrinne zum Gipfel der Tournette",
+     "von_z": 4620,
+     "bis_z": 4677,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/160072/tournette-spur.html",
+    "https://www.summitpost.org/view_object.php?object_id=160072",
+    "https://en.wikipedia.org/wiki/Rocher_de_la_Tournette",
+    "https://m.barrabes.com/en/blog/reports/2-130/mont-blanc-4808-m.-four"
+   ],
+   "gesucht": [
+    "Rocher de la Tournette Mont Blanc Tournette Spur route Bosses ridge Vallot hut Grands Mulets first ascent 1872",
+    "Abruf https://www.summitpost.org/route/160072/tournette-spur.html",
+    "Abruf https://en.wikipedia.org/wiki/Rocher_de_la_Tournette"
+   ],
+   "offen": "SummitPost empfiehlt nicht, den Sporn abzusteigen, bei Wetterumschlag Rückzug zur Quintino-Sella-Hütte von unter der Schulter 4.450 m, nicht zum Bosses-Grat. Über die Bosses (Goûter-Route) führt der übliche Abstieg zur französischen Seite, die Linie wiederholt den Aufstieg. Nur SummitPost und Wikipedia stehen dahinter. SummitPost nennt den Sporn D-, II/III, gemischt, rund 1.500 m ab der Quintino-Sella-Hütte (3.363 m), 7 bis 9 Stunden bei guten Bedingungen, Start gegen 2 Uhr, Wikipedia nennt AD. Ab dem Gipfel der Tournette ist der Mont Blanc nach SummitPost in rund 20 Minuten erreicht. Erstbegeher nach SummitPost und Wikipedia sind Thomas Stuart Kennedy mit Jean Antoine Carrel und Johann Fischer am 2. Juli 1872, über die Westseite des Mont Blanc. Die Namen in daten/routen.json (Guillaume Roussel, Michael Bell) stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Länge und Wandhöhe der einzelnen Abschnitte sind nicht angegeben, die Teilhöhen im Mittelstück sind geschätzt, die Gesteinsart und die Felsgüte stehen nirgends (Eintrag normal geschätzt). Der Zugang zur Hütte ist nicht aufgenommen (7 bis 8 Stunden von Plan Combal, auch vom Rifugio Gonella über den Dôme-Gletscher möglich, nachmittags steinschlaggefährdet).",
+   "gleich_wie": "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_HISTORIC_ROUTE_1872"
+  }
+ ]
+}

@@ -99,7 +99,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aiguille du Moine (3412 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MOINE.json`
 - [x] Aiguille de Roc (3409 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROC.json`
 - [x] Aiguille du Peigne (3192 m), 3, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PEIGNE.json`
-- [ ] Rocher de la Tournette (4677 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_ROCHER_DE_LA_TOURNETTE.json`
+- [x] Rocher de la Tournette (4677 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_ROCHER_DE_LA_TOURNETTE.json`
 - [ ] Pic Luigi Amedeo (4469 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_PIC_LUIGI_AMEDEO.json`
 - [ ] Dent du Requin (3422 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_REQUIN.json`
 - [ ] Aiguille des Pélerins (3318 m), 2, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_PELERINS.json`
