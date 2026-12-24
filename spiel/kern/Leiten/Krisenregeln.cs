@@ -70,14 +70,14 @@ public sealed class Krisenregeln
     /// <param name="zufall">Eine Zahl aus der Normalverteilung, einmal je Krise gezogen.</param>
     /// <param name="route">Wie wichtig ihm die Route ist, null wenn nur das Ziel zählt.</param>
     /// <returns>Der Ausweg, null heißt Schluss, und warum die anderen nicht gingen.</returns>
-    public (Ausweg? Wahl, IReadOnlyList<(Ausweg Weg, Hinderungsgrund Warum)> Nein) Waehle(Person leiter, Vorrat stand, IReadOnlyList<Ausweg> wege, Zielgewicht ziel, double zufall, bool halb = true, Zielgewicht? route = null)
+    public (Ausweg? Wahl, IReadOnlyList<(Ausweg Weg, Hinderungsgrund Warum)> Nein) Waehle(Person leiter, Vorrat stand, IReadOnlyList<Ausweg> wege, Zielgewicht ziel, double zufall, bool halb = true, Zielgewicht? route = null, Zielumstand? umstand = null)
     {
         double res = Reserve(leiter), f = Math.Exp(zufall * _irrtum[leiter[Faehigkeit.Fuehrung]]) * (1 + res); var nein = new List<(Ausweg, Hinderungsgrund)>(); var gz = route is { } r && r > ziel ? r : ziel;
         if (route is { } r2 && RouteWechseln(ziel, r2) != Routenwechsel.Gern) wege = wege.Where(w => !w.AndereRoute).Concat(wege.Where(w => w.AndereRoute)).ToArray();
         foreach (var w in wege)
         {
             Hinderungsgrund? g = w.AndereRoute && leiter.Wesen.Hat(Wesen.Starr) ? Hinderungsgrund.ZuStarr : w.Tage * f > stand.Tage + w.BringtTage ? Hinderungsgrund.Zeit : w.Leute > stand.Leute || w.Traeger > stand.Traeger ? Hinderungsgrund.Leute
-                : w.Flaschen * (1 + res) > stand.Flaschen ? Hinderungsgrund.Sauerstoff : w.Geld > stand.Geld ? Hinderungsgrund.Geld : w.Gefahr > _e.Grenze(leiter, new Zielumstand(w.AndereRoute ? ziel : gz, MehrAlsHalb: halb)) ? Hinderungsgrund.ZuGefaehrlich : null;
+                : w.Flaschen * (1 + res) > stand.Flaschen ? Hinderungsgrund.Sauerstoff : w.Geld > stand.Geld ? Hinderungsgrund.Geld : w.Gefahr > _e.Grenze(leiter, (umstand ?? new Zielumstand(ziel)) with { Ziel = w.AndereRoute ? ziel : gz, MehrAlsHalb = halb }) ? Hinderungsgrund.ZuGefaehrlich : null;
             if (g is null) return (w, nein);
             nein.Add((w, g.Value));
         }
@@ -139,11 +139,11 @@ public sealed class Krisenregeln
 
     /// <summary>Macht er nach der Pause weiter? Dieselbe Rechnung wie beim Mitgehen, dazu Schreck und Trauer.</summary>
     /// <param name="unglueck">Das wievielte Unglück in drei Wochen.</param>
-    public (NachTodAntwort Was, double Rechnung) NachTod(Person p, Zielgewicht ziel, Naehe naehe, Todesgrund ursache, int tote, double gefahr, IReadOnlyList<Person> fuer, Person? leiter = null, bool auftrag = true, bool hochtraeger = false, bool mehrLohn = false, int unglueck = 1)
+    public (NachTodAntwort Was, double Rechnung) NachTod(Person p, Zielgewicht ziel, Naehe naehe, Todesgrund ursache, int tote, double gefahr, IReadOnlyList<Person> fuer, Person? leiter = null, bool auftrag = true, bool hochtraeger = false, bool mehrLohn = false, int unglueck = 1, Zielumstand? umstand = null)
     {
         double m = 1; foreach (var (e, f) in _trauer) if (p.Wesen.Hat(e)) m *= f;
         double ab = _unglueck * (unglueck - 1) + _ursache[(int)ursache] + Math.Min(_toteMax, _mehrTote * (tote - 1)) + _naehe[(int)naehe] * m;
-        double a = _e.Grenze(p, new Zielumstand(ziel)) - gefahr - ab + _e.Zuschlag(p, fuer, leiter, auftrag) + (hochtraeger ? _traegerLohn : 0) + (mehrLohn ? MehrLohn : 0);
+        double a = _e.Grenze(p, umstand ?? new Zielumstand(ziel)) - gefahr - ab + _e.Zuschlag(p, fuer, leiter, auftrag) + (hochtraeger ? _traegerLohn : 0) + (mehrLohn ? MehrLohn : 0);
         return (a >= _weiterAb ? NachTodAntwort.MachtWeiter : a >= _untenAb ? NachTodAntwort.BleibtUnten : NachTodAntwort.GehtHeim, a);
     }
     public double Pause(int unglueck = 1, bool eng = false) => (eng ? _pauseEng : _pause) + _pauseMehr * (unglueck - 1);

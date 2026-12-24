@@ -22,7 +22,7 @@ public sealed class Gipfelangriff
 }
 
 /// <summary>Ein anderer Plan samt Linie: der Berg dazu, was es kostet und auf welchem Feld welches Lager steht.</summary>
-public sealed record Routenplan(Expeditionsplan Plan, IExpeditionsberg Berg, Func<Geplant, int> Feld, double MehrTage, double Gefahr);
+public sealed record Routenplan(Expeditionsplan Plan, IExpeditionsberg Berg, Func<Geplant, int> Feld, double MehrTage, double Gefahr, bool Neuland = false, bool Rekord = false);
 
 /// <summary>
 /// Eine Expedition Tag für Tag (P67, P78, P98, P119, P175 bis P181, Vorlage expedition_probe.py). Alle Entscheidungen kommen aus <see cref="Leiterregeln"/> und <see cref="Krisenregeln"/>, die Einteilung aus <see cref="Expeditionsplaner"/>.
@@ -97,7 +97,7 @@ public sealed partial class Expedition
         // Wo unterwegs ein neuer Abschnitt dazwischenliegt, ist der Weg zu den Lagern darüber noch nicht vorbereitet
         bool fehlt = false; foreach (var l in Lager.Skip(1)) { if (fehlt && l.Steht) { l.Steht = false; l.Weg = 0; } fehlt |= !l.Steht; }
         foreach (var x in Leute) { int wo = 0; for (int i = Math.Min(x.Wo, alt.Length - 1); i > 0 && wo == 0; i--) wo = Math.Max(0, Lager.FindIndex(l => ReferenceEquals(l, alt[i]) && l.Steht)); x.Wo = wo; x.RundeZiel = -1; x.RundeNaechte = 0; }
-        Plan = plan; Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
+        (Neuland, Rekord) = (neu.Neuland, neu.Rekord); Plan = plan; Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
     }
     private Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, DateOnly beginn, int frist, double reserve, Zufall wurf) { P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Plan = plan; Beginn = beginn; Frist = frist; Reserve = reserve; _w = wurf; }
 

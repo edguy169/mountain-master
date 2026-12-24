@@ -76,7 +76,7 @@ public sealed partial class Expedition
     {
         var tote = _tote.ToArray(); _tote.Clear(); _unglueck = TagNr - _letztesUnglueck <= Krise.UnglueckZaehltTage ? _unglueck + 1 : 1; _letztesUnglueck = TagNr; var grund = tote.Any(t => t.Grund == Todesgrund.Route) ? Todesgrund.Route : tote[0].Grund;
         _pauseBis = Math.Max(_pauseBis, TagNr + (int)Krise.Pause(_unglueck)); Melde("berg.pause_nach_tod", 9, 0); var chef = Jetzt(Chef); int schwerste = NaechstesLager <= Letztes ? NaechstesLager - 1 : Letztes; var b = Berg.Etappe(schwerste, Heute, false); if (Angriff is { } a) a.Zurueck = true;
-        (NachTodAntwort Was, double) Frag(Expeditionsteilnehmer x) { var p = Jetzt(x); return Krise.NachTod(p, x.Hochtraeger ? Zielgewicht.Normal : x.M.Ziel, tote.Max(t => x.M.Naehe(t.Wer)), grund, tote.Length, E.Gefahr(p, Sicht(b, p, 2, x.Rolle != Bergaufgabe.WegVorbereiten)), new[] { chef }, chef, true, x.Hochtraeger, x.Hochtraeger, _unglueck); }
+        (NachTodAntwort Was, double) Frag(Expeditionsteilnehmer x) { var p = Jetzt(x); return Krise.NachTod(p, x.Hochtraeger ? Zielgewicht.Normal : x.M.Ziel, tote.Max(t => x.M.Naehe(t.Wer)), grund, tote.Length, E.Gefahr(p, Sicht(b, p, 2, x.Rolle != Bergaufgabe.WegVorbereiten)), new[] { chef }, chef, true, x.Hochtraeger, x.Hochtraeger, _unglueck, x.Hochtraeger ? null : Umstand(x, schwerste)); }
         if (!Chef.M.Spieler && Frag(Chef).Was != NachTodAntwort.MachtWeiter) { Schluss(Expeditionsstand.NachUnglueckSchluss); return; }
         int gefragt = 0, weg = 0; var ht = Da.Where(x => x.Hochtraeger).ToArray();
         foreach (var x in Da.Where(x => x.Nummer != Leiter && !x.M.Spieler).ToArray()) { var w = Frag(x).Was; Melde("berg.wer_macht_weiter", 10, x.Wo, new[] { x.Nummer }); if (x.Hochtraeger) { gefragt++; if (w != NachTodAntwort.MachtWeiter) { weg++; x.BleibtUnten = true; } } else if (w == NachTodAntwort.GehtHeim) WillHeim(x); else if (w == NachTodAntwort.BleibtUnten) x.BleibtUnten = true; }
@@ -97,7 +97,7 @@ public sealed partial class Expedition
         if (Letztes > 1 && z < Letztes && b.Stunden + Berg.Etappe(z, Heute, false).Stunden <= 9 * 1.1) wege.Add(new(Auswegart.WenigerLager, RestTage(z), Math.Min(100, gef + 8), 4)); wege.Add(new(Auswegart.NurEinGipfelteam, RestTage() * .8, Math.Min(100, gef + 4), 2));
         _andere = AndereRoute?.Invoke(this); if (_andere is { } r) wege.Add(new(Auswegart.AndereRoute, r.Plan.Aufbau.Mitte + r.MehrTage + 3, r.Gefahr, 2, AndereRoute: true));
         if (Chef.M.Spieler) { LagerFrage = (z, wege); return; }
-        Waehle(z, Krise.Waehle(chef, Uebrig, wege, Chef.M.Ziel, _w.Uniform(-1, 1)).Wahl);
+        Waehle(z, Krise.Waehle(chef, Uebrig, wege, Chef.M.Ziel, _w.Uniform(-1, 1), umstand: Umstand(Chef, z - 1)).Wahl);
     }
     private Routenplan? _andere;
     /// <summary>Ein Lager ist weg, und der Spieler leitet: Das sind die Auswege. Er entscheidet mit <see cref="Waehle"/>, null heißt Schluss.</summary>
@@ -114,7 +114,7 @@ public sealed partial class Expedition
     private void ZuGefaehrlich()
     {
         int e = Math.Min(NaechstesLager, Lager.Count) - 1; if (Chef.M.Spieler || e >= Letztes || Berg.Wetter(Heute) != Phase.Gut) return; var chef = Jetzt(Chef); chef.Energie = 80; var weg = Berg.Etappe(e, Heute, false); bool keiner = NaechstesLager <= Letztes && Da.All(t => t.M.Wer[weg.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] < weg.Schwerste + 1);          // kann hier niemand Seile legen, hilft nur eine andere Route
-        if (!keiner && E.Gefahr(chef, Sicht(Berg.Etappe(e, Heute, false), chef, 2)) <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel))) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich < 14) return; if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
+        if (!keiner && E.Gefahr(chef, Sicht(Berg.Etappe(e, Heute, false), chef, 2)) <= E.Grenze(chef, Umstand(Chef, e))) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich < 14) return; if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, Umstand(Chef, e)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
     }
 
     // ---- Zum Gipfel (P177, P236, P237) -------------------------------------------------------------------------------------------------------------------------------
@@ -222,7 +222,7 @@ public sealed partial class Expedition
         ["angriff"] = Angriff is not { } a ? null : new JsonObject { ["leute"] = JsonSerializer.SerializeToNode(a.Leute), ["helfer"] = JsonSerializer.SerializeToNode(a.Helfer), ["weg"] = JsonSerializer.SerializeToNode(a.Weg), ["gewartet"] = a.Gewartet, ["oben"] = a.ObenGewartet, ["zurueck"] = a.Zurueck, ["geschafft"] = a.Geschafft },
         ["oben"] = new JsonArray(Gipfel.Select(g => (JsonNode?)new JsonObject { ["tag"] = g.Tag.DayNumber, ["wer"] = JsonSerializer.SerializeToNode(g.Leute) }).ToArray()), ["lagerfrage"] = LagerFrage?.Lager, ["wege"] = LagerFrage is null ? null : JsonSerializer.SerializeToNode(LagerFrage.Value.Wege), ["folgen"] = JsonSerializer.SerializeToNode(Folgen),
         ["gefragt"] = new JsonArray(_gefragt.OrderBy(g => g.Key).Select(g => (JsonNode?)new JsonArray(g.Key.Item1, g.Key.Item2, g.Value.Lage, g.Value.Ja ? 1 : 0, (int)g.Value.Grund)).ToArray()),
-        ["spaehen"] = SpeichereSpaehen(), ["not"] = SpeichereNot(), ["rollen"] = SpeichereRollen(), ["funk"] = Funk, ["zusammenhalt"] = Zusammenhalt.Speichern(), ["geredet"] = new JsonArray(_geredet.Where(s => TagNr - s.Value < Basislager.AlleTage).OrderBy(s => s.Key).Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()),
+        ["spaehen"] = SpeichereSpaehen(), ["not"] = SpeichereNot(), ["rollen"] = SpeichereRollen(), ["funk"] = Funk, ["neuland"] = Neuland, ["rekord"] = Rekord, ["zusammenhalt"] = Zusammenhalt.Speichern(), ["geredet"] = new JsonArray(_geredet.Where(s => TagNr - s.Value < Basislager.AlleTage).OrderBy(s => s.Key).Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()),
     };
     private sealed record PlanStand(int Zahl, Geplant[] Lager, double Basis, double[] Hoehen, int Gross, Lagerbedarf[] Bedarf, int Reserve, bool Flaschen, int Gipfelgruppe, int Gipfelgruppen, double Mitte, double Von_, double Bis, double RundenTage, double Tage, Eingeteilt[] Leute, int[] ZuWenig)
     {
@@ -236,7 +236,7 @@ public sealed partial class Expedition
         foreach (var l in o["lager"]!.AsArray()) x.Lager.Add(Expeditionslager.Laden(l!.AsObject())); foreach (var l in o["leute"]!.AsArray()) x.Leute.Add(Expeditionsteilnehmer.Laden(l!.AsObject(), mitglied));
         if (o["angriff"] is JsonObject a) x.Angriff = new() { Leute = L<int[]>(a["leute"]), Helfer = L<int[]>(a["helfer"]), Weg = L<int[]>(a["weg"]), Gewartet = L<int>(a["gewartet"]), ObenGewartet = L<int>(a["oben"]), Zurueck = L<bool>(a["zurueck"]), Geschafft = L<bool>(a["geschafft"]) };
         foreach (var g in o["oben"]!.AsArray()) x.Gipfel.Add((DateOnly.FromDayNumber(L<int>(g!["tag"])), L<int[]>(g["wer"]))); if (o["lagerfrage"] is { } f) x.LagerFrage = (L<int>(f), L<Ausweg[]>(o["wege"])); x.Folgen.AddRange(L<Beziehungsfolge[]>(o["folgen"])); foreach (var g in o["gefragt"]!.AsArray()) { var q = L<int[]>(g); x._gefragt[(q[0], q[1])] = (q[2], q[3] == 1, (Absagegrund)q[4]); }
-        x.LadeSpaehen(o["spaehen"] as JsonObject); x.LadeNot(o["not"] as JsonObject); x.LadeRollen(o["rollen"], o["arzt"]?.GetValue<int>());
+        x.LadeSpaehen(o["spaehen"] as JsonObject); x.LadeNot(o["not"] as JsonObject); (x.Neuland, x.Rekord) = (o["neuland"]?.GetValue<bool>() ?? false, o["rekord"]?.GetValue<bool>() ?? false); x.LadeRollen(o["rollen"], o["arzt"]?.GetValue<int>());
         x.Zusammenhalt.Laden(o["zusammenhalt"] as JsonObject); if (o["geredet"] is JsonArray gr) foreach (var s in gr) { var q = L<int[]>(s); x._geredet[(q[0], q[1])] = q[2]; } beziehungen?.Verbinde(x.Leute.Select(l => l.M).ToArray());
         return x;
     }

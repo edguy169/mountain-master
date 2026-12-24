@@ -258,6 +258,8 @@ public sealed class Leiterregeln
     /// <summary>Obergrenze der Energie ab 70 und höchstens leicht verletzt.</summary>
     public bool FitFuerGipfel(Person p, double obergrenze) => obergrenze >= _zweiterEnergie && p.Verletzt <= _zweiterVerletzt;
 
+    /// <summary>Ab dieser Sympathie ist jemand ein Freund (P297).</summary>
+    public const double FreundAb = 58;
     public bool FreieHand(Person leiter, Person fuehrer) => leiter.Vertrauen(fuehrer) >= Schwelle(leiter, "freie_hand", "vertrauen_ab") && fuehrer[Faehigkeit.Risiko] >= _freieRisiko;
 
     /// <summary>
