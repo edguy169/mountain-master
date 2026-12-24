@@ -599,7 +599,7 @@ public sealed partial class Beispielwerte : ISeitenwerte
 
     // ---- Profil -------------------------------------------------------------------------------------------------------------
 
-    public void ProfilWaehlen(int nr) { if (nr >= 0 && nr < Gezeigt.Leute.Count) _z.ProfilNummer = nr; }
+    public void ProfilWaehlen(int nr) { _t.ProfilVon = ""; if (nr >= 0 && nr < Gezeigt.Leute.Count) _z.ProfilNummer = nr; }
 
     public JsonObject Profil()
     {
@@ -629,28 +629,33 @@ public sealed partial class Beispielwerte : ISeitenwerte
 
     public void NeuPacken()
     {
+        if (_t.Laeuft) { TourNeuPacken(); return; }
         static List<Packteil> Teile(List<JsonElement> l) => l.Select(e => new Packteil { Name = e[0].GetString()!, Kg = e[1].GetDouble() }).ToList();
         int leute = _z.Teams[0].Leute.Count;
         _z.Packliste = Enumerable.Range(0, leute).Select(i => Teile(i == 0 ? _v.Packen.Erster : i == 1 ? _v.Packen.Zweiter : _v.Packen.Jeder)).Append(Teile(_v.Packen.Bleibt)).ToList();
     }
 
+    private List<List<Packteil>> Gepackt => _t.Laeuft ? _t.Packliste : _z.Packliste;
+
     public JsonObject Packliste()
     {
-        var leute = _z.Teams[0].Leute;
+        var leute = _t.Laeuft ? Tourleute.Select(Mensch).ToList() : _z.Teams[0].Leute;
+        string ort = _t.Laeuft ? NS(Tour["liegenOrt"]) : N(Gebiet.Start[_z.Ausgangspunkt]);
         return new JsonObject
         {
-            ["spalten"] = Liste(_z.Packliste.Select((teile, i) =>
+            ["auf_tour"] = _t.Laeuft,
+            ["spalten"] = Liste(Gepackt.Select((teile, i) =>
             {
                 double kg = teile.Sum(t => t.Kg);
                 bool person = i < leute.Count;
                 var o = new JsonObject
                 {
-                    ["name"] = person ? Name(leute[i]) : T("seite.bsp_bleibt", ("ort", N(Gebiet.Start[_z.Ausgangspunkt]))),
+                    ["name"] = person ? Name(leute[i]) : T("seite.bsp_bleibt", ("ort", ort)),
                     ["gewicht"] = Fmt.Gewicht(kg),
                     ["zu_viel"] = person && kg > _v.Packen.ZuVielAbKg,
                     ["teile"] = Liste(teile.Select(t => new JsonObject { ["name"] = N(t.Name), ["gewicht"] = Fmt.Gewicht(t.Kg) })),
                 };
-                if (person) o["gesicht"] = Gesicht(leute[i]);
+                if (person) o["gesicht"] = Gesicht(leute[i], _t.Laeuft ? Tourjahr : null);
                 return o;
             })),
         };
@@ -658,7 +663,7 @@ public sealed partial class Beispielwerte : ISeitenwerte
 
     public void Verschieben(int von, int teil, int nach)
     {
-        var p = _z.Packliste;
+        var p = Gepackt;
         if (von < 0 || von >= p.Count || nach < 0 || nach >= p.Count || von == nach || teil < 0 || teil >= p[von].Count) return;
         p[nach].Add(p[von][teil]);
         p[von].RemoveAt(teil);

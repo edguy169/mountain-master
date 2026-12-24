@@ -209,7 +209,7 @@ public static class TexteTests
     // ---- Kein Text im Code ----------------------------------------------------------------------------------------------
 
     private static readonly Regex Schluessel = new("\"([a-z][a-z_0-9]*\\.[a-z][a-z_0-9]*)\"", RegexOptions.Compiled);
-    private static readonly string[] Dateiendungen = { "json", "bin", "cs", "md", "txt", "neu", "html", "js", "css", "local", "jpg", "png" };
+    private static readonly string[] Dateiendungen = { "json", "bin", "cs", "md", "txt", "neu", "html", "js", "css", "local", "jpg", "png", "svg" };
     private static readonly Regex ZweiWorte = new(@"[A-Za-zÄÖÜäöüß]{2,}[ ]+[A-Za-zÄÖÜäöüß]{2,}", RegexOptions.Compiled);
 
     private static IEnumerable<string> SchluesselIn(string text, Regex muster) =>

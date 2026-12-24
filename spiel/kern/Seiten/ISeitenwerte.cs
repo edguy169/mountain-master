@@ -67,4 +67,38 @@ public interface ISeitenwerte
     JsonObject Profil();
     /// <summary>Welche Person das Profil zeigt.</summary>
     void ProfilWaehlen(int nr);
+
+    // ---- Auf Tour (S6.2). Wer eine Seite zurückgibt, sagt damit, was danach zu sehen ist
+    string TourStarten();
+    /// <summary>Expedition oder Am Berg, je nachdem, wo die eigene Gruppe gerade ist.</summary>
+    string TourSeite { get; }
+    /// <summary>Nein an einer Wand, da gibt es kein Lager.</summary>
+    bool HatExpedition { get; }
+    void EigenesProfil();
+
+    JsonObject Expedition();
+    void JetztErledigen(int nr, int knopf);
+    string Vorspulen(string wie);
+    void MorgenOeffnen(int gruppe);
+    JsonObject Morgen();
+    void MorgenPerson(string id);
+    void MorgenAufgabe(string id);
+    void MorgenRuhig();
+    void MorgenFertig();
+
+    JsonObject Planung();
+    string PlanAendern(string id);
+    void AbsagenFragen();
+
+    JsonObject Frage();
+    string Antworte(int nr);
+
+    JsonObject AmBerg();
+    string Waehle(int nr);
+    string SpielweiseWaehlen(int nr);
+
+    void BlattWaehlen(string was);
+    JsonObject Blatt();
+
+    JsonObject Bericht();
 }

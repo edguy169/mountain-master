@@ -187,3 +187,169 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .marken { display: flex; flex-wrap: wrap; gap: 8px; }
 .marken span { padding: 5px 11px; border-radius: 4px; border: 1px solid var(--rand); font-size: 15px; }
 .einstellungen .kasten { width: 900px; gap: 18px; padding: 24px 26px; }
+
+/* ---- Auf Tour: Rahmen ---- */
+.g30 { width: 30px; height: 30px; } .g36 { width: 36px; height: 36px; } .g38 { width: 38px; height: 38px; } .g40 { width: 40px; height: 40px; } .g42 { width: 42px; height: 42px; } .g60 { width: 60px; height: 60px; }
+.leise { color: var(--leise); }
+.tour { flex: 1; min-height: 0; display: flex; }
+.nav { width: 212px; flex: none; padding: 20px 16px; display: flex; flex-direction: column; gap: 10px; background: rgba(18, 22, 25, 0.6); border-right: 1px solid var(--kante); }
+.nav .logo { width: 136px; height: 140px; align-self: center; margin-bottom: 16px; }
+.navknopf { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 14px; border-radius: 4px; background: rgba(44, 52, 58, 0.55); border: 1px solid var(--kante); color: #CDD4D7; font-family: var(--schmal); font-size: 19px; font-weight: 600; letter-spacing: 0.05em; text-align: left; }
+.navknopf.an { background: var(--gewaehlt); border-color: var(--blau); color: var(--weiss); }
+.ich { margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 16px 0 0; border: 0; border-top: 1px solid var(--kante); background: none; text-align: left; font-family: var(--schmal); font-size: 20px; font-weight: 600; line-height: 1.1; }
+.rest { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.leiste { height: 84px; flex: none; padding: 0 28px; display: flex; align-items: center; gap: 26px; border-bottom: 1px solid var(--kante); background: rgba(18, 22, 25, 0.45); color: #D5DBDE; white-space: nowrap; }
+.leiste .datum { font-family: var(--schmal); font-size: 28px; font-weight: 600; color: var(--weiss); }
+.leiste .uhr { color: var(--sand); margin-left: 14px; }
+.leiste .himmel { display: flex; align-items: center; gap: 9px; }
+.rechtsoben { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.menuezeichen { width: 44px; height: 44px; border: 0; background: none; color: var(--hell); display: grid; place-items: center; padding: 0; }
+.spulen { height: 44px; padding: 0 14px; border-radius: 4px; font-size: 16px; font-weight: 500; background: var(--flaeche); border: 1px solid var(--rand); color: var(--weiss); }
+.spulen.haupt { padding: 0 18px; background: var(--sand); border-color: var(--sand); color: var(--schiefer); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.umschalter.schmal button { height: 42px; padding: 0 15px; font-size: 16px; }
+.stand { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; white-space: nowrap; }
+.art-ok { color: var(--gut); } .art-achtung { color: var(--achtung); } .art-gefahr { color: var(--rot); font-weight: 600; }
+.kastenkopf { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
+.kastenkopf h2 { font-size: 20px; font-weight: 600; letter-spacing: 0.05em; color: var(--sand); }
+.kastenkopf .leise { font-size: 15px; }
+.weiter { display: flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; color: #B9CDD7; font-size: 15px; font-weight: 500; white-space: nowrap; }
+.mensch { display: flex; align-items: center; gap: 12px; min-height: 44px; min-width: 0; }
+.mensch .name { flex: 1; font-weight: 600; }
+.menschen { display: grid; grid-template-columns: 1fr 1fr; column-gap: 34px; }
+.paar .wert { font-weight: 500; text-align: right; }
+.koepfe { display: flex; gap: 6px; }
+
+/* ---- Papier zum Klicken ---- */
+.tinte { height: 44px; padding: 0 18px; border-radius: 4px; font-size: 16px; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.28); border: 1.5px solid var(--strich); color: #2B2A25; }
+.tinte.haupt { background: var(--tinteblau); border-color: var(--tinteblau); color: #F6F3EA; }
+.tinte.niedrig { height: 38px; font-size: 15px; }
+.tinte:disabled { background: #CFC7B5; border-color: #A59C88; color: #5C574B; }
+.spaeter { display: inline-flex; align-items: center; gap: 12px; font-size: 15px; }
+.dunkelwarnung { display: inline-flex; align-items: center; gap: 7px; color: #8A4B12; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.hand { font-family: "Kalam", cursive; font-size: 20px; line-height: 1.35; }
+.moeglich, .aufgabe { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 52px; padding: 6px 18px; border-radius: 4px; text-align: left; font-size: 16px; background: rgba(255, 255, 255, 0.32); border: 1.5px solid var(--strich); color: var(--tinte); }
+.moeglich .was, .aufgabe .was { flex: 1; font-size: 17px; font-weight: 600; }
+.moeglich:disabled { background: #CFC7B5; border-color: #A59C88; color: #5C574B; }
+.aufgabe { min-height: 48px; padding: 6px 16px; font-size: 15px; }
+.aufgabe[aria-pressed="true"], .person[aria-pressed="true"] { background: var(--tinteblau); border-color: var(--tinteblau); color: #F6F3EA; }
+.aufgabe[aria-pressed="true"] .dunkelwarnung { color: #F0C27E; }
+.antworten { display: flex; flex-direction: column; gap: 10px; }
+
+/* ---- Expedition ---- */
+.expedition { flex: 1; min-height: 0; padding: 20px 28px 24px; display: flex; flex-direction: column; gap: 16px; }
+.streifen { clip-path: polygon(0.00% 1.37%, 3.85% 1.63%, 7.69% 1.75%, 11.54% 2.07%, 15.38% 1.63%, 19.23% 2.03%, 23.08% 0.06%, 26.92% 1.02%, 30.77% 2.08%, 34.62% 1.43%, 38.46% 1.98%, 42.31% 0.25%, 46.15% 1.03%, 50.00% 0.54%, 53.85% 1.20%, 57.69% 1.26%, 61.54% 0.03%, 65.38% 0.48%, 69.23% 0.61%, 73.08% 2.02%, 76.92% 1.68%, 80.77% 0.35%, 84.62% 1.75%, 88.46% 0.31%, 92.31% 1.36%, 96.15% 0.28%, 100.00% 0.00%, 99.76% 14.29%, 99.94% 28.57%, 99.94% 42.86%, 99.72% 57.14%, 99.76% 71.43%, 99.92% 85.71%, 100.00% 97.88%, 96.15% 98.81%, 92.31% 98.51%, 88.46% 99.55%, 84.62% 97.93%, 80.77% 98.48%, 76.92% 97.87%, 73.08% 98.03%, 69.23% 99.34%, 65.38% 99.21%, 61.54% 99.63%, 57.69% 99.68%, 53.85% 99.86%, 50.00% 99.34%, 46.15% 98.67%, 42.31% 99.99%, 38.46% 98.51%, 34.62% 99.26%, 30.77% 99.32%, 26.92% 98.20%, 23.08% 98.94%, 19.23% 99.31%, 15.38% 98.94%, 11.54% 98.45%, 7.69% 99.87%, 3.85% 97.85%, 0.00% 99.95%, 0.21% 85.71%, 0.24% 71.43%, 0.01% 57.14%, 0.22% 42.86%, 0.10% 28.57%, 0.16% 14.29%); background: #E0D7C3 url("bild/papier.jpg"); color: var(--tinte); min-height: 154px; padding: 24px 36px 26px; display: flex; }
+.streifen h2 { width: 128px; flex: none; font-size: 34px; line-height: 1.05; font-weight: 700; padding-right: 20px; }
+.ding { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.ding + .ding { border-left: 1px solid #B9AE97; padding-left: 28px; }
+.ding h3 { font-size: 24px; line-height: 1.14; font-weight: 600; }
+.expedition .mitte { flex: 1; min-height: 0; display: flex; gap: 18px; }
+.bergkarte { width: 760px; flex: none; }
+.bergkarte .blatt { position: relative; padding: 18px 22px; overflow: hidden; }
+.bergkarte .oben { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; }
+.bergkarte h2 { font-size: 25px; line-height: 1; font-weight: 700; }
+.bergkarte .spaeter { color: #45423A; }
+.zeichnungsflaeche { position: absolute; left: 22px; bottom: 0; width: 716px; height: 372px; }
+.zeichnungsflaeche > img, .linien { position: absolute; inset: 0; }
+.lagerschild { position: absolute; font-size: 15px; line-height: 1.25; color: #45423A; white-space: nowrap; }
+.lagerschild strong { font-size: 16px; font-weight: 600; color: var(--tinte); }
+.lagerschild .koepfe { position: absolute; right: 100%; top: 4px; margin-right: 10px; }
+.koepfe .gesicht { flex: none; }
+.lagerschild .koepfe.darunter { position: static; margin: 4px 0 0; }
+.team { flex: 1; padding: 16px 20px 10px; }
+.gruppen { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.gruppen.viele { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; padding-right: 8px; }
+.gruppe { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 6px 0; }
+.gruppe + .gruppe { border-top: 1px solid var(--kastenrand); }
+.gruppe .ort { font-size: 15px; color: var(--leise); }
+.gruppe .morgen { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
+.gruppe .morgen .leise { margin-right: 8px; color: var(--hell); }
+.gruppe strong { font-weight: 600; }
+.expedition .unten { flex: none; display: flex; gap: 18px; }
+.wetter { flex: 1.25 1 0; padding: 16px 20px; gap: 12px; }
+.tage { display: flex; }
+.tag { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 15px; color: var(--hell); }
+.tag strong { font-size: 16px; font-weight: 600; color: var(--weiss); }
+.tag .zeichnung { color: var(--weiss); } .tag .sonne { color: #E6C87A; } .tag.achtung .zeichnung { color: var(--achtung); } .tag.achtung span { color: var(--achtung); } .tag.achtung span:first-child { color: var(--hell); }
+.vorrat { flex: 1 1 0; padding: 16px 20px; gap: 5px; }
+.vorrat .kastenkopf { margin-bottom: 4px; }
+
+/* ---- Blätter über der Seite ---- */
+#ueber .dialog { width: 640px; filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55)); }
+#ueber .dialog.breit { width: 900px; }
+#ueber .dialog.lesen { width: 720px; }
+.dialog .blatt { padding: 28px 38px; gap: 18px; }
+.dialog h2 { font-size: 31px; line-height: 1.1; font-weight: 700; }
+.dialog h3 { font-size: 21px; font-weight: 600; }
+.dialog .wer { display: flex; flex-wrap: wrap; gap: 10px; }
+.person { display: flex; align-items: center; gap: 11px; height: 54px; padding: 0 16px 0 9px; border-radius: 4px; font-size: 17px; font-weight: 600; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; color: var(--tinte); }
+.person > span:last-child:not(.gesicht) { font-size: 15px; font-weight: 400; }
+.zwei { display: flex; gap: 30px; }
+.zwei > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 9px; }
+.dialog .ende { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #B9AE97; padding-top: 16px; }
+.haken { display: flex; align-items: center; gap: 10px; padding: 0; border: 0; background: none; color: var(--tinte); font-size: 16px; }
+.kaestchen { width: 20px; height: 20px; border-radius: 3px; border: 1.5px solid var(--strich); background: #FFFFFF; display: grid; place-items: center; }
+.haken[aria-checked="true"] .kaestchen { background: var(--tinteblau); border-color: var(--tinteblau); color: #FFFFFF; }
+.fragekopf { display: flex; align-items: center; gap: 16px; }
+.fragekopf > div { flex: 1; min-width: 0; }
+.kreuz.dunkel { width: 40px; height: 40px; align-self: flex-start; border-color: var(--strich); color: var(--tinte); }
+.teile { max-height: 620px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px; scrollbar-width: thin; scrollbar-color: #A59C88 transparent; }
+.lesestueck { display: flex; flex-direction: column; gap: 6px; }
+.lesestueck h3 { padding-bottom: 6px; border-bottom: 1px solid #B9AE97; }
+.lesezeile { display: flex; gap: 16px; font-size: 17px; }
+.von-tagebuch .lesezeile span:first-child { width: 80px; flex: none; color: #5C574B; }
+.von-vorraete .lesezeile { justify-content: space-between; }
+.von-vorraete .lesezeile span:last-child { font-weight: 600; }
+
+/* ---- Planung ---- */
+.planung { flex: 1; min-height: 0; padding: 20px 28px; display: flex; flex-direction: column; gap: 18px; }
+.planung .titel { display: flex; align-items: center; gap: 18px; }
+.planung h1 { font-size: 36px; line-height: 1.1; font-weight: 700; }
+.planung .titel .weiter { font-size: 16px; }
+.absagen { margin-left: auto; height: 42px; padding: 0 14px; border-radius: 4px; background: none; border: 1px solid var(--rand); font-size: 16px; }
+.spaltenpaar { display: flex; align-items: flex-start; gap: 18px; }
+.plan { flex: 1; padding: 0 22px; }
+.planzeile { display: flex; align-items: center; gap: 12px; min-height: 59px; padding: 8px 0; }
+.planzeile + .planzeile { border-top: 1px solid var(--kastenrand); }
+.planzeile .name { width: 116px; flex: none; color: var(--leise); }
+.planzeile .wert { flex: 1; font-size: 18px; font-weight: 600; }
+.klein.fest { width: 112px; height: 42px; font-size: 16px; }
+.termine { width: 400px; flex: none; gap: 8px; }
+
+/* ---- Am Berg ---- */
+.amberg { flex: 1; min-height: 0; display: flex; }
+.ansicht { position: relative; width: 833px; flex: none; overflow: hidden; background: #181D21; border-right: 1px solid var(--kante); }
+.ansicht > img { position: absolute; left: 0; top: 0; width: 833px; height: 816px; }
+/* Der Lichtkreis der Lampe, sein Mittelpunkt liegt auf dem eigenen Ort */
+.nacht { position: absolute; inset: 0; background: radial-gradient(circle at var(--x) var(--y), rgba(255, 214, 140, 0.10) 0, rgba(12, 16, 28, 0.30) 48px, rgba(9, 12, 22, 0.86) 84px, rgba(9, 12, 22, 0.90) 100%); }
+.ortsschild { position: absolute; padding: 2px 9px; border-radius: 3px; background: rgba(24, 29, 33, 0.80); color: var(--weiss); font-size: 15px; font-weight: 500; white-space: nowrap; }
+.legende { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; padding: 0 20px; display: flex; align-items: center; gap: 8px; background: #181D21; border-top: 1px solid var(--kastenrand); font-size: 15px; color: #D5DBDE; }
+.legende .spaeter { margin-left: auto; color: var(--leise); }
+.legende .klein { height: 40px; }
+.farben { display: flex; border-radius: 3px; overflow: hidden; margin-right: 10px; }
+.farben span { width: 24px; height: 24px; display: grid; place-items: center; font-size: 14px; font-weight: 600; color: var(--schiefer); }
+.farben .hell { color: #FFFFFF; }
+.muster { width: 24px; height: 24px; background-color: #C9C2B4; background-image: radial-gradient(circle, #23221E 1.7px, transparent 2px), radial-gradient(circle, #23221E 1.7px, transparent 2px); background-size: 12px 12px, 24px 24px; background-position: 0 0, 0 0; }
+.szenenspalte { flex: 1; min-width: 0; padding: 20px 26px 22px; display: flex; flex-direction: column; gap: 16px; }
+.szene .blatt { padding: 0; }
+.szene .inhalt { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 16px; }
+.szene h1 { font-size: 34px; line-height: 1.05; font-weight: 700; }
+.szene p { font-size: 18px; line-height: 1.5; }
+.szene .hand { font-size: 20px; line-height: 1.35; }
+.szene .antworten { padding-top: 4px; }
+.notfall { display: flex; align-items: center; gap: 9px; padding: 9px 28px; background: #8E2F24; color: #FBF3EA; font-family: var(--schmal); font-size: 19px; font-weight: 600; letter-spacing: 0.05em; }
+.zitat { display: flex; align-items: center; gap: 13px; }
+.seil { flex: none; padding: 16px 20px; gap: 8px; }
+.heute { flex: 1; min-height: 0; padding: 16px 20px 12px; gap: 10px; }
+.dinge { display: flex; flex-direction: column; gap: 5px; }
+.dinge > div { display: flex; gap: 16px; }
+.dinge .uhr { width: 58px; flex: none; color: var(--leise); }
+
+/* ---- Bericht ---- */
+.bericht { gap: 48px; }
+.bericht .papier { width: 760px; flex: none; }
+.bericht .bergbild { height: 640px; }
+.ergebnis { flex: 1; padding: 10px 26px; }
+.ergebniszeile { display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--kante); font-size: 18px; }
+.ergebniszeile .name { color: var(--hell); }
+.ergebniszeile .wert { font-weight: 600; text-align: right; }
+.ergebniszeile .stand { font-weight: 600; }

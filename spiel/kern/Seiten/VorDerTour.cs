@@ -147,15 +147,16 @@ public sealed class CharakterSeite : NeuSeite
 
 public sealed class PacklisteSeite : WerteSeite
 {
-    public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt",
+    public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325)",
+        new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"),
         new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht"))
     {
         MitMenue();
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Team);
-        Auswahl("los", "Start climb (Antwort zeige)", _ => Seitennamen.Start);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : Seitennamen.Team);
+        Auswahl("los", "Start climb (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.TourStarten());
     }
     protected override JsonObject Werte() => W.Packliste();
 }

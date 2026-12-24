@@ -4,12 +4,12 @@ setlocal
 cd /d "%~dp0"
 set "LOG=%~dp0windows_lauf.txt"
 
-> "%LOG%" echo Mountain Master, Schritt S0, Lauf vom %date% um %time%
+> "%LOG%" echo Mountain Master, Schritt S6, Oberflaeche, Lauf vom %date% um %time%
 >> "%LOG%" echo Rechner %COMPUTERNAME%
 >> "%LOG%" ver
 
 echo.
-echo  Mountain Master, Schritt S0
+echo  Mountain Master, Schritt S6, Oberflaeche
 echo  Alles, was passiert, steht danach in der Datei windows_lauf.txt (hier im Ordner spiel).
 echo  Beim allerersten Mal braucht das Bauen Internet, weil ein kleines Paket von Microsoft geholt wird.
 echo.

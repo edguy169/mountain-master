@@ -1,0 +1,144 @@
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Seiten;
+
+// Die Seiten auf Tour (S6.2, P303, P304, P325).
+
+/// <summary>Was Expedition, Planung und Am Berg gleich haben: links das Menü mit den Seiten der Tour, oben Datum, Ort und Wetter.</summary>
+public abstract class TourSeite : WerteSeite
+{
+    protected TourSeite(Spielkern kern, string name, string text, params Angabe[] mehr) : base(kern, name, text,
+        new Angabe[] { new("leiste", Typ.Objekt, "datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur") }.Concat(mehr).ToArray())
+    {
+        MitMenue();
+        Auswahl("seite", "Ein Punkt im Menü links (Antwort zeige)", d => Text(d, "id") switch
+        {
+            Seitennamen.Planung => Seitennamen.Planung,
+            Seitennamen.Expedition when W.HatExpedition => Seitennamen.Expedition,
+            _ => W.TourSeite,
+        }, new Angabe("id", Typ.Text, "id der Seite"));
+        Auswahl("ich", "Das eigene Bild unten links (Antwort zeige mit dem Profil)", _ => { W.EigenesProfil(); return Seitennamen.Profil; });
+    }
+}
+
+public sealed class ExpeditionSeite : TourSeite
+{
+    public ExpeditionSeite(Spielkern kern) : base(kern, Seitennamen.Expedition, "Das Lager und die ganze Expedition auf einen Blick",
+        new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel und knoepfe (Texte)"),
+        new Angabe("berg", Typ.Objekt, "titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), gipfel"),
+        new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen"),
+        new Angabe("wetterquelle", Typ.Text, "woher die Vorhersage kommt"),
+        new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, grad, wort und achtung"),
+        new Angabe("vorraete", Typ.Liste, "je name, wert und art"),
+        new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"))
+    {
+        Auswahl("jetzt", "Ein Knopf unter Was jetzt (Antwort werte)", d => { W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")); return null; }, new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
+        Auswahl("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
+        Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => { W.MorgenOeffnen(Zahl(d, "gruppe")); return Seitennamen.Morgen; }, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
+        Auswahl("vorraete", "Alle Vorräte (Antwort zeige)", _ => { W.BlattWaehlen("vorraete"); return Seitennamen.Blatt; });
+        Auswahl("plan", "Change beim Plan (Antwort zeige)", _ => Seitennamen.Planung);
+    }
+    protected override JsonObject Werte() => W.Expedition();
+}
+
+public sealed class MorgenSeite : WerteSeite
+{
+    public MorgenSeite(Spielkern kern) : base(kern, Seitennamen.Morgen, "Wer macht morgen was (P309)",
+        new Angabe("leute", Typ.Liste, "alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht"),
+        new Angabe("am_berg", Typ.Liste, "Aufgaben am Berg, je id, name, an, warnung und zeit"),
+        new Angabe("im_lager", Typ.Liste, "Aufgaben im Lager, ebenso"),
+        new Angabe("lager", Typ.Text, "Überschrift der zweiten Spalte"),
+        new Angabe("ruhig", Typ.Wahrheit, "gilt gleich für alle ruhigen Tage"))
+    {
+        var id = new Angabe("id", Typ.Text, "id");
+        Auswahl("person", "Geht mit oder nicht (Antwort werte)", d => { W.MorgenPerson(Text(d, "id")); return null; }, id);
+        Auswahl("aufgabe", "Eine Aufgabe (Antwort werte)", d => { W.MorgenAufgabe(Text(d, "id")); return null; }, id);
+        Auswahl("ruhig", "Der Haken für alle ruhigen Tage (Antwort werte)", _ => { W.MorgenRuhig(); return null; });
+        Auswahl("fertig", "OK (Antwort zeige)", _ => { W.MorgenFertig(); return Seitennamen.Expedition; });
+        Auswahl("schliessen", "Cancel (Antwort zeige)", _ => Seitennamen.Expedition);
+    }
+    protected override JsonObject Werte() => W.Morgen();
+}
+
+public sealed class PlanungSeite : TourSeite
+{
+    public PlanungSeite(Spielkern kern) : base(kern, Seitennamen.Planung, "Der Plan der laufenden Tour, zum Umplanen",
+        new Angabe("titel", Typ.Text, "Name des Bergs"),
+        new Angabe("zurueck", Typ.Text, "Name der Seite, zu der der Pfeil führt"),
+        new Angabe("zeilen", Typ.Liste, "je id, name, wert, gesichter und aendern (ja, wenn es etwas zu wählen gibt)"),
+        new Angabe("termine", Typ.Liste, "je name und wert"))
+    {
+        Auswahl("aendern", "Change an einer Zeile (Antwort zeige)", d => W.PlanAendern(Text(d, "id")), new Angabe("id", Typ.Text, "id der Zeile"));
+        Auswahl("absagen", "Cancel this trip (Antwort zeige mit einer Frage)", _ => { W.AbsagenFragen(); return Seitennamen.Frage; });
+        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourSeite);
+    }
+    protected override JsonObject Werte() => W.Planung();
+}
+
+public sealed class FrageSeite : WerteSeite
+{
+    public FrageSeite(Spielkern kern) : base(kern, Seitennamen.Frage, "Jemand fragt, oder man wählt etwas im Plan. Ein Blatt mit höchstens drei Antworten",
+        new Angabe("name", Typ.Text, "wer fragt, leer wenn niemand"),
+        new Angabe("gesicht", Typ.Objekt, "sein Kopf, sonst leer"),
+        new Angabe("titel", Typ.Text, "die Frage"),
+        new Angabe("gedanke", Typ.Text, "was die eigene Figur dazu weiß, sonst leer"),
+        new Angabe("antworten", Typ.Liste, "Texte der Antworten"))
+    {
+        Auswahl("antwort", "Eine Antwort (Antwort zeige)", d => W.Antworte(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Nummer der Antwort"));
+        Auswahl("schliessen", "Nicht geantwortet, zählt wie nichts sagen (Antwort zeige)", _ => W.Antworte(-1));
+    }
+    protected override JsonObject Werte() => W.Frage();
+}
+
+public sealed class BergSeite : TourSeite
+{
+    public BergSeite(Spielkern kern) : base(kern, Seitennamen.AmBerg, "Am Berg, links die Ansicht (bis S6.3 ein Standbild), rechts die Szene (P303)",
+        new Angabe("bild", Typ.Text, "Standbild in bild/, 833 mal 816"),
+        new Angabe("begangen", Typ.Liste, "Punkte der eigenen Linie bis zum eigenen Ort"),
+        new Angabe("offen", Typ.Liste, "Punkte vom eigenen Ort bis zum Ende"),
+        new Angabe("schilder", Typ.Liste, "Orte, je name, x und y"),
+        new Angabe("nacht", Typ.Wahrheit, "nur die Lampe macht Licht"),
+        new Angabe("felder", Typ.Wahrheit, "ja, wenn das Bild Felder in Farbe zeigt, dann steht die Legende darunter"),
+        new Angabe("spielweise", Typ.Zahl, "0 alles spielen, 1 nur bei Gefahr fragen"),
+        new Angabe("notfall", Typ.Wahrheit, "roter Streifen über der Szene"),
+        new Angabe("titel", Typ.Text, "Überschrift der Szene"),
+        new Angabe("text", Typ.Text, "höchstens vier Sätze"),
+        new Angabe("zitat", Typ.Objekt, "was der Partner sagt, text und gesicht, sonst leer"),
+        new Angabe("wahl", Typ.Liste, "Möglichkeiten, je nr, name, zeit (oder der Grund, warum es nicht geht), warnung und geht"),
+        new Angabe("leute", Typ.Liste, "die Seilschaft, je name, text, art und gesicht"),
+        new Angabe("essen", Typ.Text, "wie lange das Essen reicht"),
+        new Angabe("heute", Typ.Liste, "die letzten drei Dinge, je uhr und text"))
+    {
+        var nr = new Angabe("nr", Typ.Zahl, "Nummer");
+        Auswahl("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
+        Auswahl("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
+        Auswahl("rucksaecke", "Backpacks (Antwort zeige mit der Packliste)", _ => Seitennamen.Packliste);
+        Auswahl("ganze_tour", "Whole trip (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
+    }
+    protected override JsonObject Werte() => W.AmBerg();
+}
+
+public sealed class BlattSeite : WerteSeite
+{
+    public BlattSeite(Spielkern kern) : base(kern, Seitennamen.Blatt, "Ein Blatt zum Nachlesen, die ganze Tour oder alle Vorräte",
+        new Angabe("titel", Typ.Text, "Überschrift"),
+        new Angabe("art", Typ.Text, "tagebuch oder vorraete"),
+        new Angabe("teile", Typ.Liste, "je titel und zeilen mit links und rechts"))
+        => Auswahl("schliessen", "Das Kreuz (Antwort zeige mit der Seite darunter)", _ => kern.Ablauf.Seite);
+    protected override JsonObject Werte() => W.Blatt();
+}
+
+public sealed class BerichtSeite : WerteSeite
+{
+    public BerichtSeite(Spielkern kern) : base(kern, Seitennamen.Bericht, "Der Bericht am Ende der Tour (P325)",
+        new Angabe("titel", Typ.Text, "Berg und Route"),
+        new Angabe("zeit", Typ.Text, "Monat und Jahr"),
+        new Angabe("bild", Typ.Text, "Standbild in bild/"),
+        new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"))
+    {
+        MitMenue();
+        Auswahl("nachlesen", "Read again (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
+        Auswahl("neue_tour", "New climb (Antwort zeige)", _ => { W.NeueTour(); return Seitennamen.Ziel; });
+    }
+    protected override JsonObject Werte() => W.Bericht();
+}

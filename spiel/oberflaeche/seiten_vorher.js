@@ -194,11 +194,11 @@
       return k;
     }
     return [
-      tourkopf('packliste', 2),
+      d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
       h('main', '.haupt-ganz.packen', null, [
         h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
         B.fuss(B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
-          [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
+          d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
       ])
     ];
   };

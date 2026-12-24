@@ -27,7 +27,7 @@
       else if (k === 'an') e.setAttribute('aria-pressed', eigen[k] ? 'true' : 'false');
       else if (k === 'aus') e.disabled = !!eigen[k];
       else if (k === 'beschriftung') { e.setAttribute('aria-label', eigen[k]); e.title = eigen[k]; }
-      else if (k === 'stil') for (var s in eigen[k]) e.style[s] = eigen[k][s];
+      else if (k === 'stil') for (var s in eigen[k]) if (s.charAt(0) === '-') e.style.setProperty(s, eigen[k][s]); else e.style[s] = eigen[k][s];
       else e.setAttribute(k, eigen[k]);
     }
     rein(e, kinder);

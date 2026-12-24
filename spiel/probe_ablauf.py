@@ -121,4 +121,50 @@ async def tempo_vorher(neu,ok,ordner):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
 
-ABLAUF=[('durchklicken',durchklicken),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher)]
+async def tempo_tour(neu,ok,ordner):
+    s=await neu(1600,900);F='.fuss .haupt';M=lambda m:f'[data-merk="{m}"]'
+    for runde in range(3):
+        for c,n in(('.start .haupt','ziel'),(F,'team'),(F,'packliste'),(F,'berg'),('.seil .weiter','packliste'),(F,'berg'),('.heute .weiter','blatt'),('.kreuz','berg'),(M('navplanung'),'planung'),(M('zurueck'),'berg'),(M('wahl0'),'berg'),(M('wahl0'),'bericht'),(F,'ziel')):
+            await s.miss(c,n)
+            if runde==0:await s.koepfe()
+        await s.klick(merk='gebiet1');await s.klick(merk='gebiet1')
+        for c,n in((F,'team'),(F,'packliste'),(F,'expedition'),(M('gruppe1'),'morgen'),(M('werner'),'morgen'),(M('zu_lager1'),'morgen'),('.ende .haupt','expedition'),(M('navplanung'),'planung'),(M('bis'),'frage'),('.kreuz','planung'),(M('zurueck'),'expedition'),(M('tag'),'berg'),(M('wahl0'),'expedition'),(M('ereignis'),'frage'),(M('antwort0'),'expedition'),(M('navplanung'),'planung'),(M('absagen'),'frage'),(M('antwort0'),'bericht'),(F,'ziel'),('.fuss .gross:first-of-type','start')):
+            await s.miss(c,n)
+            if runde==0:await s.koepfe()
+
+async def auf_tour(s,ok,wie,foto):
+    """Beide Beispieltouren einmal durch, jede Seite prüfen."""
+    F='.fuss .haupt'
+    async def seite(n):
+        await s.pruefe(f'{wie} {n}')
+        if foto:await s.foto(foto(n))
+    async def start(gebiet):
+        await s.klick(css='.start .gross.haupt',nach='ziel')
+        for _ in range(gebiet):await s.klick(merk='gebiet1')
+        await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste')
+    # The Nose
+    await start(0);await s.klick(css=F,nach='berg');await seite('berg')
+    await s.klick(css='.seil .weiter',nach='packliste');await seite('rucksaecke');await s.klick(css=F,nach='berg')
+    await s.klick(css='.heute .weiter',nach='blatt');await seite('ganze_tour');await s.klick(css='.kreuz',nach='berg')
+    await s.klick(merk='navplanung',nach='planung');await s.pruefe(f'{wie} planung an der Nose');await s.klick(merk='zurueck',nach='berg')
+    await s.klick(merk='wahl0',nach='berg');await seite('notfall');await s.klick(merk='wahl0',nach='bericht');await s.pruefe(f'{wie} bericht nach dem Notfall')
+    await s.klick(css=F,nach='ziel');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='berg');await s.klick(merk='wahl1',nach='berg');await s.pruefe(f'{wie} berg am Morgen');await s.klick(merk='wahl0',nach='bericht');await seite('bericht')
+    await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+    # Everest
+    await start(2);await s.klick(css=F,nach='expedition');await seite('expedition')
+    await s.klick(merk='gruppe1',nach='morgen');await s.klick(merk='werner');await seite('morgen');await s.klick(merk='zu_lager1');await s.klick(merk='ruhig');await s.pruefe(f'{wie} morgen gewählt');await s.klick(css='.ende .haupt',nach='expedition');await s.pruefe(f'{wie} drei Seilschaften')
+    await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await seite('vorraete');await s.klick(css='.kreuz',nach='expedition')
+    await s.klick(merk='navplanung',nach='planung');await seite('planung');await s.klick(merk='bis',nach='frage');await s.pruefe(f'{wie} frage im Plan');await s.klick(css='.kreuz',nach='planung')
+    await s.klick(merk='zurueck',nach='expedition');await s.klick(merk='tag',nach='berg');await s.pruefe(f'{wie} berg im Eisbruch');
+    if foto:await s.foto(foto('berg_everest'))
+    await s.klick(merk='wahl0',nach='expedition');await s.pruefe(f'{wie} expedition, alle verteilt');await s.klick(merk='ereignis',nach='frage');await seite('frage');await s.klick(merk='antwort0',nach='expedition')
+    await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage');await s.pruefe(f'{wie} frage absagen');await s.klick(merk='antwort0',nach='bericht');await s.pruefe(f'{wie} bericht vom Everest');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+
+async def fotos_tour(neu,ok,ordner):
+    for deutsch in(False,True):
+        for w,h in((1920,1080),(1280,720)):
+            s=await neu(w,h);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
+            await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
+            ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
+
+ABLAUF=[('durchklicken',durchklicken),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]

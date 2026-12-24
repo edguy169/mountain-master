@@ -14,6 +14,15 @@ public sealed class Formate
         "seite.fmt_monat_7", "seite.fmt_monat_8", "seite.fmt_monat_9", "seite.fmt_monat_10", "seite.fmt_monat_11", "seite.fmt_monat_12",
     };
 
+    private static readonly string[] Tage =
+    {
+        "seite.fmt_tag_so", "seite.fmt_tag_mo", "seite.fmt_tag_di", "seite.fmt_tag_mi", "seite.fmt_tag_do", "seite.fmt_tag_fr", "seite.fmt_tag_sa",
+    };
+    private static readonly string[] TageKurz =
+    {
+        "seite.fmt_kurz_so", "seite.fmt_kurz_mo", "seite.fmt_kurz_di", "seite.fmt_kurz_mi", "seite.fmt_kurz_do", "seite.fmt_kurz_fr", "seite.fmt_kurz_sa",
+    };
+
     private string T(string schluessel, params (string, object)[] werte) => _kern.Texte.Hole(schluessel, werte);
     private bool Fuss => _kern.Einstellungen.Einheiten == Einstellungen.EinheitenFuss;
 
@@ -37,4 +46,22 @@ public sealed class Formate
 
     public string Monat(int monat) => T(Monate[monat - 1]);
     public string MonatJahr(int monat, int jahr) => T("seite.fmt_monat_jahr", ("monat", Monat(monat)), ("jahr", jahr));
+
+    /// <summary>Sunday, 12 July 1964</summary>
+    public string Tag(DateOnly t) => T("seite.fmt_tag", ("wochentag", T(Tage[(int)t.DayOfWeek])), ("tag", t.Day), ("monat", Monat(t.Month)), ("jahr", t.Year));
+    /// <summary>17 July</summary>
+    public string TagMonat(DateOnly t) => T("seite.fmt_tag_monat", ("tag", t.Day), ("monat", Monat(t.Month)));
+    /// <summary>25 to 28 July</summary>
+    public string VonBis(DateOnly von, DateOnly bis) => von.Month == bis.Month
+        ? T("seite.fmt_von_bis_tag", ("von", von.Day), ("bis", TagMonat(bis)))
+        : T("seite.fmt_von_bis", ("von", TagMonat(von)), ("bis", TagMonat(bis)));
+    /// <summary>Mon</summary>
+    public string Wochentag(DateOnly t) => T(TageKurz[(int)t.DayOfWeek]);
+
+    /// <summary>Volle Stunde, 4 pm oder 16 Uhr. Auf Englisch zählt man bis zwölf.</summary>
+    public string Uhr(int stunde)
+    {
+        int zahl = _kern.Texte.Sprache == Texte.Grundsprache ? (stunde + 11) % 12 + 1 : stunde;
+        return T(stunde < 12 ? "seite.fmt_uhr_vormittag" : "seite.fmt_uhr_nachmittag", ("stunde", zahl));
+    }
 }

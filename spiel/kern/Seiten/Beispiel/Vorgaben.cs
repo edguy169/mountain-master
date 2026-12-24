@@ -96,7 +96,7 @@ public sealed class Zustand
 
 internal static class Vorgabedatei
 {
-    private static readonly JsonSerializerOptions Optionen = new() { PropertyNameCaseInsensitive = true };
+    public static readonly JsonSerializerOptions Optionen = new() { PropertyNameCaseInsensitive = true };
 
     public static T Lies<T>(string datei)
     {

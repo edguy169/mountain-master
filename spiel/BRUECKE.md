@@ -60,6 +60,65 @@ Die Seite schickt als Auswahl
 | `name_schreiben` | Ein Name wurde geschrieben (Antwort werte) | `vorname` (text, Vorname), `nachname` (text, Nachname) |
 | `name_wuerfeln` | Der Würfel neben dem Namen (Antwort werte) | keine |
 
+### Seite `berg`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Am Berg, links die Ansicht (bis S6.3 ein Standbild), rechts die Szene (P303) | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `bild` (text, Standbild in bild/, 833 mal 816), `begangen` (liste, Punkte der eigenen Linie bis zum eigenen Ort), `offen` (liste, Punkte vom eigenen Ort bis zum Ende), `schilder` (liste, Orte, je name, x und y), `nacht` (wahrheit, nur die Lampe macht Licht), `felder` (wahrheit, ja, wenn das Bild Felder in Farbe zeigt, dann steht die Legende darunter), `spielweise` (zahl, 0 alles spielen, 1 nur bei Gefahr fragen), `notfall` (wahrheit, roter Streifen über der Szene), `titel` (text, Überschrift der Szene), `text` (text, höchstens vier Sätze), `zitat` (objekt, was der Partner sagt, text und gesicht, sonst leer), `wahl` (liste, Möglichkeiten, je nr, name, zeit (oder der Grund, warum es nicht geht), warnung und geht), `leute` (liste, die Seilschaft, je name, text, art und gesicht), `essen` (text, wie lange das Essen reicht), `heute` (liste, die letzten drei Dinge, je uhr und text) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `wahl` | Eine Möglichkeit (Antwort zeige) | `nr` (zahl, Nummer) |
+| `spielweise` | Play it all, Only danger oder Skip to the end (Antwort zeige) | `nr` (zahl, Nummer) |
+| `rucksaecke` | Backpacks (Antwort zeige mit der Packliste) | keine |
+| `ganze_tour` | Whole trip (Antwort zeige) | keine |
+
+### Seite `bericht`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Der Bericht am Ende der Tour (P325) | `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `bild` (text, Standbild in bild/), `zeilen` (liste, Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `nachlesen` | Read again (Antwort zeige) | keine |
+| `neue_tour` | New climb (Antwort zeige) | keine |
+
+### Seite `blatt`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Ein Blatt zum Nachlesen, die ganze Tour oder alle Vorräte | `titel` (text, Überschrift), `art` (text, tagebuch oder vorraete), `teile` (liste, je titel und zeilen mit links und rechts) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
+
 ### Seite `charakter`
 
 Der Kern liefert
@@ -99,6 +158,48 @@ Die Seite schickt als Auswahl
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
 | `zeile_aendern` | Ein Pfeil an einer Zeile, sprache, einheiten oder anzeige (Antwort texte und werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
 | `zurueck` | Back (Antwort zeige mit der Seite davor) | keine |
+
+### Seite `expedition`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `jetzt` (liste, höchstens drei Dinge, je nr, titel und knoepfe (Texte)), `berg` (objekt, titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), gipfel), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, grad, wort und achtung), `vorraete` (liste, je name, wert und art), `plan` (liste, die nächsten Termine, je name und wert) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `jetzt` | Ein Knopf unter Was jetzt (Antwort werte) | `nr` (zahl, nr des Dings), `knopf` (zahl, Nummer des Knopfs) |
+| `vorspulen` | Zeit vergehen lassen (Antwort zeige) | `wie` (text, tag, woche oder ereignis) |
+| `aendern` | Change bei einer Seilschaft (Antwort zeige) | `gruppe` (zahl, nr der Seilschaft) |
+| `vorraete` | Alle Vorräte (Antwort zeige) | keine |
+| `plan` | Change beim Plan (Antwort zeige) | keine |
+
+### Seite `frage`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Jemand fragt, oder man wählt etwas im Plan. Ein Blatt mit höchstens drei Antworten | `name` (text, wer fragt, leer wenn niemand), `gesicht` (objekt, sein Kopf, sonst leer), `titel` (text, die Frage), `gedanke` (text, was die eigene Figur dazu weiß, sonst leer), `antworten` (liste, Texte der Antworten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `antwort` | Eine Antwort (Antwort zeige) | `nr` (zahl, Nummer der Antwort) |
+| `schliessen` | Nicht geantwortet, zählt wie nichts sagen (Antwort zeige) | keine |
 
 ### Seite `gesicht`
 
@@ -157,6 +258,27 @@ Die Seite schickt als Auswahl
 | `beenden` | Quit, gespeichert wird vorher (keine Antwort) | keine |
 | `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
 
+### Seite `morgen`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Wer macht morgen was (P309) | `leute` (liste, alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht), `am_berg` (liste, Aufgaben am Berg, je id, name, an, warnung und zeit), `im_lager` (liste, Aufgaben im Lager, ebenso), `lager` (text, Überschrift der zweiten Spalte), `ruhig` (wahrheit, gilt gleich für alle ruhigen Tage) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `person` | Geht mit oder nicht (Antwort werte) | `id` (text, id) |
+| `aufgabe` | Eine Aufgabe (Antwort werte) | `id` (text, id) |
+| `ruhig` | Der Haken für alle ruhigen Tage (Antwort werte) | keine |
+| `fertig` | OK (Antwort zeige) | keine |
+| `schliessen` | Cancel (Antwort zeige) | keine |
+
 ### Seite `packliste`
 
 Der Kern liefert
@@ -165,7 +287,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt | `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht) |
+| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht) |
 
 Die Seite schickt als Auswahl
 
@@ -177,6 +299,28 @@ Die Seite schickt als Auswahl
 | `neu_packen` | Pack again, die Figur packt noch einmal selbst (Antwort werte) | keine |
 | `zurueck` | Back (Antwort zeige) | keine |
 | `los` | Start climb (Antwort zeige) | keine |
+
+### Seite `planung`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Der Plan der laufenden Tour, zum Umplanen | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `titel` (text, Name des Bergs), `zurueck` (text, Name der Seite, zu der der Pfeil führt), `zeilen` (liste, je id, name, wert, gesichter und aendern (ja, wenn es etwas zu wählen gibt)), `termine` (liste, je name und wert) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `aendern` | Change an einer Zeile (Antwort zeige) | `id` (text, id der Zeile) |
+| `absagen` | Cancel this trip (Antwort zeige mit einer Frage) | keine |
+| `zurueck` | Der Pfeil neben dem Titel (Antwort zeige) | keine |
 
 ### Seite `profil`
 
