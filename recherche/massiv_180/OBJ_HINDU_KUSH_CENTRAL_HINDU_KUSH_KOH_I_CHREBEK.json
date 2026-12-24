@@ -1,0 +1,641 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_CHREBEK",
+ "name": "Koh-i-Chrebek",
+ "hoehe": 6290,
+ "lat": 35.9306,
+ "lon": 71.0806,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager II am Shosh-Gletscher",
+   "lat": 35.915,
+   "lon": 71.11,
+   "z": 4650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KOH_I_CHREBEK_HISTORIC_FIRST_ASCENT_LINE",
+   "name": "Westseite aus dem Parghisch-Tal (Bremer 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Heyser, Laudi, Lentge, J. Ruf",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parghisch-Tal, Gletscher westlich",
+     "lat": 35.92858,
+     "lon": 71.05206,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß West",
+     "lat": 35.92912,
+     "lon": 71.05969,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke Mitte",
+     "lat": 35.93015,
+     "lon": 71.07429,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 35.93034,
+     "lon": 71.07695,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter der Westseite",
+     "lat": 35.93044,
+     "lon": 71.07828,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Chrebek",
+     "lat": 35.9306,
+     "lon": 71.0806,
+     "z": 6290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus dem Rees-Seitental",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Firnflanke West",
+     "von_z": 5350,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Felsige Zone zur Schulter",
+     "von_z": 5650,
+     "bis_z": 5950,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Schulterfirn",
+     "von_z": 5950,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelhang West",
+     "von_z": 6100,
+     "bis_z": 6290,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-bremen-hindu-kush-expedition/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-bremen-hindu-kush-expedition/ Koh-i-Chrebek first ascent",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ Chrebek 1961 Borrisch Parghish valley Rees",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf Chrebek first ascent 1961 Ruf"
+   ],
+   "offen": "Belegt sind Datum 17.8.1961, Zugang über das Parghisch-Tal und ein Rees-Seitental. Die Quellen nennen keinen Verlauf, Linie und Grade sind geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_KOH_I_CHREBEK_1965_NEW_ROUTE_SECOND_ASCENT",
+   "name": "Südcouloir (Schotten 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "R. Fraser, K. Wedderburn (23.8.); D. Johnstone, P. Tranter (24.8.)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "im Mittel 40 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Süd-Chrebek-Gletscher",
+     "lat": 35.87664,
+     "lon": 71.0806,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.I am Fuß des Südcouloirs",
+     "lat": 35.87664,
+     "lon": 71.0806,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.II, in den Hang gehackt",
+     "lat": 35.91846,
+     "lon": 71.0806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne",
+     "lat": 35.92574,
+     "lon": 71.0806,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.III auf dem Firnfeld",
+     "lat": 35.9279,
+     "lon": 71.0806,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Chrebek",
+     "lat": 35.9306,
+     "lon": 71.0806,
+     "z": 6290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Couloirfuß",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Unteres Südcouloir",
+     "von_z": 5150,
+     "bis_z": 5450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Südcouloir über dem Biwaksims",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Ausstieg zum Firnfeld",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Spaltiger Gipfelaufbau",
+     "von_z": 6000,
+     "bis_z": 6290,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/ Scottish Hindu Kush 1965 South Gully Chrebek",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf Chrebek second ascent new route",
+    "Seite geöffnet https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/ Koh-e-Chrebek 1965"
+   ],
+   "offen": "Lager K.I bis K.III und Neigung im Mittel 40 Grad belegt. Lage der Punkte aus dem Höhenraster geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_CHREBEK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südcouloir (Schotten 1965))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "R. Fraser, K. Wedderburn (23.8.); D. Johnstone, P. Tranter (24.8.)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "im Mittel 40 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Süd-Chrebek-Gletscher",
+     "lat": 35.87664,
+     "lon": 71.0806,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.I am Fuß des Südcouloirs",
+     "lat": 35.87664,
+     "lon": 71.0806,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.II, in den Hang gehackt",
+     "lat": 35.91846,
+     "lon": 71.0806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne",
+     "lat": 35.92574,
+     "lon": 71.0806,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.III auf dem Firnfeld",
+     "lat": 35.9279,
+     "lon": 71.0806,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Chrebek",
+     "lat": 35.9306,
+     "lon": 71.0806,
+     "z": 6290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Couloirfuß",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Unteres Südcouloir",
+     "von_z": 5150,
+     "bis_z": 5450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Südcouloir über dem Biwaksims",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Ausstieg zum Firnfeld",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Spaltiger Gipfelaufbau",
+     "von_z": 6000,
+     "bis_z": 6290,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+   ],
+   "gesucht": [],
+   "offen": "Südcouloir als leichtester beschriebener Weg, Vergleich geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_CHREBEK_1965_NEW_ROUTE_SECOND_ASCENT"
+  },
+  {
+   "id": "MM_NEU_KOH_I_CHREBEK_ABSTIEG",
+   "name": "Üblicher Abstieg (Südcouloir (Schotten 1965))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "R. Fraser, K. Wedderburn (23.8.); D. Johnstone, P. Tranter (24.8.)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "im Mittel 40 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Süd-Chrebek-Gletscher",
+     "lat": 35.87664,
+     "lon": 71.0806,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.I am Fuß des Südcouloirs",
+     "lat": 35.87664,
+     "lon": 71.0806,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.II, in den Hang gehackt",
+     "lat": 35.91846,
+     "lon": 71.0806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne",
+     "lat": 35.92574,
+     "lon": 71.0806,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager K.III auf dem Firnfeld",
+     "lat": 35.9279,
+     "lon": 71.0806,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Chrebek",
+     "lat": 35.9306,
+     "lon": 71.0806,
+     "z": 6290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Couloirfuß",
+     "von_z": 4800,
+     "bis_z": 5150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Unteres Südcouloir",
+     "von_z": 5150,
+     "bis_z": 5450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Südcouloir über dem Biwaksims",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Ausstieg zum Firnfeld",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Spaltiger Gipfelaufbau",
+     "von_z": 6000,
+     "bis_z": 6290,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg durch das Couloir angenommen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_CHREBEK_1965_NEW_ROUTE_SECOND_ASCENT"
+  }
+ ]
+}
