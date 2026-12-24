@@ -14,3 +14,11 @@
 
 - **Wind fiel auf 270 Grad zurück (Liste O, 24.12.2026, behoben).** Lud eine Karte die Winddatei, las eine zweite die halbe Datei und nahm 270 Grad an. Steht in einer Konfig von heute Nacht genau 270, einmal nachrechnen.
 - **Kyrillische Gipfelnamen (Liste O, 24.12.2026, nicht geändert).** `stueck.py`, `lateinisch` kennt keine Umschrift, solche Gipfel bleiben namenlos. Umgehung: `namen_umschrift` in der Konfig.
+
+- **Setzen bricht bei Verweisrouten ab (Liste H, 24.12.2026, nicht geändert).** `lagen.py`, `setzen`: Steht in der Datei eine Route, die nur auf eine andere verweist, bricht der Lauf ab und speichert auch die übrigen Punkte nicht. Vorschlag: vorher prüfen und nur diese eine auslassen. Umgehung: solche Routen aus der Datei nehmen.
+
+- **Kleinere Feldgröße an steilen Stellen überschrieben (Liste H, 24.12.2026, nicht geändert).** `bau.py`, um Zeile 250, `S[dq>=5]=27` macht Felder auch dann 27 m groß, wenn `feld_m` in der Konfig kleiner ist. Vorschlag: den kleineren Wert nehmen.
+
+- **Leichter Weg neben einer Route unter 50 Grad bleibt offen (Liste H, 24.12.2026, nicht geändert).** `bau.py`, Gipfelsperre. Am Great White Throne (Zion) führt neben der Route 5.7 ein Weg mit Fels 4 hinauf.
+
+- **Löcher in dünnen Türmen auf den Bildern (Liste H, 24.12.2026, behoben).** `strahl.c` machte zu große Schritte, `bilder.py` zeigte Löcher und Haken, die nicht in der Karte sind. Wer sie noch sieht: `/tmp/strahl.so` löschen.
