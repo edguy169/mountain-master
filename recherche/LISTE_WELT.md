@@ -1009,10 +1009,10 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 247.1 Fenriskjeften (4 Ziele, 6 Einträge)
 
-- [ ] Ulvetanna (2931 m), 2, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_ULVETANNA.json`
-- [ ] Holtanna (2650 m), 2, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HOLTANNA.json`
-- [ ] Kinntanna (2724 m), 1, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_KINNTANNA.json`
-- [ ] Fenriskjeften (2401 m), 1, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_FENRISKJEFTEN.json`
+- [x] Ulvetanna (2931 m), 2, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_ULVETANNA.json`
+- [x] Holtanna (2650 m), 2, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HOLTANNA.json`
+- [x] Kinntanna (2724 m), 1, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_KINNTANNA.json`
+- [x] Fenriskjeften (2401 m), 1, `recherche/massiv_199/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_FENRISKJEFTEN.json`
 
 ### Stück 300.1 Humboldt Mountains (1 Ziele, 1 Einträge)
 

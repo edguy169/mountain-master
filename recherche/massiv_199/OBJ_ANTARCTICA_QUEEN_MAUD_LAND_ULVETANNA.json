@@ -1,0 +1,987 @@
+{
+ "ziel": "OBJ_ANTARCTICA_QUEEN_MAUD_LAND_ULVETANNA",
+ "name": "Ulvetanna",
+ "hoehe": 2931,
+ "lat": -71.855,
+ "lon": 8.32972,
+ "offen": "Manche Quellen nennen 2960 oder 2930 m. Der Südwestgrat wurde 2008 nur versucht.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "grobkörniger Granit, oft brüchig",
+   "fest": "brüchig",
+   "quelle": "https://alpinist.com/?p=52312"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ulvetanna",
+   "lat": -71.8625,
+   "lon": 8.3305,
+   "z": 2931,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://alpinist.com/?p=52762"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ULVETANNA_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestwand, Norwegerweg (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Robert Caspersen, Sjur Nesheim, Ivar Erik Tollefsen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "UIAA VIII, A2, Eis 70°",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": -71.86,
+     "lon": 8.3215,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des gemischten Geländes",
+     "lat": -71.8612,
+     "lon": 8.3262,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Steilwand",
+     "lat": -71.8622,
+     "lon": 8.3296,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemischtes Vorgelände aus Fels und Schnee",
+     "von_z": 1800,
+     "bis_z": 2300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199605600"
+    },
+    {
+     "name": "Steile Kopfwand mit Offwidth und Dach",
+     "von_z": 2300,
+     "bis_z": 2830,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 12,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199605600"
+    },
+    {
+     "name": "Senkrechtes Eis und Tunnel zum Gipfel",
+     "von_z": 2830,
+     "bis_z": 2931,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199605600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199605600",
+    "https://americanalpineclub.org/publications/aaj/antarctica-jokulkyrkia-queen-maud-land/",
+    "https://alpinist.com/?p=52762"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199605600 northwest wall 1994",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-jokulkyrkia-queen-maud-land/ UIAA VIII A2 70 Grad, 24.1. bis 4.2.",
+    "Seite geöffnet https://alpinist.com/?p=52762 West Face 1994"
+   ],
+   "offen": "11 Tage, 24. Januar bis 4. Februar 1994. Die Spieldaten nennen Nordwestgrat 1966, das ist falsch: es ist die Nordwestwand 1994. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_NORDWAND",
+   "name": "Nordwand, Norwegian Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": "Robert Caspersen, Stein-Ivar Gravdal, Trond Hilde, Ivar Tollefsen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10 A4",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Eisfelds",
+     "lat": -71.8545,
+     "lon": 8.333,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Fels",
+     "lat": -71.8556,
+     "lon": 8.3328,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band unter der Kopfwand",
+     "lat": -71.858,
+     "lon": 8.3318,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Kopfwand",
+     "lat": -71.8605,
+     "lon": 8.3312,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfeld am Wandfuß, 40 Grad",
+     "von_z": 1970,
+     "bis_z": 2150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726700"
+    },
+    {
+     "name": "Hakenquergang und Risse",
+     "von_z": 2150,
+     "bis_z": 2500,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726700"
+    },
+    {
+     "name": "Kopfwand",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726700"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 2800,
+     "bis_z": 2931,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726700"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200726700",
+    "https://alpinist.com/?p=56693"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Seite geöffnet https://alpinist.com/?p=56693 Norwegian Route north face",
+    "Seite geöffnet https://alpinist.com/?p=52312 Norwegian Route 960 m"
+   ],
+   "offen": "960 m, 21 Seillängen, 5. bis 20. November 2006. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_SOUND_OF_SILENCE",
+   "name": "Nordwestpfeiler, Sound of Silence",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Alexander Huber, Thomas Huber, Stephan Siegrist, Max Reichel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11- A2, 60° Schnee",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestpfeilers",
+     "lat": -71.8568,
+     "lon": 8.3232,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld im Pfeiler",
+     "lat": -71.8588,
+     "lon": 8.3265,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": -71.8605,
+     "lon": 8.3295,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2130,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Schneepassage",
+     "von_z": 2450,
+     "bis_z": 2780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Obere Risse und Gipfelgrat",
+     "von_z": 2780,
+     "bis_z": 2931,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 6,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/",
+    "https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html",
+    "https://huberbuam.de/en/alpine-highlights/details/expedition-antarctica.html"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Holtanna routes history Norwegian 1994 first ascent north buttress Skywalk Huber 2008 Fenriskjeften Kinntanna first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/ Sound of Silence 800 m",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html 8- A2 60 Grad",
+    "Seite geöffnet https://huberbuam.de/en/alpine-highlights/details/expedition-antarctica.html northwest buttress"
+   ],
+   "offen": "11. und 12. Dezember 2008, etwa 20 Seillängen. Andere Quellen nennen den Weg West- oder Nordwestgrat. 2010 von Valery Rozov wiederholt (Sprung vom Gipfel). Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_NORDOSTGRAT",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Leo Houlding, Sean Leary, Alastair Lee, Jason Pickles, Chris Rabone",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "E6 6b A2 (5.12 A2)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -71.8538,
+     "lon": 8.3485,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Dinosaur's Back",
+     "lat": -71.857,
+     "lon": 8.34,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager Plateau of Great Expectations",
+     "lat": -71.859,
+     "lon": 8.335,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Petrel Pillar",
+     "lat": -71.8612,
+     "lon": 8.332,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat mit vereisten Rissen und losen Schuppen",
+     "von_z": 1650,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/"
+    },
+    {
+     "name": "Dinosaur's Back, schmale Schneide",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/"
+    },
+    {
+     "name": "Glatte Platte, Risse bis zum großen Dach",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 6,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/"
+    },
+    {
+     "name": "Offwidths und Kamine zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2931,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/",
+    "https://alpinist.com/?p=52762",
+    "https://services.thebmc.co.uk/major-new-route-in-antarctica-by-houlding-and-team"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/ northeast ridge 35 Seillängen",
+    "Seite geöffnet https://alpinist.com/?p=52762 Northeast Ridge 1750 m"
+   ],
+   "offen": "Gipfel am 20. Januar 2013 laut AAJ, andere nennen den 24. Januar. 35 Seillängen, 1750 m Kletterstrecke. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_SUEDGRAT",
+   "name": "Südgrat (erste vollständige Begehung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "Andy Kirkpatrick, Kjersti Eide, Espen Fadnes, Aleksander Gamme, Ingeborg Jakobsen, Jonas Langseth",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5b E2 (5.10) AA1+",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand unter dem Grat",
+     "lat": -71.871,
+     "lon": 8.3302,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Bottle",
+     "lat": -71.8688,
+     "lon": 8.3301,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelaufbau",
+     "lat": -71.8652,
+     "lon": 8.3304,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Einstiegswand (Bottle), 300 m",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52312"
+    },
+    {
+     "name": "Langer schmaler und loser Grat",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": 30,
+     "quelle": "https://alpinist.com/?p=52312"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 2800,
+     "bis_z": 2931,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52312"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=52312",
+    "https://www.planetmountain.com/en/news/alpinism/ulvetanna-antarctica-first-integral-ascent-of-south-ridge.html",
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holsttind-2577m-north-face-pilier-de-choudens-renard-ulvetanna-2931-m-southwest-ridge-attempt-clara-peak-klevetind-little-klevetind/"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Seite geöffnet https://alpinist.com/?p=52312 South Ridge 27 Seillängen",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/ulvetanna-antarctica-first-integral-ascent-of-south-ridge.html South Ridge 2014",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holsttind-2577m-north-face-pilier-de-choudens-renard-ulvetanna-2931-m-southwest-ridge-attempt-clara-peak-klevetind-little-klevetind/ Versuch 2008 Südwestgrat"
+   ],
+   "offen": "Gipfel am 3. Februar 2014, 27 Seillängen. Vorher mindestens drei Versuche, 2008 kamen Franzosen (Jourdain, Munoz, Ratel) bis etwa fünf Seillängen unter den Gipfel. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_WESTPFEILER_SUEDGRAT",
+   "name": "Westpfeiler und Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Conrad Anker, Jimmy Chin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "durchgehend technisch (Grad nicht genannt)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": -71.8678,
+     "lon": 8.3235,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": -71.8676,
+     "lon": 8.3272,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Südgrat",
+     "lat": -71.8668,
+     "lon": 8.3301,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Westpfeiler, breite steile Risse",
+     "von_z": 2150,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214723"
+    },
+    {
+     "name": "Oberer Westpfeiler",
+     "von_z": 2400,
+     "bis_z": 2660,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214723"
+    },
+    {
+     "name": "Südgrat zum Gipfel",
+     "von_z": 2660,
+     "bis_z": 2931,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214723"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214723",
+    "https://www.planetmountain.com/en/news/alpinism/antarctica-success-for-american-exploratory-expedition.html"
+   ],
+   "gesucht": [
+    "Ulvetanna 2015 2019 2023 new route ascent Holtanna new route 2024 Queen Maud Land big wall",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214723 west buttress and south ridge"
+   ],
+   "offen": "Dezember 2017, siebte Besteigung. Andere Quellen sprechen von der Nordwestwand. Linie und Grad geschätzt. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_ULVETANNA_NORTHEAST_FACE",
+   "name": "Nordostwand (nicht belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/",
+    "https://alpinist.com/?p=52762"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Ulvetanna 2015 2019 2023 new route ascent Holtanna new route 2024 Queen Maud Land big wall",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/fenriskjeften-mountains-ulvetanna-2931m-northeast-ridge/ northeast ridge trennt Nord- und Ostwand",
+    "Seite geöffnet https://alpinist.com/?p=52762 alle Routen, keine Nordostwand",
+    "Seite geöffnet https://alpinist.com/?p=52312 other routes, keine Nordostwand"
+   ],
+   "offen": "Eine Nordostwand als eigene Route gibt es in keiner Quelle: der Nordostgrat trennt Nordwand und Ostwand. Die Ostwand (etwa 1200 m) galt 2013 als unbestiegen. Die Spieldaten nennen 1967, das ist falsch.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "Andy Kirkpatrick, Kjersti Eide, Espen Fadnes, Aleksander Gamme, Ingeborg Jakobsen, Jonas Langseth",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5b E2 (5.10) AA1+",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand unter dem Grat",
+     "lat": -71.871,
+     "lon": 8.3302,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Bottle",
+     "lat": -71.8688,
+     "lon": 8.3301,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelaufbau",
+     "lat": -71.8652,
+     "lon": 8.3304,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Einstiegswand (Bottle), 300 m",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52312"
+    },
+    {
+     "name": "Langer schmaler und loser Grat",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": 30,
+     "quelle": "https://alpinist.com/?p=52312"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 2800,
+     "bis_z": 2931,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52312"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=52312",
+    "https://www.planetmountain.com/en/news/alpinism/ulvetanna-antarctica-first-integral-ascent-of-south-ridge.html",
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holsttind-2577m-north-face-pilier-de-choudens-renard-ulvetanna-2931-m-southwest-ridge-attempt-clara-peak-klevetind-little-klevetind/"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Seite geöffnet https://alpinist.com/?p=52312 South Ridge 27 Seillängen",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/ulvetanna-antarctica-first-integral-ascent-of-south-ridge.html South Ridge 2014",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holsttind-2577m-north-face-pilier-de-choudens-renard-ulvetanna-2931-m-southwest-ridge-attempt-clara-peak-klevetind-little-klevetind/ Versuch 2008 Südwestgrat"
+   ],
+   "offen": "Gipfel am 3. Februar 2014, 27 Seillängen. Vorher mindestens drei Versuche, 2008 kamen Franzosen (Jourdain, Munoz, Ratel) bis etwa fünf Seillängen unter den Gipfel. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt.",
+   "gleich_wie": "MM_NEU_ULVETANNA_SUEDGRAT"
+  },
+  {
+   "id": "MM_NEU_ULVETANNA_ABSTIEG",
+   "name": "Üblicher Abstieg, Abseilen über den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "Andy Kirkpatrick, Kjersti Eide, Espen Fadnes, Aleksander Gamme, Ingeborg Jakobsen, Jonas Langseth",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5b E2 (5.10) AA1+",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand unter dem Grat",
+     "lat": -71.871,
+     "lon": 8.3302,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Bottle",
+     "lat": -71.8688,
+     "lon": 8.3301,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelaufbau",
+     "lat": -71.8652,
+     "lon": 8.3304,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ulvetanna",
+     "lat": -71.8625,
+     "lon": 8.3305,
+     "z": 2931,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Einstiegswand (Bottle), 300 m",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52312"
+    },
+    {
+     "name": "Langer schmaler und loser Grat",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": 30,
+     "quelle": "https://alpinist.com/?p=52312"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 2800,
+     "bis_z": 2931,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52312"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=52312",
+    "https://www.planetmountain.com/en/news/alpinism/ulvetanna-antarctica-first-integral-ascent-of-south-ridge.html",
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holsttind-2577m-north-face-pilier-de-choudens-renard-ulvetanna-2931-m-southwest-ridge-attempt-clara-peak-klevetind-little-klevetind/"
+   ],
+   "gesucht": [
+    "Ulvetanna all routes first ascent 1994 Caspersen northwest face Leo Houlding north ridge history",
+    "Seite geöffnet https://alpinist.com/?p=52312 South Ridge 27 Seillängen",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/ulvetanna-antarctica-first-integral-ascent-of-south-ridge.html South Ridge 2014",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holsttind-2577m-north-face-pilier-de-choudens-renard-ulvetanna-2931-m-southwest-ridge-attempt-clara-peak-klevetind-little-klevetind/ Versuch 2008 Südwestgrat"
+   ],
+   "offen": "Gipfel am 3. Februar 2014, 27 Seillängen. Vorher mindestens drei Versuche, 2008 kamen Franzosen (Jourdain, Munoz, Ratel) bis etwa fünf Seillängen unter den Gipfel. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt.",
+   "gleich_wie": "MM_NEU_ULVETANNA_SUEDGRAT"
+  }
+ ]
+}

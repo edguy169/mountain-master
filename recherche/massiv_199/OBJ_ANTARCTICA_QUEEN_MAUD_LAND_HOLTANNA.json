@@ -1,0 +1,670 @@
+{
+ "ziel": "OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HOLTANNA",
+ "name": "Holtanna",
+ "hoehe": 2650,
+ "lat": -71.9167,
+ "lon": 8.36667,
+ "offen": "Der Gipfel liegt laut Höhenmodell bei -71.9075, 8.376.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "grobkörniger Granit, oft brüchig",
+   "fest": "brüchig",
+   "quelle": "https://alpinist.com/?p=52312"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Holtanna",
+   "lat": -71.90753,
+   "lon": 8.37623,
+   "z": 2650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HOLTANNA_SOUTH_PILLAR_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung, Belgische Route (Wandseite nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Alain Hubert, Ralph Dujmovits, André Georges, Fabrizio Zangrilli, Daniel Mercier, René Robert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://renerobert.netlify.app/work/the-wall-expedition",
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+   ],
+   "gesucht": [
+    "Holtanna routes history Norwegian 1994 first ascent north buttress Skywalk Huber 2008 Fenriskjeften Kinntanna first ascent",
+    "Fenriskjeften peak Antarctica climbed Holtanna first ascent 2000 route American Alpine Journal Wolf's Jaw",
+    "Holtanna first ascent 2000 Spanish OR French team climbers route Antarctica Fenriskjeften 2000-2001 big wall",
+    "Holtanna Belgian route December 2000 Alain Hubert first ascent which face pillar \"The Wall\" expedition Dujmovits Zangrilli",
+    "Holtanna expédition 2000 Alain Hubert voie face nord pilier Antarctique \"The Wall\" Georges première ascension",
+    "Seite geöffnet https://renerobert.netlify.app/work/the-wall-expedition the wall expedition",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/ first climbed in 2000"
+   ],
+   "offen": "Um den Jahreswechsel 2000/2001, etwa 800 m Wand mit Biwaks im Hängezelt. Welche Seite, steht nirgends. Die Spieldaten nennen Südpfeiler 1966, das ist falsch.",
+   "ohne_linie": true
+  },
+  {
+   "id": "ROUTE_HOLTANNA_NORTH_FACE",
+   "name": "Nordpfeiler, Skywalk",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Alexander Huber, Thomas Huber, Stephan Siegrist, Max Reichel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10- (UIAA VII-)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Holstind und Holtanna",
+     "lat": -71.9035,
+     "lon": 8.375,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfe Kante im Pfeiler",
+     "lat": -71.905,
+     "lon": 8.3756,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": -71.9063,
+     "lon": 8.376,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Holtanna",
+     "lat": -71.90753,
+     "lon": 8.37623,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2200,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Messerscharfe Kante",
+     "von_z": 2400,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/",
+    "https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html",
+    "https://publications.americanalpineclub.org/articles/13201214723"
+   ],
+   "gesucht": [
+    "Holtanna routes history Norwegian 1994 first ascent north buttress Skywalk Huber 2008 Fenriskjeften Kinntanna first ascent",
+    "Ulvetanna 2015 2019 2023 new route ascent Holtanna new route 2024 Queen Maud Land big wall",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/ Skywalk 450 m 10 Seillängen",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html Skywalk ab dem Sattel",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214723 Wiederholung 2017"
+   ],
+   "offen": "Erste freie Begehung des Bergs, etwa 450 m, 10 Seillängen. In den Spieldaten als Nordwand 1967, richtig ist Nordpfeiler 2008. Beim zweiten Mal 2017 fast keine Haken vorgefunden. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_HOLTANNA_EISZEIT",
+   "name": "Westwand, Eiszeit (Ice Age)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Alexander Huber, Thomas Huber, Stephan Siegrist, Max Reichel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10+/5.11 A4 (UIAA VII+)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": -71.908,
+     "lon": 8.3698,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang ins Hauptrisssystem",
+     "lat": -71.9078,
+     "lon": 8.372,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im Hängezelt",
+     "lat": -71.9077,
+     "lon": 8.3738,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der schweren Seillängen",
+     "lat": -71.9076,
+     "lon": 8.3752,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Holtanna",
+     "lat": -71.90753,
+     "lon": 8.37623,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee und erste Seillängen",
+     "von_z": 1900,
+     "bis_z": 2150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Quergang zum großen Riss",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Dünner Riss mit Haken und Beaks",
+     "von_z": 2300,
+     "bis_z": 2560,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 12,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/",
+    "https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html",
+    "https://huberbuam.de/en/alpine-highlights/details/expedition-antarctica.html"
+   ],
+   "gesucht": [
+    "Holtanna routes history Norwegian 1994 first ascent north buttress Skywalk Huber 2008 Fenriskjeften Kinntanna first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/ Ice Age 24 Seillängen",
+    "Seite geöffnet https://huberbuam.de/en/alpine-highlights/details/expedition-antarctica.html Eiszeit west face",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html Eiszeit, spanischer Versuch"
+   ],
+   "offen": "24 Seillängen, 750 bis 800 m. Ein spanisches Team war 2000/2001 auf dieser Linie bis etwa zur Hälfte gekommen. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_HOLTANNA_NORDOSTWAND",
+   "name": "Nordostwand (Spanier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Mikel Zabalaza, Ferrán Latorre",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -71.9052,
+     "lon": 8.384,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -71.9062,
+     "lon": 8.3805,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": -71.907,
+     "lon": 8.3778,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Holtanna",
+     "lat": -71.90753,
+     "lon": 8.37623,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-dronning-maud-land-various-ascents/"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 2300,
+     "bis_z": 2520,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-dronning-maud-land-various-ascents/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2520,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-dronning-maud-land-various-ascents/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-dronning-maud-land-various-ascents/",
+    "https://publications.americanalpineclub.org/articles/12200131901/Antarctica-Dronning-Maud-Land-Various-Ascents"
+   ],
+   "gesucht": [
+    "Holtanna first ascent 2000 Spanish OR French team climbers route Antarctica Fenriskjeften 2000-2001 big wall",
+    "Ulvetanna 2015 2019 2023 new route ascent Holtanna new route 2024 Queen Maud Land big wall",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-dronning-maud-land-various-ascents/ northeast face Holtanna South"
+   ],
+   "offen": "Neue Route am 5. Februar (Saison 2000/2001). Nur die Wandseite ist belegt, Linie und Grad geschätzt. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_HOLTANNA_NORDGIPFEL",
+   "name": "Holtanna Nordgipfel (Norweger 1994)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "Norwegische Expedition um Ivar Tollefsen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-jokulkyrkia-queen-maud-land/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-jokulkyrkia-queen-maud-land/ Holtanna North 2630 m"
+   ],
+   "offen": "Nebengipfel (2630 m). Namen, Datum und Weg stehen nicht da.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_HOLTANNA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Skywalk",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Alexander Huber, Thomas Huber, Stephan Siegrist, Max Reichel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10- (UIAA VII-)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Holstind und Holtanna",
+     "lat": -71.9035,
+     "lon": 8.375,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfe Kante im Pfeiler",
+     "lat": -71.905,
+     "lon": 8.3756,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": -71.9063,
+     "lon": 8.376,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Holtanna",
+     "lat": -71.90753,
+     "lon": 8.37623,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2200,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Messerscharfe Kante",
+     "von_z": 2400,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/",
+    "https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html",
+    "https://publications.americanalpineclub.org/articles/13201214723"
+   ],
+   "gesucht": [
+    "Holtanna routes history Norwegian 1994 first ascent north buttress Skywalk Huber 2008 Fenriskjeften Kinntanna first ascent",
+    "Ulvetanna 2015 2019 2023 new route ascent Holtanna new route 2024 Queen Maud Land big wall",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/ Skywalk 450 m 10 Seillängen",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html Skywalk ab dem Sattel",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214723 Wiederholung 2017"
+   ],
+   "offen": "Erste freie Begehung des Bergs, etwa 450 m, 10 Seillängen. In den Spieldaten als Nordwand 1967, richtig ist Nordpfeiler 2008. Beim zweiten Mal 2017 fast keine Haken vorgefunden. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt.",
+   "gleich_wie": "ROUTE_HOLTANNA_NORTH_FACE"
+  },
+  {
+   "id": "MM_NEU_HOLTANNA_ABSTIEG",
+   "name": "Üblicher Abstieg, Abklettern und Abseilen über Skywalk",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Alexander Huber, Thomas Huber, Stephan Siegrist, Max Reichel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10- (UIAA VII-)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Holstind und Holtanna",
+     "lat": -71.9035,
+     "lon": 8.375,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfe Kante im Pfeiler",
+     "lat": -71.905,
+     "lon": 8.3756,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": -71.9063,
+     "lon": 8.376,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Holtanna",
+     "lat": -71.90753,
+     "lon": 8.37623,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2200,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Messerscharfe Kante",
+     "von_z": 2400,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2560,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/",
+    "https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html",
+    "https://publications.americanalpineclub.org/articles/13201214723"
+   ],
+   "gesucht": [
+    "Holtanna routes history Norwegian 1994 first ascent north buttress Skywalk Huber 2008 Fenriskjeften Kinntanna first ascent",
+    "Ulvetanna 2015 2019 2023 new route ascent Holtanna new route 2024 Queen Maud Land big wall",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-queen-maud-land-orvin-fjella-mountains-holtanna-2650m-west-face-ice-age-and-north-pillar-skywalk-ulvetanna-2960m-northwest-buttress-the-sound-of-silence/ Skywalk 450 m 10 Seillängen",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/antarctic-new-routes-for-huber-siegrist-and-richl.html Skywalk ab dem Sattel",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214723 Wiederholung 2017"
+   ],
+   "offen": "Erste freie Begehung des Bergs, etwa 450 m, 10 Seillängen. In den Spieldaten als Nordwand 1967, richtig ist Nordpfeiler 2008. Beim zweiten Mal 2017 fast keine Haken vorgefunden. Höhenmodell zeigt die Türme mehrere hundert Meter zu niedrig. Gipfelhöhe aus den Quellen, Punkte und Zwischenhöhen geschätzt.",
+   "gleich_wie": "ROUTE_HOLTANNA_NORTH_FACE"
+  }
+ ]
+}
