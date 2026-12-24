@@ -1,0 +1,2450 @@
+{
+ "ziel": "OBJ_PAMIR_SHAKHDARA_RANGE_KARL_MARX_PEAK",
+ "name": "Karl Marx Peak",
+ "hoehe": 6726,
+ "lat": 37.16111,
+ "lon": 72.48111,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Karl Marx Peak",
+   "lat": 37.16111,
+   "lon": 72.48111,
+   "z": 6726,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 37.16111,
+   "lon": 72.48111,
+   "z": 6726,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Chazak-Gletscher",
+   "lat": 37.18944,
+   "lon": 72.44111,
+   "z": 4550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+   "lat": 37.19139,
+   "lon": 72.49,
+   "z": 4430,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Ost-Nischgar-Gletscher",
+   "lat": 37.12361,
+   "lon": 72.45917,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64768202"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand",
+   "lat": 37.17056,
+   "lon": 72.48194,
+   "z": 5050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Chazak-Gletscher oben",
+   "lat": 37.16778,
+   "lon": 72.44,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Nischgar-Pass",
+   "lat": 37.15861,
+   "lon": 72.44889,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+  },
+  {
+   "art": "lager",
+   "name": "Marx-Plateau (Lager 5900)",
+   "lat": 37.16,
+   "lon": 72.46583,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+  },
+  {
+   "art": "lager",
+   "name": "Westgrat (Lager 6200)",
+   "lat": 37.16111,
+   "lon": 72.47056,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+  },
+  {
+   "art": "markant",
+   "name": "Unterer Südgrat",
+   "lat": 37.14,
+   "lon": 72.465,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Mittlerer Südgrat",
+   "lat": 37.15,
+   "lon": 72.47,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Südgrat",
+   "lat": 37.155,
+   "lon": 72.47861,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Oberes Gletscherbecken",
+   "lat": 37.16917,
+   "lon": 72.50167,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Sattel östlich des Gipfels",
+   "lat": 37.16306,
+   "lon": 72.5,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://alpklubspb.ru/ass/65.htm"
+  },
+  {
+   "art": "markant",
+   "name": "Ostgrat Mitte",
+   "lat": 37.16194,
+   "lon": 72.48972,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ostgrat oben",
+   "lat": 37.16139,
+   "lon": 72.485,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schitenew: unterer Pfeiler",
+   "lat": 37.16694,
+   "lon": 72.47972,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schitenew: Wandmitte",
+   "lat": 37.16556,
+   "lon": 72.47917,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schitenew: Ausstieg",
+   "lat": 37.16306,
+   "lon": 72.47944,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schewtschenko: unter dem Band",
+   "lat": 37.16694,
+   "lon": 72.48222,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schewtschenko: Felsband Fernseher",
+   "lat": 37.16472,
+   "lon": 72.4825,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schewtschenko: weißes Quarzband",
+   "lat": 37.16333,
+   "lon": 72.48222,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Solonnikow: Kamineinstieg",
+   "lat": 37.16611,
+   "lon": 72.48472,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Solonnikow: im Kamin",
+   "lat": 37.16417,
+   "lon": 72.48444,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Solonnikow: Kaminausstieg",
+   "lat": 37.16306,
+   "lon": 72.48361,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Boiko: Nase über dem Bergschrund",
+   "lat": 37.16917,
+   "lon": 72.4775,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Boiko: über den Steilstufen",
+   "lat": 37.16778,
+   "lon": 72.47694,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Boiko: auf dem Nordwestgrat",
+   "lat": 37.16583,
+   "lon": 72.47528,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Boiko: Eisflanken",
+   "lat": 37.16333,
+   "lon": 72.47722,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Prudnikow: Fuß der Kante",
+   "lat": 37.17194,
+   "lon": 72.47389,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Prudnikow: Kante Mitte",
+   "lat": 37.16833,
+   "lon": 72.47222,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Prudnikow: Kante oben",
+   "lat": 37.16417,
+   "lon": 72.47389,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Zentral-Nischgar-Gletscher",
+   "lat": 37.11278,
+   "lon": 72.43222,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769101"
+  },
+  {
+   "art": "markant",
+   "name": "Kawunenko: Wandfuß",
+   "lat": 37.14417,
+   "lon": 72.46083,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kawunenko: Mitte",
+   "lat": 37.15361,
+   "lon": 72.46944,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Nordwestgrats",
+   "lat": 37.18167,
+   "lon": 72.46472,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestgrat Mitte",
+   "lat": 37.16972,
+   "lon": 72.47111,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestgrat oben",
+   "lat": 37.16333,
+   "lon": 72.47583,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Sturmlager 4800 unter der Engels-Nordwand",
+   "lat": 37.18861,
+   "lon": 72.51667,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769101"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel 5800 am Engels-Nordgrat",
+   "lat": 37.17806,
+   "lon": 72.51861,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769101"
+  },
+  {
+   "art": "markant",
+   "name": "Wandstufe 6200",
+   "lat": 37.17306,
+   "lon": 72.51889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Pik Engels",
+   "lat": 37.17181,
+   "lon": 72.51941,
+   "z": 6510,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Sattel zwischen Engels und Marx",
+   "lat": 37.16306,
+   "lon": 72.5,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ostseite des Marx",
+   "lat": 37.16194,
+   "lon": 72.48972,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KARL_MARX_PEAK_SOUTHWEST_RIDGE_CLASSIC_ROUTE",
+   "name": "Über den Nischgar-Pass, das Marx-Plateau und den Westgrat (Erstbesteigung 1946)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "Jewgeni Beletski, Jewgeni Abalakow, A. Bagrow, E. Iwanow, P. Semjonow, A. Sidorenko, A. Ugarow",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "4B",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Chazak-Gletscher",
+     "lat": 37.18944,
+     "lon": 72.44111,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazak-Gletscher oben",
+     "lat": 37.16778,
+     "lon": 72.44,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nischgar-Pass",
+     "lat": 37.15861,
+     "lon": 72.44889,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marx-Plateau (Lager 5900)",
+     "lat": 37.16,
+     "lon": 72.46583,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat (Lager 6200)",
+     "lat": 37.16111,
+     "lon": 72.47056,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4550,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Eisbruch zum Pass",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Aufstieg auf das Plateau",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Plateau zum Westgrat",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6200,
+     "bis_z": 6726,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-karl-marx",
+    "https://travelask.ru/articles/pik-karla-marksa",
+    "https://centralasia-adventures.com/en/karl_marks_peak.html"
+   ],
+   "offen": "Belegt: Chazak-Gletscher, Nischgar-Pass, Marx-Plateau, Westgrat, zwei Zwischenlager 5900 und 6200, Gipfel 6.9.1946 um 13:30. Grad 4B. Geschätzt: Lage der Punkte, Bausteine.",
+   "gesucht": [
+    "пик Карла Маркса 6723 Шахдаринский хребет маршруты первовосхождение 1946 Белецкий категория 5А 5Б 6А",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "explorers.uz Karl Marx peak Khatsak glacier Nishgar pass west ridge 1946 Beletsky plateau",
+    "Seite geöffnet https://silkadv.com/en/content/peak-karl-marx (Karl Marx 1946)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_SUEDGRAT",
+   "name": "Südgrat vom Ost-Nischgar-Gletscher (Georgier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "A. Nemsitsveridze",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "4B",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Ost-Nischgar-Gletscher",
+     "lat": 37.12361,
+     "lon": 72.45917,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "lat": 37.14,
+     "lon": 72.465,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südgrat",
+     "lat": 37.15,
+     "lon": 72.47,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": 37.155,
+     "lon": 72.47861,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Gratzustieg",
+     "von_z": 4950,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768202"
+    },
+    {
+     "name": "Südgrat unten",
+     "von_z": 5600,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tourism.ru/docs/report/mountain/31/108/385/index1.html"
+    },
+    {
+     "name": "Südgrat Mitte",
+     "von_z": 6150,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tourism.ru/docs/report/mountain/31/108/385/index1.html"
+    },
+    {
+     "name": "Südgrat oben",
+     "von_z": 6300,
+     "bis_z": 6726,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tourism.ru/docs/report/mountain/31/108/385/index1.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://www.tourism.ru/docs/report/mountain/31/108/385/index1.html",
+    "https://travelask.ru/articles/pik-karla-marksa",
+    "https://summitx.info/en/articles/64768202"
+   ],
+   "offen": "Belegt: Südgrat, 4B, georgische Bergsteiger unter A. Nemsitsveridze, erster Aufstieg von Süden 1954 aus dem Ost-Nischgar-Gletscher (Jahr aus der Gebietsübersicht, ein Bericht liest sich wie 1946). Geschätzt: Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "пик Маркса восхождение отчет южный гребень 4Б с ледника Нишгар плато Маркса западный гребень описание маршрута",
+    "пик Карла Маркса 6723 Шахдаринский хребет маршруты первовосхождение 1946 Белецкий категория 5А 5Б 6А",
+    "Seite geöffnet https://summitx.info/en/articles/64768202 (Karl Marx Süden 1954)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_OSTGRAT_1961",
+   "name": "Ostgrat (Sawwon 1961)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "S. Sawwon, K. Bykow, B. Soustin, Ja. Rukin",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken",
+     "lat": 37.16917,
+     "lon": 72.50167,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel östlich des Gipfels",
+     "lat": 37.16306,
+     "lon": 72.5,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 37.16194,
+     "lon": 72.48972,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat oben",
+     "lat": 37.16139,
+     "lon": 72.485,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marx-Gletscher",
+     "von_z": 4430,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://alpklubspb.ru/ass/65.htm"
+    },
+    {
+     "name": "Flanke zum Ostsattel",
+     "von_z": 5300,
+     "bis_z": 5650,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://alpklubspb.ru/ass/65.htm"
+    },
+    {
+     "name": "Ostgrat unten",
+     "von_z": 5650,
+     "bis_z": 6050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alpklubspb.ru/ass/65.htm"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "von_z": 6050,
+     "bis_z": 6450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alpklubspb.ru/ass/65.htm"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6450,
+     "bis_z": 6726,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alpklubspb.ru/ass/65.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://alpklubspb.ru/ass/65.htm",
+    "https://travelask.ru/articles/pik-karla-marksa",
+    "https://summitx.info/en/articles/64768202"
+   ],
+   "offen": "Belegt: Ostgrat 5A, 1961 S. Sawwon, K. Bykow, B. Soustin, Ja. Rukin, Bronze bei der Unionsmeisterschaft. Ein Schnee-Eis-Weg von Osten über den Surgwand-Pass (5A) wird als eigene Möglichkeit genannt, hier nicht getrennt geführt. Geschätzt: Anmarsch, Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "отчет о первовосхождении на пик Маркса по восточному гребню 1961 Саввон; траверс Маркс Энгельс Буданов 1964; пик Маркса по южной стене 1976",
+    "alpfederation.ru описание маршрута Маркса 4.11 паспорт по С стене Шевченко 1976 Житенев 1970 Саввон восточный гребень",
+    "Seite geöffnet https://travelask.ru/articles/pik-karla-marksa (Karl Marx Ostgrat)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KARL_MARX_PEAK_NORTH_WALL_ZHITENEV_ROUTE",
+   "name": "Nordwand, Route Schitenew 1970",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "F. Schitenew und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 37.17056,
+     "lon": 72.48194,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schitenew: unterer Pfeiler",
+     "lat": 37.16694,
+     "lon": 72.47972,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schitenew: Wandmitte",
+     "lat": 37.16556,
+     "lon": 72.47917,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schitenew: Ausstieg",
+     "lat": 37.16306,
+     "lon": 72.47944,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marx-Gletscher zum Wandfuß",
+     "von_z": 4430,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Einstiegseis",
+     "von_z": 5050,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5600,
+     "bis_z": 6050,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Felsgürtel",
+     "von_z": 6050,
+     "bis_z": 6450,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Gipfeldach",
+     "von_z": 6450,
+     "bis_z": 6726,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountain.ru/legacy-news.php?article_id=5635",
+    "https://silkadv.com/en/content/peak-karl-marx",
+    "https://summitx.info/en/articles/64768016"
+   ],
+   "offen": "Belegt: Nordwand, 6B, Schitenew 1970, Gold bei der Unionsmeisterschaft, Wandhöhe rund 2 km. Geschätzt: Lage der Linie in der Wand, Bausteine und Grade.",
+   "gesucht": [
+    "summitx Peak Marx materials first ascent wall 1970 Zhitenev north wall; 1976 Shevchenko center north wall; 1982 Solonnikov",
+    "пик Карла Маркса 6723 Шахдаринский хребет маршруты первовосхождение 1946 Белецкий категория 5А 5Б 6А",
+    "Seite geöffnet https://www.mountain.ru/legacy-news.php?article_id=5635 (Nordwand Schitenew)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KARL_MARX_PEAK_NORTH_WALL_CENTRAL_ROUTE",
+   "name": "Mitte der Nordwand (Schewtschenko 1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Juri Schewtschenko und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 37.17056,
+     "lon": 72.48194,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schewtschenko: unter dem Band",
+     "lat": 37.16694,
+     "lon": 72.48222,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schewtschenko: Felsband Fernseher",
+     "lat": 37.16472,
+     "lon": 72.4825,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schewtschenko: weißes Quarzband",
+     "lat": 37.16333,
+     "lon": 72.48222,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marx-Gletscher zum Wandfuß",
+     "von_z": 4430,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Unterwand",
+     "von_z": 5050,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Wand bis zum Band",
+     "von_z": 5650,
+     "bis_z": 6100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Senkrechtes Band",
+     "von_z": 6100,
+     "bis_z": 6450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 6450,
+     "bis_z": 6726,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-karl-marx",
+    "https://www.mountain.ru/legacy-news.php?article_id=5635",
+    "https://summitx.info/en/articles/64768016"
+   ],
+   "offen": "Belegt: Mitte der Nordwand, fast senkrechtes Felsband (Fernseher) und weißes Quarzband darüber, 6B, 1976. Geschätzt: Höhen der Bänder, Lage der Linie, Bausteine und Grade.",
+   "gesucht": [
+    "alpfederation.ru описание маршрута Маркса 4.11 паспорт по С стене Шевченко 1976 Житенев 1970 Саввон восточный гребень",
+    "summitx Peak Marx materials first ascent wall 1970 Zhitenev north wall; 1976 Shevchenko center north wall; 1982 Solonnikov",
+    "Seite geöffnet https://silkadv.com/en/content/peak-karl-marx (Nordwand Schewtschenko)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_SOLONNIKOW_1982",
+   "name": "Mittlerer Kamin der Nordwand (Solonnikow 1982)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "W. Solonnikow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 37.17056,
+     "lon": 72.48194,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solonnikow: Kamineinstieg",
+     "lat": 37.16611,
+     "lon": 72.48472,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solonnikow: im Kamin",
+     "lat": 37.16417,
+     "lon": 72.48444,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Solonnikow: Kaminausstieg",
+     "lat": 37.16306,
+     "lon": 72.48361,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marx-Gletscher zum Wandfuß",
+     "von_z": 4430,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Zustieg zum Kamin",
+     "von_z": 5050,
+     "bis_z": 5650,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Unterer Kamin",
+     "von_z": 5650,
+     "bis_z": 6100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Oberer Kamin",
+     "von_z": 6100,
+     "bis_z": 6450,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 6450,
+     "bis_z": 6726,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountain.ru/legacy-news.php?article_id=5635",
+    "https://summitx.info/en/articles/64768016"
+   ],
+   "offen": "Belegt: mittlerer Kamin der Nordwand, 6B, Solonnikow 1982. Geschätzt: Lage des Kamins, Bausteine und Grade.",
+   "gesucht": [
+    "Солонников 1982 пик Маркса северная стена центральный камин первопрохождение 6Б",
+    "Seite geöffnet https://summitx.info/en/articles/64768016 (Nordwand Solonnikow)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_BOIKO_1976",
+   "name": "Rechter Teil der Nordwand (Boiko 1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Boiko, Martynow, Schuwalow, Lebedew, Kogan, Pawlowa",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 37.17056,
+     "lon": 72.48194,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boiko: Nase über dem Bergschrund",
+     "lat": 37.16917,
+     "lon": 72.4775,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boiko: über den Steilstufen",
+     "lat": 37.16778,
+     "lon": 72.47694,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boiko: auf dem Nordwestgrat",
+     "lat": 37.16583,
+     "lon": 72.47528,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boiko: Eisflanken",
+     "lat": 37.16333,
+     "lon": 72.47722,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Marx-Gletscher zum Wandfuß",
+     "von_z": 4430,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountain.ru/legacy-news.php?article_id=5635"
+    },
+    {
+     "name": "Bergschrund und Firneis zur Nase",
+     "von_z": 5050,
+     "bis_z": 5400,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768016"
+    },
+    {
+     "name": "Risse, Überhänge und Hakenplatte",
+     "von_z": 5400,
+     "bis_z": 5650,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768016"
+    },
+    {
+     "name": "Zum Nordwestgrat",
+     "von_z": 5650,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768016"
+    },
+    {
+     "name": "Eiswände",
+     "von_z": 5950,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768016"
+    },
+    {
+     "name": "Westlicher Gipfelhang",
+     "von_z": 6300,
+     "bis_z": 6726,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64768016"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64768016",
+    "https://summitx.info/en/objects/peaks/12765580/materials"
+   ],
+   "offen": "Belegt: 16. bis 21.8.1976, rechter Teil der Nordwand (der Bericht schreibt auch Südwest, gemeint ist nach dem russischen C die Nordseite), 5B, Abschnittslängen und Neigungen im Bericht, Abstieg über den Westgrat. Geschätzt: Höhen und Lage der Punkte, Zuordnung der Bausteine.",
+   "gesucht": [
+    "Бойко 1976 пик Маркса правая часть северной стены 5Б; Прудников пик Маркса 5Б; Кавуненко пик Маркса 5А юго-запад",
+    "Seite geöffnet https://summitx.info/en/articles/64768016 (Boiko 1976)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_PRUDNIKOW",
+   "name": "Rechte Kante der Nordwand (Prudnikow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "W. Prudnikow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prudnikow: Fuß der Kante",
+     "lat": 37.17194,
+     "lon": 72.47389,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prudnikow: Kante Mitte",
+     "lat": 37.16833,
+     "lon": 72.47222,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prudnikow: Kante oben",
+     "lat": 37.16417,
+     "lon": 72.47389,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Kante",
+     "von_z": 4430,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    },
+    {
+     "name": "Kante unten",
+     "von_z": 5250,
+     "bis_z": 5600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    },
+    {
+     "name": "Kante Mitte",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    },
+    {
+     "name": "Kante oben",
+     "von_z": 6100,
+     "bis_z": 6726,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://travelask.ru/articles/pik-karla-marksa",
+    "https://summitx.info/en/articles/64768016"
+   ],
+   "offen": "Nur der Name ist belegt. Weg über die rechte Kante der Nordwand, 5B, Prudnikow, Jahr nicht gefunden. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_KAWUNENKO",
+   "name": "Von Südwesten (Kawunenko)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "W. Kawunenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zentral-Nischgar-Gletscher",
+     "lat": 37.11278,
+     "lon": 72.43222,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kawunenko: Wandfuß",
+     "lat": 37.14417,
+     "lon": 72.46083,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kawunenko: Mitte",
+     "lat": 37.15361,
+     "lon": 72.46944,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    },
+    {
+     "name": "Südwestflanke",
+     "von_z": 5500,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    },
+    {
+     "name": "Südwestpfeiler",
+     "von_z": 6050,
+     "bis_z": 6726,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://travelask.ru/articles/pik-karla-marksa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://travelask.ru/articles/pik-karla-marksa"
+   ],
+   "offen": "Nur der Name ist belegt. 5A von Südwesten, W. Kawunenko, Jahr nicht gefunden. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_NORDWESTGRAT_1971",
+   "name": "Nordwestgrat (Mannschaft aus Dnipropetrowsk 1971)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Nordgletscher (Marx-Gletscher)",
+     "lat": 37.19139,
+     "lon": 72.49,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 37.18167,
+     "lon": 72.46472,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat Mitte",
+     "lat": 37.16972,
+     "lon": 72.47111,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat oben",
+     "lat": 37.16333,
+     "lon": 72.47583,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4430,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12765580/materials"
+    },
+    {
+     "name": "Gratsockel",
+     "von_z": 5000,
+     "bis_z": 5550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12765580/materials"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 5550,
+     "bis_z": 6250,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12765580/materials"
+    },
+    {
+     "name": "Gipfelgrat Nordwest",
+     "von_z": 6250,
+     "bis_z": 6726,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12765580/materials"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/objects/peaks/12765580/materials"
+   ],
+   "offen": "Belegt: Nordwestgrat, 1. bis 16.8.1971, vereinigte Mannschaft aus Dnipropetrowsk. Geschätzt: Punkte, Bausteine und Grade.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_TRAVERSE_ENGELS_1964",
+   "name": "Überschreitung vom Pik Engels (Budanow 1964)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "P. P. Budanow, Kletsko, Konoplew, Owsjannikow, Ustinow, Iljinski, Djatschenko, Agranowski",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager 4800 unter der Engels-Nordwand",
+     "lat": 37.18861,
+     "lon": 72.51667,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 5800 am Engels-Nordgrat",
+     "lat": 37.17806,
+     "lon": 72.51861,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstufe 6200",
+     "lat": 37.17306,
+     "lon": 72.51889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Engels",
+     "lat": 37.17181,
+     "lon": 72.51941,
+     "z": 6510,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Engels und Marx",
+     "lat": 37.16306,
+     "lon": 72.5,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostseite des Marx",
+     "lat": 37.16194,
+     "lon": 72.48972,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 4800,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769101"
+    },
+    {
+     "name": "Nordgrat unten",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769101"
+    },
+    {
+     "name": "Nordgrat oben mit Überhang",
+     "von_z": 6200,
+     "bis_z": 6510,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769101"
+    },
+    {
+     "name": "Abstieg nach Westen",
+     "von_z": 6510,
+     "bis_z": 5650,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769101"
+    },
+    {
+     "name": "Aufstieg zum Ostgrat",
+     "von_z": 5650,
+     "bis_z": 6050,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769101"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6050,
+     "bis_z": 6726,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769101"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64769101",
+    "http://alpklubspb.ru/ass/65.htm",
+    "https://summitx.info/en/articles/64768202"
+   ],
+   "offen": "Belegt: 11. bis 24.8.1964, P. Budanow und Mannschaft, Engels am 18.8., Marx am 23.8., vorgeschlagen 6B. Vom Pik Engels geht es runter in den Sattel und wieder rauf. Geschätzt: Lage der Punkte, Zuordnung der Bausteine.",
+   "gesucht": [
+    "отчет о первовосхождении на пик Маркса по восточному гребню 1961 Саввон; траверс Маркс Энгельс Буданов 1964; пик Маркса по южной стене 1976",
+    "пик Энгельса 6507 маршруты первовосхождение 1954 грузинские альпинисты северная стена Шахдаринский хребет",
+    "Seite geöffnet https://summitx.info/en/articles/64769101 (Überschreitung 1964)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Über den Nischgar-Pass, das Marx-Plateau und den Westgrat (Erstbesteigung 1946)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "Jewgeni Beletski, Jewgeni Abalakow, A. Bagrow, E. Iwanow, P. Semjonow, A. Sidorenko, A. Ugarow",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "4B",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Chazak-Gletscher",
+     "lat": 37.18944,
+     "lon": 72.44111,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazak-Gletscher oben",
+     "lat": 37.16778,
+     "lon": 72.44,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nischgar-Pass",
+     "lat": 37.15861,
+     "lon": 72.44889,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marx-Plateau (Lager 5900)",
+     "lat": 37.16,
+     "lon": 72.46583,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat (Lager 6200)",
+     "lat": 37.16111,
+     "lon": 72.47056,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4550,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Eisbruch zum Pass",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Aufstieg auf das Plateau",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Plateau zum Westgrat",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6200,
+     "bis_z": 6726,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-karl-marx",
+    "https://travelask.ru/articles/pik-karla-marksa",
+    "https://centralasia-adventures.com/en/karl_marks_peak.html"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Chazak-Gletscher, Nischgar-Pass, Marx-Plateau, Westgrat, zwei Zwischenlager 5900 und 6200, Gipfel 6.9.1946 um 13:30. Grad 4B. Geschätzt: Lage der Punkte, Bausteine.",
+   "gesucht": [
+    "пик Карла Маркса 6723 Шахдаринский хребет маршруты первовосхождение 1946 Белецкий категория 5А 5Б 6А",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "explorers.uz Karl Marx peak Khatsak glacier Nishgar pass west ridge 1946 Beletsky plateau",
+    "Seite geöffnet https://silkadv.com/en/content/peak-karl-marx (Karl Marx 1946)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KARL_MARX_PEAK_SOUTHWEST_RIDGE_CLASSIC_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KARL_MARX_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg: Über den Nischgar-Pass, das Marx-Plateau und den Westgrat (Erstbesteigung 1946)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "Jewgeni Beletski, Jewgeni Abalakow, A. Bagrow, E. Iwanow, P. Semjonow, A. Sidorenko, A. Ugarow",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "4B",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Chazak-Gletscher",
+     "lat": 37.18944,
+     "lon": 72.44111,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazak-Gletscher oben",
+     "lat": 37.16778,
+     "lon": 72.44,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nischgar-Pass",
+     "lat": 37.15861,
+     "lon": 72.44889,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marx-Plateau (Lager 5900)",
+     "lat": 37.16,
+     "lon": 72.46583,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat (Lager 6200)",
+     "lat": 37.16111,
+     "lon": 72.47056,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 37.16111,
+     "lon": 72.48111,
+     "z": 6726,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4550,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Eisbruch zum Pass",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Aufstieg auf das Plateau",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Plateau zum Westgrat",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6200,
+     "bis_z": 6726,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://silkadv.com/en/content/peak-karl-marx"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://silkadv.com/en/content/peak-karl-marx",
+    "https://travelask.ru/articles/pik-karla-marksa",
+    "https://centralasia-adventures.com/en/karl_marks_peak.html"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Chazak-Gletscher, Nischgar-Pass, Marx-Plateau, Westgrat, zwei Zwischenlager 5900 und 6200, Gipfel 6.9.1946 um 13:30. Grad 4B. Geschätzt: Lage der Punkte, Bausteine.",
+   "gesucht": [
+    "пик Карла Маркса 6723 Шахдаринский хребет маршруты первовосхождение 1946 Белецкий категория 5А 5Б 6А",
+    "Peak Karl Marx first ascent 1946 Beletsky route north ridge Nishgar glacier; Peak Engels 1954 Kuzmin couloir south wall 5A",
+    "explorers.uz Karl Marx peak Khatsak glacier Nishgar pass west ridge 1946 Beletsky plateau",
+    "Seite geöffnet https://silkadv.com/en/content/peak-karl-marx (Karl Marx 1946)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KARL_MARX_PEAK_SOUTHWEST_RIDGE_CLASSIC_ROUTE"
+  }
+ ]
+}

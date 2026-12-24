@@ -1152,7 +1152,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 259.1 Shakhdara Range (2 Ziele, 5 Einträge)
 
-- [ ] Karl Marx Peak (6726 m), 3, `recherche/massiv_207/OBJ_PAMIR_SHAKHDARA_RANGE_KARL_MARX_PEAK.json`
+- [x] Karl Marx Peak (6726 m), 3, `recherche/massiv_207/OBJ_PAMIR_SHAKHDARA_RANGE_KARL_MARX_PEAK.json`
 - [ ] Engels Peak (6510 m), 2, `recherche/massiv_207/OBJ_PAMIR_SHAKHDARA_RANGE_ENGELS_PEAK.json`
 
 ### Stück 251.1 Kongur Shan, Muztagh Ata (1 Ziele, 2 Einträge)
