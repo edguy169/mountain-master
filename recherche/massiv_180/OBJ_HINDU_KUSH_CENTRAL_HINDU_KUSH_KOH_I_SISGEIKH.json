@@ -1,0 +1,427 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_SISGEIKH",
+ "name": "Koh-i-Sisgeikh",
+ "hoehe": 6130,
+ "lat": 35.9033,
+ "lon": 71.0722,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Ankabut Da (Spider Gap)",
+   "lat": 35.895,
+   "lon": 71.095,
+   "z": 5220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager III Nord-Sui-Gletscher",
+   "lat": 35.93541,
+   "lon": 71.08343,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KOH_I_SISGEIKH_FIRST_ASCENT_ROUTE",
+   "name": "Vom Nord-Sui-Gletscher (Schotten 1965)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Zwei Mitglieder der schottischen Expedition (Fraser, Johnstone, Tranter, Wedderburn)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager III auf dem Nord-Sui-Gletscher",
+     "lat": 35.93541,
+     "lon": 71.08343,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken Nord",
+     "lat": 35.93541,
+     "lon": 71.08343,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 35.91193,
+     "lon": 71.0779,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschulter Nordost",
+     "lat": 35.9087,
+     "lon": 71.07788,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Sisgeikh",
+     "lat": 35.9033,
+     "lon": 71.0722,
+     "z": 6130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltengletscher aufwärts",
+     "von_z": 4950,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Steilfirn zum Grat",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Nordostgrat mit Firn und Fels",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Gipfelfirst Sheasgaich",
+     "von_z": 5900,
+     "bis_z": 6130,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/ Scottish Hindu Kush 1965 Sheasgaich first ascent",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf Sisgeikh Camp III North Sui glacier",
+    "Koh-i-Sisgeikh Hindu Kush ascent ridge 1967 Austrian expedition south-west summit Morusg Marchech Traunsteiner 1961 Eisrinne Westgrat"
+   ],
+   "offen": "Belegt sind 30.8.1965, Zugang über den Sattel Ankabut Da und Lager III (4950 m) am Nord-Sui-Gletscher. Gratlinie und Grade geschätzt. Der Südwestgipfel wurde 1967 erstiegen (Partie in den Listen nicht eindeutig).",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_SISGEIKH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Vom Nord-Sui-Gletscher (Schotten 1965))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Zwei Mitglieder der schottischen Expedition (Fraser, Johnstone, Tranter, Wedderburn)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager III auf dem Nord-Sui-Gletscher",
+     "lat": 35.93541,
+     "lon": 71.08343,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken Nord",
+     "lat": 35.93541,
+     "lon": 71.08343,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 35.91193,
+     "lon": 71.0779,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschulter Nordost",
+     "lat": 35.9087,
+     "lon": 71.07788,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Sisgeikh",
+     "lat": 35.9033,
+     "lon": 71.0722,
+     "z": 6130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltengletscher aufwärts",
+     "von_z": 4950,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Steilfirn zum Grat",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Nordostgrat mit Firn und Fels",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Gipfelfirst Sheasgaich",
+     "von_z": 5900,
+     "bis_z": 6130,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [],
+   "offen": "Als leichtester bekannter Weg gilt diese Linie, Vergleich ist geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_SISGEIKH_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KOH_I_SISGEIKH_ABSTIEG",
+   "name": "Üblicher Abstieg (Vom Nord-Sui-Gletscher (Schotten 1965))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Zwei Mitglieder der schottischen Expedition (Fraser, Johnstone, Tranter, Wedderburn)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager III auf dem Nord-Sui-Gletscher",
+     "lat": 35.93541,
+     "lon": 71.08343,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken Nord",
+     "lat": 35.93541,
+     "lon": 71.08343,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 35.91193,
+     "lon": 71.0779,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschulter Nordost",
+     "lat": 35.9087,
+     "lon": 71.07788,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Sisgeikh",
+     "lat": 35.9033,
+     "lon": 71.0722,
+     "z": 6130,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltengletscher aufwärts",
+     "von_z": 4950,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Steilfirn zum Grat",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Nordostgrat mit Firn und Fels",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    },
+    {
+     "name": "Gipfelfirst Sheasgaich",
+     "von_z": 5900,
+     "bis_z": 6130,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2058-60%20Wedderburn%20Hindu%20Kush.pdf",
+    "https://www.himalayanclub.org/hj/26/7/the-1965-scottish-hindu-kush-expedition/",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie angenommen, geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_SISGEIKH_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
