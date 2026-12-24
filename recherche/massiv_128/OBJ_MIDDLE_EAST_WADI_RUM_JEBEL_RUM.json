@@ -363,35 +363,119 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1060,
-     1150
-    ],
-    [
-     1150,
-     1200
-    ],
-    [
-     1200,
-     1310
-    ],
-    [
-     1310,
-     1400
-    ],
-    [
-     1400,
-     1430
-    ],
-    [
-     1430,
-     1540
-    ],
-    [
-     1540,
-     1754
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "Geröllhang zum schwarzen Gestein",
+     "von_z": 1060,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    },
+    {
+     "name": "Felsleiste nach links bis zur Ecke",
+     "von_z": 1150,
+     "bis_z": 1200,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    },
+    {
+     "name": "Stufen in der Schlucht bis über den Wasserfall, drei Wasserlöcher",
+     "von_z": 1200,
+     "bis_z": 1310,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    },
+    {
+     "name": "Langes Band nach Westen mit Nabatäer Zeichen zur Plattform mit Bäumen",
+     "von_z": 1310,
+     "bis_z": 1400,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    },
+    {
+     "name": "Ausgesetzte Stelle IV am Ende des Bandes",
+     "von_z": 1400,
+     "bis_z": 1430,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    },
+    {
+     "name": "Sehr ausgesetzte schräge Platte III bis IV",
+     "von_z": 1430,
+     "bis_z": 1540,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    },
+    {
+     "name": "Plateau und Kuppen zum Gipfel",
+     "von_z": 1540,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41399"
+    }
    ]
   },
   {
@@ -671,35 +755,119 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1300,
-     1380
-    ],
-    [
-     1380,
-     1500
-    ],
-    [
-     1500,
-     1560
-    ],
-    [
-     1560,
-     1640
-    ],
-    [
-     1640,
-     1650
-    ],
-    [
-     1650,
-     1720
-    ],
-    [
-     1720,
-     1754
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "Zickzack an der Südwand zum Hauptband, bis 2+",
+     "von_z": 1300,
+     "bis_z": 1380,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Langes ansteigendes Band im Siq",
+     "von_z": 1380,
+     "bis_z": 1500,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Kurzer Kamin III und Ausstieg bei den großen Wacholdern",
+     "von_z": 1500,
+     "bis_z": 1560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Kuppen mit heiklem Abstieg III",
+     "von_z": 1560,
+     "bis_z": 1640,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Platten nach Westen zum Sandplateau",
+     "von_z": 1640,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Nach Südosten zur Scharte am Nordgrat",
+     "von_z": 1650,
+     "bis_z": 1720,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Von der Scharte zum Gipfel",
+     "von_z": 1720,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    }
    ]
   },
   {
@@ -1016,47 +1184,167 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1150,
-     1200
-    ],
-    [
-     1200,
-     1250
-    ],
-    [
-     1250,
-     1340
-    ],
-    [
-     1340,
-     1390
-    ],
-    [
-     1390,
-     1500
-    ],
-    [
-     1500,
-     1540
-    ],
-    [
-     1540,
-     1555
-    ],
-    [
-     1555,
-     1590
-    ],
-    [
-     1590,
-     1630
-    ],
-    [
-     1630,
-     1754
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, leichte Rampe zum Stand mit drei Bohrhaken",
+     "von_z": 1150,
+     "bis_z": 1200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/200364088/hammads-route"
+    },
+    {
+     "name": "2. Länge, leicht zum Haken am Fuß des Pfeilers",
+     "von_z": 1200,
+     "bis_z": 1250,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/200364088/hammads-route"
+    },
+    {
+     "name": "Abgegriffener Riss zum Überhang mit großem Block, 5.9",
+     "von_z": 1250,
+     "bis_z": 1340,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Um die Ecke und über Patina Griffe zum Standband",
+     "von_z": 1340,
+     "bis_z": 1390,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/200364088/hammads-route"
+    },
+    {
+     "name": "Grat zum Eingang des Großen Siq",
+     "von_z": 1390,
+     "bis_z": 1500,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/200364088/hammads-route"
+    },
+    {
+     "name": "Durch den Großen Siq bis zum Ende",
+     "von_z": 1500,
+     "bis_z": 1540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/200364088/hammads-route"
+    },
+    {
+     "name": "Linke Wand mit Querung an Bohrhaken",
+     "von_z": 1540,
+     "bis_z": 1555,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Kurze Risse und Kamin, ein Riss mit Baum",
+     "von_z": 1555,
+     "bis_z": 1590,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Plattenkuppen mit 3 m Stufe an einem Haken",
+     "von_z": 1590,
+     "bis_z": 1630,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Sandfeld, dann letzte Platten von rechts hinten",
+     "von_z": 1630,
+     "bis_z": 1754,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    }
    ]
   },
   {
@@ -1077,9 +1365,9 @@
    "wegpunkte": [
     {
      "name": "Fuß der Thalamiyya-Schlucht",
-     "lat": 29.581159,
-     "lon": 35.41349,
-     "z": 1013,
+     "lat": 29.5814,
+     "lon": 35.413,
+     "z": 1081,
      "genau": "geschätzt"
     },
     {
@@ -1184,7 +1472,7 @@
    "abschnitte": [
     {
      "name": "Beide Seiten der tiefen Schlucht",
-     "von_z": 1013,
+     "von_z": 1081,
      "bis_z": 1370,
      "baustein": "Kamin",
      "fels": 5,
@@ -1273,19 +1561,55 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1350
-    ],
-    [
-     1350,
-     1600
-    ],
-    [
-     1600,
-     1754
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "Beide Seiten der tiefen Schlucht",
+     "von_z": 1100,
+     "bis_z": 1350,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Terrassen und Platten",
+     "von_z": 1350,
+     "bis_z": 1600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Kuppen zum Gipfel",
+     "von_z": 1600,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    }
    ]
   },
   {
@@ -1307,15 +1631,15 @@
     {
      "name": "Eingang zum Wadi Shellali",
      "lat": 29.5717,
-     "lon": 35.4103,
-     "z": 1071,
+     "lon": 35.4099,
+     "z": 1075,
      "genau": "geschätzt"
     },
     {
      "name": "Überhang am alten Steinhaufen",
      "lat": 29.5717,
      "lon": 35.40905,
-     "z": 1217,
+     "z": 1226,
      "genau": "geschätzt"
     },
     {
@@ -1323,7 +1647,7 @@
      "genau": "geschätzt",
      "lat": 29.5719,
      "lon": 35.4082,
-     "z": 1457
+     "z": 1422
     },
     {
      "name": "Zwischenpunkt",
@@ -1342,20 +1666,41 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
-     "lat": 29.5757,
-     "lon": 35.4015,
-     "z": 1533
+     "lat": 29.575579,
+     "lon": 35.402831,
+     "z": 1535
     },
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
-     "lat": 29.5759,
-     "lon": 35.399,
-     "z": 1550
+     "lat": 29.576143,
+     "lon": 35.401606,
+     "z": 1519
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576165,
+     "lon": 35.400368,
+     "z": 1532
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576097,
+     "lon": 35.399128,
+     "z": 1542
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575759,
+     "lon": 35.397882,
+     "z": 1579
     },
     {
      "name": "Fuß des Nordgrats",
-     "lat": 29.5756,
+     "lat": 29.5763,
      "lon": 35.397,
      "z": 1626,
      "genau": "geschätzt"
@@ -1371,8 +1716,8 @@
    "abschnitte": [
     {
      "name": "Erste Felsstufe mit Steinmännern der Beduinen",
-     "von_z": 1071,
-     "bis_z": 1130,
+     "von_z": 1075,
+     "bis_z": 1135,
      "baustein": "Steile Wand",
      "fels": 5,
      "eis": 0,
@@ -1387,8 +1732,8 @@
     },
     {
      "name": "Gewundener Weg zur zweiten Stufe",
-     "von_z": 1130,
-     "bis_z": 1188,
+     "von_z": 1135,
+     "bis_z": 1195,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -1403,8 +1748,8 @@
     },
     {
      "name": "Überhängende zweite Stufe mit guten Griffen, alter Steinhaufen",
-     "von_z": 1188,
-     "bis_z": 1217,
+     "von_z": 1195,
+     "bis_z": 1226,
      "baustein": "Dach und Überhang",
      "fels": 5,
      "eis": 0,
@@ -1419,7 +1764,7 @@
     },
     {
      "name": "Langer gewundener Grat, rund 250 m",
-     "von_z": 1217,
+     "von_z": 1226,
      "bis_z": 1540,
      "baustein": "Felsgrat",
      "fels": 4,
@@ -1515,31 +1860,103 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1160
-    ],
-    [
-     1160,
-     1220
-    ],
-    [
-     1220,
-     1250
-    ],
-    [
-     1250,
-     1500
-    ],
-    [
-     1500,
-     1620
-    ],
-    [
-     1620,
-     1754
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "Erste Felsstufe mit Steinmännern der Beduinen",
+     "von_z": 1100,
+     "bis_z": 1160,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sterling-adventures.co.uk/2012/11/29/in-the-footsteps-of-the-bedouin"
+    },
+    {
+     "name": "Gewundener Weg zur zweiten Stufe",
+     "von_z": 1160,
+     "bis_z": 1220,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sterling-adventures.co.uk/2012/11/29/in-the-footsteps-of-the-bedouin"
+    },
+    {
+     "name": "Überhängende zweite Stufe mit guten Griffen, alter Steinhaufen",
+     "von_z": 1220,
+     "bis_z": 1250,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Langer gewundener Grat, rund 250 m",
+     "von_z": 1250,
+     "bis_z": 1500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sterling-adventures.co.uk/2012/11/29/in-the-footsteps-of-the-bedouin"
+    },
+    {
+     "name": "Gipfelkuppen mit Spalte und Scharte",
+     "von_z": 1500,
+     "bis_z": 1620,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sterling-adventures.co.uk/2012/11/29/in-the-footsteps-of-the-bedouin"
+    },
+    {
+     "name": "Platten zum Nordgrat und auf Hammads Weg zum Gipfel",
+     "von_z": 1620,
+     "bis_z": 1754,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sterling-adventures.co.uk/2012/11/29/in-the-footsteps-of-the-bedouin"
+    }
    ]
   },
   {
@@ -1791,43 +2208,151 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1180,
-     1225
-    ],
-    [
-     1225,
-     1280
-    ],
-    [
-     1280,
-     1300
-    ],
-    [
-     1300,
-     1345
-    ],
-    [
-     1345,
-     1375
-    ],
-    [
-     1375,
-     1420
-    ],
-    [
-     1420,
-     1460
-    ],
-    [
-     1460,
-     1480
-    ],
-    [
-     1480,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 45 m Riss mit zwei Haken, Querung auf den Grat",
+     "von_z": 1180,
+     "bis_z": 1225,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "150 m Grat nach Westen, enger Kamin hinab in den Siq",
+     "von_z": 1225,
+     "bis_z": 1280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "Tiefer Kamin und Risse im Großen Siq",
+     "von_z": 1280,
+     "bis_z": 1300,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "2. Seillänge, 45 m breiter Riss rechts am Pfeiler",
+     "von_z": 1300,
+     "bis_z": 1345,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "3. Seillänge, 30 m Überhang, dann Pfeiler oder Verschneidung",
+     "von_z": 1345,
+     "bis_z": 1375,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "4. Seillänge, 45 m schwarze Platte zum Kamin",
+     "von_z": 1375,
+     "bis_z": 1420,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "5. Seillänge, 40 m unter dem Pilz und Querung ins Auge",
+     "von_z": 1420,
+     "bis_z": 1460,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "6. Seillänge, 20 m Platte an der rechten Wand",
+     "von_z": 1460,
+     "bis_z": 1480,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "Sandige Gänge und kurze Stufen zum East Dome",
+     "von_z": 1480,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    }
    ]
   },
   {
@@ -2006,27 +2531,87 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1150,
-     1172
-    ],
-    [
-     1172,
-     1195
-    ],
-    [
-     1195,
-     1206
-    ],
-    [
-     1206,
-     1226
-    ],
-    [
-     1226,
-     1240
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 40 m über Blöcke",
+     "von_z": 1150,
+     "bis_z": 1172,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41359"
+    },
+    {
+     "name": "2. Seillänge, 40 m schräge Verschneidung IV+",
+     "von_z": 1172,
+     "bis_z": 1195,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41359"
+    },
+    {
+     "name": "3. Seillänge, 20 m und Querung zum Rissfuß",
+     "von_z": 1195,
+     "bis_z": 1206,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41359"
+    },
+    {
+     "name": "4. Seillänge, 35 m Fingerriss 6a",
+     "von_z": 1206,
+     "bis_z": 1226,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41359"
+    },
+    {
+     "name": "5. Seillänge, 25 m Rampe unter den Pfeilerkopf",
+     "von_z": 1226,
+     "bis_z": 1240,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=41359"
+    }
    ]
   },
   {
@@ -2207,27 +2792,87 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1150,
-     1175
-    ],
-    [
-     1175,
-     1200
-    ],
-    [
-     1200,
-     1225
-    ],
-    [
-     1225,
-     1250
-    ],
-    [
-     1250,
-     1275
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, Riss am kleinen Pfeiler 5+",
+     "von_z": 1150,
+     "bis_z": 1175,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "2. Seillänge, schwere Risslänge 6b zum Pfeilerkopf",
+     "von_z": 1175,
+     "bis_z": 1200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "3. Seillänge, schräge Verschneidung 5",
+     "von_z": 1200,
+     "bis_z": 1225,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "4. Seillänge, 5",
+     "von_z": 1225,
+     "bis_z": 1250,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "5. Seillänge, feine Schuppe 6a",
+     "von_z": 1250,
+     "bis_z": 1275,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    }
    ]
   },
   {
@@ -2503,51 +3148,183 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1132
-    ],
-    [
-     1132,
-     1164
-    ],
-    [
-     1164,
-     1195
-    ],
-    [
-     1195,
-     1227
-    ],
-    [
-     1227,
-     1259
-    ],
-    [
-     1259,
-     1291
-    ],
-    [
-     1291,
-     1323
-    ],
-    [
-     1323,
-     1355
-    ],
-    [
-     1355,
-     1386
-    ],
-    [
-     1386,
-     1418
-    ],
-    [
-     1418,
-     1450
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, Vorbau 4+",
+     "von_z": 1100,
+     "bis_z": 1132,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, Vorbau 5",
+     "von_z": 1132,
+     "bis_z": 1164,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, linke Pfeilerseite 5",
+     "von_z": 1164,
+     "bis_z": 1195,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, linke Pfeilerseite 5+",
+     "von_z": 1195,
+     "bis_z": 1227,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, linke Pfeilerseite 5",
+     "von_z": 1227,
+     "bis_z": 1259,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, linke Pfeilerseite 4",
+     "von_z": 1259,
+     "bis_z": 1291,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 5+",
+     "von_z": 1291,
+     "bis_z": 1323,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, Rampe nach links 4",
+     "von_z": 1323,
+     "bis_z": 1355,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, Rampe 4+",
+     "von_z": 1355,
+     "bis_z": 1386,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 4+",
+     "von_z": 1386,
+     "bis_z": 1418,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, Ausstieg mit Wandstellen 6b",
+     "von_z": 1418,
+     "bis_z": 1450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -2887,67 +3664,247 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1130
-    ],
-    [
-     1130,
-     1159
-    ],
-    [
-     1159,
-     1189
-    ],
-    [
-     1189,
-     1219
-    ],
-    [
-     1219,
-     1248
-    ],
-    [
-     1248,
-     1278
-    ],
-    [
-     1278,
-     1308
-    ],
-    [
-     1308,
-     1337
-    ],
-    [
-     1337,
-     1367
-    ],
-    [
-     1367,
-     1397
-    ],
-    [
-     1397,
-     1426
-    ],
-    [
-     1426,
-     1456
-    ],
-    [
-     1456,
-     1486
-    ],
-    [
-     1486,
-     1515
-    ],
-    [
-     1515,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, klarer Riss 6b",
+     "von_z": 1100,
+     "bis_z": 1130,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "2. Seillänge, Riss 4+",
+     "von_z": 1130,
+     "bis_z": 1159,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "3. Seillänge, Riss 6a",
+     "von_z": 1159,
+     "bis_z": 1189,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "4. Seillänge, Riss 6a",
+     "von_z": 1189,
+     "bis_z": 1219,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "5. Seillänge, winzige Fingerrisse 6c, schlecht zu sichern",
+     "von_z": 1219,
+     "bis_z": 1248,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "6. Seillänge, 6a",
+     "von_z": 1248,
+     "bis_z": 1278,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "7. Seillänge, zum Felsband 5+",
+     "von_z": 1278,
+     "bis_z": 1308,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "8. Seillänge, Quergang nach links 5+",
+     "von_z": 1308,
+     "bis_z": 1337,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "9. Seillänge, Quergang nach rechts auf das große Band 6a",
+     "von_z": 1337,
+     "bis_z": 1367,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "10. Seillänge, leicht",
+     "von_z": 1367,
+     "bis_z": 1397,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "11. Seillänge, 3",
+     "von_z": 1397,
+     "bis_z": 1426,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "12. Seillänge, 3+",
+     "von_z": 1426,
+     "bis_z": 1456,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "13. Seillänge, leicht",
+     "von_z": 1456,
+     "bis_z": 1486,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "14. Seillänge, Feuerleiter Kamin",
+     "von_z": 1486,
+     "bis_z": 1515,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    },
+    {
+     "name": "15. Seillänge, Kamin ins Auge",
+     "von_z": 1515,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/wadi-rum/routes/the-inshallah-factor"
+    }
    ]
   },
   {
@@ -3272,63 +4229,231 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1132
-    ],
-    [
-     1132,
-     1164
-    ],
-    [
-     1164,
-     1195
-    ],
-    [
-     1195,
-     1227
-    ],
-    [
-     1227,
-     1259
-    ],
-    [
-     1259,
-     1291
-    ],
-    [
-     1291,
-     1322
-    ],
-    [
-     1322,
-     1354
-    ],
-    [
-     1354,
-     1386
-    ],
-    [
-     1386,
-     1418
-    ],
-    [
-     1418,
-     1450
-    ],
-    [
-     1450,
-     1481
-    ],
-    [
-     1481,
-     1513
-    ],
-    [
-     1513,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, VI+",
+     "von_z": 1100,
+     "bis_z": 1132,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, VIII",
+     "von_z": 1132,
+     "bis_z": 1164,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, VIII",
+     "von_z": 1164,
+     "bis_z": 1195,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, große Schuppe VIII",
+     "von_z": 1195,
+     "bis_z": 1227,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, VI",
+     "von_z": 1227,
+     "bis_z": 1259,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, VI",
+     "von_z": 1259,
+     "bis_z": 1291,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, VI",
+     "von_z": 1291,
+     "bis_z": 1322,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, IV",
+     "von_z": 1322,
+     "bis_z": 1354,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, VI+",
+     "von_z": 1354,
+     "bis_z": 1386,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, VII",
+     "von_z": 1386,
+     "bis_z": 1418,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, Wulst VII+",
+     "von_z": 1418,
+     "bis_z": 1450,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, VII",
+     "von_z": 1450,
+     "bis_z": 1481,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "13. Seillänge, 4",
+     "von_z": 1481,
+     "bis_z": 1513,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "14. Seillänge, 4",
+     "von_z": 1513,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -3618,55 +4743,199 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1133
-    ],
-    [
-     1133,
-     1167
-    ],
-    [
-     1167,
-     1200
-    ],
-    [
-     1200,
-     1233
-    ],
-    [
-     1233,
-     1267
-    ],
-    [
-     1267,
-     1300
-    ],
-    [
-     1300,
-     1333
-    ],
-    [
-     1333,
-     1367
-    ],
-    [
-     1367,
-     1400
-    ],
-    [
-     1400,
-     1433
-    ],
-    [
-     1433,
-     1467
-    ],
-    [
-     1467,
-     1500
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 6a",
+     "von_z": 1100,
+     "bis_z": 1133,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 6b",
+     "von_z": 1133,
+     "bis_z": 1167,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 5+",
+     "von_z": 1167,
+     "bis_z": 1200,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 6a",
+     "von_z": 1200,
+     "bis_z": 1233,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 4+",
+     "von_z": 1233,
+     "bis_z": 1267,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 5+",
+     "von_z": 1267,
+     "bis_z": 1300,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 5",
+     "von_z": 1300,
+     "bis_z": 1333,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 5+",
+     "von_z": 1333,
+     "bis_z": 1367,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 5",
+     "von_z": 1367,
+     "bis_z": 1400,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 5+",
+     "von_z": 1400,
+     "bis_z": 1433,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 5a",
+     "von_z": 1433,
+     "bis_z": 1467,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 3",
+     "von_z": 1467,
+     "bis_z": 1500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -3907,43 +5176,151 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1149
-    ],
-    [
-     1149,
-     1199
-    ],
-    [
-     1199,
-     1248
-    ],
-    [
-     1248,
-     1298
-    ],
-    [
-     1298,
-     1347
-    ],
-    [
-     1347,
-     1397
-    ],
-    [
-     1397,
-     1446
-    ],
-    [
-     1446,
-     1496
-    ],
-    [
-     1496,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 5 mit A1",
+     "von_z": 1100,
+     "bis_z": 1149,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 6a bis 6b",
+     "von_z": 1149,
+     "bis_z": 1199,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 4",
+     "von_z": 1199,
+     "bis_z": 1248,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 4a",
+     "von_z": 1248,
+     "bis_z": 1298,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, ohne Gradangabe",
+     "von_z": 1298,
+     "bis_z": 1347,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 5+ mit A1",
+     "von_z": 1347,
+     "bis_z": 1397,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 5+ mit A1",
+     "von_z": 1397,
+     "bis_z": 1446,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 4",
+     "von_z": 1446,
+     "bis_z": 1496,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 4",
+     "von_z": 1496,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -4264,63 +5641,231 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1132
-    ],
-    [
-     1132,
-     1164
-    ],
-    [
-     1164,
-     1195
-    ],
-    [
-     1195,
-     1227
-    ],
-    [
-     1227,
-     1259
-    ],
-    [
-     1259,
-     1291
-    ],
-    [
-     1291,
-     1322
-    ],
-    [
-     1322,
-     1354
-    ],
-    [
-     1354,
-     1386
-    ],
-    [
-     1386,
-     1418
-    ],
-    [
-     1418,
-     1450
-    ],
-    [
-     1450,
-     1481
-    ],
-    [
-     1481,
-     1513
-    ],
-    [
-     1513,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 5a",
+     "von_z": 1100,
+     "bis_z": 1132,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 6b mit A1",
+     "von_z": 1132,
+     "bis_z": 1164,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 6b mit A2",
+     "von_z": 1164,
+     "bis_z": 1195,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 6a",
+     "von_z": 1195,
+     "bis_z": 1227,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 5+",
+     "von_z": 1227,
+     "bis_z": 1259,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 6b",
+     "von_z": 1259,
+     "bis_z": 1291,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 5",
+     "von_z": 1291,
+     "bis_z": 1322,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 4",
+     "von_z": 1322,
+     "bis_z": 1354,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, ohne Gradangabe",
+     "von_z": 1354,
+     "bis_z": 1386,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 6a mit A0",
+     "von_z": 1386,
+     "bis_z": 1418,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 5+",
+     "von_z": 1418,
+     "bis_z": 1450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 5+ mit A1",
+     "von_z": 1450,
+     "bis_z": 1481,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "13. Seillänge, 4",
+     "von_z": 1481,
+     "bis_z": 1513,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "14. Seillänge, 4",
+     "von_z": 1513,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -4641,63 +6186,231 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1150,
-     1175
-    ],
-    [
-     1175,
-     1200
-    ],
-    [
-     1200,
-     1225
-    ],
-    [
-     1225,
-     1250
-    ],
-    [
-     1250,
-     1275
-    ],
-    [
-     1275,
-     1300
-    ],
-    [
-     1300,
-     1325
-    ],
-    [
-     1325,
-     1350
-    ],
-    [
-     1350,
-     1375
-    ],
-    [
-     1375,
-     1400
-    ],
-    [
-     1400,
-     1425
-    ],
-    [
-     1425,
-     1450
-    ],
-    [
-     1450,
-     1475
-    ],
-    [
-     1475,
-     1500
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, Riss am kleinen Pfeiler 5+",
+     "von_z": 1150,
+     "bis_z": 1175,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, schwere Risslänge 6b zum Pfeilerkopf",
+     "von_z": 1175,
+     "bis_z": 1200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, schräge Verschneidung 5",
+     "von_z": 1200,
+     "bis_z": 1225,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 5",
+     "von_z": 1225,
+     "bis_z": 1250,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, feine Schuppe 6a",
+     "von_z": 1250,
+     "bis_z": 1275,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, Hakenkletterei A2",
+     "von_z": 1275,
+     "bis_z": 1300,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 5 mit A1",
+     "von_z": 1300,
+     "bis_z": 1325,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 6a+",
+     "von_z": 1325,
+     "bis_z": 1350,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 5",
+     "von_z": 1350,
+     "bis_z": 1375,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 5 mit A1",
+     "von_z": 1375,
+     "bis_z": 1400,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 5+ mit A2",
+     "von_z": 1400,
+     "bis_z": 1425,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 5+ mit A1",
+     "von_z": 1425,
+     "bis_z": 1450,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "13. Seillänge, 4",
+     "von_z": 1450,
+     "bis_z": 1475,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "14. Seillänge, 3",
+     "von_z": 1475,
+     "bis_z": 1500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -4887,31 +6600,103 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1146
-    ],
-    [
-     1146,
-     1166
-    ],
-    [
-     1166,
-     1195
-    ],
-    [
-     1195,
-     1220
-    ],
-    [
-     1220,
-     1370
-    ],
-    [
-     1370,
-     1490
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 55 m links im breiten Kamin zum Überhangriss 5+",
+     "von_z": 1100,
+     "bis_z": 1146,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mumkin/475564"
+    },
+    {
+     "name": "2. Seillänge, 25 m links im Kamin",
+     "von_z": 1146,
+     "bis_z": 1166,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mumkin/475564"
+    },
+    {
+     "name": "3. Seillänge, 35 m Riss auf die Platte, dann Verschneidung 5+",
+     "von_z": 1166,
+     "bis_z": 1195,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mumkin/475564"
+    },
+    {
+     "name": "4. Seillänge, 30 m großer Kamin zur Terrasse",
+     "von_z": 1195,
+     "bis_z": 1220,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mumkin/475564"
+    },
+    {
+     "name": "Darüber bis zur Schlüsselstelle 6b",
+     "von_z": 1220,
+     "bis_z": 1370,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 1370,
+     "bis_z": 1490,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -5145,43 +6930,151 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1150
-    ],
-    [
-     1150,
-     1157
-    ],
-    [
-     1157,
-     1192
-    ],
-    [
-     1192,
-     1227
-    ],
-    [
-     1227,
-     1261
-    ],
-    [
-     1261,
-     1296
-    ],
-    [
-     1296,
-     1341
-    ],
-    [
-     1341,
-     1370
-    ],
-    [
-     1370,
-     1400
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 50 m Schuppe und Rampe",
+     "von_z": 1100,
+     "bis_z": 1150,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "2. Seillänge, 20 m Gehstrecke zur roten Wand",
+     "von_z": 1150,
+     "bis_z": 1157,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "3. Seillänge, weit gesicherte Platte",
+     "von_z": 1157,
+     "bis_z": 1192,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "4. Seillänge, senkrechter Riss 5+",
+     "von_z": 1192,
+     "bis_z": 1227,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "5. Seillänge, graue Platte hinter dem großen Baum",
+     "von_z": 1227,
+     "bis_z": 1261,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "6. Seillänge, Riss zum Stemmen und Klemmen",
+     "von_z": 1261,
+     "bis_z": 1296,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "7. Seillänge, Riss mit runden Griffen 5+",
+     "von_z": 1296,
+     "bis_z": 1341,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "8. Seillänge, 3",
+     "von_z": 1341,
+     "bis_z": 1370,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "9. Seillänge, 3",
+     "von_z": 1370,
+     "bis_z": 1400,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    }
    ]
   },
   {
@@ -5502,63 +7395,231 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1127
-    ],
-    [
-     1127,
-     1158
-    ],
-    [
-     1158,
-     1190
-    ],
-    [
-     1190,
-     1226
-    ],
-    [
-     1226,
-     1271
-    ],
-    [
-     1271,
-     1311
-    ],
-    [
-     1311,
-     1329
-    ],
-    [
-     1329,
-     1356
-    ],
-    [
-     1356,
-     1388
-    ],
-    [
-     1388,
-     1419
-    ],
-    [
-     1419,
-     1446
-    ],
-    [
-     1446,
-     1473
-    ],
-    [
-     1473,
-     1509
-    ],
-    [
-     1509,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 30 m 5.11c",
+     "von_z": 1100,
+     "bis_z": 1127,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "2. Seillänge, 35 m 5.12",
+     "von_z": 1127,
+     "bis_z": 1158,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "3. Seillänge, 35 m 5.13",
+     "von_z": 1158,
+     "bis_z": 1190,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "4. Seillänge, 40 m 5.12 Verschneidung",
+     "von_z": 1190,
+     "bis_z": 1226,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "5. Seillänge, 50 m 5.11a",
+     "von_z": 1226,
+     "bis_z": 1271,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "6. Seillänge, 45 m Sinterleisten 5.11d",
+     "von_z": 1271,
+     "bis_z": 1311,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "7. Seillänge, 20 m Querung hinter den Pfeiler 5.10+",
+     "von_z": 1311,
+     "bis_z": 1329,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "8. Seillänge, 30 m Tunnel hinter dem Pfeiler",
+     "von_z": 1329,
+     "bis_z": 1356,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "9. Seillänge, 35 m Dächer 5.10",
+     "von_z": 1356,
+     "bis_z": 1388,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "10. Seillänge, 35 m 5.11",
+     "von_z": 1388,
+     "bis_z": 1419,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "11. Seillänge, 30 m 5.11",
+     "von_z": 1419,
+     "bis_z": 1446,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "12. Seillänge, 30 m Verschneidung 5.10",
+     "von_z": 1446,
+     "bis_z": 1473,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "13. Seillänge, 40 m 5.7",
+     "von_z": 1473,
+     "bis_z": 1509,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    },
+    {
+     "name": "14. Seillänge, 40 m 5.7",
+     "von_z": 1509,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116541872/rock-empire"
+    }
    ]
   },
   {
@@ -5844,55 +7905,199 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1137
-    ],
-    [
-     1137,
-     1174
-    ],
-    [
-     1174,
-     1211
-    ],
-    [
-     1211,
-     1248
-    ],
-    [
-     1248,
-     1285
-    ],
-    [
-     1285,
-     1322
-    ],
-    [
-     1322,
-     1360
-    ],
-    [
-     1360,
-     1397
-    ],
-    [
-     1397,
-     1434
-    ],
-    [
-     1434,
-     1471
-    ],
-    [
-     1471,
-     1508
-    ],
-    [
-     1508,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 5",
+     "von_z": 1100,
+     "bis_z": 1137,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 5+",
+     "von_z": 1137,
+     "bis_z": 1174,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 5",
+     "von_z": 1174,
+     "bis_z": 1211,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 6b",
+     "von_z": 1211,
+     "bis_z": 1248,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 7a A0",
+     "von_z": 1248,
+     "bis_z": 1285,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 6c+",
+     "von_z": 1285,
+     "bis_z": 1322,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 7a",
+     "von_z": 1322,
+     "bis_z": 1360,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, A3.5+",
+     "von_z": 1360,
+     "bis_z": 1397,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, A2.5+",
+     "von_z": 1397,
+     "bis_z": 1434,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 5a",
+     "von_z": 1434,
+     "bis_z": 1471,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 5+",
+     "von_z": 1471,
+     "bis_z": 1508,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 5+ A1",
+     "von_z": 1508,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -6177,55 +8382,199 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1137
-    ],
-    [
-     1137,
-     1174
-    ],
-    [
-     1174,
-     1211
-    ],
-    [
-     1211,
-     1248
-    ],
-    [
-     1248,
-     1285
-    ],
-    [
-     1285,
-     1322
-    ],
-    [
-     1322,
-     1360
-    ],
-    [
-     1360,
-     1397
-    ],
-    [
-     1397,
-     1434
-    ],
-    [
-     1434,
-     1471
-    ],
-    [
-     1471,
-     1508
-    ],
-    [
-     1508,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 6b",
+     "von_z": 1100,
+     "bis_z": 1137,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 4+",
+     "von_z": 1137,
+     "bis_z": 1174,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 6a+",
+     "von_z": 1174,
+     "bis_z": 1211,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 6a",
+     "von_z": 1211,
+     "bis_z": 1248,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 6b",
+     "von_z": 1248,
+     "bis_z": 1285,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 6a",
+     "von_z": 1285,
+     "bis_z": 1322,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 7a+",
+     "von_z": 1322,
+     "bis_z": 1360,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 6a",
+     "von_z": 1360,
+     "bis_z": 1397,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 4",
+     "von_z": 1397,
+     "bis_z": 1434,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 6a",
+     "von_z": 1434,
+     "bis_z": 1471,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 6b",
+     "von_z": 1471,
+     "bis_z": 1508,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 6b",
+     "von_z": 1508,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -6511,55 +8860,199 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1138
-    ],
-    [
-     1138,
-     1176
-    ],
-    [
-     1176,
-     1209
-    ],
-    [
-     1209,
-     1233
-    ],
-    [
-     1233,
-     1266
-    ],
-    [
-     1266,
-     1313
-    ],
-    [
-     1313,
-     1351
-    ],
-    [
-     1351,
-     1394
-    ],
-    [
-     1394,
-     1436
-    ],
-    [
-     1436,
-     1479
-    ],
-    [
-     1479,
-     1507
-    ],
-    [
-     1507,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 6a",
+     "von_z": 1100,
+     "bis_z": 1138,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 6b",
+     "von_z": 1138,
+     "bis_z": 1176,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 7a+",
+     "von_z": 1176,
+     "bis_z": 1209,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 7a",
+     "von_z": 1209,
+     "bis_z": 1233,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 7a",
+     "von_z": 1233,
+     "bis_z": 1266,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 6c",
+     "von_z": 1266,
+     "bis_z": 1313,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 6b",
+     "von_z": 1313,
+     "bis_z": 1351,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 7a+",
+     "von_z": 1351,
+     "bis_z": 1394,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 6b",
+     "von_z": 1394,
+     "bis_z": 1436,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 7a",
+     "von_z": 1436,
+     "bis_z": 1479,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 7a+",
+     "von_z": 1479,
+     "bis_z": 1507,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 5c",
+     "von_z": 1507,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -6843,55 +9336,199 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1147
-    ],
-    [
-     1147,
-     1178
-    ],
-    [
-     1178,
-     1224
-    ],
-    [
-     1224,
-     1255
-    ],
-    [
-     1255,
-     1297
-    ],
-    [
-     1297,
-     1333
-    ],
-    [
-     1333,
-     1369
-    ],
-    [
-     1369,
-     1421
-    ],
-    [
-     1421,
-     1447
-    ],
-    [
-     1447,
-     1488
-    ],
-    [
-     1488,
-     1514
-    ],
-    [
-     1514,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 7a",
+     "von_z": 1100,
+     "bis_z": 1147,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 7a+",
+     "von_z": 1147,
+     "bis_z": 1178,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 7c+",
+     "von_z": 1178,
+     "bis_z": 1224,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 7a+",
+     "von_z": 1224,
+     "bis_z": 1255,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 7c+",
+     "von_z": 1255,
+     "bis_z": 1297,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 7c+",
+     "von_z": 1297,
+     "bis_z": 1333,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 7b",
+     "von_z": 1333,
+     "bis_z": 1369,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 6b",
+     "von_z": 1369,
+     "bis_z": 1421,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 6b",
+     "von_z": 1421,
+     "bis_z": 1447,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 7b+",
+     "von_z": 1447,
+     "bis_z": 1488,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 6b+",
+     "von_z": 1488,
+     "bis_z": 1514,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 6c",
+     "von_z": 1514,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -7208,63 +9845,231 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1100,
-     1132
-    ],
-    [
-     1132,
-     1164
-    ],
-    [
-     1164,
-     1195
-    ],
-    [
-     1195,
-     1227
-    ],
-    [
-     1227,
-     1259
-    ],
-    [
-     1259,
-     1291
-    ],
-    [
-     1291,
-     1322
-    ],
-    [
-     1322,
-     1354
-    ],
-    [
-     1354,
-     1386
-    ],
-    [
-     1386,
-     1418
-    ],
-    [
-     1418,
-     1450
-    ],
-    [
-     1450,
-     1481
-    ],
-    [
-     1481,
-     1513
-    ],
-    [
-     1513,
-     1545
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "1. Seillänge, 5c",
+     "von_z": 1100,
+     "bis_z": 1132,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "2. Seillänge, 7b",
+     "von_z": 1132,
+     "bis_z": 1164,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "3. Seillänge, 8a",
+     "von_z": 1164,
+     "bis_z": 1195,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "4. Seillänge, 8b+",
+     "von_z": 1195,
+     "bis_z": 1227,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "5. Seillänge, 8b+",
+     "von_z": 1227,
+     "bis_z": 1259,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "6. Seillänge, 7a",
+     "von_z": 1259,
+     "bis_z": 1291,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "7. Seillänge, 6b+",
+     "von_z": 1291,
+     "bis_z": 1322,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "8. Seillänge, 6b",
+     "von_z": 1322,
+     "bis_z": 1354,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "9. Seillänge, 6b",
+     "von_z": 1354,
+     "bis_z": 1386,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "10. Seillänge, 7a",
+     "von_z": 1386,
+     "bis_z": 1418,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "11. Seillänge, 6a",
+     "von_z": 1418,
+     "bis_z": 1450,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "12. Seillänge, 6c",
+     "von_z": 1450,
+     "bis_z": 1481,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "13. Seillänge, 7a",
+     "von_z": 1481,
+     "bis_z": 1513,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "14. Seillänge, 7a",
+     "von_z": 1513,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
    ]
   },
   {
@@ -7545,35 +10350,119 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1300,
-     1380
-    ],
-    [
-     1380,
-     1500
-    ],
-    [
-     1500,
-     1560
-    ],
-    [
-     1560,
-     1640
-    ],
-    [
-     1640,
-     1650
-    ],
-    [
-     1650,
-     1720
-    ],
-    [
-     1720,
-     1754
-    ]
+   "abschnitte_recherche": [
+    {
+     "name": "Zickzack an der Südwand zum Hauptband, bis 2+",
+     "von_z": 1300,
+     "bis_z": 1380,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Langes ansteigendes Band im Siq",
+     "von_z": 1380,
+     "bis_z": 1500,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Kurzer Kamin III und Ausstieg bei den großen Wacholdern",
+     "von_z": 1500,
+     "bis_z": 1560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Kuppen mit heiklem Abstieg III",
+     "von_z": 1560,
+     "bis_z": 1640,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Platten nach Westen zum Sandplateau",
+     "von_z": 1640,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Nach Südosten zur Scharte am Nordgrat",
+     "von_z": 1650,
+     "bis_z": 1720,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Von der Scharte zum Gipfel",
+     "von_z": 1720,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    }
    ]
   },
   {
@@ -7695,7 +10584,7 @@
     {
      "name": "Letzte Geröllrinne ins Dorf",
      "von_z": 1088,
-     "bis_z": 1088,
+     "bis_z": 1122,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -7710,8 +10599,8 @@
     },
     {
      "name": "Abseilstellen 7 und 6, 15 und 50 m",
-     "von_z": 1088,
-     "bis_z": 1118,
+     "von_z": 1122,
+     "bis_z": 1192,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -7728,8 +10617,8 @@
     },
     {
      "name": "Sporn mit großem quadratischem Block",
-     "von_z": 1118,
-     "bis_z": 1363,
+     "von_z": 1192,
+     "bis_z": 1431,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
@@ -7744,8 +10633,8 @@
     },
     {
      "name": "Schmaler Siq mit drei Wasserbecken",
-     "von_z": 1363,
-     "bis_z": 1391,
+     "von_z": 1431,
+     "bis_z": 1459,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -7760,8 +10649,8 @@
     },
     {
      "name": "Aus dem Großen Siq, in echt drei kurze Abseilstellen (45, 20 und 10 m)",
-     "von_z": 1391,
-     "bis_z": 1579,
+     "von_z": 1459,
+     "bis_z": 1585,
      "baustein": "Platte",
      "fels": 2,
      "eis": 0,
@@ -7778,8 +10667,8 @@
     },
     {
      "name": "Kuppen, Sandflächen und Rampen",
-     "von_z": 1579,
-     "bis_z": 1636,
+     "von_z": 1585,
+     "bis_z": 1638,
      "baustein": "Platte",
      "fels": 3,
      "eis": 0,
@@ -7794,8 +10683,8 @@
     },
     {
      "name": "Nordwärts durch die Kuppen, in echt eine Abseilstelle mit 10 m",
-     "von_z": 1636,
-     "bis_z": 1692,
+     "von_z": 1638,
+     "bis_z": 1705,
      "baustein": "Platte",
      "fels": 2,
      "eis": 0,
@@ -7812,7 +10701,7 @@
     },
     {
      "name": "Vom Gipfel nach Norden, in echt eine Abseilstelle mit 5 m",
-     "von_z": 1692,
+     "von_z": 1705,
      "bis_z": 1733,
      "baustein": "Platte",
      "fels": 2,
@@ -7836,7 +10725,7 @@
     "https://www.mountainproject.com/route/200364088/hammads-route",
     "https://climbing7.com/?p=41361"
    ],
-   "offen": "In Aufstiegsrichtung notiert. Sieben Abseilstellen mit 5 bis 50 m laut climbing7. Höhenlage der Stellen geschätzt. SummitPost nennt vier Stellen bis rund 35 m. Lage und Höhen am 24.12.2026 auf das gebaute Gelände gesetzt. Die oberen fünf Abseilstellen (5 bis 45 m) sind für die Höhendaten zu klein. Im Modell geht man dort über Platten.",
+   "offen": "In Aufstiegsrichtung notiert. Sieben Abseilstellen mit 5 bis 50 m laut climbing7. Höhenlage der Stellen geschätzt. SummitPost nennt vier Stellen bis rund 35 m. Die oberen fünf Abseilstellen (5 bis 45 m) sind für die Höhendaten zu klein. Im Modell geht man dort über Platten. Lage und Höhen am 24.12.2026 auf das gebaute Gelände gesetzt.",
    "gesucht": [
     "Hammad's Route Jebel Rum abseil siq traverse bolts chimney climbed descent report",
     "Jebel Rum Hammad Abstieg Großer Siq Traverse Bohrhaken Beduinenweg Tourenbericht",
@@ -7880,45 +10769,11 @@
      "genau": "geschätzt"
     }
    ],
-   "abschnitte_z_recherche": [
-    [
-     1088,
-     1117
-    ],
-    [
-     1117,
-     1181
-    ],
-    [
-     1181,
-     1431
-    ],
-    [
-     1431,
-     1459
-    ],
-    [
-     1459,
-     1585
-    ],
-    [
-     1585,
-     1638
-    ],
-    [
-     1638,
-     1705
-    ],
-    [
-     1705,
-     1733
-    ]
-   ],
    "abschnitte_recherche": [
     {
      "name": "Letzte Geröllrinne ins Dorf",
-     "von_z": 1088,
-     "bis_z": 1117,
+     "von_z": 1150,
+     "bis_z": 1180,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -7933,8 +10788,8 @@
     },
     {
      "name": "Abseilstelle 7, 15 m, schräg",
-     "von_z": 1117,
-     "bis_z": 1132,
+     "von_z": 1180,
+     "bis_z": 1195,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -7951,8 +10806,8 @@
     },
     {
      "name": "Abseilstelle 6, 50 m",
-     "von_z": 1132,
-     "bis_z": 1181,
+     "von_z": 1195,
+     "bis_z": 1245,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -7969,8 +10824,8 @@
     },
     {
      "name": "Sporn mit großem quadratischem Block",
-     "von_z": 1181,
-     "bis_z": 1431,
+     "von_z": 1245,
+     "bis_z": 1500,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
@@ -7985,8 +10840,8 @@
     },
     {
      "name": "Schmaler Siq mit drei Wasserbecken",
-     "von_z": 1431,
-     "bis_z": 1459,
+     "von_z": 1500,
+     "bis_z": 1515,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -8001,8 +10856,8 @@
     },
     {
      "name": "Abseilstelle 5, 45 m aus dem Großen Siq",
-     "von_z": 1459,
-     "bis_z": 1542,
+     "von_z": 1515,
+     "bis_z": 1560,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -8019,8 +10874,8 @@
     },
     {
      "name": "Abseilstellen 4 und 3, 10 und 20 m",
-     "von_z": 1542,
-     "bis_z": 1585,
+     "von_z": 1560,
+     "bis_z": 1590,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -8037,8 +10892,8 @@
     },
     {
      "name": "Kuppen, Sandflächen und Rampen",
-     "von_z": 1585,
-     "bis_z": 1638,
+     "von_z": 1590,
+     "bis_z": 1640,
      "baustein": "Platte",
      "fels": 3,
      "eis": 0,
@@ -8053,8 +10908,8 @@
     },
     {
      "name": "Abseilstelle 2, 10 m",
-     "von_z": 1638,
-     "bis_z": 1646,
+     "von_z": 1640,
+     "bis_z": 1650,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -8071,8 +10926,8 @@
     },
     {
      "name": "Nordwärts durch die Kuppen",
-     "von_z": 1646,
-     "bis_z": 1705,
+     "von_z": 1650,
+     "bis_z": 1720,
      "baustein": "Platte",
      "fels": 2,
      "eis": 0,
@@ -8087,8 +10942,8 @@
     },
     {
      "name": "Abseilstelle 1, 5 m",
-     "von_z": 1705,
-     "bis_z": 1709,
+     "von_z": 1720,
+     "bis_z": 1725,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -8105,8 +10960,8 @@
     },
     {
      "name": "Vom Gipfel nach Norden",
-     "von_z": 1709,
-     "bis_z": 1733,
+     "von_z": 1725,
+     "bis_z": 1754,
      "baustein": "Platte",
      "fels": 2,
      "eis": 0,

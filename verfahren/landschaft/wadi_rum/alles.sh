@@ -14,6 +14,6 @@ mkdir -p ../../konfig && cp konfig/massiv_$1.json ../../konfig/massiv_$1.json
 [ -f ../../kern.so ] || gcc -O3 -march=native -fopenmp -shared -fPIC -o ../../kern.so ../../kern.c -lm
 P=0
 python3 ../../pruefen.py $1 || P=1
-python3 ../../widerspruch.py $1 --selbst
+python3 ../../widerspruch.py $1 --selbst || P=1
 python3 ../../widerspruch.py $1 || P=1
 exit $P

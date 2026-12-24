@@ -351,7 +351,17 @@
      }
     ]
    ],
-   "offen": "Die oberen fünf Abseilstellen (5 bis 45 m) sind für die Höhendaten zu klein. Im Modell geht man dort über Platten."
+   "offen": "Die oberen fünf Abseilstellen (5 bis 45 m) sind für die Höhendaten zu klein. Im Modell geht man dort über Platten.",
+   "hoehen": [
+    [
+     1180,
+     1122
+    ],
+    [
+     1245,
+     1192
+    ]
+   ]
   },
   "MM_NEU_JEBEL_RUM_LEICHTESTER_WEG": {
    "punkte": [
@@ -426,8 +436,8 @@
    "punkte": [
     [
      0,
-     29.581159,
-     35.41349
+     29.5814,
+     35.413
     ],
     [
      null,
@@ -499,6 +509,12 @@
      29.575081,
      35.395492
     ]
+   ],
+   "hoehen": [
+    [
+     1340,
+     1335
+    ]
    ]
   },
   "ROUTE_JEBEL_RUM_RIJM_ASSAF": {
@@ -506,7 +522,7 @@
     [
      0,
      29.5717,
-     35.4103
+     35.4099
     ],
     [
      1,
@@ -530,17 +546,32 @@
     ],
     [
      null,
-     29.5757,
-     35.4015
+     29.575579,
+     35.402831
     ],
     [
      null,
-     29.5759,
-     35.399
+     29.576143,
+     35.401606
+    ],
+    [
+     null,
+     29.576165,
+     35.400368
+    ],
+    [
+     null,
+     29.576097,
+     35.399128
+    ],
+    [
+     null,
+     29.575759,
+     35.397882
     ],
     [
      3,
-     29.5756,
+     29.5763,
      35.397
     ],
     [

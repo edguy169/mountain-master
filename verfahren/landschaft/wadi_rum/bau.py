@@ -341,10 +341,12 @@ class Massiv:
                 print('Schluss nach',runde+1,'Runden, es bleiben einzelne Felder, die sich nicht loesen lassen',flush=True);break
             s.formen(True,10);s.formen(False,60);s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
         if s.rest_aufloesen() and s.umschlossen_weg():s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
-        for _ in range(5):      # am Ende muessen beide Regeln zugleich gelten: nichts zu schmal, zu lang oder zu hoch, und nichts ganz umschlossen (Schritt 4c)
-            if s.form_retten():s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
-            if not s.umschlossen_weg():break
-            s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+        for _ in range(10):      # am Ende muessen beide Regeln zugleich gelten: nichts zu schmal, zu lang oder zu hoch, und nichts ganz umschlossen (Schritt 4c)
+            ge_=s.form_retten()      # nach jeder Aenderung noch einmal nachmessen, denn ein Feld kann dabei seine Ausnahme verlieren (Grat, Weg)
+            if ge_:s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+            um_=s.umschlossen_weg()
+            if um_:s.nummern();s.maskenfelder();s.statistik();s.nachbarn()
+            if not ge_ and not um_:break
         np.savez(s.A+'stand.npz',lab=s.lab,maske=s.maske,grat=s.grat,boden=s.boden)      # zum Nachsehen, wird nicht hochgeladen
     # ---------- Ansicht von vorn fuer selbst gefundene Waende ----------
     def ansicht_bild(s,w,baum,aid,ast,ids):
@@ -412,11 +414,11 @@ class Massiv:
             w=[fb]
             while w[-1]!=fa:w.append(vor[w[-1]])
             return w[::-1]
-        def punkt(x,y,z,gel):      # Feld, Ort und (Netz, Saeule) unter einem Punkt der Linie
+        def punkt(x,y,z,gel,sanft=False):      # Feld, Ort und (Netz, Saeule) unter einem Punkt der Linie
             i=int(np.clip(round(y/res),0,s.ny-1));j=int(np.clip(round(x/res),0,s.nx-1));zg=float(s.z[i,j])
             if s.W and not gel:
                 d,k=baum.query([x,y,z*3])
-                if d<60 or (s.maske[i,j] and not s.aus[i,j]):return int(WF[k]),(float(WX[k]),float(WY[k]),float(WZ[k])),(int(WI[k]),int(WU[k]))
+                if d<(8 if sanft else 60) or (s.maske[i,j] and not s.aus[i,j]):return int(WF[k]),(float(WX[k]),float(WY[k]),float(WZ[k])),(int(WI[k]),int(WU[k]))
             return int(s.feld_bei(i,j)),(x,y,zg),None
         alle=[];folgen=[];s.raus=getattr(s,'raus',[]);s.verschoben=[];suchen=bool(s.einheit)
         def eigen(x,y):      # liegt der Punkt im Gelaende dieser Einheit?
@@ -458,7 +460,7 @@ class Massiv:
                             t_=ta+(tb-ta)*n_/max(len(st_)-1,1);S['ket'].append(f);S['tk'].append(t_);S['lin'].append((float(F['x'][f]),float(F['y'][f]),float(F['z'][f])));S['tl'].append(t_);S['net'].append(None)
                     else:
                         for q,x,y,z in L_:
-                            f,o,nu_=punkt(x,y,z,False)
+                            a_=ab[min(int(np.searchsorted(ende,tt(q)-1e-6)),len(ab)-1)];f,o,nu_=punkt(x,y,z,False,max(int(a_.get('fels') or 0),int(a_.get('eis') or 0))<=3 and int(a_.get('steil_grad') or 90)<=60)      # ein leichter Abschnitt in einer Schlucht springt nicht auf die Wand daneben
                             if f<0:continue
                             if not S['ket']:S['ket'].append(f);S['tk'].append(tt(q))
                             elif S['ket'][-1]!=f:
@@ -987,10 +989,15 @@ class Massiv:
                 ii,jj=np.nonzero(lab==f);print('   Rest',f,'N',len(ii),'W %.1f L %.1f H %.0f'%(M_['W'][f],M_['L'][f],M_['H'][f]),'art',F['art'][f],'boden',F['boden'][f],'Zeilen',ii.min(),ii.max(),'Spalten',jj.min(),jj.max(),flush=True)
                 for r in range(ii.min()-2,ii.max()+3,max(1,(ii.max()-ii.min())//40)):print('   '+''.join('#' if lab[r,q]==f else ('x' if s.aus[r,q] else ('M' if s.maske[r,q] else ('~' if s.boden[r,q]==7 else ('w' if s.boden[r,q]==8 else '.')))) for q in range(max(jj.min()-3,0),min(jj.max()+4,s.nx),max(1,(jj.max()-jj.min())//110))),flush=True)
         return etwas
+    def flaeche_wie_pruefung(s):
+        """Fläche je Gitterpunkt genau wie in pruefen.py. Die Prüfung rechnet Kachel für Kachel, in der ersten Zeile und Spalte jeder Kachel (512 Punkte) also nur mit dem Nachbarn dahinter.
+        Ohne das hält der Bau dort ein kleines Feld für breit genug, das die Prüfung danach als zu schmal meldet"""
+        gy,gx=np.gradient(s.z,s.res);i0,j0=(s.fen[0],s.fen[2]) if s.fen else (0,0);r=np.arange(-i0%512,s.ny-1,512);c=np.arange(-j0%512,s.nx-1,512);gy[r]=(s.z[r+1]-s.z[r])/s.res;gx[:,c]=(s.z[:,c+1]-s.z[:,c])/s.res
+        return (s.res*s.res*np.sqrt(1+gx*gx+gy*gy)).astype('f4')
     def form_retten(s):
         """Schlussschritt der Form (Schritt 4c), nach rest_aufloesen: was nach dem Mass der Pruefung noch zu schmal, zu lang oder zu hoch ist, kommt mit einem Nachbarn zusammen,
         und beide zusammen werden so geteilt, dass jedes Stueck die Regeln haelt (form.retten). Gelaende und selbst gefundene Wandnetze, Wasser, Wege, Grate und Orte bleiben"""
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res*np.sqrt(1+(s.n[0]/np.maximum(s.n[2],.05))**2+(s.n[1]/np.maximum(s.n[2],.05))**2)).astype('f4');F=s.F;n=s.n0
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.flaeche_wie_pruefung();F=s.F;n=s.n0
         s.lab[s.maske]=-1;ort=[o['feld'] for o in s.orte if o['art']!='gipfel'];o_=np.zeros(s.nf,bool);o_[[f for f in ort if f<s.nf]]=True
         frei=(F['grat']==1)|(F['art']==3)|(F['art']==0)|o_;freih=(F['art']==3)|o_;ge,off=form.retten(s.lab,xx,yy,s.z,s.zlo,s.zhi,area,n,frei[:n],freih[:n])
         # was an der Grenze der Einheit haengt und hier nicht passt, meldet stueck.py weiter: der Zipfel kommt zur Einheit daneben

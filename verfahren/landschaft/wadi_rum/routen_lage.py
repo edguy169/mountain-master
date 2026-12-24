@@ -1,7 +1,7 @@
 """Setzt die Wegpunkte der Recherche auf das gebaute Gelände (Wadi Rum): python3 routen_lage.py 128
 Alle Lagen in der Recherche sind geschätzt. In der Ostwand standen 14 Routen je 10 m nebeneinander, ihre Reihenfolge von Süd nach Nord bleibt, verteilt werden sie auf die ganze Wand.
 Das Gelände gilt (Auftrag): Höhen der Wegpunkte kommen aus dem Modell, die Abschnitte werden im selben Verhältnis gestreckt. Die alten Werte bleiben in der Recherche stehen
-(wegpunkte_recherche, abschnitte_z_recherche), ein zweiter Lauf geht immer von ihnen aus."""
+(wegpunkte_recherche, abschnitte_recherche), ein zweiter Lauf geht immer von ihnen aus."""
 import sys,os,json,copy,numpy as np
 from scipy import ndimage as ndi
 from pyproj import Transformer
@@ -21,10 +21,11 @@ for r in D['routen']:
     e=L['routen'].get(r['id'])
     if e is None:print('ohne Eintrag',r['id']);continue
     alt=r.setdefault('wegpunkte_recherche',copy.deepcopy(r['wegpunkte']))
+    ab=r.setdefault('abschnitte_recherche',copy.deepcopy(r['abschnitte']));r['abschnitte']=copy.deepcopy(ab)
     if 'abschnitte' in e:      # Abschnitte, die das Gelände so nicht zeigt (Abseilstellen von 5 bis 20 m), zusammengefasst: [von, bis, Änderungen]
-        ab=r.setdefault('abschnitte_recherche',copy.deepcopy(r['abschnitte']));r['abschnitte']=[dict(ab[v],**dict(dict(bis_z=ab[b]['bis_z']),**c)) for v,b,c in e['abschnitte']];r['abschnitte_z_recherche']=[[a['von_z'],a['bis_z']] for a in r['abschnitte']]
+        r['abschnitte']=[dict(ab[v],**dict(dict(bis_z=ab[b]['bis_z']),**c)) for v,b,c in e['abschnitte']]
         if e.get('offen') and e['offen'] not in r['offen']:r['offen']+=' '+e['offen']
-    zalt=r.setdefault('abschnitte_z_recherche',[[a['von_z'],a['bis_z']] for a in r['abschnitte']])
+    zalt=[[a['von_z'],a['bis_z']] for a in r['abschnitte']]
     neu=[];mitz=[]
     if 'breite' in e:      # Route in einer Wand: gerade nach oben, jeder Wegpunkt im Verhältnis seiner alten Höhe
         q=e.get('von_bis',[35.4135,35.4085]);u,o=e['z']
