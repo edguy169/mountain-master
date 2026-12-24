@@ -562,7 +562,7 @@ def zusammen(nr,nur=None):
     # 4. Nebengipfel (P215)
     z=np.load(A+'z.npy',mmap_mode='c' if K.get('felsen') else None);
     if K.get('wueste') is True or K.get('sand'):sandboden(F,G,P,z,res,np.load(A+'bild.npy'),dict(dict(rot=2.45,schutt_ab=8.,steil_bis=32.),**(K.get('sand') or {})),B)
-    NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en')) and lateinisch(p,K)]+[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in K.get('namen_dazu',[])];hp=[(*lok(q['lat'],q['lon']),q.get('id',q['name']),q['name']) for q in K['gipfel']];hp=[q for q in hp if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
+    NG.NAME_M=float(K.get('namen_umkreis_m',NG.NAME_M));osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and (p.get('name') or p.get('name:en')) and lateinisch(p,K)]+[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in K.get('namen_dazu',[])];nd_=[(*lok(q['lat'],q['lon']),q['name'],q.get('z')) for q in K.get('gipfel_dazu',[]) if K.get('gipfel_dazu_namen',True) and q.get('name')];nam=nd_+[q for q in nam if not any(q[2]==u[2] and math.hypot(q[0]-u[0],q[1]-u[1])<500 for u in nd_)];hp=[(*lok(q['lat'],q['lon']),q.get('id',q['name']),q['name']) for q in K['gipfel']];hp=[q for q in hp if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
     for o in orte:      # die Hauptgipfel auf den höchsten Punkt im Gelände (20 m um die wahre Stelle aus der Konfig)
         q=next((q for q in hp if q[3]==o['name']),None) if o['art']=='gipfel' else None
         if q is None:continue
