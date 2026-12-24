@@ -1,0 +1,1445 @@
+{
+ "nr": 170,
+ "name": "Baffin Island, Auyuittuq",
+ "ordner": "massiv_170_baffin_island_auyuittuq",
+ "stueck": "209.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  170,
+  194
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32620,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 4,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8
+ ],
+ "baumgrenze": 0,
+ "schneegrenze": 1300,
+ "hauptwind_grad": 268,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Tête Blanche",
+   "lat": 66.76708,
+   "lon": -65.15663,
+   "z": 2156,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_TETE_BLANCHE",
+   "suche_m": 150
+  },
+  {
+   "name": "Mount Odin",
+   "lat": 66.54676,
+   "lon": -65.42868,
+   "z": 2147,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_ODIN",
+   "suche_m": 150
+  },
+  {
+   "name": "Mount Asgard",
+   "lat": 66.67275,
+   "lon": -65.27474,
+   "z": 2015,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_ASGARD",
+   "suche_m": 150
+  },
+  {
+   "name": "Mount Thor",
+   "lat": 66.53822,
+   "lon": -65.31975,
+   "z": 1675,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_THOR",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e04a062": 3
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "grenze_punkte": [
+  {
+   "name": "Westlich des Odin",
+   "lat": 66.52844,
+   "lon": -65.47885,
+   "art": "tal"
+  },
+  {
+   "name": "Nordwestlich des Odin",
+   "lat": 66.56237,
+   "lon": -65.46194,
+   "art": "tal"
+  },
+  {
+   "name": "Tal nördlich des Odin",
+   "lat": 66.57573,
+   "lon": -65.38206,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher nördlich des Odin",
+   "lat": 66.6053,
+   "lon": -65.3849,
+   "art": "tal"
+  },
+  {
+   "name": "Scharte im Kamm zwischen Odin und Asgard",
+   "lat": 66.63012,
+   "lon": -65.3466,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher südwestlich des Asgard",
+   "lat": 66.64785,
+   "lon": -65.33132,
+   "art": "tal"
+  },
+  {
+   "name": "Übergang südwestlich des Asgard",
+   "lat": 66.65741,
+   "lon": -65.32204,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher westlich des Asgard",
+   "lat": 66.68166,
+   "lon": -65.32092,
+   "art": "tal"
+  },
+  {
+   "name": "Turnergletscher",
+   "lat": 66.6955,
+   "lon": -65.29502,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher südwestlich der Tête Blanche",
+   "lat": 66.73325,
+   "lon": -65.29172,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher westlich der Tête Blanche",
+   "lat": 66.76517,
+   "lon": -65.31856,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher nordwestlich",
+   "lat": 66.7811,
+   "lon": -65.33371,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher nordwestlich 2",
+   "lat": 66.80908,
+   "lon": -65.26123,
+   "art": "tal"
+  },
+  {
+   "name": "Übergang im Norden",
+   "lat": 66.83059,
+   "lon": -65.22561,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher im Norden",
+   "lat": 66.82123,
+   "lon": -65.16326,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher im Nordosten",
+   "lat": 66.81273,
+   "lon": -65.0942,
+   "art": "tal"
+  },
+  {
+   "name": "Großer Gletscher im Osten",
+   "lat": 66.79605,
+   "lon": -65.03134,
+   "art": "tal"
+  },
+  {
+   "name": "Großer Gletscher im Osten 2",
+   "lat": 66.74231,
+   "lon": -65.02351,
+   "art": "tal"
+  },
+  {
+   "name": "Summit Lake",
+   "lat": 66.71519,
+   "lon": -65.03829,
+   "art": "tal"
+  },
+  {
+   "name": "Weaseltal Ostrand",
+   "lat": 66.69843,
+   "lon": -65.0845,
+   "art": "tal"
+  },
+  {
+   "name": "Weaseltal Ostrand 2",
+   "lat": 66.67368,
+   "lon": -65.12317,
+   "art": "tal"
+  },
+  {
+   "name": "Weaseltal Ostrand 3",
+   "lat": 66.63529,
+   "lon": -65.17414,
+   "art": "tal"
+  },
+  {
+   "name": "Weaseltal Ostrand 4",
+   "lat": 66.61321,
+   "lon": -65.21286,
+   "art": "tal"
+  },
+  {
+   "name": "Weaseltal Ostrand 5",
+   "lat": 66.60187,
+   "lon": -65.25249,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher östlich des Thor",
+   "lat": 66.57753,
+   "lon": -65.26043,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher östlich des Thor 2",
+   "lat": 66.55054,
+   "lon": -65.26473,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher östlich des Thor 3",
+   "lat": 66.51807,
+   "lon": -65.27528,
+   "art": "tal"
+  },
+  {
+   "name": "Übergang südlich des Thor",
+   "lat": 66.49915,
+   "lon": -65.2803,
+   "art": "tal"
+  },
+  {
+   "name": "Tal südlich des Thor",
+   "lat": 66.49642,
+   "lon": -65.33738,
+   "art": "tal"
+  },
+  {
+   "name": "Tal südlich des Thor 2",
+   "lat": 66.49718,
+   "lon": -65.41165,
+   "art": "tal"
+  },
+  {
+   "name": "Weaseltal im Südwesten",
+   "lat": 66.50741,
+   "lon": -65.44639,
+   "art": "tal"
+  }
+ ],
+ "formen": [
+  {
+   "name": "Thor Westwand, nördlicher Teil (Loch in den Höhendaten)",
+   "linie": [
+    [
+     66.5393,
+     -65.31995
+    ],
+    [
+     66.5434,
+     -65.31589
+    ]
+   ],
+   "halb": 270,
+   "grad": 84,
+   "weit": 470
+  }
+ ],
+ "orte_korrektur": {
+  "Mount Asgard|Nordturm": {
+   "lat": 66.67275,
+   "lon": -65.27474,
+   "z": 2005
+  },
+  "Mount Asgard|Südturm": {
+   "lat": 66.6713,
+   "lon": -65.2823,
+   "z": 2009
+  },
+  "Mount Asgard|Sattel zwischen den Türmen": {
+   "lat": 66.671913,
+   "lon": -65.279103,
+   "z": 1870
+  },
+  "Mount Thor|Höchster Punkt": {
+   "lat": 66.53822,
+   "lon": -65.31975,
+   "z": 1671
+  },
+  "Mount Odin|Höchster Punkt": {
+   "lat": 66.54676,
+   "lon": -65.42868,
+   "z": 2129
+  },
+  "Mount Tête Blanche|Höchster Punkt": {
+   "lat": 66.76708,
+   "lon": -65.15663,
+   "z": 2137
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_THOR_WEST_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Talboden unter der Wandmitte",
+     66.53813,
+     -65.34057,
+     245
+    ],
+    [
+     "Erster Pfeilerkopf",
+     66.53834,
+     -65.32685,
+     520
+    ],
+    [
+     "Breites Geröllband",
+     66.53836,
+     -65.32528,
+     716
+    ],
+    [
+     "Biwak Das Herz",
+     66.53842,
+     -65.32168,
+     1242
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    520,
+    716,
+    1242
+   ]
+  },
+  "MM_NEU_THOR_PROJECT_MAYHEM": {
+   "punkte": [
+    [
+     "Talboden unter dem Hrungnir Band",
+     66.53734,
+     -65.33982,
+     250
+    ],
+    [
+     "Brüchiger Sockel",
+     66.53749,
+     -65.32992,
+     450
+    ],
+    [
+     "Hrungnir Band",
+     66.53757,
+     -65.32408,
+     907
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    450,
+    907
+   ]
+  },
+  "MM_NEU_THOR_AROME_DE_MONTSERRAT": {
+   "punkte": [
+    [
+     "Talboden rechts der Wandmitte",
+     66.53656,
+     -65.34087,
+     250
+    ],
+    [
+     "Wandfuß rechts",
+     66.53672,
+     -65.33019,
+     480
+    ],
+    [
+     "Wandmitte rechts",
+     66.53682,
+     -65.32322,
+     1049
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    480,
+    1049
+   ]
+  },
+  "MM_NEU_THOR_MIDGARD_SERPENT": {
+   "punkte": [
+    [
+     "Talboden links der Wandmitte",
+     66.53939,
+     -65.33787,
+     272
+    ],
+    [
+     "Wandfuß links",
+     66.53956,
+     -65.32606,
+     502
+    ],
+    [
+     "Wandmitte links",
+     66.53962,
+     -65.32213,
+     951
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    502,
+    951
+   ]
+  },
+  "MM_NEU_THOR_WESTWAND_NORDGRAT_1984": {
+   "punkte": [
+    [
+     "Talboden unter der Westwand",
+     66.54164,
+     -65.34011,
+     255
+    ],
+    [
+     "Breites Band auf 270 m Höhe",
+     66.54197,
+     -65.31829,
+     614
+    ],
+    [
+     "Ausstieg auf den Nordgrat",
+     66.5415,
+     -65.3158,
+     1364
+    ],
+    [
+     "Punkt auf 1462 m",
+     66.54,
+     -65.3172,
+     1462
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    614,
+    1364
+   ]
+  },
+  "MM_NEU_THOR_ABSOLUTE_END": {
+   "punkte": [
+    [
+     "Talboden im Nordwesten",
+     66.549,
+     -65.3272,
+     262
+    ],
+    [
+     "Fuß der Nordflanke",
+     66.5467,
+     -65.31671,
+     599
+    ],
+    [
+     "Ausstieg auf den Grat nach 1070 m",
+     66.5452,
+     -65.3102,
+     1306
+    ],
+    [
+     "Punkt auf 1316 m",
+     66.5426,
+     -65.3148,
+     1316
+    ],
+    [
+     "Punkt auf 1462 m",
+     66.54,
+     -65.3172,
+     1462
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    599,
+    1306
+   ]
+  },
+  "MM_NEU_THOR_SUEDGRAT": {
+   "punkte": [
+    [
+     "Weaseltal im Südwesten",
+     66.52647,
+     -65.33137,
+     942
+    ],
+    [
+     "Einstieg in den Südgrat",
+     66.52648,
+     -65.33025,
+     1011
+    ],
+    [
+     "Punkt auf 1102 m",
+     66.527,
+     -65.32638,
+     1102
+    ],
+    [
+     "Punkt auf 1168 m",
+     66.53,
+     -65.32329,
+     1168
+    ],
+    [
+     "Punkt auf 1356 m",
+     66.533,
+     -65.32177,
+     1356
+    ],
+    [
+     "Kamine im oberen Grat",
+     66.5339,
+     -65.32125,
+     1419
+    ],
+    [
+     "Punkt auf 1615 m",
+     66.536,
+     -65.32104,
+     1615
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    1011,
+    1419
+   ]
+  },
+  "ROUTE_MOUNT_THOR_SOUTHWEST_BUTTRESS": {
+   "punkte": [
+    [
+     "Talboden im Südwesten",
+     66.533,
+     -65.33558,
+     390
+    ],
+    [
+     "Fuß der Südwestwand",
+     66.53308,
+     -65.33008,
+     701
+    ],
+    [
+     "Sattel im Gipfelgrat",
+     66.5339,
+     -65.32125,
+     1419
+    ],
+    [
+     "Punkt auf 1615 m",
+     66.536,
+     -65.32104,
+     1615
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    701,
+    1419
+   ]
+  },
+  "MM_NEU_THOR_GREAT_ESCAPE": {
+   "punkte": [
+    [
+     "Talboden unter dem rechten Wandteil",
+     66.53091,
+     -65.32852,
+     897
+    ],
+    [
+     "Flaches Band in der Südwestwand",
+     66.53092,
+     -65.32807,
+     951
+    ],
+    [
+     "Anschluss an den Südgrat",
+     66.5334,
+     -65.32155,
+     1381
+    ],
+    [
+     "Punkt auf 1615 m",
+     66.536,
+     -65.32104,
+     1615
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    951,
+    1381
+   ]
+  },
+  "MM_NEU_THOR_NORDOSTFLANKE": {
+   "punkte": [
+    [
+     "Gletscherrest im Nordosten",
+     66.54787,
+     -65.28382,
+     789
+    ],
+    [
+     "Geröllflanke",
+     66.54342,
+     -65.295,
+     875
+    ],
+    [
+     "Punkt auf 1304 m",
+     66.5386,
+     -65.3095,
+     1304
+    ],
+    [
+     "Unter den drei steilen Seillängen",
+     66.5378,
+     -65.316,
+     1587
+    ],
+    [
+     "Höchster Punkt",
+     66.53822,
+     -65.31975,
+     1671
+    ]
+   ],
+   "enden": [
+    875,
+    1587
+   ]
+  },
+  "ROUTE_MOUNT_ODIN_SOUTH_RIDGE_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Weaseltal im Osten",
+     66.5442,
+     -65.36698,
+     311
+    ],
+    [
+     "Unterer Ostrücken",
+     66.543,
+     -65.4011,
+     1262
+    ],
+    [
+     "Schmaler Schneegrat",
+     66.54717,
+     -65.41887,
+     1886
+    ],
+    [
+     "Höchster Punkt",
+     66.54676,
+     -65.42868,
+     2129
+    ]
+   ],
+   "enden": [
+    1262,
+    1886
+   ]
+  },
+  "ROUTE_MOUNT_ODIN_GREAT_COULOIR": {
+   "punkte": [
+    [
+     "Weaseltal unter der Südwand",
+     66.5215,
+     -65.4218,
+     168
+    ],
+    [
+     "Punkt auf 505 m",
+     66.529,
+     -65.42125,
+     505
+    ],
+    [
+     "Beginn der Rinne",
+     66.5346,
+     -65.42085,
+     1012
+    ],
+    [
+     "Oberes Ende der Rinne",
+     66.5376,
+     -65.42063,
+     1605
+    ],
+    [
+     "Punkt auf 1825 m",
+     66.542,
+     -65.4208,
+     1825
+    ],
+    [
+     "Höchster Punkt",
+     66.54676,
+     -65.42868,
+     2129
+    ]
+   ],
+   "enden": [
+    1012,
+    1605
+   ]
+  },
+  "ROUTE_MOUNT_TTE_BLANCHE_FIRST_ASCENT_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Gletscher nordwestlich",
+     66.78328,
+     -65.19057,
+     1588
+    ],
+    [
+     "Sattel im Nordwestgrat",
+     66.77946,
+     -65.1809,
+     1782
+    ],
+    [
+     "Schmaler oberer Grat",
+     66.77628,
+     -65.17284,
+     2013
+    ],
+    [
+     "Höchster Punkt",
+     66.76708,
+     -65.15663,
+     2137
+    ]
+   ],
+   "enden": [
+    1782,
+    2013
+   ]
+  },
+  "MM_NEU_TETE_BLANCHE_OSTGRAT_VERSUCH": {
+   "punkte": [
+    [
+     "Gletscher östlich",
+     66.75892,
+     -65.04821,
+     785
+    ],
+    [
+     "Fuß des Ostgrats",
+     66.7589,
+     -65.067,
+     855
+    ],
+    [
+     "Punkt auf 1286 m",
+     66.7588,
+     -65.0745,
+     1286
+    ],
+    [
+     "Grattürme",
+     66.759,
+     -65.081,
+     1451
+    ],
+    [
+     "Vorgipfel Bastille",
+     66.76013,
+     -65.0866,
+     1741
+    ]
+   ],
+   "enden": [
+    855,
+    1451
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_NORTH_TOWER_SCOTT_ROUTE": {
+   "punkte": [
+    [
+     "Gletscher unter dem Ostpfeiler",
+     66.67218,
+     -65.26363,
+     1206
+    ],
+    [
+     "Einstieg am Ostpfeiler",
+     66.67231,
+     -65.26996,
+     1504
+    ],
+    [
+     "Enger Kamin im Pfeiler",
+     66.67232,
+     -65.27041,
+     1737
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1504,
+    1737
+   ]
+  },
+  "MM_NEU_ASGARD_LOKIS_MISCHIEF": {
+   "punkte": [
+    [
+     "Gletscher unter der Ostwand des Nordturms",
+     66.66993,
+     -65.25946,
+     1007
+    ],
+    [
+     "Mitte des unteren Ostpfeilers",
+     66.67091,
+     -65.26529,
+     1476
+    ],
+    [
+     "Anschluss an die Scott Route",
+     66.67228,
+     -65.27054,
+     1841
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1476,
+    1841
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_NORTH_TOWER_PORTER_ROUTE": {
+   "punkte": [
+    [
+     "Karibugletscher unter der Nordwestwand",
+     66.67578,
+     -65.27856,
+     1036
+    ],
+    [
+     "Fuß der Nordwestwand",
+     66.67354,
+     -65.27567,
+     1367
+    ],
+    [
+     "Wandmitte über den ersten Aufschwüngen",
+     66.67344,
+     -65.27554,
+     1650
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1367,
+    1650
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_NORTH_TOWER_HYPERBOREA": {
+   "punkte": [
+    [
+     "Turnergletscher unter der Westwand",
+     66.67614,
+     -65.27537,
+     1039
+    ],
+    [
+     "Schneehöhle am Wandfuß",
+     66.67365,
+     -65.27459,
+     1348
+    ],
+    [
+     "Hängezeltlager in Wandmitte",
+     66.67338,
+     -65.27451,
+     1648
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1348,
+    1648
+   ]
+  },
+  "MM_NEU_ASGARD_VALKYRIE": {
+   "punkte": [
+    [
+     "Gletscher unter dem rechten Teil der Westwand",
+     66.67496,
+     -65.2825,
+     1118
+    ],
+    [
+     "Wandfuß rechts",
+     66.67342,
+     -65.2775,
+     1436
+    ],
+    [
+     "Hängendes Lager",
+     66.67338,
+     -65.27737,
+     1557
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1436,
+    1557
+   ]
+  },
+  "MM_NEU_ASGARD_INUKSHUK": {
+   "punkte": [
+    [
+     "Sattelgletscher im Westen",
+     66.67353,
+     -65.28661,
+     1110
+    ],
+    [
+     "Fuß der rechten Kante",
+     66.67297,
+     -65.28043,
+     1488
+    ],
+    [
+     "Kantenabsatz",
+     66.67281,
+     -65.27867,
+     1790
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1488,
+    1790
+   ]
+  },
+  "MM_NEU_ASGARD_POLAR_THIEVERY": {
+   "punkte": [
+    [
+     "Schneefelder unter der Südwestwand",
+     66.66928,
+     -65.27674,
+     1559
+    ],
+    [
+     "Rechter Rand der Südwestwand",
+     66.67005,
+     -65.27611,
+     1696
+    ],
+    [
+     "Große Verschneidung oben",
+     66.67052,
+     -65.27573,
+     1869
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1696,
+    1869
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_NORTH_TOWER_NORTHEAST_FACE_BRAZEAU_WALSH": {
+   "punkte": [
+    [
+     "Gletscher im Nordosten",
+     66.67581,
+     -65.27175,
+     1064
+    ],
+    [
+     "Fuß der Nordostwand",
+     66.67339,
+     -65.27349,
+     1478
+    ],
+    [
+     "Mittlere Nordostwand",
+     66.67331,
+     -65.27355,
+     1681
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1478,
+    1681
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_NORTH_TOWER_WHISKY_GONZALES": {
+   "punkte": [
+    [
+     "Turnergletscher unter dem Nordostpfeiler",
+     66.67519,
+     -65.26832,
+     1111
+    ],
+    [
+     "Fuß des Nordostpfeilers",
+     66.67326,
+     -65.27239,
+     1417
+    ],
+    [
+     "Rissspuren am Pfeiler",
+     66.67317,
+     -65.27257,
+     1738
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1417,
+    1738
+   ]
+  },
+  "MM_NEU_ASGARD_SUEDGRAT": {
+   "punkte": [
+    [
+     "Turnergletscher südlich",
+     66.66757,
+     -65.28281,
+     1399
+    ],
+    [
+     "Fuß des Südgrats",
+     66.66894,
+     -65.28396,
+     1597
+    ],
+    [
+     "Schulter im Südgrat",
+     66.67027,
+     -65.28288,
+     1766
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1597,
+    1766
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_DIRECT_WEST_FACE": {
+   "punkte": [
+    [
+     "Paradegletscher unter der Westwand",
+     66.67206,
+     -65.29279,
+     1071
+    ],
+    [
+     "Fuß der Westwand",
+     66.6715,
+     -65.28661,
+     1343
+    ],
+    [
+     "Große Platten in Wandmitte",
+     66.67135,
+     -65.2849,
+     1662
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1343,
+    1662
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_BAVARIAN_DIRECT": {
+   "punkte": [
+    [
+     "Paradegletscher südwestlich",
+     66.66999,
+     -65.29333,
+     1263
+    ],
+    [
+     "Einstieg der Südwestwand",
+     66.6706,
+     -65.28719,
+     1339
+    ],
+    [
+     "Band in Wandmitte",
+     66.67074,
+     -65.28582,
+     1666
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1339,
+    1666
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_SENSORY_OVERLOAD": {
+   "punkte": [
+    [
+     "Gletscher unter der Nordwestwand",
+     66.67432,
+     -65.28956,
+     1022
+    ],
+    [
+     "Fuß des Nordwestpfeilers",
+     66.67246,
+     -65.28531,
+     1363
+    ],
+    [
+     "Biwak unter einem Dach",
+     66.67163,
+     -65.28341,
+     1705
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1363,
+    1705
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_RATATOSKR": {
+   "punkte": [
+    [
+     "Gletscher links der Nordwestwand",
+     66.67512,
+     -65.28437,
+     1073
+    ],
+    [
+     "Unterer Pfeiler links",
+     66.67266,
+     -65.28304,
+     1395
+    ],
+    [
+     "Wandlager unter der Steilwand",
+     66.67213,
+     -65.28276,
+     1642
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1395,
+    1642
+   ]
+  },
+  "MM_NEU_ASGARD_OSTWAND_SOLO": {
+   "punkte": [
+    [
+     "Gletscher unter der Ostwand",
+     66.66803,
+     -65.27023,
+     1440
+    ],
+    [
+     "Fuß der Ostwand",
+     66.66939,
+     -65.27555,
+     1604
+    ],
+    [
+     "Risse in Wandmitte",
+     66.67041,
+     -65.27949,
+     1796
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1604,
+    1796
+   ]
+  },
+  "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_SOUTH_FACE_ROUTE": {
+   "punkte": [
+    [
+     "Gletscher unter der Südwand",
+     66.66646,
+     -65.27815,
+     1356
+    ],
+    [
+     "Fuß der Südwand",
+     66.66883,
+     -65.28022,
+     1502
+    ],
+    [
+     "Trennung der Südwandrouten",
+     66.66989,
+     -65.28115,
+     1613
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1502,
+    1613
+   ]
+  },
+  "MM_NEU_ASGARD_NEVER_LAUGH": {
+   "punkte": [
+    [
+     "Caribou-Parade Zusammenfluss",
+     66.6661,
+     -65.28174,
+     1329
+    ],
+    [
+     "Einstieg am Südwandriss",
+     66.66861,
+     -65.28197,
+     1500
+    ],
+    [
+     "Langer Handriss",
+     66.67018,
+     -65.28212,
+     1717
+    ],
+    [
+     "Höchster Punkt des Südturms",
+     66.6713,
+     -65.2823,
+     2009
+    ]
+   ],
+   "enden": [
+    1500,
+    1717
+   ]
+  },
+  "MM_NEU_ASGARD_SCHWEIZER_ROUTE": {
+   "punkte": [
+    [
+     "Turnergletscher östlich",
+     66.66702,
+     -65.26431,
+     1151
+    ],
+    [
+     "Schnee- und Felsrippen",
+     66.66822,
+     -65.27564,
+     1481
+    ],
+    [
+     "Sattel zwischen den Türmen",
+     66.67191,
+     -65.2791,
+     1871
+    ],
+    [
+     "Höchster Punkt des Nordturms",
+     66.67275,
+     -65.27474,
+     2005
+    ]
+   ],
+   "enden": [
+    1481,
+    1871
+   ]
+  }
+ },
+ "wegpunkte_grund": "Von Hand nach den Höhen von ArcticDEM gesetzt: Gipfel auf den höchsten Punkt, Wandrouten auf ihre Bergseite, Türme des Asgard richtig herum",
+ "leichteste_frei_grund": {
+  "e04a062": "Die Route „Normalweg über die östlichen Schneegrate“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e04a062": 3
+ },
+ "offen_punkte": [
+  "Die Grenze ist von Hand durch die Täler gelegt, weil die vier Berge 27 km auseinander liegen. Das Stück hat 324 km² statt 519 km² wie in der Kartenliste. Zwischen Odin und Asgard läuft sie einmal über eine Scharte (1540 m), im Norden der Tête Blanche über einen Firnsattel (1749 m).",
+  "Höhen ganz aus ArcticDEM (2 m), gebaut mit 5 m Raster. Gipfel im Modell: Thor 1671 m (echt 1675), Asgard Nordturm 2005 (2015), Südturm 2009 (2011), Odin 2129 (2147), Tête Blanche 2137 (2156). Die Firnkappen sind im Modell niedriger, nichts wurde angehoben.",
+  "Mount Thor: In ArcticDEM fehlt ein Rechteck von rund 600 mal 400 m genau im nördlichen Teil der Westwand (nördlich des Gipfels, 66,5388 bis 66,5445 Nord). Dort stehen nur grobe 30-m-Höhen, die Wand war ein Hang von 55 Grad. Sie ist mit dem Schalter formen auf 84 Grad zusammengezogen, rund 700 m hoch. Lage der Wandkante, Wandhöhe und Form sind dort geschätzt. Der Teil unter dem Gipfel und südlich davon ist gemessen (1100 bis 1230 m steiler als 60 Grad).",
+  "Mount Thor: Am Rand dieses Lochs bleibt östlich des Gipfels eine falsche Stufe von rund 150 m (die groben Höhen liegen dort zu tief), und am Nordende der nachgeformten Wand eine dunkle Nische. Der Gipfel ist in Wahrheit kein Absatz über dem Nordgrat.",
+  "Mount Thor: Der Gipfel liegt 530 m westlich der Lage der Recherche, alle zehn Linien sind neu gesetzt. Midgard Serpent liegt jetzt links (nördlich) der Direkten Westwand und Aroma de Montserrat rechts (südlich), in der Recherche war das vertauscht. Die Linien in der Wand sind geschätzt, belegt ist nur die Reihenfolge.",
+  "Mount Asgard: Der Nordturm ist der östliche, größere Turm (66,67275 Nord, 65,27474 West), der Südturm der westliche (66,6713 Nord, 65,2823 West). In der Recherche lagen beide Türme 250 bis 400 m zu weit östlich, der Südturm auf dem Nordturm. Alle 18 Linien sind nach der Himmelsrichtung im Namen neu gesetzt und in der Wand geschätzt. Der Sattel liegt im Modell auf 1870 m statt 1780 m.",
+  "Mount Asgard: Die Gletscher am Wandfuß liegen im Modell auf 1000 bis 1150 m, die Recherche nennt 1130 bis 1280 m. Die Namen der Gletscher (Turner, Parade, Karibu) sind nicht nachgeprüft. Die Zustiege über den Gletscher sucht das Programm selbst, einige machen Umwege (Loki's Mischief, Whisky Gonzales).",
+  "Mount Odin: Die Große Rinne ist nirgends belegt. Sie liegt jetzt in der geraden Rinne der Südseite bei 65,421 West, die im Gelände durchgeht. Der Normalweg folgt der Recherche.",
+  "Mount Tête Blanche: Der Gipfel liegt 390 m südlich der Lage der Recherche. Der Sattel im Nordwestgrat liegt im Gelände auf 1782 m statt 1605 m. Der Vorgipfel Bastille liegt laut Landkarte am Ostende des Grats (66,7601 Nord, 65,0866 West, 1741 m), 1,3 km östlich der Lage der Recherche, der Versuch von 1965 ist deshalb kürzer.",
+  "Boden: Es gibt keinen Wald, Baumgrenze 0. Grün ist Tundra im Talboden bis 400 m. Firnlinie mit 1300 m angenommen. Gestein überall Granit und Gneis, fest (Stufe 1), obwohl die Recherche die Thor-Westwand als brüchig beschreibt.",
+  "Hütten und Notunterkünfte des Parks (Thor, Windy Lake, Summit Lake) fehlen in der Recherche und in den Daten der Landkarte, sie sind nicht eingetragen. Die Landkarte hat hier keine Wege."
+ ]
+}

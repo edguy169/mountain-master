@@ -152,7 +152,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
 | [ ] | 206.1 Saint Elias Mountains, Mount Vancouver | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 267.1 Wrangell Mountains | 2 | 366 | ArcticDEM 2 m |
-| [ ] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
+| [x] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
 | [ ] | 240.1 Baffin Island, Walker Citadel | 2 | 214 | ArcticDEM 2 m |
 | [ ] | 241.1 Baffin Island, Scott Island towers | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 270.1 Ellesmere Island, Barbeau Peak | 1 | 113 | ArcticDEM 2 m |
