@@ -1,0 +1,17 @@
+# Nacht, Liste K: Klettergärten weltweit
+
+Begonnen 24.12.2026, 22:19. Laufend ergänzt.
+
+## Vorbereitet
+- Das gemeinsame Programm konnte Klettergärten nur mit Höhen aus Bayern und den USA. Neu sind freie Höhen mit 1 m für Sachsen, Baden-Württemberg, Rheinland-Pfalz, Tschechien, England und Japan, Österreich jetzt auch mit 1 m.
+- Felsen ohne feine Höhen lassen sich aus Umriss, Höhe und Steilheit nachbauen.
+- `kletter.py` legt einen Klettergarten an und zeigt Felsen, Netze, Routen und Bilder.
+- Nordrhein-Westfalen und Polen sind von diesem Rechner aus nicht erreichbar.
+
+## Fertige Karten
+| Stück | Name | Felder | Routen | Anmerkung |
+|---|---|---|---|---|
+
+## Hängt
+
+## Entschieden ohne Rückfrage

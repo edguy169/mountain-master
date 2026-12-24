@@ -12,7 +12,7 @@ def anlegen(st,land=None,zu={}):
     s=laden.stueck_daten(st);key=str(st).replace('.','_')
     for k,f in laden._dateien().items():
         if str(json.load(open(f,encoding='utf8')).get('stueck'))==str(st):raise SystemExit('Das Stück %s hat schon eine Konfig: %s'%(st,f))
-    if s.get('art')=='Klettergarten':raise SystemExit('Klettergärten brauchen die Umrisse ihrer Felsen von Hand (felsen, wand, linien). Vorlage: landschaft/g8/konfig/massiv_148.json, Anleitung Abschnitt Klettergarten')
+    if s.get('art')=='Klettergarten':import kletter;return kletter.anlegen(st,zu)      # Umrisse der Felsen kommen danach von Hand dazu (kletter.py)
     b=json.loads(s['grenzen']) if isinstance(s['grenzen'],str) else s['grenzen'];la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;zi=laden.ziele({'stueck':st});ML=json.load(open(os.path.join(laden.P,'daten','massivliste.json'),encoding='utf8'));Z={z['id']:z for m in ML for z in (json.loads(m['ziele']) if isinstance(m['ziele'],str) else m['ziele']) if 'id' in z}
     nr=s['massivliste'];nr=json.loads(nr) if isinstance(nr,str) else nr;hoehen=zu.pop('hoehen',None) or quellen.vorschlag(*b);hoehen=[hoehen] if isinstance(hoehen,str) else hoehen;fein=hoehen[0]!='copernicus'
     R={}

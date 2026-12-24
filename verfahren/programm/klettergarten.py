@@ -1,5 +1,5 @@
 """Klettergarten (REGELN Abschnitt 7): Felsen aus dem Laserscan (1 m) mit eigenem feinem Wandnetz, dazu ein kleines Stück echter Umgebung.
-Der Laserscan kommt vom USGS (Schalter laserscan: Adressen der Kacheln) oder sonst aus Bayern (DGM1). Aufgerufen, wenn die Konfig felsen hat.
+Der Laserscan kommt vom USGS (Schalter laserscan: Adressen der Kacheln), aus den Dateien in quellen/ (Schalter scan_quellen: Namen) oder sonst aus Bayern (DGM1). Aufgerufen, wenn die Konfig felsen hat.
   python3 klettergarten.py KARTE laden    Höhen, Bild, OSM, Gebiet und Einheiten nach ~/mm_arbeit/SCHLUESSEL/
   python3 klettergarten.py KARTE wege     die Wege zwischen den Felsen als eigene Einheiten
 Koordinaten in der Konfig: Meter nach Osten und Norden vom Nullpunkt des Felsens. Im Raster wie überall x nach Osten, y nach Süden."""
@@ -30,12 +30,47 @@ def bayern(kx,ky):
         if r is None or r.status_code!=200:return None
         open(f+'.teil','wb').write(r.content);os.replace(f+'.teil',f)
     with rasterio.open(f) as d:z=d.read(1).astype('f4');z[z<-100]=np.nan;assert abs(d.transform.c-kx*1000)<.01 and abs(d.transform.f-(ky+1)*1000)<.01,(f,d.transform);return z
+def quelle(kx,ky):
+    """eine Kachel (1 km, 1 m) im Netz der Karte aus den Höhenquellen unter scan_quellen (Dateien in quellen/, die beste zuerst, jede weitere füllt Lücken), dazu nachgebaute Felsen"""
+    import importlib;from pyproj import Transformer;from rasterio.transform import from_origin
+    K=kon();e=K['epsg'];Z=None;TI=Transformer.from_crs(e,4326,always_xy=True);E=[TI.transform(x,y) for x in (kx*1000-65,kx*1000+1065) for y in (ky*1000-65,ky*1000+1065)];B=(min(q[1] for q in E),min(q[0] for q in E),max(q[1] for q in E),max(q[0] for q in E))
+    for n in K['scan_quellen']:
+        o=os.path.expanduser('~/mm_daten/scan_1m/');os.makedirs(o,exist_ok=True);f=o+'%s_%d_%d_%d.npy'%(n,e,kx,ky)
+        if not os.path.exists(f):a=np.asarray(importlib.import_module('quellen.'+n).hoehen(B,e,from_origin(kx*1000-60,ky*1000+1060,1,1),(1120,1120),1,None,**(dict(K=dict(felsen=1)) if n=='copernicus' else {})),'f4')[60:-60,60:-60];np.save(f+'.teil.npy',a);os.replace(f+'.teil.npy',f)
+        a=np.load(f);Z=a if Z is None else np.where(np.isnan(Z),a,Z)
+        if np.isfinite(Z).all():break
+    return Z
+def nachbauen(Z,x0,y1):
+    """Felsen ohne Laserscan (Schalter nachbau): aus Umriss, Höhe und Steilheit geformt und in die Umgebung gestellt. Umriss als [[lat, lon], ...]. hoehe_m über dem Fuß oder z_oben, steil_grad (80), rau_m (1,2: wie unregelmäßig die
+    Wände sind), oben_m (3: wie weit die Kante oben gerundet ist), kuppe_m (0: wie viel höher die Mitte ist), boden_m (30: so weit um den Fels gilt der Boden der Umgebung, grobe Höhen haben den Fels verschmiert)"""
+    from pyproj import Transformer;import bau as BA
+    T=Transformer.from_crs(4326,kon()['epsg'],always_xy=True)
+    for nr,f in enumerate(kon().get('nachbau',[])):
+        c=np.array([T.transform(q[1],q[0]) for q in f['umriss']]);bm=int(f.get('boden_m',30));rd=bm+90      # immer im selben Fenster um den Fels gerechnet, gleich aus welcher Kachel
+        a0,a1,b0,b1=math.floor(c[:,0].min())-rd,math.ceil(c[:,0].max())+rd,math.floor(c[:,1].min())-rd,math.ceil(c[:,1].max())+rd
+        if a1<=x0 or a0>=x0+Z.shape[1] or b1<=y1-Z.shape[0] or b0>=y1:continue
+        G=grund(a0,b0,a1,b1);m=np.zeros(G.shape,'u1');cv2.fillPoly(m,[np.round(np.stack([c[:,0]-a0-.5,b1-c[:,1]-.5],1)*8).astype(np.int32)],1,shift=3);m=m>0;aussen=ndi.distance_transform_edt(~m)
+        w=(aussen>bm).astype('f4');s=18.;N=ndi.gaussian_filter(w,s);bo=ndi.gaussian_filter(np.where(w>0,G,0),s)/np.maximum(N,1e-4);weit=N<2e-3
+        if weit.any():ix=ndi.distance_transform_edt(weit,return_distances=False,return_indices=True);bo=ndi.gaussian_filter(bo[ix[0],ix[1]],6)
+        g=np.clip((aussen-bm*.4)/(bm*.6),0,1);boden=bo*(1-g)+G*g;yy,xx=np.mgrid[0:G.shape[0],0:G.shape[1]];X=(xx+a0)*1.;Y=(b1-yy)*1.;ra=float(f.get('rau_m',1.2));n1=BA.rausch(X/11.,Y/11.,31+nr)-.5;n2=BA.rausch(X/4.5,Y/4.5,77+nr)-.5
+        d=ndi.distance_transform_edt(m)+2*ra*(1.4*n1+.6*n2)*m;fuss=float(np.median(boden[m]));h=float(f['z_oben'])-fuss if f.get('z_oben') else float(f['hoehe_m']);tief=ndi.distance_transform_edt(m);mitte=tief/max(tief.max(),1)
+        oben=fuss+h-float(f.get('kuppe_m',0))*(1-mitte)+ra*1.5*n1;q=float(f.get('oben_m',3));wand=boden+np.maximum(d,0)*math.tan(math.radians(float(f.get('steil_grad',80))));k=np.clip((oben-wand)/q,-1,1);form=np.where(oben-wand>q,wand,np.where(wand-oben>q,oben,(oben+wand)/2-q*(1+k*k)/4))
+        neu=np.where(m,np.maximum(form,boden),boden);i0,i1,j0,j1=max(b0,y1-Z.shape[0]),min(b1,y1),max(a0,x0),min(a1,x0+Z.shape[1]);t=Z[y1-i1:y1-i0,j0-x0:j1-x0];A=aussen[b1-i1:b1-i0,j0-a0:j1-a0];n=neu[b1-i1:b1-i0,j0-a0:j1-a0];t[:]=np.where(A<=bm,np.where(A<=0,np.maximum(n,t if f.get('nur_heben') else -1e9),n),t)
+    return Z
+def grund(x0,y0,x1,y1):
+    """Höhen aus scan_quellen ohne nachgebaute Felsen"""
+    Z=np.full((y1-y0,x1-x0),np.nan,'f4')
+    for kx in range(x0//1000,(x1-1)//1000+1):
+        for ky in range(y0//1000,(y1-1)//1000+1):
+            k=quelle(kx,ky);a0,a1=max(x0,kx*1000),min(x1,kx*1000+1000);b0,b1=max(y0,ky*1000),min(y1,ky*1000+1000);Z[y1-b1:y1-b0,a0-x0:a1-x0]=k[(ky+1)*1000-b1:(ky+1)*1000-b0,a0-kx*1000:a1-kx*1000]
+    return Z
 def fein(x0,y0,x1,y1):
     """Laserscan des USGS (3DEP, 1 m) als Raster, Zelle (i,j) hat ihre Mitte bei x0+j+.5, y1-i-.5. Die Kacheln (10 km) liegen in ~/mm_daten/usgs_1m/, welche gelten, steht in der Konfig unter laserscan (die erste hat Vorrang)"""
     import rasterio
     from rasterio.windows import Window
     x0,y0,x1,y1=[int(round(v)) for v in (x0,y0,x1,y1)];Z=np.full((y1-y0,x1-x0),np.nan,'f4')
-    if not kon().get('laserscan'):
+    if kon().get('scan_quellen'):Z=nachbauen(grund(x0,y0,x1,y1),x0,y1)
+    elif not kon().get('laserscan'):
         for kx in range(x0//1000,(x1-1)//1000+1):
             for ky in range(y0//1000,(y1-1)//1000+1):
                 k=bayern(kx,ky)

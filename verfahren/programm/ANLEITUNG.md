@@ -106,9 +106,20 @@ Was in der Konfig steht, geht vor. Zwei zugleich: `"landschaft": ["grob","vulkan
 | Namen | `namen`, `namen_dazu`, `namen_umschrift`, `namen_umkreis_m` |
 | Nadeln aus dem Laserscan (USA) | `hoehen`: `["usa_1m","usa"]` mit `laserscan` (Namen der Kacheln, je 300 MB), `nadeln` (schmale Spitzen nicht wegmitteln), `waende` mit `art`: `nadel` (ein Netz rundherum). Vorlage `konfig/massiv_76.json` |
 | Einzelfälle | `eis_dazu` (Eisrinne, die im Gletscherarchiv fehlt), `osm_ohne` (Weg der Landkarte, der in Wahrheit Kletterei ist), `spalten_hoechstens`, `wand_teile` (Teil einer großen Wand mit eigenem Wert), `ohne_waende` (Gebiet ohne eigene Wandnetze), `wand_osm_gipfel`, `route_korrektur`, `orte_ohne`, `eisgefahr_recherche` (false) |
-| Klettergarten | `felsen`, `linien`, `laserscan`, `punktwolke`, `scan_flicken`, `wege_zwischen`, `weg_breite_m`, `weg_stueck_m`, `weg_einheit_m`, `streifen_m`, `netz_m`, `feld_min_m`, `griffe_passend`, `gelaende_heben` (false, wenn an niedrigen Felsen Felder zu schmal werden), `orte_lage`, `maske_ansicht_teiler` |
+| Klettergarten | `felsen`, `linien`, `laserscan` (USA), `scan_quellen` (Namen aus quellen/), `nachbau`, `punktwolke`, `scan_flicken`, `wege_zwischen`, `weg_breite_m`, `weg_stueck_m`, `weg_einheit_m`, `streifen_m`, `netz_m`, `feld_min_m`, `griffe_passend`, `gelaende_heben` (false, wenn an niedrigen Felsen Felder zu schmal werden), `orte_lage`, `maske_ansicht_teiler` |
 
 Wie ein Schalter genau aussieht, steht am Anfang der Datei, die ihn liest: `grep -ln SCHALTER *.py`. Ein Beispiel findet `grep -l SCHALTER ../konfig/*.json`.
+
+## Klettergarten Schritt für Schritt
+Vorlagen mit Umrissen und Routen: `landschaft/g8/konfig/massiv_152.json` (Granit, einzeln stehende Türme) und `massiv_148.json` (Sandsteinwände). Erklärt sind alle Schalter in `klettergarten.py`.
+1. `python3 neu.py STUECK` legt die Konfig an: je Recherchedatei ein Fels mit Nullpunkt, alle Routen unter `linien`, dazu die feinste freie Höhenquelle unter `scan_quellen`. Alle Koordinaten sind Meter vom Nullpunkt (Ost, Nord).
+2. `python3 kletter.py KARTE karte FELS aus.jpg 150` zeigt den Laserscan von oben mit Meternetz, Landkarte und Wegpunkten. Liegt der Fels woanders, `nullpunkt` ändern (auch `gipfel` lat, lon). `kletter.py KARTE osm FELS 300` nennt Felsen und Kletterpunkte der Landkarte.
+3. `fuss` (Fußlinie, der Fels liegt LINKS der Laufrichtung) und `oben` (je Fußpunkt ein Punkt an der Oberkante) eintragen, bei freien Türmen `rund`. Hat ein Fels mehrere Wände: `teile`. Mit `karte` und `netz` ansehen, bis die Säulen sauber von unten nach oben laufen und sich nicht kreuzen.
+4. Je Route `bei` (Meter vom Nullpunkt, ein Punkt genügt meist) unter `linien`.
+5. `kletter.py KARTE wege NAME=LON,LAT|LON,LAT` und die Namen in `wege_zwischen` eintragen. Alle Felsen einer Karte müssen am Ende ein zusammenhängendes Stück sein.
+6. `karte.py KARTE`, danach `kletter.py KARTE routen ORDNER`, `kletter.py KARTE foto ...`, `kletter.py KARTE stoert`.
+
+**Kein Laserscan, oder er hat den Fels gelöscht:** Schalter `nachbau` (Umriss in lat, lon, Höhe, Steilheit, siehe `nachbauen()` in `klettergarten.py`). Umriss aus der Landkarte, Höhe und Form aus der Recherche. Dann wie oben weiter, die Karte nennt es unter `offen_punkte`.
 
 ## Neue Höhenquelle
 

@@ -6,11 +6,14 @@ from rasterio.warp import Resampling
 from rasterio.merge import merge
 from scipy import ndimage as ndi
 from quellen.basis import d
-def roh(B,epsg,ziel,form,art=Resampling.cubic_spline):
-    m=.02;fs=[rasterio.open(f) for f in d.copernicus(B[0]-m,B[1]-m,B[2]+m,B[3]+m)];a,at=merge(fs,bounds=(B[1]-m,B[0]-m,B[3]+m,B[2]+m));return d.auf(a[0],'EPSG:4326',at,ziel,epsg,form,None,art)
+def roh(B,epsg,ziel,form,art=Resampling.cubic_spline,genau=False):
+    """genau: Ausschnitt genau auf den Zellen des Originals. Ohne das rückt merge das Bild um bis zu eine halbe Zelle (15 m), je Ausschnitt anders"""
+    m=.02;fs=[rasterio.open(f) for f in d.copernicus(B[0]-m,B[1]-m,B[2]+m,B[3]+m)];b=(B[1]-m,B[0]-m,B[3]+m,B[2]+m)
+    if genau and fs:t=fs[0].transform;x=lambda v:t.c+round((v-t.c)/t.a)*t.a;y=lambda v:t.f+round((v-t.f)/t.e)*t.e;b=(x(b[0]),y(b[1]),x(b[2]),y(b[3]))
+    a,at=merge(fs,bounds=b);return d.auf(a[0],'EPSG:4326',at,ziel,epsg,form,None,art)
 def hoehen(B,epsg,ziel,form,res,da=None,K={}):
     if K.get('hoehen')=='copernicus_wand' or K.get('wandform') is not None:return roh(B,epsg,ziel,form,Resampling.cubic).astype('f4')      # wandform.py glättet selbst
-    z=roh(B,epsg,ziel,form)
+    z=roh(B,epsg,ziel,form,genau=bool(K.get('felsen')))
     for q in K.get('loecher',[]):z=loch(z,q,ziel,K)
     return ndi.gaussian_filter(z,7.5/res).astype('f4')
 def loch(z,q,ziel,K):
