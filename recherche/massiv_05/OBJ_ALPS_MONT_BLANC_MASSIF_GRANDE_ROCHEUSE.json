@@ -66,11 +66,11 @@
    "name": "Jardin-Grat (Ostgrat) über die Aiguille du Jardin zur Grande Rocheuse",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1926,
+   "vor_1963": true,
+   "erstbegeher": "Armand Charlet, André Jacquemart und G. de Longchamp am 19. August 1926 (Arête du Jardin)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "D- (SummitPost), IV an 2 Stellen, meist III und II, 8 bis 10 Stunden",
    "grad_uiaa": "Fels IV, Eis 35 Grad, geschätzt",
    "wert_fels": 4,
@@ -161,14 +161,21 @@
    "quellen": [
     "https://summitpost.org/mountain/709886",
     "https://fatmap.com/routeid/33577",
-    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347"
+    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/les_courtes_traverse-62347",
+    "https://wikimonde.com/article/Aiguille_Verte",
+    "https://skietnaviguerensemble.fr/blog/aiguille-verte-voies-histoire/",
+    "https://en.wikipedia.org/wiki/Aiguille_du_Jardin"
    ],
    "gesucht": [
     "Grande Rocheuse 4102 Mont Blanc massif first ascent route Aiguille Verte Aiguille du Jardin Arête Rochefort Grande Rocheuse traverse",
     "Grande Rocheuse Grandes Rocheuses Aiguille du Jardin Courtes Argentière hut Whymper couloir Talèfre normal route description",
-    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir"
+    "refuges.info Refuge du Couvercle 2687 coordonnées Lon Lat Glacier de Talèfre Aiguille Verte Whymper couloir",
+    "Aiguille du Jardin arête est première ascension 1904 Fontaine Ravanel Grande Rocheuse arête du Jardin intégrale histoire",
+    "couloir Rocheuse-Jardin Col Armand Charlet première ascension 22 septembre 1924 Armand Charlet Georges Simond",
+    "Aiguille du Jardin couloir Armand Charlet première ascension versant sud Talèfre année"
    ],
-   "offen": "Der Dateneintrag nennt 1895 und eine Überschreitung Aiguille Verte, Grande Rocheuse, das ist nicht belegt. SummitPost nennt als Sommerroute den Jardin-Grat (Ostgrat), IV an zwei Stellen, 450 Höhenmeter bis zur Aiguille du Jardin und von dort 300 Höhenmeter (was damit gemeint ist, bleibt unklar, weil die Grande Rocheuse nur etwa 70 m höher liegt). Die Linie und der Beginn des Grats sind aus dem Höhengitter geschätzt (Fuß auf 3578 m aus 4035 minus 450), das Gitter liest hier bis 250 m zu tief. Datum und Erstbegeher des Grats sind nicht gefunden, der Gipfel selbst wurde nach SummitPost am 17. September 1865 erstbestiegen. Fatmap nennt für Jardin und zurück zur Rocheuse etwa 1,5 Stunden."
+   "offen": "Der Dateneintrag nennt 1895 und eine Überschreitung Aiguille Verte, Grande Rocheuse, das ist nicht belegt. SummitPost nennt als Sommerroute den Jardin-Grat (Ostgrat), IV an zwei Stellen, 450 Höhenmeter bis zur Aiguille du Jardin und von dort 300 Höhenmeter (was damit gemeint ist, bleibt unklar, weil die Grande Rocheuse nur etwa 70 m höher liegt). Die Linie und der Beginn des Grats sind aus dem Höhengitter geschätzt (Fuß auf 3578 m aus 4035 minus 450), das Gitter liest hier bis 250 m zu tief. Fatmap nennt für Jardin und zurück zur Rocheuse etwa 1,5 Stunden. Nachtrag 1963. Erste Begehung der Arête du Jardin am 19. August 1926. Einzelne Quellen nennen 1924. Teile des Grats beging schon die Erstbesteigung der Aiguille du Jardin 1904 von der Grande Rocheuse aus. Der Gipfel selbst wurde nach SummitPost am 17. September 1865 erstbestiegen.",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_GRANDE_ROCHEUSE_LEICHTESTER_WEG",
