@@ -1,0 +1,508 @@
+{
+ "nr": 111,
+ "name": "Oregon Cascades, Mount Jefferson",
+ "ordner": "massiv_111_oregon_cascades_mount_jefferson",
+ "stueck": "143.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  111
+ ],
+ "landschaft": [
+  "sierra",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa",
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2000,
+ "schneegrenze": 2500,
+ "hauptwind_grad": 259,
+ "res": 4,
+ "bild_res": 8,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ],
+  "gebiete": [
+   {
+    "name": "Brüchiger Gipfelturm",
+    "gestein": "Andesit",
+    "fest": 3,
+    "umkreis": [
+     44.6743,
+     -121.7996,
+     450
+    ],
+    "z": [
+     3000,
+     3250
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Jefferson",
+   "lat": 44.6743,
+   "lon": -121.79957,
+   "z": 3199,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_JEFFERSON",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "orte_korrektur": {
+  "Jefferson Park": {
+   "lat": 44.7067,
+   "lon": -121.8108,
+   "z": 1793
+  },
+  "Shale Lake": {
+   "lat": 44.6374,
+   "lon": -121.8166,
+   "z": 1794
+  },
+  "Red Saddle": {
+   "lat": 44.6731,
+   "lon": -121.7993,
+   "z": 3123
+  },
+  "Biwakplätze an der Moräne unter dem Jefferson Park Glacier": {
+   "lat": 44.6878,
+   "lon": -121.8055,
+   "z": 2437
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_JEFFERSON_SOUTH_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Shale Lake",
+     44.6374,
+     -121.8166,
+     1794
+    ],
+    [
+     "Pfadspuren über dem See",
+     44.6431,
+     -121.814,
+     1880
+    ],
+    [
+     "Grat der Südflanke über den Matten",
+     44.64763,
+     -121.81367,
+     1999
+    ],
+    [
+     "Rücken über den Matten",
+     44.6525,
+     -121.8123,
+     2159
+    ],
+    [
+     "Rücken unter dem Südgrat",
+     44.6562,
+     -121.8073,
+     2301
+    ],
+    [
+     "Vereinigung mit dem Südwestgrat auf dem Südgrat",
+     44.65904,
+     -121.8027,
+     2406
+    ],
+    [
+     "Südgrat über der Vereinigung",
+     44.66188,
+     -121.79916,
+     2507
+    ],
+    [
+     "Südgrat in der Mitte",
+     44.66478,
+     -121.80066,
+     2626
+    ],
+    [
+     "Südgrat unter dem Gipfelaufbau",
+     44.6682,
+     -121.80064,
+     2806
+    ],
+    [
+     "Ende des Gratstücks vor dem Felsriegel",
+     44.6709,
+     -121.80048,
+     2988
+    ],
+    [
+     "Rechts am Felsriegel",
+     44.672,
+     -121.7998,
+     3062
+    ],
+    [
+     "Red Saddle",
+     44.6731,
+     -121.7993,
+     3123
+    ],
+    [
+     "Schneequerung in der Westflanke",
+     44.6742,
+     -121.8003,
+     3130
+    ],
+    [
+     "Nordende des Gipfelturms",
+     44.6748,
+     -121.7998,
+     3143
+    ],
+    [
+     "Gipfel Mount Jefferson",
+     44.67431,
+     -121.79958,
+     3200
+    ]
+   ],
+   "enden": [
+    2406,
+    2806,
+    2988,
+    3123,
+    3130,
+    3143
+   ]
+  },
+  "ROUTE_MOUNT_JEFFERSON_JEFFERSON_PARK_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Jefferson Park",
+     44.7067,
+     -121.8108,
+     1793
+    ],
+    [
+     "Climber's Trail 1",
+     44.70499,
+     -121.81008,
+     1794
+    ],
+    [
+     "Climber's Trail 2",
+     44.7035,
+     -121.80956,
+     1823
+    ],
+    [
+     "Climber's Trail 3",
+     44.70106,
+     -121.80865,
+     1879
+    ],
+    [
+     "Climber's Trail 4",
+     44.69892,
+     -121.80917,
+     1963
+    ],
+    [
+     "Climber's Trail 5",
+     44.69729,
+     -121.80848,
+     2016
+    ],
+    [
+     "Climber's Trail 6",
+     44.69583,
+     -121.80931,
+     2082
+    ],
+    [
+     "Climber's Trail 7",
+     44.69502,
+     -121.80977,
+     2127
+    ],
+    [
+     "Climber's Trail 8",
+     44.69213,
+     -121.81012,
+     2259
+    ],
+    [
+     "Climber's Trail 9",
+     44.6912,
+     -121.80844,
+     2297
+    ],
+    [
+     "Ende des Climber's Trail",
+     44.68989,
+     -121.80696,
+     2365
+    ],
+    [
+     "Moräne am Ostrand des Gletschers",
+     44.689,
+     -121.8065,
+     2392
+    ],
+    [
+     "Gletscherrand",
+     44.6872,
+     -121.8061,
+     2436
+    ],
+    [
+     "Unterer Jefferson Park Glacier",
+     44.6845,
+     -121.805,
+     2540
+    ],
+    [
+     "Bergschrund unter dem Mohler Tooth",
+     44.6813,
+     -121.803,
+     2726
+    ],
+    [
+     "Sattel am Kopf des Gletschers",
+     44.68109,
+     -121.80063,
+     2859
+    ],
+    [
+     "Messergrat in der Mitte",
+     44.67965,
+     -121.80081,
+     2955
+    ],
+    [
+     "Ende des Messergrats",
+     44.67779,
+     -121.80047,
+     3090
+    ],
+    [
+     "Fuß des Gipfelturms von Norden",
+     44.6752,
+     -121.7996,
+     3129
+    ],
+    [
+     "Gipfel Mount Jefferson",
+     44.67431,
+     -121.79958,
+     3200
+    ]
+   ],
+   "enden": [
+    2436,
+    2726,
+    2859,
+    3090,
+    3129
+   ]
+  },
+  "ROUTE_MOUNT_JEFFERSON_NORTH_RIDGE": {
+   "punkte": [
+    [
+     "Jefferson Park",
+     44.7067,
+     -121.8108,
+     1793
+    ],
+    [
+     "Climber's Trail 1",
+     44.70499,
+     -121.81008,
+     1794
+    ],
+    [
+     "Climber's Trail 2",
+     44.7035,
+     -121.80956,
+     1823
+    ],
+    [
+     "Climber's Trail 3",
+     44.70106,
+     -121.80865,
+     1879
+    ],
+    [
+     "Climber's Trail 4",
+     44.69892,
+     -121.80917,
+     1963
+    ],
+    [
+     "Climber's Trail 5",
+     44.69729,
+     -121.80848,
+     2016
+    ],
+    [
+     "Climber's Trail 6",
+     44.69583,
+     -121.80931,
+     2082
+    ],
+    [
+     "Climber's Trail 7",
+     44.69502,
+     -121.80977,
+     2127
+    ],
+    [
+     "Climber's Trail 8",
+     44.69213,
+     -121.81012,
+     2259
+    ],
+    [
+     "Climber's Trail 9",
+     44.6912,
+     -121.80844,
+     2297
+    ],
+    [
+     "Schneefelder unter dem Jefferson Park Glacier",
+     44.691,
+     -121.8065,
+     2346
+    ],
+    [
+     "Einstieg auf den Nordgrat",
+     44.6883,
+     -121.80194,
+     2546
+    ],
+    [
+     "Nordgrat unten",
+     44.68686,
+     -121.80111,
+     2646
+    ],
+    [
+     "Nordgrat in der Mitte",
+     44.68494,
+     -121.80091,
+     2688
+    ],
+    [
+     "Nordgrat über der Mitte",
+     44.68253,
+     -121.80065,
+     2830
+    ],
+    [
+     "Sattel am Kopf des Jefferson Park Glacier",
+     44.68109,
+     -121.80063,
+     2859
+    ],
+    [
+     "Schmaler Grat in der Mitte",
+     44.67965,
+     -121.80081,
+     2955
+    ],
+    [
+     "Grathöhe nördlich des Gipfels",
+     44.67779,
+     -121.80047,
+     3090
+    ],
+    [
+     "Fuß des Gipfelturms von Norden",
+     44.6752,
+     -121.7996,
+     3129
+    ],
+    [
+     "Gipfel Mount Jefferson",
+     44.67431,
+     -121.79958,
+     3200
+    ]
+   ],
+   "enden": [
+    2546,
+    2688,
+    2859,
+    3090,
+    3129
+   ]
+  }
+ },
+ "wegpunkte_grund": "Südgrat nach SummitPost (vom Shale Lake nach Nordosten, Grat auf rund 2400 m erreicht) auf den Rücken gelegt, der vom Red Saddle gerade nach Süden zieht. Zustieg von Norden auf den Climber's Trail der Landkarte gelegt. Gratpunkte auf die Kammlinie des Höhenmodells.",
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "gras_bis": 2350,
+  "eis_heute": false
+ },
+ "offen_punkte": [
+  "Gestein: Der Berg ist ein alter, stark abgetragener Vulkan aus Andesit und Dazit (https://www.usgs.gov/volcanoes/mount-jefferson). Die Festigkeit brüchig und am Gipfelturm sehr brüchig folgt der Recherche, der Umriss des Gipfelturms ist geschätzt.",
+  "Baumgrenze 2000 m: aus dem Satellitenbild abgelesen (Jefferson Park auf 1790 m ist noch locker bewaldet), eine Zahl aus der Literatur wurde nicht gefunden.",
+  "Schneegrenze 2500 m: geschätzt nach der mittleren Höhe der Gletscher im Archiv.",
+  "Gletscher: Umrisse aus dem Gletscherarchiv, nicht auf das heutige, kleinere Eis beschnitten, weil der ältere Umriss besser zur Zeit des Spiels passt.",
+  "Südgrat: In der Recherche lag die Linie auf dem westlichen Rücken über dem Milk Creek. Nach https://summitpost.org/south-ridge/155790 führt die Pfadspur vom Shale Lake nach Nordosten und erreicht den Südgrat auf rund 2400 m. Gelegt auf den Rücken, der vom Red Saddle gerade nach Süden und dann zum Shale Lake hinunterzieht. Die genaue Pfadspur ist geschätzt.",
+  "Red Saddle: auf den Kamm südlich des Gipfelturms gesetzt (3123 m im Gelände, Recherche 3140 m). Die Höhen sind am Gipfel nur auf 10 m genau, der Sattel selbst ist darin nicht zu erkennen. Schneequerung und Nordende des Turms sind geschätzt.",
+  "Jefferson Park: In der Recherche auf 1738 m am Hang unter dem Park. Gesetzt auf die Wiese südlich des Scout Lake (1793 m), wo der Climber's Trail der Landkarte beginnt. Der Zustieg beider Nordrouten folgt diesem Steig.",
+  "Biwakplätze unter dem Jefferson Park Glacier: In der Recherche auf dem Eis. Gesetzt auf die Moräne am Ostrand des Gletschers auf rund 2440 m, die Stelle ist geschätzt.",
+  "Jefferson Park Glacier und Nordgrat: Sattel am Kopf des Gletschers und schmaler Grat nach https://summitpost.org/jefferson-park-glacier/159096 und der Beschreibung der Mountaineers (Sattel zwischen dem Hauptgipfel und einem Vorkopf im Norden, dann der schmale Grat nach Süden). Die Punkte liegen auf der Kammlinie des Höhenmodells, Bergschrund und Lage des Mohler Tooth sind geschätzt.",
+  "Satellitenbild: von Hand fünf Aufnahmen aus den Sommern 2017 bis 2020 gewählt, alle vor dem Lionshead-Feuer vom September 2020. Die neueren Bilder zeigen den verbrannten Wald im Norden und Osten braun, die Karte hätte dort Schutt statt Wald. Die Brandfläche des Whitewater-Feuers von 2017 im Nordwesten und ältere Brandflächen im Südosten bleiben zum Teil als Schutt oder Wiese stehen.",
+  "Höhen: Im Norden und Osten läuft bei rund 121,797 Grad West eine Naht zwischen neuem Laserscan und älteren 10-m-Höhen von Norden nach Süden über den Whitewater Glacier. Die Stufe ist meist 3 bis 8 m, auf dem Gletscher bis 30 m hoch (das Eis ist zwischen beiden Messungen eingesunken). Keine Route kreuzt sie. Südlich von rund 44,679 Grad gibt es nur die älteren 10-m-Höhen, der Gipfelturm und der Red Saddle sind darin nur grob abgebildet."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "bild_aufnahmen": [
+  "S2A_10TEQ_20170722_0_L2A",
+  "S2B_10TEQ_20180821_1_L2A",
+  "S2A_10TEQ_20180905_1_L2A",
+  "S2B_10TEQ_20190826_1_L2A",
+  "S2B_10TEQ_20200810_1_L2A",
+  "S2A_10TFQ_20170722_0_L2A",
+  "S2B_10TFQ_20190826_1_L2A",
+  "S2A_10TFQ_20200726_1_L2A"
+ ]
+}
