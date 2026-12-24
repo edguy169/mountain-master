@@ -243,5 +243,44 @@
   [
    "Monte Disgrazia"
   ]
+ ],
+ "einheit_prom": 120,
+ "einheit_gross": 90,
+ "wegpunkte_korrektur": [
+  {
+   "name": "Einstieg am Spigolo",
+   "z": 2811,
+   "lat": 46.2879,
+   "lon": 9.5992,
+   "grund": "Lage der Recherche liegt am Gipfel des Cengalo, der Grat steht 400 m weiter südlich. Hier auf der Gratschneide bei dieser Höhe"
+  },
+  {
+   "name": "Schlüsselstelle",
+   "z": 2930,
+   "lat": 46.2899,
+   "lon": 9.59968,
+   "grund": "Lage der Recherche liegt am Gipfel des Cengalo, der Grat steht 400 m weiter südlich. Hier auf der Gratschneide bei dieser Höhe"
+  },
+  {
+   "name": "Diedro Nero",
+   "z": 3010,
+   "lat": 46.2908,
+   "lon": 9.6001,
+   "grund": "Lage der Recherche liegt am Gipfel des Cengalo, der Grat steht 400 m weiter südlich. Hier auf der Gratschneide bei dieser Höhe"
+  },
+  {
+   "name": "Punta Angela",
+   "z": 3215,
+   "lat": 46.29184,
+   "lon": 9.60056,
+   "grund": "Lage der Recherche liegt am Gipfel des Cengalo, der Grat steht 400 m weiter südlich. Hier auf der Gratschneide bei dieser Höhe"
+  },
+  {
+   "name": "Rifugio Marco e Rosa, Ende der Überschreitung",
+   "z": 3609,
+   "lat": 46.374694,
+   "lon": 9.913106,
+   "grund": "Lage der Hütte nach OpenStreetMap"
+  }
  ]
 }

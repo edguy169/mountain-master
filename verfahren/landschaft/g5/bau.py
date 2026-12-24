@@ -410,7 +410,8 @@ class Massiv:
             i=int(np.clip(round(y/res),0,s.ny-1));j=int(np.clip(round(x/res),0,s.nx-1));zg=float(s.z[i,j])
             if s.W and not gel:
                 d,k=baum.query([x,y,z*3])
-                if d<60 or (s.maske[i,j] and not s.aus[i,j]):return int(WF[k]),(float(WX[k]),float(WY[k]),float(WZ[k])),(int(WI[k]),int(WU[k]))
+                genau=suchen and abs(zg-z)<12 and not s.maske[i,j] and not s.aus[i,j]      # der Punkt liegt genau auf dem Gelände und dort ist kein Netz: das Gelände gilt, nicht die Wand daneben (aus G4)
+                if (d<60 and not genau) or d<8 or (s.maske[i,j] and not s.aus[i,j]):return int(WF[k]),(float(WX[k]),float(WY[k]),float(WZ[k])),(int(WI[k]),int(WU[k]))
             return int(s.feld_bei(i,j)),(x,y,zg),None
         alle=[];folgen=[];s.raus=getattr(s,'raus',[]);s.verschoben=[];suchen=bool(s.einheit)
         def eigen(x,y):      # liegt der Punkt im Gelaende dieser Einheit?
@@ -432,6 +433,7 @@ class Massiv:
                 # leichte Abschnitte (Gletscher, Hang, Weg, hoechstens 2) suchen sich den leichtesten Weg ueber die Felder, eine gerade Linie liefe quer ueber jede Stufe
                 j0,j1=int(np.searchsorted(ende,i0+1e-6)),int(np.searchsorted(ende,i1-1e-6));q_=ab[min(j0,len(ab)-1):min(j1,len(ab)-1)+1]
                 leicht=gel or (suchen and max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_)<=2)
+                eng=leicht and not gel and math.hypot(x1-x0,y1-y0)<=190.;leicht&=not eng      # die Punkte liegen schon dicht auf einem Weg, der dem Gelände folgt (wegpunkte.py): gerade verbinden, sonst sucht sich jedes Stück einen Umweg um ein Wandnetz
                 m=max(2,int(math.sqrt((x1-x0)**2+(y1-y0)**2+(z1-z0)**2)/6));lauf=[]
                 for q in range(m+1):
                     x,y,z=x0+(x1-x0)*q/m,y0+(y1-y0)*q/m,z0+(z1-z0)*q/m
@@ -452,7 +454,7 @@ class Massiv:
                             t_=ta+(tb-ta)*n_/max(len(st_)-1,1);S['ket'].append(f);S['tk'].append(t_);S['lin'].append((float(F['x'][f]),float(F['y'][f]),float(F['z'][f])));S['tl'].append(t_);S['net'].append(None)
                     else:
                         for q,x,y,z in L_:
-                            f,o,nu_=punkt(x,y,z,False)
+                            f,o,nu_=punkt(x,y,z,eng)
                             if f<0:continue
                             if not S['ket']:S['ket'].append(f);S['tk'].append(tt(q))
                             elif S['ket'][-1]!=f:
@@ -506,6 +508,7 @@ class Massiv:
                                 k_=k_[np.argmin(np.abs(r_[k_]-d_))]
                                 if abs(r_[k_]-d_)<=400:
                                     x,y=gx_+(x-gx_)*r_[k_]/d_,gy_+(y-gy_)*r_[k_]/d_;korr+=abs(r_[k_]-d_)>40;wp.append((x,y,zw,float(i_)));wpn.append(p);continue
+                    if p.get('zwischen'):wp.append((x,y,zw,float(i_)));wpn.append(p);continue      # Zwischenpunkt aus wegpunkte.py, liegt schon richtig
                     if abs(float(s.z[i,j])-zw)>40:      # der Wegpunkt passt nicht zum Gelaende: das Gelaende gilt. Naechste Stelle mit dieser Hoehe (hoechstens 250 m weit), sonst die Hoehe des Gelaendes
                         rr=int(600/res);sub=s.z[max(i-rr,0):i+rr+1,max(j-rr,0):j+rr+1];ok_=np.argwhere(np.abs(sub-zw)<=8);korr+=1
                         if not len(ok_):weg_+=1;continue      # im Umkreis von 600 m gibt es diese Hoehe nicht: der Wegpunkt faellt weg
@@ -781,8 +784,8 @@ class Massiv:
                     else:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=v_,felder_bis=b_))
             pk=[punkt(x_,y_,z_,r.get('verlauf')=='gelaende')[1] for x_,y_,z_,_ in r['_wp']];nullf=not int(r.get('wert_fels') or 0) and r['_wert']>0;nulle=not int(r.get('wert_eis') or 0) and r['_werteis']>0;extra={k_:r[k_] for k_ in ('vor_1963','jahr_genau','endet_unter_gipfel','mixed','rang_bis_1962','frei_bis_1962','linie_art') if k_ in r}
             s.routen_out.append(dict(id=r['id'],ziel=D['ziel'],name=r['name'],jahr=r.get('jahr'),erstbegeher=r.get('erstbegeher'),art=r.get('art','ROUTE'),wichtig=r.get('wichtig'),grad_original=r.get('grad_original'),grad_uiaa=r.get('grad_uiaa'),wert_fels=r['_wert'] if ((r.get('verlauf')=='gelaende' and (r.get('wert_fels') or 0)<=2) or nullf) else r.get('wert_fels'),wert_eis=r['_werteis'] if ((r.get('verlauf')=='gelaende' and (r.get('wert_eis') or 0)<=2) or nulle) else r.get('wert_eis',0),stufe=r.get('stufe'),wand=w['kurz'] if w is not None else None,
-                laenge_m=int(sum(math.sqrt((b[0]-a[0])**2+(b[1]-a[1])**2+(b[2]-a[2])**2) for a,b in zip(L_,L_[1:]))),hoehenmeter=int(L_[-1][2]-L_[0][2]),felder=[int(f) for f in ket],wegpunkte=[dict(name=p.get('name'),x=round(o[0],1),y=round(o[1],1),z=round(w3[2]),lat=round(s.welt(w3[0],w3[1])[0],6),lon=round(s.welt(w3[0],w3[1])[1],6),genau=p.get('genau')) for p,o,w3 in zip(r['_wpn'],pk,r['_wp'])],
-                abschnitte=ab,linie=L_,linie_wand=lw,quellen=r.get('quellen',[]),offen=r.get('offen','')+('' if (r['_wert']==(r.get('wert_fels') or 0) or nullf) else ' Im Modell ist die schwerste Stelle %d statt %d.'%(r['_wert'],r.get('wert_fels') or 0))+('' if (r['_werteis']==(r.get('wert_eis') or 0) or nulle) else ' Im Modell ist die schwerste Stelle im Eis %d statt %d.'%(r['_werteis'],r.get('wert_eis') or 0))+(' %d von %d Wegpunkten lagen nicht auf ihrer Höhe und sind an die nächste Stelle mit dieser Höhe verschoben%s.'%(r['_korr'],len(r['wegpunkte']),', %d davon fielen weg, weil es die Höhe im Umkreis von 600 m nicht gibt'%r['_wpweg'] if r['_wpweg'] else '') if r['_korr'] else '')+(' Die Linie führt über Fels bis %d, die Recherche nennt dafür keinen Wert.'%r['_wert'] if nullf else '')+(' Die Linie führt über Firn oder Eis bis %d, die Recherche nennt dafür keinen Wert.'%r['_werteis'] if nulle else '')+r.get('_hinweis',''),**extra))
+                laenge_m=int(sum(math.sqrt((b[0]-a[0])**2+(b[1]-a[1])**2+(b[2]-a[2])**2) for a,b in zip(L_,L_[1:]))),hoehenmeter=int(L_[-1][2]-L_[0][2]),felder=[int(f) for f in ket],wegpunkte=[dict(name=p.get('name'),x=round(o[0],1),y=round(o[1],1),z=round(w3[2]),lat=round(s.welt(w3[0],w3[1])[0],6),lon=round(s.welt(w3[0],w3[1])[1],6),genau=p.get('genau')) for p,o,w3 in zip(r['_wpn'],pk,r['_wp']) if not p.get('zwischen')],
+                abschnitte=ab,linie=L_,linie_wand=lw,quellen=r.get('quellen',[]),offen=r.get('offen','')+('' if (r['_wert']==(r.get('wert_fels') or 0) or nullf) else ' Im Modell ist die schwerste Stelle %d statt %d.'%(r['_wert'],r.get('wert_fels') or 0))+('' if (r['_werteis']==(r.get('wert_eis') or 0) or nulle) else ' Im Modell ist die schwerste Stelle im Eis %d statt %d.'%(r['_werteis'],r.get('wert_eis') or 0))+(' %d von %d Wegpunkten lagen nicht auf ihrer Höhe und sind an die nächste Stelle mit dieser Höhe verschoben%s.'%(r['_korr'],sum(1 for p_ in r['wegpunkte'] if not p_.get('zwischen')),', %d davon fielen weg, weil es die Höhe im Umkreis von 600 m nicht gibt'%r['_wpweg'] if r['_wpweg'] else '') if r['_korr'] else '')+(' Die Linie führt über Fels bis %d, die Recherche nennt dafür keinen Wert.'%r['_wert'] if nullf else '')+(' Die Linie führt über Firn oder Eis bis %d, die Recherche nennt dafür keinen Wert.'%r['_werteis'] if nulle else '')+r.get('_hinweis',''),**extra))
             if s.einheit:s.routen_out[-1]['_t']=r['_t'];s.routen_out[-1]['_j']=jn
         kopf=lambda D,r:dict(id=r['id'],ziel=D['ziel'],name=r['name'],jahr=r.get('jahr'),erstbegeher=r.get('erstbegeher'),art=r.get('art','ROUTE'),wichtig=r.get('wichtig'),grad_original=r.get('grad_original'),grad_uiaa=r.get('grad_uiaa'),wert_fels=r.get('wert_fels'),wert_eis=r.get('wert_eis',0),stufe=r.get('stufe'),quellen=r.get('quellen',[]),offen=r.get('offen',''),**{k_:r[k_] for k_ in ('vor_1963','jahr_genau','endet_unter_gipfel','mixed','rang_bis_1962','frei_bis_1962','linie_art') if k_ in r})
         for D,r,f_ in folgen:      # leichtester Weg oder ueblicher Abstieg: nur der Verweis auf die Route, der er folgt (P336)
@@ -1263,6 +1266,12 @@ class Massiv:
         if not hasattr(s,'_rech'):
             import glob
             s._rech=[json.load(open(f,encoding='utf8')) for f in recherche_dateien(s.K['nr'])]
+            for D in s._rech:      # leichtester Weg und Abstieg sind Verweise (P336): auf die Route, mit der sie die meisten Punkte teilen (mindestens die Hälfte), bei Gleichstand auf die, deren Namen sie nennen. Lage der Recherche, vor dem Umlegen
+                echt=[o for o in D['routen'] if not str(o['name']).startswith(LEICHT_ABSTIEG)];pk_=lambda o:{(p['name'],p['z']) for p in o['wegpunkte']};wt_=lambda n:set(str(n).lower().replace('(',' ').replace(')',' ').split())
+                for r in D['routen']:
+                    if not str(r['name']).startswith(LEICHT_ABSTIEG) or r.get('folgt') or r.get('gleich_wie') or not echt:continue
+                    b_=max(echt,key=lambda o:(o.get('art')!='ATTEMPT',len(pk_(o)&pk_(r))/max(len(pk_(r)),1),len(wt_(o['name'])&wt_(r['name'])),-len(pk_(o))))
+                    if 2*len(pk_(b_)&pk_(r))>=len(pk_(r)):r['folgt']=b_['id']
             for q in s.K.get('abschnitt_korrektur',[]):      # Abschnitte, die nicht zum Gelände passen (Konfig, mit Grund)
                 for D in s._rech:
                     for r in D['routen']:
@@ -1279,6 +1288,15 @@ class Massiv:
                                     for k_ in ('von_z','bis_z'):
                                         if a[k_]==p['z']:a[k_]=q['z_neu']
                     if q:p['lat'],p['lon']=q['lat'],q['lon'];p['z']=q.get('z_neu',p['z'])
+            f_=os.path.join(H,'wegpunkte_%02d.json'%int(s.K['nr']))
+            if os.path.exists(f_):      # Lage auf dem wirklichen Grat, in der Rinne oder in der Wand (wegpunkte.py), die Recherche selbst bleibt, wie sie ist
+                W_=json.load(open(f_,encoding='utf8'))
+                for D in s._rech:
+                    for r in D['routen']:
+                        if r['id'] in W_['routen']:r['wegpunkte']=W_['routen'][r['id']]
+                    for o in D.get('orte',[]):
+                        q=W_['orte'].get('%s|%s'%(o['name'],o['z']))
+                        if q:o['lat'],o['lon']=q
         return s._rech
     def feld_bei(s,i,j):
         if not s.maske[i,j]:return s.lab[i,j]

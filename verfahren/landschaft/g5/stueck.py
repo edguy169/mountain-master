@@ -6,11 +6,11 @@ import sys,os,json,glob,pickle,math,numpy as np
 from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
 from laden import konfig,arbeit,recherche_dateien
-def einheiten(nr,prom=250,klein=30.,gross=110.):
+def einheiten(nr,klein=30.):
     import grenze
     from skimage.segmentation import watershed
     from pyproj import Transformer
-    K=konfig(nr);A=arbeit(nr);G=json.load(open(A+'grob.json'));z=np.nan_to_num(np.load(A+'grob.npy'));st=np.load(A+'stueck.npy');x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];zs=ndi.gaussian_filter(z,2);k=3
+    K=konfig(nr);prom=K.get('einheit_prom',250);gross=K.get('einheit_gross',110.);A=arbeit(nr);G=json.load(open(A+'grob.json'));z=np.nan_to_num(np.load(A+'grob.npy'));st=np.load(A+'stueck.npy');x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];zs=ndi.gaussian_filter(z,2);k=3
     zk=ndi.maximum_filter(zs,k)[k//2::k,k//2::k];P=grenze.selbstaendig(zk,prom);M=np.zeros(z.shape,np.int32);n=0
     for (r,c),hz,p in P:
         R,C=r*k+k//2,c*k+k//2;a=zs[max(R-6,0):R+7,max(C-6,0):C+7];i,j=np.unravel_index(a.argmax(),a.shape);R,C=max(R-6,0)+i,max(C-6,0)+j

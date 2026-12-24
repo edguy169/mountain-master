@@ -1,0 +1,405 @@
+{
+ "nr": 27,
+ "name": "Ortler, Adamello und Brenta",
+ "ordner": "massiv_27_ortler_adamello_brenta",
+ "stueck": "24.1",
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "recherche": [
+  27,
+  28,
+  46
+ ],
+ "epsg": 32632,
+ "res": 5,
+ "hoehen_quellen": [
+  "trentino",
+  "suedtirol",
+  "schweiz",
+  "lombardei",
+  "tinitaly"
+ ],
+ "hoehen_name": "LiDAR der Provinz Trient (1 und 2 m), DTM Südtirol (2,5 m), DTM 5x5 (Regione Lombardia, 5 m), swissALTI3D (swisstopo, 2 m), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: Provincia autonoma di Trento (LiDAR), Autonome Provinz Bozen Südtirol (DTM 2,5 m), Regione Lombardia (DTM 5x5), © swisstopo (swissALTI3D)",
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 283,
+ "baumgrenze": 2150,
+ "schneegrenze": 2950,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "grob_rand": [
+  0.12,
+  0.2,
+  0.15,
+  0.15
+ ],
+ "gestein": {
+  "standard": "Gneis und Phyllit",
+  "fest": 1,
+  "hinweis": "Umrisse geschätzt nach der geologischen Übersicht (Ortler-Dolomit, Tonalit der Presanella, Dolomit der Brenta östlich der Judikarienlinie), nicht aus einer Karte gelesen.",
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Ortler-Dolomit",
+    "gestein": "Dolomit",
+    "fest": 2,
+    "umriss": [
+     [
+      46.575,
+      10.54
+     ],
+     [
+      46.555,
+      10.51
+     ],
+     [
+      46.53,
+      10.46
+     ],
+     [
+      46.525,
+      10.38
+     ],
+     [
+      46.485,
+      10.36
+     ],
+     [
+      46.475,
+      10.42
+     ],
+     [
+      46.475,
+      10.52
+     ],
+     [
+      46.465,
+      10.565
+     ],
+     [
+      46.475,
+      10.585
+     ],
+     [
+      46.5,
+      10.575
+     ],
+     [
+      46.535,
+      10.575
+     ]
+    ]
+   },
+   {
+    "name": "Presanella-Tonalit",
+    "gestein": "Tonalit",
+    "fest": 0,
+    "umriss": [
+     [
+      46.255,
+      10.585
+     ],
+     [
+      46.285,
+      10.68
+     ],
+     [
+      46.3,
+      10.76
+     ],
+     [
+      46.27,
+      10.8
+     ],
+     [
+      46.22,
+      10.79
+     ],
+     [
+      46.165,
+      10.75
+     ],
+     [
+      46.16,
+      10.66
+     ],
+     [
+      46.19,
+      10.58
+     ],
+     [
+      46.23,
+      10.57
+     ]
+    ]
+   },
+   {
+    "name": "Brenta-Dolomit",
+    "gestein": "Kalk und Dolomit",
+    "fest": 1,
+    "umriss": [
+     [
+      46.24,
+      10.84
+     ],
+     [
+      46.22,
+      10.82
+     ],
+     [
+      46.17,
+      10.815
+     ],
+     [
+      46.1,
+      10.77
+     ],
+     [
+      46.03,
+      10.72
+     ],
+     [
+      46.02,
+      10.9
+     ],
+     [
+      46.07,
+      10.95
+     ],
+     [
+      46.13,
+      11.02
+     ],
+     [
+      46.22,
+      11.02
+     ],
+     [
+      46.23,
+      10.92
+     ]
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Ortler",
+   "lat": 46.50889,
+   "lon": 10.545,
+   "z": 3905,
+   "id": "OBJ_ALPS_ORTLER_ALPS_ORTLER"
+  },
+  {
+   "name": "Königspitze",
+   "lat": 46.47861,
+   "lon": 10.56833,
+   "z": 3851,
+   "id": "OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE"
+  },
+  {
+   "name": "Monte Cevedale",
+   "lat": 46.44806,
+   "lon": 10.62083,
+   "z": 3769,
+   "id": "OBJ_ALPS_ORTLER_ALPS_MONTE_CEVEDALE"
+  },
+  {
+   "name": "Monte Zebrù",
+   "lat": 46.49333,
+   "lon": 10.54806,
+   "z": 3735,
+   "id": "OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU"
+  },
+  {
+   "name": "Thurwieserspitze",
+   "lat": 46.49583,
+   "lon": 10.52444,
+   "z": 3652,
+   "id": "OBJ_ALPS_ORTLER_ALPS_THURWIESERSPITZE"
+  },
+  {
+   "name": "Cima Presanella",
+   "lat": 46.22,
+   "lon": 10.66389,
+   "z": 3558,
+   "id": "OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA"
+  },
+  {
+   "name": "Crozzon di Brenta",
+   "lat": 46.1595,
+   "lon": 10.8704,
+   "z": 3135,
+   "id": "OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA"
+  },
+  {
+   "name": "Campanile Basso",
+   "lat": 46.16197,
+   "lon": 10.89416,
+   "z": 2883,
+   "id": "OBJ_ALPS_BRENTA_DOLOMITES_CAMPANILE_BASSO"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grenze_punkte": [
+  {
+   "name": "Gomagoi",
+   "lat": 46.5775,
+   "lon": 10.543
+  },
+  {
+   "name": "Trafoi",
+   "lat": 46.55,
+   "lon": 10.507
+  },
+  {
+   "name": "Stilfser Joch",
+   "lat": 46.5285,
+   "lon": 10.453
+  },
+  {
+   "name": "Bormio",
+   "lat": 46.466,
+   "lon": 10.375
+  },
+  {
+   "name": "Santa Caterina Valfurva",
+   "lat": 46.413,
+   "lon": 10.495
+  },
+  {
+   "name": "Passo Gavia",
+   "lat": 46.3435,
+   "lon": 10.488
+  },
+  {
+   "name": "Ponte di Legno",
+   "lat": 46.259,
+   "lon": 10.508
+  },
+  {
+   "name": "Passo Tonale",
+   "lat": 46.259,
+   "lon": 10.583
+  },
+  {
+   "name": "Passo Paradiso",
+   "lat": 46.236,
+   "lon": 10.579
+  },
+  {
+   "name": "Bedole im Val Genova",
+   "lat": 46.199,
+   "lon": 10.609
+  },
+  {
+   "name": "Carisolo",
+   "lat": 46.169,
+   "lon": 10.759
+  },
+  {
+   "name": "Tione",
+   "lat": 46.037,
+   "lon": 10.727
+  },
+  {
+   "name": "Stenico",
+   "lat": 46.05,
+   "lon": 10.856
+  },
+  {
+   "name": "San Lorenzo in Banale",
+   "lat": 46.076,
+   "lon": 10.909
+  },
+  {
+   "name": "Molvenosee",
+   "lat": 46.125,
+   "lon": 10.957
+  },
+  {
+   "name": "Andalo",
+   "lat": 46.167,
+   "lon": 11.003
+  },
+  {
+   "name": "Passo della Gaiarda",
+   "lat": 46.199,
+   "lon": 10.948
+  },
+  {
+   "name": "Passo del Grostè",
+   "lat": 46.213,
+   "lon": 10.903
+  },
+  {
+   "name": "Campo Carlo Magno",
+   "lat": 46.243,
+   "lon": 10.842
+  },
+  {
+   "name": "Dimaro",
+   "lat": 46.325,
+   "lon": 10.874
+  },
+  {
+   "name": "Fucine",
+   "lat": 46.308,
+   "lon": 10.733
+  },
+  {
+   "name": "Cogolo",
+   "lat": 46.352,
+   "lon": 10.693
+  },
+  {
+   "name": "Malga Mare",
+   "lat": 46.414,
+   "lon": 10.681
+  },
+  {
+   "name": "Fürkelescharte",
+   "lat": 46.454,
+   "lon": 10.66
+  },
+  {
+   "name": "Zufallhütte",
+   "lat": 46.483,
+   "lon": 10.678
+  },
+  {
+   "name": "Madritschjoch",
+   "lat": 46.494,
+   "lon": 10.613
+  },
+  {
+   "name": "Sulden",
+   "lat": 46.517,
+   "lon": 10.595
+  }
+ ],
+ "grenze_regel": "Tallinie nach Punkten: Sulden, Trafoi, Stilfser Joch, Bormio, Valfurva, Gaviapass, Tonale, Val Genova, Val Rendena, Judikarien, Molveno, Andalo, Passo del Grostè, Campiglio, Val di Sole, Val di Peio, Martell",
+ "einheit_prom": 120,
+ "einheit_gross": 90,
+ "einheit_zusammen": [
+  [
+   "Ortler",
+   "Königspitze",
+   "Monte Zebrù",
+   "Thurwieserspitze"
+  ],
+  [
+   "Campanile Basso",
+   "Crozzon di Brenta"
+  ]
+ ]
+}

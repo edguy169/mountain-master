@@ -4,7 +4,7 @@ Ausgangspunkt ist die Kopie von Patagonien (24.12.2026, 14:03 Uhr), weil dort vi
 
 | Datei | Änderung | Grund | Allgemein? |
 |---|---|---|---|
-| `hoehen.py` (neu), `laden.py` | Höhen aus mehreren Landesquellen nacheinander (`hoehen_quellen` in der Konfig): Schweiz 2 m, Lombardei 5 m, Südtirol 2,5 m, Trentino 2 m, Rest 10 m. An der Grenze wird die nächste Quelle an die vorige angeglichen, der Unterschied läuft über 150 m aus | Die Karten gehen über Landesgrenzen, das gemeinsame Programm kennt nur die Schweiz | ja |
+| `hoehen.py` (neu), `laden.py` | Höhen aus mehreren Landesquellen nacheinander (`hoehen_quellen` in der Konfig): Schweiz 2 m, Lombardei 5 m, Südtirol 2,5 m, Trentino 1 und 2 m, Rest 10 m. An der Grenze wird die nächste Quelle an die vorige angeglichen, der Unterschied läuft über 150 m aus | Die Karten gehen über Landesgrenzen, das gemeinsame Programm kennt nur die Schweiz | ja |
 | `laden.py`, `stueck.py`, `bau.py` | Recherche aus mehreren Ordnern (`recherche: [29,30]`) | Ein Stück enthält mehrere alte Nummern | ja |
 | `laden.py` | Rand der groben Höhen in der Konfig (`grob_rand`) | Das tiefe Tal außen herum lag außerhalb des Ausschnitts | ja |
 | `stueck.py`, `einheiten` | Zusammen bleiben nur Berge, die die Konfig nennt (`einheit_zusammen`) | Sonst wäre die Einheit mit allen Zielen zu groß für den Speicher. Routen über Einheiten verbindet das Programm seit Schritt 4c | ja |
@@ -12,3 +12,7 @@ Ausgangspunkt ist die Kopie von Patagonien (24.12.2026, 14:03 Uhr), weil dort vi
 | `bau.py`, `nordgestein`, `stueck.py` | Mehrere Gesteine als Umrisse in der Konfig (`gestein.gebiete`) | Bisher nur eine Linie Nord und Süd. Hier Granit, Serpentin, Gneis und beim Ortler Dolomit, Phyllit, Tonalit | ja |
 | `bau.py` | Auch „Abstieg ...“ wird ein Verweis, wenn er einer Route folgt | In dieser Recherche heißen die Abstiege so | ja |
 | `gefahren.py` | Nord und Süd beim Abbruch der Wechten richtig herum | Fehler aus dem gemeinsamen Programm, dort seit 24.12.2026, 14:10 Uhr behoben. Die Gefahren beider Karten sind danach gerechnet | ja, schon drin |
+| `grenze.py`, `stueck_punkte` | Grenze aus Punkten in Tälern und auf Pässen (`grenze_punkte`), dazwischen der tiefste Weg (aus Patagonien) | Beim Ortler gäbe das Verfahren mit selbständigen Bergen 2.800 km² und schnitte durch die Brenta | ja |
+| `stueck.py`, `einheiten` | Größe der Einheiten in der Konfig (`einheit_prom`, `einheit_gross`) | Einheiten über 200 km² brauchen mehr als 7 GB Speicher | ja |
+| `wegpunkte.py` (neu, aus G2), `bau.py` | Wegpunkte liegen auf dem wirklichen Grat, in der Rinne oder in der Wand, Hütten und Scharten nach OpenStreetMap, dazwischen Zwischenpunkte. Neu gegenüber G2: Punkte an einem Gratabschnitt rasten auf der Gratschneide ein, Wandrouten bleiben auf 40 m bei der Linie der Recherche (sonst laufen 20 Routen am Badile in einer Spur), gleiche Namen an verschiedenen Bergen werden nicht verwechselt | Die Nordkante am Badile lief sonst durch die Nordostwand | ja |
+| `bau.py`, `punkt` | Liegt der Punkt einer Route genau auf dem Gelände, gilt das Gelände und nicht die Wand daneben (aus G4) | Routen sprangen in Rinnen zwischen den Wänden hin und her | ja |

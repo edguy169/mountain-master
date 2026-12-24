@@ -29,6 +29,7 @@ def selbstaendig(z,prom):
             el[b]=a
     top=int(o[0]);out[top]=float(zz[top]-zz.min());return [(divmod(g,w),float(zz[g]),p) for g,p in out.items()]
 def stueck(nr,rand_km=2.0):
+    if json.load(open(os.path.join(H,'..','..','konfig','massiv_%02d.json'%nr))).get('grenze_punkte'):return stueck_punkte(nr)
     import daten as d
     from pyproj import Transformer
     A=os.path.expanduser('~/mm_arbeit/%02d%s/'%(nr,os.environ.get('MM_PROBE','')));K=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));ML=json.load(open(os.path.join(H,'..','..','..','daten','massivliste.json')))
@@ -63,5 +64,18 @@ def stueck(nr,rand_km=2.0):
     rr,cc=np.nonzero(st);la0,lo0=Ti.transform(x0+cc.min()*res,y1-rr.max()*res)[::-1];la1,lo1=Ti.transform(x0+cc.max()*res,y1-rr.min()*res)[::-1]
     print('Stück',ich['nr'],'km²',round(km2),'Kasten',round(la0,3),round(lo0,3),round(la1,3),round(lo1,3),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()),'selbständige Berge',len(P),'innen',sum(1 for x in info if x[2]));print(sorted(info,reverse=True)[:60])
     return st
+def stueck_punkte(nr):
+    """Aus Patagonien übernommen. Wo das Gebiet nach selbständigen Bergen nicht passt (beim Ortler wäre es 2.800 km² groß und schnitte durch die Brenta), nennt die Konfig Punkte im Tal und auf Pässen (grenze_punkte), dazwischen sucht sich die Grenze den tiefsten Weg."""
+    from pyproj import Transformer
+    from skimage.graph import route_through_array
+    A=os.path.expanduser('~/mm_arbeit/%02d%s/'%(nr,os.environ.get('MM_PROBE','')));K=json.load(open(os.path.join(H,'..','..','konfig','massiv_%02d.json'%nr)));G=json.load(open(A+'grob.json'));z=np.nan_to_num(np.load(A+'grob.npy'));x0,y1,res=G['ziel'][2],G['ziel'][5],G['ziel'][0]
+    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);zs=ndi.gaussian_filter(z,1);tief=zs-ndi.minimum_filter(zs,33);gy,gx=np.gradient(zs,res);kost=1+tief/8+(np.hypot(gx,gy)/.2)**2
+    P=[(int((y1-y)/res),int((x-x0)/res)) for x,y in (T.transform(q['lon'],q['lat']) for q in K['grenze_punkte'])];L=[]
+    for a,b in zip(P,P[1:]+P[:1]):L+=route_through_array(kost,a,b,fully_connected=True,geometric=True)[0][:-1]
+    from skimage.draw import polygon
+    L=np.array(L);st=np.zeros(z.shape,bool);r,c=polygon(L[:,0],L[:,1],z.shape);st[r,c]=True;st=ndi.binary_opening(st,iterations=2);lab,_=ndi.label(st);st=lab==np.bincount(lab[st]).argmax();st=ndi.binary_fill_holes(st);np.save(A+'stueck.npy',st)
+    km2=float(st.sum()*res*res/1e6);c=max(measure.find_contours(st.astype(float),.5),key=len)[::4];c=np.vstack([c,c[:1]]);lo,la=Ti.transform(x0+(c[:,1]+.5)*res,y1-(c[:,0]+.5)*res);hz=ndi.map_coordinates(z,[c[:,0],c[:,1]],order=1)
+    json.dump(dict(stueck=KARTE[nr],km2=round(km2,1),regel=K.get('grenze_regel','Tallinie nach Punkten der Konfig'),quelle='Copernicus DEM 30 m',linie=[[round(float(a),5),round(float(b),5),int(h)] for a,b,h in zip(la,lo,hz)]),open(A+'grenze.json','w'))
+    print('Stück',KARTE[nr],'km²',round(km2,1),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()))
 KARTE={6:'3.2',9:'5.1',10:'6.1',29:'25.1',27:'24.1'}
 if __name__=='__main__':stueck(int(sys.argv[1]))
