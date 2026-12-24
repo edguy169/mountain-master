@@ -1,0 +1,723 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_CASTLE_VALLEY_CASTLETON_TOWER",
+ "name": "Castleton Tower",
+ "hoehe": 2030,
+ "lat": 38.65127,
+ "lon": -109.3679,
+ "gestein": [
+  {
+   "was": "ganzer Turm",
+   "gestein": "Wingate-Sandstein, teils mit Kalkspatkruste",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151527"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Castleton Tower",
+   "lat": 38.65127,
+   "lon": -109.3679,
+   "z": 2030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151527"
+  },
+  {
+   "art": "scharte",
+   "name": "Grat zwischen Castleton Tower und Rectory",
+   "lat": 38.6516,
+   "lon": -109.36788,
+   "z": 1908,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151527"
+  }
+ ],
+ "bemerkung_orte": "Zeltplatz im Tal an der La Sal Loop Road, Höhe noch nicht erfasst.",
+ "bemerkung_fehlend": "Noch nicht erfasst, aber belegt, sind zum Beispiel North Face, Sacred Ground, Black Sun, Stardust Cowboy, Burning Inside und The Ivory Tower. Jede braucht noch eine eigene Suche.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CASTLETON_TOWER_KORINGALLS_FIRST_ASCENT_ROUTE",
+   "name": "Kor-Ingalls Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": [
+    "Layton Kor",
+    "Huntley Ingalls"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5.9 (YDS), 4 Seillängen, 114 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kor-Ingalls (Südseite)",
+     "lat": 38.6511,
+     "lon": -109.36786,
+     "z": 1916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand Kor-Ingalls",
+     "lat": 38.65114,
+     "lon": -109.36787,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter dem Kamin",
+     "lat": 38.65117,
+     "lon": -109.36788,
+     "z": 1982,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfelaufbau",
+     "lat": 38.65122,
+     "lon": -109.36789,
+     "z": 2012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse und Blöcke in die große Verschneidung",
+     "von_z": 1916,
+     "bis_z": 1955,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1963/PDF/AAJ_1963_13_2_484b.pdf"
+    },
+    {
+     "name": "Rissverschneidung mit Haken am Beginn",
+     "von_z": 1955,
+     "bis_z": 1982,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157878/kor-ingalls.html"
+    },
+    {
+     "name": "Glatter Kalkspat-Kamin mit breitem Riss und losen Blöcken, schwerste Stelle",
+     "von_z": 1982,
+     "bis_z": 2012,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1963/PDF/AAJ_1963_13_2_484b.pdf"
+    },
+    {
+     "name": "Gebrochene Risse und Schuppen nach rechts zum Gipfel",
+     "von_z": 2012,
+     "bis_z": 2030,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157878/kor-ingalls.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1963/PDF/AAJ_1963_13_2_484b.pdf",
+    "https://www.summitpost.org/route/157878/kor-ingalls.html",
+    "https://en.wikipedia.org/wiki/Kor-Ingalls_Route"
+   ],
+   "offen": "Ingalls nennt im AAJ den 15. und 16. September 1961, SummitPost den 14. und 15. Erste freie Begehung 1962 durch Harvey Carter und Cleve McCarty (Wikipedia). Alpinstil (Rang 4) ist eingeschätzt. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Kor-Ingalls route Castleton Tower pitch by pitch 5.9 calcite chimney description length",
+    "Castleton Tower first ascent September 1961 Layton Kor Huntley Ingalls",
+    "Kor-Ingalls Castleton south side offwidth topo trip report rappel route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CASTLETON_TOWER_NORTH_CHIMNEY",
+   "name": "North Chimney",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": [
+    "Daniel Burgette",
+    "Allen Erickson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 (YDS), 4 Seillängen, 121 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg North Chimney (Nordseite)",
+     "lat": 38.65145,
+     "lon": -109.36782,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand am Beginn des Kamins",
+     "lat": 38.65141,
+     "lon": -109.36783,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum abgelösten Pfeiler",
+     "lat": 38.65136,
+     "lon": -109.36785,
+     "z": 2018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei schmale Risse in der Verschneidung, Handriss",
+     "von_z": 1909,
+     "bis_z": 1955,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney"
+    },
+    {
+     "name": "Breiter werdender Kamin mit Klemmblock",
+     "von_z": 1955,
+     "bis_z": 1996,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney"
+    },
+    {
+     "name": "Leichte Risse tief im Kamin zum großen Band",
+     "von_z": 1996,
+     "bis_z": 2018,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-chimney/160728"
+    },
+    {
+     "name": "Aus der Scharte über die Wand zum Ausstieg der Kor-Ingalls",
+     "von_z": 2018,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/north-chimney/105717307",
+    "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney",
+    "https://summitpost.org/north-chimney/160728"
+   ],
+   "offen": "Manche nennen 5.8. Das AAJ gibt 1962 als Jahr der Erstbesteigung des Turms an, das widerspricht allen anderen Quellen. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Castleton Tower North Chimney 5.9 route pitches description",
+    "Castleton North Chimney first ascent 1970 American Alpine Journal Utah",
+    "Castleton North Chimney beta chockstone rappel line north side"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CASTLETON_TOWER_WEST_FACE",
+   "name": "West Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": [
+    "Jimmie Dunn",
+    "Stewart Green",
+    "Bill Westbay"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1971 F10 A3, heute frei 5.11- (YDS), 4 Seillängen, 106 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg West Face",
+     "lat": 38.65133,
+     "lon": -109.36806,
+     "z": 1924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand West Face",
+     "lat": 38.65132,
+     "lon": -109.36803,
+     "z": 1952,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand West Face",
+     "lat": 38.65131,
+     "lon": -109.368,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Standnische vor der letzten Seillänge",
+     "lat": 38.65129,
+     "lon": -109.36796,
+     "z": 2012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breites Risssystem, erste Seillänge",
+     "von_z": 1924,
+     "bis_z": 1952,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717826/west-face"
+    },
+    {
+     "name": "Breiter Riss, schwerste Stelle (Lage geschätzt)",
+     "von_z": 1952,
+     "bis_z": 1980,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717826/west-face"
+    },
+    {
+     "name": "Breiter Riss zur Standnische",
+     "von_z": 1980,
+     "bis_z": 2012,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.goodreads.com/author_blog_posts/16968864-1971-first-ascent-of-castleton-tower-s-west-face"
+    },
+    {
+     "name": "Breiter Riss und Querung nach links zum Gipfel",
+     "von_z": 2012,
+     "bis_z": 2030,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.goodreads.com/author_blog_posts/16968864-1971-first-ascent-of-castleton-tower-s-west-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717826/west-face",
+    "https://www.goodreads.com/author_blog_posts/16968864-1971-first-ascent-of-castleton-tower-s-west-face",
+    "https://publications.americanalpineclub.org/articles/12197853003/North-America-United-States-Utah-Moab-Area"
+   ],
+   "offen": "Ende November 1971, damals mit technischen Stellen. Wo die schwerste Stelle liegt, ist geschätzt. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Castleton Tower West Face Dunn Green Westbay 1971 first ascent",
+    "Castleton West Face 5.11 pitches corner finger crack description",
+    "West Face route Castleton Tower free ascent history Green Westbay climbing.com 60 years"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (North Chimney)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": [
+    "Daniel Burgette",
+    "Allen Erickson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 (YDS), 4 Seillängen, 121 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg North Chimney (Nordseite)",
+     "lat": 38.65145,
+     "lon": -109.36782,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand am Beginn des Kamins",
+     "lat": 38.65141,
+     "lon": -109.36783,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum abgelösten Pfeiler",
+     "lat": 38.65136,
+     "lon": -109.36785,
+     "z": 2018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei schmale Risse in der Verschneidung, Handriss",
+     "von_z": 1909,
+     "bis_z": 1955,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney"
+    },
+    {
+     "name": "Breiter werdender Kamin mit Klemmblock",
+     "von_z": 1955,
+     "bis_z": 1996,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney"
+    },
+    {
+     "name": "Leichte Risse tief im Kamin zum großen Band",
+     "von_z": 1996,
+     "bis_z": 2018,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-chimney/160728"
+    },
+    {
+     "name": "Aus der Scharte über die Wand zum Ausstieg der Kor-Ingalls",
+     "von_z": 2018,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/north-chimney/105717307",
+    "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney",
+    "https://summitpost.org/north-chimney/160728"
+   ],
+   "offen": "Gleiche Linie wie der North Chimney.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CASTLETON_TOWER_NORTH_CHIMNEY"
+  },
+  {
+   "id": "MM_NEU_CASTLETON_TOWER_ABSTIEG",
+   "name": "Abstieg, Abseilen über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Vier Abseilfahrten mit einem 70-m-Seil, unten 6 m abklettern",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter der Nordwand",
+     "lat": 38.6515,
+     "lon": -109.36788,
+     "z": 1911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform der unteren Abseilstelle",
+     "lat": 38.65146,
+     "lon": -109.36788,
+     "z": 1917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Abseilband Nordwand",
+     "lat": 38.65142,
+     "lon": -109.36789,
+     "z": 1978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Abseilpunkt Nordwand",
+     "lat": 38.65132,
+     "lon": -109.3679,
+     "z": 2018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Castleton Tower",
+     "lat": 38.65127,
+     "lon": -109.3679,
+     "z": 2030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer Kamin ab der unteren Plattform hinab, im Aufstiegssinn eingetragen",
+     "von_z": 1911,
+     "bis_z": 1917,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/north-chimney/105717307"
+    },
+    {
+     "name": "Vierte Abseilfahrt",
+     "von_z": 1917,
+     "bis_z": 1951,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/north-chimney/105717307",
+     "abseilen": true,
+     "hoehe_m": 34
+    },
+    {
+     "name": "Dritte Abseilfahrt",
+     "von_z": 1951,
+     "bis_z": 1978,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/north-chimney/105717307",
+     "abseilen": true,
+     "hoehe_m": 27
+    },
+    {
+     "name": "Zweite Abseilfahrt",
+     "von_z": 1978,
+     "bis_z": 2018,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/north-chimney/105717307",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Erste Abseilfahrt vom Gipfel",
+     "von_z": 2018,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/north-chimney/105717307",
+     "abseilen": true,
+     "hoehe_m": 12
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/north-chimney/105717307",
+    "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/"
+   ],
+   "offen": "Abseillängen aus Mountain Project, Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  }
+ ]
+}
