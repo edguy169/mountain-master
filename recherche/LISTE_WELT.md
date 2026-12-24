@@ -383,7 +383,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Lomnický štít (2634 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LOMNICKY_STIT.json`
 - [x] Ľadový štít (2627 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LADOVY_STIT.json`
 - [x] Vysoká (2547 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_VYSOKA.json`
-- [ ] Jastrabia veža (2137 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_JASTRABIA_VEZA.json`
+- [x] Jastrabia veža (2137 m), 1, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_JASTRABIA_VEZA.json`
 - [ ] Gerlachovský štít (2655 m), 4, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT.json`
 
 ### Stück 151.1 Kebnekaise Massif (1 Ziele, 4 Einträge)
