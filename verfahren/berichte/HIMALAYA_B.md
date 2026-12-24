@@ -56,3 +56,7 @@ Alle vier stecken vermutlich auch in den anderen Karten oder Kopien.
 
 ## Bilder
 In `beispielbilder/hima_b/`, je Karte Übersicht mit Route, Hauptwand in 3D und Wand von vorn.
+
+## Abnahme durch den Betreuer (24.12.2026)
+
+Beide Karten angesehen und angenommen. Frage 1: ja, der Wald in großer Höhe wird in den fertigen Himalaya-Karten geprüft. Frage 2: ja, der Versuch an der Fang 1979 kommt zur Annapurna I. Frage 3: bleibt so.

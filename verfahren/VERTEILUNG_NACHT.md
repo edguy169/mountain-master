@@ -302,3 +302,6 @@ Freigegeben vom Auftraggeber. Zwölf Karten-Chats, jeder findet seine Liste übe
 - [ ] 47.1 Übrige Berge in Japan, Myōgi, 113 km²
 - [ ] 285.1 Huangshan Massif, 113 km²
 
+## Liste W17, Asien (nur der Betreuer, der NASA-Schlüssel liegt nur dort)
+
+Reihenfolge, Berühmtes zuerst: 134.1, 105.1, 106.1, 207.1, 134.2, 138.1, 2.3, 199.1, 124.1, 251.1, 2.4, 145.1, 144.1, 242.1, 243.1, 292.1, 272.1, 135.1, 136.1, 263.1, 238.1, 239.1, 87.1, 88.1, 245.1, 250.1, 259.1, 266.1, 268.1, 2.5, 107.1, 139.1, 140.1, 261.1, 262.1, 288.1, 291.1, 297.1, 220.1. Zuletzt der Hindukusch 219.1, 221.1, 222.1, dort liegen viele Gipfel in Liste oder Recherche bis 96 km falsch.
