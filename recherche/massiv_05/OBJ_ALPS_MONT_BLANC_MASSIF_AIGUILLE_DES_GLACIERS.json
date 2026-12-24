@@ -391,11 +391,11 @@
    "name": "Südroute über den Glacier des Glaciers von der Italienischen Seite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1878,
+   "vor_1963": true,
+   "erstbegeher": "E. Del Carretto, Francesco Gonella, Laurent Proment, Ange und Gratien Henry am 2. August 1878",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD, 1600 m Höhenunterschied, überwiegend Schnee, empfohlen (SummitPost)",
    "grad_uiaa": "Eis 35 Grad, geschätzt",
    "wert_fels": 0,
@@ -462,16 +462,20 @@
    "stufe": "C",
    "quellen": [
     "https://www.summitpost.org/aiguille-des-glaciers/152326",
-    "https://www.gulliver.it/itinerari/glaciers-aiguille-des-da-la-visaille/2015/06/01/20680/"
+    "https://www.gulliver.it/itinerari/glaciers-aiguille-des-da-la-visaille/2015/06/01/20680/",
+    "https://whympr.com/fr/summit/18591-aiguille-des-glaciers-mont-blanc-italie",
+    "https://en.wikipedia.org/wiki/Aiguille_des_Glaciers"
    ],
    "gesucht": [
     "Aiguille des Glaciers first ascent 1878 route Del Carretto Gonella normal route Robert Blanc",
     "Aiguille des Glaciers arête sud-ouest voie normale refuge Robert Blanc Conscrits itinéraire",
     "Glaciers (Aiguille des) da la Visaille via normale rifugio Elisabetta Col de la Scie cresta sud-est via Kuffner",
     "Aiguille des Glaciers face nord arête nord-est première ascension itinéraire camptocamp",
-    "Aiguille des Glaciers north ridge west north west face route first ascent Kuffner southeast ridge year"
+    "Aiguille des Glaciers north ridge west north west face route first ascent Kuffner southeast ridge year",
+    "angeloelli Aiguille des Glaciers 3817 1° ascensione 1878 Del Carretto Gonella cresta Sud; cresta Nord; parete Ovest-Nord-Ovest prima ascensione"
    ],
-   "offen": "Jahr fehlt. SummitPost nennt die Route als Normalweg, 1600 m Höhenunterschied ergeben einen Start auf rund 2217 m, das passt zum Rifugio Elisabetta (rund 2195 bis 2197 m). Gulliver nennt einen Übergang auf 2744 m, der das Absteigen auf den Glacier des Glaciers erlaubt (2015). Die Wegpunkte sind aus dem Höhengitter geschätzt, die Strecke von der Hütte zum Übergang fehlt."
+   "offen": "SummitPost nennt die Route als Normalweg, 1600 m Höhenunterschied ergeben einen Start auf rund 2217 m, das passt zum Rifugio Elisabetta (rund 2195 bis 2197 m). Gulliver nennt einen Übergang auf 2744 m, der das Absteigen auf den Glacier des Glaciers erlaubt (2015). Die Wegpunkte sind aus dem Höhengitter geschätzt, die Strecke von der Hütte zum Übergang fehlt. Nachtrag 1963. Die erste Besteigung des Bergs am 2. August 1878 ging von der Lex Blanche über den Südgrat, deshalb als wahrscheinlich eingetragen.",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_AIGUILLE_DES_GLACIERS_SUEDOSTGRAT_KUFFNER",
@@ -591,11 +595,11 @@
    "name": "Nordgrat (in der Quelle ohne Nordostgrat, nächste belegte Linie)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1901,
+   "vor_1963": true,
+   "erstbegeher": "Alexis Brocherel, Riccardo Cajrati-Crivelli, Joseph und Laurent Croux, Emilio und Maria Mazzuchi, César Ollier am 25. Juli 1901",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD, 1600 m Höhenunterschied, überwiegend Schnee, empfohlen (SummitPost)",
    "grad_uiaa": "Fels II, Eis 45 Grad, geschätzt",
    "wert_fels": 2,
@@ -645,27 +649,32 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.summitpost.org/aiguille-des-glaciers/152326"
+    "https://www.summitpost.org/aiguille-des-glaciers/152326",
+    "https://whympr.com/fr/summit/18591-aiguille-des-glaciers-mont-blanc-italie",
+    "https://www.summitpost.org/north-ridge/160096"
    ],
    "gesucht": [
     "Aiguille des Glaciers first ascent 1878 route Del Carretto Gonella normal route Robert Blanc",
     "Aiguille des Glaciers arête sud-ouest voie normale refuge Robert Blanc Conscrits itinéraire",
     "Glaciers (Aiguille des) da la Visaille via normale rifugio Elisabetta Col de la Scie cresta sud-est via Kuffner",
     "Aiguille des Glaciers face nord arête nord-est première ascension itinéraire camptocamp",
-    "Aiguille des Glaciers north ridge west north west face route first ascent Kuffner southeast ridge year"
+    "Aiguille des Glaciers north ridge west north west face route first ascent Kuffner southeast ridge year",
+    "Aiguille des Glaciers face ouest-nord-ouest première ascension histoire versant des Glaciers Robert Blanc arête nord",
+    "\"Aiguille des Glaciers\" arête nord première ascension Dôme de Neige épaule 1900 Alpine Journal north ridge first ascent"
    ],
-   "offen": "Ein Nordostgrat ist in keiner gelesenen Quelle genannt. SummitPost nennt den Nordgrat (AD, 1600 m), den Ostsporn (D, IV, 500 m) und weitere Linien, die Zuordnung zum Namen Nordostgrat ist ein Behelf. Jahr und Erstbegeher fehlen, der Ausgangspunkt der 1600 m ist nicht genannt, die Route beginnt hier erst bei rund 3400 m und die Wegpunkte sind aus dem Höhengitter geschätzt."
+   "offen": "Ein Nordostgrat ist in keiner gelesenen Quelle genannt. SummitPost nennt den Nordgrat (AD, 1600 m), den Ostsporn (D, IV, 500 m) und weitere Linien, die Zuordnung zum Namen Nordostgrat ist ein Behelf. Nachtrag 1963. Jahr und Erstbegeher gelten für den Nordgrat (25. Juli 1901). Der Ausgangspunkt der 1600 m ist nicht genannt, die Route beginnt hier erst bei rund 3400 m und die Wegpunkte sind aus dem Höhengitter geschätzt.",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_AIGUILLE_DES_GLACIERS_NORTH_FACE",
    "name": "Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1911,
+   "vor_1963": true,
+   "erstbegeher": "L. Dufour und G. Imer im Juli 1911 (angeloelli, Westseite)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "D+, 1100 m Höhenunterschied, Eis bis etwa 50 Grad (SummitPost)",
    "grad_uiaa": "Eis 50 Grad",
    "wert_fels": 0,
@@ -731,16 +740,21 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.summitpost.org/aiguille-des-glaciers/152326"
+    "https://www.summitpost.org/aiguille-des-glaciers/152326",
+    "http://www.angeloelli.it/date/1911.html"
    ],
    "gesucht": [
     "Aiguille des Glaciers first ascent 1878 route Del Carretto Gonella normal route Robert Blanc",
     "Aiguille des Glaciers arête sud-ouest voie normale refuge Robert Blanc Conscrits itinéraire",
     "Glaciers (Aiguille des) da la Visaille via normale rifugio Elisabetta Col de la Scie cresta sud-est via Kuffner",
     "Aiguille des Glaciers face nord arête nord-est première ascension itinéraire camptocamp",
-    "Aiguille des Glaciers north ridge west north west face route first ascent Kuffner southeast ridge year"
+    "Aiguille des Glaciers north ridge west north west face route first ascent Kuffner southeast ridge year",
+    "Aiguille des Glaciers versant ouest-nord-ouest 1100 m première ascension Robert Blanc face WNW 19 alpinistes Imer montée versant Ouest",
+    "Aiguille des Glaciers parete Ovest prima ascensione Imer 1° ascensione versante Ovest-Nord-Ovest angeloelli Trélatête",
+    "angeloelli Aiguille des Glaciers 3817 1° ascensione 1878 Del Carretto Gonella cresta Sud; cresta Nord; parete Ovest-Nord-Ovest prima ascensione"
    ],
-   "offen": "Eine Nordwand ist in keiner gelesenen Quelle genannt, SummitPost nennt die Westnordwestwand mit D+ und 1100 m Höhenunterschied, die hier als Behelf dient. Jahr, Erstbegeher und Linie fehlen. Der Wandfuß (3817 minus 1100 m, also 2717 m) und die Wandmitte sind aus dem Höhengitter geschätzt."
+   "offen": "Eine Nordwand ist in keiner gelesenen Quelle genannt, SummitPost nennt die Westnordwestwand mit D+ und 1100 m Höhenunterschied, die hier als Behelf dient. Der Wandfuß (3817 minus 1100 m, also 2717 m) und die Wandmitte sind aus dem Höhengitter geschätzt. Nachtrag 1963. angeloelli nennt im Juli 1911 eine Begehung der Westseite über das Eisfeld zwischen den beiden westlichen Felsspornen (AD). Sie liegt der hier geführten Wand am nächsten, die Gleichheit der Linie ist nicht gesichert.",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

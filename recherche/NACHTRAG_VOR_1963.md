@@ -19,7 +19,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Tré-la-Tête Überschreitung vom Bivacco Rainetto über den Ostgipfel zum höchsten Punkt und über den Südwestgrat zum Col de Trélatête und zur Elisabetta-Hütte (Aufstieg wie Normalweg) (`ROUTE_AIGUILLE_DE_TR_LA_T_TE_TR_LA_T_TE_TRAVERSE`)
 - [x] Aiguille de Triolet, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET.json`
   - Südostgrat über den Pré-de-Bar-Gletscher vom Bivacco Fiorio (`ROUTE_AIGUILLE_DE_TRIOLET_SOUTHEAST_RIDGE`)
-- [ ] Aiguille des Glaciers, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GLACIERS.json`
+- [x] Aiguille des Glaciers, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GLACIERS.json`
   - Südroute über den Glacier des Glaciers von der Italienischen Seite (`MM_NEU_AIGUILLE_DES_GLACIERS_SUED_UEBER_GLACIER_DES_GLACIERS`)
   - Nordgrat (in der Quelle ohne Nordostgrat, nächste belegte Linie) (`ROUTE_AIGUILLE_DES_GLACIERS_NORTHEAST_RIDGE`)
   - Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand) (`ROUTE_AIGUILLE_DES_GLACIERS_NORTH_FACE`)
