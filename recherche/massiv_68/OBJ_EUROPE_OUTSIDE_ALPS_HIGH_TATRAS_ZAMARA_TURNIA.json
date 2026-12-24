@@ -1,0 +1,555 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_ZAMARA_TURNIA",
+ "name": "Zamarła Turnia",
+ "hoehe": 2179,
+ "lat": 49.22,
+ "lon": 20.0247,
+ "gestein": [
+  {
+   "was": "Südwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://jacekwalczak.com/tatrzanskapremiera/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Zamarła Turnia",
+   "lat": 49.22,
+   "lon": 20.0247,
+   "z": 2179,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/my-roadworks-1/150829"
+  },
+  {
+   "art": "huette",
+   "name": "Schronisko Murowaniec",
+   "lat": 49.2434,
+   "lon": 20.0067,
+   "z": 1500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/my-roadworks-1/150829"
+  },
+  {
+   "art": "huette",
+   "name": "Schutzhaus in der Dolina Pięciu Stawów",
+   "lat": 49.2136,
+   "lon": 20.049,
+   "z": 1670,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+  },
+  {
+   "art": "scharte",
+   "name": "Zmarzła Przełęcz",
+   "lat": 49.2199,
+   "lon": 20.0232,
+   "z": 2126,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tatry.przejscia.pl/pl/node/5875"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_ZAMARA_TURNIA_FIRST_SUMMIT_ASCENT",
+   "name": "Erstbesteigung von Norden",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1904,
+   "erstbegeher": "Józef Bajer, Ignacy Król, Ludwik Pręgowski (wahrscheinlich); sicher Janusz Chmielowski, Klemens Bachleda",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "I (taternik.net, heutiger Normalweg)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schronisko Murowaniec",
+     "lat": 49.2434,
+     "lon": 20.0067,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zmarzły Staw Gąsienicowy",
+     "lat": 49.2262,
+     "lon": 20.015,
+     "z": 1788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolinka Kozia unter der Nordwand",
+     "lat": 49.2224,
+     "lon": 20.0212,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse in der Nordwand am Weg Orla Perć",
+     "lat": 49.2207,
+     "lon": 20.0244,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zamarła Turnia",
+     "lat": 49.22,
+     "lon": 20.0247,
+     "z": 2179,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg in die Dolinka Kozia",
+     "von_z": 1500,
+     "bis_z": 1950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+    },
+    {
+     "name": "Schrofen und Steig zur Terrasse unter dem Gipfel",
+     "von_z": 1950,
+     "bis_z": 2130,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+    },
+    {
+     "name": "Von der Terrasse über leichten Fels zum Gipfel",
+     "von_z": 2130,
+     "bis_z": 2179,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://z-ne.pl/t,haslo,5618,zamarla_turnia.html",
+    "https://www.portalgorski.pl/artykuly/leksykon-gor/polska/349-tatry/1539-zamarla-turnia-leksykon-szczytow-tatrzanskich",
+    "https://summitpost.org/my-roadworks-1/150829",
+    "https://www.wikiwand.com/pl/articles/Zamar%C5%82a_Turnia",
+    "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+   ],
+   "offen": "Erster bekannter Aufstieg am 9. August 1904 (Bajer, Król, Pręgowski), von Wikiwand als wahrscheinlich geführt. Sicher belegt Chmielowski und Bachleda am 1. Oktober 1904. Belegt ist nur die Nordseite, die genaue Linie ist vom heutigen Normalweg übernommen. Höhen geschätzt.",
+   "gesucht": [
+    "Zamarła Turnia pierwsze wejście na wierzchołek 1904 którędy, historia zdobycia",
+    "Zamarła Turnia 1904 Bajer Król Pręgowski Chmielowski Bachleda wejście północną ścianą którędy droga",
+    "Zamarła Turnia najłatwiejsza droga na szczyt z Koziej Przełęczy zejście ze szczytu po wspinaczce"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_ZAMARA_TURNIA_SOUTH_WALL_FIRST_ROUTE",
+   "name": "Droga Klasyczna durch die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "erstbegeher": "Henryk Bednarski, Józef Lesiecki, Leon Loria, Stanisław Zdyb",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V (SummitPost), heute VI- (drytooling)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schutzhaus in der Dolina Pięciu Stawów",
+     "lat": 49.2136,
+     "lon": 20.049,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pusta Dolinka unter der Südwand",
+     "lat": 49.2182,
+     "lon": 20.0256,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Droga Klasyczna",
+     "lat": 49.2192,
+     "lon": 20.0251,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Quergang",
+     "lat": 49.2194,
+     "lon": 20.0248,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Quergang",
+     "lat": 49.2196,
+     "lon": 20.0246,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zamarła Turnia",
+     "lat": 49.22,
+     "lon": 20.0247,
+     "z": 2179,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Pusta Dolinka",
+     "von_z": 1670,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/my-roadworks-1/150829"
+    },
+    {
+     "name": "Zwei leichtere, brüchige Seillängen zum Band",
+     "von_z": 2040,
+     "bis_z": 2085,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=306"
+    },
+    {
+     "name": "Verschneidung und ausgesetzter unterer Quergang",
+     "von_z": 2085,
+     "bis_z": 2105,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/2139-droga-klasyczna-zamarla-turnia"
+    },
+    {
+     "name": "Verschneidung und oberer Quergang, schwerste Stelle",
+     "von_z": 2105,
+     "bis_z": 2140,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.kw.olsztyn.pl/component/content/article/2-uncategorised/169-2021-zamarla-andrzej-osmolik"
+    },
+    {
+     "name": "Kurzer senkrechter Kamin",
+     "von_z": 2140,
+     "bis_z": 2150,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/2139-droga-klasyczna-zamarla-turnia"
+    },
+    {
+     "name": "Zacięcie Zaruskiego und leichtes Gipfelgelände",
+     "von_z": 2150,
+     "bis_z": 2179,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=306"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/my-roadworks-1/150829",
+    "https://drytooling.pl/baza/topo/tatry/2139-droga-klasyczna-zamarla-turnia",
+    "https://www.climber.com.pl/?strona=post&id=306",
+    "https://www.kw.olsztyn.pl/component/content/article/2-uncategorised/169-2021-zamarla-andrzej-osmolik",
+    "https://jacekwalczak.com/tatrzanskapremiera/",
+    "https://z-ne.pl/t,haslo,5618,zamarla_turnia.html"
+   ],
+   "offen": "Erstbegehung am 23. Juli 1910. Die Wand ist rund 140 m hoch. Nach einem Felsausbruch am oberen Quergang heute etwa VI- (climber.com.pl). Höhen der einzelnen Stellen und Lage geschätzt.",
+   "gesucht": [
+    "Zamarła Turnia południowa ściana 1910 pierwsze przejście droga klasyczna opis wyciągów trudności",
+    "Droga Klasyczna Zamarła 1910 przebieg dolny trawers górny trawers komin graniastosłup kolejne wyciągi",
+    "Bednarski Lesiecki Loria Zdyb 23 lipca 1910 Zamarła opis przejścia przewieszka płyty trudności VI-"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ZAMARA_TURNIA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Norden",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (taternik.net)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schronisko Murowaniec",
+     "lat": 49.2434,
+     "lon": 20.0067,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zmarzły Staw Gąsienicowy",
+     "lat": 49.2262,
+     "lon": 20.015,
+     "z": 1788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolinka Kozia unter der Nordwand",
+     "lat": 49.2224,
+     "lon": 20.0212,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse in der Nordwand am Weg Orla Perć",
+     "lat": 49.2207,
+     "lon": 20.0244,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zamarła Turnia",
+     "lat": 49.22,
+     "lon": 20.0247,
+     "z": 2179,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg in die Dolinka Kozia",
+     "von_z": 1500,
+     "bis_z": 1950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+    },
+    {
+     "name": "Schrofen und Steig zur Terrasse unter dem Gipfel",
+     "von_z": 1950,
+     "bis_z": 2130,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+    },
+    {
+     "name": "Von der Terrasse über leichten Fels zum Gipfel",
+     "von_z": 2130,
+     "bis_z": 2179,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://taternik.net/index.php/component/content/article?cati__=&id=83%3Azamara-turnia-217",
+    "https://summitpost.org/my-roadworks-1/150829"
+   ],
+   "offen": "Gleiche Linie wie die Erstbesteigung.",
+   "gesucht": [
+    "Zamarła Turnia najłatwiejsza droga na szczyt z Koziej Przełęczy zejście ze szczytu po wspinaczce"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MX_ZAMARA_TURNIA_FIRST_SUMMIT_ASCENT"
+  },
+  {
+   "id": "MM_NEU_ZAMARA_TURNIA_ABSTIEG",
+   "name": "Abstieg über den Westgrat zur Zmarzła Przełęcz",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Geröll der Pusta Dolinka westlich der Wand",
+     "lat": 49.2188,
+     "lon": 20.0234,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zmarzła Przełęcz",
+     "lat": 49.2199,
+     "lon": 20.0232,
+     "z": 2126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Zamarła Turnia",
+     "lat": 49.22,
+     "lon": 20.0247,
+     "z": 2179,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Droga Świerza zwischen Geröll und Scharte",
+     "von_z": 2000,
+     "bis_z": 2126,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tatry.przejscia.pl/pl/node/5875"
+    },
+    {
+     "name": "Westgrat zwischen Scharte und Gipfel",
+     "von_z": 2126,
+     "bis_z": 2179,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatry.przejscia.pl/pl/node/5875"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tatry.przejscia.pl/pl/node/5875",
+    "https://summitpost.org/my-roadworks-1/150829"
+   ],
+   "offen": "Abstieg nach der Südwand, wie ihn ein Bericht auf tatry.przejscia beschreibt. Grad nicht gefunden, Feldwert 2 geschätzt. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Zamarła Turnia najłatwiejsza droga na szczyt z Koziej Przełęczy zejście ze szczytu po wspinaczce"
+   ],
+   "vor_1963": true
+  }
+ ],
+ "bemerkung_fehlend": "Die Südwand hat viele weitere Routen (Motyka, Trawers, Komarnicki Verschneidung und andere). Die Wand ist nur rund 140 m hoch, deshalb nicht einzeln gesucht."
+}
