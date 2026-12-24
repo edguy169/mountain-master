@@ -18,7 +18,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 11 Ziele, 134 Routen, 84 neu |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 16 Ziele, 157 Routen, 149 neu. Geprüft, nur die Stichprobe im Netz fehlt noch |
 | M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 17 Ziele, 158 Routen, 139 neu |
-| M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | fertig (24.12.2026): 25 Ziele, 223 Einträge, 50 neue Routen, 89 ohne genauen Verlauf |
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M16 Ozeanien | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | freigegeben 24.12.2026, eigener Prompt |
