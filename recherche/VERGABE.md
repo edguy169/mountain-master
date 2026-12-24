@@ -4,7 +4,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 
 | Block | Liste | Besonderheit | Stand |
 |---|---|---|---|
-| L Abenteuer | `recherche/LISTE_ABENTEUER.md` | ohne Südpol, den macht der Chat Muster. Format „Abenteuer (P331)“, prüfen mit `recherche/pruefen_abenteuer.py` | freigegeben 24.12.2026, eigener Prompt |
+| L Abenteuer | `recherche/LISTE_ABENTEUER.md` | ohne Südpol, den macht der Chat Muster. Format „Abenteuer (P331)“, prüfen mit `recherche/pruefen_abenteuer.py` | fertig am 24.12.2026, 20 Ziele mit 20 Einträgen, 0 neu gefundene Routen |
 | M1 Europa | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M2 Klettergärten weltweit | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M3 Afrika und Nahost | `recherche/LISTE_WELT.md` | ohne 162.1 Wadi Rum, macht der Chat Muster | freigegeben 24.12.2026, eigener Prompt |

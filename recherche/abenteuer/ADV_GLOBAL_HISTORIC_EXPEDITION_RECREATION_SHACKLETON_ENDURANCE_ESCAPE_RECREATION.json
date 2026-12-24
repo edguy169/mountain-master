@@ -3,62 +3,62 @@
  "name": "Shackleton Endurance Escape Recreation",
  "start": {
   "name": "Peggotty Bluff, King Haakon Bay",
-  "lat": -54.16,
-  "lon": -37.28
+  "lat": -54.155,
+  "lon": -37.275
  },
  "ende": {
   "name": "Walfangstation Stromness",
   "lat": -54.16,
   "lon": -36.71
  },
- "laenge_km": 36.0,
+ "laenge_km": 41,
  "wegpunkte": [
   {
    "name": "Peggotty Bluff, King Haakon Bay",
-   "lat": -54.16,
-   "lon": -37.28,
+   "lat": -54.155,
+   "lon": -37.275,
    "z": 0,
-   "km": 0.0,
+   "km": 0,
    "genau": "geschätzt"
   },
   {
    "name": "Shackleton Gap und Aufstieg",
-   "lat": -54.13,
-   "lon": -37.23,
+   "lat": -54.145,
+   "lon": -37.2,
    "z": 300,
-   "km": 5.0,
+   "km": 6,
    "genau": "geschätzt"
   },
   {
    "name": "Trident-Grat",
-   "lat": -54.15,
-   "lon": -37.0,
+   "lat": -54.155,
+   "lon": -37.07,
    "z": 750,
-   "km": 14.0,
+   "km": 15,
    "genau": "geschätzt"
   },
   {
    "name": "Crean-Gletscher",
-   "lat": -54.14,
-   "lon": -36.9,
+   "lat": -54.145,
+   "lon": -36.93,
    "z": 550,
-   "km": 21.0,
+   "km": 24.5,
    "genau": "geschätzt"
   },
   {
    "name": "Fortuna-Gletscher",
-   "lat": -54.13,
-   "lon": -36.82,
+   "lat": -54.125,
+   "lon": -36.84,
    "z": 500,
-   "km": 27.0,
+   "km": 31,
    "genau": "geschätzt"
   },
   {
    "name": "Fortuna Bay",
-   "lat": -54.14,
-   "lon": -36.78,
+   "lat": -54.135,
+   "lon": -36.79,
    "z": 0,
-   "km": 30.0,
+   "km": 35,
    "genau": "geschätzt"
   },
   {
@@ -66,15 +66,15 @@
    "lat": -54.16,
    "lon": -36.71,
    "z": 0,
-   "km": 36.0,
+   "km": 41,
    "genau": "geschätzt"
   }
  ],
  "abschnitte": [
   {
    "name": "King Haakon Bay zum Gap",
-   "von_km": 0.0,
-   "bis_km": 5.0,
+   "von_km": 0,
+   "bis_km": 6,
    "boden": "Schnee",
    "hoehe_von": 0,
    "hoehe_bis": 300,
@@ -85,8 +85,8 @@
   },
   {
    "name": "Aufstieg zum Trident-Grat",
-   "von_km": 5.0,
-   "bis_km": 14.0,
+   "von_km": 6,
+   "bis_km": 15,
    "boden": "Gletscher",
    "hoehe_von": 300,
    "hoehe_bis": 750,
@@ -98,8 +98,8 @@
   },
   {
    "name": "Abstieg auf den Crean-Gletscher",
-   "von_km": 14.0,
-   "bis_km": 21.0,
+   "von_km": 15,
+   "bis_km": 24.5,
    "boden": "Gletscher",
    "hoehe_von": 750,
    "hoehe_bis": 550,
@@ -111,8 +111,8 @@
   },
   {
    "name": "Crean- und Fortuna-Gletscher",
-   "von_km": 21.0,
-   "bis_km": 27.0,
+   "von_km": 24.5,
+   "bis_km": 31,
    "boden": "Gletscher",
    "hoehe_von": 550,
    "hoehe_bis": 500,
@@ -123,8 +123,8 @@
   },
   {
    "name": "Abstieg zur Fortuna Bay",
-   "von_km": 27.0,
-   "bis_km": 30.0,
+   "von_km": 31,
+   "bis_km": 35,
    "boden": "Geröll",
    "hoehe_von": 500,
    "hoehe_bis": 0,
@@ -135,8 +135,8 @@
   },
   {
    "name": "Übergang nach Stromness",
-   "von_km": 30.0,
-   "bis_km": 36.0,
+   "von_km": 35,
+   "bis_km": 41,
    "boden": "Geröll",
    "hoehe_von": 0,
    "hoehe_bis": 0,
@@ -195,5 +195,5 @@
   "https://www.secretatlas.com/handbook/south-georgia/shackletons-hike",
   "daten/routen.json"
  ],
- "bemerkung_fehlend": "Koordinaten, Höhen und Abschnittslängen geschätzt. Länge 36 km, Quellen nennen 35 bis 50 km. Baujahre der Stationen aus Allgemeinwissen. Kein Winter- oder Alleinrekord. Erste geführte Wiederholung laut Anbieter im November 2000, frühere private Wiederholungen nicht geprüft."
+ "bemerkung_fehlend": "Koordinaten, Höhen und Abschnittslängen geschätzt. Länge 41 km, Quellen nennen 35 bis 50 km. Baujahre der Stationen aus Allgemeinwissen. Kein Winter- oder Alleinrekord. Erste geführte Wiederholung laut Anbieter im November 2000, frühere private Wiederholungen nicht geprüft."
 }
