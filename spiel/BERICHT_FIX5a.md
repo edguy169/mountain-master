@@ -81,10 +81,10 @@ Der Unterschied kommt vom vollen Lager (C11). Gegengerechnet habe ich das nur f�
 
 ## Prüfungen
 
-Ein Gesamtlauf nach dem Zusammenführen mit den anderen Chats. Er wurde nach etwa zwei Dritteln abgebrochen, weil der Speicher nicht reichte, den Rest habe ich danach einzeln nachgeholt. Vier Prüfungen waren rot, jetzt sind sie grün:
+Ein Gesamtlauf nach dem Zusammenführen mit den anderen Chats. Er brach vor dem Ende ab, weil der Speicher nicht reichte. Die fehlenden Prüfungen habe ich danach einzeln nachgeholt. Vier Prüfungen waren rot, jetzt sind sie grün:
 
 - `EreignisTests.Mit_dem_Fernglas_gefunden`: ein echter Fehler von mir. Schon ein kleiner Umweg machte den Plan unbekannt. Behoben, siehe Annahme 6.
-- `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld`: kam nicht von hier und ist seit dem neuesten Stand der anderen Chats grün.
+- `GruppeUndKarteTests.Der_Spieler_geht_Feld_fuer_Feld`: Der Spielstand enthielt nach dem Laden Beziehungen, die vorher nicht darin standen. Mit dem neuesten Stand der anderen Chats ist sie grün, die Ursache habe ich nicht gesucht.
 - `MehrereTeamsTests.Hobbygruppen_kommen_klettern_und_gehen_wieder`: Die Prüfung zählte Helfer mit, die unterwegs dazukamen. Sie zählt jetzt beim Losgehen.
 - `SzenenTests.Tagebuch_und_Heute`: Die zweite Szene hat jetzt eine Frage, die Prüfung beantwortet sie nun.
 
