@@ -209,7 +209,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 144.1 Kashmir Himalaya, Nun (2 Ziele, 4 Einträge)
 
 - [x] Nun (7135 m), 2, `recherche/massiv_112/OBJ_HIMALAYA_KASHMIR_HIMALAYA_NUN.json`
-- [ ] Kun (7077 m), 2, `recherche/massiv_112/OBJ_HIMALAYA_KASHMIR_HIMALAYA_KUN.json`
+- [x] Kun (7077 m), 2, `recherche/massiv_112/OBJ_HIMALAYA_KASHMIR_HIMALAYA_KUN.json`
 
 ### Stück 134.1 Rakaposhi-Haramosh Mountains, Rakaposhi (5 Ziele, 13 Einträge)
 
