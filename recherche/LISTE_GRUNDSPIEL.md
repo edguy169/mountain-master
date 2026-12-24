@@ -121,7 +121,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Ortler (3905 m), 11, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_ORTLER.json`
 - [x] Crozzon di Brenta (3135 m), 8, `recherche/massiv_28/OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA.json`
 - [x] Königspitze (3851 m), 5, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE.json`
-- [ ] Monte Zebrù (3735 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU.json`
+- [x] Monte Zebrù (3735 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU.json`
 - [ ] Thurwieserspitze (3652 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_THURWIESERSPITZE.json`
 - [ ] Monte Cevedale (3769 m), 2, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_CEVEDALE.json`
 - [ ] Cima Presanella (3558 m), 2, `recherche/massiv_46/OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA.json`
