@@ -178,12 +178,12 @@ public static class SzenenTests
     [Pruefung("test")]
     public static void Mit_anderen_Teams_am_Berg()
     {
-        var kam = new SortedDictionary<string, int>();
-        for (int i = 0; i < 4; i++)
+        var kam = new SortedDictionary<string, int>(); int fragen = 0;
+        for (int i = 0; i < 6; i++)
         {
-            using var k = Szenentouren.Kern(Szenentouren.Alle[i % 2 == 0 ? 2 : 0] with { Jahr = 1995 }, 500 + i, i == 3 ? Spielweise.Ueberspringen : Spielweise.Selbst); k.BeginneMitAnderen(DateOnly.FromDateTime(k.Bergtour!.Gruppen[0].Beginn)); string text = Szenentouren.Lauf(k, sieh: s => { foreach (var x in s.Saetze) if (x.Kennung.Length > 0 && x.Kennung.StartsWith("berg.") && Bergereignisse.Hole(x.Kennung).Gruppe == Ereignisgruppe.Andere) kam[x.Kennung[5..]] = kam.GetValueOrDefault(x.Kennung[5..]) + 1; }); Sauber(text, "mit anderen"); Ist.Wahr(k.Szenen!.ZuEnde && k.Bergtour.Fertig, "zu Ende");
+            using var k = Szenentouren.Kern(Szenentouren.Alle[i % 2 == 0 ? 2 : 0] with { Jahr = 1995 }, 500 + i, i == 3 ? Spielweise.Ueberspringen : Spielweise.Selbst); k.BeginneMitAnderen(DateOnly.FromDateTime(k.Bergtour!.Gruppen[0].Beginn)); string text = Szenentouren.Lauf(k, sieh: s => { if (s.Wahlen.Any(w => w.Ja is not null)) fragen++; foreach (var x in s.Saetze) if (x.Kennung.Length > 0 && x.Kennung.StartsWith("berg.") && Bergereignisse.Hole(x.Kennung).Gruppe == Ereignisgruppe.Andere) kam[x.Kennung[5..]] = kam.GetValueOrDefault(x.Kennung[5..]) + 1; }); Sauber(text, "mit anderen"); Ist.Wahr(k.Szenen!.ZuEnde && k.Bergtour.Fertig, "zu Ende");
         }
-        Console.WriteLine("       " + string.Join(", ", kam.Select(x => $"{x.Key} {x.Value}")));
+        Console.WriteLine($"       {fragen} Fragen anderer Teams, " + string.Join(", ", kam.Select(x => $"{x.Key} {x.Value}")));
     }
 
     [Pruefung("test")]

@@ -2,6 +2,7 @@ using System.Text.Json.Nodes;
 using MountainMaster.Kern.Bewegung;
 using Bergereignis = MountainMaster.Kern.Entscheiden.Bergereignis;
 using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.AndereTeams;
 using MountainMaster.Kern.Notfall;
 using MountainMaster.Kern.Welt;
 
@@ -51,14 +52,14 @@ public sealed partial class Szenenfolge
             bool erste = Tagebuch.Count == 0 && !Gefragt && !_b.Begonnen; if (erste) Hole();                         // der Aufbruch
             if (!Gefragt && !Vorbei(g)) Tritt();
             bool passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); var bis = g.Jetzt; int feld = g.Feld; if (!Gefragt && passiert && !Vorbei(g) && g.NeuEntscheiden) Tritt();      // sie reden gleich darüber, das gehört in dieselbe Szene
-            if (_b.Gruppe is not { } jetzt) { Schluss(); break; } g = jetzt; bool ende = Vorbei(g); var f = _t.Frage; var not = _t.Notfrage; int? wie = null; if (not is not null && Spielweise == Spielweise.Ueberspringen) { _t.AntworteNotfall(not.Rat); not = null; }
+            if (_b.Gruppe is not { } jetzt) { Schluss(); break; } g = jetzt; bool ende = Vorbei(g); var f = _t.Frage; var not = _t.Notfrage; int? wie = null; if (not is not null && Spielweise == Spielweise.Ueberspringen) { _t.AntworteNotfall(not.Rat); not = null; } var team = Teamfrage; if (team is not null && Spielweise == Spielweise.Ueberspringen) { AntworteTeam(true); team = null; }
             if (f is not null && Spielweise == Spielweise.Ueberspringen) wie = f.Rat.Nr; else if (f is not null) wie = Nebensache(f);
-            passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); bool gefragt = f is not null && wie is null || not is not null, zeigen = Spielweise switch { Spielweise.Selbst => true, Spielweise.BeiGefahr => gefragt || ende, _ => false };
+            passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); bool gefragt = f is not null && wie is null || not is not null || team is not null, zeigen = Spielweise switch { Spielweise.Selbst => true, Spielweise.BeiGefahr => gefragt || ende, _ => false };
             if (gefragt || passiert || ende || Tagebuch.Count == 0)
             {
                 // Sind sie inzwischen schon weiter, gehört das in die nächste Szene
                 var spaeter = gefragt || ende || !passiert || g.Jetzt <= bis ? null : _wartet.Where(x => x.Zeit > bis).ToList(); if (spaeter is not null && spaeter.Count < _wartet.Count) _wartet.RemoveAll(spaeter.Contains); else spaeter = null;
-                var s = Baue(g, gefragt ? f : null, not, ende, !zeigen, spaeter is null ? null : (bis, feld)); Tagebuch.Add(s); if (spaeter is not null) _wartet.AddRange(spaeter); if (ende) Schluss(); if (zeigen) return Offen = s;
+                var s = Baue(g, gefragt && team is null ? f : null, not, team, ende, !zeigen, spaeter is null ? null : (bis, feld)); Tagebuch.Add(s); if (spaeter is not null) _wartet.AddRange(spaeter); if (ende) Schluss(); if (zeigen) return Offen = s;
             }
             else if (wie is { } nr) { _selbstGewaehlt = Spielweise == Spielweise.Selbst; Antworte(nr); }
         }
@@ -71,6 +72,7 @@ public sealed partial class Szenenfolge
     {
         if (Offen is not { Gewaehlt: null } s) throw new InvalidOperationException("Es ist nichts zu wählen"); if (knopf < 0 || knopf >= s.Wahlen.Count || !s.Wahlen[knopf].Geht) throw new ArgumentOutOfRangeException(nameof(knopf));
         // Nach dem Laden stellt die Tour dieselbe Frage noch einmal
+        if (s.Wahlen[knopf].Ja is { } ja) { if (Teamfrage is null) throw new InvalidOperationException("Es hat niemand gefragt"); s.Gewaehlt = knopf; AntworteTeam(ja); return; }
         if (s.Wahlen[knopf].Hilfe is not null)
         {
             if (_t.Notfrage is null) _t.Schritt(); if (_t.Notfrage is not { } n) throw new InvalidOperationException("Die Tour hat keine Frage mehr"); s.Gewaehlt = knopf; _wahl = null; _t.AntworteNotfall(s.Wahlen[knopf].Nr); Hole(); return;
@@ -86,15 +88,24 @@ public sealed partial class Szenenfolge
 
     private bool Vorbei(Berggruppe g) => g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
     /// <summary>Wartet die Tour auf eine Antwort, am Berg oder im Notfall?</summary>
-    private bool Gefragt => _t.Frage is not null || _t.Notfrage is not null;
+    private bool Gefragt => _t.Frage is not null || _t.Notfrage is not null || Teamfrage is not null;
+    /// <summary>Ein anderes Team will etwas vom Spieler: zusammen gehen oder Hilfe (S4.6).</summary>
+    private Teamfrage? Teamfrage => _k.Gemeinschaft is { Frage: { } f } && ReferenceEquals(_k.Bergtour, _t) && _b.Dabei(f.Gruppe) ? f : null;
+    private void AntworteTeam(bool ja) { _k.Gemeinschaft!.Antworte(ja); Hole(); }
     /// <summary>Ein Schritt am Berg. Sind auch andere Teams da, ist der dran, dessen Uhr am weitesten zurück ist (S4.6).</summary>
-    private void Tritt() { if (_k.Gemeinschaft is not null && ReferenceEquals(_k.Bergtour, _t)) _k.SchrittAmBerg(); else _t.Schritt(); Hole(); }
+    private void Tritt()
+    {
+        bool geht = _k.Gemeinschaft is not null && ReferenceEquals(_k.Bergtour, _t) ? _k.SchrittAmBerg() : _t.Schritt(); Hole();
+        // Steht die Tour, ohne zu Ende zu sein oder etwas zu fragen, wartet sie auf etwas, das hier noch niemand kennt. Dann lieber eine klare Meldung als ein Spiel, das hängt
+        _steht = geht || _t.Fertig || Gefragt ? 0 : _steht + 1; if (_steht > 100) throw new InvalidOperationException("Die Tour wartet auf eine Antwort, die die Szenen nicht kennen");
+    }
+    private int _steht;
     private void Antworte(int nr) { _t.Antworte(nr); Hole(); }
 
     /// <summary>Für den Spieler ist die Tour vorbei. Sind andere noch unterwegs, rechnet sie im Hintergrund zu Ende.</summary>
     private void Schluss()
     {
-        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); if (_t.Notfrage is { } n) _t.AntworteNotfall(n.Rat); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear(); _t.Notmeldungen.Clear();
+        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); if (_t.Notfrage is { } n) _t.AntworteNotfall(n.Rat); if (Teamfrage is not null) _k.Gemeinschaft!.Antworte(false); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear(); _t.Notmeldungen.Clear();
     }
 
     // ---- Merken, was passiert ist --------------------------------------------------------------------------------------------------------------------
@@ -170,7 +181,7 @@ public sealed partial class Szenenfolge
         ("berg.zurueck", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.zurueck_ohne", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.abstieg_lang", new[] { "berg.leicht_voran" }), ("berg.markante_stelle", new[] { "berg.gelaende_neu", "berg.leicht_voran" }), ("berg.uneinig", new[] { "berg.einig" }),
     };
 
-    private Szene Baue(Berggruppe g, Spielerfrage? f, Notfallfrage? not, bool ende, bool uebersprungen, (DateTime Um, int Feld)? damals = null)
+    private Szene Baue(Berggruppe g, Spielerfrage? f, Notfallfrage? not, Teamfrage? team, bool ende, bool uebersprungen, (DateTime Um, int Feld)? damals = null)
     {
         var jetztUm = damals?.Um ?? g.Jetzt; int hier = damals?.Feld ?? g.Feld; var (tag, uhr) = Vorausschau.Zeit(jetztUm); var gesagt = new List<Satz>();
         if (f is not null)
@@ -188,6 +199,7 @@ public sealed partial class Szenenfolge
         // Am Ende zählt nur noch, wie es ausging
         if (ende) _wartet.RemoveAll(s => !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
         if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0) MerkeJetzt(g, "berg.braucht_hilfe", not.Opfer.Nummer, null, gesagt.Count == 0); }
+        if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
         if (_wartet.Count == 0 && not is null && g.Lebende.Any()) Notdurft(g, f, gesagt.Count > 0);
         var da = _wartet.Select(s => s.Kennung).ToHashSet(StringComparer.Ordinal); foreach (var (wenn, weg) in Verdraengt) if (da.Contains(wenn)) foreach (string w in weg) _wartet.RemoveAll(s => s.Kennung == w);
         // Wo jemand stirbt, steht nichts anderes daneben
@@ -205,9 +217,12 @@ public sealed partial class Szenenfolge
         var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? 0 : 1).ThenBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
         foreach (var s in vorher.Concat(jetzt).Concat(gesagt)) Erzaehler.Gelesen(s); _wartet.Clear(); var o = _k.Gelaende!.OrteAmFeld(hier).Where(x => g.WarOben || _k.Gelaende.Orte[x].Art != "gipfel").OrderBy(x => nimmt.Any(s => s.Ort == x) ? 0 : 1).ToArray();
         var ganzOben = nimmt.FirstOrDefault(s => s.Kennung is "berg.gipfel" or "berg.route_zu_ende");       // von dort geht es gleich auf einem anderen Weg hinunter
-        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = not is not null ? Knoepfe(not) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
+        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
     }
     private static Ereignisgruppe Gruppe(Satz s) => s.Kennung.StartsWith("berg.", StringComparison.Ordinal) ? Bergereignisse.Hole(s.Kennung).Gruppe : Ereignisgruppe.Not;
+
+    private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }
+        : new[] { new Szenenwahl(0, Was.Weiter, "szene.helfen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.helfen_nein", null, null, Ja: false) };
 
     /// <summary>Jemand ist in Not: ihn hinunterbringen, bei ihm bleiben, Hilfe holen oder gehen (P170, S4.4).</summary>
     private Szenenwahl[] Knoepfe(Notfallfrage n)

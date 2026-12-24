@@ -13,7 +13,7 @@ Eine Tour läuft jetzt als Text durch, vom Losgehen bis zum Bericht. Geprüft an
 | Passender Satz, Namen, Orte, Uhrzeiten, keine Wiederholung | fertig | `kern/Szenen/Erzaehler.cs` |
 | Selbst spielen, Frag mich, ganz überspringen, Umschalten, Voreinstellung | fertig | `Szenenfolge.cs`, kleiner Anschluss in `kern/Entscheiden` |
 | Tagebuch, Heute, Bericht mit Gründen | fertig | `kern/Szenen/Tourende.cs` |
-| Fragen im Notfall und andere Teams am Berg | angeschlossen | S4c und S4d kamen während der Arbeit dazu |
+| Fragen im Notfall und Fragen anderer Teams (zusammen gehen, helfen) | angeschlossen | S4c und S4d kamen während der Arbeit dazu |
 | Jeder Tag einer Expedition als kurze Szene | fertig, ohne Auswahl | `kern/Szenen/Lagerszenen.cs` |
 | Spielstand | fertig | eigener Teil, ältere Stände laden weiter |
 | Kurze englische Namen für Orte und Routen | drei Karten | `daten/namen_am_berg.json` |
@@ -279,6 +279,7 @@ Alle Zahlen stehen in `daten/szenen.json` und sind dort als Annahme markiert.
 - Bei gleich schweren Stellen wird wieder gefragt, wenn dieselbe Wahl um 5 Punkte gefährlicher geworden ist, außerdem beim ersten und danach bei jedem dritten Fehlversuch.
 - Leicht heißt, der Kletterer ist an der schwersten Stelle noch drei Punkte besser. Dann ist „Frag mich, wenn es gefährlich wird“ voreingestellt.
 - Eine Vorhersage am Berg gibt es nur mit Funkgerät.
+- Fragt ein anderes Team, ob man zusammen geht, entscheidet der Spieler auch bei „Frag mich, wenn es gefährlich wird“ selbst.
 - Ab 48 Stunden steht die geschätzte Dauer in Tagen.
 
 ## Fragen mit Vorschlag
