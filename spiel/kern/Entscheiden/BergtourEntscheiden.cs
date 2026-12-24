@@ -370,8 +370,9 @@ public sealed partial class Bergtour
     /// <summary>Diese Leute gehen ab jetzt für sich.</summary>
     private Berggruppe Spalte(Berggruppe g, IReadOnlyList<Mitglied> leute)
     {
-        // Bis zu vier Leute haben ein Zelt zusammen: Es bleibt bei dem, der Hilfe braucht, sonst beim größeren Teil. ANNAHME: Mehr Leute haben mehrere, dann nimmt jeder Teil ab zweien eines mit
-        int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; bool eines = lebend <= 4, nimmtZelt = g.Zelt && (eines ? bleiben == 0 || g.Not is null && gehen > bleiben : gehen >= 2); if (g.Zelt && (eines ? nimmtZelt : bleiben < 2)) g.ZeltDabei = false;
+        // Ein Zelt ist für zwei (P69), dabei haben sie so viele, wie alle zusammen brauchen. Reicht das nach dem Trennen nicht für beide, bleibt es bei dem, der Hilfe braucht, sonst beim größeren Teil
+        int lebend = g.Lebende.Count(), gehen = leute.Count(l => l.Lebt), bleiben = lebend - gehen; static int Zelte(int wieViele) => (wieViele + 1) / 2;
+        bool fuerBeide = Zelte(gehen) + Zelte(bleiben) <= Zelte(lebend), nimmtZelt = g.Zelt && (fuerBeide || g.Not is null && gehen > bleiben); if (g.Zelt && nimmtZelt && !fuerBeide) g.ZeltDabei = false;
         var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Funk = false, Zelt = nimmtZelt, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
         if (g.Medizin > 0) { n.Medizin = (int)Math.Round(g.Medizin * (double)leute.Count / Math.Max(1, g.Leute.Count), MidpointRounding.AwayFromZero); g.Medizin -= n.Medizin; }          // jeder behält, was er im Rucksack hat
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }

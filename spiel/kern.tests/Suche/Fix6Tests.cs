@@ -177,12 +177,12 @@ public static class Fix6Tests
         Ist.Wahr(gefragt >= 2, "er wird gefragt");
     }
 
-    /// <summary>Fund 11: Teilt sich eine kleine Gruppe, hat danach nur ein Teil das Zelt.</summary>
+    /// <summary>Fund 11: Ein Zelt ist für zwei. Trennen sie sich, gibt es danach nicht mehr Zelte als vorher.</summary>
     [Pruefung("test")]
     public static void Fund_11_Ein_Zelt_bleibt_ein_Zelt()
     {
-        foreach (var (leute, gehen) in new[] { (2, 1), (3, 1), (3, 2), (4, 2), (4, 1) }) { using var l = NotfalltourTests.Eiger(5, leute, zelt: true); var n = (Berggruppe)Rufe(l.Tour, "Spalte", l.Gruppe, l.Gruppe.Lebende.Take(gehen).ToList())!; Ist.Gleich(1, new[] { l.Gruppe, n }.Count(g => g.Zelt), $"{leute} Leute, {gehen} gehen"); }
-        using var viele = NotfalltourTests.Eiger(5, 7, zelt: true); var z = (Berggruppe)Rufe(viele.Tour, "Spalte", viele.Gruppe, viele.Gruppe.Lebende.Take(3).ToList())!; Ist.Wahr(z.Zelt && viele.Gruppe.Zelt, "sieben Leute haben mehrere Zelte"); using var b = Geladen(viele.Kern); Ist.Gleich(Stand(viele.Kern), Stand(b), "auch im Spielstand");
+        foreach (var (leute, gehen, haben) in new[] { (2, 1, 1), (3, 1, 2), (4, 2, 2), (4, 1, 1), (4, 3, 1) }) { using var l = NotfalltourTests.Eiger(5, leute, zelt: true); var n = (Berggruppe)Rufe(l.Tour, "Spalte", l.Gruppe, l.Gruppe.Lebende.Take(gehen).ToList())!; Ist.Gleich(haben, new[] { l.Gruppe, n }.Count(g => g.Zelt), $"{leute} Leute, {gehen} gehen"); if (haben == 1 && gehen != leute - gehen) Ist.Gleich(gehen > leute - gehen, n.Zelt, "der größere Teil hat es"); }
+        using var viele = NotfalltourTests.Eiger(5, 7, zelt: true); var z = (Berggruppe)Rufe(viele.Tour, "Spalte", viele.Gruppe, viele.Gruppe.Lebende.Take(3).ToList())!; Ist.Wahr(z.Zelt && viele.Gruppe.Zelt, "sieben Leute haben vier Zelte, das reicht für drei und vier"); using var b = Geladen(viele.Kern); Ist.Gleich(Stand(viele.Kern), Stand(b), "auch im Spielstand");
     }
 
     /// <summary>Fund 12: Wer noch nachkommt, wenn es heimgeht, geht mit.</summary>
