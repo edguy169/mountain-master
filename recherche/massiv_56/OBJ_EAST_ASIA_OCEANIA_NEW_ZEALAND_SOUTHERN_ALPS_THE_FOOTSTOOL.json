@@ -265,17 +265,18 @@
      "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
     }
    ],
-   "stufe": "B",
+   "stufe": "C",
    "quellen": [
     "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
     "https://en.wikipedia.org/wiki/The_Footstool"
    ],
-   "offen": "Laut climbnz eine kurze Eisroute an der Ostseite, die in den East Ridge mündet, keine Überschreitung zum Sefton. Das Jahr 1990 der alten Liste ist nicht belegt.",
+   "offen": "Belegt: kurze Eisroute rechts der East Face Direct, die in den East Ridge mündet (keine Überschreitung zum Sefton). Geschätzt: Teilung in Abschnitte, Höhen und Punkte. Das Jahr 1990 der alten Liste ist nicht belegt.",
    "vor_1963": false,
    "gesucht": [
     "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse",
     "Footstolen Sefton Footstool traverse 1990 first ascent",
-    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route"
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool (Footstolen)"
    ]
   },
   {
@@ -373,15 +374,16 @@
      "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
     }
    ],
-   "stufe": "B",
+   "stufe": "C",
    "quellen": [
     "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
     "https://en.wikipedia.org/wiki/The_Footstool"
    ],
-   "offen": "Juli 1979. Flache Rinne rechts der Couloir Route.",
+   "offen": "Juli 1979. Belegt: flache Rinne in der Wand rechts der Couloir Route. Geschätzt: Teilung in Abschnitte, Höhen und Punkte.",
    "vor_1963": false,
    "gesucht": [
-    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route"
+    "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool (East Face Direct)"
    ],
    "jahr_genau": "belegt"
   },
@@ -396,30 +398,30 @@
    "frei_bis_1962": null,
    "grad_original": "Neuseeländisch III, 3+",
    "grad_uiaa": null,
-   "wert_fels": 3,
+   "wert_fels": 2,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Couloir Route, Wandfuß",
+     "name": "Tewaewae Gletscher unter der Couloir Route",
      "lat": -43.6758,
-     "lon": 170.07,
-     "z": 2300,
+     "lon": 170.0685,
+     "z": 2464,
      "genau": "geschätzt"
     },
     {
-     "name": "Couloir Route, Wandmitte",
-     "lat": -43.67573,
-     "lon": 170.06793,
-     "z": 2454,
+     "name": "Couloir Route, über dem Bergschrund",
+     "lat": -43.6758,
+     "lon": 170.0678,
+     "z": 2500,
      "genau": "geschätzt"
     },
     {
-     "name": "Couloir Route, oberer Teil",
-     "lat": -43.67565,
-     "lon": 170.06585,
-     "z": 2609,
+     "name": "Couloir Route, Abzweig der Nebenrinne",
+     "lat": -43.6756,
+     "lon": 170.0652,
+     "z": 2690,
      "genau": "geschätzt"
     },
     {
@@ -432,13 +434,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Teil",
-     "von_z": 2300,
-     "bis_z": 2454,
+     "name": "Bergschrund, oft mühsam",
+     "von_z": 2464,
+     "bis_z": 2500,
      "baustein": "Randkluft",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 62,
+     "steil_grad": 60,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -448,13 +450,13 @@
      "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
     },
     {
-     "name": "Mittlerer Teil",
-     "von_z": 2454,
-     "bis_z": 2609,
+     "name": "Auffällige große Rinne",
+     "von_z": 2500,
+     "bis_z": 2690,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 66,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -464,13 +466,13 @@
      "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool"
     },
     {
-     "name": "Oberer Teil",
-     "von_z": 2609,
+     "name": "Nebenrinne nach rechts oder Südgrat",
+     "von_z": 2690,
      "bis_z": 2764,
-     "baustein": "Rinne",
-     "fels": 3,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
      "eis": 3,
-     "steil_grad": 68,
+     "steil_grad": 52,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -485,11 +487,12 @@
     "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool",
     "https://en.wikipedia.org/wiki/The_Footstool"
    ],
-   "offen": "Große Rinne der Ostwand, nur bis Frühsommer. Das Jahr der Erstbegehung wurde nicht gelesen.",
+   "offen": "300 m, III,3+. Verlauf nach climbnz, meist nur bis Frühsommer möglich. Jahr und Begeher der Erstbegehung wurden nicht gelesen. Höhen und Punkte geschätzt.",
    "vor_1963": false,
    "gesucht": [
     "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route",
-    "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse"
+    "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool (Couloir Route)"
    ]
   },
   {
