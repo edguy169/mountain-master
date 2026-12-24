@@ -34,8 +34,10 @@ public sealed class Karrierewelt
     public Rueckblick Rueckblick { get; }
     public Messung Messung { get; } = new();
 
-    // Die acht Anschlüsse
+    // Die acht Anschlüsse und die fernen Touren
     public IZeit Zeit { get; }
+    /// <summary>Ferne Touren ohne Karte (WM-E), gerufen vor allem von Thema 1.</summary>
+    public IFern Fern { get; }
     public ILeute Leute { get; }
     public IBeziehungen Beziehungen { get; }
     public IPlanung Planung { get; }
@@ -64,7 +66,7 @@ public sealed class Karrierewelt
         (Kern, Regeln, Saat, Spieler, Heute) = (kern, regeln, saat, spieler, heute);
         Verteiler = new(this); Vormerkliste = new(this); Bestand = new(this); Fahrten = new(this); Fragen = new(this); Rueckblick = new(this); Kalender = new(this);
         var t = wahl.Baue();
-        Leute = t.Hole<ILeute>(); Beziehungen = t.Hole<IBeziehungen>(); Geld = t.Hole<IGeld>(); Ruhm = t.Hole<IRuhm>(); Planung = t.Hole<IPlanung>(); Expeditionen = t.Hole<IExpeditionen>(); Zeit = t.Hole<IZeit>(); Seiten = t.Hole<ISeiten>();
+        Leute = t.Hole<ILeute>(); Beziehungen = t.Hole<IBeziehungen>(); Geld = t.Hole<IGeld>(); Ruhm = t.Hole<IRuhm>(); Planung = t.Hole<IPlanung>(); Expeditionen = t.Hole<IExpeditionen>(); Zeit = t.Hole<IZeit>(); Fern = t.Hole<IFern>(); Seiten = t.Hole<ISeiten>();
         Themen = t.Alle;
 
         const string g = "geruest";

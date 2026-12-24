@@ -51,7 +51,7 @@ public static class Weltprobe
     public static string Zeiten(Karrierewelt k) =>
         string.Join(", ", k.Messung.Zeiten.Take(5).Select(z => string.Create(System.Globalization.CultureInfo.InvariantCulture, $"{z.Thema} bei {z.Was} {z.Ms:0.0} ms ({z.Mal} mal)")));
 
-    /// <summary>Zwei Spielwochen, eine ruhige im Winter und eine im Hochsommer, zusammen in Sekunden (Plan v4, Tempo der Welt). Rechnet die Zeit dazwischen auch, misst sie aber nicht.</summary>
+    /// <summary>Zwei Spielwochen, eine ruhige im Winter und eine im Hochsommer, zusammen in Sekunden (Plan v5, Tempo der Welt). Rechnet die Zeit dazwischen auch, misst sie aber nicht.</summary>
     public static (double Ruhig, double Sommer, string Langsam) ZweiWochen(Karrierewelt k, int jahr)
     {
         Laufe(k, new DateOnly(jahr, 1, 21));

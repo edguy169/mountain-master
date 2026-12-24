@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Karriere;
 public sealed class Themenwahl
 {
     // Leute zuerst, danach wer nur Angaben an sie hängt, zuletzt wer damit etwas unternimmt
-    private static readonly (string Kennung, Func<Thema> Echt, Func<Thema> Platz)[] Acht =
+    private static readonly (string Kennung, Func<Thema> Echt, Func<Thema> Platz)[] Feste =
     {
         ("leute", () => new Leute.Leutethema(), () => new LeutePlatzhalter()),
         ("beziehungen", () => new Beziehungen.Beziehungsthema(), () => new BeziehungenPlatzhalter()),
@@ -15,6 +15,7 @@ public sealed class Themenwahl
         ("planung", () => new Planung.Planungsthema(), () => new PlanungPlatzhalter()),
         ("expeditionen", () => new Expeditionen.Expeditionsthema(), () => new ExpeditionenPlatzhalter()),
         ("zeit", () => new Zeit.Zeitthema(), () => new ZeitPlatzhalter()),
+        ("fern", () => new Fern.Fernthema(), () => new FernPlatzhalter()),
         ("seiten", () => new Kern.Seiten.Karriere.Seitenthema(), () => new SeitenPlatzhalter()),
     };
 
@@ -25,7 +26,7 @@ public sealed class Themenwahl
     private Themenwahl(Func<string, bool> echt, IReadOnlyList<Func<Thema>>? dazu = null, IReadOnlyDictionary<string, Func<Thema>>? statt = null) =>
         (_echt, _dazu, _statt) = (echt, dazu ?? Array.Empty<Func<Thema>>(), statt ?? new Dictionary<string, Func<Thema>>());
 
-    public static IReadOnlyList<string> Kennungen { get; } = Acht.Select(a => a.Kennung).ToArray();
+    public static IReadOnlyList<string> Kennungen { get; } = Feste.Select(a => a.Kennung).ToArray();
 
     /// <summary>So läuft das Spiel.</summary>
     public static readonly Themenwahl Echt = new(_ => true);
@@ -38,14 +39,14 @@ public sealed class Themenwahl
     }
     /// <summary>Legt ein weiteres Thema dazu, in Prüfungen etwa eines, das nur mitschreibt.</summary>
     public Themenwahl Und(Func<Thema> thema) => new(_echt, _dazu.Append(thema).ToArray(), _statt);
-    /// <summary>Tauscht eines der acht gegen ein eigenes aus, zum Beispiel gegen einen Platzhalter mit anderen Antworten.</summary>
+    /// <summary>Tauscht eines davon gegen ein eigenes aus, zum Beispiel gegen einen Platzhalter mit anderen Antworten.</summary>
     public Themenwahl Statt(string kennung, Func<Thema> thema) => new(_echt, _dazu, new Dictionary<string, Func<Thema>>(_statt) { [kennung] = thema });
 
     internal Satz Baue()
     {
-        var alle = Acht.Select(a => _statt.TryGetValue(a.Kennung, out var s) ? s() : _echt(a.Kennung) ? a.Echt() : a.Platz()).Concat(_dazu.Select(d => d())).ToList();
+        var alle = Feste.Select(a => _statt.TryGetValue(a.Kennung, out var s) ? s() : _echt(a.Kennung) ? a.Echt() : a.Platz()).Concat(_dazu.Select(d => d())).ToList();
         if (alle.Select(t => t.Kennung).Distinct().Count() != alle.Count) throw new InvalidOperationException("Zwei Themen haben dieselbe Kennung");
-        for (int i = 0; i < Acht.Length; i++) if (alle[i].Kennung != Acht[i].Kennung) throw new InvalidOperationException($"Das Thema {Acht[i].Kennung} nennt sich {alle[i].Kennung}");
+        for (int i = 0; i < Feste.Length; i++) if (alle[i].Kennung != Feste[i].Kennung) throw new InvalidOperationException($"Das Thema {Feste[i].Kennung} nennt sich {alle[i].Kennung}");
         return new Satz(alle);
     }
 

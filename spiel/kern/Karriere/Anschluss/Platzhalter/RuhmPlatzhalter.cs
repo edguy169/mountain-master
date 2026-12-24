@@ -11,7 +11,7 @@ public class RuhmPlatzhalter : Thema, IRuhm
     private Angaben<Name> _name = null!;
     private readonly List<Chronikeintrag> _chronik = new();
     private readonly HashSet<string> _oben = new(StringComparer.Ordinal);
-    private readonly HashSet<string> _bis1962 = new(StringComparer.Ordinal);
+    private readonly HashSet<string> _frei1962 = new(StringComparer.Ordinal);
     private readonly Dictionary<string, System.Text.Json.JsonElement> _start = new(StringComparer.Ordinal);
 
     /// <summary>So viel bleibt hier vom Ansehen nach einem Jahr. Der echte Rückgang gehört zu WM6.1.</summary>
@@ -22,7 +22,7 @@ public class RuhmPlatzhalter : Thema, IRuhm
         _name = NeueAngaben("name", (Name n) => new JsonArray(Math.Round(n.Ansehen, 2), Math.Round(n.Ruhm, 2), Math.Round(n.Lebenswerk, 2), n.Jahr),
             n => new Name { Ansehen = n[0]!.GetValue<double>(), Ruhm = n[1]!.GetValue<double>(), Lebenswerk = n[2]!.GetValue<double>(), Jahr = n[3]!.GetValue<int>() });
         foreach (var p in K.Regeln.Daten["startansehen_1963"].GetProperty("leute").EnumerateArray()) _start[p.GetProperty("name").GetString()!] = p;
-        foreach (var p in K.Regeln.Daten["erfolge_bis_1962"].GetProperty("leistungen").EnumerateArray()) _bis1962.Add(p.GetProperty("ziel_id").GetString()!);
+        foreach (var p in K.Regeln.Daten["erstbesteigungen"].GetProperty("ziele").EnumerateArray()) if (p.GetProperty("frei_ende_1962").ValueKind == System.Text.Json.JsonValueKind.True) _frei1962.Add(p.GetProperty("ziel").GetString()!);
         Auf<Gipfel>(m =>
         {
             var b = K.Regeln.Berge[m.Fahrt.Ziel];
@@ -65,8 +65,8 @@ public class RuhmPlatzhalter : Thema, IRuhm
     public virtual double Ruhm(int wer) => Heute(_name[wer].Ruhm, _name[wer].Jahr);
     public virtual double Lebenswerk(int wer) => _name[wer].Lebenswerk;
     public virtual Karrierestand Stand(int wer) => K.Bestand[wer].Art == Personenart.Organisator ? Karrierestand.Halbrente : K.Bestand.Alter(wer) > 70 ? Karrierestand.Rente : Karrierestand.Aktiv;
-    /// <summary>Unter 7.000 m war hier überall schon jemand, darüber zählt die Liste bis 1962.</summary>
-    public virtual bool SchonGeschafft(string ziel, string route = "") => _oben.Contains(ziel) || _bis1962.Contains(ziel) || K.Regeln.Berge[ziel].Hoehe < 7000;
+    /// <summary>Wer Ende 1962 noch unbestiegen war, steht in daten/erstbesteigungen.json. Nach Routen wird hier nicht unterschieden.</summary>
+    public virtual bool SchonGeschafft(string ziel, string route = "") => _oben.Contains(ziel) || !_frei1962.Contains(ziel);
     public virtual IReadOnlyList<Chronikeintrag> ChronikAm(string ziel) => _chronik.Where(e => e.Ziel == ziel).ToArray();
     public virtual IReadOnlyList<Chronikeintrag> ChronikVon(int wer) => _chronik.Where(e => e.Wer.Contains(wer)).ToArray();
     public virtual int ChronikAnzahl => _chronik.Count;

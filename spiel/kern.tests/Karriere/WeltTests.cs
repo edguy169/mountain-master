@@ -10,7 +10,7 @@ namespace MountainMaster.Tests.Karriere;
 /// </summary>
 public static class WeltTests
 {
-    /// <summary>Rot ist alles darüber (Plan v4).</summary>
+    /// <summary>Rot ist alles darüber (Plan v5).</summary>
     private const double ZweiWochenHoechstens = 2;
 
     [Pruefung]
@@ -96,7 +96,7 @@ public static class WeltTests
     {
         const string everest = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST";
         var (heute, spaeter) = (k.Heute, k.Heute.AddDays(40));
-        _ = (k.Zeit.GuteMonate(everest), k.Zeit.Bergtage(everest, Fahrtart.Expedition), k.Zeit.WerIstAm(everest), k.Ruhm.SchonGeschafft(everest), k.Ruhm.ChronikAm(everest), k.Expeditionen.Genehmigung(everest, spaeter, 6));
+        _ = (k.Zeit.GuteMonate(everest), k.Zeit.Bergtage(everest, Fahrtart.Expedition), k.Zeit.WerIstAm(everest), k.Ruhm.SchonGeschafft(everest), k.Ruhm.ChronikAm(everest), k.Expeditionen.Genehmigung(everest, spaeter, 6), k.Fern.HatBlatt(everest), k.Fern.Routen(everest));
         foreach (var f in k.Fahrten.Alle) _ = k.Expeditionen.DarfLos(f.Nr);
         var leute = k.Bestand.Lebende;
         for (int i = 0; i < leute.Count; i++)

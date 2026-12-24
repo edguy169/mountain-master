@@ -1,15 +1,12 @@
-using System.Text.Json.Nodes;
-
 namespace MountainMaster.Kern.Karriere.Platzhalter;
 
-/// <summary>Platzhalter für Thema 1. Wege nach der Luftlinie, Wetter nach dem Erdteil, am Berg ein Wurf am Ende. Alle Zahlen hier sind nur zum Weiterbauen da, keine Regeln.</summary>
+/// <summary>Platzhalter für Thema 1. Wege nach der Luftlinie, Wetter nach dem Erdteil. Alle Zahlen hier sind nur zum Weiterbauen da, keine Regeln.</summary>
 public class ZeitPlatzhalter : Thema, IZeit
 {
     public override string Kennung => "zeit";
 
     protected override void Verbinde()
     {
-        Faellig("zeit/etappe", v => { if (K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.AmBerg } f) Etappe(f); });
         K.Kalender.Biete("klettergarten", a => K.Leute.Trainiert(a.Wer, Faehigkeit.Fels, a.Anteil));
     }
 
@@ -48,26 +45,8 @@ public class ZeitPlatzhalter : Thema, IZeit
 
     public virtual IReadOnlyList<Fahrt> WerIstAm(string ziel) => K.Fahrten.Alle.Where(f => f.Stand == Fahrtstand.AmBerg && f.Ziel == ziel).ToArray();
 
-    public virtual void RechneBerg(Fahrt f) => Merke(Naechste(f), "zeit/etappe", 0, f.Nr);
-
-    /// <summary>Alle sieben Tage einmal nachsehen und am letzten Tag Schluss machen.</summary>
-    private DateOnly Naechste(Fahrt f) => K.Heute.AddDays(7) < f.BergBis ? K.Heute.AddDays(7) : f.BergBis > K.Heute ? f.BergBis : K.Heute;
-
-    private void Etappe(Fahrt f)
-    {
-        var b = K.Regeln.Berge[f.Ziel];
-        double tot = b.Hoehe >= 8000 ? .004 : b.Hoehe >= 6500 ? .003 : .002;
-        foreach (int w in f.Leute)
-        {
-            if (!K.Bestand.Lebt(w)) continue;
-            double wurf = Wuerfel.Random();
-            if (wurf < tot) K.Leute.Stirbt(w, Todesart.AmBerg, f.Ziel, Todesursache.Sturz);
-            else if (wurf < tot * 6) K.Leute.Verletze(w, K.Heute.AddDays(20 + (int)Wuerfel.RandRange(100)), 2);
-        }
-        if (K.Heute < f.BergBis) { Merke(Naechste(f), "zeit/etappe", 0, f.Nr); return; }
-        var da = f.Leute.Where(K.Leute.KannKlettern).ToArray();
-        BeendeBerg(f, da.Length > 0 && Wuerfel.Random() < (b.Hoehe >= 6500 ? .4 : .75) ? new Bergergebnis(da, K.Heute.AddDays(-(int)Math.Min(Gehtage(b), f.BergBis.DayNumber - f.BergAb.DayNumber)), f.Route) : Bergergebnis.Umgekehrt);
-    }
+    /// <summary>Hier ist jede Fahrt ohne den Spieler fern. Wer in der Nähe des Spielers klettert, wird später genau gerechnet (P116).</summary>
+    public virtual void RechneBerg(Fahrt f) => K.Fern.Rechne(f);
 
     public virtual void BeendeBerg(Fahrt f, Bergergebnis ergebnis)
     {
