@@ -1,0 +1,637 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_DEARG_INACCESSIBLE_PINNACLE",
+ "name": "Sgùrr Dearg - Inaccessible Pinnacle",
+ "hoehe": 986,
+ "lat": 57.21328,
+ "lon": -6.2347,
+ "gestein": [
+  {
+   "was": "Die Zinne selbst, bei Nässe rutschig",
+   "gestein": "Basalt",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg"
+  },
+  {
+   "was": "Umliegende Cuillin",
+   "gestein": "Gabbro",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Alasdair"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Inaccessible Pinnacle",
+   "lat": 57.21328,
+   "lon": -6.2347,
+   "z": 986,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg"
+  },
+  {
+   "art": "gipfel",
+   "name": "Sgùrr Dearg",
+   "lat": 57.21396,
+   "lon": -6.23484,
+   "z": 978,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg"
+  },
+  {
+   "art": "scharte",
+   "name": "Bealach Coire na Banachdaich",
+   "lat": 57.21436,
+   "lon": -6.2371,
+   "z": 872,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Glen Brittle Memorial Hut",
+   "lat": 57.21196,
+   "lon": -6.28862,
+   "z": 30,
+   "genau": "belegt",
+   "baujahr": 1965,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/glen-brittle-hut"
+  },
+  {
+   "art": "ort",
+   "name": "Sligachan Hotel",
+   "lat": 57.2901,
+   "lon": -6.1726,
+   "z": 15,
+   "genau": "geschätzt",
+   "baujahr": 1830,
+   "lager": null,
+   "quelle": "https://en.Wikipedia.com/wiki/Sligachan"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SGRR_DEARG_INACCESSIBLE_PINNACLE_EAST_RIDGE_LONG_SIDE",
+   "name": "East Ridge / Long Side",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Charles Pilkington, Lawrence Pilkington (John Mackenzie führte bis zum Fuß)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Moderate (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Ostfuß der Zinne (Einstieg Ostgrat)",
+     "lat": 57.21314,
+     "lon": -6.23405,
+     "z": 955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand auf der Rampe",
+     "lat": 57.21318,
+     "lon": -6.23425,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand auf der Schneide",
+     "lat": 57.21322,
+     "lon": -6.23445,
+     "z": 977,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Inaccessible Pinnacle",
+     "lat": 57.21328,
+     "lon": -6.2347,
+     "z": 986,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze Rampe zum gebrochenen Kamin, dann Rampe parallel zur Schneide zum ersten Stand",
+     "von_z": 955,
+     "bis_z": 968,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Steiler Aufschwung auf der schmalen Schneide, sehr ausgesetzt, mit zweitem Stand nach rund 30 m",
+     "von_z": 968,
+     "bis_z": 977,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Etwas breiterer Grat über große Blöcke zum Bolster Stone",
+     "von_z": 977,
+     "bis_z": 986,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=79495"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg",
+    "https://www.ukclimbing.com/logbook/c.php?i=79495",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1980_files/AJ%201980%20211-216%20Russell%20100YrsAgo.pdf",
+    "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye",
+    "https://trekitthelp.zendesk.com/hc/en-gb/articles/360002193538-Bob-s-Routes-Inaccessible-Pinnacle-Moderate-65m"
+   ],
+   "gesucht": [
+    "Inaccessible Pinnacle East Ridge first ascent 1880 Pilkington Moderate pitches description",
+    "In Pinn East Ridge pitch by pitch belay ledge description guide",
+    "Pilkington 1880 Inaccessible Pinnacle account John Mackenzie guide eastern end climb"
+   ],
+   "offen": "Erstbegehung 18.8.1880 belegt. Länge je nach Quelle 50 bis 68 m. Höhe des Einstiegs und der Stände geschätzt. Rang: kleine Seilschaft in einem Zug, ein späterer Alleingang vor 1963 ist möglich, aber nicht belegt."
+  },
+  {
+   "id": "ROUTE_SGRR_DEARG_INACCESSIBLE_PINNACLE_WEST_RIDGE_SHORT_SIDE",
+   "name": "West Ridge / Short Side",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Very Difficult (Wikipedia), Severe (Skye Guides)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Westfuß der Zinne",
+     "lat": 57.21334,
+     "lon": -6.2349,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der steilen Westkante",
+     "lat": 57.21332,
+     "lon": -6.23483,
+     "z": 977,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Inaccessible Pinnacle",
+     "lat": 57.21328,
+     "lon": -6.2347,
+     "z": 986,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechter, glatt gekletterter unterer Teil der Westkante",
+     "von_z": 968,
+     "bis_z": 978,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://skyeguides.co.uk/?p=423"
+    },
+    {
+     "name": "Ausstieg zum Bolster Stone",
+     "von_z": 978,
+     "bis_z": 986,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://skyeguides.co.uk/?p=423"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://skyeguides.co.uk/?p=423",
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg",
+    "https://www.geograph.org.uk/photo/1673920"
+   ],
+   "gesucht": [
+    "Inaccessible Pinnacle West Ridge short side Very Difficult first ascent 1886 Stocker Parker",
+    "Inaccessible Pinnacle \"west side\" first climbed 1886 Stocker history Very Difficult 20m",
+    "Inaccessible Pinnacle West Ridge first ascent A H Stocker A G Parker 1886 Skye"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Länge 18 bis 20 m. Grad je nach Quelle verschieden, eingetragen ist der höhere. Aufteilung der zwei Abschnitte geschätzt."
+  },
+  {
+   "id": "ROUTE_SGRR_DEARG_INACCESSIBLE_PINNACLE_SOUTH_CRACK",
+   "name": "South Crack",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Hard Very Difficult (Skye Guides)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite unter dem Riss",
+     "lat": 57.21317,
+     "lon": -6.23446,
+     "z": 958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Risses",
+     "lat": 57.2132,
+     "lon": -6.2345,
+     "z": 972,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Inaccessible Pinnacle",
+     "lat": 57.21328,
+     "lon": -6.2347,
+     "z": 986,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auffälliger Riss in der Mitte der Südwand",
+     "von_z": 958,
+     "bis_z": 976,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=156192"
+    },
+    {
+     "name": "Oberes Ende des Risses und Ausstieg zum Gipfel",
+     "von_z": 976,
+     "bis_z": 986,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://skyeguides.co.uk/?p=1915"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://skyeguides.co.uk/?p=1915",
+    "https://www.ukclimbing.com/logbook/c.php?i=156192"
+   ],
+   "gesucht": [
+    "\"South Crack\" Inaccessible Pinnacle Skye first ascent Severe climb south face",
+    "In Pinn \"South Crack\" grade HVD OR \"Severe\" 30m Skye guided climbing trip report",
+    "Inaccessible Pinnacle south face crack first ascensionist year SMC Skye guide history"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Länge 30 m belegt. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_SGURR_DEARG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westrücken und Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Charles Pilkington, Lawrence Pilkington (Ostgrat)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Moderate (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glen Brittle Memorial Hut",
+     "lat": 57.21196,
+     "lon": -6.28862,
+     "z": 30,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg beim Wasserfall Eas Mor",
+     "lat": 57.21129,
+     "lon": -6.268,
+     "z": 160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrücken am Window Buttress",
+     "lat": 57.21135,
+     "lon": -6.245,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sgùrr Dearg Beag",
+     "lat": 57.21164,
+     "lon": -6.23928,
+     "z": 920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostfuß der Zinne (Einstieg Ostgrat)",
+     "lat": 57.21314,
+     "lon": -6.23405,
+     "z": 955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Inaccessible Pinnacle",
+     "lat": 57.21328,
+     "lon": -6.2347,
+     "z": 986,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte am Allt Coire na Banachdich vorbei am Wasserfall Eas Mor",
+     "von_z": 30,
+     "bis_z": 480,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Westrücken des Sgùrr Dearg mit leichtem Kraxeln",
+     "von_z": 480,
+     "bis_z": 955,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Kurze Rampe zum gebrochenen Kamin, dann Rampe parallel zur Schneide zum ersten Stand",
+     "von_z": 955,
+     "bis_z": 968,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Steiler Aufschwung auf der schmalen Schneide, sehr ausgesetzt, mit zweitem Stand nach rund 30 m",
+     "von_z": 968,
+     "bis_z": 977,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Etwas breiterer Grat über große Blöcke zum Bolster Stone",
+     "von_z": 977,
+     "bis_z": 986,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=79495"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye",
+    "https://trekitthelp.zendesk.com/hc/en-gb/articles/360002193538-Bob-s-Routes-Inaccessible-Pinnacle-Moderate-65m",
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg"
+   ],
+   "gesucht": [
+    "In Pinn East Ridge pitch by pitch belay ledge description guide"
+   ],
+   "offen": "Jahr gilt für den Ostgrat. Verlauf des Anstiegs nach Tourenbeschreibung und Karte, Höhen geschätzt. Am Ende geht es kurz hinunter zum Fuß der Zinne."
+  },
+  {
+   "id": "MM_NEU_SGURR_DEARG_ABSTIEG",
+   "name": "Abstieg: Abseilen nach Westen, über den Bealach Coire na Banachdaich",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen 18 m, sonst Gehgelände und leichtes Kraxeln",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Glen Brittle Memorial Hut",
+     "lat": 57.21196,
+     "lon": -6.28862,
+     "z": 30,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg im Coire na Banachdich",
+     "lat": 57.21436,
+     "lon": -6.2426,
+     "z": 645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bealach Coire na Banachdaich",
+     "lat": 57.21436,
+     "lon": -6.2371,
+     "z": 872,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westfuß der Zinne",
+     "lat": 57.21334,
+     "lon": -6.2349,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Inaccessible Pinnacle",
+     "lat": 57.21328,
+     "lon": -6.2347,
+     "z": 986,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Glen Brittle hinauf ins Coire na Banachdich",
+     "von_z": 30,
+     "bis_z": 872,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Platten und Stufen am Sgùrr Dearg bis unter die Zinne",
+     "von_z": 872,
+     "bis_z": 968,
+     "baustein": "Platte",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye"
+    },
+    {
+     "name": "Abseilen vom Bolster Stone über die Westkante",
+     "von_z": 968,
+     "bis_z": 986,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg",
+     "abseilen": true,
+     "hoehe_m": 18
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://livefortheoutdoors.com/routes/hiking/how-to-scramble-the-inaccessible-pinnacle-isle-of-skye",
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_Dearg",
+    "https://skyeguides.co.uk/?p=423"
+   ],
+   "gesucht": [
+    "Inaccessible Pinnacle West Ridge short side Very Difficult first ascent 1886 Stocker Parker"
+   ],
+   "offen": "Von unten nach oben eingetragen, begangen wird er abwärts. Höhen geschätzt.",
+   "verlauf": "gelaende"
+  }
+ ]
+}
