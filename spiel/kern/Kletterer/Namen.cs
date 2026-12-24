@@ -6,6 +6,12 @@ using System.Text.Json;
 namespace MountainMaster.Kern;
 
 /// <summary>Ein gewürfelter oder geschriebener Name. Sherpas haben oft nur Vornamen, dann ist der Nachname leer.</summary>
+/// <summary>Alle Namen einer Liste sind vergeben (die Vorlage namen.py bricht hier genauso ab).</summary>
+public sealed class NamenAusgegangen : InvalidOperationException
+{
+    public NamenAusgegangen(string liste) : base("kein freier Name in der Liste " + liste) { }
+}
+
 public readonly record struct Name(string Vorname, string Nachname)
 {
     public string Ganz => (Vorname + " " + Nachname).Trim();
@@ -114,7 +120,7 @@ public sealed class Namen
             string ganz = n.Ganz;
             if (vorn != hinten && vergeben?.Invoke(ganz) != true && !Echt(ganz)) return n;
         }
-        throw new InvalidOperationException("kein freier Name in der Liste " + liste);
+        throw new NamenAusgegangen(liste);
     }
 
     private static string Form(string[] n, bool frau) => n.Length == 1 ? n[0] : n[frau ? 1 : 0];

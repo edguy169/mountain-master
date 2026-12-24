@@ -1,0 +1,62 @@
+namespace MountainMaster.Kern;
+
+/// <summary>Die fünf Stufen der Vorlagen. Die Zahl ist der Wert der Fähigkeiten im Schwerpunkt (P323).</summary>
+public enum Vorlagenstufe { Amateur = 4, GuterAmateur = 5, SehrGut = 6, ImLandVorn = 7, Elite = 8 }
+
+/// <summary>Eine Vorlage: Typ (Schwerpunkt) und Stufe. Vorlagen sparen Klicks und sind keine eigenen Regeln.</summary>
+public sealed record Vorlage(Schwerpunkt Schwerpunkt, Vorlagenstufe Stufe)
+{
+    /// <summary>So viel liegt alles andere unter der Stufe.</summary>
+    public const int Abstand = 2;
+
+    /// <summary>
+    /// ANNAHME: Der Allrounder hat keine Fähigkeiten eines Schwerpunkts. Bei ihm stehen alle zehn um so viel unter
+    /// der Stufe. Offene Frage im Bericht S2.
+    /// </summary>
+    public const int AllrounderAbstand = 1;
+
+    public static readonly IReadOnlyList<Vorlage> Alle =
+        Enum.GetValues<Schwerpunkt>().SelectMany(s => Enum.GetValues<Vorlagenstufe>().Select(t => new Vorlage(s, t))).ToArray();
+
+    public byte[] Werte()
+    {
+        var haupt = Hoechstwerte.Hauptfeld(Schwerpunkt);
+        return Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i =>
+        {
+            int abzug = Schwerpunkt == Schwerpunkt.Allrounder ? AllrounderAbstand : haupt.Contains((Faehigkeit)i) ? 0 : Abstand;
+            return (byte)Math.Max(1, (int)Stufe - abzug);
+        }).ToArray();
+    }
+}
+
+/// <summary>Teams für den Prototyp (P323): gewürfelt oder aus Vorlagen. Selbst erstellte kommen aus <see cref="NeuerKletterer"/>.</summary>
+public static class Teams
+{
+    /// <summary>
+    /// Anteil der Frauen unter den erzeugten Kletterern nach Jahr (Tabelle im Konzept: 1963 und 1970 5 %, 1980 10 %,
+    /// 1990 bis 2010 15 %, 2020 20 %). Zwischen zwei Spalten gilt die frühere.
+    /// </summary>
+    public static double Frauenanteil(int jahr) => jahr >= 2020 ? .20 : jahr >= 1990 ? .15 : jahr >= 1980 ? .10 : .05;
+
+    /// <summary>Legt so viele gewürfelte Kletterer an, jeder wie mit den Zufallsknöpfen beim neuen Kletterer.</summary>
+    public static List<Kletterer> Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, int anzahl, int jahr = Startregeln.ErstesJahr)
+    {
+        var team = new List<Kletterer>(anzahl);
+        for (int i = 0; i < anzahl; i++)
+        {
+            var n = NeuerKletterer.Gewuerfelt(anlage, kartei, r, jahr);
+            if (r.Random() < Frauenanteil(jahr))
+            {
+                n.Frau = true;
+                if (!n.WuerfleName(r)) n.Frau = false;
+                n.WuerfleAussehen(r);
+            }
+            team.Add(n.Fertig(kartei, r));
+        }
+        return team;
+    }
+
+    /// <summary>Legt einen Kletterer nach der Vorlage an.</summary>
+    public static Kletterer AusVorlage(Anlage anlage, Kartei kartei, Zufall r, Vorlage vorlage, int jahr = Startregeln.ErstesJahr) =>
+        NeuerKletterer.AusVorlage(anlage, kartei, r, vorlage, jahr, r.Random() < Frauenanteil(jahr)).Fertig(kartei, r);
+}

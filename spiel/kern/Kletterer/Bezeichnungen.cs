@@ -70,7 +70,15 @@ public static class Bezeichnungen
         ["SOUTH_AFRICAN"] = "kletterer.land_south_african", ["SOUTH_KOREAN"] = "kletterer.land_south_korean"
     };
 
+    public static readonly IReadOnlyDictionary<Vorlagenstufe, string> Stufen = new Dictionary<Vorlagenstufe, string>
+    {
+        [Vorlagenstufe.Amateur] = "kletterer.vorlage_amateur", [Vorlagenstufe.GuterAmateur] = "kletterer.vorlage_guter_amateur",
+        [Vorlagenstufe.SehrGut] = "kletterer.vorlage_sehr_gut", [Vorlagenstufe.ImLandVorn] = "kletterer.vorlage_im_land_vorn",
+        [Vorlagenstufe.Elite] = "kletterer.vorlage_elite",
+    };
+
     public static string Schluessel(Faehigkeit f) => Nach[f.Code()];
+    public static string Schluessel(Vorlagenstufe s) => Stufen[s];
     public static string Schluessel(Talentstufe t) => Nach[t.Code()];
     public static string Schluessel(Schwerpunkt s) => Schwerpunkte[s.Code()];
     public static string Schluessel(Eigenschaft e) => Nach[e.Code];

@@ -31,6 +31,12 @@ public sealed partial class Spielkern
     /// <summary>Ein neuer Entwurf für die Seiten "New climber", schon gewürfelt.</summary>
     public NeuerKletterer NeuerKletterer(int jahr = Startregeln.ErstesJahr) => MountainMaster.Kern.NeuerKletterer.Gewuerfelt(Anlage, Kartei, Wuerfel, jahr);
 
+    /// <summary>Ein Kletterer aus einer Vorlage, als Entwurf zum Ändern (P323).</summary>
+    public NeuerKletterer NeuerKletterer(Vorlage vorlage, int jahr = Startregeln.ErstesJahr) =>
+        MountainMaster.Kern.NeuerKletterer.AusVorlage(Anlage, Kartei, Wuerfel, vorlage, jahr);
+
+    public List<Kletterer> Zufallsteam(int anzahl, int jahr = Startregeln.ErstesJahr) => Teams.Gewuerfelt(Anlage, Kartei, Wuerfel, anzahl, jahr);
+
     private void SpeichereKletterer(JsonObject stand)
     {
         if (Kartei.Anzahl > 0) stand[Kartei.ImStand] = Kartei.Speichern(Eigenschaften);

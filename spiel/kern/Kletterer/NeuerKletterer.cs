@@ -52,6 +52,9 @@ public sealed class NeuerKletterer
     /// <summary>Kennungen aller gewählten Eigenschaften und Vorlieben.</summary>
     public List<string> Eigenschaften { get; } = new();
 
+    /// <summary>Kommt der Entwurf aus einer Vorlage, zählen keine Punkte, nur die Grenzen des Talents.</summary>
+    public Vorlage? Vorlage { get; private set; }
+
     public NeuerKletterer(Anlage anlage, Kartei kartei, int jahr = Startregeln.ErstesJahr)
     {
         _a = anlage;
@@ -64,13 +67,37 @@ public sealed class NeuerKletterer
     public static NeuerKletterer Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, int jahr = Startregeln.ErstesJahr)
     {
         var n = new NeuerKletterer(anlage, kartei, jahr);
-        n.WuerfleHeimat(r);
-        n.Frau = false;
-        n.WuerfleName(r);
-        n.WuerfleAussehen(r);
+        n.WuerflePerson(r, false);
         n.WuerfleTalent(r);
         n.WuerfleCharakter(r);
         return n;
+    }
+
+    /// <summary>
+    /// Ein Entwurf aus einer Vorlage (P323): das Können steht fest, Talent und Charakter sind gewürfelt wie bei jedem
+    /// neuen Kletterer. Ändern kann man danach alles.
+    /// </summary>
+    public static NeuerKletterer AusVorlage(Anlage anlage, Kartei kartei, Zufall r, Vorlage vorlage, int jahr = Startregeln.ErstesJahr, bool frau = false)
+    {
+        var n = new NeuerKletterer(anlage, kartei, jahr) { Vorlage = vorlage };
+        n.WuerflePerson(r, frau);
+        n.Schwerpunkt = vorlage.Schwerpunkt;
+        n.WuerfleTalent(r);
+        n.WuerfleCharakter(r);
+        return n;
+    }
+
+    /// <summary>Heimat, Name und Aussehen. Sind am Ort alle Namen vergeben, wird eine andere Heimat gewürfelt.</summary>
+    private void WuerflePerson(Zufall r, bool frau)
+    {
+        Frau = frau;
+        for (int versuch = 0; ; versuch++)
+        {
+            WuerfleHeimat(r);
+            if (WuerfleName(r)) break;
+            if (versuch == 100) throw new NamenAusgegangen(Namensliste);
+        }
+        WuerfleAussehen(r);
     }
 
     /// <summary>Trägt den Namen schon jemand? Die Vorgefertigten gibt es in jeder Welt.</summary>
@@ -104,7 +131,8 @@ public sealed class NeuerKletterer
     }
 
     public IReadOnlyList<int> PunkteWahl => Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
-    public int Hoechstwert(Faehigkeit f) => Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f);
+    public int Hoechstwert(Faehigkeit f) =>
+        Vorlage is null ? Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f) : Hoechstwerte.Fuer(Talent, Schwerpunkt, f);
     public int PunkteVerbraucht => Startregeln.Kosten(Werte);
 
     /// <summary>Was das Spiel vor dem Start deutlich sagt (P186).</summary>
@@ -126,15 +154,26 @@ public sealed class NeuerKletterer
         SherpaGewaehlt = anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
     }
 
-    /// <summary>Ein Name aus der Heimat. Nie einer, den schon jemand trägt.</summary>
-    public void WuerfleName(Zufall r)
+    /// <summary>
+    /// Ein Name aus der Heimat. Nie einer, den schon jemand trägt. Sind alle vergeben, bleibt der alte Name stehen und
+    /// es kommt false.
+    /// </summary>
+    public bool WuerfleName(Zufall r)
     {
         long zahl = r.RandRange(1L << 31);
         int geboren = Jahr - Alter;
         _liste = Sherpa ? Namen.Sherpa : _a.Namen.Kultur(zahl, Land, Heimat, geboren, l => l != Namen.Sherpa);
-        var n = _a.Namen.Wuerfle(zahl, _liste, Frau, geboren, Land, Vergeben);
-        Vorname = n.Vorname;
-        Nachname = n.Nachname;
+        try
+        {
+            var n = _a.Namen.Wuerfle(zahl, _liste, Frau, geboren, Land, Vergeben);
+            Vorname = n.Vorname;
+            Nachname = n.Nachname;
+            return true;
+        }
+        catch (NamenAusgegangen)
+        {
+            return false;
+        }
     }
 
     public void WuerfleAussehen(Zufall r) => Aussehen = _a.WuerfleAussehen(r, Namensliste, Frau, Jahr);
@@ -143,6 +182,7 @@ public sealed class NeuerKletterer
     public void WuerfleTalent(Zufall r)
     {
         Talent = _a.WuerfleTalentstufe(r, Land, Sherpa, Alter, Jahr);
+        if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
         Schwerpunkt = _a.Eigenschaften.WuerfleSchwerpunkt(r, Startregeln.TalentRegion(Land, Namensliste));
         Punkte = _a.WuerflePunkte(r, Land, Sherpa, Alter, Jahr);
         VerteilePunkte(r);
@@ -151,6 +191,7 @@ public sealed class NeuerKletterer
     /// <summary>Verteilt die gewählten Punkte nach einem Profil, das zu Region und Talent passt.</summary>
     public void VerteilePunkte(Zufall r)
     {
+        if (Vorlage is not null) { Werte = Vorlage.Werte(); return; }
         string profil = _a.Profile.Wuerfle(r, Startregeln.ProfilRegion(Land, Heimat), Schwerpunkt);
         var grenzen = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Hoechstwert((Faehigkeit)i)).ToArray();
         Werte = Profile.Verteile(r, Punkte, Profile.Gewichte(profil), grenzen);
@@ -216,7 +257,7 @@ public sealed class NeuerKletterer
         void Nein(TextRef t, string? bezug = null) => l.Add(new Einwand(NeuerSchritt.Talent, t, bezug));
         if (!Enum.IsDefined(Talent) || !Enum.IsDefined(Schwerpunkt)) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
         if (!Startregeln.TalentErlaubt(Land, Jahr, Talent)) Nein(TextRef.Von("kletterer.fehler_talent_kader"));
-        if (!PunkteWahl.Contains(Punkte)) { Nein(TextRef.Von("kletterer.fehler_punkte", ("punkte", Punkte))); return; }
+        if (Vorlage is null && !PunkteWahl.Contains(Punkte)) { Nein(TextRef.Von("kletterer.fehler_punkte", ("punkte", Punkte))); return; }
         if (Werte.Length != Begriffe.AnzahlFaehigkeiten) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
         bool werteGehen = true;
         for (int i = 0; i < Werte.Length; i++)
@@ -230,7 +271,7 @@ public sealed class NeuerKletterer
         }
         if (!werteGehen) return;
         if (!Hoechstwerte.Passt(Talent, Schwerpunkt, Werte)) Nein(TextRef.Von("kletterer.fehler_neunen", ("max", Hoechstwerte.AllrounderEliteNeunen)));
-        if (PunkteVerbraucht != Punkte) Nein(TextRef.Von("kletterer.fehler_summe", ("ist", PunkteVerbraucht), ("soll", Punkte)));
+        if (Vorlage is null && PunkteVerbraucht != Punkte) Nein(TextRef.Von("kletterer.fehler_summe", ("ist", PunkteVerbraucht), ("soll", Punkte)));
     }
 
     private void PruefeCharakter(List<Einwand> l)
