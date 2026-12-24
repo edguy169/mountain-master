@@ -1,0 +1,1032 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_COURTES",
+ "name": "Les Courtes",
+ "hoehe": 3856,
+ "lat": 45.92802,
+ "lon": 7.00176,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/les-courtes/150705"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Les Courtes",
+   "lat": 45.92802,
+   "lon": 7.00176,
+   "z": 3856,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge d'Argentière",
+   "lat": 45.95653,
+   "lon": 6.99653,
+   "z": 2771,
+   "genau": "geschätzt",
+   "baujahr": 1933,
+   "lager": "CAMP_ALPS_ARGENTIERE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Couvercle",
+   "lat": 45.91708,
+   "lon": 6.95514,
+   "z": 2687,
+   "genau": "geschätzt",
+   "baujahr": 1904,
+   "lager": "CAMP_ALPS_COUVERCLE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand, Argentière-Gletscher",
+   "lat": 45.9328,
+   "lon": 7.003,
+   "z": 3050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.856 m aus daten/massivliste.json, Koordinate nach SummitPost (45,92802 Nord, 7,00176 Ost, die Koordinate der Massivliste liegt am Gipfel nur im Gitter bei 3.780 m, das Gitter glättet die Spitze). Hüttenhöhen aus der Hüttenliste, Lage aus Gitterpunkten gleicher Höhe. Der Fuß der Nordwand (rund 3.050 m) und alle Zwischenpunkte der Nordwand und der Nordostflanke sind Gitterpunkte der gewollten Höhe, ihre Lage ist je nach Route nur grob, die Nordwandrouten sind in der Breite verschoben, um sie zu trennen.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf, Länge, Grad und Erstbegeher von Voie Decorps und Ainsi soit-il (nur Namen aus den Daten), Verlauf im Einzelnen der Österreicher Route und der Mamma Mia, ein belegtes Jahr für den Normalweg (Daten: 1864 ohne Quelle), Jahr der Mamma Mia nur aus Veröffentlichungsdatum und Daten. Erstbegeher aus daten/routen.json (Jean Lambert, Marc Garcia, Mathias Nicolas) stimmen mit den gelesenen Quellen nicht überein oder sind nicht belegt. Nicht aufgenommen: der Südweg vom Couvercle (kein Verlauf gelesen), Überschreitung der Courtes (nur Name).",
+ "routen": [
+  {
+   "id": "ROUTE_LES_COURTES_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg, Nordostflanke vom Argentière-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1864, Jean Lambert)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostflanke, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.92986,
+     "lon": 7.01986,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3114 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92736,
+     "lon": 7.01292,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3436 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92792,
+     "lon": 7.00847,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3663 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92819,
+     "lon": 7.00486,
+     "z": 3663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Hang mit 30 Grad (Teilhöhen geschätzt)",
+     "von_z": 2874,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=38846"
+    },
+    {
+     "name": "Große Schneeflanke, oben rund 50 Grad, nach unten flacher, harte Eisflecken (Teilhöhen geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Obere Flanke und Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3856,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/les-courtes/150705"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/articles/page.php?id=1083",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://www.summitpost.org/view_object.php?object_id=150705",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://summitpost.org/les-courtes/150705",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=1083"
+   ],
+   "offen": "SummitPost nennt die Nordostflanke AD, 700 m, als leichteste Route der Nordseite, UKC (Rockfax) beschreibt dieselbe Flanke beim Abstieg: oben rund 50 Grad, dann bis knapp unter 40 Grad, rund 700 m lang, rund 1000 m Höhenunterschied zum Argentière-Gletscher, Abstieg lang, anstrengend und schwer zu sichern, Lawinengefahr, harte Eisflecken, Abseilstände an den Felssporen. Die Südseite (Talèfre-Gletscher, Couvercle-Hütte, viele Spalten) wird in den Quellen als Normalabstieg genannt, vier bis fünf Stunden von der Hütte zum Gipfel, ohne Verlauf. Das Jahr 1864 und der Name Jean Lambert in daten/routen.json stehen in keiner gelesenen Quelle, ein Erstbegehungsjahr ist nicht belegt. Teilhöhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LES_COURTES_NORTH_FACE_SWISS_ROUTE",
+   "name": "Schweizer Route, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": "C. Cornaz und R. Mathey, 31. Juli 1938",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD- 4 (UKC), TD (SummitPost), IV (Rockfax)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.9328,
+     "lon": 7.003,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizer Route, Couloir, 3300 m (Höhe und Lage geschätzt)",
+     "lat": 45.9314,
+     "lon": 7.0025,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schweizer Route, Couloir, 3550 m (Höhe und Lage geschätzt)",
+     "lat": 45.9303,
+     "lon": 7.0021,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft, Stiefelspur und erster Schneehang (Teilhöhen geschätzt)",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Gemischter Teil zum Schlüsselcouloir, nach dem Bericht die schwerste Kletterei (Teilhöhen geschätzt)",
+     "von_z": 3200,
+     "bis_z": 3300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Schlüsselcouloir, steiles Eis in rinnenartigen Couloirs, rund 60 m mit 70 bis 75 Grad, eine Länge bis 85 Grad (Teilhöhen geschätzt)",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/les-courtes/150705"
+    },
+    {
+     "name": "Obere zwei Drittel, gleichmäßiger Firn mit 55 Grad, Eisflecken und Felsrippen, eine Wand von 20 m mit 65 Grad (Teilhöhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/les-courtes/150705"
+    },
+    {
+     "name": "Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 3856,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=1083",
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://www.summitpost.org/view_object.php?object_id=150705",
+    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/austrian_route-39940"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=1083",
+    "Abruf https://summitpost.org/les-courtes/150705",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=38846"
+   ],
+   "offen": "UKC (Jack Geldard) nennt rund 800 m, untere Drittel zwei bis drei Längen Scottish III/IV in rinnenartigen Eiscouloirs, oberer Teil durchgehender Firn mit 55 Grad (Scottish II), Erstbegehung im Juli 1938 durch C. Cornaz und R. Mathey, Abstieg über die Nordostflanke (zwei Abseilen, dann Abklettern, Lawinengefahr) oder zum Couvercle. SummitPost nennt TD, Gefahr IV, 800 m, Erstbegehung 31. Juli 1938, Stiefelspur durch die Randkluft, Einstieg etwa 1 bis 1,5 Stunden von der Argentière-Hütte, oben nach rechts zum Nordnordwestgrat oder gerade zum Gipfel. Rockfax (UKC) nennt IV, 800 m, 6 bis 8 Stunden, Schlüsselrinne mit 55 m und 80 bis 85 Grad, dann Firnfeld und Mixed-Länge Scottish 3 (70 m) zum oberen Schneefeld. UKC führt TD- 4 mit drei Sternen. Die Teilhöhen sind geschätzt. In daten/routen.json steht 1905 mit dem Namen Marc Garcia, die Quellen nennen 1938 und andere Namen, daher gilt 1938."
+  },
+  {
+   "id": "ROUTE_LES_COURTES_NORTH_FACE_AUSTRIAN_ROUTE",
+   "name": "Österreicher Route, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Helmuth Drachsler und Walter Gstrein, August 1961",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (SummitPost), D 4c (UKC), ED+ (Planetmountain)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.9328,
+     "lon": 7.003,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Österreicher Route, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93096,
+     "lon": 6.99934,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Österreicher Route, Mitte, 3650 m (Höhe und Lage geschätzt)",
+     "lat": 45.92965,
+     "lon": 6.999,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft, bester Firn, erste 200 m leicht (Teilhöhen geschätzt)",
+     "von_z": 3050,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://nexus-climbing.blogspot.nl/2016/03/les-courtes-3856m.html"
+    },
+    {
+     "name": "Steilere Fels- und Schneestufen, einfach (Teilhöhen geschätzt)",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://nexus-climbing.blogspot.nl/2016/03/les-courtes-3856m.html"
+    },
+    {
+     "name": "Eis- und Mixedlängen, rund 50 bis 55 Grad im Mittel, Ski-Abfahrt 2016 (Teilhöhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3780,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/les-courtes-austrian-route-skied-by-boissenot-roguet-brunel-and-gentet.html"
+    },
+    {
+     "name": "Schnee zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 3780,
+     "bis_z": 3856,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/les-courtes-austrian-route-skied-by-boissenot-roguet-brunel-and-gentet.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/snow-ski-skimountaineering/les-courtes-austrian-route-skied-by-boissenot-roguet-brunel-and-gentet.html",
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/logbook/crags/les_courtes-2394/austrian_route-39940",
+    "https://www.ukclimbing.com/articles/page.php?id=1087",
+    "https://nexus-climbing.blogspot.nl/2016/03/les-courtes-3856m.html",
+    "https://www.ukclimbing.com/articles/page.php?id=1083"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://www.planetmountain.com/en/news/snow-ski-skimountaineering/les-courtes-austrian-route-skied-by-boissenot-roguet-brunel-and-gentet.html",
+    "Abruf https://summitpost.org/les-courtes/150705",
+    "Abruf https://www.ukclimbing.com/logbook/crags/les_courtes-2394/austrian_route-39940"
+   ],
+   "offen": "Planetmountain nennt die Österreicher Route ED+, 50 bis 55 Grad, 800 m, erste Begehung im August 1961 durch Helmuth Drachsler und Walter Gstrein, 2016 per Ski befahren. SummitPost nennt D+, Gefahr IV, 850 m, UKC führt D 4c mit drei Sternen und nennt sie einen Begleiter der Schweizer Route, Gulliver 850 m D+. Ein Bericht (nexus-climbing) beschreibt nach der Randkluft guten Firn, nach den ersten 200 m etwas steilere Fels- und Schneestufen, einfach, das ganze Gelände im Seilgelände. Der Verlauf im Einzelnen steht in keiner gelesenen Quelle, die Abschnitte sind geschätzt. In daten/routen.json steht 1895 mit dem Namen Mathias Nicolas, die Quellen nennen 1961 und andere Namen, daher gilt 1961."
+  },
+  {
+   "id": "ROUTE_LES_COURTES_NORTH_FACE_MAMMA_MIA",
+   "name": "Mamma Mia, Nordnordwestsporn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Thomas Schonz und Gabriel Voide, 15. Juni (2002)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1 V/5+ 5.9 (Alpinist)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.9328,
+     "lon": 7.003,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mamma Mia, Mitte, 3350 m (Höhe und Lage geschätzt)",
+     "lat": 45.93118,
+     "lon": 6.99642,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mamma Mia, Mitte, 3650 m (Höhe und Lage geschätzt)",
+     "lat": 45.92965,
+     "lon": 6.996,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Sockel des Sporns (Teilhöhen geschätzt)",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58014"
+    },
+    {
+     "name": "Dünne Goulotten durch den felsigen Pfeiler, V/5+ (Teilhöhen geschätzt)",
+     "von_z": 3200,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58014"
+    },
+    {
+     "name": "Oberer Teil des Sporns zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 3856,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58014"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=58014",
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://www.ukclimbing.com/articles/page.php?id=1083"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://alpinist.com/?p=58014",
+    "Abruf https://summitpost.org/les-courtes/150705"
+   ],
+   "offen": "Alpinist nennt Mama Mia (ED1: V/5+ 5.9, rund 800 m) am Nordnordwestsporn der Courtes, durchgehende dünne Goulotten in der Mitte des felsigen Pfeilers, Thomas Schonz und Gabriel Voide (Schweiz) stiegen am 15. Juni in acht Stunden. Das Jahr steht nicht im Text, die Veröffentlichung (1. Dezember 2002) und die Daten (2002) stimmen auf 2002. Der Verlauf im Einzelnen steht nicht in den gelesenen Quellen, die Abschnittswerte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_LES_COURTES_NORTH_FACE_VOIE_DECORPS",
+   "name": "Voie Decorps, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1975)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.9328,
+     "lon": 7.003,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Voie Decorps, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93096,
+     "lon": 7.00394,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Voie Decorps, Mitte, 3600 m (Höhe und Lage geschätzt)",
+     "lat": 45.92997,
+     "lon": 7.00365,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Mixed-Wand der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3200,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 3856,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=1083",
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://alpinist.com/?p=58014"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=1083",
+    "Abruf https://summitpost.org/les-courtes/150705"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route, weder Grad noch Erstbegeher noch Verlauf. Das Jahr 1975 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_LES_COURTES_NORTH_FACE_AINSI_SOIT_IL",
+   "name": "Ainsi soit-il, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1980)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.9328,
+     "lon": 7.003,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ainsi soit-il, Mitte, 3400 m (Höhe und Lage geschätzt)",
+     "lat": 45.93096,
+     "lon": 7.00574,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ainsi soit-il, Mitte, 3600 m (Höhe und Lage geschätzt)",
+     "lat": 45.92997,
+     "lon": 7.00545,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Mixed-Rinne der Nordwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3200,
+     "bis_z": 3750,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 3856,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=1083",
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://alpinist.com/?p=58014"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=1083",
+    "Abruf https://summitpost.org/les-courtes/150705"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route, weder Grad noch Erstbegeher noch Verlauf. Das Jahr 1980 steht nur in den Daten."
+  },
+  {
+   "id": "MM_NEU_LES_COURTES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordostflanke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1864, Jean Lambert)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostflanke, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.92986,
+     "lon": 7.01986,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3114 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92736,
+     "lon": 7.01292,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3436 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92792,
+     "lon": 7.00847,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3663 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92819,
+     "lon": 7.00486,
+     "z": 3663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Hang mit 30 Grad (Teilhöhen geschätzt)",
+     "von_z": 2874,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=38846"
+    },
+    {
+     "name": "Große Schneeflanke, oben rund 50 Grad, nach unten flacher, harte Eisflecken (Teilhöhen geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Obere Flanke und Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3856,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/les-courtes/150705"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/articles/page.php?id=1083",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://www.summitpost.org/view_object.php?object_id=150705",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://summitpost.org/les-courtes/150705",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=1083"
+   ],
+   "offen": "SummitPost nennt die Nordostflanke AD, 700 m, als leichteste Route der Nordseite, UKC (Rockfax) beschreibt dieselbe Flanke beim Abstieg: oben rund 50 Grad, dann bis knapp unter 40 Grad, rund 700 m lang, rund 1000 m Höhenunterschied zum Argentière-Gletscher, Abstieg lang, anstrengend und schwer zu sichern, Lawinengefahr, harte Eisflecken, Abseilstände an den Felssporen. Die Südseite (Talèfre-Gletscher, Couvercle-Hütte, viele Spalten) wird in den Quellen als Normalabstieg genannt, vier bis fünf Stunden von der Hütte zum Gipfel, ohne Verlauf. Das Jahr 1864 und der Name Jean Lambert in daten/routen.json stehen in keiner gelesenen Quelle, ein Erstbegehungsjahr ist nicht belegt. Teilhöhen sind geschätzt.",
+   "gleich_wie": "ROUTE_LES_COURTES_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LES_COURTES_ABSTIEG",
+   "name": "Üblicher Abstieg, Südseite zum Talèfre-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostflanke, Argentière-Gletscher (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.92986,
+     "lon": 7.01986,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3114 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92736,
+     "lon": 7.01292,
+     "z": 3114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3436 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92792,
+     "lon": 7.00847,
+     "z": 3436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke, 3663 m (Höhe aus dem Gitter, Lage geschätzt)",
+     "lat": 45.92819,
+     "lon": 7.00486,
+     "z": 3663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Courtes (Höhe nach Massivliste, Lage nach SummitPost)",
+     "lat": 45.92802,
+     "lon": 7.00176,
+     "z": 3856,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Hang mit 30 Grad (Teilhöhen geschätzt)",
+     "von_z": 2874,
+     "bis_z": 3100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=38846"
+    },
+    {
+     "name": "Große Schneeflanke, oben rund 50 Grad, nach unten flacher, harte Eisflecken (Teilhöhen geschätzt)",
+     "von_z": 3100,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=1083"
+    },
+    {
+     "name": "Obere Flanke und Gipfelgrat (Teilhöhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 3856,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/les-courtes/150705"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/les-courtes/150705",
+    "https://www.ukclimbing.com/articles/page.php?id=1083",
+    "https://www.ukclimbing.com/logbook/c.php?i=38846",
+    "https://www.summitpost.org/view_object.php?object_id=150705",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Les Courtes north face routes Swiss Route Austrian Route Mamma Mia Voie Decorps Ainsi soit-il first ascent grade length",
+    "Abruf https://summitpost.org/les-courtes/150705",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=1083"
+   ],
+   "offen": "Der übliche Abstieg geht nach SummitPost und Rockfax über die Südseite (Gratkamm nach Norden zum Col des Droites, oberste 40 m abseilen oder abklettern, dann rund 40 Grad zum Talèfre-Gletscher und zur Couvercle-Hütte), mit vielen Spalten, oder die Nordostflanke zurück zum Argentière-Gletscher. SummitPost nennt die Nordostflanke AD, 700 m, als leichteste Route der Nordseite, UKC (Rockfax) beschreibt dieselbe Flanke beim Abstieg: oben rund 50 Grad, dann bis knapp unter 40 Grad, rund 700 m lang, rund 1000 m Höhenunterschied zum Argentière-Gletscher, Abstieg lang, anstrengend und schwer zu sichern, Lawinengefahr, harte Eisflecken, Abseilstände an den Felssporen. Die Südseite (Talèfre-Gletscher, Couvercle-Hütte, viele Spalten) wird in den Quellen als Normalabstieg genannt, vier bis fünf Stunden von der Hütte zum Gipfel, ohne Verlauf. Das Jahr 1864 und der Name Jean Lambert in daten/routen.json stehen in keiner gelesenen Quelle, ein Erstbegehungsjahr ist nicht belegt. Teilhöhen sind geschätzt.",
+   "gleich_wie": "ROUTE_LES_COURTES_NORTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
