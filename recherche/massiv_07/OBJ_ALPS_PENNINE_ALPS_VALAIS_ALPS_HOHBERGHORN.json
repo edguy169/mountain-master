@@ -57,8 +57,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "II (Bergwelten), Eis bis 45 Grad (SummitPost)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -177,26 +177,30 @@
     "https://zermatt.swiss/en/p/hohbaerghorn-01tVj000005DqfYIAS",
     "https://Www.wikipedia.org/wiki/Hohberghorn",
     "https://www.myswitzerland.com/en-ae/destinations/hobaerghorn-4219m-asl/",
-    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989",
+    "https://de.wikipedia.org/wiki/Bordierh%C3%BCtte",
+    "https://en.m.wikipedia.org/wiki/Hohberghorn"
    ],
-   "offen": "Zugang von der Bordierhütte über das Firncouloir zum Dirrujoch und von dort zum Hohbärghorn (Bergwelten-Nadelgrat-Tour: vom Dirrujoch über Firn und gemischtes Gelände, Stellen II, zum Hohbärghorn (4219 m); Alpenverein: Dirrujoch bis Hohbärghorn etwa 1 Stunde über Fels und Firn; SummitPost: Eis bis 45 Grad, 4 h bis zum Joch). Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Hohbärghorn. Hier ist der Aufstieg ohne das Dürrenhorn aufgenommen, die Überschreitung von Dürrenhorn und Dirrujoch steht beim Dürrenhorn. Erstbesteigung im August 1869 (genaues Datum unbekannt) durch Franz Biner, R. B. Heathcote, Peter Perren und Peter Taugwalder (zermatt.swiss), die Route steht nicht dabei, deshalb Jahr, Begeher und Rang dieser Route leer. Höhe 4218 m (Wikipedia, Massivliste, Alpenverein), 4219 m (zermatt.swiss, SummitPost, Bergwelten, myswitzerland). Gipfel nach Süden felsig, nach Norden vergletschert (zermatt.swiss). Lage von Dirrujoch und Zwischenpunkten geschätzt, die Neigung des Gipfelaufbaus nennt keine Quelle in Zahlen.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Zugang von der Bordierhütte über das Firncouloir zum Dirrujoch und von dort zum Hohbärghorn (Bergwelten-Nadelgrat-Tour: vom Dirrujoch über Firn und gemischtes Gelände, Stellen II, zum Hohbärghorn (4219 m); Alpenverein: Dirrujoch bis Hohbärghorn etwa 1 Stunde über Fels und Firn; SummitPost: Eis bis 45 Grad, 4 h bis zum Joch). Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Hohbärghorn. Hier ist der Aufstieg ohne das Dürrenhorn aufgenommen, die Überschreitung von Dürrenhorn und Dirrujoch steht beim Dürrenhorn. Höhe 4218 m (Wikipedia, Massivliste, Alpenverein), 4219 m (zermatt.swiss, SummitPost, Bergwelten, myswitzerland). Gipfel nach Süden felsig, nach Norden vergletschert (zermatt.swiss). Lage von Dirrujoch und Zwischenpunkten geschätzt, die Neigung des Gipfelaufbaus nennt keine Quelle in Zahlen.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil dies der leichteste Weg von der Bordierhütte ist, die seit 1927 für diese Gipfel steht. Die Erstbesteigung 1869 kam von der Westseite (englische Wikipedia), deshalb kein Jahr.",
    "gesucht": [
     "Hohberghorn 4219 Nadelgrat Erstbesteigung Route Bordierhütte Hohbärghorn",
     "Abruf https://www.bergwelten.com/t/b/44002",
     "Abruf https://zermatt.swiss/en/p/hohbaerghorn-01tVj000005DqfYIAS",
-    "Abruf https://Www.wikipedia.org/wiki/Hohberghorn"
+    "Abruf https://Www.wikipedia.org/wiki/Hohberghorn",
+    "Bordierhütte 1927 Dirrujoch Couloir erste Überschreitung Dirrujoch Ried Gletscher Geschichte",
+    "Eckenstein Zurbriggen 1887 Stecknadelhorn route Hohberghorn Dirrujoch first ascent account Nadelgrat"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_HOHBERGHORN_NORDWAND_MISCHABELHUETTEN",
    "name": "Nordwand von den Mischabelhütten über das Windjoch",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1910,
+   "erstbegeher": "O. K. Williamson und Heinrich Fuchs mit Franz Lochmatter am 29. Juli 1910",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "IV, S (Biner), 50 bis 55 Grad (SummitPost)",
    "grad_uiaa": "IV",
    "wert_fels": 0,
@@ -287,15 +291,18 @@
    "quellen": [
     "https://summitpost.org/northface/155976",
     "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
-    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887"
+    "https://www.refuges.info/point/1493/refuge-garde/mischabelhtte/en/geo:46.10937,7.88887",
+    "https://www.summitpost.org/hohberghorn/150728"
    ],
-   "offen": "Nordwand von den Mischabelhütten (SummitPost: IV, S (Biner), 50 bis 55 Grad, G 8 (Waeber), die Wand unter 2 h (Beschreibung: 1 bis 2 h); Zustieg von der Mischabelhütte über das Windjoch (3850 m), dann unter dem Nadelhorn zum Wandfuß (3900 m) in 1,5 h; von der Bordierhütte über den Riedgletscher etwa 3,5 h; die Wand hat regelmäßig 50 bis 55 Grad und keine Seracs, gut 320 Hm, zwei Eisgeräte und Steigeisen, kein Seil nötig, Solo möglich; Rückweg vom Gipfel zur Mischabelhütte über das Stecknadelhorn, gemischt, Fels II und Schnee). Wer die Wand zuerst durchstiegen hat, nennt die SummitPost-Seite nicht (First ascent: nicht angegeben), deshalb Jahr, Begeher und Rang leer, und die Seite gibt auch keine Gipfelhöhe, die Höhe 4218 m stammt aus der Massivliste. Mischabelhütte 3330 m (refuges.info, SummitPost nennt 3329 m), Lage 46.10937 / 7.88887. Die Lagen sind geschätzt, ebenso die Neigungen des Zugangs und die Höhe des Windjochs (3850 m wie in der Nadelhorn-Datei, andere Quellen 3847 m und 3880 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordwand von den Mischabelhütten (SummitPost: IV, S (Biner), 50 bis 55 Grad, G 8 (Waeber), die Wand unter 2 h (Beschreibung: 1 bis 2 h); Zustieg von der Mischabelhütte über das Windjoch (3850 m), dann unter dem Nadelhorn zum Wandfuß (3900 m) in 1,5 h; von der Bordierhütte über den Riedgletscher etwa 3,5 h; die Wand hat regelmäßig 50 bis 55 Grad und keine Seracs, gut 320 Hm, zwei Eisgeräte und Steigeisen, kein Seil nötig, Solo möglich; Rückweg vom Gipfel zur Mischabelhütte über das Stecknadelhorn, gemischt, Fels II und Schnee). Mischabelhütte 3330 m (refuges.info, SummitPost nennt 3329 m), Lage 46.10937 / 7.88887. Die Lagen sind geschätzt, ebenso die Neigungen des Zugangs und die Höhe des Windjochs (3850 m wie in der Nadelhorn-Datei, andere Quellen 3847 m und 3880 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Durchsteigung der Nordwand am 29. Juli 1910 (SummitPost, Gipfelseite). Die Höhe 4218 m stammt aus der Massivliste.",
    "gesucht": [
     "Hohberghorn 4219 Nadelgrat Erstbesteigung Route Bordierhütte Hohbärghorn",
     "Abruf https://summitpost.org/northface/155976",
-    "Abruf https://summitpost.org/hohberghorn/climbers-log/150728"
+    "Abruf https://summitpost.org/hohberghorn/climbers-log/150728",
+    "Hohberghorn Nordwand Erstbegehung Hobärghorn north face first ascent year climbers"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_HOHBERGHORN_LEICHTESTER_WEG",

@@ -111,7 +111,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Stecknadelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN.json`
   - Über das Nadelhorn zum Stecknadelhorn (von der Mischabelhütte) (`ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN`)
   - Nadelgrat-Verbindung vom Hohbärghorn über das Hohbärgjoch zum Stecknadelhorn (`MM_NEU_STECKNADELHORN_NADELGRAT_VOM_HOHBAERGHORN`)
-- [ ] Hohberghorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
+- [x] Hohberghorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
   - Aufstieg von der Bordierhütte über das Dirrujoch zum Hohbärghorn (`ROUTE_HOHBERGHORN_NADELGRAT_TRAVERSE_VIA_HOHBERGHORN`)
   - Nordwand von den Mischabelhütten über das Windjoch (`MM_NEU_HOHBERGHORN_NORDWAND_MISCHABELHUETTEN`)
 - [ ] Dürrenhorn / Dirruhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
