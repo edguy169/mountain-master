@@ -863,30 +863,35 @@ class Massiv:
             for a,b in pp.tolist():nb[a].append(b);nb[b].append(a)
             start=F['zmin'][m]<z0+.15*H;ziel=F['zmax'][m]>z1-.12*H;Wm=Wg[m].copy()
             if engpass(Wm,nb,start,ziel)>=soll:continue
-            st=F['steil'][m].astype('f4');g0=F['griffe'][m].astype(int);bs0=F['baustein'][m].copy();fest=(F['routen'][m]>0)|(F['h_fels'][m]==1)|(F['art'][m]!=2);L=Wm<soll
-            stufen=np.stack([wert_fels(st,np.full(nn,q)) for q in range(1,6)],1).astype(int)      # Wert je Feld bei Griffen 1 bis 5
-            if soll>=8:stufen[(st>60)&(st<70),4]=8      # Vergleichswert 8 in einer Wand um 65 Grad: spiegelglatt ist dort drei über dem Grundwert (Konzept: Griffe verschieben um bis zu 3 schwerer), sonst gäbe es keine Sperre
-            ab=np.arange(1,6)[None,:]>=np.maximum(g0,1)[:,None];flach_g=np.where((ab&(stufen>=soll)).any(1),(ab&(stufen>=soll)).argmax(1)+1,0);genau_g=np.where((ab&(stufen==soll)).any(1),(ab&(stufen==soll)).argmax(1)+1,0)
-            glatt=st>=70;kann=L&~fest&(glatt|(flach_g>0));riss=np.isin(bs0,(13,14,15))
-            # kleinstes Band: jedes Feld ist eine Kante von seinem Eingang zu seinem Ausgang. Zwischen Rissen ist die Sperre billiger als auf einem Riss, flache Felder kosten etwas mehr
-            kap=np.where(kann,np.where(glatt,np.where(riss,1200,1000),1100)-np.where(genau_g>0,40,0),UN);idx=np.flatnonzero(L);S_,T_=2*nn,2*nn+1;zz=[];ss=[]
-            for a,b in pp.tolist():
-                if L[a] and L[b]:zz+=[2*a+1,2*b+1];ss+=[2*b,2*a]
-            for i in idx:
-                if start[i]:zz.append(S_);ss.append(2*i)
-                if ziel[i]:zz.append(2*i+1);ss.append(T_)
-            def schnitt(kp):      # kleinstes Band bei diesen Kosten, None wenn es keins gibt
-                C=csr_matrix((np.r_[kp[idx],np.full(len(zz),UN)].astype(np.int32),(np.r_[2*idx,zz],np.r_[2*idx+1,ss])),shape=(2*nn+2,2*nn+2));C.sum_duplicates();fl=maximum_flow(C,S_,T_)
-                if fl.flow_value>=UN:return None
-                R=(C-fl.flow).tocsr();R.data=(R.data>0).astype(np.int8);R.eliminate_zeros();er=np.zeros(2*nn+2,bool);er[breadth_first_order(R,S_,return_predecessors=False)]=True;return idx[er[2*idx]&~er[2*idx+1]]
-            sperr_g=np.where(glatt,5,flach_g)
-            def probe(bd,tor):      # leichtester Weg, wenn dieses Band gesperrt ist und tor genau den Vergleichswert bekommt
-                Wt=Wm.copy();Wt[bd]=stufen[bd,sperr_g[bd]-1]
-                if tor is not None:Wt[tor]=soll
-                return engpass(Wt,nb,start,ziel)
-            band=schnitt(kap)
-            if band is None:      # ein zu leichter Weg fuehrt nur ueber Felder, die bleiben muessen (echte Routen, Baender) oder zu flach sind
-                W2=np.where(kann,99,Wm);s.sperren['offen'].append((name,soll,'geht nicht zu sperren',int(engpass(W2,nb,start,ziel))));continue
+            soll0=soll;merk=None
+            while True:      # geht die Sperre für den Vergleichswert nicht, weil ein Band oder eine Rampe durchläuft (gemessen, zu flach zum Sperren) oder eine echte Route, wird der nächstkleinere Wert versucht (Dolomiten)
+                st=F['steil'][m].astype('f4');g0=F['griffe'][m].astype(int);bs0=F['baustein'][m].copy();fest=(F['routen'][m]>0)|(F['h_fels'][m]==1)|(F['art'][m]!=2);L=Wm<soll
+                stufen=np.stack([wert_fels(st,np.full(nn,q)) for q in range(1,6)],1).astype(int)      # Wert je Feld bei Griffen 1 bis 5
+                if soll>=8:stufen[(st>60)&(st<70),4]=8      # Vergleichswert 8 in einer Wand um 65 Grad: spiegelglatt ist dort drei über dem Grundwert (Konzept: Griffe verschieben um bis zu 3 schwerer), sonst gäbe es keine Sperre
+                ab=np.arange(1,6)[None,:]>=np.maximum(g0,1)[:,None];flach_g=np.where((ab&(stufen>=soll)).any(1),(ab&(stufen>=soll)).argmax(1)+1,0);genau_g=np.where((ab&(stufen==soll)).any(1),(ab&(stufen==soll)).argmax(1)+1,0)
+                glatt=st>=70;kann=L&~fest&(glatt|(flach_g>0));riss=np.isin(bs0,(13,14,15))
+                # kleinstes Band: jedes Feld ist eine Kante von seinem Eingang zu seinem Ausgang. Zwischen Rissen ist die Sperre billiger als auf einem Riss, flache Felder kosten etwas mehr
+                kap=np.where(kann,np.where(glatt,np.where(riss,1200,1000),1100)-np.where(genau_g>0,40,0),UN);idx=np.flatnonzero(L);S_,T_=2*nn,2*nn+1;zz=[];ss=[]
+                for a,b in pp.tolist():
+                    if L[a] and L[b]:zz+=[2*a+1,2*b+1];ss+=[2*b,2*a]
+                for i in idx:
+                    if start[i]:zz.append(S_);ss.append(2*i)
+                    if ziel[i]:zz.append(2*i+1);ss.append(T_)
+                def schnitt(kp):      # kleinstes Band bei diesen Kosten, None wenn es keins gibt
+                    C=csr_matrix((np.r_[kp[idx],np.full(len(zz),UN)].astype(np.int32),(np.r_[2*idx,zz],np.r_[2*idx+1,ss])),shape=(2*nn+2,2*nn+2));C.sum_duplicates();fl=maximum_flow(C,S_,T_)
+                    if fl.flow_value>=UN:return None
+                    R=(C-fl.flow).tocsr();R.data=(R.data>0).astype(np.int8);R.eliminate_zeros();er=np.zeros(2*nn+2,bool);er[breadth_first_order(R,S_,return_predecessors=False)]=True;return idx[er[2*idx]&~er[2*idx+1]]
+                sperr_g=np.where(glatt,5,flach_g)
+                def probe(bd,tor):      # leichtester Weg, wenn dieses Band gesperrt ist und tor genau den Vergleichswert bekommt
+                    Wt=Wm.copy();Wt[bd]=stufen[bd,sperr_g[bd]-1]
+                    if tor is not None:Wt[tor]=soll
+                    return engpass(Wt,nb,start,ziel)
+                band=schnitt(kap)
+                if band is not None:break
+                W2=np.where(kann,99,Wm);e_=int(engpass(W2,nb,start,ziel));merk=e_ if merk is None else merk;soll-=1
+                if soll<=merk or engpass(Wm,nb,start,ziel)>=soll:break
+            if soll<soll0:s.sperren['offen'].append((name,soll0,'geht nicht zu sperren',int(max(soll,merk))))
+            if band is None or soll<=0:continue
             tor=None;e=probe(band,None)
             if e>soll:      # kein freier Weg mehr: ein Feld des Bands bekommt genau den Vergleichswert und bleibt als Durchschlupf, am liebsten an einem Riss
                 for i in sorted(band[genau_g[band]>0],key=lambda i:(not riss[i],-st[i])):

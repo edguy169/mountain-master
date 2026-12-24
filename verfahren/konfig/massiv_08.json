@@ -196,6 +196,96 @@
     4
    ],
    "grund": "gelber senkrechter Fels an der Kante"
+  },
+  {
+   "name": "Civetta, gelber Überhang der Punta Tissi",
+   "wand": "civetta_nw",
+   "s": [
+    295,
+    385
+   ],
+   "z": [
+    2380,
+    2560
+   ],
+   "steil": 92,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "großer gelber Überhang und Dach der Philipp-Flamm (Recherche)"
+  },
+  {
+   "name": "Tofana di Rozes, Pilastro",
+   "wand": "rozes_sued",
+   "s": [
+    1605,
+    1770
+   ],
+   "z": [
+    2480,
+    2720
+   ],
+   "steil": 95,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "ockergelber Teil mit zwei großen Dächern (Recherche)"
+  },
+  {
+   "name": "Cima Scotoni, unterer Wandteil",
+   "wand": "scotoni_sw",
+   "s": [
+    330,
+    520
+   ],
+   "z": [
+    2300,
+    2440
+   ],
+   "steil": 92,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "kompakter Kalk mit Überhang bis zum ersten Band (Recherche)"
+  },
+  {
+   "name": "Torre Trieste, gelbe Südwand",
+   "wand": "trieste_sued",
+   "s": [
+    415,
+    500
+   ],
+   "z": [
+    1790,
+    2150
+   ],
+   "steil": 92,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "zwei gelbe überhängende Wände (Recherche)"
+  },
+  {
+   "name": "Monte Pelmo, gelbe Südwestwand",
+   "wand": "pelmo_sw",
+   "s": [
+    900,
+    1190
+   ],
+   "z": [
+    2780,
+    3020
+   ],
+   "steil": 93,
+   "griffe": [
+    3,
+    4
+   ],
+   "grund": "gelbe überhängende Wand der Diretta Sud-Ovest (Recherche)"
   }
  ]
 }

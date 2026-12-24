@@ -1972,6 +1972,100 @@ null,
 12.04423
 ]
 ]
+},
+"ROUTE_CIMA_SCOTONI_LACEDELLI_ROUTE": {
+"wand": "scotoni_sw",
+"s": [
+[
+0,
+425
+],
+[
+0.3,
+418
+],
+[
+0.6,
+425
+],
+[
+1,
+440
+]
+],
+"oben_z": 2680
+},
+"MM_NEU_CIMA_SCOTONI_HYPERSCOTONI_1984": {
+"wand": "scotoni_sw",
+"s": [
+[
+0,
+375
+],
+[
+0.5,
+395
+],
+[
+1,
+425
+]
+],
+"oben_z": 2680
+},
+"ROUTE_CIMA_SCOTONI_SOUTHWEST_FACE_SKOTONATA_GALATIKA": {
+"wand": "scotoni_sw",
+"s": [
+[
+0,
+452
+],
+[
+0.45,
+448
+],
+[
+0.7,
+425
+],
+[
+1,
+410
+]
+],
+"oben_z": 2680
+},
+"MM_NEU_CIMA_SCOTONI_AGOGE_2012": {
+"wand": "scotoni_sw",
+"s": [
+[
+0,
+478
+],
+[
+1,
+485
+]
+],
+"oben_z": 2680
+},
+"ROUTE_CIMA_SCOTONI_SOUTHWEST_FACE_FACHIRI": {
+"wand": "scotoni_sw",
+"s": [
+[
+0,
+545
+],
+[
+0.5,
+530
+],
+[
+1,
+520
+]
+],
+"oben_z": 2680
 }
 },
 "orte": {
@@ -2144,8 +2238,8 @@ null,
 2307
 ],
 "Punta Sorapiss": [
-46.50694,
-12.21167,
+46.50722,
+12.21153,
 3205
 ],
 "Monte Cristallo": [
@@ -2164,13 +2258,13 @@ null,
 3168
 ],
 "Antelao": [
-46.45189,
-12.2618,
+46.45179,
+12.26172,
 3264
 ],
 "Tofana di Mezzo": [
-46.55123,
-12.06554,
+46.55101,
+12.06552,
 3244
 ],
 "Tofana di Rozes": [

@@ -36,7 +36,7 @@ def laden(nr,neu=False):
         except Exception as e:print('Bild geht nicht',repr(e)[:200],flush=True)
     if neu or not os.path.exists(A+'osm.json'):
         try:
-            o=d.osm_alles(*B,name='osm_%02d.json'%int(nr));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k:len(v) for k,v in o.items()} if isinstance(o,dict) else type(o),flush=True)
+            import geduld;d.requests=geduld.Geduld(os.path.join(d.O,'osm_kacheln'));o=d.osm_alles(*B,name='osm_%02d.json'%int(nr));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k:len(v) for k,v in o.items()} if isinstance(o,dict) else type(o),flush=True)
         except Exception as e:print('OSM geht nicht',repr(e)[:200],flush=True)
 
 def laden_stueck(nr,was=('z','eis','bild','osm')):
@@ -77,7 +77,7 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
         except Exception as e_:print('Bild geht nicht',repr(e_)[:300],flush=True)
     if 'osm' in was and not os.path.exists(A+'osm.json'):
         try:
-            o=d.osm_alles(*B,name='osm_%02d.json'%int(nr));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
+            import geduld;d.requests=geduld.Geduld(os.path.join(d.O,'osm_kacheln'));o=d.osm_alles(*B,name='osm_%02d.json'%int(nr));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
         except Exception as e_:print('OSM geht nicht',repr(e_)[:300],flush=True)
 if __name__=='__main__':
     if konfig(sys.argv[1]).get('stueck') and konfig(sys.argv[1]).get('kachel_km'):laden_stueck(int(sys.argv[1]),tuple(sys.argv[2:]) or ('z','eis','bild','osm'))

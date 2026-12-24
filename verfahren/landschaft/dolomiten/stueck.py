@@ -156,6 +156,7 @@ def wandwerte(nr):
             if fuehrt is None and k_ in netz and (best is None or netz[k_]<best[0]):fuehrt=netz[k_]      # beim letzten Mal so gesetzt, bleibt
             if fuehrt is not None and rest and (best is None or fuehrt<best[0]):neu[k_]=(gl,fuehrt,'Die Routen „%s“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist %d.'%('“, „'.join(rest[:4]),fuehrt)+AUTO)
             elif best:neu[k_]=(gl,best[0],'Die Route „%s“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist %d. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand.'%(best[1],best[0])+AUTO)
+            elif fuehrt is not None:neu[k_]=(gl,fuehrt,'Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist %d, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern.'%fuehrt+AUTO)
             else:offen.append((k_,gl,round(h)))
     for n in [n for n,g in gr.items() if g.endswith(AUTO)]:fr.pop(n,None);gr.pop(n)
     for k_,(gl,v,g) in neu.items():fr[gl]=v;gr[gl]=g
