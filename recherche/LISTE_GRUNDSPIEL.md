@@ -58,7 +58,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Schüsselkarspitze (2553 m), 15, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_SCHUSSELKARSPITZE.json`
 - [x] Laliderer Spitze (2588 m), 8, `recherche/massiv_17/OBJ_ALPS_KARWENDEL_LALIDERER_SPITZE.json`
 - [x] Zugspitze (2962 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ZUGSPITZE.json`
-- [ ] Oberreintalturm (2014 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_OBERREINTALTURM.json`
+- [x] Oberreintalturm (2014 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_OBERREINTALTURM.json`
 - [ ] Hochwanner (2744 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_HOCHWANNER.json`
 - [ ] Alpspitze (2628 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ALPSPITZE.json`
 
