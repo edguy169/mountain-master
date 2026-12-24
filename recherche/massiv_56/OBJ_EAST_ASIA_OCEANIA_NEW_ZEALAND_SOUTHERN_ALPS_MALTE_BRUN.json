@@ -1,0 +1,1001 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MALTE_BRUN",
+ "name": "Malte Brun",
+ "hoehe": 3199,
+ "lat": -43.5625,
+ "lon": 170.305,
+ "gestein": [
+  {
+   "was": "Grate und Wände",
+   "gestein": "nicht benannt, für neuseeländische Verhältnisse sehr fest",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/malte-brun/155103"
+  }
+ ],
+ "orte": [
+  {
+   "art": "biwak",
+   "name": "Hohes Biwak am Bonney Gletscher",
+   "lat": -43.5625,
+   "lon": 170.294,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpineguides.co.nz/malte-brun"
+  },
+  {
+   "art": "gipfel",
+   "name": "Malte Brun",
+   "lat": -43.5625,
+   "lon": 170.305,
+   "z": 3199,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Malte_Brun_(mountain)"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MALTE_BRUN_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "West Ridge (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "erstbegeher": "Laurence Earle, Freda du Faur, Peter Graham",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hohes Biwak am Bonney Gletscher",
+     "lat": -43.5625,
+     "lon": 170.294,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den oberen West Ridge",
+     "lat": -43.5622,
+     "lon": 170.299,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cheval",
+     "lat": -43.5623,
+     "lon": 170.3025,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrippen auf den Grat",
+     "von_z": 2400,
+     "bis_z": 2850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/mount-cook-area/area/11018628660"
+    },
+    {
+     "name": "Fester Fels zum Cheval",
+     "von_z": 2850,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/mount-cook-area/area/11018628660"
+    },
+    {
+     "name": "Messerschneide, rittlings, dann rund 200 m Grat",
+     "von_z": 3080,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/mount-cook-area/area/11018628660"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/new-zealand/mount-cook-area/area/11018628660",
+    "https://alpineguides.co.nz/malte-brun",
+    "https://www.summitpost.org/malte-brun/155103"
+   ],
+   "offen": "1910 nach theCrag für den ganzen West Ridge. Alpine Guides schreibt, Fyfe sei 1894 über den West Ridge gegangen, andere Quellen nennen die Nordseite. Widerspruch offen. Fester Fels.",
+   "vor_1963": true,
+   "gesucht": [
+    "Malte Brun New Zealand climbnz West Ridge South Face first ascent routes Fyfe 1894",
+    "Seite geöffnet: https://www.summitpost.org/malte-brun/155103 (West Ridge)",
+    "Seite geöffnet: https://alpineguides.co.nz/malte-brun (West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_NORTHWEST_FACE",
+   "name": "North to Northwest Face (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1894,
+   "erstbegeher": "Tom Fyfe",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": -43.559,
+     "lon": 170.2955,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand, Wandmitte",
+     "lat": -43.56,
+     "lon": 170.299,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler rechts in der Nordwand",
+     "lat": -43.5612,
+     "lon": 170.3015,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den West Ridge",
+     "lat": -43.5623,
+     "lon": 170.3028,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anhaltende Felskletterei",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Pfeiler oder Variante in der Wand",
+     "von_z": 2700,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Zum Grat unter dem Cheval",
+     "von_z": 2950,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Cheval und Gipfelgrat",
+     "von_z": 3100,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/malte-brun/155103",
+    "https://en.wikipedia.org/wiki/Malte_Brun_(mountain)",
+    "https://alpineguides.co.nz/malte-brun"
+   ],
+   "offen": "März 1894, allein. Wikipedia nennt die Nordwand, SummitPost die Nordwestwand.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/malte-brun/155103 (Northwest Face)",
+    "Seite geöffnet: https://alpineguides.co.nz/malte-brun (North to Northwest Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MALTE_BRUN_SOUTH_FACE",
+   "name": "South Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4 bis 4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südwandfuß über dem Beetham Tal",
+     "lat": -43.5685,
+     "lon": 170.306,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unten",
+     "lat": -43.5662,
+     "lon": 170.3058,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand oben",
+     "lat": -43.5642,
+     "lon": 170.3054,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfelder",
+     "von_z": 2500,
+     "bis_z": 2750,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Mixed Rinnen",
+     "von_z": 2750,
+     "bis_z": 3000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/malte-brun/155103",
+    "https://alpineguides.co.nz/malte-brun",
+    "https://en.wikipedia.org/wiki/Malte_Brun_(mountain)"
+   ],
+   "offen": "Jahr und Begeher der ersten Durchsteigung nennt keine gelesene Quelle. Das Jahr der alten Liste ist nicht belegt. Linie geschätzt. Alpine Guides verlangt Eisklettern bis WI 3 bis 4.",
+   "vor_1963": false,
+   "gesucht": [
+    "Malte Brun New Zealand climbnz West Ridge South Face first ascent routes Fyfe 1894",
+    "Seite geöffnet: https://www.summitpost.org/malte-brun/155103 (South Face)",
+    "Seite geöffnet: https://alpineguides.co.nz/malte-brun (South Face)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_RIGHTSIDE_DIRECT",
+   "name": "Rightside Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rightside Direct, Wandfuß",
+     "lat": -43.5683,
+     "lon": 170.3075,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rightside Direct, Wandmitte",
+     "lat": -43.56637,
+     "lon": 170.30667,
+     "z": 2746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rightside Direct, oberer Teil",
+     "lat": -43.56443,
+     "lon": 170.30583,
+     "z": 2972,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2520,
+     "bis_z": 2746,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2746,
+     "bis_z": 2972,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2972,
+     "bis_z": 3199,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/malte-brun/155103"
+   ],
+   "offen": "Südwand. Nur der Name ist belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/malte-brun/155103 (Rightside Direct)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_ZIG_ZAG",
+   "name": "Zig Zag",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zig Zag, Wandfuß",
+     "lat": -43.5683,
+     "lon": 170.3025,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zig Zag, Wandmitte",
+     "lat": -43.56637,
+     "lon": 170.30333,
+     "z": 2746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zig Zag, oberer Teil",
+     "lat": -43.56443,
+     "lon": 170.30417,
+     "z": 2972,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2520,
+     "bis_z": 2746,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2746,
+     "bis_z": 2972,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2972,
+     "bis_z": 3199,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/malte-brun/155103"
+   ],
+   "offen": "Südwand. Nur der Name ist belegt, Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/malte-brun/155103 (Zig Zag)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_EAST_RIB",
+   "name": "East Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Murchison Seite",
+     "lat": -43.5605,
+     "lon": 170.3185,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Rib unten",
+     "lat": -43.5612,
+     "lon": 170.314,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Rib oben",
+     "lat": -43.5618,
+     "lon": 170.3095,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rippe",
+     "von_z": 2300,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Felsrippe",
+     "von_z": 2650,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2950,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malte-brun/155103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/malte-brun/155103"
+   ],
+   "offen": "Klassischer Weg von der Murchison Seite. Jahr und Begeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/malte-brun/155103 (East Rib)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_SOUTH_RIDGE",
+   "name": "South Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel am Südgrat",
+     "lat": -43.57,
+     "lon": 170.3025,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Ridge, Mitte",
+     "lat": -43.5668,
+     "lon": 170.3038,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2600,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Malte_Brun_(mountain)"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2900,
+     "bis_z": 3199,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Malte_Brun_(mountain)"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Malte_Brun_(mountain)"
+   ],
+   "offen": "Wikipedia nennt nur Name und Grad. Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "erstbegeher": "Laurence Earle, Freda du Faur, Peter Graham",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hohes Biwak am Bonney Gletscher",
+     "lat": -43.5625,
+     "lon": 170.294,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den oberen West Ridge",
+     "lat": -43.5622,
+     "lon": 170.299,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cheval",
+     "lat": -43.5623,
+     "lon": 170.3025,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrippen auf den Grat",
+     "von_z": 2400,
+     "bis_z": 2850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/malte-brun"
+    },
+    {
+     "name": "Fester Fels zum Cheval",
+     "von_z": 2850,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/malte-brun"
+    },
+    {
+     "name": "Messerschneide, rittlings, dann rund 200 m Grat",
+     "von_z": 3080,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/malte-brun"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/malte-brun",
+    "https://www.thecrag.com/en/climbing/new-zealand/mount-cook-area/area/11018628660"
+   ],
+   "offen": "Der meist geführte Weg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Malte Brun New Zealand climbnz West Ridge South Face first ascent routes Fyfe 1894"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MALTE_BRUN_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MALTE_BRUN_ABSTIEG",
+   "name": "Abstieg über den West Ridge mit Abseilen am Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hohes Biwak am Bonney Gletscher",
+     "lat": -43.5625,
+     "lon": 170.294,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den oberen West Ridge",
+     "lat": -43.5622,
+     "lon": 170.299,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cheval",
+     "lat": -43.5623,
+     "lon": 170.3025,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malte Brun",
+     "lat": -43.5625,
+     "lon": 170.305,
+     "z": 3199,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrippen auf den Grat",
+     "von_z": 2400,
+     "bis_z": 2850,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/malte-brun"
+    },
+    {
+     "name": "Fester Fels zum Cheval",
+     "von_z": 2850,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/malte-brun"
+    },
+    {
+     "name": "Messerschneide, rittlings, dann rund 200 m Grat",
+     "von_z": 3080,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/malte-brun"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/malte-brun"
+   ],
+   "offen": "Zurück auf demselben Weg, der Pfeiler wird abgeseilt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://alpineguides.co.nz/malte-brun (Abstieg West Ridge)"
+   ],
+   "gleich_wie": "ROUTE_MALTE_BRUN_WEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

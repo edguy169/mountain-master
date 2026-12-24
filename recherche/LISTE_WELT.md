@@ -764,7 +764,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Aoraki / Mount Cook (3724 m), 9, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_AORAKI_MOUNT_COOK.json`
 - [x] Mount Tasman (3497 m), 3, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TASMAN.json`
-- [ ] Malte Brun (3199 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MALTE_BRUN.json`
+- [x] Malte Brun (3199 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MALTE_BRUN.json`
 - [ ] Mount Sefton (3151 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_SEFTON.json`
 - [ ] Mount Hicks (3216 m), 6, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_HICKS.json`
 - [ ] Hochstetter Dome (2827 m), 3, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_HOCHSTETTER_DOME.json`
