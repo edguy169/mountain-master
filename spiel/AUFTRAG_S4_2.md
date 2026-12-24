@@ -39,9 +39,7 @@ S4a hat die Expedition Tag für Tag und einen Teil des Basislagers schon gebaut.
 - **Anmarsch und Rückmarsch** (P78): Tage, Wetter, Anpassen, Krankheit, Träger, Ankunft. Geld und Genehmigung nicht, die gehören ins Leben zuhause.
 - **Basislager** (P78, P119, P120): Lage ansehen, alles aus der Liste, was man an einem Tag tun kann, Aufträge des Leiters, Dauerliste, Arzt, „Weiter, bis etwas passiert“ mit allen Gründen zum Anhalten.
 - **Beziehungen auf der Tour** eintragen, S4a meldet sie nur.
-- **Hochträger als Leute** mit ihren vier Stufen, Fähigkeiten und Ausrüstung (P140, P163, P165), nicht nur als Zahl.
-- **Zwei Modi** (P22): endgültiger Tod mit Speichern von selbst, oder frei speichern und laden. Gespeichert wird nach jeder Entscheidung und jedem Tag (P325).
-- **Abnutzung** (P139): je Einsatztag und nach Lebensdauer.
+- **Schon gebaut in FIX-2 und FIX-3, nur anschließen:** Hochträger als Leute mit vier Stufen und Ausrüstung (`BERICHT_FIX2.md`, K4), zwei Speichermodi samt Speichern von selbst (`BERICHT_FIX3.md`, K5), Abnutzung (`BERICHT_FIX2.md`, K11). Nichts davon neu bauen, nur dafür sorgen, dass die Expedition es benutzt.
 - **Zu schwache Expedition** (P342, entschieden am 24.12.2026): Alle zwei Wochen rechnet der Leiter nach, ob die Zeit nach seiner Schätzung noch für den Gipfel reicht. Reicht sie nicht, sucht er ein kleineres Ziel oder bricht ab. Das ist Frage 4 aus `BERICHT_S4a.md`.
 - Danach die Expeditionen aus `BERICHT_S4a.md` noch einmal rechnen, am Everest mit der echten Karte `massiv_01_everest` aus dem Kartenprojekt, sobald sie da ist.
 

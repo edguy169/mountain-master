@@ -1,6 +1,6 @@
 # Bericht S1, Welt am Berg
 
-Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_S1.md`, Coding-Plan `konzept/Codingplan_Prototyp_v8.md`, Konzept v446.
+Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_S1.md`, Coding-Plan `konzept/Codingplan_Prototyp_v9.md`, Konzept v446.
 
 ## Kurz gesagt
 

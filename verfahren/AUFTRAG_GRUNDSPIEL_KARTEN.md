@@ -11,7 +11,9 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Von den 47 Karten des Grundspiel
 | G5 | 25.1 Bernina und Bergell, 24.1 Ortler, Adamello, Brenta | Eiger. Die Brenta ist Kalk, siehe unten |
 | G6 | 5.2 Tuolumne und Incredible Hulk, 33.1 Temple Crag, 34.1 Mount Whitney | Yosemite |
 | G7 | Absätze an den Türmen von 6.1 berichtigen, dann 13.1 Torres del Paine. Macht der Patagonien-Chat | Patagonien |
-| später | Kalkalpen und Marmolada, wenn die Dolomiten fertig sind. Alaska nach dem Everest. Klettergärten nach der Fränkischen Schweiz. Himalaya und Karakorum baut der Betreuer | |
+| G8 | Ränder der Felsen in 39.1 berichtigen, dann 183.1 Eldorado und Flatirons, 187.1 Joshua Tree, 166.1 Tahquitz, 77.1 Front Range. Macht der Fränkische-Chat | Fränkische Schweiz, Front Range wie Yosemite |
+| G9 | 10.1 Denali, 11.1 Mount Deborah, 12.1 Mount Russell. Macht der Cotopaxi-Chat | Everest-Gegend (`verfahren/landschaft/khumbu/`) |
+| später | Kalkalpen und Marmolada, wenn die Dolomiten fertig sind. Himalaya und Karakorum baut der Betreuer | |
 
 ## Zuerst lesen
 
@@ -34,6 +36,12 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Von den 47 Karten des Grundspiel
 - **Absätze.** Am Fuß und an den Scharten der Türme stehen waagrechte, gezackte Schneebretter, die in der Luft enden (Bild `Fitz_Roy_Ostseite_3D_v1.jpg`). Der Übergang vom Turm zum Gelände soll schräg und unregelmäßig sein, mit Schnee nur, wo er liegen bleibt. Das kommt in das Programm für Türme, damit es auch für Torres del Paine und spätere Nadeln stimmt. Fitz Roy und Cerro Torre damit neu ausgeben, beide Prüfungen und neue Bilder.
 - **Entschieden.** Torre Egger bleibt bei 2.685 m, bis eine zweite Quelle etwas anderes sagt. Die Höhen mit 2 m werden nicht benutzt. Größe des Stücks bleibt. Mermoz, Piergiorgio und Guillaumet bleiben wie gebaut.
 - **Danach 13.1 Torres del Paine** mit demselben Programm.
+
+## G8, Klettergärten (24.12.2026)
+
+- **Ränder.** An den Felsen von 39.1 stehen grobe, spitze Dreiecke des Geländes neben und vor der feinen Wand (Krottenseer Turm, Waldkopf, Weißenstein, Bild `felsen_3d.jpg`), dazu gezackte Lücken am Wandfuß. Wo ein Wandnetz steht, darf das grobe Gelände nicht herausschauen, und Netz und Gelände schließen ohne Lücke an. Lösen in der Ausgabe der Karte. Geht es nur in der Ansicht, dann in `ansicht/app.js` mit S6 abstimmen (kleine Änderung, sofort hochladen).
+- **Entschieden.** Die Wege zwischen den Felsen bleiben. Zuerst wird nach einem Laserscan mit 1 m gesucht, nur ohne ihn wird nachgebaut (kommt in `REGELN.md`). Zehn Routen je Fels genügen. Die feine Höhenstufe im Spiel macht S4b.
+- **Danach** die vier Karten in den USA, dort zuerst nach Laserhöhen des Landesamts USGS mit 1 m suchen.
 
 ## Bericht
 

@@ -1,6 +1,6 @@
 # Auftrag S4: Entscheiden und Leiten, dazu S5.2 Texte
 
-Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v8.md`) und das Konzept (`konzept/Konzept_v449.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`, außer bei den Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md` (Haken, Nässe, Schneehöhle), die kommen erst mit der nächsten Version hinein.
+Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v9.md`) und das Konzept (`konzept/Konzept_v449.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`, außer bei den Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md` (Haken, Nässe, Schneehöhle), die kommen erst mit der nächsten Version hinein.
 
 Drei Chats laufen gleichzeitig. Welcher Teil dran ist, steht im Prompt.
 
@@ -106,3 +106,15 @@ Vom Auftraggeber entschieden, Regeln stehen im Konzept v449 (P340). Ordner `spie
 7. Beispielwerte in vorhandenen Prüfungen anpassen, wo die Länge sie ändert, und jede Änderung im Bericht nennen.
 
 Eigene Prüfungen je Regel, Bericht `spiel/BERICHT_S4b.md` ergänzen, `STAND.md` pflegen, hochladen.
+
+Abgenommen am 24.12.2026 (390 Prüfungen ohne Fehler). Die drei Fragen gelten wie vorgeschlagen: 1 die Zahlen im Konzept sind geändert (26, 67, 186), 2 wer verlängert, bekommt mindestens die Wiederholung der kurzen Route, 3 der große Preis für den schwersten Grad gilt nur für Routen bis oben.
+
+## Zweiter Nachtrag S4b (S4.5c), 24.12.2026: Anschluss an die Touren
+
+`kern/Entscheiden/` darf dafür geändert werden, S4a ist fertig. S4c, S4d, S4e und S5a arbeiten daneben, deshalb kleine Änderungen und sofort hochladen.
+
+1. Fragen 2 und 3 einbauen.
+2. `Tourverlauf.Ziellinie` beim Losgehen setzen, die Linie ins `Linienbuch`. Umplanen am Berg ändert sie nicht.
+3. Am Ende einer Route in der Wand abseilen, bis alle unten sind, auch bei echten kurzen Routen (Goldfinger, Central Pillar of Frenzy). Eine ganze Tour zu zweit am Goldfinger muss durchlaufen.
+4. Andere Kletterer bekommen kurze Routen als Vorschlag, S4d ruft das nur auf.
+5. **Höhen in feinen Karten.** Das Spiel liest das Gelände immer aus der dritten Stufe, in der Fränkischen Schweiz sind das 16 m je Punkt. Es soll die gröbste Stufe nehmen, die 20 m oder feiner ist, bei Klettergärten die feinste.

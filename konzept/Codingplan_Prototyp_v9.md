@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v8
+# Mountain Master Coding-Plan Prototyp v9
 
 Dec 21, 2026 · @Pascal
 
@@ -68,7 +68,7 @@ Der Prototyp hat 40 Pakete in neun Strängen. S0 kommt zuerst. Danach laufen S1,
 | S4.5 | Wert der Tour | Stufe, Rekorde, Überschreitung, Ansehen und Ruhm für den Bericht | P127, P316 bis P318 | ueberschreitung, ansehen\_probe, ruhm\_probe | S4.1 |
 | S4.6 | Andere Teams | Hobbygruppen nach dem Andrang von Region, Jahr und Monat, selbst angelegte Teams, alle mit denselben Regeln am Berg. Dazu Firmen am Everest ab 1995 | P80, P93, P116, P328 | am\_selben\_berg\_probe, begegnung\_probe | S4.1, S4.2 |
 | S4.7 | Expeditionsmodus | Anmarsch, Tage im Basislager mit allem, was man dort tun kann, Aufträge des Leiters, Arzt, Rasten und Weiterspringen bis etwas passiert, Rückmarsch | P78, P119, P120, P173 | anmarsch\_probe, akklimatisieren\_probe | S4.2 |
-| S4.8 | Vergessenes aus der Konzeptprüfung | Hochträger als Leute mit vier Stufen, zwei Modi beim Speichern, Abnutzung der Ausrüstung | P22, P139, P140, P163, P165 | keine | S4.2 |
+| S4.8 | Vergessenes aus der Konzeptprüfung | Hochträger als Leute, zwei Modi beim Speichern, Abnutzung. Schon erledigt in FIX-2 und FIX-3 (24.12.2026), S4e schließt es nur an | P22, P139, P140, P163, P165 | keine | erledigt |
 | S5.1 | Szenen | Ablauf am Berg, wann eine Szene kommt, Überspringen, Tagebuch | P303, P325 | keine | S4.1 |
 | S5.2 | Texte | Ereignisse am Berg auf Englisch, die Bausteine aus Kapitel 4 | A13, A49 | keine | S5.1 |
 | S6.1 | Seiten vor der Tour | Start, Single climb, Team mit weiteren Teams, New climber, Packliste, Menü und Einstellungen nach den Entwürfen | P323, P325 | Entwürfe | S0.2 |
@@ -77,6 +77,7 @@ Der Prototyp hat 40 Pakete in neun Strängen. S0 kommt zuerst. Danach laufen S1,
 | S8.1 | Abenteuer im Kern | Reliefkarte und Route laden, Tagesstrecke nach Boden, Vorräte ziehen oder tragen, Nachschub nach Jahr, Gefahren je Abschnitt, Umkehren, Erster und Rekorde | P46, P96, P331 | keine | S4.1 |
 | S8.2 | Abenteuer auf den Seiten | Auswahl vor der Tour, Reliefkarte mit Route, Tagesziel und eigener Position, Szenen und Bericht | P304, P331 | verfahren/landschaft/suedpol | S8.1, S6.2 |
 | S8.3 | Karten der Abenteuer | Südpol ist fertig, die anderen 20 mit demselben Programm | P331 | verfahren/landschaft/suedpol | nichts |
+| RED 2 | Zwei Prüfungen für S4 und S5 | RED-C sucht Fehler im Code und verdreht wieder Stellen, RED-K vergleicht jede Regel im Konzept mit dem Code, auch die 41 offenen Regeln der ersten Runde. Danach FIX | alle | keine | S4, S5.1 |
 | S7.1 | Probetouren | Je Gebiet eine Tour von unten bis oben, dazu feste Szenarien für jede Regel | P135 | alle | alles |
 | S7.2 | Paket für itch.io | Installer, Einstellungen, Beenden, Testversion | P313, P324 | keine | S7.1 |
 | S7.3 | Deutsche Texte | Alle Texte auf Deutsch, wenn die englischen nach den Probetouren feststehen | P330 | keine | S7.1 |
