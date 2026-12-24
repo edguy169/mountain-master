@@ -924,7 +924,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 248.1 High Atlas, Jebel Toubkal (2 Ziele, 4 Einträge)
 
-- [ ] Jebel Toubkal (4167 m), 2, `recherche/massiv_200/OBJ_NORTH_AFRICA_HIGH_ATLAS_JEBEL_TOUBKAL.json`
+- [x] Jebel Toubkal (4167 m), 2, `recherche/massiv_200/OBJ_NORTH_AFRICA_HIGH_ATLAS_JEBEL_TOUBKAL.json`
 - [ ] Ouanoukrim (4089 m), 2, `recherche/massiv_200/OBJ_NORTH_AFRICA_HIGH_ATLAS_OUANOUKRIM.json`
 
 ### Stück 249.1 High Atlas, M'Goun (1 Ziele, 2 Einträge)

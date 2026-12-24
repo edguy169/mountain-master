@@ -1,0 +1,1658 @@
+{
+ "ziel": "OBJ_NORTH_AFRICA_HIGH_ATLAS_JEBEL_TOUBKAL",
+ "name": "Jebel Toubkal",
+ "hoehe": 4167,
+ "lat": 31.0596,
+ "lon": -7.9151,
+ "gestein": [
+  {
+   "was": "ganzes Massiv",
+   "gestein": "Vulkangestein (Andesit, Rhyolith)",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+  },
+  {
+   "was": "tiefe Lagen im Osten",
+   "gestein": "Diorit",
+   "fest": "normal",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Toubkal",
+   "lat": 31.0596,
+   "lon": -7.9151,
+   "z": 4167,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Toubkal (früher Neltner)",
+   "lat": 31.0644,
+   "lon": -7.9378,
+   "z": 3207,
+   "genau": "geschätzt",
+   "baujahr": 1938,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Les Mouflons",
+   "lat": 31.065,
+   "lon": -7.938,
+   "z": 3207,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+  },
+  {
+   "art": "ort",
+   "name": "Imlil",
+   "lat": 31.136,
+   "lon": -7.9192,
+   "z": 1740,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+  },
+  {
+   "art": "ort",
+   "name": "Aroumd",
+   "lat": 31.1219,
+   "lon": -7.9217,
+   "z": 1950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+  },
+  {
+   "art": "ort",
+   "name": "Sidi Chamharouch",
+   "lat": 31.0997,
+   "lon": -7.9261,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+  },
+  {
+   "art": "scharte",
+   "name": "Tizi n'Toubkal",
+   "lat": 31.0569,
+   "lon": -7.9189,
+   "z": 3940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+  },
+  {
+   "art": "scharte",
+   "name": "Tizi n'Ouanoums",
+   "lat": 31.0405,
+   "lon": -7.9378,
+   "z": 3660,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+  },
+  {
+   "art": "gipfel",
+   "name": "Toubkal West",
+   "lat": 31.0556,
+   "lon": -7.9255,
+   "z": 4030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JEBEL_TOUBKAL_IMLILAROUMDREFUGE_NORMAL_ROUTE",
+   "name": "Normalweg von Imlil über Aroumd, die Hütte und Ikhibi Sud",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T3+, im Frühjahr Schnee (PD)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Imlil",
+     "lat": 31.136,
+     "lon": -7.9192,
+     "z": 1740,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aroumd",
+     "lat": 31.1219,
+     "lon": -7.9217,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sidi Chamharouch",
+     "lat": 31.0997,
+     "lon": -7.9261,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eingang Ikhibi Sud",
+     "lat": 31.06,
+     "lon": -7.933,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südkar oben",
+     "lat": 31.0558,
+     "lon": -7.925,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Toubkal",
+     "lat": 31.0569,
+     "lon": -7.9189,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussrücken",
+     "lat": 31.0584,
+     "lon": -7.9165,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg Imlil bis Aroumd",
+     "von_z": 1740,
+     "bis_z": 1950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Maultierweg nach Sidi Chamharouch",
+     "von_z": 1950,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Weg an der westlichen Talflanke zur Hütte",
+     "von_z": 2350,
+     "bis_z": 3207,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Steilstufe über der Hütte in das Südkar",
+     "von_z": 3207,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Hängetal Ikhibi Sud, Geröll und Schnee",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Zickzack zum Tizi n'Toubkal",
+     "von_z": 3800,
+     "bis_z": 3940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Gipfelhang und Gipfelrücken über der Südflanke",
+     "von_z": 3940,
+     "bis_z": 4167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-south-cwm/155842",
+    "https://en.wikipedia.org/wiki/Toubkal",
+    "https://www.summitpost.org/jbel-toubkal/150232"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-route-south-cwm/155842 (Normalweg Imlil bis Gipfel)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Toubkal (normal route, Zugang Imlil)",
+    "Seite geöffnet https://www.summitpost.org/jbel-toubkal/150232 (Toubkal normal route, erste Besteigung)"
+   ],
+   "offen": "Verlauf belegt, Grad und Wegpunkte teils geschätzt. Erstbegehung dieser Linie unbekannt. Die erste belegte Besteigung des Bergs (12.6.1923, Segonzac, Berger, Dolbeau) nennt keine Route. Hütte seit den 1930er Jahren der übliche Stützpunkt.",
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_JEBEL_TOUBKAL_IKHIBI_SUD_ROUTE",
+   "name": "Ikhibi Sud ab der Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F, Schnee im Winter und Frühjahr",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eingang Ikhibi Sud",
+     "lat": 31.06,
+     "lon": -7.933,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südkar oben",
+     "lat": 31.0558,
+     "lon": -7.925,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Toubkal",
+     "lat": 31.0569,
+     "lon": -7.9189,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussrücken",
+     "lat": 31.0584,
+     "lon": -7.9165,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steilstufe über der Hütte in das Südkar",
+     "von_z": 3207,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Hängetal Ikhibi Sud, Geröll und Schnee",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Zickzack zum Tizi n'Toubkal",
+     "von_z": 3800,
+     "bis_z": 3940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Gipfelhang und Gipfelrücken über der Südflanke",
+     "von_z": 3940,
+     "bis_z": 4167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Toubkal",
+    "https://summitpost.org/normal-route-south-cwm/155842"
+   ],
+   "gesucht": [
+    "SummitPost Jebel Toubkal routes Ikhibi Sud Ikhibi Nord west ridge",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Toubkal (Ikhibi Sud)",
+    "Seite geöffnet https://summitpost.org/normal-route-south-cwm/155842 (South Cwm)"
+   ],
+   "offen": "Verlauf belegt. Jahr der ersten Begehung unbekannt, sicher vor 1963. Diese Linie ist der obere Teil des Normalwegs von Imlil.",
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_IKHIBI_NORD",
+   "name": "Ikhibi Nord (Nordkar) zum Tizi n'Imouzzer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Marquis de Segonzac",
+    "Vincent Berger",
+    "Hubert Dolbeau"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bachquerung unterhalb der Hütte",
+     "lat": 31.069,
+     "lon": -7.9385,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kareingang mit großer Moräne",
+     "lat": 31.069,
+     "lon": -7.9345,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränenkamm",
+     "lat": 31.0682,
+     "lon": -7.929,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsbänder in der Rinne",
+     "lat": 31.0665,
+     "lon": -7.9215,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col am Hauptkamm (3.950 m)",
+     "lat": 31.0636,
+     "lon": -7.9145,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg abwärts und über den Bach zum Kareingang",
+     "von_z": 3150,
+     "bis_z": 3207,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ikhibi-nord/156948"
+    },
+    {
+     "name": "Große Moräne",
+     "von_z": 3207,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ikhibi-nord/156948"
+    },
+    {
+     "name": "Blockrinne",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ikhibi-nord/156948"
+    },
+    {
+     "name": "Felsbänder, überklettern oder links umgehen",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ikhibi-nord/156948"
+    },
+    {
+     "name": "Geröllausstieg zum Col",
+     "von_z": 3850,
+     "bis_z": 3950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ikhibi-nord/156948"
+    },
+    {
+     "name": "Nordostrücken zum Gipfelplateau",
+     "von_z": 3950,
+     "bis_z": 4167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ikhibi-nord/156948"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ikhibi-nord/156948",
+    "https://en.wikipedia.org/wiki/Toubkal",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/ikhibi-nord/156948 (Ikhibi Nord)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Toubkal (Ikhibi Nord)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf (Toubkal N slope)"
+   ],
+   "offen": "Jahr nur wahrscheinlich: laut Wikipedia war das Nordtal früher der Normalweg, das Alpine Journal 1928 nennt drei französische Begehungen der Nordseite. Dass die Erstbegehung 1923 hier lief, ist nicht belegt. Die Route beginnt etwas unterhalb der Hütte. Vom Ausgangspunkt geht es zuerst runter ins Tal.",
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_WSW_GRAT_OUANOUMS",
+   "name": "Westsüdwestgrat vom Tizi n'Ouanoums zum Toubkal West",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UK VS 4b, IV (Alpin), 5.8",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tizi n'Ouanoums",
+     "lat": 31.0405,
+     "lon": -7.9378,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm",
+     "lat": 31.044,
+     "lon": -7.9358,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm",
+     "lat": 31.0468,
+     "lon": -7.9336,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Turm",
+     "lat": 31.0495,
+     "lon": -7.9318,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlusswand",
+     "lat": 31.0528,
+     "lon": -7.9288,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toubkal West",
+     "lat": 31.0556,
+     "lon": -7.9255,
+     "z": 4030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Tizi n'Ouanoums",
+     "von_z": 3207,
+     "bis_z": 3660,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+    },
+    {
+     "name": "Turm 1, drei Seillängen (20 m, 40 m, 25 m), zerrissener Grat",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+    },
+    {
+     "name": "Turm 2, Platten (30 m) und ausgesetzte Kante (25 m)",
+     "von_z": 3770,
+     "bis_z": 3830,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+    },
+    {
+     "name": "Abseilstelle in die Scharte hinter Turm 2",
+     "von_z": 3830,
+     "bis_z": 3830,
+     "baustein": "Felsgrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648",
+     "abseilen": true,
+     "hoehe_m": 25
+    },
+    {
+     "name": "Turm 3, Risse in der Wandmitte (VS 4b)",
+     "von_z": 3830,
+     "bis_z": 3910,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+    },
+    {
+     "name": "Gipfelwand 25 m und Schrofen zur Schulter",
+     "von_z": 3910,
+     "bis_z": 4030,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648",
+    "https://forum.camptocamp.org/t/toubkal/162315"
+   ],
+   "gesucht": [
+    "Toubkal west face climbing route first ascent Alpine Journal High Atlas rock routes",
+    "Seite geöffnet https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648 (WSW Ridge Ouanoums)",
+    "Toubkal Lépiney 1936 arête ouest-nord-ouest face ouest voie escalade Toubkal camptocamp"
+   ],
+   "offen": "Seillängen belegt, Höhen der Türme geschätzt. Erstbegeher und Jahr nicht gefunden. Endet am Westgipfel (4.030 m), von dort leicht weiter zum Hauptgipfel.",
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_WNW_GRAT",
+   "name": "Westnordwestgrat (arête ONO)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Jacques de Lépiney und Gefährten"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III/IV, etwa 7 Stunden",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Grats über der Hütte",
+     "lat": 31.0636,
+     "lon": -7.9335,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Türme",
+     "lat": 31.0625,
+     "lon": -7.927,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharten im Mittelteil",
+     "lat": 31.0614,
+     "lon": -7.9215,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 31.0605,
+     "lon": -7.9175,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthang zum Gratfuß",
+     "von_z": 3207,
+     "bis_z": 3350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Unterer Grat mit Türmen und Scharten",
+     "von_z": 3350,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Mittlerer Grat, einzelne Stellen durch Abseilen zu umgehen",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Schlussgrat zum Gipfelplateau",
+     "von_z": 3950,
+     "bis_z": 4167,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Toubkal",
+    "https://www.summitpost.org/mountain/150232"
+   ],
+   "gesucht": [
+    "Toubkal Lépiney 1936 arête ouest-nord-ouest face ouest voie escalade Toubkal camptocamp",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Toubkal (West-North-West Ridge, ONO Arete 1936)",
+    "camptocamp Toubkal arête ouest-nord-ouest escalade AD couloir face ouest topo"
+   ],
+   "offen": "Jahr, Erstbegeher und Grad belegt, die Linie und die Aufteilung in Abschnitte sind geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_SO_GRAT",
+   "name": "Südostgrat vom Tizi n'Ouanoums (Grat der Aiguilles d'Ifni)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Jacques de Lépiney",
+    "André Stofer"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Seil in Kaminen und Platten nötig",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tizi n'Ouanoums",
+     "lat": 31.0405,
+     "lon": -7.9378,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Südhänge",
+     "lat": 31.044,
+     "lon": -7.925,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Südostgrat",
+     "lat": 31.05,
+     "lon": -7.914,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine und Platten",
+     "lat": 31.0545,
+     "lon": -7.9135,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg und Querung der Südhänge",
+     "von_z": 3600,
+     "bis_z": 3660,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Aufstieg aus den Südhängen zum Grat",
+     "von_z": 3660,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Kamine und Platten am Südostgrat",
+     "von_z": 3800,
+     "bis_z": 4050,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4050,
+     "bis_z": 4167,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+   ],
+   "gesucht": [
+    "Toubkal west face climbing route first ascent Alpine Journal High Atlas rock routes",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf (Toubkal S.E. arete 1927)",
+    "Toubkal Lépiney 1936 arête ouest-nord-ouest face ouest voie escalade Toubkal camptocamp",
+    "camptocamp Toubkal arête ouest-nord-ouest escalade AD couloir face ouest topo",
+    "SummitPost Jebel Toubkal routes Ikhibi Sud Ikhibi Nord west ridge"
+   ],
+   "offen": "Erstbegehung belegt (12.9.1927 mit Biwak), Linie und Grad geschätzt. Am Anfang geht es vom Pass in die Südhänge etwas runter.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_WEST_SPUR_WINTER",
+   "name": "Toubkal West Spur (Wintersporn zum Toubkal West)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Winterroute mit Eisrinnen, Mixed, Rissen und Kaminen, Grad nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg am Sporn",
+     "lat": 31.061,
+     "lon": -7.9325,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilere Felsstufe",
+     "lat": 31.0588,
+     "lon": -7.9298,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg beim Toubkal West",
+     "lat": 31.0556,
+     "lon": -7.9255,
+     "z": 4030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte",
+     "von_z": 3207,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-spur/783345"
+    },
+    {
+     "name": "Eisrinnen und Schnee am unteren Sporn",
+     "von_z": 3450,
+     "bis_z": 3750,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-spur/783345"
+    },
+    {
+     "name": "Steilere Felsen mit Rissen und Kaminen",
+     "von_z": 3750,
+     "bis_z": 3900,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-spur/783345"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3900,
+     "bis_z": 4030,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/toubkal-west-spur/783345"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/toubkal-west-spur/783345",
+    "https://Summitpost.org/toubkal-winter-climbing/782786"
+   ],
+   "gesucht": [
+    "Toubkal west face first winter ice routes Stokes-Rees couloir Toubkal mixed new route",
+    "Seite geöffnet https://summitpost.org/toubkal-west-spur/783345",
+    "Seite geöffnet https://Summitpost.org/toubkal-winter-climbing/782786"
+   ],
+   "offen": "Nur Lage (Sporn fast direkt über den Hütten) und Art belegt. Linie, Grad, Jahr und Erstbegeher nicht gefunden.",
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg von Imlil)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T3+, im Frühjahr Schnee (PD)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Imlil",
+     "lat": 31.136,
+     "lon": -7.9192,
+     "z": 1740,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aroumd",
+     "lat": 31.1219,
+     "lon": -7.9217,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sidi Chamharouch",
+     "lat": 31.0997,
+     "lon": -7.9261,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eingang Ikhibi Sud",
+     "lat": 31.06,
+     "lon": -7.933,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südkar oben",
+     "lat": 31.0558,
+     "lon": -7.925,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Toubkal",
+     "lat": 31.0569,
+     "lon": -7.9189,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussrücken",
+     "lat": 31.0584,
+     "lon": -7.9165,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg Imlil bis Aroumd",
+     "von_z": 1740,
+     "bis_z": 1950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Maultierweg nach Sidi Chamharouch",
+     "von_z": 1950,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Weg an der westlichen Talflanke zur Hütte",
+     "von_z": 2350,
+     "bis_z": 3207,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Steilstufe über der Hütte in das Südkar",
+     "von_z": 3207,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Hängetal Ikhibi Sud, Geröll und Schnee",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Zickzack zum Tizi n'Toubkal",
+     "von_z": 3800,
+     "bis_z": 3940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Gipfelhang und Gipfelrücken über der Südflanke",
+     "von_z": 3940,
+     "bis_z": 4167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-south-cwm/155842",
+    "https://en.wikipedia.org/wiki/Toubkal",
+    "https://www.summitpost.org/jbel-toubkal/150232"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-route-south-cwm/155842 (Normalweg Imlil bis Gipfel)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Toubkal (normal route, Zugang Imlil)",
+    "Seite geöffnet https://www.summitpost.org/jbel-toubkal/150232 (Toubkal normal route, erste Besteigung)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_JEBEL_TOUBKAL_IMLILAROUMDREFUGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_JEBEL_TOUBKAL_ABSTIEG",
+   "name": "Üblicher Abstieg (zurück über den Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T3+, im Frühjahr Schnee (PD)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Imlil",
+     "lat": 31.136,
+     "lon": -7.9192,
+     "z": 1740,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aroumd",
+     "lat": 31.1219,
+     "lon": -7.9217,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sidi Chamharouch",
+     "lat": 31.0997,
+     "lon": -7.9261,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Eingang Ikhibi Sud",
+     "lat": 31.06,
+     "lon": -7.933,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südkar oben",
+     "lat": 31.0558,
+     "lon": -7.925,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Toubkal",
+     "lat": 31.0569,
+     "lon": -7.9189,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussrücken",
+     "lat": 31.0584,
+     "lon": -7.9165,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Toubkal",
+     "lat": 31.0596,
+     "lon": -7.9151,
+     "z": 4167,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg Imlil bis Aroumd",
+     "von_z": 1740,
+     "bis_z": 1950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Maultierweg nach Sidi Chamharouch",
+     "von_z": 1950,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Weg an der westlichen Talflanke zur Hütte",
+     "von_z": 2350,
+     "bis_z": 3207,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Steilstufe über der Hütte in das Südkar",
+     "von_z": 3207,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Hängetal Ikhibi Sud, Geröll und Schnee",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+    },
+    {
+     "name": "Zickzack zum Tizi n'Toubkal",
+     "von_z": 3800,
+     "bis_z": 3940,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    },
+    {
+     "name": "Gipfelhang und Gipfelrücken über der Südflanke",
+     "von_z": 3940,
+     "bis_z": 4167,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-south-cwm/155842"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/normal-route-south-cwm/155842",
+    "https://en.wikipedia.org/wiki/Toubkal",
+    "https://www.summitpost.org/jbel-toubkal/150232"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/normal-route-south-cwm/155842 (Normalweg Imlil bis Gipfel)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Toubkal (normal route, Zugang Imlil)",
+    "Seite geöffnet https://www.summitpost.org/jbel-toubkal/150232 (Toubkal normal route, erste Besteigung)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, im Abstieg begangen.",
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_JEBEL_TOUBKAL_IMLILAROUMDREFUGE_NORMAL_ROUTE"
+  }
+ ]
+}
