@@ -955,6 +955,7 @@ class Massiv:
             # Die schwerste Stelle setzt der nächste Schritt auf ein steiles Feld
             for f,e in fw.items():
                 st_=int(F['steil'][f]);kf=2 if st_<30 else 3 if st_<40 else 5 if st_<50 else 6 if st_<58 else 9;ke=2 if st_<32 else 3 if st_<42 else 4 if st_<50 else 5 if st_<60 else 9;af=int(e[4].get('fels') or 0);ae=int(e[4].get('eis') or 0)
+                if s.K.get('eisbruch_ab_grad') and F['spalten'][f]==3 and F['gletscher'][f] and st_>=s.K['eisbruch_ab_grad']:ke=max(ke,int(s.K.get('eisbruch_wert',3)))      # im Eisbruch zählt nicht die mittlere Neigung, sonst wäre die Spur der Route leichter als das Eis daneben
                 if af==0 and 0<ae<4 and st_>=62:ae=min(4 if st_<72 else 5,max(int(alle[e[3]][1].get('wert_eis') or 0),ae))      # Eis ab 62 Grad ist kein Firnhang mehr
                 bod=3 if 60<=st_<66 else 4 if 66<=st_<75 else 5 if st_>=75 else 0;rw=alle[e[3]][1];wf0=int(rw.get('wert_fels') or 0);we0=int(rw.get('wert_eis') or 0)      # umgekehrt: ein steiles Feld in einem leichten Abschnitt ist mindestens so schwer wie seine Steilheit, höchstens so schwer wie die Route
                 if max(af,ae)<bod and max(wf0,we0)>max(af,ae):
@@ -1263,7 +1264,7 @@ class Massiv:
         """Weitab grosse Felder: benachbarte Felder weitab mit gleichem Untergrund paarweise zusammenlegen, solange das neue Feld hoechstens rund 300 mal 300 m gross,
         hoechstens 100 m hoch und nicht zu lang ist. Mehrere Runden, jede Runde hoechstens ein Partner je Feld."""
         if not s.weitab.any():return
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4');s.lab[s.maske]=-1
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.flaeche_wie_pruefung();s.lab[s.maske]=-1
         for runde in range(9):
             n=form.cc(s.lab);g=s.lab>=0;l=s.lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);N=np.maximum(S[:,0],1)
             wt=np.bincount(l,s.weitab[g],n)/N>.5;bo=np.array([np.bincount(l,(s.boden[g]==c),n) for c in range(len(BODEN))]).argmax(0);P=[]
@@ -1279,7 +1280,7 @@ class Massiv:
             s.lab[g]=ziel[l].astype(np.int32)
         print('weitab zusammengelegt, Felder weitab jetzt',int(wt.sum()),flush=True)
     def rand_an_netz(s):
-        res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
+        res=s.res;n=s.n0;g=~s.maske;l=s.lab[g];xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.flaeche_wie_pruefung()
         S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
         ort=[o['feld'] for o in s.orte if o['art']!='gipfel' and o['feld']<n];frei[ort]=True;freih[ort]=True;eng,hoch=form.verstoss(form.masse(S,lo,hi),frei,freih)
         an=np.zeros(n,bool);m=(s.P[:,0]<n)&(s.P[:,1]>=n);an[s.P[m,0]]=True;ohne=np.ones(n,bool);m2=(s.P[:,0]<n)&(s.P[:,1]<n);ohne[s.P[m2,0]]=False;ohne[s.P[m2,1]]=False;weg=(eng|hoch)&an&((F['steil'][:n]>=40)|ohne)      # steil oder ganz ohne Nachbarn im Gelaende
@@ -1289,7 +1290,7 @@ class Massiv:
         """Letzter Schritt der Form. Felder im Gelaende, die nach allen Runden noch zu schmal, zu lang oder zu hoch sind, werden Punkt fuer Punkt an die Felder daneben gegeben.
         Ein Punkt kommt zu dem Nachbarfeld, an das er am staerksten grenzt und das mit ihm zusammen unter der groessten Hoehe bleibt. Wasser kommt nur zu Wasser, Weg nur zu Weg,
         Grate und die Orte der Recherche bleiben, wie sie sind. Was so nicht unterkommt, bleibt stehen und faellt in der Pruefung auf."""
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4');lab=s.lab;lab[s.maske]=-1;etwas=False
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.flaeche_wie_pruefung();lab=s.lab;lab[s.maske]=-1;etwas=False
         for runde in range(runden):
             n=s.n0;g=lab>=0;l=lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);F=s.F;frei=(F['grat'][:n]==1)|(F['art'][:n]==3)|(F['art'][:n]==0);freih=F['art'][:n]==3
             ort=[o['feld'] for o in s.orte if o['art']!='gipfel' and o['feld']<n];frei[ort]=True;freih[ort]=True;M_=form.masse(S,lo,hi);eng,hoch=form.verstoss(M_,frei,freih);eng|=(M_['N']>0)&~frei&((M_['W']<form.BREIT+.8)|(M_['L']/M_['W']>form.LANG-.35));fest=(F['grat'][:n]==1);fest[ort]=True;nurort=np.zeros(n,bool);nurort[ort]=True
@@ -1386,7 +1387,7 @@ class Massiv:
         print('Form gerettet: Felder',ge,'ohne Loesung',off,flush=True);return ge>0
     def formen(s,teilen,runden=44):
         # Formregeln (form.py): keine schmalen Streifen, hoechstens rund 100 m hoch
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4')
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=s.flaeche_wie_pruefung()
         s.lab[s.maske]=-1;fp=np.where(s.boden==7,2,np.where(s.boden==8,3,s.grat.astype('u1'))).astype('u1');s.n0=form.formen(s.lab,xx,yy,s.z,area,s.steil,fp,teilen=teilen,runden=runden,zr=(s.zlo,s.zhi));s.grat=fp==1;s.boden[fp==3]=8
         for w in s.W:
             if w.get('fest_form'):continue      # Klettergarten: die Felder im Netz sind schon fertig geteilt

@@ -30,6 +30,7 @@ def anlegen(st,land=None,zu={}):
     if len(zi)<=2 and not L.get('grenze_ring'):K['grenze_ring']=dict(kern_m=1500,schliessen_m=3000,weit_m=3000)      # ein einzelner Berg: Tallinie in einem Ring um Gipfel, Routen und Hütten, sonst läuft die Grenze bis ins ferne Vorland
     K['gestein']=dict(L.get('gestein') or dict(standard='Gneis',fest=1,flaechen=[]))
     K['gipfel']=[dict(name=Z[i]['name'],lat=Z[i]['lat'],lon=Z[i]['lon'],z=int(round(float(Z[i]['hoehe']))),id=i,suche_m=150) for i in zi if i in Z];fehlt=[i for i in zi if i not in Z];K['waende']=[];K['leichteste_frei']={}
+    if hoehen[0] in('copernicus','nasa_hma'):K['gipfel_heben']=True      # Radarhöhen kappen spitze Gipfel um 20 bis 80 m
     if any(q in('copernicus','nasa_hma') for q in hoehen):K['hinweise_hoehen']=['Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm']
     K['zu_pruefen']=[q for q in ('gestein','baumgrenze','schneegrenze') if q in K and q not in zu]
     for a,v in zu.items():

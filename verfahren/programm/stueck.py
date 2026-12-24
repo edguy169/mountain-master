@@ -579,7 +579,7 @@ def zusammen(nr,nur=None):
     linien=[r['linie'] for r in routen if r.get('linie')];punkte=[(o['x'],o['y']) for o in orte if o.get('art') in ('huette','lager','gipfel','scharte','markant','ort')]
     immer=None
     if os.path.exists(A+'fest.npy'):fe=np.load(A+'fest.npy');k3=np.ones((7,7),'u1');immer=(cv2.dilate(fe.astype('u1'),k3)>0)&(cv2.erode(fe.astype('u1'),k3)==0);del fe      # die Grenze zu einem fertigen Nachbarn steht immer in voller Auflösung, beide Karten haben dort dieselben Eckpunkte
-    for (i0_,i1_,j0_,j1_),zn in unterbau:t_=z[i0_:i1_,j0_:j1_];m_=np.abs(zn-t_)>.01;t_[m_]=np.where(zn>t_+.01,zn,np.minimum(t_,zn))[m_]
+    for (i0_,i1_,j0_,j1_),zn in unterbau:t_=z[i0_:i1_,j0_:j1_];m_=np.abs(zn-t_)>.01;t_[m_]=(np.where(zn>t_+.01,zn,np.minimum(t_,zn)) if K.get('gelaende_heben',True) else np.minimum(t_,zn))[m_]      # gelaende_heben: false, wenn dadurch an niedrigen Felsen Felder zu schmal werden
     if unterbau:MA=np.minimum(MB,100)      # die Ansicht soll dort nichts mehr verschieben
     else:MA=MB
     stufen,vorh,z0,zs,mb_,stz,anteil=B.KG().gelaende_stueckweise(O,z,ids,dom,res,bild=img,bild_bis=bis,bild_kb=kb) if K.get('felsen') else PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb,immer=immer);mb+=mb_;hat_bild=img is not None;del img
