@@ -49,20 +49,22 @@ public static class Vergleich
     }
 
     /// <summary>Rechnet jede Stelle mit beiden Rechnungen und zählt, wo sie sich unterscheiden.</summary>
-    public static void Blicke(string nur, int zahl, TextWriter aus, double grenze = 1e-6)
+    public static void Blicke(string nur, int zahl, TextWriter aus, double grenze = 1e-6, double aussen = 1e-6)
     {
         foreach (var t in Faelle.Where(f => f.Name.Contains(nur)))
         {
-            using var haupt = Karte(t.Gegend); var blatt = Etappenblaetter.Baue(haupt); int alle = 0; var schlecht = new Dictionary<string, (int N, double Max, string Wo)>();
+            using var haupt = Karte(t.Gegend); var blatt = Blattregal.Von(haupt).Hole(t.Gegend); int alle = 0; var schlecht = new Dictionary<string, (int N, double Max, string Wo)>();
             for (int i = 0; i < zahl; i++)
             {
                 var k = FuerBlatt(haupt, blatt, t.Jahr, 5000 + i); k.Fernblick!.Vergleicht = (a, b, wo) =>
                 {
-                    alle++; void Falsch(string was, double um, string mehr = "") { if (!(um > grenze)) return; var x = schlecht.GetValueOrDefault(was); schlecht[was] = (x.N + 1, Math.Max(x.Max, um), x.N == 0 || um > x.Max ? wo + " " + mehr : x.Wo); }
+                    alle++; void Falsch(string was, double um, string mehr = "") { if (!(um > (was is "Draussen" or "Schlimm" ? aussen : grenze))) return; var x = schlecht.GetValueOrDefault(was); schlecht[was] = (x.N + 1, Math.Max(x.Max, um), x.N == 0 || um > x.Max ? wo + " " + mehr : x.Wo); }
                     if (a is null || b is null) { Falsch("gibt es", (a is null) != (b is null) ? 1 : 0, $"{a} gegen {b}"); return; }
-                    Falsch("Art", a.Wie.Seil != b.Wie.Seil || a.Wie.MitHaken != b.Wie.MitHaken || a.Wie.Ziehen != b.Wie.Ziehen || a.Abseilen != b.Abseilen ? 1 : 0, $"{a.Wie.Seil} {a.Wie.MitHaken} {a.Wie.Ziehen} {a.Abseilen} {a.Sturz:0.00000} {a.Stunden:0.000} gegen {b.Wie.Seil} {b.Wie.MitHaken} {b.Wie.Ziehen} {b.Abseilen} {b.Sturz:0.00000} {b.Stunden:0.000}"); if (a.Wie.Seil != b.Wie.Seil || a.Abseilen != b.Abseilen || a.Wie.MitHaken != b.Wie.MitHaken) return;
-                    double R(double x, double y) => Math.Abs(x - y) / Math.Max(1e-3, Math.Abs(x)); Falsch("Stunden", R(a.Stunden, b.Stunden), $"{a.Stunden} {b.Stunden}"); Falsch("Fehlversuche", R(a.Fehlversuche, b.Fehlversuche)); Falsch("Sturz", R(a.Sturz, b.Sturz), $"{a.Sturz} {b.Sturz}"); Falsch("Draussen", R(a.Draussen, b.Draussen), $"{a.Droht} {b.Droht}");
-                    for (int j = 0; j < a.Energie.Length; j++) { Falsch("Energie", R(a.Energie[j], b.Energie[j]), $"{a.Energie[j]} {b.Energie[j]}"); Falsch("Schlimm", R(a.Schlimm[j], b.Schlimm[j]), $"{a.Schlimm[j]} {b.Schlimm[j]}"); Falsch("Summe", a.Summe[j] is double x ? b.Summe[j] is double y ? Math.Abs(x - y) : 9 : b.Summe[j] is null ? 0 : 9, $"{a.Summe[j]} {b.Summe[j]}"); }
+                    // Beim Planen einer ganzen Strecke zählen nur Zeit und Kraft. Und wo es nur zu gehen gibt, ist es gleich, ob das Seil im Rucksack bleibt, wenn beides gleich lang dauert und niemand stürzen kann
+                    bool nurZeit = wo.Contains("nur Zeit"), egal = a.Sturz == 0 && b.Sturz == 0 && Math.Abs(a.Stunden - b.Stunden) < 1e-9; if (!egal && !nurZeit)
+                    Falsch("Art", a.Wie.Seil != b.Wie.Seil || a.Wie.MitHaken != b.Wie.MitHaken || a.Wie.Ziehen != b.Wie.Ziehen || a.Abseilen != b.Abseilen ? 1 : 0, $"{a.Wie.Seil} {a.Wie.MitHaken} {a.Wie.Ziehen} {a.Abseilen} {a.Sturz:0.00000} {a.Stunden:0.000} gegen {b.Wie.Seil} {b.Wie.MitHaken} {b.Wie.Ziehen} {b.Abseilen} {b.Sturz:0.00000} {b.Stunden:0.000}"); if (!egal && (a.Wie.Seil != b.Wie.Seil || a.Abseilen != b.Abseilen || a.Wie.MitHaken != b.Wie.MitHaken)) return;
+                    double R(double x, double y) => Math.Abs(x - y) / Math.Max(1e-3, Math.Abs(x)); Falsch("Stunden", R(a.Stunden, b.Stunden), $"{a.Stunden} {b.Stunden}"); Falsch("Fehlversuche", R(a.Fehlversuche, b.Fehlversuche)); if (!nurZeit) Falsch("Sturz", R(a.Sturz, b.Sturz), $"{a.Sturz} {b.Sturz}"); if (!nurZeit) Falsch("Draussen", R(a.Draussen, b.Draussen), $"{a.Droht} {b.Droht}");
+                    for (int j = 0; j < a.Energie.Length; j++) { Falsch("Energie", R(a.Energie[j], b.Energie[j]), $"{a.Energie[j]} {b.Energie[j]}"); if (!nurZeit) Falsch("Schlimm", R(a.Schlimm[j], b.Schlimm[j]), $"{a.Schlimm[j]} {b.Schlimm[j]}"); if (!nurZeit) Falsch("Summe", a.Summe[j] is double x ? b.Summe[j] is double y ? Math.Abs(x - y) : 9 : b.Summe[j] is null ? 0 : 9, $"{a.Summe[j]} {b.Summe[j]}"); }
                 };
                 Beginne(k, haupt, t, i).Laufe();
             }

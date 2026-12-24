@@ -165,7 +165,7 @@ public sealed partial class Fernblick
         if (Vergleicht is { } sieh)
         {
             var w = neu ? wann : DateTime.UnixEpoch.AddHours((int)((wann - DateTime.UnixEpoch).TotalHours / 2) * 2 + 1); var genau = _vor.RechneGenau(seil, st, technik, w, abwaerts, neu ? lauf : null, nachziehen, neuland); NeueHaken(); var ich = Rechne(seil, k, st, technik, w, abwaerts, neu ? lauf : null, nachziehen, neuland);
-            sieh(genau, ich, $"{technik} {(abwaerts ? "ab" : "auf")} Wert {st.Wert} {w:dd.MM. HH:mm} n {seil.Count} lauf {(neu ? lauf!.Verfehlt : null)}"); return genau;
+            sieh(genau, ich, $"{technik} {(abwaerts ? "ab" : "auf")} Wert {st.Wert} {w:dd.MM. HH:mm} n {seil.Count} lauf {(neu ? lauf!.Verfehlt : null)}{(_nurZeit ? " nur Zeit" : "")}"); return genau;
         }
         if (neu) return Rechne(seil, k, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         var m = Von(st); long fach = (wann.Ticks - DateTime.UnixEpoch.Ticks) / (2 * TimeSpan.TicksPerHour); h = Mal(h, fach); var mitte = DateTime.UnixEpoch.AddTicks((fach * 2 + 1) * TimeSpan.TicksPerHour);
@@ -235,7 +235,7 @@ public sealed partial class Fernblick
         {
             Span<Spurstand> spur = m.N <= 64 ? stackalloc Spurstand[m.N] : new Spurstand[m.N]; spur.Clear(); if (spurDa) for (int i = 0; i < m.N; i++) if (l[i].Tief != Schneestufe.Keiner || (_droht[m.Feld[i]] & Spalten) != 0) spur[i] = _welt.Spuren.Stand(m.Feld[i], tag, uhr);
             double t = 0; for (int i = 0; i < n; i++) { last[i] = LastAnteil(k[i], m, l); if (last[i] > _r.LastHoechstens + 1e-9) return null; t = Math.Max(t, Gehzeit(k[i], m, l, gang, spur, last[i])); }
-            var wie = Wie(Seilart.OhneSeil, abwaerts, gang, false); return Fertig(seil, k, m, l, wie, false, tag, uhr, t, 0, 1, null, 0, last, default, spur);
+            var wie = Wie(Seilart.Gesichert, abwaerts, gang, false); return Fertig(seil, k, m, l, wie, false, tag, uhr, t, 0, 1, null, 0, last, default, spur);
         }
         // ---- Klettern
         Geraet? sg = Beste(k, Teil.Seil), fs = Beste(k, Teil.Felssicherung), eg = Beste(k, Teil.Eisgeraete); bool nach = nachziehen && Beste(k, Teil.Nachzug) is not null;
@@ -272,7 +272,7 @@ public sealed partial class Fernblick
         if (abwaerts && !(wahl is not null && sturz < _spuertAb) && sg is not null && k.All(x => x.KannAbseilen))
         {
             var (t, fehler) = Abseilen(k, m, l, dunkel, sg); double f = 0; foreach (double x in fehler) f = Math.Max(f, x);
-            if (wahl is null || f < _spuertAb || f < sturz) { wahl = Wie(Seilart.OhneSeil, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
+            if (wahl is null || f < _spuertAb || f < sturz) { wahl = Wie(Seilart.Gesichert, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
         }
         if (wahl is null) return null;
         // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern
