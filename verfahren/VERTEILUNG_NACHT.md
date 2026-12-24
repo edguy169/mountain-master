@@ -224,7 +224,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 155.1 Warrumbungles, 123 km²
 - [ ] 299.1 Hoggar / Ahaggar, 113 km²
 - [ ] 103.1 Cederberg, 250 km²
-- [ ] 101.1 Tafelberg bei Kapstadt, 113 km²
+- [x] 101.1 Tafelberg bei Kapstadt, 113 km²
 - [ ] 186.1 Hell’s Gate, Felsen
 - [ ] 257.1 Ndoto Mountains, 113 km²
 - [x] 97.1 Mount Kenya, 134 km²
