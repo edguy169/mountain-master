@@ -1016,7 +1016,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 300.1 Humboldt Mountains (1 Ziele, 1 Einträge)
 
-- [ ] Humboldt Mountains objectives (2801 m), 1, `recherche/massiv_245/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HUMBOLDT_MOUNTAINS_OBJECTIVES.json`
+- [x] Humboldt Mountains objectives (2801 m), 1, `recherche/massiv_245/OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HUMBOLDT_MOUNTAINS_OBJECTIVES.json`
 
 ### Stück 293.1 Queen Alexandra Range, Mount Kirkpatrick (1 Ziele, 1 Einträge)
 
