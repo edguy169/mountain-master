@@ -1,0 +1,1838 @@
+[
+[
+{
+"route": "ROUTE_BENI_FLUE_EBNEFLUH_NORTH_FACE",
+"name": "Nordwestwand (Macdonald, Jossi, Bernet, von der Rottalhütte)",
+"punkt": "Rottalhütte",
+"i": 0,
+"alt": [
+46.51859,
+7.94846,
+2755
+],
+"neu": [
+46.526124,
+7.944737,
+2755
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_ALETSCHHORN_SOUTHWEST_SPUR_SOUTHWEST_RIDGE",
+"name": "Südwestsporn und Südwestgrat von der Oberaletschhütte (Normalweg SAC)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.42861,
+7.97767,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_ALETSCHHORN_SOUTHEAST_RIDGE",
+"name": "Südsüdostgrat von der Oberaletschhütte (Überschreitung mit Abstieg über den Südwestgrat)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.42861,
+7.97767,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_ALETSCHHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Südwestsporn von der Oberaletschhütte, Normalweg)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.42861,
+7.97767,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_ALETSCHHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Südwestgrat zur Oberaletschhütte)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.42861,
+7.97767,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BIETSCHHORN_WEST_RIDGE_NORMAL_ROUTE",
+"name": "Westgrat von der Bietschhornhütte",
+"punkt": "Bietschhornhütte",
+"i": 0,
+"alt": [
+46.40314,
+7.83127,
+2565
+],
+"neu": [
+46.395014,
+7.817026,
+2565
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BIETSCHHORN_WEST_RIDGE_NORMAL_ROUTE",
+"name": "Westgrat von der Bietschhornhütte",
+"punkt": "Bietschjoch",
+"i": 1,
+"alt": [
+46.39147,
+7.82961,
+3174
+],
+"neu": [
+46.38905,
+7.826564,
+3174
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BIETSCHHORN_NORTH_RIDGE",
+"name": "Nordgrat von der Baltschiederklause über das Baltschiederjoch",
+"punkt": "Baltschiederklause",
+"i": 0,
+"alt": [
+46.40108,
+7.89492,
+2783
+],
+"neu": [
+46.394983,
+7.889795,
+2783
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BIETSCHHORN_EAST_SPUR",
+"name": "Ostsporn von der Baltschiederklause",
+"punkt": "Baltschiederklause",
+"i": 0,
+"alt": [
+46.40108,
+7.89492,
+2783
+],
+"neu": [
+46.394983,
+7.889795,
+2783
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BIETSCHHORN_SOUTHEAST_RIDGE",
+"name": "Südostgrat",
+"punkt": "Baltschiederklause",
+"i": 0,
+"alt": [
+46.40108,
+7.89492,
+2783
+],
+"neu": [
+46.394983,
+7.889795,
+2783
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BIETSCHHORN_SOUTH_RIDGE",
+"name": "Südgrat (Grat zwischen Thieregghorn und Bietschhorn)",
+"punkt": "Baltschiederklause",
+"i": 0,
+"alt": [
+46.40108,
+7.89492,
+2783
+],
+"neu": [
+46.394983,
+7.889795,
+2783
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_BIETSCHHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Westgrat)",
+"punkt": "Bietschhornhütte",
+"i": 0,
+"alt": [
+46.40314,
+7.83127,
+2565
+],
+"neu": [
+46.395014,
+7.817026,
+2565
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_BIETSCHHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Westgrat)",
+"punkt": "Bietschjoch",
+"i": 1,
+"alt": [
+46.39147,
+7.82961,
+3174
+],
+"neu": [
+46.38905,
+7.826564,
+3174
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_BIETSCHHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Westgrat zur Bietschhornhütte)",
+"punkt": "Bietschhornhütte",
+"i": 0,
+"alt": [
+46.40314,
+7.83127,
+2565
+],
+"neu": [
+46.395014,
+7.817026,
+2565
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_BIETSCHHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Westgrat zur Bietschhornhütte)",
+"punkt": "Bietschjoch",
+"i": 1,
+"alt": [
+46.39147,
+7.82961,
+3174
+],
+"neu": [
+46.38905,
+7.826564,
+3174
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE",
+"name": "Südostgrat von der Oberaarjochhütte (Gemschlicke)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.52458,
+8.17299,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE",
+"name": "Südostgrat von der Oberaarjochhütte (Gemschlicke)",
+"punkt": "Gemschlicke",
+"i": 3,
+"alt": [
+46.51653,
+8.14994,
+3341
+],
+"neu": [
+46.520343,
+8.143707,
+3342
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_FINSTERAARHORN_SOUTHERN_EAST_FACE_RIB",
+"name": "Südliche Ostwandrippe vom Oberen Studerjoch",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.52458,
+8.17299,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_FINSTERAARHORN_NORTHERN_EAST_FACE_RIB",
+"name": "Nördliche Ostwandrippe (Lage nur nach dem Raster)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.52458,
+8.17299,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_GLETSCHERHORN_NORTHWEST_FACE_WELZENBACH",
+"name": "Nordwestwand (Welzenbach, Schulze, Drexel, von der Rottalhütte)",
+"punkt": "Rottalhütte",
+"i": 0,
+"alt": [
+46.51859,
+7.94846,
+2755
+],
+"neu": [
+46.526124,
+7.944737,
+2755
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE",
+"name": "Südostgrat über den Fieschersattel (Normalweg, von der Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_GROSS_FIESCHERHORN_NORTHWEST_RIDGE_WALCHERGRAT",
+"name": "Nordwestgrat (Walchergrat) über das Walcherhorn (von der Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_GROSS_FIESCHERHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Südostgrat über den Fieschersattel)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_GROSS_FIESCHERHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Südostgrat zum Fieschersattel und zurück zur Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_GSPALTENHORN_NORTHWEST_RIDGE_LEITERNGRAT",
+"name": "Nordwestgrat (Leiterngrat), Normalweg von der Gspaltenhornhütte",
+"punkt": "Gspaltenhornhütte",
+"i": 0,
+"alt": [
+46.51,
+7.811,
+2455
+],
+"neu": [
+46.512692,
+7.810263,
+2455
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_GSPALTENHORN_SOUTHWEST_RIDGE_ROTI_ZEND",
+"name": "Südwestgrat (Roti Zend, Rote Zähne), von der Gspaltenhornhütte",
+"punkt": "Gspaltenhornhütte",
+"i": 0,
+"alt": [
+46.51,
+7.811,
+2455
+],
+"neu": [
+46.512692,
+7.810263,
+2455
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_GSPALTENHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Nordwestgrat, Leiterngrat)",
+"punkt": "Gspaltenhornhütte",
+"i": 0,
+"alt": [
+46.51,
+7.811,
+2455
+],
+"neu": [
+46.512692,
+7.810263,
+2455
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_GSPALTENHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Nordwestgrat zur Gspaltenhornhütte)",
+"punkt": "Gspaltenhornhütte",
+"i": 0,
+"alt": [
+46.51,
+7.811,
+2455
+],
+"neu": [
+46.512692,
+7.810263,
+2455
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+"name": "Rottalsattel und Südostgrat (Normalweg)",
+"punkt": "Rottalsattel",
+"i": 1,
+"alt": [
+46.54062,
+7.97315,
+3900
+],
+"neu": [
+46.533314,
+7.965446,
+3876
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_JUNGFRAU_ROTTALSATTEL_AND_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+"name": "Rottalsattel und Südostgrat (Normalweg)",
+"punkt": "Beginn Firngrat",
+"i": 2,
+"alt": [
+46.53978,
+7.96485,
+4050
+],
+"neu": [
+46.53537,
+7.96285,
+4047
+],
+"grund": "Südostgrat nach den Höhen"
+},
+{
+"route": "ROUTE_JUNGFRAU_INNERE_ROTTALGRAT",
+"name": "Innerer Rottalgrat",
+"punkt": "Rottalhütte",
+"i": 0,
+"alt": [
+46.51859,
+7.94846,
+2755
+],
+"neu": [
+46.526124,
+7.944737,
+2755
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_JUNGFRAU_GUGGI_ROUTE",
+"name": "Guggi-Route",
+"punkt": "Guggihütte",
+"i": 0,
+"alt": [
+46.564,
+7.9772,
+2791
+],
+"neu": [
+46.562747,
+7.974399,
+2791
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_JUNGFRAU_LEICHTESTER_WEG",
+"name": "Leichtester Weg auf die Jungfrau (Rottalsattel und Südostgrat)",
+"punkt": "Rottalsattel",
+"i": 1,
+"alt": [
+46.54062,
+7.97315,
+3900
+],
+"neu": [
+46.533314,
+7.965446,
+3876
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_JUNGFRAU_LEICHTESTER_WEG",
+"name": "Leichtester Weg auf die Jungfrau (Rottalsattel und Südostgrat)",
+"punkt": "Beginn Firngrat",
+"i": 2,
+"alt": [
+46.53978,
+7.96485,
+4050
+],
+"neu": [
+46.53537,
+7.96285,
+4047
+],
+"grund": "Südostgrat nach den Höhen"
+},
+{
+"route": "MM_NEU_JUNGFRAU_ABSTIEG",
+"name": "Üblicher Abstieg über Südostgrat und Rottalsattel",
+"punkt": "Rottalsattel",
+"i": 1,
+"alt": [
+46.54062,
+7.97315,
+3900
+],
+"neu": [
+46.533314,
+7.965446,
+3876
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_JUNGFRAU_ABSTIEG",
+"name": "Üblicher Abstieg über Südostgrat und Rottalsattel",
+"punkt": "Beginn Firngrat",
+"i": 2,
+"alt": [
+46.53978,
+7.96485,
+4050
+],
+"neu": [
+46.53537,
+7.96285,
+4047
+],
+"grund": "Südostgrat nach den Höhen"
+},
+{
+"route": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTHEAST_RIDGE",
+"name": "Nordostgrat vom Schmadrijoch (Lage nur nach dem Raster, von der Schmadrihütte)",
+"punkt": "Schmadrihütte",
+"i": 0,
+"alt": [
+46.498,
+7.8928,
+2262
+],
+"neu": [
+46.499156,
+7.892306,
+2262
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTHEAST_RIDGE",
+"name": "Nordostgrat vom Schmadrijoch (Lage nur nach dem Raster, von der Schmadrihütte)",
+"punkt": "Schmadrijoch",
+"i": 5,
+"alt": [
+46.4822,
+7.8896,
+3316
+],
+"neu": [
+46.482232,
+7.895703,
+3316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTH_FACE_CHERVET_RIB",
+"name": "Direkte Nordwand in der Gipfelfallinie (Welzenbach und Schulze, von der Schmadrihütte)",
+"punkt": "Schmadrihütte",
+"i": 0,
+"alt": [
+46.498,
+7.8928,
+2262
+],
+"neu": [
+46.499156,
+7.892306,
+2262
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MITTELHORN_NORTHWEST_FLANK_AND_WEST_RIDGE_FROM_WETTERSATTEL",
+"name": "Westgrat vom Wettersattel (von der Glecksteinhütte)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MITTELHORN_NORTHWEST_FLANK_AND_WEST_RIDGE_FROM_WETTERSATTEL",
+"name": "Westgrat vom Wettersattel (von der Glecksteinhütte)",
+"punkt": "Wettersattel",
+"i": 10,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MITTELHORN_SOUTHEAST_RIDGE",
+"name": "Südostgrat vom Sattel am Rosenhorn (von der Dossenhütte)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MITTELHORN_SOUTH_SPUR",
+"name": "Südsporn (Lage nur nach dem Raster, von der Glecksteinhütte)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MITTELHORN_NORTH_FACE",
+"name": "Nordwand (Lage nur nach dem Raster, von der Dossenhütte)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_MITTELHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Westgrat vom Wettersattel)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_MITTELHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Westgrat vom Wettersattel)",
+"punkt": "Wettersattel",
+"i": 10,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_MITTELHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Westgrat zum Wettersattel)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_MITTELHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Westgrat zum Wettersattel)",
+"punkt": "Wettersattel",
+"i": 10,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MOENCH_EAST_RIDGE_SOUTH_ARM_NORMAL_ROUTE",
+"name": "Südarm des Ostgrates (Normalweg)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM",
+"name": "Nordostarm des Ostgrates",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MOENCH_NORTHEAST_RIDGE",
+"name": "Nordostgrat",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MOENCH_NOLLEN_ROUTE",
+"name": "Nordwestbollwerk (Nollen)",
+"punkt": "Guggihütte",
+"i": 0,
+"alt": [
+46.564,
+7.9772,
+2791
+],
+"neu": [
+46.562747,
+7.974399,
+2791
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_MOENCH_NORTH_FACE_LAUPER_ROUTE",
+"name": "Nordwand, Lauper-Route (Nordwandrippe)",
+"punkt": "Guggihütte",
+"i": 0,
+"alt": [
+46.564,
+7.9772,
+2791
+],
+"neu": [
+46.562747,
+7.974399,
+2791
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_MOENCH_LEICHTESTER_WEG",
+"name": "Leichtester Weg auf den Mönch (Südarm des Ostgrates)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_MOENCH_ABSTIEG",
+"name": "Üblicher Abstieg über den Südarm des Ostgrates",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55002,
+8.01166,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_NESTHORN_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+"name": "Westgrat über das Gredetschjoch (Normalweg, von der Oberaletschhütte)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_NESTHORN_WEST_RIDGE",
+"name": "Westgrat von der Baltschiederklause (über die Baltschiederlicka und den Gredetschgletscher)",
+"punkt": "Baltschiederklause",
+"i": 0,
+"alt": [
+46.40108,
+7.89492,
+2783
+],
+"neu": [
+46.394983,
+7.889795,
+2783
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_NESTHORN_WEST_RIDGE",
+"name": "Westgrat von der Baltschiederklause (über die Baltschiederlicka und den Gredetschgletscher)",
+"punkt": "Baltschiederlicka",
+"i": 4,
+"alt": [
+46.4133,
+7.8957,
+3200
+],
+"neu": [
+46.405048,
+7.911309,
+3219
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_NESTHORN_NORTH_FACE",
+"name": "Nordwand (Welzenbach, Drexel und Schulze, von der Oberaletschhütte)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_NESTHORN_NORTH_RIDGE",
+"name": "Nordgrat (Durnford und Hamond, von der Oberaletschhütte)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_NESTHORN_NNW_RIDGE_KIRKPATRICK_HOPE",
+"name": "Nordnordwestgrat über Punkt 3404 m (historische Route von Kirkpatrick und Hope)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_NESTHORN_KUCKUCKSNEST_NORDWESTPFEILER",
+"name": "Kuckucksnest (Nordwestpfeiler)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_NESTHORN_NESTHAEKCHEN",
+"name": "Nesthäkchen (Eisrinne in der Nordwestwand)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_NESTHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Westgrat über das Gredetschjoch)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_NESTHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Westgrat zum Gredetschjoch und zur Oberaletschhütte)",
+"punkt": "Oberaletschhütte",
+"i": 0,
+"alt": [
+46.4286,
+7.9777,
+2640
+],
+"neu": [
+46.424938,
+7.973808,
+2640
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_OBERAARHORN_SOUTH_RIDGE_NORMAL_ROUTE",
+"name": "Südgrat von der Oberaarjochhütte (Normalweg)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.5261,
+8.17348,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_OBERAARHORN_WEST_RIDGE",
+"name": "Westgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.5261,
+8.17348,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_OBERAARHORN_NORTHEAST_RIDGE",
+"name": "Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.5261,
+8.17348,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_OBERAARHORN_NORTH_FACE_AND_NORTHEAST_RIDGE",
+"name": "Nordwand und Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.5261,
+8.17348,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_OBERAARHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Südgrat von der Oberaarjochhütte)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.5261,
+8.17348,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_OBERAARHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Südgrat zur Oberaarjochhütte)",
+"punkt": "Oberaarjochhütte",
+"i": 0,
+"alt": [
+46.5261,
+8.17348,
+3258
+],
+"neu": [
+46.526068,
+8.173062,
+3258
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_ROSENHORN_NORMAL_ROUTE_FROM_ROSENLAUI_DOSSENH_TTE",
+"name": "Normalweg von Rosenlaui über die Dossenhütte",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_ROSENHORN_ROSENHORN_MITTELHORN_TRAVERSE",
+"name": "Rosenhorn und Mittelhorn über das Mitteljoch (von der Dossenhütte)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_ROSENHORN_GLECKSTEIN_ROSENEGG",
+"name": "Von der Glecksteinhütte über die Rosenegg (Normalweg von Süden)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_ROSENHORN_WEST_RIDGE",
+"name": "Westgrat (von der Glecksteinhütte)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_ROSENHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Normalweg über die Dossenhütte)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_ROSENHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Normalweg zurück zur Dossenhütte)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_TRUGBERG_SOUTH_RIDGE_NORMAL_ROUTE",
+"name": "Ostflanke vom Ewigschneefeld (Normalweg, von der Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55,
+8.0117,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_TRUGBERG_SOUTH_RIDGE_NORMAL_ROUTE",
+"name": "Ostflanke vom Ewigschneefeld (Normalweg, von der Mönchsjochhütte)",
+"punkt": "Obers Mönchsjoch",
+"i": 1,
+"alt": [
+46.5549,
+8.01,
+3620
+],
+"neu": [
+46.554672,
+8.006793,
+3623
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_TRUGBERG_NORTH_RIDGE",
+"name": "Nordwestgrat vom Obers Mönchsjoch (von der Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55,
+8.0117,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_TRUGBERG_NORTH_RIDGE",
+"name": "Nordwestgrat vom Obers Mönchsjoch (von der Mönchsjochhütte)",
+"punkt": "Obers Mönchsjoch",
+"i": 1,
+"alt": [
+46.5549,
+8.01,
+3620
+],
+"neu": [
+46.554672,
+8.006793,
+3623
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_TRUGBERG_WEST_FACE",
+"name": "Westwandrippe (von der Mönchsjochhütte über den Jungfraufirn)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55,
+8.0117,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_TRUGBERG_NORTHEAST_FACE",
+"name": "Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55,
+8.0117,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_TRUGBERG_NORTHEAST_FACE",
+"name": "Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte)",
+"punkt": "Obers Mönchsjoch",
+"i": 1,
+"alt": [
+46.5549,
+8.01,
+3620
+],
+"neu": [
+46.554672,
+8.006793,
+3623
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_TRUGBERG_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Ostflanke)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55,
+8.0117,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_TRUGBERG_LEICHTESTER_WEG",
+"name": "Leichtester Weg (Ostflanke)",
+"punkt": "Obers Mönchsjoch",
+"i": 1,
+"alt": [
+46.5549,
+8.01,
+3620
+],
+"neu": [
+46.554672,
+8.006793,
+3623
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_TRUGBERG_ABSTIEG",
+"name": "Üblicher Abstieg (Ostflanke zurück zur Mönchsjochhütte)",
+"punkt": "Mönchsjochhütte",
+"i": 0,
+"alt": [
+46.55,
+8.0117,
+3657
+],
+"neu": [
+46.554693,
+8.005685,
+3657
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_TRUGBERG_ABSTIEG",
+"name": "Üblicher Abstieg (Ostflanke zurück zur Mönchsjochhütte)",
+"punkt": "Obers Mönchsjoch",
+"i": 1,
+"alt": [
+46.5549,
+8.01,
+3620
+],
+"neu": [
+46.554672,
+8.006793,
+3623
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE",
+"name": "Von der Dossenhütte über Wellhornsattel und Wettersattel",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE",
+"name": "Von der Dossenhütte über Wellhornsattel und Wettersattel",
+"punkt": "Wellhornsattel",
+"i": 6,
+"alt": [
+46.642,
+8.12,
+3199
+],
+"neu": [
+46.641228,
+8.136287,
+3199
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE",
+"name": "Von der Dossenhütte über Wellhornsattel und Wettersattel",
+"punkt": "Wettersattel",
+"i": 8,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_WILLSGRAETLI",
+"name": "Willsgrätli von der Glecksteinhütte über Chrinnengletscher und Wettersattel",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_WILLSGRAETLI",
+"name": "Willsgrätli von der Glecksteinhütte über Chrinnengletscher und Wettersattel",
+"punkt": "Wettersattel",
+"i": 10,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_DIRECT_SOUTHWEST_RIDGE",
+"name": "Südwestgrat (direkter Südwestgrat, Lage nur nach dem Raster)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WETTERHORN_SOUTH_FACE",
+"name": "Südwand (durch den südlichen Wandteil, Lage nur nach dem Raster)",
+"punkt": "Glecksteinhütte",
+"i": 0,
+"alt": [
+46.625,
+8.1,
+2316
+],
+"neu": [
+46.625116,
+8.0965,
+2316
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WETTERHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (von der Dossenhütte über Wellhornsattel)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WETTERHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (von der Dossenhütte über Wellhornsattel)",
+"punkt": "Wellhornsattel",
+"i": 6,
+"alt": [
+46.642,
+8.12,
+3199
+],
+"neu": [
+46.641228,
+8.136287,
+3199
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WETTERHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg (von der Dossenhütte über Wellhornsattel)",
+"punkt": "Wettersattel",
+"i": 8,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WETTERHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Weg des Aufstiegs, Abseilstellen am Willsgrätli)",
+"punkt": "Dossenhütte",
+"i": 0,
+"alt": [
+46.6535,
+8.1625,
+2663
+],
+"neu": [
+46.655075,
+8.169444,
+2663
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WETTERHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Weg des Aufstiegs, Abseilstellen am Willsgrätli)",
+"punkt": "Wellhornsattel",
+"i": 6,
+"alt": [
+46.642,
+8.12,
+3199
+],
+"neu": [
+46.641228,
+8.136287,
+3199
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WETTERHORN_ABSTIEG",
+"name": "Üblicher Abstieg (Weg des Aufstiegs, Abseilstellen am Willsgrätli)",
+"punkt": "Wettersattel",
+"i": 8,
+"alt": [
+46.6372,
+8.1215,
+3440
+],
+"neu": [
+46.636001,
+8.118645,
+3474
+],
+"grund": "Landkarte (OpenStreetMap)"
+}
+],
+{
+"Rottalhütte": [
+46.526124,
+7.944737,
+2755
+],
+"Berglihütte": [
+46.566789,
+8.020529,
+3299
+],
+"Mönchsjochhütte": [
+46.554693,
+8.005685,
+3657
+],
+"Schmadrihütte": [
+46.499156,
+7.892306,
+2262
+],
+"Guggihütte": [
+46.562747,
+7.974399,
+2791
+],
+"Rottalsattel": [
+46.533314,
+7.965446,
+3876
+],
+"Obers Mönchsjoch": [
+46.554672,
+8.006793,
+3623
+],
+"Glecksteinhütte": [
+46.625116,
+8.0965,
+2316
+],
+"Dossenhütte": [
+46.655075,
+8.169444,
+2663
+],
+"Wettersattel": [
+46.636001,
+8.118645,
+3474
+],
+"Gaulihütte": [
+46.623824,
+8.216669,
+2205
+],
+"Wellhornsattel": [
+46.641228,
+8.136287,
+3199
+],
+"Bietschhornhütte": [
+46.395014,
+7.817026,
+2565
+],
+"Bietschjoch": [
+46.38905,
+7.826564,
+3174
+],
+"Schmadrijoch": [
+46.482232,
+7.895703,
+3316
+],
+"Baltschiederklause": [
+46.394983,
+7.889795,
+2783
+],
+"Baltschiederlicka": [
+46.405048,
+7.911309,
+3219
+],
+"Oberaarjochhütte": [
+46.526068,
+8.173062,
+3258
+],
+"Oberaletschhütte": [
+46.424938,
+7.973808,
+2640
+],
+"Gemschlicke": [
+46.520343,
+8.143707,
+3342
+],
+"Obers Studerjoch": [
+46.53472,
+8.138523,
+3398
+],
+"Gspaltenhornhütte": [
+46.512692,
+7.810263,
+2455
+],
+"Stockhornbiwak": [
+46.377421,
+7.881009,
+2598
+]
+}
+]

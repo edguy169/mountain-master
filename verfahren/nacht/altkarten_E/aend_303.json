@@ -1,0 +1,376 @@
+[
+[
+{
+"route": "ROUTE_ALTELS_SOUTHEAST_RIDGE_FROM_BALMHORN",
+"name": "Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat)",
+"punkt": "Balmhornhütte SAC",
+"i": 0,
+"alt": [
+46.44861,
+7.68694,
+1956
+],
+"neu": [
+46.451206,
+7.689608,
+1956
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_ALTELS_NORTH_RIDGE_FROM_GASTERETAL",
+"name": "Nordgrat ab Gasteretal",
+"punkt": "Balmhornhütte SAC",
+"i": 0,
+"alt": [
+46.44861,
+7.68694,
+1956
+],
+"neu": [
+46.451206,
+7.689608,
+1956
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BALMHORN_WILDELSIGGRAT_NORTHWEST_RIDGE",
+"name": "Wildelsiggrat (Nordostgrat) von der Balmhornhütte",
+"punkt": "Balmhornhütte SAC",
+"i": 0,
+"alt": [
+46.44861,
+7.68694,
+1956
+],
+"neu": [
+46.451206,
+7.689608,
+1956
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BLUEEMLISALPHORN_NORTHWEST_RIDGE_NORMAL_ROUTE",
+"name": "Nordwestgrat über den Rothornsattel (Normalweg)",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BLUEEMLISALPHORN_NORTH_FACE",
+"name": "Nordwand",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BLUEEMLISALPHORN_SOUTHWEST_RIDGE",
+"name": "Südwestgrat",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BLUEEMLISALPHORN_WEST_FLANK",
+"name": "Westflanke",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_BLUEEMLISALPHORN_NORTHEAST_RIDGE_VIA_MORGENHORN_AND_WYSSI_FRAU",
+"name": "Überschreitung Morgenhorn, Wyssi Frau, Blüemlisalphorn (Nordostgrat)",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_BLUEEMLISALPHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg: Nordwestgrat",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_BLUEEMLISALPHORN_ABSTIEG",
+"name": "Üblicher Abstieg: Nordwestgrat und Gletscher zur Hütte",
+"punkt": "Blüemlisalphütte SAC",
+"i": 0,
+"alt": [
+46.50167,
+7.76833,
+2840
+],
+"neu": [
+46.510156,
+7.771638,
+2840
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_RINDERHORN_NORTH_RIDGE_VIA_RINDERSATTEL_NORMAL_ROUTE",
+"name": "Nordgrat über den Rindersattel (Normalweg)",
+"punkt": "Rindersattel",
+"i": 2,
+"alt": [
+46.41944,
+7.64639,
+2908
+],
+"neu": [
+46.424084,
+7.647504,
+2908
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_RINDERHORN_LEICHTESTER_WEG",
+"name": "Leichtester Weg: Nordgrat über den Rindersattel",
+"punkt": "Rindersattel",
+"i": 2,
+"alt": [
+46.41944,
+7.64639,
+2908
+],
+"neu": [
+46.424084,
+7.647504,
+2908
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_RINDERHORN_ABSTIEG",
+"name": "Üblicher Abstieg: Nordgrat zum Berghotel Schwarenbach",
+"punkt": "Rindersattel",
+"i": 2,
+"alt": [
+46.41944,
+7.64639,
+2908
+],
+"neu": [
+46.424084,
+7.647504,
+2908
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "ROUTE_WILDHORN_NORMAL_ROUTE_FROM_CABANE_DES_AUDANNES",
+"name": "Normalweg von Süden ab Cabane des Audannes (Col des Eaux Froides und Glacier de Téné)",
+"punkt": "Col des Eaux Froides",
+"i": 1,
+"alt": [
+46.34806,
+7.37861,
+2648
+],
+"neu": [
+46.35164,
+7.388515,
+2648
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WILDHORN_GELTENHUETTE_COL_DU_BROCHET",
+"name": "Von der Geltenhütte über den Col du Brochet und den Südgrat",
+"punkt": "Col du Brochet (Gältelücke)",
+"i": 3,
+"alt": [
+46.365,
+7.35472,
+2757
+],
+"neu": [
+46.350185,
+7.350228,
+2757
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WILDHORN_GELTENHUETTE_COL_DU_BROCHET",
+"name": "Von der Geltenhütte über den Col du Brochet und den Südgrat",
+"punkt": "Felsband bei 3080 m",
+"i": 4,
+"alt": [
+46.35556,
+7.35833,
+3080
+],
+"neu": [
+46.35161,
+7.35981,
+3078
+],
+"grund": "Südgrat nach den Höhen"
+},
+{
+"route": "MM_NEU_WILDHORN_GELTENHUETTE_COL_DU_BROCHET",
+"name": "Von der Geltenhütte über den Col du Brochet und den Südgrat",
+"punkt": "Südgrat mit großem Steinmann",
+"i": 5,
+"alt": [
+46.35472,
+7.36,
+3200
+],
+"neu": [
+46.35349,
+7.3595,
+3196
+],
+"grund": "Südgrat nach den Höhen"
+},
+{
+"route": "MM_NEU_WILDSTRUBEL_LEICHTESTER_WEG",
+"name": "Leichtester Weg: Plaine Morte und Südwestgrat von der Wildstrubelhütte",
+"punkt": "Wisshorelücke",
+"i": 1,
+"alt": [
+46.38444,
+7.47528,
+2851
+],
+"neu": [
+46.38042,
+7.471554,
+2851
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WILDSTRUBEL_ABSTIEG",
+"name": "Üblicher Abstieg: über die Aufstiegslinie zur Wildstrubelhütte",
+"punkt": "Wisshorelücke",
+"i": 1,
+"alt": [
+46.38444,
+7.47528,
+2851
+],
+"neu": [
+46.38042,
+7.471554,
+2851
+],
+"grund": "Landkarte (OpenStreetMap)"
+},
+{
+"route": "MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT",
+"name": "Von der Wildstrubelhütte über den Gletscher der Plaine Morte und den Südwestgrat",
+"punkt": "Wisshorelücke",
+"i": 1,
+"alt": [
+46.38444,
+7.47528,
+2851
+],
+"neu": [
+46.38042,
+7.471554,
+2851
+],
+"grund": "Landkarte (OpenStreetMap)"
+}
+],
+{
+"Col des Eaux Froides": [
+46.35164,
+7.388515,
+2648
+],
+"Col du Brochet": [
+46.350185,
+7.350228,
+2757
+],
+"Balmhornhütte": [
+46.451206,
+7.689608,
+1956
+],
+"Rindersattel": [
+46.424084,
+7.647504,
+2908
+],
+"Wisshorelücke": [
+46.38042,
+7.471554,
+2851
+],
+"Blüemlisalphütte": [
+46.510156,
+7.771638,
+2840
+]
+}
+]

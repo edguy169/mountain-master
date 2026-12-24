@@ -26,7 +26,13 @@ Nichts.
 
 ## Alte Karten berichtigt
 
-Noch nicht begonnen, kommt nach der Liste.
+Auf Ansage vom 25.12.2026, 00:45 Uhr, nicht berichtigt, das kommt in die Schlussprüfung. Vorbereitet und noch nicht in den Karten:
+
+- **Eiger (3.2).** 101 Punkte in 77 Routen und die Hütten und Pässe dazu, neue Lagen aus OpenStreetMap in `verfahren/nacht/altkarten_E/aend_06.json`. Die Höhe im Gelände passt an fast allen neuen Stellen auf wenige Meter. Rottalsattel und Südostgrat der Jungfrau sind dabei. Nässijoch, Baltschiederjoch und die alte Mutthornhütte passen nicht zur Landkarte und bleiben, wie sie sind. Noch kein Probelauf.
+- **Blüemlisalp (3.3).** 20 Punkte in 18 Routen (`aend_303.json`). Der Col du Brochet ist die Gältelücke, 1,7 km weiter südlich, die Höhe 2.757 m stimmt genau. Im Probelauf fanden zwei Routen keinen Platz mit der richtigen schwersten Stelle (Wildstrubel von der Wildstrubelhütte, Wildhorn Normalweg von Süden), deshalb ist nichts geschrieben.
+- **Écrins (27.1).** Der Fund an der Aiguille Dibona ist keiner. Die Route geht richtig um den Berg herum und von Norden auf den Gipfel, die Prüfung misst den Zustieg mit.
+- **Rax (23.1).** Keine Funde.
+- Fehlende Höhenkacheln sind noch nicht nachgesehen. Die Hilfsprogramme liegen in `verfahren/nacht/altkarten_E/`, der Ablauf ist `mach.py` mit `--lauf --probe`.
 
 ## Später nachsehen
 - 48.1, Grenze Grauwacke zu Schiefer westlich des Hauptkamms ist geschätzt, an der geologischen Karte prüfen.
