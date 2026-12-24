@@ -27,6 +27,7 @@ def anlegen(st,land=None,zu={}):
     try:
         import wind;K['hauptwind_grad']=int(round(wind.hauptwind(la,lo,float(np.median([Z[i]['hoehe'] for i in zi if i in Z] or [3000])))[0]))
     except Exception as e:K['hauptwind_grad']=270;print('Wind nicht gefunden, 270 Grad angenommen:',str(e)[:90])
+    if len(zi)<=2 and not L.get('grenze_ring'):K['grenze_ring']=dict(kern_m=1500,schliessen_m=3000,weit_m=3000)      # ein einzelner Berg: Tallinie in einem Ring um Gipfel, Routen und Hütten, sonst läuft die Grenze bis ins ferne Vorland
     K['gestein']=dict(L.get('gestein') or dict(standard='Gneis',fest=1,flaechen=[]))
     K['gipfel']=[dict(name=Z[i]['name'],lat=Z[i]['lat'],lon=Z[i]['lon'],z=int(round(float(Z[i]['hoehe']))),id=i,suche_m=150) for i in zi if i in Z];fehlt=[i for i in zi if i not in Z];K['waende']=[];K['leichteste_frei']={}
     if any(q in('copernicus','nasa_hma') for q in hoehen):K['hinweise_hoehen']=['Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm']

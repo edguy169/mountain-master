@@ -28,7 +28,7 @@ class Karte:
         def fertig(a,t):open(s.A+'zeiten.jsonl','a').write(json.dumps(dict(schritt=name,name=a['name'],sekunden=round(t),mb=a['spitze'],geplant=a['mb']))+'\n')
         return not sperre.viele([dict(name='%s%s %s'%(s.k,probe(),name),befehl=[sys.executable,os.path.join(H,befehl[0]),s.k]+list(befehl[1:]),mb=int(mb),log=s.A+name+'.log',fertig=fertig,kern=.34 if name.startswith('laden') else 1.)],log=lambda *a,**k:s.sag(*a))
     def laden(s):
-        if s.K.get('felsen'):return s.lauf('laden',['laden.py'],2500)
+        if s.K.get('felsen'):return s.lauf('laden',['laden.py'],4000)
         if not os.path.exists(s.A+'gitter.json') and not s.lauf('laden_grenze',['laden.py','nichts'],1500):return False
         n=s.mio();return s.lauf('laden_hoehen',['laden.py','z'],700+38*n) and s.lauf('laden_bild',['laden.py','bild'],2200) and s.lauf('laden_eis_osm',['laden.py','eis','osm'],700+10*n)
     def gefahren(s):return True if s.K.get('felsen') else s.lauf('gefahren',['gefahren.py'],900+28*s.mio())

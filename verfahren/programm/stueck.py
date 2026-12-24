@@ -93,6 +93,19 @@ def einheiten(nr):
             if ziel is None:continue
             W[W==i]=ziel;erste=ziel if erste==i else erste;fertig=False;break
         if fertig:break
+    zuviel=float(K.get('einheit_teilen_km2') or 8.5*float(K['res'])**2);aus_=set()      # rund 8,5 Millionen Punkte passen mit zwei Bauten zugleich in 8 GB
+    for _ in range(20):      # ein einzelner großer Berg (Vulkan) mit weitem Vorland: die Mitte bleibt ganz, das Vorland wird in Sektoren geteilt, die Grenzen laufen in den Rinnen zwischen den Rücken
+        F=fl();i=next((int(i) for i in np.argsort(-F) if i>0 and F[i]>zuviel and i not in aus_),None)
+        if i is None:break
+        aus_.add(i);m=W==i;p=np.unravel_index(np.where(m,zs,-1e9).argmax(),m.shape);rr,cc=np.nonzero(m);d=np.hypot(rr-p[0],cc-p[1])*rg;R0=float(np.sqrt(min(.5*zuviel,.3*F[i])*1e6/np.pi));k_=int(np.ceil((F[i]*1e6-np.pi*R0*R0)/(.6*zuviel*1e6)))
+        w=np.degrees(np.arctan2(cc-p[1],-(rr-p[0])))%360;ru=(ndi.gaussian_filter(z,3)-ndi.gaussian_filter(z,25))[m];q=(d>R0*1.35)&(d<R0*1.8);S=np.zeros(z.shape,np.int32);S[rr[d<R0],cc[d<R0]]=1;zahl=np.bincount((w//5).astype(int),minlength=72);sek=np.minimum(np.cumsum(zahl)*k_//max(zahl.sum(),1),k_-1)      # Sektoren mit ungefähr gleich viel Fläche
+        for s_ in range(k_):
+            g_=np.flatnonzero(q&(sek[(w//5).astype(int)]==s_))
+            if len(g_):b_=g_[ru[g_]>0] if (ru[g_]>0).any() else g_;S[rr[b_],cc[b_]]=s_+2      # die Rücken dieses Sektors
+        N_=watershed(-zs,S,mask=m);n1=int(W.max());neu=[int(v) for v in np.unique(N_[m]) if v>1]
+        for v in neu:n1+=1;W[N_==v]=n1
+        print('Einheit mit %.0f km² geteilt in'%F[i],[round(float(x)) for x in fl()[[i]+list(range(n1-len(neu)+1,n1+1))]],flush=True)
+        n=int(W.max())
     F=fl();ids=sorted((i for i in np.unique(W) if i>0),key=lambda i:(i!=erste,-F[i]));um=np.zeros(W.max()+1,np.int32)
     for q,i in enumerate(ids):um[i]=q+1
     W=um[W];ne=int(W.max());assert ne<250,'zu viele Einheiten, einheit_prom größer wählen'
@@ -198,7 +211,7 @@ def lateinisch(p,K):
     return n
 def platz(nr,e,was='bau'):
     """Speicher in MB, den der Bau einer Einheit braucht: nach der Zahl der Punkte ihres Fensters (gemessen, siehe BP.md)"""
-    K=konfig(nr);rd=2*float(K.get('kachel_rand_km',2))*1000/float(K['res']);q=json.load(open(arbeit(nr)+'einheiten.json'))[e-1];E=np.load(arbeit(nr)+'einheit.npy',mmap_mode='r').shape;return int(450+165*min(q['zeilen'][1]-q['zeilen'][0]+rd,E[0])*min(q['spalten'][1]-q['spalten'][0]+rd,E[1])/1e6)
+    K=konfig(nr);rd=2*float(K.get('kachel_rand_km',2))*1000/float(K['res']);q=json.load(open(arbeit(nr)+'einheiten.json'))[e-1];E=np.load(arbeit(nr)+'einheit.npy',mmap_mode='r').shape;return int(500+185*min(q['zeilen'][1]-q['zeilen'][0]+rd,E[0])*min(q['spalten'][1]-q['spalten'][0]+rd,E[1])/1e6)
 def nebeneinander(nr,was,L):
     """Baut mehrere Einheiten zugleich, so viele, wie Kerne und Speicher erlauben (sperre.py, auch über mehrere Karten hinweg)"""
     import sperre
