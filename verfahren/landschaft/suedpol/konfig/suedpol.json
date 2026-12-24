@@ -1,0 +1,247 @@
+{
+ "kurz": "suedpol",
+ "ziel": "ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE",
+ "route": "ROUTE_SKI_TO_THE_SOUTH_POLE_HERCULES_INLET_TO_SOUTH_POLE",
+ "name": "Auf Skiern zum Südpol",
+ "res": 500,
+ "breite_km": 100,
+ "boden_quelle": "antarktis",
+ "gletscher_region": 19,
+ "erste": {
+  "jahr": 1989,
+  "wer": "Gruppe unter Martyn Williams, Ankunft am 17.1.1989"
+ },
+ "stationen": {
+  "Patriot Hills": {
+   "abriss": 2010,
+   "quelle": "https://en.wikipedia.org/wiki/Patriot_Hills_Base_Camp",
+   "herkunft": "belegt"
+  },
+  "Union Glacier Camp": {
+   "baujahr": 2010,
+   "quelle": "https://en.wikipedia.org/wiki/Patriot_Hills_Base_Camp",
+   "herkunft": "belegt"
+  },
+  "Thiel Corner Skiway": {
+   "baujahr": 1987,
+   "herkunft": "geschätzt",
+   "bemerkung": "Kein Baujahr gefunden. Angenommen ab dem Jahr, in dem es das erste Lager für Flüge ins Innere gab"
+  }
+ },
+ "landmarken_suche": "antarktis",
+ "landmarken": [
+  "Skytrain Ice Rise",
+  "Heritage Range",
+  "Wilson Nunataks",
+  "Patriot Hills",
+  "Independence Hills",
+  "Marble Hills",
+  "Hercules Inlet",
+  "Pirrit Hills",
+  "Institute Ice Stream",
+  "Pagano Nunatak",
+  "Stewart Hills",
+  "Sonntag Nunatak",
+  "Thiel Mountains",
+  "Anderson Summit",
+  "King Peak",
+  "Mount Walcott",
+  "Nolan Pillar",
+  "Lewis Nunatak"
+ ],
+ "spur": {
+  "quelle": "https://www.adaptivegrandslam.com/adaptive-antarctica",
+  "was": "Lagerplätze einer Skitour vom November 2021 bis Januar 2022, Breite und Länge aus den Tagesberichten",
+  "punkte": [
+   {
+    "tag": 1,
+    "lat": -79.9908,
+    "lon": -79.9165,
+    "in_linie": true
+   },
+   {
+    "tag": 2,
+    "lat": -80.0428,
+    "lon": -80.2431,
+    "in_linie": true
+   },
+   {
+    "tag": 4,
+    "lat": -80.2292,
+    "lon": -80.6076,
+    "in_linie": true
+   },
+   {
+    "tag": 5,
+    "lat": -80.3923,
+    "lon": -80.549,
+    "in_linie": true
+   },
+   {
+    "tag": 6,
+    "lat": -80.497,
+    "lon": -80.3262,
+    "in_linie": false
+   },
+   {
+    "tag": 9,
+    "lat": -81.0487,
+    "lon": -80.0143,
+    "in_linie": false
+   },
+   {
+    "tag": 12,
+    "lat": -81.7539,
+    "lon": -80.2173,
+    "in_linie": false
+   },
+   {
+    "tag": 14,
+    "lat": -82.2256,
+    "lon": -80.3618,
+    "in_linie": true
+   },
+   {
+    "tag": 18,
+    "lat": -83.1803,
+    "lon": -80.5825,
+    "in_linie": true
+   },
+   {
+    "tag": 22,
+    "lat": -84.1743,
+    "lon": -80.8448,
+    "in_linie": true
+   },
+   {
+    "tag": 23,
+    "lat": -84.3902,
+    "lon": -80.8387,
+    "in_linie": false
+   },
+   {
+    "tag": 24,
+    "lat": -84.6249,
+    "lon": -81.0745,
+    "in_linie": true
+   },
+   {
+    "tag": 25,
+    "lat": -84.8611,
+    "lon": -81.0115,
+    "in_linie": true
+   },
+   {
+    "tag": 26,
+    "lat": -85.0881,
+    "lon": -80.778,
+    "in_linie": false
+   },
+   {
+    "tag": 44,
+    "lat": -88.9366,
+    "lon": -80.5265,
+    "in_linie": false
+   },
+   {
+    "tag": 45,
+    "lat": -89.1155,
+    "lon": -80.9593,
+    "in_linie": false
+   },
+   {
+    "tag": 46,
+    "lat": -89.3332,
+    "lon": -78.7503,
+    "in_linie": false
+   },
+   {
+    "tag": 47,
+    "lat": -89.5567,
+    "lon": -77.1139,
+    "in_linie": false
+   },
+   {
+    "tag": 48,
+    "lat": -89.7636,
+    "lon": -80.3951,
+    "in_linie": false
+   }
+  ]
+ },
+ "wegpunkte": {
+  "Hercules Inlet": {
+   "lat": -80.0,
+   "lon": -79.53,
+   "genau": "geschätzt",
+   "art": "start",
+   "grund": "Die Lage der Recherche lag schon 80 m hoch am Hang. Gestartet wird auf dem Schelfeis der Bucht, und das erste Lager der Skitour von 2021 liegt 7,8 km dahinter"
+  },
+  "Aufstieg bei den Wilson-Nunatakern": {
+   "km": 14,
+   "grund": "Der Start liegt weiter draußen auf dem Eis, deshalb 14 statt 8 km bis hierher"
+  },
+  "Erster Nachschub bei 83 Grad": {
+   "art": "depot",
+   "ab_jahr": 1987
+  },
+  "Thiel Corner Skiway": {
+   "art": "depot",
+   "ab_jahr": 1987
+  },
+  "Dritter Nachschub bei 87 Grad": {
+   "art": "depot",
+   "ab_jahr": 1987
+  },
+  "Geografischer Südpol": {
+   "art": "ziel"
+  }
+ },
+ "stellen": [
+  {
+   "name": "Steiler Aufstieg vom Schelfeis",
+   "art": "steil",
+   "stufe": 1,
+   "von": [
+    -80.0,
+    -79.53
+   ],
+   "bis": [
+    -80.0199,
+    -80.1996
+   ],
+   "quelle": "https://www.adaptivegrandslam.com/adaptive-antarctica/2021/11/17/day-1",
+   "herkunft": "belegt"
+  },
+  {
+   "name": "Schwere Windrippen vor dem Thiel Corner",
+   "art": "sastrugi",
+   "stufe": 3,
+   "von": [
+    -84.4,
+    -80.9
+   ],
+   "bis": [
+    -84.7,
+    -81.05
+   ],
+   "quelle": "https://www.adaptivegrandslam.com/adaptive-antarctica/2021/11/12/title-template-smlcj-38rn2-7zfjf-32kec-pjcfw-mfzt4-r89zc-l6rxs-fya66-mfxml-4h444-3w9bw-wfbh5-crbw7-a9kpe-gd7y2-5d9y4",
+   "herkunft": "belegt"
+  },
+  {
+   "name": "Windrippen bei 87 Grad",
+   "art": "sastrugi",
+   "stufe": 3,
+   "von": [
+    -87.0,
+    -81.0
+   ],
+   "bis": [
+    -88.0,
+    -81.0
+   ],
+   "quelle": "https://explorersweb.com/?p=744",
+   "herkunft": "belegt"
+  }
+ ]
+}
