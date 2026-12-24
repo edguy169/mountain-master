@@ -1,0 +1,962 @@
+{
+ "nr": 96,
+ "name": "Ecuadorian Andes, Antisana",
+ "ordner": "massiv_96_ecuadorian_andes_antisana",
+ "stueck": "111.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  96
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32717,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "baumgrenze": 3700,
+ "gras_bis": 4600,
+ "schneegrenze": 4950,
+ "hauptwind_grad": 91,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Antisana",
+   "lat": -0.484668,
+   "lon": -78.142026,
+   "z": 5758,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_ANTISANA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "bild_aufnahmen": [
+  "S2B_17MRV_20251206_0_L2A",
+  "S2A_17MRV_20250115_0_L2A",
+  "S2A_17MRV_20240808_0_L2A",
+  "S2B_17MRV_20230908_0_L2A",
+  "S2B_17MRV_20220913_0_L2A"
+ ],
+ "wegpunkte_berichtigt": {
+  "Lager West": [
+   -0.49459,
+   -78.16687,
+   4620
+  ],
+  "Antisana Sur": [
+   -0.495919,
+   -78.14597,
+   5433
+  ],
+  "Antisana Este": [
+   -0.489454,
+   -78.136908,
+   5580
+  ],
+  "Lager unter der Südwand": [
+   -0.4964,
+   -78.1369,
+   5000
+  ],
+  "Gipfelkamm Este": [
+   -0.489454,
+   -78.136908,
+   5580
+  ]
+ },
+ "wegpunkte_neu": {
+  "ROUTE_ANTISANA_NORTHWEST_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Lager West",
+     -0.49459,
+     -78.16687,
+     4627
+    ],
+    [
+     "Punkt auf 4773 m",
+     -0.4885,
+     -78.162,
+     4773
+    ],
+    [
+     "Moräne West",
+     -0.47807,
+     -78.15338,
+     4949
+    ],
+    [
+     "Punkt auf 5101 m",
+     -0.4799,
+     -78.15023,
+     5101
+    ],
+    [
+     "Gletscher Nordwest",
+     -0.4811,
+     -78.14817,
+     5249
+    ],
+    [
+     "Spaltenzone",
+     -0.48275,
+     -78.14533,
+     5499
+    ],
+    [
+     "Gipfel Antisana",
+     -0.484668,
+     -78.142026,
+     5758
+    ]
+   ],
+   "enden": [
+    4949,
+    5249,
+    5499
+   ]
+  },
+  "MM_NEU_ANTISANA_WESTFLANKE_HEUTE": {
+   "punkte": [
+    [
+     "Lager West",
+     -0.49459,
+     -78.16687,
+     4627
+    ],
+    [
+     "Punkt auf 4684 m",
+     -0.49527,
+     -78.16471,
+     4684
+    ],
+    [
+     "Punkt auf 4704 m",
+     -0.4953,
+     -78.16154,
+     4704
+    ],
+    [
+     "Punkt auf 4737 m",
+     -0.49395,
+     -78.15815,
+     4737
+    ],
+    [
+     "Punkt auf 4844 m",
+     -0.49167,
+     -78.15615,
+     4844
+    ],
+    [
+     "Moräne unter der Westwand",
+     -0.48999,
+     -78.15225,
+     4995
+    ],
+    [
+     "Punkt auf 5091 m",
+     -0.48972,
+     -78.15025,
+     5091
+    ],
+    [
+     "Punkt auf 5166 m",
+     -0.48961,
+     -78.14827,
+     5166
+    ],
+    [
+     "Punkt auf 5259 m",
+     -0.49035,
+     -78.14647,
+     5259
+    ],
+    [
+     "Gletscher der Westflanke",
+     -0.49165,
+     -78.14453,
+     5322
+    ],
+    [
+     "Punkt auf 5420 m",
+     -0.49109,
+     -78.14269,
+     5420
+    ],
+    [
+     "Punkt auf 5516 m",
+     -0.48944,
+     -78.14155,
+     5516
+    ],
+    [
+     "Unter dem Gipfelkamm",
+     -0.48855,
+     -78.1405,
+     5595
+    ],
+    [
+     "Punkt auf 5638 m",
+     -0.48707,
+     -78.14044,
+     5638
+    ],
+    [
+     "Punkt auf 5700 m",
+     -0.48537,
+     -78.14129,
+     5700
+    ],
+    [
+     "Gipfel Antisana",
+     -0.484668,
+     -78.142026,
+     5758
+    ]
+   ],
+   "enden": [
+    4995,
+    5322,
+    5595
+   ]
+  },
+  "ROUTE_ANTISANA_SOUTHWEST_RIDGE": {
+   "punkte": [
+    [
+     "Lager Südwest",
+     -0.5,
+     -78.162,
+     4615
+    ],
+    [
+     "Punkt auf 4799 m",
+     -0.49835,
+     -78.15562,
+     4799
+    ],
+    [
+     "Fuß des Südwestrückens",
+     -0.49407,
+     -78.15136,
+     5000
+    ],
+    [
+     "Punkt auf 5099 m",
+     -0.49257,
+     -78.14987,
+     5099
+    ],
+    [
+     "Punkt auf 5249 m",
+     -0.4894,
+     -78.14673,
+     5249
+    ],
+    [
+     "Südwestrücken oben",
+     -0.48777,
+     -78.14511,
+     5399
+    ],
+    [
+     "Punkt auf 5599 m",
+     -0.48588,
+     -78.14323,
+     5599
+    ],
+    [
+     "Gipfel Antisana",
+     -0.484668,
+     -78.142026,
+     5758
+    ]
+   ],
+   "enden": [
+    5000,
+    5399
+   ]
+  },
+  "MM_NEU_ANTISANA_SI_HAY_MERENGUE_2020": {
+   "punkte": [
+    [
+     "Lager unter der Südwand",
+     -0.4964,
+     -78.1369,
+     5001
+    ],
+    [
+     "Punkt auf 5081 m",
+     -0.49472,
+     -78.13666,
+     5081
+    ],
+    [
+     "Trümmertrichter",
+     -0.493,
+     -78.13672,
+     5180
+    ],
+    [
+     "Felsband über der Randkluft",
+     -0.49192,
+     -78.13684,
+     5300
+    ],
+    [
+     "Punkt auf 5396 m",
+     -0.49115,
+     -78.13684,
+     5396
+    ],
+    [
+     "Eistürme",
+     -0.49056,
+     -78.13678,
+     5492
+    ],
+    [
+     "Gipfelkamm Este",
+     -0.48966,
+     -78.13684,
+     5599
+    ]
+   ],
+   "enden": [
+    5180,
+    5300,
+    5492
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_1964": {
+   "punkte": [
+    [
+     "Wandfuß Erstbegehung über Nordwestgletscher und Westgrat",
+     -0.4913,
+     -78.1544,
+     4908
+    ],
+    [
+     "Punkt auf 4998 m",
+     -0.49417,
+     -78.15138,
+     4998
+    ],
+    [
+     "Punkt auf 5099 m",
+     -0.49495,
+     -78.14898,
+     5099
+    ],
+    [
+     "Mitte Erstbegehung über Nordwestgletscher und Westgrat",
+     -0.49541,
+     -78.14757,
+     5250
+    ],
+    [
+     "Punkt auf 5342 m",
+     -0.4956,
+     -78.14698,
+     5342
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5250
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_NORDWEST_2001": {
+   "punkte": [
+    [
+     "Wandfuß Route Connelly und Stock",
+     -0.49122,
+     -78.14911,
+     5119
+    ],
+    [
+     "Punkt auf 5198 m",
+     -0.49264,
+     -78.14816,
+     5198
+    ],
+    [
+     "Mitte Route Connelly und Stock",
+     -0.49459,
+     -78.14685,
+     5291
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5291
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_NORDWEST_1982": {
+   "punkte": [
+    [
+     "Wandfuß Nordwestwandroute 1982",
+     -0.49264,
+     -78.14946,
+     5119
+    ],
+    [
+     "Punkt auf 5198 m",
+     -0.4939,
+     -78.14812,
+     5198
+    ],
+    [
+     "Mitte Nordwestwandroute 1982",
+     -0.49495,
+     -78.147,
+     5285
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5285
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_VARIANTE_2005": {
+   "punkte": [
+    [
+     "Wandfuß Variante zur Route von 1982",
+     -0.4937,
+     -78.14965,
+     5100
+    ],
+    [
+     "Punkt auf 5199 m",
+     -0.49475,
+     -78.14791,
+     5199
+    ],
+    [
+     "Mitte Variante zur Route von 1982",
+     -0.49522,
+     -78.14714,
+     5285
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5285
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_TRUENOS_2005": {
+   "punkte": [
+    [
+     "Wandfuß Truenos y Centellas",
+     -0.49557,
+     -78.14943,
+     5079
+    ],
+    [
+     "Punkt auf 5175 m",
+     -0.49569,
+     -78.14832,
+     5175
+    ],
+    [
+     "Mitte Truenos y Centellas",
+     -0.49577,
+     -78.14756,
+     5282
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5282
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_NINOS_2006": {
+   "punkte": [
+    [
+     "Wandfuß Cosa de Niños Chismosos",
+     -0.49637,
+     -78.15001,
+     5067
+    ],
+    [
+     "Punkt auf 5179 m",
+     -0.49624,
+     -78.14881,
+     5179
+    ],
+    [
+     "Mitte Cosa de Niños Chismosos",
+     -0.49614,
+     -78.14783,
+     5282
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5282
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_CHIQUITIN_2005": {
+   "punkte": [
+    [
+     "Wandfuß Espolón del Chiquitín",
+     -0.49739,
+     -78.14992,
+     5077
+    ],
+    [
+     "Punkt auf 5177 m",
+     -0.49712,
+     -78.14916,
+     5177
+    ],
+    [
+     "Mitte Espolón del Chiquitín",
+     -0.49671,
+     -78.14806,
+     5290
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5290
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_PIENSA_2006": {
+   "punkte": [
+    [
+     "Wandfuß El Que Piensa Pierde",
+     -0.50131,
+     -78.1481,
+     5078
+    ],
+    [
+     "Punkt auf 5200 m",
+     -0.50055,
+     -78.1478,
+     5200
+    ],
+    [
+     "Mitte El Que Piensa Pierde",
+     -0.49908,
+     -78.14721,
+     5299
+    ],
+    [
+     "Punkt auf 5407 m",
+     -0.4979,
+     -78.14575,
+     5407
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5299
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_PLEGARIA_1993": {
+   "punkte": [
+    [
+     "Wandfuß Vía de la Plegaria",
+     -0.50182,
+     -78.14698,
+     5088
+    ],
+    [
+     "Punkt auf 5200 m",
+     -0.50115,
+     -78.14686,
+     5200
+    ],
+    [
+     "Mitte Vía de la Plegaria",
+     -0.50026,
+     -78.14671,
+     5298
+    ],
+    [
+     "Punkt auf 5407 m",
+     -0.4979,
+     -78.14575,
+     5407
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5298
+   ]
+  },
+  "MM_NEU_ANTISANA_SUR_RECHTE_VARIANTE": {
+   "punkte": [
+    [
+     "Wandfuß Rechte Variante zur Vía de la Plegaria",
+     -0.50249,
+     -78.14572,
+     5091
+    ],
+    [
+     "Punkt auf 5197 m",
+     -0.50172,
+     -78.14575,
+     5197
+    ],
+    [
+     "Mitte Rechte Variante zur Vía de la Plegaria",
+     -0.50082,
+     -78.14578,
+     5296
+    ],
+    [
+     "Punkt auf 5407 m",
+     -0.4979,
+     -78.14575,
+     5407
+    ],
+    [
+     "Antisana Sur",
+     -0.49594,
+     -78.14595,
+     5433
+    ]
+   ],
+   "enden": [
+    5296
+   ]
+  },
+  "MM_NEU_ANTISANA_ESTE_1974": {
+   "punkte": [
+    [
+     "Lager West",
+     -0.49459,
+     -78.16687,
+     4627
+    ],
+    [
+     "Punkt auf 4684 m",
+     -0.49527,
+     -78.16471,
+     4684
+    ],
+    [
+     "Punkt auf 4704 m",
+     -0.4953,
+     -78.16154,
+     4704
+    ],
+    [
+     "Punkt auf 4737 m",
+     -0.49395,
+     -78.15815,
+     4737
+    ],
+    [
+     "Punkt auf 4844 m",
+     -0.49167,
+     -78.15615,
+     4844
+    ],
+    [
+     "Moräne unter der Westwand",
+     -0.48999,
+     -78.15225,
+     4995
+    ],
+    [
+     "Punkt auf 5091 m",
+     -0.48972,
+     -78.15025,
+     5091
+    ],
+    [
+     "Punkt auf 5166 m",
+     -0.48961,
+     -78.14827,
+     5166
+    ],
+    [
+     "Punkt auf 5259 m",
+     -0.49035,
+     -78.14647,
+     5259
+    ],
+    [
+     "Gletscher der Westflanke",
+     -0.49165,
+     -78.14453,
+     5322
+    ],
+    [
+     "Punkt auf 5420 m",
+     -0.49109,
+     -78.14269,
+     5420
+    ],
+    [
+     "Punkt auf 5516 m",
+     -0.48944,
+     -78.14155,
+     5516
+    ],
+    [
+     "Unter dem Gipfelkamm",
+     -0.48855,
+     -78.1405,
+     5595
+    ],
+    [
+     "Punkt auf 5638 m",
+     -0.48707,
+     -78.14044,
+     5638
+    ],
+    [
+     "Punkt auf 5700 m",
+     -0.48537,
+     -78.14129,
+     5700
+    ],
+    [
+     "Hauptgipfel",
+     -0.484668,
+     -78.142026,
+     5758
+    ],
+    [
+     "Punkt auf 5638 m",
+     -0.48707,
+     -78.14044,
+     5638
+    ],
+    [
+     "Punkt auf 5595 m",
+     -0.48855,
+     -78.1405,
+     5595
+    ],
+    [
+     "Punkt auf 5594 m",
+     -0.48911,
+     -78.14038,
+     5594
+    ],
+    [
+     "Punkt auf 5568 m",
+     -0.48945,
+     -78.1386,
+     5568
+    ],
+    [
+     "Antisana Este",
+     -0.48966,
+     -78.13684,
+     5599
+    ]
+   ],
+   "enden": [
+    5322,
+    5758
+   ]
+  }
+ },
+ "wegpunkte_grund": "Normalweg nach dem Steig der Landkarte (OpenStreetMap), Lager, Südgipfel und Ostgipfel nach Höhenlinien, Satellitenbild und den Berichten im American Alpine Journal. Die Linien an Südgipfel und Ostgipfel sind geschätzt.",
+ "routen_korrektur": [
+  {
+   "route": "MM_NEU_ANTISANA_NORESTE_1972",
+   "setze": {
+    "endet_unter_gipfel": true,
+    "grund": "Endet am Nordostgipfel, die Linie ist in den Berichten nicht zu lesen"
+   }
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_ANTISANA_NORTHWEST_NORMAL_ROUTE",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_WESTFLANKE_HEUTE",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "ROUTE_ANTISANA_SOUTHWEST_RIDGE",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "ROUTE_ANTISANA_EAST_FACE",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_ESTE_1974",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_LEICHTESTER_WEG",
+   "abschnitt": "Zustieg",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_ABSTIEG",
+   "abschnitt": "Zurück zum Lager",
+   "setze": {
+    "gefahr": null
+   },
+   "grund": "Zustieg über flache Moräne und Geröll, Steinschlag ist dort nirgends beschrieben. Es zählt die Rechnung aus dem Gelände"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_SUR_PLEGARIA_1993",
+   "abschnitt": "Brüchige Südwand",
+   "setze": {
+    "fest": "brüchig",
+    "gefahr_stufe": 3,
+    "stein_unbelegt": false
+   },
+   "grund": "Der Bericht von 1993 nennt die Südwand eine unsichere Felswand mit losem Eis darüber, drei von sechs Kletterern kehrten um"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_SUR_PIENSA_2006",
+   "abschnitt": "Linke Variante unten",
+   "setze": {
+    "fest": "brüchig",
+    "stein_unbelegt": false
+   },
+   "grund": "Liegt in derselben Südwand wie die Vía de la Plegaria, deren Fels als unsicher beschrieben ist"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_SUR_RECHTE_VARIANTE",
+   "abschnitt": "Rechte Variante unten",
+   "setze": {
+    "fest": "brüchig",
+    "stein_unbelegt": false
+   },
+   "grund": "Liegt in derselben Südwand wie die Vía de la Plegaria, deren Fels als unsicher beschrieben ist"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_SUR_PLEGARIA_1993",
+   "abschnitt": "Brüchige Südwand",
+   "setze": {
+    "baustein": "Steile Wand"
+   },
+   "grund": "Die Berichte beschreiben eine Wand und keinen Grat"
+  },
+  {
+   "route": "MM_NEU_ANTISANA_SUR_RECHTE_VARIANTE",
+   "abschnitt": "Rechte Variante unten",
+   "setze": {
+    "baustein": "Steile Wand"
+   },
+   "grund": "Die Berichte beschreiben eine Wand und keinen Grat"
+  }
+ ],
+ "offen_punkte": [
+  "Südgipfel (Antisana Sur): Die Berichte nennen 5570 bis 5580 m, zwei unabhängige Höhenmessungen zeigen nur rund 5435 m. Der Gipfel ist nicht angehoben, die Wände dort sind in der Karte deshalb rund 350 m hoch statt 650 m wie in den Berichten.",
+  "Ostgipfel (Antisana Este): Die Koordinate im Bericht liegt auf dem Hang des Hauptgipfels. Angenommen ist der erste Kopf des Ostgrats (rund 5600 m), über dessen Südwand das Lager im Kessel liegt. Geschätzt.",
+  "Lager West liegt jetzt am Steig der Landkarte auf rund 4620 m, 1,3 km südlich der Stelle aus der Recherche. Ein fester Lagerplatz ist nicht belegt.",
+  "Die Lageprüfung meldet den heutigen Normalweg als falsch, weil er laut Landkarte die letzten 700 m von Süden über die Schulter zum Gipfel führt. Der Weg selbst liegt auf der Westseite und folgt dem eingezeichneten Steig.",
+  "Alle Linien am Südgipfel und am Ostgipfel sind nach Himmelsrichtung und Beschreibung geschätzt. Südwestrücken und Ostwand stammen aus der alten Liste und sind nicht belegt.",
+  "Die Route zum Nordostgipfel von 1972 hat keine Linie, weil der Weg in den Berichten nicht zu lesen war.",
+  "Satellitenbild aus fünf von Hand gewählten klaren Aufnahmen (2022 bis 2025), weil der Berg fast immer in Wolken steckt."
+ ]
+}
