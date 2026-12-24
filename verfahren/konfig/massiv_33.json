@@ -1,0 +1,98 @@
+{
+ "nr": 33,
+ "name": "Écrins",
+ "ordner": "massiv_33_ecrins",
+ "stueck": "27.1",
+ "recherche": "massiv_33",
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "hoehen": [
+  "ign_lidar",
+  "frankreich"
+ ],
+ "hoehen_name": "IGN LiDAR HD (Laser, gerechnet auf 5 m), Rest IGN RGE ALTI",
+ "baumgrenze": 2200,
+ "schneegrenze": 3100,
+ "hauptwind_grad": 283,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Barre des Écrins",
+   "lat": 44.92216,
+   "lon": 6.35955,
+   "z": 4102,
+   "id": "OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS"
+  },
+  {
+   "name": "Dôme de Neige des Écrins",
+   "lat": 44.92431,
+   "lon": 6.35354,
+   "z": 4015,
+   "id": "NEU|Écrins|Dôme de Neige des Écrins"
+  },
+  {
+   "name": "La Meije",
+   "lat": 45.00749,
+   "lon": 6.31228,
+   "z": 3984,
+   "id": "OBJ_ALPS_CRINS_MASSIF_LA_MEIJE"
+  },
+  {
+   "name": "Ailefroide",
+   "lat": 44.885,
+   "lon": 6.35611,
+   "z": 3954,
+   "id": "NEU|Écrins|Ailefroide"
+  },
+  {
+   "name": "Mont Pelvoux",
+   "lat": 44.89806,
+   "lon": 6.39333,
+   "z": 3946,
+   "id": "NEU|Écrins|Mont Pelvoux"
+  },
+  {
+   "name": "Les Bans",
+   "lat": 44.84833,
+   "lon": 6.33611,
+   "z": 3669,
+   "id": "NEU|Écrins|Les Bans"
+  },
+  {
+   "name": "Aiguille Dibona",
+   "lat": 44.9625,
+   "lon": 6.24278,
+   "z": 3131,
+   "id": "NEU|Écrins|Aiguille Dibona"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "kasten_rand": [
+  0.13,
+  0.16,
+  0.13,
+  0.16
+ ],
+ "grenze_prom": 400,
+ "hoehen_hinweis": "Höhen: IGN (LiDAR HD, RGE ALTI), Licence Ouverte Etalab 2.0"
+}

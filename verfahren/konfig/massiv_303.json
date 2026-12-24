@@ -1,0 +1,94 @@
+{
+ "nr": 303,
+ "name": "Blüemlisalp, Balmhorn und Wildstrubel",
+ "ordner": "massiv_06_bluemlisalp",
+ "stueck": "3.3",
+ "recherche": "massiv_06",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "hoehen": "schweiz",
+ "hoehen_name": "swissALTI3D (swisstopo, 2 m, gerechnet auf 5 m)",
+ "hoehen_hinweis": "Höhen: © swisstopo (swissALTI3D)",
+ "baumgrenze": 2100,
+ "schneegrenze": 2900,
+ "hauptwind_grad": 283,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Balmhorn",
+   "lat": 46.425,
+   "lon": 7.69361,
+   "z": 3697,
+   "id": "OBJ_ALPS_BERNESE_ALPS_BALMHORN"
+  },
+  {
+   "name": "Blüemlisalphorn",
+   "lat": 46.48894,
+   "lon": 7.77214,
+   "z": 3660,
+   "id": "OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN"
+  },
+  {
+   "name": "Doldenhorn",
+   "lat": 46.46861,
+   "lon": 7.735,
+   "z": 3638,
+   "id": "OBJ_ALPS_BERNESE_ALPS_DOLDENHORN"
+  },
+  {
+   "name": "Altels",
+   "lat": 46.42881,
+   "lon": 7.67833,
+   "z": 3630,
+   "id": "OBJ_ALPS_BERNESE_ALPS_ALTELS"
+  },
+  {
+   "name": "Rinderhorn",
+   "lat": 46.41355,
+   "lon": 7.6543,
+   "z": 3449,
+   "id": "OBJ_ALPS_BERNESE_ALPS_RINDERHORN"
+  },
+  {
+   "name": "Wildhorn",
+   "lat": 46.35458,
+   "lon": 7.36086,
+   "z": 3250,
+   "id": "OBJ_ALPS_BERNESE_ALPS_WILDHORN"
+  },
+  {
+   "name": "Wildstrubel",
+   "lat": 46.40028,
+   "lon": 7.52861,
+   "z": 3244,
+   "id": "OBJ_ALPS_BERNESE_ALPS_WILDSTRUBEL"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "kasten_rand": [
+  0.12,
+  0.14,
+  0.13,
+  0.05
+ ]
+}
