@@ -1,0 +1,1435 @@
+{
+ "nr": 122,
+ "name": "Warrumbungles",
+ "ordner": "massiv_122_warrumbungles",
+ "stueck": "155.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  122
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32755,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  9,
+  10,
+  11
+ ],
+ "baumgrenze": 2000,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 269,
+ "gestein": {
+  "standard": "Trachyt",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Belougery Spire",
+   "lat": -31.33081,
+   "lon": 148.99967,
+   "z": 1057,
+   "id": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_BELOUGERY_SPIRE",
+   "suche_m": 150
+  },
+  {
+   "name": "Crater Bluff",
+   "lat": -31.33753,
+   "lon": 148.99582,
+   "z": 1090,
+   "id": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_CRATER_BLUFF",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Für Australien hat das Bauprogramm nur Höhen mit 30 m Abstand. Die genaueren Laserscan-Höhen des Landes (5 m) sind nicht angeschlossen.",
+  "In diesen Höhen fehlen die beiden Türme fast ganz, am Crater Bluff und am Belougery Spire je rund 110 m. Sie sind von Hand geformt, nach Umriss und Schatten im Satellitenbild und den Höhen der Recherche. Risse, Bänder und genaue Steilheit sind geschätzt.",
+  "The Breadknife ist ebenfalls von Hand gesetzt. Lage und Länge stammen aus dem Satellitenbild, die Höhe von 925 m am Kartenpunkt aus der Landkarte, der Rest der Oberkante ist aus dem Schatten geschätzt. In echt ist die Mauer nur wenige Meter dick, im Modell oben rund 10 m und am Fuß 30 bis 40 m.",
+  "Tonduron Spire, Finnola Pinnacle und die kleineren Mauern (Butter Knife, Fish Knife, Lugh's Wall) sind nicht nachgeformt und wirken zu rund und zu niedrig.",
+  "Die Wand am Bluff Mountain ist aus den groben Höhen steiler geformt. Für sie gibt es in der Recherche keine Routen, die Schwierigkeit ist geschätzt.",
+  "Alle Routen sind auf die Bergseite gelegt, die die Recherche nennt. Belegt ist auf der Landkarte nur der Einstieg der Cornerstone Rib. Bei der East Face und der Vintage Rib ist die genaue Stelle in der Wand unbekannt.",
+  "Der Fuß der Ostseite des Crater Bluff liegt im Gelände bei rund 940 bis 955 m. Die Recherche schätzt 890 m. East Face, Verdun und Diagonal Route sind im Modell deshalb kürzer als angegeben.",
+  "Der Abstieg vom Crater Bluff läuft durch die Öffnung des Kraters nach Südwesten. Die Öffnung ist im Satellitenbild zu sehen, der genaue Verlauf ist geschätzt.",
+  "Die Höhe des Belougery Spire ist 1.057 m nach Recherche und Landkarte. Die Kartenliste nennt 1.200 m. Für den Crater Bluff nennt die Landkarte 1.094 m, die Recherche 1.090 m.",
+  "Das Gestein ist überall als brüchiger Trachyt eingetragen. In Wirklichkeit liegen dazwischen Lagen aus Lava und Asche, ihre Grenzen sind nicht bekannt.",
+  "Mount Exmouth, der höchste Berg der Gegend, liegt rund einen Kilometer außerhalb der Karte. Dort gibt es keine recherchierten Routen.",
+  "Balor Hut steht nicht auf der Karte, weil die Recherche keine Hütte nennt.",
+  "Alle Berge liegen unter der Baumgrenze. Sie ist mit 2.000 m geschätzt und hat hier keine Wirkung. Dauerhaften Schnee und Lawinen gibt es nicht."
+ ],
+ "grenze_ring": {
+  "kern_m": 3500,
+  "schliessen_m": 3000,
+  "weit_m": 3500
+ },
+ "tuerme": [
+  {
+   "name": "Crater Bluff",
+   "lat": -31.337528,
+   "lon": 148.9958169,
+   "z": 1090,
+   "profil": [
+    [
+     0,
+     [
+      [
+       30,
+       1076
+      ],
+      [
+       70,
+       1045
+      ],
+      [
+       105,
+       985
+      ],
+      [
+       132,
+       905
+      ],
+      [
+       155,
+       null
+      ]
+     ]
+    ],
+    [
+     30,
+     [
+      [
+       35,
+       1072
+      ],
+      [
+       80,
+       1040
+      ],
+      [
+       108,
+       985
+      ],
+      [
+       130,
+       922
+      ],
+      [
+       160,
+       null
+      ]
+     ]
+    ],
+    [
+     60,
+     [
+      [
+       30,
+       1072
+      ],
+      [
+       65,
+       1055
+      ],
+      [
+       105,
+       1045
+      ],
+      [
+       132,
+       975
+      ],
+      [
+       165,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       25,
+       1070
+      ],
+      [
+       55,
+       1055
+      ],
+      [
+       112,
+       1052
+      ],
+      [
+       145,
+       975
+      ],
+      [
+       170,
+       null
+      ]
+     ]
+    ],
+    [
+     120,
+     [
+      [
+       25,
+       1070
+      ],
+      [
+       50,
+       1052
+      ],
+      [
+       105,
+       1048
+      ],
+      [
+       135,
+       975
+      ],
+      [
+       160,
+       null
+      ]
+     ]
+    ],
+    [
+     150,
+     [
+      [
+       22,
+       1075
+      ],
+      [
+       48,
+       1048
+      ],
+      [
+       82,
+       1010
+      ],
+      [
+       110,
+       935
+      ],
+      [
+       150,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       25,
+       1078
+      ],
+      [
+       52,
+       1055
+      ],
+      [
+       75,
+       960
+      ],
+      [
+       98,
+       898
+      ],
+      [
+       130,
+       null
+      ]
+     ]
+    ],
+    [
+     210,
+     [
+      [
+       22,
+       1080
+      ],
+      [
+       48,
+       1035
+      ],
+      [
+       68,
+       930
+      ],
+      [
+       98,
+       870
+      ],
+      [
+       140,
+       null
+      ]
+     ]
+    ],
+    [
+     240,
+     [
+      [
+       18,
+       1083
+      ],
+      [
+       36,
+       1015
+      ],
+      [
+       54,
+       895
+      ],
+      [
+       80,
+       862
+      ],
+      [
+       120,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       16,
+       1084
+      ],
+      [
+       31,
+       1015
+      ],
+      [
+       48,
+       900
+      ],
+      [
+       75,
+       868
+      ],
+      [
+       110,
+       null
+      ]
+     ]
+    ],
+    [
+     300,
+     [
+      [
+       18,
+       1083
+      ],
+      [
+       34,
+       1015
+      ],
+      [
+       52,
+       900
+      ],
+      [
+       80,
+       872
+      ],
+      [
+       120,
+       null
+      ]
+     ]
+    ],
+    [
+     330,
+     [
+      [
+       25,
+       1080
+      ],
+      [
+       50,
+       1025
+      ],
+      [
+       74,
+       905
+      ],
+      [
+       102,
+       872
+      ],
+      [
+       140,
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Crater Bluff Ostrand",
+   "lat": -31.337563,
+   "lon": 148.997023,
+   "z": 1068,
+   "profil": [
+    [
+     0,
+     [
+      [
+       20,
+       1060
+      ],
+      [
+       50,
+       1010
+      ],
+      [
+       85,
+       930
+      ],
+      [
+       110,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       10,
+       1064
+      ],
+      [
+       28,
+       990
+      ],
+      [
+       50,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       20,
+       1060
+      ],
+      [
+       45,
+       1000
+      ],
+      [
+       75,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       12,
+       1062
+      ],
+      [
+       30,
+       1048
+      ],
+      [
+       50,
+       1000
+      ],
+      [
+       70,
+       950
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Belougery Spire",
+   "lat": -31.3308102,
+   "lon": 148.999669,
+   "z": 1057,
+   "profil": [
+    [
+     0,
+     [
+      [
+       25,
+       1046
+      ],
+      [
+       48,
+       980
+      ],
+      [
+       78,
+       880
+      ],
+      [
+       100,
+       832
+      ],
+      [
+       130,
+       null
+      ]
+     ]
+    ],
+    [
+     30,
+     [
+      [
+       25,
+       1046
+      ],
+      [
+       48,
+       980
+      ],
+      [
+       78,
+       872
+      ],
+      [
+       100,
+       820
+      ],
+      [
+       130,
+       null
+      ]
+     ]
+    ],
+    [
+     60,
+     [
+      [
+       25,
+       1046
+      ],
+      [
+       48,
+       980
+      ],
+      [
+       78,
+       870
+      ],
+      [
+       100,
+       815
+      ],
+      [
+       130,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       25,
+       1046
+      ],
+      [
+       48,
+       980
+      ],
+      [
+       78,
+       870
+      ],
+      [
+       100,
+       825
+      ],
+      [
+       130,
+       null
+      ]
+     ]
+    ],
+    [
+     120,
+     [
+      [
+       20,
+       1050
+      ],
+      [
+       50,
+       985
+      ],
+      [
+       80,
+       880
+      ],
+      [
+       105,
+       830
+      ],
+      [
+       135,
+       null
+      ]
+     ]
+    ],
+    [
+     150,
+     [
+      [
+       20,
+       1050
+      ],
+      [
+       60,
+       985
+      ],
+      [
+       95,
+       890
+      ],
+      [
+       120,
+       855
+      ],
+      [
+       145,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       15,
+       1048
+      ],
+      [
+       45,
+       985
+      ],
+      [
+       80,
+       920
+      ],
+      [
+       110,
+       null
+      ]
+     ]
+    ],
+    [
+     210,
+     [
+      [
+       12,
+       1048
+      ],
+      [
+       35,
+       990
+      ],
+      [
+       60,
+       940
+      ],
+      [
+       85,
+       null
+      ]
+     ]
+    ],
+    [
+     240,
+     [
+      [
+       12,
+       1048
+      ],
+      [
+       30,
+       1000
+      ],
+      [
+       48,
+       955
+      ],
+      [
+       65,
+       945
+      ],
+      [
+       90,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       12,
+       1048
+      ],
+      [
+       30,
+       1000
+      ],
+      [
+       48,
+       952
+      ],
+      [
+       70,
+       940
+      ],
+      [
+       95,
+       null
+      ]
+     ]
+    ],
+    [
+     300,
+     [
+      [
+       12,
+       1048
+      ],
+      [
+       35,
+       990
+      ],
+      [
+       55,
+       930
+      ],
+      [
+       80,
+       902
+      ],
+      [
+       110,
+       null
+      ]
+     ]
+    ],
+    [
+     330,
+     [
+      [
+       15,
+       1048
+      ],
+      [
+       40,
+       985
+      ],
+      [
+       65,
+       900
+      ],
+      [
+       90,
+       850
+      ],
+      [
+       120,
+       null
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "turm_muster": 0.5,
+ "grat_nachformen": [
+  {
+   "name": "The Breadknife 0",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328508,
+     148.996327,
+     860
+    ],
+    [
+     -31.329278,
+     148.996112,
+     885
+    ],
+    [
+     -31.329731,
+     148.995975,
+     905
+    ],
+    [
+     -31.330085,
+     148.995835,
+     925
+    ],
+    [
+     -31.330728,
+     148.995701,
+     935
+    ],
+    [
+     -31.331318,
+     148.995441,
+     945
+    ],
+    [
+     -31.331546,
+     148.995319,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 1",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328508,
+     148.99634,
+     860
+    ],
+    [
+     -31.329278,
+     148.996125,
+     885
+    ],
+    [
+     -31.329731,
+     148.995988,
+     905
+    ],
+    [
+     -31.330085,
+     148.995848,
+     925
+    ],
+    [
+     -31.330728,
+     148.995715,
+     935
+    ],
+    [
+     -31.331318,
+     148.995454,
+     945
+    ],
+    [
+     -31.331545,
+     148.995332,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 2",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328508,
+     148.996353,
+     860
+    ],
+    [
+     -31.329278,
+     148.996138,
+     885
+    ],
+    [
+     -31.329731,
+     148.996001,
+     905
+    ],
+    [
+     -31.330085,
+     148.995861,
+     925
+    ],
+    [
+     -31.330727,
+     148.995728,
+     935
+    ],
+    [
+     -31.331318,
+     148.995467,
+     945
+    ],
+    [
+     -31.331545,
+     148.995346,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 3",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328508,
+     148.996366,
+     860
+    ],
+    [
+     -31.329278,
+     148.996152,
+     885
+    ],
+    [
+     -31.329731,
+     148.996014,
+     905
+    ],
+    [
+     -31.330085,
+     148.995874,
+     925
+    ],
+    [
+     -31.330727,
+     148.995741,
+     935
+    ],
+    [
+     -31.331318,
+     148.99548,
+     945
+    ],
+    [
+     -31.331545,
+     148.995359,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 4",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328507,
+     148.99638,
+     860
+    ],
+    [
+     -31.329277,
+     148.996165,
+     885
+    ],
+    [
+     -31.329731,
+     148.996027,
+     905
+    ],
+    [
+     -31.330084,
+     148.995887,
+     925
+    ],
+    [
+     -31.330727,
+     148.995754,
+     935
+    ],
+    [
+     -31.331317,
+     148.995493,
+     945
+    ],
+    [
+     -31.331545,
+     148.995372,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 5",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328507,
+     148.996393,
+     860
+    ],
+    [
+     -31.329277,
+     148.996178,
+     885
+    ],
+    [
+     -31.32973,
+     148.99604,
+     905
+    ],
+    [
+     -31.330084,
+     148.995901,
+     925
+    ],
+    [
+     -31.330727,
+     148.995767,
+     935
+    ],
+    [
+     -31.331317,
+     148.995506,
+     945
+    ],
+    [
+     -31.331545,
+     148.995385,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 6",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328507,
+     148.996406,
+     860
+    ],
+    [
+     -31.329277,
+     148.996191,
+     885
+    ],
+    [
+     -31.32973,
+     148.996053,
+     905
+    ],
+    [
+     -31.330084,
+     148.995914,
+     925
+    ],
+    [
+     -31.330727,
+     148.99578,
+     935
+    ],
+    [
+     -31.331317,
+     148.995519,
+     945
+    ],
+    [
+     -31.331544,
+     148.995398,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 7",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328507,
+     148.996419,
+     860
+    ],
+    [
+     -31.329277,
+     148.996204,
+     885
+    ],
+    [
+     -31.32973,
+     148.996067,
+     905
+    ],
+    [
+     -31.330084,
+     148.995927,
+     925
+    ],
+    [
+     -31.330726,
+     148.995793,
+     935
+    ],
+    [
+     -31.331317,
+     148.995533,
+     945
+    ],
+    [
+     -31.331544,
+     148.995411,
+     935
+    ]
+   ]
+  },
+  {
+   "name": "The Breadknife 8",
+   "flanke": 80,
+   "rau": 0.0,
+   "punkte": [
+    [
+     -31.328506,
+     148.996432,
+     860
+    ],
+    [
+     -31.329277,
+     148.996217,
+     885
+    ],
+    [
+     -31.32973,
+     148.99608,
+     905
+    ],
+    [
+     -31.330084,
+     148.99594,
+     925
+    ],
+    [
+     -31.330726,
+     148.995806,
+     935
+    ],
+    [
+     -31.331317,
+     148.995546,
+     945
+    ],
+    [
+     -31.331544,
+     148.995424,
+     935
+    ]
+   ]
+  }
+ ],
+ "wandform": {
+  "nur": [
+   [
+    -31.3283,
+    148.9745,
+    850
+   ],
+   [
+    -31.3345,
+    148.9675,
+    450
+   ]
+  ]
+ },
+ "wegpunkte_berichtigt": {
+  "ROUTE_CRATER_BLUFF_NORTHWEST_RIDGE_NORMAL_ROUTE|Rampen am Nordende der Westwand": [
+   -31.337218,
+   148.995337,
+   940
+  ],
+  "ROUTE_CRATER_BLUFF_NORTHWEST_RIDGE_NORMAL_ROUTE|Unterer Wandgürtel": [
+   -31.337195,
+   148.99543,
+   990
+  ],
+  "ROUTE_CRATER_BLUFF_NORTHWEST_RIDGE_NORMAL_ROUTE|Rinne darüber": [
+   -31.337144,
+   148.995549,
+   1040
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB_DIRECT|Nordwestecke, Einstieg am Rib": [
+   -31.336562,
+   148.995386,
+   900
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB_DIRECT|Ende Seillänge 3": [
+   -31.336784,
+   148.99552,
+   960
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB_DIRECT|Kleines Horn, Schlüsselstelle": [
+   -31.336883,
+   148.995589,
+   1020
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB_DIRECT|Obere Bänder": [
+   -31.337095,
+   148.995684,
+   1060
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB|Einstieg Nordseite": [
+   -31.33605,
+   148.995638,
+   880
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB|Rib von der Nordseite": [
+   -31.336584,
+   148.995762,
+   980
+  ],
+  "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB|Oberer Rib": [
+   -31.336876,
+   148.995833,
+   1045
+  ],
+  "MM_NEU_CRATER_BLUFF_VINTAGE_RIB|Einstieg am Rib, Lage geschätzt": [
+   -31.337871,
+   148.99533,
+   930
+  ],
+  "MM_NEU_CRATER_BLUFF_VINTAGE_RIB|Mitte": [
+   -31.337788,
+   148.995422,
+   990
+  ],
+  "MM_NEU_CRATER_BLUFF_VINTAGE_RIB|Oberer Teil": [
+   -31.337711,
+   148.995519,
+   1045
+  ],
+  "MM_NEU_CRATER_BLUFF_LIEBEN|Weißer Wasserstreifen in der Mitte der Westwand": [
+   -31.33764,
+   148.995016,
+   890
+  ],
+  "MM_NEU_CRATER_BLUFF_LIEBEN|Ende der Einstiegsrinne": [
+   -31.337601,
+   148.995301,
+   930
+  ],
+  "MM_NEU_CRATER_BLUFF_LIEBEN|Verschneidung links": [
+   -31.337562,
+   148.995401,
+   990
+  ],
+  "MM_NEU_CRATER_BLUFF_LIEBEN|Schräger Riss": [
+   -31.337563,
+   148.995507,
+   1040
+  ],
+  "MM_NEU_CRATER_BLUFF_CRUCIFIXION|Rinne oberhalb von Lieben": [
+   -31.337398,
+   148.995317,
+   940
+  ],
+  "MM_NEU_CRATER_BLUFF_CRUCIFIXION|Schräge Linien zum Wulst": [
+   -31.337425,
+   148.995418,
+   1000
+  ],
+  "MM_NEU_CRATER_BLUFF_CRUCIFIXION|30 m Wand": [
+   -31.337442,
+   148.995522,
+   1050
+  ],
+  "MM_NEU_CRATER_BLUFF_ABSTIEG|Wandfuß West": [
+   -31.338298,
+   148.995441,
+   900
+  ],
+  "MM_NEU_CRATER_BLUFF_ABSTIEG|Große Terrasse, Ende Abseilen 4": [
+   -31.338075,
+   148.99565,
+   955
+  ],
+  "MM_NEU_CRATER_BLUFF_ABSTIEG|Terrasse unter dem Wasserfall": [
+   -31.338048,
+   148.995789,
+   1000
+  ],
+  "MM_NEU_CRATER_BLUFF_ABSTIEG|Schlucht Green Glacier": [
+   -31.337903,
+   148.995921,
+   1060
+  ],
+  "MM_NEU_CRATER_BLUFF_NORTH_FACE_ROUTE|Fuß der Nordwand": [
+   -31.336036,
+   148.996221,
+   890
+  ],
+  "MM_NEU_CRATER_BLUFF_NORTH_FACE_ROUTE|Wandmitte": [
+   -31.336506,
+   148.996139,
+   970
+  ],
+  "MM_NEU_CRATER_BLUFF_NORTH_FACE_ROUTE|Ausstiegswand": [
+   -31.336912,
+   148.996068,
+   1045
+  ],
+  "MM_NEU_CRATER_BLUFF_DIAGONAL_ROUTE|Fuß der Nordseite": [
+   -31.336506,
+   148.99685,
+   932
+  ],
+  "MM_NEU_CRATER_BLUFF_DIAGONAL_ROUTE|Schräg nach oben": [
+   -31.336588,
+   148.996588,
+   960
+  ],
+  "MM_NEU_CRATER_BLUFF_DIAGONAL_ROUTE|Obere Nordseite, Umkehrbereich von 1936": [
+   -31.33682,
+   148.996278,
+   1030
+  ],
+  "MM_NEU_CRATER_BLUFF_VERDUN|Schwarze Platten rechts an der Ostwand": [
+   -31.336674,
+   148.997236,
+   939
+  ],
+  "MM_NEU_CRATER_BLUFF_VERDUN|Große Wand": [
+   -31.336842,
+   148.997053,
+   970
+  ],
+  "MM_NEU_CRATER_BLUFF_VERDUN|Obere Wand": [
+   -31.337038,
+   148.996701,
+   1045
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_VERTIGO|Dunkle Wand Mitte Westwand, zwischen Pfeiler und Abseil Gully": [
+   -31.330884,
+   148.999125,
+   960
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_VERTIGO|Markantes Band nach Seillänge 1": [
+   -31.330888,
+   148.999206,
+   975
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_VERTIGO|Platte": [
+   -31.330866,
+   148.999389,
+   1015
+  ],
+  "ROUTE_BELOUGERY_SPIRE_WEST_RIDGE_NORMAL_ROUTE|Großes Westwandband (Halfway Ledge)": [
+   -31.330715,
+   148.998969,
+   940
+  ],
+  "ROUTE_BELOUGERY_SPIRE_WEST_RIDGE_NORMAL_ROUTE|Schmales Querungsband": [
+   -31.330512,
+   148.999389,
+   985
+  ],
+  "ROUTE_BELOUGERY_SPIRE_WEST_RIDGE_NORMAL_ROUTE|Kamin rechts": [
+   -31.330701,
+   148.99944,
+   1020
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_CAUCASUS_CORNER|Fuß der Nordseite": [
+   -31.329263,
+   148.999479,
+   800
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_CAUCASUS_CORNER|Untere Verschneidungen": [
+   -31.330114,
+   148.999598,
+   900
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_CAUCASUS_CORNER|Obere Verschneidungen": [
+   -31.330382,
+   148.999644,
+   990
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_ABSTIEG|Halfway Ledge bei der Abseil Gully": [
+   -31.331305,
+   148.999095,
+   940
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_ABSTIEG|Abseil Gully Mitte": [
+   -31.331041,
+   148.999382,
+   990
+  ],
+  "MM_NEU_BELOUGERY_SPIRE_ABSTIEG|Abseil Gully oben": [
+   -31.330938,
+   148.999486,
+   1030
+  ],
+  "ROUTE_CRATER_BLUFF_EAST_FACE|Fuß der Ostwand": [
+   -31.337226,
+   148.997622,
+   956
+  ],
+  "ROUTE_CRATER_BLUFF_EAST_FACE|Untere Wand": [
+   -31.337156,
+   148.997444,
+   970
+  ],
+  "ROUTE_CRATER_BLUFF_EAST_FACE|Obere Wand": [
+   -31.337267,
+   148.996962,
+   1040
+  ]
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Schatten, Landkarte (Einstieg Cornerstone Rib in OpenStreetMap) und Wandseite der Recherche: jede Linie auf ihre eigene Seite des Turms gelegt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "routen_korrektur": [
+  {
+   "route": "MM_NEU_CRATER_BLUFF_ABSTIEG",
+   "setze": {
+    "verlauf": null
+   }
+  }
+ ],
+ "orte_dazu": [
+  {
+   "art": "ort",
+   "name": "The Breadknife",
+   "lat": -31.3300861,
+   "lon": 148.9958937,
+   "z": 925,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  }
+ ],
+ "namen_umschrift": {
+  "Needle Moutain": "Needle Mountain"
+ }
+}
