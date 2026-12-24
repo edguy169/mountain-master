@@ -43,6 +43,21 @@ def wert_fels(steil,griffe):
     v=np.select([griffe==1,griffe==2,griffe==4,griffe==5],[-2,-1,1,2],0)
     w=np.clip(g+v,1,8)
     return np.where((griffe==5)&(steil>=70),np.where(steil>=83,10,9),w).astype('u1')      # spiegelglatter Fels ab 70 Grad ist frei 9 oder 10 (P128)
+def weg_abschnitte(F,ab,ket,sek,gipfel):
+    """Ein Wanderweg (art 0) in einem schweren Abschnitt bleibt ein Weg. Er gehoert zum leichten Abschnitt direkt davor oder danach. Liegt keiner daneben, bekommt er einen eigenen kurzen Abschnitt,
+    sonst hiesse das letzte Feld am Gipfel wie der Zustieg von der Huette"""
+    hart=lambda j_:max(int(ab[j_].get('fels') or 0),int(ab[j_].get('eis') or 0))>=3;le=[j_ for j_ in range(len(ab)) if not hart(j_) and not ab[j_].get('abseilen')];m=len(ket);sek=np.array(sek);frei=[];schwer=len(le)==0
+    for q in range(m):
+        if F['art'][ket[q]]!=0 or not hart(sek[q]):continue
+        if le and abs((j:=min(le,key=lambda j_:abs(j_-int(sek[q]))))-int(sek[q]))<=1:sek[q]=j
+        else:frei.append(q)
+    if m<=3 and schwer:return ab,sek
+    ende=[]
+    while gipfel and frei and frei[-1]==m-1-len(ende):ende.append(frei.pop())
+    for qs,name in ((frei,'Stück auf dem Weg'),(sorted(ende),'Letzte Meter am Gipfel')):
+        if not qs:continue
+        z=[float(F['z'][ket[q]]) for q in qs];ab=ab+[dict(ab[int(sek[qs[0]])],name=name,von_z=round(min(z)),bis_z=round(max(z)),baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False)];sek[qs]=len(ab)-1
+    return ab,sek
 class Massiv:
     def __init__(s,nr,einheit=None):
         s.K=konfig(nr);s.A=arbeit(nr);s.res=float(s.K['res']);g=json.load(open(s.A+'gitter.json'));s.aff=list(g['ziel']);s.einheit=einheit;s.fen=None
@@ -593,12 +608,7 @@ class Massiv:
                             pf=pf[::-1];ket=ket[:q_]+pf+ket[b_+1:];tk=tk[:q_]+[tk[q_]]*len(pf)+tk[b_+1:];sek=np.r_[sek[:q_],np.full(len(pf),sek[q_]),sek[b_+1:]].astype(sek.dtype);s.umwege=getattr(s,'umwege',0)+1;q_+=len(pf)
                         else:q_=b_+1
                     if suchen:      # bleibt trotzdem ein Wanderweg in einem schweren Abschnitt, gehoert er zum naechsten leichten Abschnitt der Route: er bleibt ein Weg und wird kein Kletterfeld ohne Form
-                        le=[j_ for j_ in range(len(ab)) if not hart(j_) and not ab[j_].get('abseilen')]
-                        wg=[q_ for q_ in range(len(ket)) if F['art'][ket[q_]]==0]
-                        if not le and len(ket)>3 and wg:      # die ganze Route ist schwer, führt aber über ein Stück Wanderweg (oft am Gipfel oder auf einer Gletscherspur): eigener kurzer Abschnitt
-                            zw_=[float(F['z'][ket[q_]]) for q_ in wg];ab=ab+[dict(ab[-1],name='Letzte Meter am Gipfel' if wg==[len(ket)-1] else 'Stück auf dem Weg',von_z=round(min(zw_)),bis_z=round(max(zw_)),baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False)];r['abschnitte']=ab;le=[len(ab)-1]
-                        for q_ in range(len(ket)):
-                            if le and F['art'][ket[q_]]==0 and hart(sek[q_]):sek[q_]=min(le,key=lambda j_:abs(j_-int(sek[q_])))
+                        r['_gipfelende']=bool(eigen(wp[-1][0],wp[-1][1]));ab,sek=weg_abschnitte(F,ab,ket,sek,r['_gipfelende']);r['abschnitte']=ab
                     # Abseilen hat nichts mit der Kletterschwierigkeit zu tun (Nachtrag 2): Abseilstelle ist jeder Abschnitt mit abseilen aus der Recherche und auf Wegen ueber das Gelaende jedes Feld ueber 60 Grad ohne belegten Klettergrad
                     r['_abm']=np.array([bool(ab[j_].get('abseilen')) or (gel and F['steil'][f]>60 and max(ab[j_].get('fels') or 0,ab[j_].get('eis') or 0)<4) for f,j_ in zip(ket,sek)])
                     r['_abm']=abseil_pruefen(ket,sek,r['_abm'])
@@ -657,9 +667,7 @@ class Massiv:
             pk=[wandpunkt(f) for f in neu];vorn=[i_ for i_,t_ in enumerate(tl) if t_<tk[a]];hint=[i_ for i_,t_ in enumerate(tl) if t_>tk[b]]
             r=dict(r);r['_hinweis']=r.get('_hinweis','')+' Die Linie ist geschätzt und lag im Modell auf einer anderen Route. Sie verläuft deshalb in ihren schweren Abschnitten daneben (bis %d m).'%round(max(float(bm.query((float(F['x'][f]),float(F['y'][f]),float(F['z'][f])))[0]) for f in neu))
             k_=ket[:a]+neu+ket[b+1:];sk=np.r_[sek[:a],sj,sek[b+1:]].astype(sek.dtype)
-            hart=lambda j_:max(int(ab[j_].get('fels') or 0),int(ab[j_].get('eis') or 0))>=3;le=[j_ for j_ in range(len(ab)) if not hart(j_) and not ab[j_].get('abseilen')]
-            for i_,f in enumerate(k_):      # ein Wanderweg am Ende (oft am Gipfel) bleibt ein Weg
-                if le and F['art'][f]==0 and hart(sk[i_]):sk[i_]=min(le,key=lambda j_:abs(j_-int(sk[i_])))
+            ab,sk=weg_abschnitte(F,ab,k_,sk,r.get('_gipfelende'));r['abschnitte']=ab      # ein Wanderweg am Ende (oft am Gipfel) bleibt ein Weg
             gel=r.get('verlauf')=='gelaende'
             r['_abm']=np.array([bool(ab[j_].get('abseilen')) or (gel and F['steil'][f]>60 and max(ab[j_].get('fels') or 0,ab[j_].get('eis') or 0)<4) for f,j_ in zip(k_,sk)])
             r['_abm']=abseil_pruefen(k_,sk,r['_abm'])

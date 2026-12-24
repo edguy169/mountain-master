@@ -19,3 +19,16 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgem
 | `bau.py`, Werte auf der Route | Der Wert eines Abschnitts gilt nur, so weit die Steilheit des Felds passt, die schwerste Stelle liegt auf einem steilen Feld | sonst steht auf einem flachen Absatz eine 5 (aus `patagonien`) | ja |
 | `bau.py`, `folgt` | Leichtester Weg und Abstieg sind auch dann Verweise, wenn sie nur die Hälfte ihrer Punkte mit einer Route teilen | bisher nur bei genau gleichen Punkten | ja |
 | `ausschnitt.py`, `MM_PROBE` | Kleiner Ausschnitt zum Ausprobieren | Auftrag (aus `patagonien`) | ja |
+| `form.py`, `retten` | Letzter Versuch auch mit drei Nachbarn, in der ersten Zeile und Spalte einer Kachel wird wie in der Prüfung gemessen | einzelne Felder blieben zu schmal | ja |
+| `bau.py`, `wandstueck` | Springt eine Zeile eines Wandnetzes um mehr als 100 m zu einem anderen Hang, bleibt nur die längere Seite | ein Feld hing ohne Form am Rand | ja |
+| `bau.py`, `steile_wege` | Ein schmales Stück Wanderweg durch einen Hang von 50 bis 60 Grad bleibt Weg | es zählte als Kletterfeld und war dafür zu schmal | ja |
+| `bau.py`, `eisbruch` | Eisbrüche sind auf der ganzen Breite schwer, Eis 3 (aus `khumbu`) | sonst geht man neben der Route zu Fuß hindurch | ja |
+| `bau.py`, `weg_abschnitte` | Ein Wanderweg in einem schweren Abschnitt gehört zum leichten Abschnitt direkt daneben, sonst bekommt er einen eigenen („Letzte Meter am Gipfel“, „Stück auf dem Weg“) | das letzte Feld am Gipfel hieß manchmal wie der Zustieg von der Hütte | ja |
+| `bau.py`, `abseil_pruefen` | Abseilen nur, wo Anfang und Ende übereinander liegen, sonst bleibt davon das steilste Feld | am Breithorn liefen Abseilstellen 300 m zur Seite | ja |
+| `bau.py` | Steht die schwerste Stelle einer Route in einer anderen Einheit, darf sie hier fehlen | zwei Routen am Castor fielen sonst aus der Karte | ja |
+| `bau.py` | Orte mit gleichem Namen gelten nur bis 400 m Abstand als derselbe Ort. Dichte Zwischenpunkte werden gerade verbunden | falsche Ausnahmen, Umwege um Wandnetze | ja |
+| `stueck.py`, `routen_verbinden` | Felder in der Lücke zwischen zwei Einheiten bekommen in schweren Abschnitten den Wert, den ihre Steilheit hergibt | sie blieben Gehgelände | ja |
+| `stueck.py` | Höhe der Nebengipfel im Modell am Gipfelpunkt gemessen | die Prüfung verglich mit einem Nachbarfeld | ja |
+| `packung.py` | Keine negativen Werte beim Packen | Überlauf an Rändern | ja |
+| Konfig | `wegpunkte_korrektur` und `abschnitt_korrektur` mit Grund, die Recherche bleibt unverändert | einzelne Punkte lagen im falschen Tal | ja |
+| `parallel.sh` | Baut kleine Einheiten zu zweit, große allein | 8 GB Speicher | nein |

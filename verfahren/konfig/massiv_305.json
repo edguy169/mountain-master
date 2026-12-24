@@ -62,8 +62,8 @@
   },
   {
    "name": "Fletschhorn",
-   "lat": 46.16778,
-   "lon": 8.00306,
+   "lat": 46.167133,
+   "lon": 8.002527,
    "z": 3985,
    "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_FLETSCHHORN"
   }
@@ -159,6 +159,20 @@
    "lat": 46.1966,
    "lon": 8.0275,
    "grund": "Lage nach OpenStreetMap (Rossbodustaful), die Recherche hatte den Punkt oben am Gletscher"
+  },
+  {
+   "name": "Ostgrat, Übergang von Schnee zu Fels",
+   "z": 3820,
+   "lat": 46.166591,
+   "lon": 8.003296,
+   "grund": "auf die Seite zum Fletschjoch gesetzt, sonst lief die Überschreitung den Aufstiegsgrat zurück und am Gipfel vorbei"
+  },
+  {
+   "name": "Ostgrat, Fels",
+   "z": 3720,
+   "lat": 46.16583,
+   "lon": 8.003763,
+   "grund": "auf die Seite zum Fletschjoch gesetzt, sonst lief die Überschreitung den Aufstiegsgrat zurück und am Gipfel vorbei"
   }
  ],
  "eisbruch_ab_grad": 11,
