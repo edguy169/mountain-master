@@ -1,0 +1,2738 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_TEMPLE",
+ "name": "Mount Temple",
+ "hoehe": 3544,
+ "lat": 51.35109,
+ "lon": -116.20653,
+ "offen": "Höhenraster gibt am Gipfel nur 3522 m, eingetragen sind 3544 m.",
+ "gestein": [
+  {
+   "was": "Unterer Wandteil und unterer Ostgrat",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://www.mountainproject.com/v/east-ridge/106997654"
+  },
+  {
+   "was": "Band über dem Quarzit",
+   "gestein": "Schiefer",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.mountainproject.com/v/east-ridge/106997654"
+  },
+  {
+   "was": "Gipfelaufbau und Black Towers",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://stephabegg.com/?p=7887"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Temple",
+   "lat": 51.35109,
+   "lon": -116.20653,
+   "z": 3544,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.wikipedia.org/wiki/Mount_Temple_(Alberta)"
+  },
+  {
+   "art": "scharte",
+   "name": "Sentinel Pass",
+   "lat": 51.34055,
+   "lon": -116.2219,
+   "z": 2611,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+  },
+  {
+   "art": "ort",
+   "name": "Moraine Lake",
+   "lat": 51.32805,
+   "lon": -116.1819,
+   "z": 1885,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainsforeverybody.com/mount-temple-scramble/"
+  },
+  {
+   "art": "ort",
+   "name": "Lake Annette",
+   "lat": 51.36602,
+   "lon": -116.21024,
+   "z": 1975,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+  },
+  {
+   "art": "markant",
+   "name": "Oberkante der großen Stufe (Big Step)",
+   "lat": 51.35722,
+   "lon": -116.18958,
+   "z": 3038,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Black Towers",
+   "lat": 51.35528,
+   "lon": -116.19458,
+   "z": 3210,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+  },
+  {
+   "art": "lager",
+   "name": "Biwakplatz bei den Türmen (Greenwood-Locke)",
+   "lat": 51.3532,
+   "lon": -116.208,
+   "z": 3230,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+  },
+  {
+   "art": "markant",
+   "name": "Rechte Schwanzflosse des Dolphin-Schneefelds",
+   "lat": 51.3566,
+   "lon": -116.2082,
+   "z": 2550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mount-temples-north-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TEMPLE_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Südwestgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "erstbegeher": "Walter Wilcox, Samuel Allen, Lewis Frissell",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "Class 3 (YDS), Scramble",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moraine Lake",
+     "lat": 51.32805,
+     "lon": -116.1819,
+     "z": 1885,
+     "genau": "belegt"
+    },
+    {
+     "name": "Larch Valley",
+     "lat": 51.33435,
+     "lon": -116.22002,
+     "z": 2414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sentinel Pass",
+     "lat": 51.34055,
+     "lon": -116.2219,
+     "z": 2611,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des Gratanstiegs",
+     "lat": 51.34127,
+     "lon": -116.21942,
+     "z": 2649,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erste Felsstufe",
+     "lat": 51.34276,
+     "lon": -116.21797,
+     "z": 2797,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweite graue Felsstufe (Schlüsselstelle)",
+     "lat": 51.34437,
+     "lon": -116.21405,
+     "z": 3014,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Geröll unter dem Gipfelgrat",
+     "lat": 51.34761,
+     "lon": -116.21159,
+     "z": 3251,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Gratrücken",
+     "lat": 51.34914,
+     "lon": -116.20774,
+     "z": 3442,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg vom Moraine Lake durchs Larch Valley zum Sentinel Pass",
+     "von_z": 1885,
+     "bis_z": 2611,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Geröllpfad und Rinnen rechts vom Grat",
+     "von_z": 2611,
+     "bis_z": 2797,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainsforeverybody.com/mount-temple-scramble/"
+    },
+    {
+     "name": "Gestufte Felsbänder mit Rinnen",
+     "von_z": 2797,
+     "bis_z": 2984,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Zweite graue Felsstufe, hohe Tritte",
+     "von_z": 2984,
+     "bis_z": 3054,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/1546738"
+    },
+    {
+     "name": "Geröll und Steinmänner bis zum Gipfelgrat",
+     "von_z": 3054,
+     "bis_z": 3442,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Gipfelgrat, teils Schnee und Wechten",
+     "von_z": 3442,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mount Temple southwest ridge scramble route Sentinel Pass description",
+    "Mount Temple first ascent 1894 Wilcox Allen Frissell southwest ridge history",
+    "summitpost Mount Temple SW ridge route rock bands crux gully summit"
+   ],
+   "quellen": [
+    "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx",
+    "https://www.wikipedia.org/wiki/Mount_Temple_(Alberta)",
+    "https://fatmap.com/routeid/1546738",
+    "https://mountainsforeverybody.com/mount-temple-scramble/",
+    "https://publications.americanalpineclub.org/articles/12194543401/Rocky-Mountains-of-Canada"
+   ],
+   "offen": "Linie folgt dem Pfad in OpenStreetMap, Abschnittsgrenzen am Raster geschätzt. Class 3 als UIAA I angesetzt. 1894 über den Südwestgrat.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_TEMPLE_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Hans Wittich, Otto Stegmaier",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "IV 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moraine-Lake-Straße, Einstieg in die Lawinenrinne",
+     "lat": 51.35561,
+     "lon": -116.16427,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 51.35944,
+     "lon": -116.18417,
+     "z": 2529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechter Gratteil vor der großen Stufe",
+     "lat": 51.35722,
+     "lon": -116.18708,
+     "z": 2848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der großen Stufe (Big Step)",
+     "lat": 51.35722,
+     "lon": -116.18958,
+     "z": 3038,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Black Towers",
+     "lat": 51.35528,
+     "lon": -116.19458,
+     "z": 3210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus den Black Towers",
+     "lat": 51.3528,
+     "lon": -116.2006,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lawinenrinne und Hänge zum Gratfuß",
+     "von_z": 1906,
+     "bis_z": 2529,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+    },
+    {
+     "name": "Erste lose Rinne und Band um den Grat",
+     "von_z": 2529,
+     "bis_z": 2629,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+    },
+    {
+     "name": "Gratrücken aus Quarzit mit kurzer Stufe",
+     "von_z": 2629,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+    },
+    {
+     "name": "Big Step, vier Seillängen (25, 50, 20, 25 m), Kamin zum Schluss",
+     "von_z": 2850,
+     "bis_z": 3038,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+    },
+    {
+     "name": "Gehgelände und Schieferband über der Stufe",
+     "von_z": 3038,
+     "bis_z": 3210,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106997654"
+    },
+    {
+     "name": "Black Towers, Quergang und Rinnen nach links",
+     "von_z": 3210,
+     "bis_z": 3350,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+    },
+    {
+     "name": "Gipfelgletscher mit Spalten und Eiswechte",
+     "von_z": 3350,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mount Temple East Ridge route Big Step black towers pitches description",
+    "Mount Temple East Ridge first ascent 1931 Wittich Stegmaier",
+    "Mount Temple East Ridge Fifty Classic Climbs Aemmer 1931 first ascent guides Big Step"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/route/319166/east-ridge-iv-5-7.html",
+    "https://www.mountainproject.com/v/east-ridge/106997654",
+    "https://lamountaineers.org/NAC/browserf/climbs/templemt/beta.htm",
+    "https://www.mountainproject.com/area/106997567/mt-temple"
+   ],
+   "offen": "Grat am Höhenraster nachgezogen. Höhen von Big Step und Black Towers geschätzt. Lage der Straße am Einstieg geschätzt. Eine Variante über die unteren Pfeiler (Direct East Ridge) ist nicht eigens erfasst.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_TEMPLE_NORTH_FACE",
+   "name": "Greenwood-Locke (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "Brian Greenwood, Charlie Locke",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "NCCS IV F7 A2 (1966), heute V 5.8 A2, frei 5.10+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll und Moräne unter der Nordwand",
+     "lat": 51.3608,
+     "lon": -116.2075,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Schwanzflosse des Dolphin-Schneefelds",
+     "lat": 51.3566,
+     "lon": -116.2082,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langes schräges Band unter dem Pfeiler",
+     "lat": 51.3549,
+     "lon": -116.209,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsrippe",
+     "lat": 51.3546,
+     "lon": -116.2085,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Felsrippe mit Türmen",
+     "lat": 51.3532,
+     "lon": -116.208,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Thank-God-Band unter der Gipfelwand",
+     "lat": 51.3524,
+     "lon": -116.2088,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Nordwestgrat",
+     "lat": 51.351,
+     "lon": -116.2078,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Schneerinne ins Dolphin-Schneefeld",
+     "von_z": 2125,
+     "bis_z": 2550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Querung zum oberen Eisfeld, nasser Kamin und graue Platten",
+     "von_z": 2550,
+     "bis_z": 2800,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Geröllband, rund 60 m Querung zum Pfeiler",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Felsrippe, mehrere Seillängen um 5.6",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Steiler oberer Teil, lange Platte und steile Ecke (Schlüsselstelle)",
+     "von_z": 3100,
+     "bis_z": 3230,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Türme, Ice Hose und brüchige Kamine",
+     "von_z": 3230,
+     "bis_z": 3360,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Thank-God-Band nach rechts mit Kiesrinne",
+     "von_z": 3360,
+     "bis_z": 3460,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106997577/greenwood-locke"
+    },
+    {
+     "name": "Fauler Schnee und Fels, Grat zum Gipfel",
+     "von_z": 3460,
+     "bis_z": 3544,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-temples-north-face/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Greenwood-Locke Mount Temple north face route description pitches Dolphin",
+    "Greenwood-Locke Temple trip report headwall Thank God ledge Ice Hose pitches",
+    "Greenwood Locke 1966 Mount Temple first ascent gripped history Brian Greenwood Charlie Locke"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-temples-north-face/",
+    "https://www.mountainproject.com/route/106997577/greenwood-locke",
+    "https://summitpost.org/greenwood-locke/223407"
+   ],
+   "offen": "Reihenfolge der Stellen aus den Quellen, Lage in der Wand und Höhen geschätzt. 3. und 4. August 1966. Freier Grad nach Mountain Project.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_TEMPLE_GREENWOODJONES_ROUTE",
+   "name": "Greenwood-Jones (Nordostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": "Brian Greenwood, Jim Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V 5.8 A1 (SummitPost), auch 5.10",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ausgang des Sphinx-Kessels",
+     "lat": 51.3613,
+     "lon": -116.1975,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm der Quarzitrippe",
+     "lat": 51.3588,
+     "lon": -116.1975,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Freistehender Quarzitturm und grünes Schieferband",
+     "lat": 51.3569,
+     "lon": -116.1985,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der oberen Kalkwand",
+     "lat": 51.356,
+     "lon": -116.199,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische unter dem Gratende",
+     "lat": 51.3535,
+     "lon": -116.1993,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostrand des Gipfelgletschers am Ostgrat",
+     "lat": 51.3528,
+     "lon": -116.2006,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Unterer Felsgürtel (nasse Verschneidung) und Geröll nach rechts",
+     "von_z": 2350,
+     "bis_z": 2600,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Quarzitrippe, rund 12 Seillängen bis 5.7",
+     "von_z": 2600,
+     "bis_z": 3000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Schieferband, Querung 40 m und lose Rinne",
+     "von_z": 3000,
+     "bis_z": 3150,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Kalkwand mit Risskante, Dach und Turm",
+     "von_z": 3150,
+     "bis_z": 3290,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Ausstiegsseillängen aus der Nische (Riss und Kamin)",
+     "von_z": 3290,
+     "bis_z": 3320,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Oberer Grat aus Black-Towers-Kalk",
+     "von_z": 3320,
+     "bis_z": 3350,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    },
+    {
+     "name": "Gipfelgrat wie beim Ostgrat",
+     "von_z": 3350,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-greenwood-jones/539972"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Greenwood-Jones Mount Temple 1969 first ascent route description",
+    "Greenwood-Jones Mount Temple winter ascent Slawinski buttress headwall",
+    "Temple Greenwood-Jones trip report quartzite rib pitches Black Towers exit"
+   ],
+   "quellen": [
+    "https://summitpost.org/north-face-greenwood-jones/539972",
+    "https://www.mountainproject.com/route/107672196/greenwood-jones",
+    "https://alpinist.com/?p=55408"
+   ],
+   "offen": "Rippe zwischen Nordwand und Sphinx-Wand, Lage am Raster geschätzt. Grade schwanken je Quelle (5.9 bis 5.10).",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_TEMPLE_LOWES_ROUTE_NORTH_FACE",
+   "name": "Lowe-Route (Nordgrat der Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "George Lowe, Jeff Lowe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll und Moräne unter der Nordwand",
+     "lat": 51.3608,
+     "lon": -116.2075,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippe links der Gipfelwand",
+     "lat": 51.3585,
+     "lon": -116.2035,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fluchtband am Nordgrat",
+     "lat": 51.3563,
+     "lon": -116.2038,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teilung der Rippe",
+     "lat": 51.3549,
+     "lon": -116.2042,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Eisbruch links oben",
+     "lat": 51.353,
+     "lon": -116.2048,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf"
+    },
+    {
+     "name": "Sockel zur Rippe",
+     "von_z": 2125,
+     "bis_z": 2520,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+    },
+    {
+     "name": "Untere Nordrippe",
+     "von_z": 2520,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+    },
+    {
+     "name": "Obere Rippe bis unter die Seracs",
+     "von_z": 2900,
+     "bis_z": 3330,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-elzinga-miller/527548"
+    },
+    {
+     "name": "Ausstieg durch Eisbruch zum Gipfel",
+     "von_z": 3330,
+     "bis_z": 3544,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Jeff Lowe Mike Weis 1970 Mount Temple north face Lowe route couloir headwall",
+    "Temple north face Lowe route 1970 George Lowe north ridge Elzinga-Miller headwall escape ledge",
+    "Mount Temple North Face 1970 George and Jeff Lowe American Alpine Journal 1971 new route"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20229-234%20Connor%20N%20America.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%20206-209%20North%20America.pdf",
+    "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009",
+    "https://summitpost.org/north-face-elzinga-miller/527548",
+    "https://climber.co.uk/news/jeff-lowe-passes"
+   ],
+   "offen": "Grad in keiner Quelle gefunden, Feldwerte und Linie geschätzt. Das Alpine Journal nennt George und Jeff Lowe (sie vollendeten den Versuch von Abrons, Eberl und Roberts 1969), climber.co.uk nennt Jeff Lowe, bei anderen auch Mike Weis als Partner.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_ELZINGA_MILLER",
+   "name": "Elzinga-Miller",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": "Elzinga, Miller (Vornamen nicht gefunden)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "IV 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll und Moräne unter der Nordwand",
+     "lat": 51.3608,
+     "lon": -116.2075,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Dolphin-Couloir",
+     "lat": 51.358,
+     "lon": -116.2062,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten und Ecken links oben",
+     "lat": 51.3563,
+     "lon": -116.2052,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markanter Kamin",
+     "lat": 51.3552,
+     "lon": -116.2045,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat unter den Seracs",
+     "lat": 51.3532,
+     "lon": -116.2046,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehänge links vom Grat",
+     "lat": 51.3516,
+     "lon": -116.2025,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-elzinga-miller/527548"
+    },
+    {
+     "name": "Dolphin-Couloir",
+     "von_z": 2125,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-elzinga-miller/527548"
+    },
+    {
+     "name": "Flache Platten und Ecken",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-elzinga-miller/527548"
+    },
+    {
+     "name": "Markanter Kamin zum Nordgrat",
+     "von_z": 3050,
+     "bis_z": 3280,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-elzinga-miller/527548"
+    },
+    {
+     "name": "Heute meist Querung auf Schieferband nach links und Schneehänge",
+     "von_z": 3280,
+     "bis_z": 3544,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/north-face-elzinga-miller/527548",
+    "https://publications.americanalpineclub.org/articles/13201216120",
+    "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+   ],
+   "offen": "Leichtester Weg durch die Nordwand. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_STRINGING_UP_THE_LIGHTS",
+   "name": "Stringing Up the Lights",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2021,
+   "erstbegeher": "Chris Petrauskas, Taylor Sullivan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1200 m WI4+ M3+ R",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll und Moräne unter der Nordwand",
+     "lat": 51.3608,
+     "lon": -116.2075,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolphin-Schneefeld, obere linke Ecke",
+     "lat": 51.3563,
+     "lon": -116.2068,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgürtel und kleines Schneefeld",
+     "lat": 51.3555,
+     "lon": -116.2062,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne in der Gipfelwand",
+     "lat": 51.3541,
+     "lon": -116.2063,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zwischen den Seracs",
+     "lat": 51.3524,
+     "lon": -116.2065,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    },
+    {
+     "name": "Dolphin-Couloir mit gemischten Stufen",
+     "von_z": 2125,
+     "bis_z": 2720,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    },
+    {
+     "name": "Steiler Felsgürtel M3+",
+     "von_z": 2720,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    },
+    {
+     "name": "Dünnes Eis am brüchigen Kalkband",
+     "von_z": 2900,
+     "bis_z": 3050,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    },
+    {
+     "name": "Eis- und Mixedrinne durch die Gipfelwand, WI4+",
+     "von_z": 3050,
+     "bis_z": 3400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    },
+    {
+     "name": "Seracs und Spalten zum Gipfel",
+     "von_z": 3400,
+     "bis_z": 3544,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216120"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216120",
+    "https://explorersweb.com/new-canadian-rockies-ice-climb/"
+   ],
+   "offen": "Verlauf in Worten belegt, Linie auf dem Raster geschätzt. Fels nach M-Grad angesetzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_SPHINX_FACE",
+   "name": "Sphinx-Wand (Robinson-Orvig)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1998,
+   "erstbegeher": "Ward Robinson, Rob Orvig",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kessel unter der Sphinx-Wand",
+     "lat": 51.3619,
+     "lon": -116.1952,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Sphinx-Wand",
+     "lat": 51.3582,
+     "lon": -116.195,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Sphinx-Wand",
+     "lat": 51.3569,
+     "lon": -116.1955,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Ostgrat",
+     "lat": 51.3552,
+     "lon": -116.1962,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostrand des Gipfelgletschers am Ostgrat",
+     "lat": 51.3528,
+     "lon": -116.2006,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=24563"
+    },
+    {
+     "name": "Untere Sphinx-Wand",
+     "von_z": 2400,
+     "bis_z": 2750,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=24563"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2750,
+     "bis_z": 3260,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=24563"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "von_z": 3260,
+     "bis_z": 3350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=24563"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3350,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=24563"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://gripped.com/?p=24563",
+    "https://alpinist.com/features/lion-in-winter-mt-temples-north-face/"
+   ],
+   "offen": "Nur Wand, Jahr und Erstbegeher belegt. Linie und Feldwerte geschätzt, Grad nicht gefunden.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_SQUASHED_BONES",
+   "name": "Squashed Bones (Ostnordostpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Rob Owens und Partner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "IV 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll Richtung Aemmer-Couloir",
+     "lat": 51.3713,
+     "lon": -116.191,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostnordostpfeilers",
+     "lat": 51.3599,
+     "lon": -116.1915,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": 51.3571,
+     "lon": -116.1925,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Black Towers",
+     "lat": 51.35528,
+     "lon": -116.19458,
+     "z": 3210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus den Black Towers",
+     "lat": 51.3528,
+     "lon": -116.2006,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117956702/squashed-bones"
+    },
+    {
+     "name": "Schmutzige Bänder und schräge Rinne",
+     "von_z": 2350,
+     "bis_z": 2720,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117956702/squashed-bones"
+    },
+    {
+     "name": "Pfeiler, 6 bis 10 Seillängen bis 5.8",
+     "von_z": 2720,
+     "bis_z": 3050,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200227101/North-America-Canada-Canadian-Rockies-Mt-Temple-East-Northeast-Buttress-Squashed-Bones"
+    },
+    {
+     "name": "Bänder nach links zum Ostgrat",
+     "von_z": 3050,
+     "bis_z": 3210,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117956702/squashed-bones"
+    },
+    {
+     "name": "Black Towers",
+     "von_z": 3210,
+     "bis_z": 3350,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200227101/North-America-Canada-Canadian-Rockies-Mt-Temple-East-Northeast-Buttress-Squashed-Bones"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3350,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200227101/North-America-Canada-Canadian-Rockies-Mt-Temple-East-Northeast-Buttress-Squashed-Bones"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200227101/North-America-Canada-Canadian-Rockies-Mt-Temple-East-Northeast-Buttress-Squashed-Bones",
+    "https://www.mountainproject.com/route/117956702/squashed-bones"
+   ],
+   "offen": "Im American Alpine Journal 2002 veröffentlicht, das Jahr der Begehung nennt die Fundstelle nicht. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_BLANCHARD_BUHLER",
+   "name": "Blanchard-Buhler (Winterweg in der Nordostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Barry Blanchard, Carlos Buhler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sockel der Nordostwand",
+     "lat": 51.3632,
+     "lon": -116.1935,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 51.3602,
+     "lon": -116.1935,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 51.3569,
+     "lon": -116.194,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt am Ostgrat unter den Black Towers",
+     "lat": 51.35528,
+     "lon": -116.19458,
+     "z": 3210,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618401/North-America-Canada-Canadian-Rockies-Mount-Temple-North-Face-in-Winter"
+    },
+    {
+     "name": "Untere Wand im Winter",
+     "von_z": 2350,
+     "bis_z": 2650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618401/North-America-Canada-Canadian-Rockies-Mount-Temple-North-Face-in-Winter"
+    },
+    {
+     "name": "Obere Wand zum Ostgrat",
+     "von_z": 2650,
+     "bis_z": 3210,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198618401/North-America-Canada-Canadian-Rockies-Mount-Temple-North-Face-in-Winter"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198618401/North-America-Canada-Canadian-Rockies-Mount-Temple-North-Face-in-Winter"
+   ],
+   "offen": "Endet unter den Black Towers am Ostgrat. Bericht 1986 (16. bis 18. März), Jahr der Begehung nicht genannt. Linie und Werte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_EASTBURN_BURNS",
+   "name": "Eastburn-Burns (Zentralpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "erstbegeher": "Eastburn, Burns (Vornamen nicht gefunden)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll und Moräne unter der Nordwand",
+     "lat": 51.3608,
+     "lon": -116.2075,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Zentralpfeilers",
+     "lat": 51.3588,
+     "lon": -116.2012,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte",
+     "lat": 51.3569,
+     "lon": -116.2015,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teilung unter dem Gipfelgletscher",
+     "lat": 51.3535,
+     "lon": -116.2025,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+    },
+    {
+     "name": "Sockel des Pfeilers",
+     "von_z": 2125,
+     "bis_z": 2500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+    },
+    {
+     "name": "Zentralpfeiler",
+     "von_z": 2500,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 3250,
+     "bis_z": 3544,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://cascadeclimbers.com/forum/topic/65820-tr-mount-temple-north-face-central-pillar-462009"
+   ],
+   "offen": "Nur Name, Jahr und Lage links der Lowe-Route belegt. Linie und Werte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_ICARUS_BUTTRESS",
+   "name": "Icarus Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2008,
+   "erstbegeher": "Raphael Slawinski, Eamonn Walsh",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1000 m 5.11-",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll und Moräne unter der Nordwand",
+     "lat": 51.3608,
+     "lon": -116.2075,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Icarus-Pfeilers",
+     "lat": 51.358,
+     "lon": -116.2115,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte",
+     "lat": 51.3549,
+     "lon": -116.2112,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil des Icarus-Pfeilers",
+     "lat": 51.353,
+     "lon": -116.2105,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/new-canadian-rockies-ice-climb/"
+    },
+    {
+     "name": "Sockel",
+     "von_z": 2125,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/new-canadian-rockies-ice-climb/"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 2450,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/new-canadian-rockies-ice-climb/"
+    },
+    {
+     "name": "Oberer Pfeiler bis 5.11-",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216440"
+    },
+    {
+     "name": "Ausstieg und Gipfeleis",
+     "von_z": 3250,
+     "bis_z": 3544,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/new-canadian-rockies-ice-climb/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216440",
+    "https://explorersweb.com/new-canadian-rockies-ice-climb/"
+   ],
+   "offen": "Lage innerhalb der Nordwand nicht gefunden, Linie im rechten Wandteil geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_NORTHWEST_BUTTRESS",
+   "name": "Nordwestpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Dane Steadman, Ryan Richardson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1200 m 5.11-",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lake Annette",
+     "lat": 51.36602,
+     "lon": -116.21024,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Geröll unter dem Westrand",
+     "lat": 51.3598,
+     "lon": -116.215,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "lat": 51.3574,
+     "lon": -116.2148,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechter Grat über dem unteren Pfeiler",
+     "lat": 51.3546,
+     "lon": -116.214,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Nordwestpfeilers",
+     "lat": 51.3527,
+     "lon": -116.2115,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lake Annette über Geröll und Moräne",
+     "von_z": 1975,
+     "bis_z": 2240,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216440"
+    },
+    {
+     "name": "Lose Quarzitkanten",
+     "von_z": 2240,
+     "bis_z": 2550,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216440"
+    },
+    {
+     "name": "Quarzitrisse und Kamine",
+     "von_z": 2550,
+     "bis_z": 2950,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216440"
+    },
+    {
+     "name": "Langer waagrechter Grat und oberer Pfeiler bis 5.11-",
+     "von_z": 2950,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216440"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3300,
+     "bis_z": 3544,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216440"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216440"
+   ],
+   "offen": "Bericht im American Alpine Journal, Jahr nicht in der Fundstelle. Westrand der Wand, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "erstbegeher": "Walter Wilcox, Samuel Allen, Lewis Frissell",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "Class 3 (YDS), Scramble",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moraine Lake",
+     "lat": 51.32805,
+     "lon": -116.1819,
+     "z": 1885,
+     "genau": "belegt"
+    },
+    {
+     "name": "Larch Valley",
+     "lat": 51.33435,
+     "lon": -116.22002,
+     "z": 2414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sentinel Pass",
+     "lat": 51.34055,
+     "lon": -116.2219,
+     "z": 2611,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des Gratanstiegs",
+     "lat": 51.34127,
+     "lon": -116.21942,
+     "z": 2649,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erste Felsstufe",
+     "lat": 51.34276,
+     "lon": -116.21797,
+     "z": 2797,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweite graue Felsstufe (Schlüsselstelle)",
+     "lat": 51.34437,
+     "lon": -116.21405,
+     "z": 3014,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Geröll unter dem Gipfelgrat",
+     "lat": 51.34761,
+     "lon": -116.21159,
+     "z": 3251,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Gratrücken",
+     "lat": 51.34914,
+     "lon": -116.20774,
+     "z": 3442,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg vom Moraine Lake durchs Larch Valley zum Sentinel Pass",
+     "von_z": 1885,
+     "bis_z": 2611,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Geröllpfad und Rinnen rechts vom Grat",
+     "von_z": 2611,
+     "bis_z": 2797,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainsforeverybody.com/mount-temple-scramble/"
+    },
+    {
+     "name": "Gestufte Felsbänder mit Rinnen",
+     "von_z": 2797,
+     "bis_z": 2984,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Zweite graue Felsstufe, hohe Tritte",
+     "von_z": 2984,
+     "bis_z": 3054,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/1546738"
+    },
+    {
+     "name": "Geröll und Steinmänner bis zum Gipfelgrat",
+     "von_z": 3054,
+     "bis_z": 3442,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Gipfelgrat, teils Schnee und Wechten",
+     "von_z": 3442,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx",
+    "https://www.wikipedia.org/wiki/Mount_Temple_(Alberta)",
+    "https://fatmap.com/routeid/1546738",
+    "https://mountainsforeverybody.com/mount-temple-scramble/",
+    "https://publications.americanalpineclub.org/articles/12194543401/Rocky-Mountains-of-Canada"
+   ],
+   "offen": "Gleiche Linie wie der Südwestgrat.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_TEMPLE_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TEMPLE_ABSTIEG",
+   "name": "Abstieg (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "erstbegeher": "Walter Wilcox, Samuel Allen, Lewis Frissell",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "Class 3 (YDS), Scramble",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moraine Lake",
+     "lat": 51.32805,
+     "lon": -116.1819,
+     "z": 1885,
+     "genau": "belegt"
+    },
+    {
+     "name": "Larch Valley",
+     "lat": 51.33435,
+     "lon": -116.22002,
+     "z": 2414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sentinel Pass",
+     "lat": 51.34055,
+     "lon": -116.2219,
+     "z": 2611,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des Gratanstiegs",
+     "lat": 51.34127,
+     "lon": -116.21942,
+     "z": 2649,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erste Felsstufe",
+     "lat": 51.34276,
+     "lon": -116.21797,
+     "z": 2797,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweite graue Felsstufe (Schlüsselstelle)",
+     "lat": 51.34437,
+     "lon": -116.21405,
+     "z": 3014,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Geröll unter dem Gipfelgrat",
+     "lat": 51.34761,
+     "lon": -116.21159,
+     "z": 3251,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Gratrücken",
+     "lat": 51.34914,
+     "lon": -116.20774,
+     "z": 3442,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Temple",
+     "lat": 51.35109,
+     "lon": -116.20653,
+     "z": 3544,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg vom Moraine Lake durchs Larch Valley zum Sentinel Pass",
+     "von_z": 1885,
+     "bis_z": 2611,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Geröllpfad und Rinnen rechts vom Grat",
+     "von_z": 2611,
+     "bis_z": 2797,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainsforeverybody.com/mount-temple-scramble/"
+    },
+    {
+     "name": "Gestufte Felsbänder mit Rinnen",
+     "von_z": 2797,
+     "bis_z": 2984,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Zweite graue Felsstufe, hohe Tritte",
+     "von_z": 2984,
+     "bis_z": 3054,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/1546738"
+    },
+    {
+     "name": "Geröll und Steinmänner bis zum Gipfelgrat",
+     "von_z": 3054,
+     "bis_z": 3442,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    },
+    {
+     "name": "Gipfelgrat, teils Schnee und Wechten",
+     "von_z": 3442,
+     "bis_z": 3544,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://parks.canada.ca/pn-np/ab/banff/activ/randonee-hiking/~/-/media/65ea0cc4276849ceade9b8f7a5d5402b.ashx",
+    "https://www.wikipedia.org/wiki/Mount_Temple_(Alberta)",
+    "https://fatmap.com/routeid/1546738",
+    "https://mountainsforeverybody.com/mount-temple-scramble/",
+    "https://publications.americanalpineclub.org/articles/12194543401/Rocky-Mountains-of-Canada"
+   ],
+   "offen": "Üblicher Abstieg, gleiche Linie wie der Südwestgrat, Wegpunkte in Aufstiegsrichtung. Ohne Abseilen.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_TEMPLE_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
