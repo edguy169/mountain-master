@@ -1,0 +1,210 @@
+{
+ "nr": 60,
+ "name": "Ben Nevis und Glencoe",
+ "ordner": "massiv_60_ben_nevis_und_glencoe",
+ "stueck": "56.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  60,
+  61
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "grossbritannien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1200,
+ "schneegrenze": 1900,
+ "hauptwind_grad": 250,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Ben Nevis",
+   "lat": 56.79689,
+   "lon": -5.00368,
+   "z": 1345,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS",
+   "suche_m": 150
+  },
+  {
+   "name": "Buachaille Etive Mòr",
+   "lat": 56.64623,
+   "lon": -4.90033,
+   "z": 1022,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_punkte": [
+  {
+   "name": "P1",
+   "lat": 56.815,
+   "lon": -5.088,
+   "art": "tal"
+  },
+  {
+   "name": "P2",
+   "lat": 56.84,
+   "lon": -5.035,
+   "art": "tal"
+  },
+  {
+   "name": "P3",
+   "lat": 56.836,
+   "lon": -4.992,
+   "art": "tal"
+  },
+  {
+   "name": "P4",
+   "lat": 56.8,
+   "lon": -4.972,
+   "art": "pass"
+  },
+  {
+   "name": "P5",
+   "lat": 56.772,
+   "lon": -4.955,
+   "art": "tal"
+  },
+  {
+   "name": "P6",
+   "lat": 56.748,
+   "lon": -4.935,
+   "art": "pass"
+  },
+  {
+   "name": "P7",
+   "lat": 56.713,
+   "lon": -4.955,
+   "art": "tal"
+  },
+  {
+   "name": "P8",
+   "lat": 56.684,
+   "lon": -4.908,
+   "art": "pass"
+  },
+  {
+   "name": "P9",
+   "lat": 56.672,
+   "lon": -4.885,
+   "art": "tal"
+  },
+  {
+   "name": "P10",
+   "lat": 56.652,
+   "lon": -4.845,
+   "art": "tal"
+  },
+  {
+   "name": "P11",
+   "lat": 56.63,
+   "lon": -4.845,
+   "art": "tal"
+  },
+  {
+   "name": "P12",
+   "lat": 56.612,
+   "lon": -4.915,
+   "art": "tal"
+  },
+  {
+   "name": "P13",
+   "lat": 56.608,
+   "lon": -4.955,
+   "art": "tal"
+  },
+  {
+   "name": "P14",
+   "lat": 56.64,
+   "lon": -4.948,
+   "art": "pass"
+  },
+  {
+   "name": "P15",
+   "lat": 56.668,
+   "lon": -4.957,
+   "art": "tal"
+  },
+  {
+   "name": "P16",
+   "lat": 56.686,
+   "lon": -4.962,
+   "art": "pass"
+  },
+  {
+   "name": "P17",
+   "lat": 56.708,
+   "lon": -5.0,
+   "art": "tal"
+  },
+  {
+   "name": "P18",
+   "lat": 56.733,
+   "lon": -5.062,
+   "art": "tal"
+  },
+  {
+   "name": "P19",
+   "lat": 56.748,
+   "lon": -5.05,
+   "art": "pass"
+  },
+  {
+   "name": "P20",
+   "lat": 56.772,
+   "lon": -5.04,
+   "art": "tal"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "folgt_route": {
+  "ROUTE_BEN_NEVIS_MOUNTAIN_TRACK": null,
+  "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR_LEICHTESTER_WEG": null
+ },
+ "orte_korrektur": {
+  "Lagangarbh (SMC-Hütte)": {
+   "lat": 56.66165,
+   "lon": -4.90426,
+   "z": 277
+  }
+ },
+ "wegpunkte_grund": "Hütte nach der Landkarte (OpenStreetMap)",
+ "routen_korrektur": {
+  "ROUTE_BEN_NEVIS_MOUNTAIN_TRACK": {
+   "gleich_wie": null
+  },
+  "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR_LEICHTESTER_WEG": {
+   "gleich_wie": null
+  }
+ },
+ "offen_punkte": [
+  "Annahme. Die Grenze ist von Hand durch die Täler gelegt, weil die Rechnung von selbst nur den Ben Nevis nahm und der Buachaille Etive Mòr draußen lag. Das Stück reicht vom Ben Nevis über die Mamores und Kinlochleven bis zum Buachaille Etive Mòr und hat 118 km² statt 294 km² in der Liste. Bei Kinlochleven ist es nur ein schmaler Streifen. Aonach Eagach und Bidean nam Bian liegen nicht darin, dort gibt es keine Ziele.",
+  "Annahme. Der Laserscan deckt nur 43 Prozent des Stücks, der Rest sind 30-m-Höhen. Die Nordseite des Ben Nevis kommt aus den groben Höhen und ist deshalb zu rund, Grate und Rinnen sind dort nur angedeutet. Später nachsehen, ob es für Schottland feinere freie Höhen gibt.",
+  "Annahme. Alle Linien hat das Programm selbst gelegt, die Lagen in der Nordwand des Ben Nevis und am Buachaille bleiben geschätzt (im Mittel 91 m verschoben).",
+  "Annahme. Die Hütte Lagangarbh lag 326 m neben der Landkarte und ist dorthin gesetzt.",
+  "Annahme. In der Recherche verweisen Mountain Track und Leichtester Weg am Ben Nevis gegenseitig aufeinander, ebenso Leichtester Weg und Abstieg am Buachaille. Mountain Track und der leichteste Weg am Buachaille haben jetzt die eigene Linie, die anderen folgen ihnen.",
+  "Annahme. Gestein für das ganze Stück Andesit, fest (Ben Nevis laut Recherche Andesit und Granit, Buachaille Rhyolith). Baumgrenze 1200 m und Schneegrenze 1900 m sind nach der Breite geschätzt, in Schottland liegt die Baumgrenze eher bei 600 m.",
+  "Hinweis. Die Carn Mòr Dearg Arête geht zwischendurch 160 m bergab, das ist am Berg auch so."
+ ]
+}

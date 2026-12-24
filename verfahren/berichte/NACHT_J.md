@@ -11,6 +11,8 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 68.1 Montserrat | 64 km² | 36.095 | 7, 1 | 9,1 | ja, ja | 6 Routen | Wände sind im Gelände niedriger als in der Recherche, die Abschnitte entsprechend gestaucht. Neue Höhenquelle Katalonien (2 m) |
 | 153.1 Sierra Nevada | 93 km² | 28.556 | 5, 2 | 8,9 | ja, ja | 2 Routen, 2 Hütten und Pässe | Refugio de la Caldera und die Route von 1951 geschätzt (später nachsehen) |
 | 69.1 Picos de Europa | 152 km² | 90.669 | 27, 4 | 26,0 | ja, ja | 27 Routen (Naranjo stand 130 m daneben), 2 Orte | Verlauf in den Wänden geschätzt. Torre Cerredo Westwand, welche Route links liegt, ist unklar (später nachsehen) |
+| 56.1 Ben Nevis und Glencoe | 118 km² | 26.872 | 22, 3 | 10,4 | ja, ja | 1 Hütte | Nordseite des Ben Nevis nur aus 30-m-Höhen und zu rund, dort fehlt der Laserscan. Linien vom Programm, geschätzt |
+| 90.1 Romsdal | 119 km² | 60.621 | 15, 4 | 20,2 | ja, ja | 0 | Linien der Trollwand vom Programm, eng beieinander und geschätzt. Baltica läuft ein Stück quer (später nachsehen) |
 
 ## Hängt
 

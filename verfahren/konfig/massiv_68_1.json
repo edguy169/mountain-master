@@ -33,7 +33,7 @@
  },
  "gestein": {
   "standard": "Konglomerat",
-  "fest": 2,
+  "fest": 0,
   "flaechen": []
  },
  "gipfel": [
@@ -307,5 +307,6 @@
   "Annahme. Baumgrenze 2600 m und Schneegrenze 3500 m sind nach der Breite geschätzt, beide liegen weit über dem Berg. Gletscher gibt es keine.",
   "Später nachsehen. Welche der beiden Aeri-Routen links und welche rechts liegt, ist nicht belegt. Easy Rider beginnt wie in der Recherche etwas nördlicher und endet bei der Roca 364 (dort wird die Antenne angenommen).",
   "Frage. Sehr kurze Abschnitte (Gipfelwand am Cavall Bernat, Ausstieg zur Roca de les Onze) sind kürzer als ein Feld und haben deshalb kein eigenes Feld. Vorschlag, so lassen."
- ]
+ ],
+ "version": 2
 }

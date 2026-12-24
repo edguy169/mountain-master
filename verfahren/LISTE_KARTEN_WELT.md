@@ -254,7 +254,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 56.1 Ben Nevis und Glencoe | 2 | 294 | Copernicus 30 m |
+| [x] | 56.1 Ben Nevis und Glencoe | 2 | 294 | Copernicus 30 m |
 | [ ] | 57.1 Central Cairngorms | 2 | 175 | Copernicus 30 m |
 | [ ] | 58.1 Black Cuillin | 3 | 177 | Copernicus 30 m |
 | [ ] | 59.1 Lake District | 2 | 190 | Copernicus 30 m |
