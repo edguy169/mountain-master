@@ -1,0 +1,7048 @@
+{
+ "nr": 81,
+ "name": "Ala Archa / Kyrgyz Ala-Too",
+ "ordner": "massiv_81_ala_archa_kyrgyz_ala_too",
+ "stueck": "87.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  81
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 2900,
+ "schneegrenze": 3850,
+ "hauptwind_grad": 260,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Granit nach der Recherche (Nordwand Freie Korea, Türme der Korona), für das übrige Gebiet angenommen, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Semenov-Tianshansky Peak",
+   "lat": 42.520218,
+   "lon": 74.570214,
+   "z": 4895,
+   "id": "OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_SEMENOV_TIANSHANSKY_PEAK",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Messung gerückt, 9 m neben der Kartenliste"
+  },
+  {
+   "name": "Korona Peak",
+   "lat": 42.504188,
+   "lon": 74.570567,
+   "z": 4860,
+   "id": "OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_KORONA_PEAK",
+   "suche_m": 60,
+   "lage": "auf den sechsten Turm gerückt (OpenStreetMap „Корона 6-я“, Messung 4.863 m), 410 m neben der Kartenliste. Der alte Punkt lag am vierten Turm"
+  },
+  {
+   "name": "Free Korea Peak",
+   "lat": 42.4963,
+   "lon": 74.54905,
+   "z": 4740,
+   "id": "OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_FREE_KOREA_PEAK",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Messung gerückt, 68 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Korona Peak, Südwestwand": 5,
+  "Semenov-Tianshansky Peak, Westwand 2": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  106,
+  105
+ ],
+ "luecke_glatt": [
+  [
+   42.5035,
+   74.548,
+   900
+  ]
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "gras_bis": 3600,
+ "spitzen_kappe": [
+  [
+   42.4963,
+   74.54905,
+   45,
+   4765
+  ]
+ ],
+ "grob_rand": [
+  0.03,
+  0.03,
+  0.05,
+  0.06
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Ala-Artscha unter dem Alplager",
+   "lat": 42.5765,
+   "lon": 74.481,
+   "art": "tal"
+  },
+  {
+   "name": "Bach vom Pionier",
+   "lat": 42.5725,
+   "lon": 74.525,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Uschastyj",
+   "lat": 42.57574,
+   "lon": 74.54995,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher unter dem Komsomolez",
+   "lat": 42.569,
+   "lon": 74.565,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher unter dem Kurgaktor",
+   "lat": 42.553,
+   "lon": 74.566,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Pamjati Frunse",
+   "lat": 42.54592,
+   "lon": 74.58608,
+   "art": "pass"
+  },
+  {
+   "name": "Pass Kurgaktor",
+   "lat": 42.54346,
+   "lon": 74.59023,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher östlich des Semjonow",
+   "lat": 42.526,
+   "lon": 74.602,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Chrustalnyj",
+   "lat": 42.50684,
+   "lon": 74.59008,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher südlich des Lermontow",
+   "lat": 42.497,
+   "lon": 74.592,
+   "art": "tal"
+  },
+  {
+   "name": "Zusammenfluss Altyn-Tor",
+   "lat": 42.479,
+   "lon": 74.602,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Diagonal",
+   "lat": 42.47412,
+   "lon": 74.56806,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher am Altyn-Tor-Baschi",
+   "lat": 42.4745,
+   "lon": 74.556,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Scharkij",
+   "lat": 42.47699,
+   "lon": 74.54114,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher am Pik Grjasnow",
+   "lat": 42.472,
+   "lon": 74.525,
+   "art": "tal"
+  },
+  {
+   "name": "Mündung in die Ala-Artscha",
+   "lat": 42.4895,
+   "lon": 74.4785,
+   "art": "tal"
+  }
+ ],
+ "wegpunkte_korrektur": [
+  {
+   "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "z": 3300,
+   "lat": 42.53465,
+   "lon": 74.5297,
+   "grund": "nach OpenStreetMap"
+  },
+  {
+   "name": "Ak-Sai-Gletscher unter der Nordwand (4050 m)",
+   "z": 4050,
+   "lat": 42.501039,
+   "lon": 74.54783,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+   "z": 3900,
+   "lat": 42.51817,
+   "lon": 74.55002,
+   "grund": "nach OpenStreetMap"
+  },
+  {
+   "name": "Biwak am oberen Ak-Sai (4000 m)",
+   "z": 4000,
+   "lat": 42.506621,
+   "lon": 74.547424,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Bastion: Einstieg (4250 m)",
+   "z": 4250,
+   "lat": 42.49966,
+   "lon": 74.5412,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bastion: Wandmitte (4450 m)",
+   "z": 4450,
+   "lat": 42.49822,
+   "lon": 74.5412,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Lowe: Einstieg (4250 m)",
+   "z": 4250,
+   "lat": 42.49926,
+   "lon": 74.5425,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Lowe: Wandmitte (4450 m)",
+   "z": 4450,
+   "lat": 42.49794,
+   "lon": 74.5425,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Myschljajew: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.50002,
+   "lon": 74.5443,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Myschljajew: oberer Teil (4570 m)",
+   "z": 4570,
+   "lat": 42.49734,
+   "lon": 74.5443,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bergschrund am Kuloir (4060 m)",
+   "z": 4060,
+   "lat": 42.50038,
+   "lon": 74.5458,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Gratturm am Kuloir (4420 m)",
+   "z": 4420,
+   "lat": 42.49822,
+   "lon": 74.5458,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Beginn der Engstelle (4580 m)",
+   "z": 4580,
+   "lat": 42.49738,
+   "lon": 74.5458,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bagajew: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.4997,
+   "lon": 74.547,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bagajew: Überhang (4400 m)",
+   "z": 4400,
+   "lat": 42.49826,
+   "lon": 74.547,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Rutschkin: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.49942,
+   "lon": 74.5477,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Rutschkin: Schlüsselstelle (4390 m)",
+   "z": 4390,
+   "lat": 42.49798,
+   "lon": 74.5477,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Rampe in der Nordwand (4270 m)",
+   "z": 4270,
+   "lat": 42.49846,
+   "lon": 74.5483,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Beginn der Eisrinne (4380 m)",
+   "z": 4380,
+   "lat": 42.4979,
+   "lon": 74.5483,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bessubkin: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.49962,
+   "lon": 74.5488,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bessubkin: Eisgrat (4230 m)",
+   "z": 4230,
+   "lat": 42.4985,
+   "lon": 74.5488,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Bessubkin: Gegenpfeiler (4630 m)",
+   "z": 4630,
+   "lat": 42.49698,
+   "lon": 74.5488,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Popenko: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.4997,
+   "lon": 74.5493,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Popenko: Beginn der großen Wand (4300 m)",
+   "z": 4300,
+   "lat": 42.49782,
+   "lon": 74.5493,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Popenko: Grat (4660 m)",
+   "z": 4660,
+   "lat": 42.49686,
+   "lon": 74.5493,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Balesin 1991: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.49978,
+   "lon": 74.5498,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Balesin 1991: Biwak (4410 m)",
+   "z": 4410,
+   "lat": 42.49742,
+   "lon": 74.5498,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Balesin 1991: Gipfelgrat (4640 m)",
+   "z": 4640,
+   "lat": 42.49682,
+   "lon": 74.5498,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Semiletkin: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.49986,
+   "lon": 74.5503,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Semiletkin: Band unter dem großen Dach (4330 m)",
+   "z": 4330,
+   "lat": 42.49746,
+   "lon": 74.5503,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Semiletkin: Ende der Felswand (4580 m)",
+   "z": 4580,
+   "lat": 42.49698,
+   "lon": 74.5503,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Stand an Studenins Bändern (4280 m)",
+   "z": 4280,
+   "lat": 42.49758,
+   "lon": 74.5507,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Schlüsselstelle (4430 m)",
+   "z": 4430,
+   "lat": 42.49714,
+   "lon": 74.5507,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Ostgrat (4640 m)",
+   "z": 4640,
+   "lat": 42.49666,
+   "lon": 74.5507,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Kustowski: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.50002,
+   "lon": 74.5511,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Kustowski: Dach (4305 m)",
+   "z": 4305,
+   "lat": 42.49746,
+   "lon": 74.5511,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Kustowski: Grat (4680 m)",
+   "z": 4680,
+   "lat": 42.49654,
+   "lon": 74.5511,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Studenin: Einstieg (4250 m)",
+   "z": 4250,
+   "lat": 42.49766,
+   "lon": 74.5516,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Studenin: Wandmitte (4450 m)",
+   "z": 4450,
+   "lat": 42.49698,
+   "lon": 74.5516,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Andrejew: Einstieg (4250 m)",
+   "z": 4250,
+   "lat": 42.49758,
+   "lon": 74.552,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Andrejew: Wandmitte (4450 m)",
+   "z": 4450,
+   "lat": 42.49694,
+   "lon": 74.552,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Balesin 2000: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.5003,
+   "lon": 74.5525,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Balesin 2000: Eiswinkel (4360 m)",
+   "z": 4360,
+   "lat": 42.49706,
+   "lon": 74.5525,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Balesin 2000: Grat (4680 m)",
+   "z": 4680,
+   "lat": 42.496,
+   "lon": 74.5524,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Schwab: Bergschrund (4100 m)",
+   "z": 4100,
+   "lat": 42.5025,
+   "lon": 74.5531,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Schwab: Biwak am Pfeiler (4355 m)",
+   "z": 4355,
+   "lat": 42.49698,
+   "lon": 74.5531,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Schwab: Hauptgrat (4650 m)",
+   "z": 4650,
+   "lat": 42.4959,
+   "lon": 74.5531,
+   "grund": "Spalte in der Nordwand nach der Reihenfolge der Recherche, auf die gemessene Wand gestreckt, geschätzt"
+  },
+  {
+   "name": "Ostgrat (4600 m)",
+   "z": 4600,
+   "lat": 42.495792,
+   "lon": 74.553344,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Westseite (4100 m)",
+   "z": 4100,
+   "lat": 42.501552,
+   "lon": 74.540889,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Westgrat (4450 m)",
+   "z": 4450,
+   "lat": 42.499291,
+   "lon": 74.538471,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Top-Karagai-Seite unter dem Südhang (4000 m)",
+   "z": 4000,
+   "lat": 42.490699,
+   "lon": 74.551981,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Südflanke auf 4400 m",
+   "z": 4400,
+   "lat": 42.493925,
+   "lon": 74.547942,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Bergschrund unter den Türmen (4630 m)",
+   "z": 4630,
+   "lat": 42.509,
+   "lon": 74.5638,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Sattel zwischen erstem und zweitem Turm (4732 m)",
+   "z": 4732,
+   "lat": 42.50905,
+   "lon": 74.5658,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Zweiter Turm (4810 m)",
+   "z": 4810,
+   "lat": 42.508677,
+   "lon": 74.566641,
+   "grund": "nach OpenStreetMap"
+  },
+  {
+   "name": "Erster Turm (4810 m)",
+   "z": 4810,
+   "lat": 42.509484,
+   "lon": 74.565906,
+   "grund": "nach OpenStreetMap"
+  },
+  {
+   "name": "Vierter Turm (4820 m)",
+   "z": 4820,
+   "lat": 42.507325,
+   "lon": 74.566407,
+   "grund": "nach OpenStreetMap"
+  },
+  {
+   "name": "Sattel zwischen Dwurogaja und sechstem Turm (4600 m)",
+   "z": 4600,
+   "lat": 42.503515,
+   "lon": 74.571059,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fuß des ersten Turms (4450 m)",
+   "z": 4450,
+   "lat": 42.510494,
+   "lon": 74.559021,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Westseite des ersten Turms (4550 m)",
+   "z": 4550,
+   "lat": 42.509692,
+   "lon": 74.561218,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fuß der Nordwand (4350 m)",
+   "z": 4350,
+   "lat": 42.511823,
+   "lon": 74.565159,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Linke Nordwand (4400 m)",
+   "z": 4400,
+   "lat": 42.511873,
+   "lon": 74.566559,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Seliwerstow: Bergschrund (4040 m)",
+   "z": 4040,
+   "lat": 42.513387,
+   "lon": 74.562105,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Gluchowzew: Fuß der Westwand (4100 m)",
+   "z": 4100,
+   "lat": 42.503402,
+   "lon": 74.564974,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Loginow: Fuß der Westwand (4100 m)",
+   "z": 4100,
+   "lat": 42.503001,
+   "lon": 74.566011,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Georgische Direkte: Rampe (4100 m)",
+   "z": 4100,
+   "lat": 42.502282,
+   "lon": 74.566503,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fuß der Südwand (4450 m)",
+   "z": 4450,
+   "lat": 42.503014,
+   "lon": 74.56948,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Sadowski: oben in der Zustiegsrinne (4150 m)",
+   "z": 4150,
+   "lat": 42.504115,
+   "lon": 74.563022,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Balesin: Fuß der Südwestwand (4050 m)",
+   "z": 4050,
+   "lat": 42.503394,
+   "lon": 74.563027,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Markewitsch: Zustiegsrinne unten (4130 m)",
+   "z": 4130,
+   "lat": 42.503715,
+   "lon": 74.564302,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Ruschewski: Einstiegsrinne (4160 m)",
+   "z": 4160,
+   "lat": 42.50372,
+   "lon": 74.565824,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Temerew: Kletterbeginn (4350 m)",
+   "z": 4350,
+   "lat": 42.504703,
+   "lon": 74.563687,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fuß des Skrjabina-Grats (4300 m)",
+   "z": 4300,
+   "lat": 42.526683,
+   "lon": 74.565117,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Grat beim Pik Skrjabina (4650 m)",
+   "z": 4650,
+   "lat": 42.526753,
+   "lon": 74.571935,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fuß der Nordwand (4200 m)",
+   "z": 4200,
+   "lat": 42.523739,
+   "lon": 74.560876,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Nordwand auf 4600 m",
+   "z": 4600,
+   "lat": 42.5222,
+   "lon": 74.569,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Nordwestwand, Einstieg (4200 m)",
+   "z": 4200,
+   "lat": 42.524324,
+   "lon": 74.560568,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Schneeschulter (4650 m)",
+   "z": 4650,
+   "lat": 42.523375,
+   "lon": 74.571714,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Plakuschtschew: Einstieg von Westen (4200 m)",
+   "z": 4200,
+   "lat": 42.5211,
+   "lon": 74.5613,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Nordgrat (4450 m)",
+   "z": 4450,
+   "lat": 42.521053,
+   "lon": 74.564852,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fedorow: Fuß des Westkuloirs (4180 m)",
+   "z": 4180,
+   "lat": 42.518744,
+   "lon": 74.561581,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Ausstieg aus dem Kuloir (4750 m)",
+   "z": 4750,
+   "lat": 42.519044,
+   "lon": 74.569431,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Daschkewitsch: Fuß der Westwand (4120 m)",
+   "z": 4120,
+   "lat": 42.5176,
+   "lon": 74.5608,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Ende der Eisrinne (4540 m)",
+   "z": 4540,
+   "lat": 42.518354,
+   "lon": 74.565601,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Schneeschulter, zwei Drittel der Wand (4560 m)",
+   "z": 4560,
+   "lat": 42.519793,
+   "lon": 74.565225,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Sattel südöstlich des Gipfels (4620 m)",
+   "z": 4620,
+   "lat": 42.517194,
+   "lon": 74.56847,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Südostgrat (4840 m)",
+   "z": 4840,
+   "lat": 42.519409,
+   "lon": 74.570707,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Fuß der Westwand (3700 m)",
+   "z": 3700,
+   "lat": 42.516796,
+   "lon": 74.55849,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  },
+  {
+   "name": "Wandausstieg (4300 m)",
+   "z": 4300,
+   "lat": 42.517084,
+   "lon": 74.563114,
+   "grund": "am Gelände, am Satellitenbild und an OpenStreetMap gesetzt"
+  }
+ ],
+ "wegpunkte_richtung": [
+  {
+   "ziel": "KORONA_PEAK",
+   "name": "Fünfter Turm (4860 m)",
+   "richtung": 307,
+   "art": "grat",
+   "route": "",
+   "grund": "fünfter Turm nach OpenStreetMap und Messung 290 m nordwestlich des sechsten"
+  },
+  {
+   "ziel": "KORONA_PEAK",
+   "name": "Biwak am oberen Ak-Sai (4000 m)",
+   "richtung": 317,
+   "art": "wand",
+   "route": "Erster Turm (Smirnow)",
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "ziel": "KORONA_PEAK",
+   "name": "Biwak am oberen Ak-Sai (4000 m)",
+   "richtung": 317,
+   "art": "wand",
+   "route": "Erster Turm (Popow)",
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "ziel": "KORONA_PEAK",
+   "name": "Biwak am oberen Ak-Sai (4000 m)",
+   "richtung": 317,
+   "art": "wand",
+   "route": "Erster Turm, rechte Nordwand (Rutschkin)",
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "ziel": "KORONA_PEAK",
+   "name": "Biwak am oberen Ak-Sai (4000 m)",
+   "richtung": 317,
+   "art": "wand",
+   "route": "Erster Turm, allein (Pawlenko)",
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "ziel": "KORONA_PEAK",
+   "name": "Biwak am oberen Ak-Sai (4000 m)",
+   "richtung": 317,
+   "art": "wand",
+   "route": "Eisrinne der Nordwand (Seliwerstow)",
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  }
+ ],
+ "wegpunkte_einfuegen": [
+  {
+   "route": "MM_NEU_FREIE_KOREA_ANDREJEW",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_ANDREJEW",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_MYSCHLJAJEW",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_MYSCHLJAJEW",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_STUDENIN",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_STUDENIN",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BESSUBKIN",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BESSUBKIN",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_KUSTOWSKI",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_KUSTOWSKI",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BAGAJEW",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BAGAJEW",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_POPENKO",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_POPENKO",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_FREE_KOREA_PEAK_NORTH_FACE_BARBER_ROUTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_FREE_KOREA_PEAK_NORTH_FACE_BARBER_ROUTE",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_FREE_KOREA_PEAK_NORTH_FACE_LOW_ROUTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_FREE_KOREA_PEAK_NORTH_FACE_LOW_ROUTE",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_SCHWAB",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_SCHWAB",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_SEMILETKIN",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_SEMILETKIN",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BALESIN_1991",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BALESIN_1991",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_NORDWESTBASTION",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_NORDWESTBASTION",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_RUTSCHKIN_1997",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_RUTSCHKIN_1997",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_OSTGRATRINNEN",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_OSTGRATRINNEN",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BARIN",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BARIN",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_CHUMBA",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_CHUMBA",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_FREE_KOREA_PEAK_WEST_FACE_RIDGE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_FREE_KOREA_PEAK_WEST_FACE_RIDGE",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_ABSTIEG",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_ABSTIEG",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_KORONA_PEAK_AK_SAI_GLACIER_NORMAL_ROUTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_KORONA_PEAK_AK_SAI_GLACIER_NORMAL_ROUTE",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_KORONA_PEAK_SIXTH_TOWER_ROCK_ROUTES",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_KORONA_PEAK_SIXTH_TOWER_ROCK_ROUTES",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_GAWRILOW_1956",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_GAWRILOW_1956",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_UEBERSCHREITUNG_1956",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_UEBERSCHREITUNG_1956",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SMIRNOW_1962",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SMIRNOW_1962",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_GLUCHOWZEW_1963",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_GLUCHOWZEW_1963",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SADOWSKI_1968",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SADOWSKI_1968",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_POPOW_1976",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_POPOW_1976",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_RUSCHEWSKI_1976",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_RUSCHEWSKI_1976",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_BELOBATSCHENKO_1976",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_BELOBATSCHENKO_1976",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_BALESIN_1994",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_BALESIN_1994",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_RUTSCHKIN_2000",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_RUTSCHKIN_2000",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_PAWLENKO_2009",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_PAWLENKO_2009",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_MARKEWITSCH_2013",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_MARKEWITSCH_2013",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_LOGINOW_2013",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_LOGINOW_2013",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_TEMEREW_2014",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_TEMEREW_2014",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SELIWERSTOW_2014",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SELIWERSTOW_2014",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SYSCHTSCHIKOW_2015",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_SYSCHTSCHIKOW_2015",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_GEORGISCHE_DIREKTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_GEORGISCHE_DIREKTE",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_LEICHTESTER_WEG",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_LEICHTESTER_WEG",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_ABSTIEG",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Moränenweg am Ak-Sai-Bruch",
+   "lat": 42.52825,
+   "lon": 74.53486,
+   "z": 3484,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_KORONA_ABSTIEG",
+   "nach": "Moränenweg am Ak-Sai-Bruch",
+   "name": "Teketor-Lagerplätze",
+   "lat": 42.52192,
+   "lon": 74.53746,
+   "z": 3796,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_SEMENOV_TIANSHANSKY_PEAK_ALA_ARCHA_NORMAL_RIDGE_ROUTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_SEMENOV_TIANSHANSKY_PEAK_ALA_ARCHA_NORMAL_RIDGE_ROUTE",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_SEMENOV_TIANSHANSKY_PEAK_NORTH_FACE_TECHNICAL_ROUTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "ROUTE_SEMENOV_TIANSHANSKY_PEAK_NORTH_FACE_TECHNICAL_ROUTE",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_JEWSJUKOW_1972",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_JEWSJUKOW_1972",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_PLAKUSCHTSCHEW_1987",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_PLAKUSCHTSCHEW_1987",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_FEDOROW_WESTKULOIR",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_FEDOROW_WESTKULOIR",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_GULLY_DASCHKEWITSCH",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_GULLY_DASCHKEWITSCH",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_AITKEN_POTOTSKI",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_AITKEN_POTOTSKI",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_SUEDOSTGRAT",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_SUEDOSTGRAT",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_WESTWAND_DRITTE",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_WESTWAND_DRITTE",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_LEICHTESTER_WEG",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_LEICHTESTER_WEG",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_ABSTIEG",
+   "nach": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "name": "Weg zum Utschitel",
+   "lat": 42.5321,
+   "lon": 74.538,
+   "z": 3546,
+   "anker": true
+  },
+  {
+   "route": "MM_NEU_SEMJONOW_ABSTIEG",
+   "nach": "Weg zum Utschitel",
+   "name": "Tomsker Lagerplätze",
+   "lat": 42.52779,
+   "lon": 74.54582,
+   "z": 3758,
+   "anker": true
+  }
+ ],
+ "wegpunkte_neu": {
+  "MM_NEU_KORONA_GLUCHOWZEW_1963": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.501999,
+     74.563036,
+     4217
+    ],
+    [
+     "Gluchowzew: Fuß der Westwand (4100 m)",
+     42.503424,
+     74.564943,
+     4257
+    ],
+    [
+     "Zwischenpunkt",
+     42.503607,
+     74.565551,
+     4276
+    ],
+    [
+     "Zwischenpunkt",
+     42.503611,
+     74.566768,
+     4349
+    ],
+    [
+     "Zwischenpunkt",
+     42.503792,
+     74.56701,
+     4380
+    ],
+    [
+     "Zwischenpunkt",
+     42.503887,
+     74.568105,
+     4583
+    ],
+    [
+     "Zwischenpunkt",
+     42.503891,
+     74.569322,
+     4723
+    ],
+    [
+     "Gipfel Korona (sechster Turm)",
+     42.504164,
+     74.570172,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4257,
+    4368,
+    4439,
+    4534,
+    4677,
+    4756,
+    4811
+   ]
+  },
+  "MM_NEU_KORONA_SADOWSKI_1968": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519442,
+     74.538779,
+     3807
+    ],
+    [
+     "Zwischenpunkt",
+     42.518362,
+     74.538787,
+     3813
+    ],
+    [
+     "Zwischenpunkt",
+     42.517281,
+     74.538795,
+     3818
+    ],
+    [
+     "Zwischenpunkt",
+     42.5162,
+     74.538803,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.515569,
+     74.538564,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.514578,
+     74.538572,
+     3870
+    ],
+    [
+     "Zwischenpunkt",
+     42.514042,
+     74.53955,
+     3913
+    ],
+    [
+     "Zwischenpunkt",
+     42.513416,
+     74.540528,
+     3922
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Sadowski: oben in der Zustiegsrinne (4150 m)",
+     42.504137,
+     74.562991,
+     4269
+    ],
+    [
+     "Zwischenpunkt",
+     42.504504,
+     74.564692,
+     4339
+    ],
+    [
+     "Zwischenpunkt",
+     42.504961,
+     74.566393,
+     4665
+    ],
+    [
+     "Fünfter Turm (4860 m)",
+     42.505327,
+     74.568095,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4269,
+    4335,
+    4402,
+    4444,
+    4510,
+    4543,
+    4651,
+    4768,
+    4809
+   ]
+  },
+  "MM_NEU_KORONA_RUSCHEWSKI_1976": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.501999,
+     74.563219,
+     4220
+    ],
+    [
+     "Ruschewski: Einstiegsrinne (4160 m)",
+     42.503698,
+     74.565793,
+     4293
+    ],
+    [
+     "Zwischenpunkt",
+     42.504512,
+     74.566883,
+     4599
+    ],
+    [
+     "Fünfter Turm (4860 m)",
+     42.505327,
+     74.568095,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4293,
+    4455,
+    4544,
+    4633,
+    4746,
+    4819
+   ]
+  },
+  "MM_NEU_KORONA_BALESIN_1994": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.502127,
+     74.56121,
+     4185
+    ],
+    [
+     "Balesin: Fuß der Südwestwand (4050 m)",
+     42.503417,
+     74.562996,
+     4232
+    ],
+    [
+     "Zwischenpunkt",
+     42.503781,
+     74.564089,
+     4282
+    ],
+    [
+     "Zwischenpunkt",
+     42.504236,
+     74.565303,
+     4365
+    ],
+    [
+     "Zwischenpunkt",
+     42.504689,
+     74.565908,
+     4545
+    ],
+    [
+     "Zwischenpunkt",
+     42.505139,
+     74.565905,
+     4611
+    ],
+    [
+     "Zwischenpunkt",
+     42.50532,
+     74.566147,
+     4618
+    ],
+    [
+     "Zwischenpunkt",
+     42.505324,
+     74.567121,
+     4776
+    ],
+    [
+     "Fünfter Turm (4860 m)",
+     42.505327,
+     74.568095,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4232,
+    4325,
+    4426,
+    4542,
+    4681,
+    4789
+   ]
+  },
+  "MM_NEU_KORONA_MARKEWITSCH_2013": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.502127,
+     74.56121,
+     4185
+    ],
+    [
+     "Zwischenpunkt",
+     42.503394,
+     74.562905,
+     4229
+    ],
+    [
+     "Markewitsch: Zustiegsrinne unten (4130 m)",
+     42.503692,
+     74.564333,
+     4281
+    ],
+    [
+     "Zwischenpunkt",
+     42.504237,
+     74.565546,
+     4404
+    ],
+    [
+     "Zwischenpunkt",
+     42.504782,
+     74.56676,
+     4679
+    ],
+    [
+     "Fünfter Turm (4860 m)",
+     42.505327,
+     74.568095,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4281,
+    4368,
+    4431,
+    4534,
+    4669,
+    4701,
+    4748
+   ]
+  },
+  "MM_NEU_KORONA_LOGINOW_2013": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.502005,
+     74.564679,
+     4244
+    ],
+    [
+     "Loginow: Fuß der Westwand (4100 m)",
+     42.502978,
+     74.566042,
+     4270
+    ],
+    [
+     "Zwischenpunkt",
+     42.50298,
+     74.566529,
+     4285
+    ],
+    [
+     "Zwischenpunkt",
+     42.503345,
+     74.567743,
+     4409
+    ],
+    [
+     "Zwischenpunkt",
+     42.5038,
+     74.568957,
+     4707
+    ],
+    [
+     "Gipfel Korona (sechster Turm)",
+     42.504164,
+     74.570172,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4270,
+    4348,
+    4495,
+    4534,
+    4603,
+    4720
+   ]
+  },
+  "MM_NEU_KORONA_GEORGISCHE_DIREKTE": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Georgische Direkte: Rampe (4100 m)",
+     42.50226,
+     74.566534,
+     4272
+    ],
+    [
+     "Zwischenpunkt",
+     42.503076,
+     74.56811,
+     4386
+    ],
+    [
+     "Zwischenpunkt",
+     42.503982,
+     74.569565,
+     4779
+    ],
+    [
+     "Gipfel Korona (sechster Turm)",
+     42.504164,
+     74.570172,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4272,
+    4465,
+    4612,
+    4658,
+    4751,
+    4797
+   ]
+  },
+  "MM_NEU_KORONA_SYSCHTSCHIKOW_2015": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519442,
+     74.538779,
+     3807
+    ],
+    [
+     "Zwischenpunkt",
+     42.518362,
+     74.538787,
+     3813
+    ],
+    [
+     "Zwischenpunkt",
+     42.517281,
+     74.538795,
+     3818
+    ],
+    [
+     "Zwischenpunkt",
+     42.5162,
+     74.538803,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.515569,
+     74.538564,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.514578,
+     74.538572,
+     3870
+    ],
+    [
+     "Zwischenpunkt",
+     42.514042,
+     74.53955,
+     3913
+    ],
+    [
+     "Zwischenpunkt",
+     42.513416,
+     74.540528,
+     3922
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.502011,
+     74.566201,
+     4266
+    ],
+    [
+     "Zwischenpunkt",
+     42.502153,
+     74.568147,
+     4346
+    ],
+    [
+     "Fuß der Südwand (4450 m)",
+     42.502991,
+     74.56945,
+     4451
+    ],
+    [
+     "Gipfel Korona (sechster Turm)",
+     42.504164,
+     74.570172,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4451,
+    4700
+   ]
+  },
+  "ROUTE_KORONA_PEAK_SIXTH_TOWER_ROCK_ROUTES": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530225,
+     74.532856,
+     3415
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521419,
+     74.537669,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520158,
+     74.537679,
+     3791
+    ],
+    [
+     "Zwischenpunkt",
+     42.51935,
+     74.538171,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.518179,
+     74.53818,
+     3811
+    ],
+    [
+     "Zwischenpunkt",
+     42.516918,
+     74.538189,
+     3818
+    ],
+    [
+     "Zwischenpunkt",
+     42.515658,
+     74.538199,
+     3827
+    ],
+    [
+     "Zwischenpunkt",
+     42.514397,
+     74.538208,
+     3876
+    ],
+    [
+     "Zwischenpunkt",
+     42.513322,
+     74.539677,
+     3906
+    ],
+    [
+     "Zwischenpunkt",
+     42.512337,
+     74.541145,
+     3919
+    ],
+    [
+     "Zwischenpunkt",
+     42.511262,
+     74.542613,
+     3934
+    ],
+    [
+     "Zwischenpunkt",
+     42.510098,
+     74.544204,
+     3948
+    ],
+    [
+     "Zwischenpunkt",
+     42.509828,
+     74.544206,
+     3951
+    ],
+    [
+     "Zwischenpunkt",
+     42.508753,
+     74.545674,
+     3957
+    ],
+    [
+     "Zwischenpunkt",
+     42.507494,
+     74.54617,
+     3970
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.501985,
+     74.559507,
+     4174
+    ],
+    [
+     "Zwischenpunkt",
+     42.502057,
+     74.566444,
+     4270
+    ],
+    [
+     "Zwischenpunkt",
+     42.502746,
+     74.57009,
+     4470
+    ],
+    [
+     "Sattel zwischen Dwurogaja und sechstem Turm (4600 m)",
+     42.503537,
+     74.571028,
+     4612
+    ],
+    [
+     "Zwischenpunkt",
+     42.503807,
+     74.571026,
+     4732
+    ],
+    [
+     "Zwischenpunkt",
+     42.503806,
+     74.570661,
+     4770
+    ],
+    [
+     "Gipfel Korona (sechster Turm)",
+     42.504164,
+     74.570172,
+     4859
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4612,
+    4678,
+    4754
+   ]
+  },
+  "MM_NEU_KORONA_TEMEREW_2014": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534355,
+     74.529659,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.533549,
+     74.530761,
+     3397
+    ],
+    [
+     "Zwischenpunkt",
+     42.532652,
+     74.531742,
+     3411
+    ],
+    [
+     "Zwischenpunkt",
+     42.531662,
+     74.531749,
+     3392
+    ],
+    [
+     "Zwischenpunkt",
+     42.531034,
+     74.532484,
+     3407
+    ],
+    [
+     "Zwischenpunkt",
+     42.530136,
+     74.532978,
+     3420
+    ],
+    [
+     "Zwischenpunkt",
+     42.529151,
+     74.534325,
+     3459
+    ],
+    [
+     "Moränenweg am Ak-Sai-Bruch",
+     42.528252,
+     74.534818,
+     3483
+    ],
+    [
+     "Zwischenpunkt",
+     42.528074,
+     74.535428,
+     3517
+    ],
+    [
+     "Zwischenpunkt",
+     42.527265,
+     74.535678,
+     3551
+    ],
+    [
+     "Zwischenpunkt",
+     42.526455,
+     74.535928,
+     3594
+    ],
+    [
+     "Zwischenpunkt",
+     42.525648,
+     74.536786,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.524748,
+     74.536914,
+     3698
+    ],
+    [
+     "Zwischenpunkt",
+     42.523758,
+     74.536921,
+     3735
+    ],
+    [
+     "Zwischenpunkt",
+     42.523579,
+     74.537166,
+     3752
+    ],
+    [
+     "Zwischenpunkt",
+     42.522769,
+     74.537294,
+     3776
+    ],
+    [
+     "Teketor-Lagerplätze",
+     42.521959,
+     74.537422,
+     3796
+    ],
+    [
+     "Zwischenpunkt",
+     42.521509,
+     74.537547,
+     3793
+    ],
+    [
+     "Zwischenpunkt",
+     42.520433,
+     74.53865,
+     3803
+    ],
+    [
+     "Zwischenpunkt",
+     42.519712,
+     74.538656,
+     3805
+    ],
+    [
+     "Zwischenpunkt",
+     42.518902,
+     74.538783,
+     3809
+    ],
+    [
+     "Zwischenpunkt",
+     42.518544,
+     74.539273,
+     3815
+    ],
+    [
+     "Zwischenpunkt",
+     42.517823,
+     74.539278,
+     3819
+    ],
+    [
+     "Zwischenpunkt",
+     42.516659,
+     74.540869,
+     3908
+    ],
+    [
+     "Zwischenpunkt",
+     42.515758,
+     74.540876,
+     4005
+    ],
+    [
+     "Zwischenpunkt",
+     42.514858,
+     74.540883,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.5145,
+     74.541372,
+     4011
+    ],
+    [
+     "Zwischenpunkt",
+     42.513239,
+     74.541381,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.512971,
+     74.541992,
+     3926
+    ],
+    [
+     "Zwischenpunkt",
+     42.511896,
+     74.543461,
+     3936
+    ],
+    [
+     "Zwischenpunkt",
+     42.51082,
+     74.544686,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.510012,
+     74.545178,
+     3946
+    ],
+    [
+     "Zwischenpunkt",
+     42.509114,
+     74.545794,
+     3955
+    ],
+    [
+     "Zwischenpunkt",
+     42.508754,
+     74.545796,
+     3956
+    ],
+    [
+     "Zwischenpunkt",
+     42.508035,
+     74.546288,
+     3964
+    ],
+    [
+     "Zwischenpunkt",
+     42.507495,
+     74.546292,
+     3972
+    ],
+    [
+     "Biwak am oberen Ak-Sai (4000 m)",
+     42.506598,
+     74.547394,
+     4008
+    ],
+    [
+     "Zwischenpunkt",
+     42.504414,
+     74.547379,
+     4024
+    ],
+    [
+     "Zwischenpunkt",
+     42.502489,
+     74.55001,
+     4045
+    ],
+    [
+     "Zwischenpunkt",
+     42.502181,
+     74.55202,
+     4040
+    ],
+    [
+     "Zwischenpunkt",
+     42.501465,
+     74.552999,
+     4072
+    ],
+    [
+     "Zwischenpunkt",
+     42.501306,
+     74.558599,
+     4156
+    ],
+    [
+     "Zwischenpunkt",
+     42.503344,
+     74.561506,
+     4198
+    ],
+    [
+     "Zwischenpunkt",
+     42.503482,
+     74.562417,
+     4222
+    ],
+    [
+     "Temerew: Kletterbeginn (4350 m)",
+     42.50468,
+     74.563718,
+     4356
+    ],
+    [
+     "Zwischenpunkt",
+     42.505946,
+     74.565048,
+     4522
+    ],
+    [
+     "Vierter Turm (4820 m)",
+     42.507302,
+     74.566377,
+     4838
+    ]
+   ],
+   "enden": [
+    3650,
+    4008,
+    4217,
+    4438,
+    4510,
+    4582,
+    4776,
+    4828
+   ]
+  },
+  "MM_NEU_SEMJONOW_WESTWAND_DRITTE": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534627,
+     74.530022,
+     3374
+    ],
+    [
+     "Zwischenpunkt",
+     42.533821,
+     74.531124,
+     3383
+    ],
+    [
+     "Zwischenpunkt",
+     42.533015,
+     74.532226,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.532747,
+     74.532958,
+     3427
+    ],
+    [
+     "Zwischenpunkt",
+     42.532664,
+     74.534664,
+     3491
+    ],
+    [
+     "Zwischenpunkt",
+     42.532307,
+     74.535275,
+     3499
+    ],
+    [
+     "Zwischenpunkt",
+     42.532222,
+     74.536615,
+     3521
+    ],
+    [
+     "Weg zum Utschitel",
+     42.532137,
+     74.537955,
+     3544
+    ],
+    [
+     "Zwischenpunkt",
+     42.531869,
+     74.538323,
+     3559
+    ],
+    [
+     "Zwischenpunkt",
+     42.531782,
+     74.539054,
+     3571
+    ],
+    [
+     "Zwischenpunkt",
+     42.531154,
+     74.539667,
+     3577
+    ],
+    [
+     "Zwischenpunkt",
+     42.530438,
+     74.54089,
+     3613
+    ],
+    [
+     "Zwischenpunkt",
+     42.529542,
+     74.542115,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.528647,
+     74.543339,
+     3671
+    ],
+    [
+     "Zwischenpunkt",
+     42.52865,
+     74.544191,
+     3697
+    ],
+    [
+     "Zwischenpunkt",
+     42.527844,
+     74.545293,
+     3751
+    ],
+    [
+     "Tomsker Lagerplätze",
+     42.527756,
+     74.54578,
+     3759
+    ],
+    [
+     "Zwischenpunkt",
+     42.526743,
+     74.54594,
+     3774
+    ],
+    [
+     "Zwischenpunkt",
+     42.523829,
+     74.549126,
+     3858
+    ],
+    [
+     "Zwischenpunkt",
+     42.522028,
+     74.549261,
+     3874
+    ],
+    [
+     "Zwischenpunkt",
+     42.519869,
+     74.549885,
+     3976
+    ],
+    [
+     "Zwischenpunkt",
+     42.518971,
+     74.55044,
+     3966
+    ],
+    [
+     "Zwischenpunkt",
+     42.518257,
+     74.552027,
+     3927
+    ],
+    [
+     "Zwischenpunkt",
+     42.518489,
+     74.553974,
+     3975
+    ],
+    [
+     "Zwischenpunkt",
+     42.517951,
+     74.554525,
+     3950
+    ],
+    [
+     "Zwischenpunkt",
+     42.51796,
+     74.556899,
+     3968
+    ],
+    [
+     "Fuß der Westwand (3700 m)",
+     42.516818,
+     74.55852,
+     3968
+    ],
+    [
+     "Zwischenpunkt",
+     42.516914,
+     74.55998,
+     4071
+    ],
+    [
+     "Zwischenpunkt",
+     42.51701,
+     74.561562,
+     4220
+    ],
+    [
+     "Wandausstieg (4300 m)",
+     42.517106,
+     74.563144,
+     4296
+    ],
+    [
+     "Zwischenpunkt",
+     42.517833,
+     74.564843,
+     4476
+    ],
+    [
+     "Zwischenpunkt",
+     42.518471,
+     74.566665,
+     4537
+    ],
+    [
+     "Zwischenpunkt",
+     42.519014,
+     74.567392,
+     4608
+    ],
+    [
+     "Zwischenpunkt",
+     42.519559,
+     74.568727,
+     4792
+    ],
+    [
+     "Gipfel Semjonow-Tienschanski",
+     42.520195,
+     74.570184,
+     4898
+    ]
+   ],
+   "enden": [
+    3968,
+    4296
+   ]
+  },
+  "MM_NEU_KORONA_SMIRNOW_1962": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534627,
+     74.530022,
+     3374
+    ],
+    [
+     "Zwischenpunkt",
+     42.533821,
+     74.531124,
+     3383
+    ],
+    [
+     "Zwischenpunkt",
+     42.533015,
+     74.532226,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.532747,
+     74.532958,
+     3427
+    ],
+    [
+     "Zwischenpunkt",
+     42.532664,
+     74.534664,
+     3491
+    ],
+    [
+     "Zwischenpunkt",
+     42.532307,
+     74.535275,
+     3499
+    ],
+    [
+     "Zwischenpunkt",
+     42.532222,
+     74.536615,
+     3521
+    ],
+    [
+     "Weg zum Utschitel",
+     42.532137,
+     74.537955,
+     3544
+    ],
+    [
+     "Zwischenpunkt",
+     42.531869,
+     74.538323,
+     3559
+    ],
+    [
+     "Zwischenpunkt",
+     42.531782,
+     74.539054,
+     3571
+    ],
+    [
+     "Zwischenpunkt",
+     42.531154,
+     74.539667,
+     3577
+    ],
+    [
+     "Zwischenpunkt",
+     42.530438,
+     74.54089,
+     3613
+    ],
+    [
+     "Zwischenpunkt",
+     42.529542,
+     74.542115,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.528647,
+     74.543339,
+     3671
+    ],
+    [
+     "Zwischenpunkt",
+     42.528652,
+     74.544678,
+     3720
+    ],
+    [
+     "Tomsker Lagerplätze",
+     42.527756,
+     74.54578,
+     3759
+    ],
+    [
+     "Zwischenpunkt",
+     42.527038,
+     74.546394,
+     3771
+    ],
+    [
+     "Zwischenpunkt",
+     42.52623,
+     74.547009,
+     3788
+    ],
+    [
+     "Zwischenpunkt",
+     42.525423,
+     74.548111,
+     3820
+    ],
+    [
+     "Zwischenpunkt",
+     42.524975,
+     74.548479,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.524434,
+     74.548483,
+     3831
+    ],
+    [
+     "Zwischenpunkt",
+     42.523986,
+     74.549095,
+     3852
+    ],
+    [
+     "Zwischenpunkt",
+     42.522906,
+     74.549224,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521736,
+     74.549476,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521468,
+     74.549843,
+     3904
+    ],
+    [
+     "Zwischenpunkt",
+     42.520747,
+     74.549849,
+     3940
+    ],
+    [
+     "Zwischenpunkt",
+     42.519937,
+     74.549854,
+     3973
+    ],
+    [
+     "Zwischenpunkt",
+     42.519399,
+     74.550467,
+     3983
+    ],
+    [
+     "Zwischenpunkt",
+     42.519129,
+     74.550469,
+     3975
+    ],
+    [
+     "Zwischenpunkt",
+     42.517964,
+     74.55206,
+     3918
+    ],
+    [
+     "Zwischenpunkt",
+     42.51779,
+     74.553644,
+     3933
+    ],
+    [
+     "Zwischenpunkt",
+     42.516715,
+     74.555112,
+     3929
+    ],
+    [
+     "Zwischenpunkt",
+     42.51564,
+     74.556459,
+     3938
+    ],
+    [
+     "Zwischenpunkt",
+     42.514475,
+     74.557928,
+     3990
+    ],
+    [
+     "Zwischenpunkt",
+     42.514026,
+     74.558296,
+     3999
+    ],
+    [
+     "Lagerplatz auf dem Utschitel-Gletscher",
+     42.513485,
+     74.5583,
+     4006
+    ],
+    [
+     "Zwischenpunkt",
+     42.513401,
+     74.559762,
+     4018
+    ],
+    [
+     "Zwischenpunkt",
+     42.513407,
+     74.561222,
+     4034
+    ],
+    [
+     "Zwischenpunkt",
+     42.513322,
+     74.562684,
+     4066
+    ],
+    [
+     "Zwischenpunkt",
+     42.512515,
+     74.563663,
+     4173
+    ],
+    [
+     "Zwischenpunkt",
+     42.511709,
+     74.564764,
+     4348
+    ],
+    [
+     "Fuß der Nordwand (4350 m)",
+     42.5118,
+     74.565129,
+     4359
+    ],
+    [
+     "Zwischenpunkt",
+     42.510631,
+     74.565502,
+     4636
+    ],
+    [
+     "Erster Turm (4810 m)",
+     42.509462,
+     74.565875,
+     4779
+    ]
+   ],
+   "enden": [
+    3649,
+    4006,
+    4359,
+    4587
+   ]
+  },
+  "MM_NEU_KORONA_POPOW_1976": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534627,
+     74.530022,
+     3374
+    ],
+    [
+     "Zwischenpunkt",
+     42.533821,
+     74.531124,
+     3383
+    ],
+    [
+     "Zwischenpunkt",
+     42.533015,
+     74.532226,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.532747,
+     74.532958,
+     3427
+    ],
+    [
+     "Zwischenpunkt",
+     42.532664,
+     74.534664,
+     3491
+    ],
+    [
+     "Zwischenpunkt",
+     42.532307,
+     74.535275,
+     3499
+    ],
+    [
+     "Zwischenpunkt",
+     42.532222,
+     74.536615,
+     3521
+    ],
+    [
+     "Weg zum Utschitel",
+     42.532137,
+     74.537955,
+     3544
+    ],
+    [
+     "Zwischenpunkt",
+     42.531869,
+     74.538323,
+     3559
+    ],
+    [
+     "Zwischenpunkt",
+     42.531782,
+     74.539054,
+     3571
+    ],
+    [
+     "Zwischenpunkt",
+     42.531154,
+     74.539667,
+     3577
+    ],
+    [
+     "Zwischenpunkt",
+     42.530438,
+     74.54089,
+     3613
+    ],
+    [
+     "Zwischenpunkt",
+     42.529542,
+     74.542115,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.528647,
+     74.543339,
+     3671
+    ],
+    [
+     "Zwischenpunkt",
+     42.528652,
+     74.544678,
+     3720
+    ],
+    [
+     "Tomsker Lagerplätze",
+     42.527756,
+     74.54578,
+     3759
+    ],
+    [
+     "Zwischenpunkt",
+     42.527038,
+     74.546394,
+     3771
+    ],
+    [
+     "Zwischenpunkt",
+     42.52623,
+     74.547009,
+     3788
+    ],
+    [
+     "Zwischenpunkt",
+     42.525423,
+     74.548111,
+     3820
+    ],
+    [
+     "Zwischenpunkt",
+     42.524975,
+     74.548479,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.524434,
+     74.548483,
+     3831
+    ],
+    [
+     "Zwischenpunkt",
+     42.523986,
+     74.549095,
+     3852
+    ],
+    [
+     "Zwischenpunkt",
+     42.522906,
+     74.549224,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521736,
+     74.549476,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521468,
+     74.549843,
+     3904
+    ],
+    [
+     "Zwischenpunkt",
+     42.520747,
+     74.549849,
+     3940
+    ],
+    [
+     "Zwischenpunkt",
+     42.519937,
+     74.549854,
+     3973
+    ],
+    [
+     "Zwischenpunkt",
+     42.519399,
+     74.550467,
+     3983
+    ],
+    [
+     "Zwischenpunkt",
+     42.519129,
+     74.550469,
+     3975
+    ],
+    [
+     "Zwischenpunkt",
+     42.517964,
+     74.55206,
+     3918
+    ],
+    [
+     "Zwischenpunkt",
+     42.51779,
+     74.553644,
+     3933
+    ],
+    [
+     "Zwischenpunkt",
+     42.516715,
+     74.555112,
+     3929
+    ],
+    [
+     "Zwischenpunkt",
+     42.51564,
+     74.556459,
+     3938
+    ],
+    [
+     "Zwischenpunkt",
+     42.514475,
+     74.557928,
+     3990
+    ],
+    [
+     "Zwischenpunkt",
+     42.514026,
+     74.558296,
+     3999
+    ],
+    [
+     "Lagerplatz auf dem Utschitel-Gletscher",
+     42.513485,
+     74.5583,
+     4006
+    ],
+    [
+     "Zwischenpunkt",
+     42.513401,
+     74.559762,
+     4018
+    ],
+    [
+     "Zwischenpunkt",
+     42.513407,
+     74.561344,
+     4036
+    ],
+    [
+     "Zwischenpunkt",
+     42.513413,
+     74.562805,
+     4066
+    ],
+    [
+     "Zwischenpunkt",
+     42.513329,
+     74.564388,
+     4146
+    ],
+    [
+     "Zwischenpunkt",
+     42.512791,
+     74.565122,
+     4236
+    ],
+    [
+     "Zwischenpunkt",
+     42.512792,
+     74.565487,
+     4264
+    ],
+    [
+     "Linke Nordwand (4400 m)",
+     42.511896,
+     74.566589,
+     4408
+    ],
+    [
+     "Zwischenpunkt",
+     42.510635,
+     74.566476,
+     4628
+    ],
+    [
+     "Zwischenpunkt",
+     42.510363,
+     74.566113,
+     4715
+    ],
+    [
+     "Erster Turm (4810 m)",
+     42.509462,
+     74.565875,
+     4779
+    ]
+   ],
+   "enden": [
+    3649,
+    4006,
+    4408,
+    4634
+   ]
+  },
+  "MM_NEU_KORONA_RUTSCHKIN_2000": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534627,
+     74.530022,
+     3374
+    ],
+    [
+     "Zwischenpunkt",
+     42.533821,
+     74.531124,
+     3383
+    ],
+    [
+     "Zwischenpunkt",
+     42.533015,
+     74.532226,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.532747,
+     74.532958,
+     3427
+    ],
+    [
+     "Zwischenpunkt",
+     42.532664,
+     74.534664,
+     3491
+    ],
+    [
+     "Zwischenpunkt",
+     42.532307,
+     74.535275,
+     3499
+    ],
+    [
+     "Zwischenpunkt",
+     42.532222,
+     74.536615,
+     3521
+    ],
+    [
+     "Weg zum Utschitel",
+     42.532137,
+     74.537955,
+     3544
+    ],
+    [
+     "Zwischenpunkt",
+     42.531869,
+     74.538323,
+     3559
+    ],
+    [
+     "Zwischenpunkt",
+     42.531782,
+     74.539054,
+     3571
+    ],
+    [
+     "Zwischenpunkt",
+     42.531154,
+     74.539667,
+     3577
+    ],
+    [
+     "Zwischenpunkt",
+     42.530438,
+     74.54089,
+     3613
+    ],
+    [
+     "Zwischenpunkt",
+     42.529542,
+     74.542115,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.528647,
+     74.543339,
+     3671
+    ],
+    [
+     "Zwischenpunkt",
+     42.528652,
+     74.544678,
+     3720
+    ],
+    [
+     "Tomsker Lagerplätze",
+     42.527756,
+     74.54578,
+     3759
+    ],
+    [
+     "Zwischenpunkt",
+     42.527038,
+     74.546394,
+     3771
+    ],
+    [
+     "Zwischenpunkt",
+     42.52623,
+     74.547009,
+     3788
+    ],
+    [
+     "Zwischenpunkt",
+     42.525423,
+     74.548111,
+     3820
+    ],
+    [
+     "Zwischenpunkt",
+     42.524975,
+     74.548479,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.524434,
+     74.548483,
+     3831
+    ],
+    [
+     "Zwischenpunkt",
+     42.523986,
+     74.549095,
+     3852
+    ],
+    [
+     "Zwischenpunkt",
+     42.522906,
+     74.549224,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521736,
+     74.549476,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521468,
+     74.549843,
+     3904
+    ],
+    [
+     "Zwischenpunkt",
+     42.520747,
+     74.549849,
+     3940
+    ],
+    [
+     "Zwischenpunkt",
+     42.519937,
+     74.549854,
+     3973
+    ],
+    [
+     "Zwischenpunkt",
+     42.519399,
+     74.550467,
+     3983
+    ],
+    [
+     "Zwischenpunkt",
+     42.519129,
+     74.550469,
+     3975
+    ],
+    [
+     "Zwischenpunkt",
+     42.517964,
+     74.55206,
+     3918
+    ],
+    [
+     "Zwischenpunkt",
+     42.51779,
+     74.553644,
+     3933
+    ],
+    [
+     "Zwischenpunkt",
+     42.516715,
+     74.555112,
+     3929
+    ],
+    [
+     "Zwischenpunkt",
+     42.51564,
+     74.556459,
+     3938
+    ],
+    [
+     "Zwischenpunkt",
+     42.514475,
+     74.557928,
+     3990
+    ],
+    [
+     "Zwischenpunkt",
+     42.514026,
+     74.558296,
+     3999
+    ],
+    [
+     "Lagerplatz auf dem Utschitel-Gletscher",
+     42.513485,
+     74.5583,
+     4006
+    ],
+    [
+     "Zwischenpunkt",
+     42.513401,
+     74.559762,
+     4018
+    ],
+    [
+     "Zwischenpunkt",
+     42.513407,
+     74.561222,
+     4034
+    ],
+    [
+     "Zwischenpunkt",
+     42.513322,
+     74.562684,
+     4066
+    ],
+    [
+     "Zwischenpunkt",
+     42.512515,
+     74.563663,
+     4173
+    ],
+    [
+     "Zwischenpunkt",
+     42.511709,
+     74.564764,
+     4348
+    ],
+    [
+     "Fuß der Nordwand (4350 m)",
+     42.5118,
+     74.565129,
+     4359
+    ],
+    [
+     "Zwischenpunkt",
+     42.510811,
+     74.565501,
+     4567
+    ],
+    [
+     "Zwischenpunkt",
+     42.509911,
+     74.565507,
+     4762
+    ],
+    [
+     "Erster Turm (4810 m)",
+     42.509462,
+     74.565875,
+     4779
+    ]
+   ],
+   "enden": [
+    3649,
+    4006,
+    4359,
+    4587
+   ]
+  },
+  "MM_NEU_KORONA_PAWLENKO_2009": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534627,
+     74.530022,
+     3374
+    ],
+    [
+     "Zwischenpunkt",
+     42.533821,
+     74.531124,
+     3383
+    ],
+    [
+     "Zwischenpunkt",
+     42.533015,
+     74.532226,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.532747,
+     74.532958,
+     3427
+    ],
+    [
+     "Zwischenpunkt",
+     42.532664,
+     74.534664,
+     3491
+    ],
+    [
+     "Zwischenpunkt",
+     42.532307,
+     74.535275,
+     3499
+    ],
+    [
+     "Zwischenpunkt",
+     42.532222,
+     74.536615,
+     3521
+    ],
+    [
+     "Weg zum Utschitel",
+     42.532137,
+     74.537955,
+     3544
+    ],
+    [
+     "Zwischenpunkt",
+     42.531869,
+     74.538323,
+     3559
+    ],
+    [
+     "Zwischenpunkt",
+     42.531782,
+     74.539054,
+     3571
+    ],
+    [
+     "Zwischenpunkt",
+     42.531154,
+     74.539667,
+     3577
+    ],
+    [
+     "Zwischenpunkt",
+     42.530438,
+     74.54089,
+     3613
+    ],
+    [
+     "Zwischenpunkt",
+     42.529542,
+     74.542115,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.528647,
+     74.543339,
+     3671
+    ],
+    [
+     "Zwischenpunkt",
+     42.528652,
+     74.544678,
+     3720
+    ],
+    [
+     "Tomsker Lagerplätze",
+     42.527756,
+     74.54578,
+     3759
+    ],
+    [
+     "Zwischenpunkt",
+     42.527038,
+     74.546394,
+     3771
+    ],
+    [
+     "Zwischenpunkt",
+     42.52623,
+     74.547009,
+     3788
+    ],
+    [
+     "Zwischenpunkt",
+     42.525423,
+     74.548111,
+     3820
+    ],
+    [
+     "Zwischenpunkt",
+     42.524975,
+     74.548479,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.524434,
+     74.548483,
+     3831
+    ],
+    [
+     "Zwischenpunkt",
+     42.523986,
+     74.549095,
+     3852
+    ],
+    [
+     "Zwischenpunkt",
+     42.522906,
+     74.549224,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521736,
+     74.549476,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521468,
+     74.549843,
+     3904
+    ],
+    [
+     "Zwischenpunkt",
+     42.520747,
+     74.549849,
+     3940
+    ],
+    [
+     "Zwischenpunkt",
+     42.519937,
+     74.549854,
+     3973
+    ],
+    [
+     "Zwischenpunkt",
+     42.519399,
+     74.550467,
+     3983
+    ],
+    [
+     "Zwischenpunkt",
+     42.519129,
+     74.550469,
+     3975
+    ],
+    [
+     "Zwischenpunkt",
+     42.517964,
+     74.55206,
+     3918
+    ],
+    [
+     "Zwischenpunkt",
+     42.51779,
+     74.553644,
+     3933
+    ],
+    [
+     "Zwischenpunkt",
+     42.516715,
+     74.555112,
+     3929
+    ],
+    [
+     "Zwischenpunkt",
+     42.51564,
+     74.556459,
+     3938
+    ],
+    [
+     "Zwischenpunkt",
+     42.514475,
+     74.557928,
+     3990
+    ],
+    [
+     "Zwischenpunkt",
+     42.514026,
+     74.558296,
+     3999
+    ],
+    [
+     "Lagerplatz auf dem Utschitel-Gletscher",
+     42.513485,
+     74.5583,
+     4006
+    ],
+    [
+     "Zwischenpunkt",
+     42.513401,
+     74.559762,
+     4018
+    ],
+    [
+     "Zwischenpunkt",
+     42.513407,
+     74.561222,
+     4034
+    ],
+    [
+     "Zwischenpunkt",
+     42.513322,
+     74.562684,
+     4066
+    ],
+    [
+     "Zwischenpunkt",
+     42.512515,
+     74.563663,
+     4173
+    ],
+    [
+     "Zwischenpunkt",
+     42.511709,
+     74.564764,
+     4348
+    ],
+    [
+     "Fuß der Nordwand (4350 m)",
+     42.5118,
+     74.565129,
+     4359
+    ],
+    [
+     "Zwischenpunkt",
+     42.510631,
+     74.565502,
+     4636
+    ],
+    [
+     "Erster Turm (4810 m)",
+     42.509462,
+     74.565875,
+     4779
+    ]
+   ],
+   "enden": [
+    3649,
+    4006,
+    4359,
+    4633
+   ]
+  },
+  "MM_NEU_KORONA_SELIWERSTOW_2014": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534625,
+     74.529657,
+     3375
+    ],
+    [
+     "Zwischenpunkt",
+     42.534627,
+     74.530022,
+     3374
+    ],
+    [
+     "Zwischenpunkt",
+     42.533821,
+     74.531124,
+     3383
+    ],
+    [
+     "Zwischenpunkt",
+     42.533015,
+     74.532226,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.532747,
+     74.532958,
+     3427
+    ],
+    [
+     "Zwischenpunkt",
+     42.532664,
+     74.534664,
+     3491
+    ],
+    [
+     "Zwischenpunkt",
+     42.532307,
+     74.535275,
+     3499
+    ],
+    [
+     "Zwischenpunkt",
+     42.532222,
+     74.536615,
+     3521
+    ],
+    [
+     "Weg zum Utschitel",
+     42.532137,
+     74.537955,
+     3544
+    ],
+    [
+     "Zwischenpunkt",
+     42.531869,
+     74.538323,
+     3559
+    ],
+    [
+     "Zwischenpunkt",
+     42.531782,
+     74.539054,
+     3571
+    ],
+    [
+     "Zwischenpunkt",
+     42.531154,
+     74.539667,
+     3577
+    ],
+    [
+     "Zwischenpunkt",
+     42.530438,
+     74.54089,
+     3613
+    ],
+    [
+     "Zwischenpunkt",
+     42.529542,
+     74.542115,
+     3648
+    ],
+    [
+     "Zwischenpunkt",
+     42.528647,
+     74.543339,
+     3671
+    ],
+    [
+     "Zwischenpunkt",
+     42.528652,
+     74.544678,
+     3720
+    ],
+    [
+     "Tomsker Lagerplätze",
+     42.527756,
+     74.54578,
+     3759
+    ],
+    [
+     "Zwischenpunkt",
+     42.527038,
+     74.546394,
+     3771
+    ],
+    [
+     "Zwischenpunkt",
+     42.52623,
+     74.547009,
+     3788
+    ],
+    [
+     "Zwischenpunkt",
+     42.525423,
+     74.548111,
+     3820
+    ],
+    [
+     "Zwischenpunkt",
+     42.524975,
+     74.548479,
+     3825
+    ],
+    [
+     "Zwischenpunkt",
+     42.524434,
+     74.548483,
+     3831
+    ],
+    [
+     "Zwischenpunkt",
+     42.523986,
+     74.549095,
+     3852
+    ],
+    [
+     "Zwischenpunkt",
+     42.522906,
+     74.549224,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521736,
+     74.549476,
+     3878
+    ],
+    [
+     "Zwischenpunkt",
+     42.521468,
+     74.549843,
+     3904
+    ],
+    [
+     "Zwischenpunkt",
+     42.520747,
+     74.549849,
+     3940
+    ],
+    [
+     "Zwischenpunkt",
+     42.519937,
+     74.549854,
+     3973
+    ],
+    [
+     "Zwischenpunkt",
+     42.519399,
+     74.550467,
+     3983
+    ],
+    [
+     "Zwischenpunkt",
+     42.519129,
+     74.550469,
+     3975
+    ],
+    [
+     "Zwischenpunkt",
+     42.517964,
+     74.55206,
+     3918
+    ],
+    [
+     "Zwischenpunkt",
+     42.51779,
+     74.553644,
+     3933
+    ],
+    [
+     "Zwischenpunkt",
+     42.516715,
+     74.555112,
+     3929
+    ],
+    [
+     "Zwischenpunkt",
+     42.51564,
+     74.556459,
+     3938
+    ],
+    [
+     "Zwischenpunkt",
+     42.514475,
+     74.557928,
+     3990
+    ],
+    [
+     "Zwischenpunkt",
+     42.514026,
+     74.558296,
+     3999
+    ],
+    [
+     "Lagerplatz auf dem Utschitel-Gletscher",
+     42.513485,
+     74.5583,
+     4006
+    ],
+    [
+     "Zwischenpunkt",
+     42.51349,
+     74.559517,
+     4014
+    ],
+    [
+     "Zwischenpunkt",
+     42.513495,
+     74.560735,
+     4025
+    ],
+    [
+     "Seliwerstow: Bergschrund (4040 m)",
+     42.51341,
+     74.562074,
+     4047
+    ],
+    [
+     "Zwischenpunkt",
+     42.51305,
+     74.562077,
+     4062
+    ],
+    [
+     "Zwischenpunkt",
+     42.512064,
+     74.563423,
+     4220
+    ],
+    [
+     "Zwischenpunkt",
+     42.511346,
+     74.564036,
+     4370
+    ],
+    [
+     "Zwischenpunkt",
+     42.510175,
+     74.564044,
+     4637
+    ],
+    [
+     "Zwischenpunkt",
+     42.509906,
+     74.56429,
+     4654
+    ],
+    [
+     "Zwischenpunkt",
+     42.50928,
+     74.565511,
+     4705
+    ],
+    [
+     "Erster Turm (4810 m)",
+     42.509462,
+     74.565875,
+     4779
+    ]
+   ],
+   "enden": [
+    3649,
+    4006,
+    4037,
+    4190,
+    4285,
+    4380,
+    4636,
+    4750
+   ]
+  },
+  "MM_NEU_FREIE_KOREA_ERSTBESTEIGUNG": {
+   "punkte": [
+    [
+     "Lager beim Ratsek am Ak-Sai (3300 m)",
+     42.534603,
+     74.529687,
+     3376
+    ],
+    [
+     "Zwischenpunkt",
+     42.536297,
+     74.525534,
+     3346
+    ],
+    [
+     "Zwischenpunkt",
+     42.536914,
+     74.522424,
+     3282
+    ],
+    [
+     "Zwischenpunkt",
+     42.538752,
+     74.52034,
+     3142
+    ],
+    [
+     "Zwischenpunkt",
+     42.541041,
+     74.518678,
+     3039
+    ],
+    [
+     "Zwischenpunkt",
+     42.542705,
+     74.518239,
+     2981
+    ],
+    [
+     "Zwischenpunkt",
+     42.54486,
+     74.516579,
+     2879
+    ],
+    [
+     "Zwischenpunkt",
+     42.546974,
+     74.516014,
+     2765
+    ],
+    [
+     "Zwischenpunkt",
+     42.549575,
+     74.513497,
+     2694
+    ],
+    [
+     "Zwischenpunkt",
+     42.550197,
+     74.511544,
+     2651
+    ],
+    [
+     "Zwischenpunkt",
+     42.551498,
+     74.510376,
+     2629
+    ],
+    [
+     "Zwischenpunkt",
+     42.551853,
+     74.509216,
+     2628
+    ],
+    [
+     "Zwischenpunkt",
+     42.552709,
+     74.509271,
+     2614
+    ],
+    [
+     "Zwischenpunkt",
+     42.552432,
+     74.507689,
+     2625
+    ],
+    [
+     "Zwischenpunkt",
+     42.556007,
+     74.50151,
+     2594
+    ],
+    [
+     "Zwischenpunkt",
+     42.556439,
+     74.497182,
+     2520
+    ],
+    [
+     "Zwischenpunkt",
+     42.55605,
+     74.490607,
+     2375
+    ],
+    [
+     "Zwischenpunkt",
+     42.554969,
+     74.490616,
+     2316
+    ],
+    [
+     "Zwischenpunkt",
+     42.553249,
+     74.488559,
+     2290
+    ],
+    [
+     "Zwischenpunkt",
+     42.55072,
+     74.486935,
+     2253
+    ],
+    [
+     "Zwischenpunkt",
+     42.547886,
+     74.487507,
+     2257
+    ],
+    [
+     "Zwischenpunkt",
+     42.545451,
+     74.486857,
+     2278
+    ],
+    [
+     "Zwischenpunkt",
+     42.54138,
+     74.48281,
+     2311
+    ],
+    [
+     "Zwischenpunkt",
+     42.534395,
+     74.481468,
+     2365
+    ],
+    [
+     "Zwischenpunkt",
+     42.530693,
+     74.479367,
+     2409
+    ],
+    [
+     "Zwischenpunkt",
+     42.528579,
+     74.479872,
+     2424
+    ],
+    [
+     "Zwischenpunkt",
+     42.523939,
+     74.479423,
+     2482
+    ],
+    [
+     "Zwischenpunkt",
+     42.523581,
+     74.479913,
+     2493
+    ],
+    [
+     "Zwischenpunkt",
+     42.519664,
+     74.480128,
+     2505
+    ],
+    [
+     "Zwischenpunkt",
+     42.518229,
+     74.481419,
+     2522
+    ],
+    [
+     "Zwischenpunkt",
+     42.516474,
+     74.481616,
+     2551
+    ],
+    [
+     "Zwischenpunkt",
+     42.515803,
+     74.482717,
+     2578
+    ],
+    [
+     "Zwischenpunkt",
+     42.515945,
+     74.494341,
+     2911
+    ],
+    [
+     "Zwischenpunkt",
+     42.513843,
+     74.497463,
+     3104
+    ],
+    [
+     "Zwischenpunkt",
+     42.512185,
+     74.499363,
+     3150
+    ],
+    [
+     "Zwischenpunkt",
+     42.510297,
+     74.500108,
+     3236
+    ],
+    [
+     "Zwischenpunkt",
+     42.508504,
+     74.501887,
+     3280
+    ],
+    [
+     "Zwischenpunkt",
+     42.507558,
+     74.501956,
+     3324
+    ],
+    [
+     "Zwischenpunkt",
+     42.505902,
+     74.50416,
+     3324
+    ],
+    [
+     "Zwischenpunkt",
+     42.503836,
+     74.505576,
+     3402
+    ],
+    [
+     "Zwischenpunkt",
+     42.497031,
+     74.514574,
+     3608
+    ],
+    [
+     "Zwischenpunkt",
+     42.488481,
+     74.526869,
+     3722
+    ],
+    [
+     "Zwischenpunkt",
+     42.488129,
+     74.52888,
+     3775
+    ],
+    [
+     "Zwischenpunkt",
+     42.485846,
+     74.53206,
+     3892
+    ],
+    [
+     "Zwischenpunkt",
+     42.485542,
+     74.534922,
+     3939
+    ],
+    [
+     "Zwischenpunkt",
+     42.486005,
+     74.5379,
+     3968
+    ],
+    [
+     "Zwischenpunkt",
+     42.485604,
+     74.539119,
+     3947
+    ],
+    [
+     "Zwischenpunkt",
+     42.48558,
+     74.54423,
+     3993
+    ],
+    [
+     "Zwischenpunkt",
+     42.486079,
+     74.545261,
+     4017
+    ],
+    [
+     "Zwischenpunkt",
+     42.48609,
+     74.547877,
+     4010
+    ],
+    [
+     "Zwischenpunkt",
+     42.487126,
+     74.548173,
+     4033
+    ],
+    [
+     "Top-Karagai-Seite unter dem Südhang (4000 m)",
+     42.490654,
+     74.551981,
+     4095
+    ],
+    [
+     "Zwischenpunkt",
+     42.491309,
+     74.552494,
+     4090
+    ],
+    [
+     "Zwischenpunkt",
+     42.491669,
+     74.552491,
+     4116
+    ],
+    [
+     "Zwischenpunkt",
+     42.492923,
+     74.550778,
+     4263
+    ],
+    [
+     "Zwischenpunkt",
+     42.494087,
+     74.549066,
+     4405
+    ],
+    [
+     "Südflanke auf 4400 m",
+     42.493902,
+     74.547972,
+     4406
+    ],
+    [
+     "Zwischenpunkt",
+     42.495075,
+     74.548451,
+     4596
+    ],
+    [
+     "Gipfel Freie Korea",
+     42.496338,
+     74.54905,
+     4764
+    ]
+   ],
+   "enden": [
+    4095,
+    4406
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lagen am gemessenen Gelände, am Satellitenbild und an OpenStreetMap gesetzt, der Verlauf in den Wänden bleibt geschätzt.",
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_KORONA_SMIRNOW_1962",
+   "abschnitt": "Moräne neben dem Ak-Sai-Bruch",
+   "setze": {
+    "name": "Weg zum Utschitel-Gletscher"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_SMIRNOW_1962",
+   "abschnitt": "Gletscherplateau zum Biwak",
+   "setze": {
+    "name": "Utschitel-Gletscher bis unter die Nordwand"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_POPOW_1976",
+   "abschnitt": "Moräne neben dem Ak-Sai-Bruch",
+   "setze": {
+    "name": "Weg zum Utschitel-Gletscher"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_POPOW_1976",
+   "abschnitt": "Gletscherplateau zum Biwak",
+   "setze": {
+    "name": "Utschitel-Gletscher bis unter die Nordwand"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_RUTSCHKIN_2000",
+   "abschnitt": "Moräne neben dem Ak-Sai-Bruch",
+   "setze": {
+    "name": "Weg zum Utschitel-Gletscher"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_RUTSCHKIN_2000",
+   "abschnitt": "Gletscherplateau zum Biwak",
+   "setze": {
+    "name": "Utschitel-Gletscher bis unter die Nordwand"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_PAWLENKO_2009",
+   "abschnitt": "Moräne neben dem Ak-Sai-Bruch",
+   "setze": {
+    "name": "Weg zum Utschitel-Gletscher"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_PAWLENKO_2009",
+   "abschnitt": "Gletscherplateau zum Biwak",
+   "setze": {
+    "name": "Utschitel-Gletscher bis unter die Nordwand"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_SELIWERSTOW_2014",
+   "abschnitt": "Moräne neben dem Ak-Sai-Bruch",
+   "setze": {
+    "name": "Weg zum Utschitel-Gletscher"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_KORONA_SELIWERSTOW_2014",
+   "abschnitt": "Gletscherplateau zum Biwak",
+   "setze": {
+    "name": "Utschitel-Gletscher bis unter die Nordwand"
+   },
+   "grund": "Die Nordwand steht über dem Utschitel-Gletscher, nicht über dem Ak-Sai"
+  },
+  {
+   "route": "MM_NEU_FREIE_KOREA_BAGAJEW",
+   "abschnitt": "Überhängende Kante, 70 m um 95 Grad, A2 (R5)",
+   "setze": {
+    "eis": 0
+   },
+   "grund": "Überhängende trockene Kante, die Recherche nennt dort kein Eis"
+  }
+ ],
+ "namen_umschrift": {
+  "Фестивальный": "Pik Festiwalny",
+  "Угловой": "Pik Uglowoi",
+  "Забор": "Sabor",
+  "Ала-Арча": "Ala-Artscha",
+  "пик Грязнова": "Pik Grjasnow",
+  "пик Симагина": "Pik Simagin",
+  "Байлян-Баши": "Bailjan-Baschi",
+  "Свободная Корея": "Free Korea Peak",
+  "Ак-Тоо": "Ak-Too",
+  "Теке-Тор": "Teke-Tor",
+  "Перо": "Pero",
+  "Пик Бокс": "Pik Boks",
+  "Значкистов": "Pik Snatschkistow",
+  "Пик Кочевников": "Pik Kotschewnikow",
+  "Рацека": "Pik Ratsek",
+  "пик Метеостанции": "Pik Meteostanzii",
+  "Трезубец": "Tresubez",
+  "Комсомолец": "Pik Komsomolez",
+  "пик Маречека": "Pik Maretschek",
+  "пик А. Бондаренко": "Pik Bondarenko",
+  "Учитель": "Pik Utschitel",
+  "Комсомолец Северный": "Pik Komsomolez Nord",
+  "Соколиная": "Sokolinaja",
+  "Пионер": "Pik Pionier",
+  "Бессмертный Полк": "Bessmertny Polk",
+  "Двурогая": "Dwurogaja",
+  "Тарановой": "Pik Taranowa",
+  "Беш-Таш": "Besch-Tasch",
+  "Кара-Тоо": "Kara-Too",
+  "Хрустальный": "Chrustalny",
+  "пик Лермонтова": "Pik Lermontow",
+  "Корона 1-я": "Korona, erster Turm",
+  "Корона 2-я": "Korona, zweiter Turm",
+  "Корона 3-я": "Korona, dritter Turm",
+  "Корона 4-я": "Korona, vierter Turm",
+  "Корона 6-я": "Korona Peak",
+  "пик Семёнова-Тянь-Шаньского": "Semenov-Tianshansky Peak",
+  "пик Скрябина Южный": "Pik Skrjabin Süd",
+  "пик Скрябина Северный": "Pik Skrjabin Nord",
+  "Изыскатель": "Pik Isyskatel",
+  "пик Космонавтов": "Pik Kosmonawtow",
+  "Алтын-Тёр Баши": "Altyn-Tor-Baschi",
+  "Красная горка": "Krasnaja Gorka",
+  "Байчечекей": "Baitschetschekei",
+  "Кургактор": "Kurgaktor",
+  "Фрунзе": "Pik Frunse",
+  "пик Альпиниады": "Pik Alpiniada",
+  "пик Кошевого": "Pik Koschewoi"
+ },
+ "namen_dazu": [
+  {
+   "name": "Korona, fünfter Turm",
+   "lat": 42.505799,
+   "lon": 74.567635,
+   "z": 4869
+  }
+ ],
+ "einheit_klein_km2": 30,
+ "einheit_gross_km2": 110,
+ "schnee_ab": 3600,
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme: Von Juli bis September ist es in der Ala-Artscha meist trocken, der meiste Schnee fällt im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 105 und 106), Lücken Copernicus GLO-30, gerechnet auf 5 m",
+ "offen_punkte": [
+  "Der Gipfel des Free Korea Peak ist in der Liste 4.740 m hoch, OpenStreetMap sagt 4.777 m, die Messung 4.779 m. Auf der Karte steht er bei 4.765 m.",
+  "Der Zielpunkt Korona Peak lag am vierten Turm und steht jetzt auf dem sechsten Turm. Die Türme eins bis vier und sechs folgen OpenStreetMap, der fünfte dem gemessenen Kamm.",
+  "Die Koronahütten fehlen in OpenStreetMap. Das Biwak am oberen Ak-Sai liegt geschätzt auf dem Gletscherplateau.",
+  "Die Reihenfolge der Linien in der Nordwand folgt der Recherche, die Abstände sind geschätzt.",
+  "Die Südwestwände der Korona beginnen in der Messung bei 4.230 bis 4.290 m, die Berichte nennen 4.050 bis 4.160 m. Die Höhen der Abschnitte sind umgerechnet.",
+  "Der Weg auf die Südseite des Free Korea Peak führt über die Ala-Artscha und das Top-Karagai-Tal, das ist geschätzt.",
+  "Baumgrenze 2.900 m, Wiese bis 3.600 m, Schneegrenze 3.850 m und Granit im ganzen Gebiet sind angenommen.",
+  "Südöstlich des Pik Lermontow fehlt die 8-m-Messung, dort gelten 30-m-Höhen."
+ ],
+ "leichteste_frei_grund": {
+  "Korona Peak, Südwestwand": "Die Route „Sechster Turm vom Sattel zum Dwurogaja (Andrejew)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Semenov-Tianshansky Peak, Westwand 2": "Die Route „Großes Kuloir der Westwand (Fedorow)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a002": 5,
+  "e01a008": 4
+ }
+}

@@ -44,3 +44,5 @@
 
 - **Routen laufen über Seen (Nacht D, 25.12.2026, Karte 211.1 Monte Sarmiento).** Die Routensuche behandelt Wasserfelder als begehbar. Die Route von 1993 läuft rund 150 m über das Westende eines Sees. Vorschlag: Wasserfelder in der Wegsuche sperren oder sehr teuer machen. Karte so hochgeladen.
 - **J, 25.12.2026. Satellitenbild nur halb gefüllt, ohne Warnung** (`laden.py` mit `daten.bild`, Picos de Europa, 48 % leer). Es zählt nur, wie wenig Wolken eine Aufnahme hat, nicht wie viel vom Stück sie deckt. Umgangen mit `bild_aufnahmen`. Vorschlag: Aufnahmen nach Abdeckung wählen und ab 5 % leer eine Zeile mit `!`.
+
+- **Kegel an gehobenen Gipfeln (Liste O, 25.12.2026, nicht geändert).** `hoehen_putzen.py`, `spitzen_kappe` ab Zeile 107 legt im ganzen Umkreis einen Kegel mit 58 Grad über die Wand und schüttet sie bei großem Umkreis zu. Vorschlag: höchstens 50 m. Umgehung: Umkreis 45 m setzen.
