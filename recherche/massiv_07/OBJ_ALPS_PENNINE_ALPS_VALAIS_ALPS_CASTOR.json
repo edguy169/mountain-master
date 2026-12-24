@@ -96,8 +96,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD, I (SAC), PD(+) (SummitPost), WS (SAC-Führer 2009 und 2015)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -259,17 +259,22 @@
     "https://summitpost.org/castor-wnw-flank/922798",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
     "https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
-    "https://www.summitpost.org/castor/150540"
+    "https://www.summitpost.org/castor/150540",
+    "https://www.camptocamp.org/routes/54634/fr/castor-traversee-versant-nw-arete-se",
+    "https://whympr.com/fr/summit/18822-castor-valais-e-alpes-pennines-e-italie"
    ],
-   "offen": "SAC: Normalroute von der Bergstation Klein Matterhorn über das Zwillingsjoch, PD, I, Aufstieg 3 bis 4:30 Stunden, 560 Hm, Abstieg 270 Hm über die Aufstiegsroute; SummitPost PD(+), die Crux liegt ganz oben (Bergschrund, kurzer steiler Hang, rund 50 m Firngrat). Die Westflanke steigt unten auf etwa 45 Grad für 50 m, dann flach um 30 Grad, die Schneebrücke über den Bergschrund ist rund 55 Grad, darüber 20 m mit 45 bis 50 Grad bis zum Nordgrat (SummitPost). Der Weg geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m) und dann wieder hinauf zum Zwillingsjoch (3846 m, SummitPost 3848 m). Gipfel nach SAC im Text 4226 m, im Titel 4223 m; die Seite hat dazu auch eine Zeitangabe von rund 6 Stunden insgesamt, die nicht zu 3 bis 4:30 Stunden passt, es ist die Etappenzeit gemeint. Erster Besteiger dieser Flanke ist in keiner gelesenen Quelle genannt, die Erstbesteigung 1861 lief über den Südostgrat (Bergwelten). Der Bergschrund liegt am Sattel zwischen Vorgipfel (4205 m) und Hauptgipfel, seine Höhe 4170 m ist geschätzt. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "SAC: Normalroute von der Bergstation Klein Matterhorn über das Zwillingsjoch, PD, I, Aufstieg 3 bis 4:30 Stunden, 560 Hm, Abstieg 270 Hm über die Aufstiegsroute; SummitPost PD(+), die Crux liegt ganz oben (Bergschrund, kurzer steiler Hang, rund 50 m Firngrat). Die Westflanke steigt unten auf etwa 45 Grad für 50 m, dann flach um 30 Grad, die Schneebrücke über den Bergschrund ist rund 55 Grad, darüber 20 m mit 45 bis 50 Grad bis zum Nordgrat (SummitPost). Der Weg geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m) und dann wieder hinauf zum Zwillingsjoch (3846 m, SummitPost 3848 m). Gipfel nach SAC im Text 4226 m, im Titel 4223 m; die Seite hat dazu auch eine Zeitangabe von rund 6 Stunden insgesamt, die nicht zu 3 bis 4:30 Stunden passt, es ist die Etappenzeit gemeint. Erster Besteiger dieser Flanke ist in keiner gelesenen Quelle genannt, die Erstbesteigung 1861 lief über den Südostgrat (Bergwelten). Der Bergschrund liegt am Sattel zwischen Vorgipfel (4205 m) und Hauptgipfel, seine Höhe 4170 m ist geschätzt. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil am 8. August 1889 eine Überschreitung von der Verraseite her belegt ist (Armandi-Avogli, Maquignaz und andere) und der Nordwestgrat darüber seit 1878 begangen war. Wer die Flanke zuerst beging, bleibt offen.",
    "gesucht": [
     "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
     "Castor Nordwestgrat Grenzgrat Zwillingsjoch Nordostrippe Nordwand Erstbegehung Castor Zermatt",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589",
     "Abruf https://summitpost.org/castor-wnw-flank/922798",
-    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
+    "Castor Erstbesteigung 1861 Jacomb Mathews Croz Route Nordwestgrat Zwillingsjoch Westflanke",
+    "Castore parete ovest prima salita Passo di Verra cresta nord-ovest storia prima ascensione 1878",
+    "Castor arête nord-ouest première ascension Col de Verra histoire 1880s Castor versant ouest ascension"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_CASTOR_SOUTHEAST_RIDGE",
@@ -438,10 +443,10 @@
    "name": "Nordwestgrat (Grenzgrat) über das Zwillingsjoch",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1878,
+   "erstbegeher": "Peter Baumann, Peter Moser und Felix Otto Schuster am 9. August 1878",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD(+) (SummitPost), WS (SAC-Führer 2009, 2015), PD (SAC-Führer 1992)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -602,16 +607,19 @@
     "https://summitpost.org/castor-wnw-flank/922798",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/castor-314/alpinism/wnw-flank-from-klein-matterhorn-via-the-zwillingsjoch-589",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
-    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m"
+    "https://www.bergwelten.com/a/bergportrait-castor-4-223-m",
+    "https://whympr.com/fr/summit/18822-castor-valais-e-alpes-pennines-e-italie"
    ],
-   "offen": "Nordwestgrat (Grenzgrat) oberhalb des Zwillingsjochs. SummitPost: die felsige und bei Lawinengefahr nach starkem Schneefall sicherere Alternative zur Westflanke, PD(+). SAC nennt ihn als Alternative bei schlechten Bedingungen, das SAC-Archiv führt den NW-Grat mit WS (2009, 2015) und PD (1992). Bergwelten beschreibt den Aufstieg von Klein Matterhorn über das Zwillingsjoch und die Südwestflanke auf den Nordwestgrat und über diesen zum Gipfel. Der Zugang geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m, SAC) und dann hinauf zum Zwillingsjoch. Die Quellen geben weder Zwischenhöhen noch Neigungen noch den Erstbegeher, alle Höhen und Neigungen über dem Joch sind geschätzt, die Grade für Fels (II) sind aus dem Gesamtgrad PD(+) abgeleitet. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordwestgrat (Grenzgrat) oberhalb des Zwillingsjochs. SummitPost: die felsige und bei Lawinengefahr nach starkem Schneefall sicherere Alternative zur Westflanke, PD(+). SAC nennt ihn als Alternative bei schlechten Bedingungen, das SAC-Archiv führt den NW-Grat mit WS (2009, 2015) und PD (1992). Bergwelten beschreibt den Aufstieg von Klein Matterhorn über das Zwillingsjoch und die Südwestflanke auf den Nordwestgrat und über diesen zum Gipfel. Der Zugang geht erst vom Breithornpass (3824 m) runter zum Schwarztor (3725 m, SAC) und dann hinauf zum Zwillingsjoch. Die Quellen geben weder Zwischenhöhen noch Neigungen noch den Erstbegeher, alle Höhen und Neigungen über dem Joch sind geschätzt, die Grade für Fels (II) sind aus dem Gesamtgrad PD(+) abgeleitet. Die Lage der Bergstation Klein Matterhorn, des Breithornpasses und des Schwarztors ist geschätzt, keine gelesene Quelle nennt Koordinaten, die Höhen 3817, 3824 und 3725 m stehen im SAC-Portal. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Begehung des Nordwestgrats am 9. August 1878.",
    "gesucht": [
     "Castor Nordwestgrat Grenzgrat Zwillingsjoch Nordostrippe Nordwand Erstbegehung Castor Zermatt",
     "Castor 4223 Südostgrat Nordwestgrat Nordwand Erstbesteigung 1861 Zwillingsjoch Quintino Sella Felikjoch Route",
     "Abruf https://summitpost.org/castor-wnw-flank/922798",
-    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/"
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
+    "Castor arête nord-ouest première ascension Col de Verra histoire 1880s Castor versant ouest ascension"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_CASTOR_NORTH_FACE_NNE_RIB",

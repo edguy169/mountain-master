@@ -65,7 +65,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Triftjigrat von der Gandegghütte (`ROUTE_BREITHORN_TRIFTJIGRAT`)
   - Younggrat (Klein Triftjigrat) zum Östlichen Breithorn (`ROUTE_BREITHORN_YOUNG_CHLI_TRIFTJIGRAT`)
   - Vollständige Überschreitung von Ost nach West vom Bivacco Rossi e Volante (`ROUTE_BREITHORN_COMPLETE_EAST_TO_WEST_BREITHORN_TRAVERSE`)
-- [ ] Castor, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`
+- [x] Castor, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`
   - WNW-Flanke über das Zwillingsjoch (Normalroute von Klein Matterhorn) (`ROUTE_CASTOR_WNW_FLANK_NORMAL_ROUTE_VIA_ZWILLINGSJOCH`)
   - Nordwestgrat (Grenzgrat) über das Zwillingsjoch (`ROUTE_CASTOR_NORTHWEST_RIDGE`)
 - [x] Pollux, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX.json`
