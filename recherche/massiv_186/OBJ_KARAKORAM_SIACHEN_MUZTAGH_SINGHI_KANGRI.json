@@ -1,0 +1,513 @@
+{
+ "ziel": "OBJ_KARAKORAM_SIACHEN_MUZTAGH_SINGHI_KANGRI",
+ "name": "Singhi Kangri",
+ "hoehe": 7202,
+ "lat": 35.5989,
+ "lon": 76.9828,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_SINGHI_KANGRI_JAPANESE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestgrat vom Staghar-Gletscher (Japaner 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Japanische Expedition unter H. Saito",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Staghar-Gletscher",
+     "lat": 35.63942,
+     "lon": 76.94791,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 an der Trennwand",
+     "lat": 35.61059,
+     "lon": 76.9579,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unten",
+     "lat": 35.60699,
+     "lon": 76.96556,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat oben",
+     "lat": 35.60205,
+     "lon": 76.9761,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Singhi Kangri",
+     "lat": 35.5989,
+     "lon": 76.9828,
+     "z": 7202,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter dem Grat",
+     "von_z": 5400,
+     "bis_z": 5850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Scharfer Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7202,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/",
+    "https://www.himalayanclub.org/hj/66/17/future-is-here/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/ 1976 northwest ridge camp 2",
+    "1976 Staghar pass north face (Suchtreffer https://www.himalayanclub.org/hj/66/17/future-is-here/)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/55/13/saga-of-siachen/ 1976 Saito first ascent from north",
+    "Apsarasas Kangri 1976 Japanese first ascent Bilafond La route west ridge; 1980 Indian army Apsarasas; Singhi Kangri 1976 first ascent north Staghar camps",
+    "American Alpine Journal 1977 Apsaras I Osaka University Inagaki west ridge camps; Singhi Kangri 1976 Saito Staghar camps summit"
+   ],
+   "offen": "Anmarsch über Bilafond La und Staghar-Pass. Eine Quelle nennt den Nordwestgrat, eine die Nordwand. Namen der Gipfelleute nirgends gefunden. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SINGHI_KANGRI_WESTWAND_2006",
+   "name": "Westwand (Indische Armee 2006, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Indische Armee (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager oberer Siachen-Gletscher",
+     "lat": 35.5723,
+     "lon": 76.91264,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 35.5989,
+     "lon": 76.94962,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (2006)",
+     "lat": 35.5989,
+     "lon": 76.96289,
+     "z": 6325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 2006",
+     "lat": 35.59918,
+     "lon": 76.97285,
+     "z": 6600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5100,
+     "bis_z": 5650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Schwierige Westwand",
+     "von_z": 5650,
+     "bis_z": 6325,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Obere Westflanke",
+     "von_z": 6325,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/ 2006 army west face camp 1 6325 called off 29 September"
+   ],
+   "offen": "Am 29.9.2006 abgebrochen. Höhe des Umkehrpunkts und Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SINGHI_KANGRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat vom Staghar-Gletscher (Japaner 1976))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Japanische Expedition unter H. Saito",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Staghar-Gletscher",
+     "lat": 35.63942,
+     "lon": 76.94791,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 an der Trennwand",
+     "lat": 35.61059,
+     "lon": 76.9579,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unten",
+     "lat": 35.60699,
+     "lon": 76.96556,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat oben",
+     "lat": 35.60205,
+     "lon": 76.9761,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Singhi Kangri",
+     "lat": 35.5989,
+     "lon": 76.9828,
+     "z": 7202,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter dem Grat",
+     "von_z": 5400,
+     "bis_z": 5850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Scharfer Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7202,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/",
+    "https://www.himalayanclub.org/hj/66/17/future-is-here/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [],
+   "offen": "Als leichtester bekannter Weg gilt diese Linie, Vergleich ist geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SINGHI_KANGRI_JAPANESE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SINGHI_KANGRI_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordwestgrat vom Staghar-Gletscher (Japaner 1976))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Japanische Expedition unter H. Saito",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Staghar-Gletscher",
+     "lat": 35.63942,
+     "lon": 76.94791,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 an der Trennwand",
+     "lat": 35.61059,
+     "lon": 76.9579,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unten",
+     "lat": 35.60699,
+     "lon": 76.96556,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat oben",
+     "lat": 35.60205,
+     "lon": 76.9761,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Singhi Kangri",
+     "lat": 35.5989,
+     "lon": 76.9828,
+     "z": 7202,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter dem Grat",
+     "von_z": 5400,
+     "bis_z": 5850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    },
+    {
+     "name": "Scharfer Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7202,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.harishkapadia.com/area-notes/view-all-area-notes/2006-area-notes/",
+    "https://www.himalayanclub.org/hj/66/17/future-is-here/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie angenommen, geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SINGHI_KANGRI_JAPANESE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
