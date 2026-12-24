@@ -11242,6 +11242,142 @@
    "nachtrag": true
   },
   {
+   "id": "MM_NEU_EL_CAPITAN_MEDITERRANEO",
+   "name": "Mediterraneo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "José Luis, Miguel Angel, Carlos und Javier Gallego",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A5",
+   "grad_uiaa": "VII und A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -120,
+   "verzweigt_von": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Magic Mushroom und Salathé",
+     "lat": 37.72946,
+     "lon": -119.63782,
+     "z": 1337,
+     "genau": "geschätzt",
+     "saeule_m": -120
+    },
+    {
+     "name": "Unterer Teil zwischen Magic Mushroom und Salathé",
+     "lat": 37.72974,
+     "lon": -119.63737,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": -108
+    },
+    {
+     "name": "Höhe der Mammoth Terraces",
+     "lat": 37.73007,
+     "lon": -119.63694,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": -103
+    },
+    {
+     "name": "Hinauf, noch links der Muir Wall",
+     "lat": 37.73019,
+     "lon": -119.63695,
+     "z": 1730,
+     "genau": "geschätzt",
+     "saeule_m": -112
+    },
+    {
+     "name": "Hinüber nach rechts zwischen Muir Wall und Nose",
+     "lat": 37.73005,
+     "lon": -119.63636,
+     "z": 1860,
+     "genau": "geschätzt",
+     "saeule_m": -62
+    },
+    {
+     "name": "Oberer Teil zwischen Muir Wall und Nose",
+     "lat": 37.73007,
+     "lon": -119.63626,
+     "z": 1990,
+     "genau": "geschätzt",
+     "saeule_m": -58
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73016,
+     "lon": -119.63617,
+     "z": 2142,
+     "genau": "geschätzt",
+     "saeule_m": -60
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand zwischen den Nachbarrouten",
+     "bis_z": 1650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198417102",
+     "haken": 3,
+     "von_z": 1337
+    },
+    {
+     "name": "Mittlerer Teil und Querung nach rechts",
+     "bis_z": 1860,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198417102",
+     "haken": 2,
+     "von_z": 1650
+    },
+    {
+     "name": "Obere Wand links der Nose",
+     "bis_z": 2142,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198417102",
+     "haken": 2,
+     "von_z": 1860
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198417102"
+   ],
+   "gesucht": [
+    "AAJ 1984 El Capitan False Shield Bermuda Dunes Cole Schneider new route Southwest face"
+   ],
+   "offen": "Belegt durch das Jahrbuch: unten zwischen Magic Mushroom und Salathé, oben zwischen Muir Wall und Nose. Wo genau dazwischen und wo die Querung liegt, ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
    "id": "MM_NEU_EL_CAPITAN_EPHEMERON",
    "name": "Ephemeron",
    "art": "ROUTE",
@@ -11259,6 +11395,7 @@
    "linie_art": "wand",
    "lage_m_von_nose": 75,
    "verzweigt_von": [
+    "MEDITERRANEO",
     "THE_NOSE"
    ],
    "wegpunkte": [
@@ -11327,20 +11464,20 @@
      "saeule_m": 0
     },
     {
-     "name": "Beak’n and Eggs rechts der Pancake Flake",
-     "lat": 37.73037,
-     "lon": -119.6371,
-     "z": 2035,
+     "name": "Oberer Teil zwischen Muir Wall und Nose",
+     "lat": 37.73007,
+     "lon": -119.63626,
+     "z": 1990,
      "genau": "geschätzt",
-     "saeule_m": 14
+     "saeule_m": -58
     },
     {
-     "name": "Ausstieg",
-     "lat": 37.73048,
-     "lon": -119.63711,
-     "z": 2133,
+     "name": "Neues Gelände zum Ausstieg",
+     "lat": 37.73011,
+     "lon": -119.63607,
+     "z": 2139,
      "genau": "geschätzt",
-     "saeule_m": 18
+     "saeule_m": -48
     }
    ],
    "abschnitte": [
@@ -11410,7 +11547,7 @@
     },
     {
      "name": "Obere Längen zum Ausstieg",
-     "bis_z": 2133,
+     "bis_z": 2139,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
@@ -11428,12 +11565,14 @@
    "stufe": "C",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214977",
+    "https://americanalpineclub.org/publications/aaj/el-capitan-ephemeron/",
     "https://gripped.com/?p=25203"
    ],
    "gesucht": [
-    "Ephemeron El Capitan Adams Wickstrom pitches Dolt Tower Camp V finish"
+    "Ephemeron El Capitan Adams Wickstrom pitches Dolt Tower Camp V finish",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/el-capitan-ephemeron/ (Ephemeron)"
    ],
-   "offen": "Belegt: eigener Einstieg einige hundert Fuß rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V. Der Schluss über Camp V ist im Suchtreffer abgeschnitten und geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "offen": "Belegt: eigener Einstieg rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V, dort verlässt sie die Nose, folgt Mediterraneo und geht durch neues Gelände zum Gipfel. Die Lage der oberen Längen ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
    "nachtrag": true
   },
   {
@@ -11622,142 +11761,6 @@
     "Seite geöffnet: https://gripped.com/?p=40751 (Iron Hawk)"
    ],
    "offen": "Belegt: die ersten fünf Längen queren nach Westen, in der Wandmitte nochmals vier Längen nach Westen, dann nach Osten. Zustieg über den El Cap Tree, oberer Teil gemeinsam mit der Atlantic Ocean Wall. Maße geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
-   "nachtrag": true
-  },
-  {
-   "id": "MM_NEU_EL_CAPITAN_MEDITERRANEO",
-   "name": "Mediterraneo",
-   "art": "ROUTE",
-   "wichtig": "B",
-   "jahr": 1982,
-   "erstbegeher": "José Luis, Miguel Angel, Carlos und Javier Gallego",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
-   "vor_1963": false,
-   "grad_original": "VI 5.10 A5",
-   "grad_uiaa": "VII und A5",
-   "wert_fels": 8,
-   "wert_eis": 0,
-   "mixed": null,
-   "linie_art": "wand",
-   "lage_m_von_nose": -120,
-   "verzweigt_von": null,
-   "wegpunkte": [
-    {
-     "name": "Einstieg zwischen Magic Mushroom und Salathé",
-     "lat": 37.72946,
-     "lon": -119.63782,
-     "z": 1337,
-     "genau": "geschätzt",
-     "saeule_m": -120
-    },
-    {
-     "name": "Unterer Teil zwischen Magic Mushroom und Salathé",
-     "lat": 37.72974,
-     "lon": -119.63737,
-     "z": 1500,
-     "genau": "geschätzt",
-     "saeule_m": -108
-    },
-    {
-     "name": "Höhe der Mammoth Terraces",
-     "lat": 37.73007,
-     "lon": -119.63694,
-     "z": 1650,
-     "genau": "geschätzt",
-     "saeule_m": -103
-    },
-    {
-     "name": "Hinauf, noch links der Muir Wall",
-     "lat": 37.73019,
-     "lon": -119.63695,
-     "z": 1730,
-     "genau": "geschätzt",
-     "saeule_m": -112
-    },
-    {
-     "name": "Hinüber nach rechts zwischen Muir Wall und Nose",
-     "lat": 37.73005,
-     "lon": -119.63636,
-     "z": 1860,
-     "genau": "geschätzt",
-     "saeule_m": -62
-    },
-    {
-     "name": "Oberer Teil zwischen Muir Wall und Nose",
-     "lat": 37.73007,
-     "lon": -119.63626,
-     "z": 1990,
-     "genau": "geschätzt",
-     "saeule_m": -58
-    },
-    {
-     "name": "Ausstieg",
-     "lat": 37.73016,
-     "lon": -119.63617,
-     "z": 2142,
-     "genau": "geschätzt",
-     "saeule_m": -60
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Untere Wand zwischen den Nachbarrouten",
-     "bis_z": 1650,
-     "baustein": "Steile Wand",
-     "fels": 8,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 5,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12198417102",
-     "haken": 3,
-     "von_z": 1337
-    },
-    {
-     "name": "Mittlerer Teil und Querung nach rechts",
-     "bis_z": 1860,
-     "baustein": "Quergang",
-     "fels": 8,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 5,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12198417102",
-     "haken": 2,
-     "von_z": 1650
-    },
-    {
-     "name": "Obere Wand links der Nose",
-     "bis_z": 2142,
-     "baustein": "Riss",
-     "fels": 8,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 4,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12198417102",
-     "haken": 2,
-     "von_z": 1860
-    }
-   ],
-   "stufe": "C",
-   "quellen": [
-    "https://publications.americanalpineclub.org/articles/12198417102"
-   ],
-   "gesucht": [
-    "AAJ 1984 El Capitan False Shield Bermuda Dunes Cole Schneider new route Southwest face"
-   ],
-   "offen": "Belegt durch das Jahrbuch: unten zwischen Magic Mushroom und Salathé, oben zwischen Muir Wall und Nose. Wo genau dazwischen und wo die Querung liegt, ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
    "nachtrag": true
   },
   {

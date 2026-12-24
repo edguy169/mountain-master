@@ -368,12 +368,19 @@ R('READY_TO_GO','Ready to Go',2018,'Jim Beyer (allein)','VI A6, 16 Seillängen',
   'Belegt: beginnt rechts der Lurking Fear (5.7 C2), teilt in der Wandmitte mehrere Längen mit der Mirage, endet auf dem West Buttress. Lage der Querungen geschätzt.',
   ['Bellagio El Capitan Schneider 2019 Mirage Lurking Fear new route pitches'],stufe='C')
 
+R('MEDITERRANEO','Mediterraneo',1982,'José Luis, Miguel Angel, Carlos und Javier Gallego','VI 5.10 A5',"VII und A5",
+  [('Einstieg zwischen Magic Mushroom und Salathé',-120,'F'),('Unterer Teil zwischen Magic Mushroom und Salathé',-108,1500),('Höhe der Mammoth Terraces',-103,1650),('Hinauf, noch links der Muir Wall',-112,1730),('Hinüber nach rechts zwischen Muir Wall und Nose',-62,1860),('Oberer Teil zwischen Muir Wall und Nose',-58,1990),('Ausstieg',-60,'T')],
+  [S('Untere Wand zwischen den Nachbarrouten',1650,'Steile Wand',8,85,5,3),S('Mittlerer Teil und Querung nach rechts',1860,'Quergang',8,90,5,2),S('Obere Wand links der Nose','T','Riss',8,90,4,2)],
+  [AAJ+'12198417102'],
+  'Belegt durch das Jahrbuch: unten zwischen Magic Mushroom und Salathé, oben zwischen Muir Wall und Nose. Wo genau dazwischen und wo die Querung liegt, ist geschätzt.',
+  ['AAJ 1984 El Capitan False Shield Bermuda Dunes Cole Schneider new route Southwest face'],stufe='C')
+
 R('EPHEMERON','Ephemeron',2018,'Brandon Adams, Kristoffer Wickstrom','VI 5.10 A4, 22 Seillängen',"VI+ und A4",
-  [('Eigener Einstieg rechts der Nose',75,'F'),('Zwei Längen mit Central Scrutinizer',35,1455),('Wand des Dolt Tower',14,1615),('Jardine Traverse an der Nose',-14,1765),('Länge vor der Eagle Ledge',-30,1815)]+von('THE_NOSE',ab='Camp IV',bis='Camp IV')+[('Um das Great Roof herum',8,1955)]+von('THE_NOSE',ab='Camp V',bis='Camp V')+[('Beak’n and Eggs rechts der Pancake Flake',14,2035),('Ausstieg',18,'T')],
+  [('Eigener Einstieg rechts der Nose',75,'F'),('Zwei Längen mit Central Scrutinizer',35,1455),('Wand des Dolt Tower',14,1615),('Jardine Traverse an der Nose',-14,1765),('Länge vor der Eagle Ledge',-30,1815)]+von('THE_NOSE',ab='Camp IV',bis='Camp IV')+[('Um das Great Roof herum',8,1955)]+von('THE_NOSE',ab='Camp V',bis='Camp V')+von('MEDITERRANEO',ab='Oberer',bis='Oberer')+[('Neues Gelände zum Ausstieg',-48,'T')],
   [S('Eigene Längen am Einstieg',1455,'Steile Wand',8,85,5,3),S('Längen mit Central Scrutinizer und Dolt Tower',1615,'Steile Wand',8,88,5,2),S('Dünne Ritzen bis Camp IV',1895,'Riss',8,90,5,2),S('Rechts um das Great Roof',2005,'Dach und Überhang',8,95,4,2,markant=True),S('Obere Längen zum Ausstieg','T','Steile Wand',8,90,4,2)],
-  [AAJ+'13201214977','https://gripped.com/?p=25203'],
-  'Belegt: eigener Einstieg einige hundert Fuß rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V. Der Schluss über Camp V ist im Suchtreffer abgeschnitten und geschätzt.',
-  ['Ephemeron El Capitan Adams Wickstrom pitches Dolt Tower Camp V finish'],stufe='C')
+  [AAJ+'13201214977','https://americanalpineclub.org/publications/aaj/el-capitan-ephemeron/','https://gripped.com/?p=25203'],
+  'Belegt: eigener Einstieg rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V, dort verlässt sie die Nose, folgt Mediterraneo und geht durch neues Gelände zum Gipfel. Die Lage der oberen Längen ist geschätzt.',
+  ['Ephemeron El Capitan Adams Wickstrom pitches Dolt Tower Camp V finish','Seite geöffnet: https://americanalpineclub.org/publications/aaj/el-capitan-ephemeron/ (Ephemeron)'],stufe='C')
 
 R('IRON_HAWK','Iron Hawk',1978,'Dale Bard, Ron Kauk','VI 5.10 A4, rund 600 m',"VI+ und A4",
   von('ATLANTIC_OCEAN_WALL',bis='El Cap Tree')+[('Erste fünf Längen nach Westen',476,1690),('Mittlere Wand, vier Längen nach Westen',458,1845),('Wieder nach Osten',484,1915)]+von('ATLANTIC_OCEAN_WALL',ab='Obere'),
@@ -384,12 +391,6 @@ R('IRON_HAWK','Iron Hawk',1978,'Dale Bard, Ron Kauk','VI 5.10 A4, rund 600 m',"V
 
 F('Bellagio','VI 5.9+ R A4, Steve Schneider 2019','nur die Lage zwischen Mirage und Lurking Fear ist genannt')
 
-R('MEDITERRANEO','Mediterraneo',1982,'José Luis, Miguel Angel, Carlos und Javier Gallego','VI 5.10 A5',"VII und A5",
-  [('Einstieg zwischen Magic Mushroom und Salathé',-120,'F'),('Unterer Teil zwischen Magic Mushroom und Salathé',-108,1500),('Höhe der Mammoth Terraces',-103,1650),('Hinauf, noch links der Muir Wall',-112,1730),('Hinüber nach rechts zwischen Muir Wall und Nose',-62,1860),('Oberer Teil zwischen Muir Wall und Nose',-58,1990),('Ausstieg',-60,'T')],
-  [S('Untere Wand zwischen den Nachbarrouten',1650,'Steile Wand',8,85,5,3),S('Mittlerer Teil und Querung nach rechts',1860,'Quergang',8,90,5,2),S('Obere Wand links der Nose','T','Riss',8,90,4,2)],
-  [AAJ+'12198417102'],
-  'Belegt durch das Jahrbuch: unten zwischen Magic Mushroom und Salathé, oben zwischen Muir Wall und Nose. Wo genau dazwischen und wo die Querung liegt, ist geschätzt.',
-  ['AAJ 1984 El Capitan False Shield Bermuda Dunes Cole Schneider new route Southwest face'],stufe='C')
 
 R('TEMPEST','Tempest',1993,'Hornibrook, Lloyd, Jarrett','VI 5.8 A4+, 20 Seillängen',"A3+",
   [('Einstieg zwischen Mescalito und Pacific Ocean Wall',216,'F'),('Untere glatte Wand',224,1545)]+von('NEPTUNE',ab='Länge 9',bis='Länge 9')+[('Mittlere Wand zwischen den Nachbarrouten',232,1850),('Obere Wand, hinüber über die Pacific Ocean Wall',262,1995)]+von('NEPTUNE',ab='Ausstieg'),
