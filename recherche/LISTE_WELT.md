@@ -809,7 +809,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Chopicalqui (6354 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_CHOPICALQUI.json`
 - [x] Santa Cruz (6259 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_SANTA_CRUZ.json`
 - [x] Quitaraju (6036 m), 3, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_QUITARAJU.json`
-- [ ] Pisco (5752 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_PISCO.json`
+- [x] Pisco (5752 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_PISCO.json`
 
 ### Stück 114.1 Ecuadorian Andes, Sangay (1 Ziele, 2 Einträge)
 

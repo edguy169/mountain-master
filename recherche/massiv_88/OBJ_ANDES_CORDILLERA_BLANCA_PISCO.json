@@ -1,0 +1,2416 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_PISCO",
+ "name": "Pisco",
+ "hoehe": 5752,
+ "lat": -9.00961,
+ "lon": -77.63252,
+ "gestein": [
+  {
+   "was": "Platten am Zustieg",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pisco",
+   "lat": -9.00961,
+   "lon": -77.63252,
+   "z": 5752,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Perú",
+   "lat": -9.02959,
+   "lon": -77.62945,
+   "z": 4660,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager",
+   "lat": -9.02319,
+   "lon": -77.64179,
+   "z": 4935,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Sattel",
+   "lat": -9.0143,
+   "lon": -77.646,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Pisco Huandoy Este",
+   "lat": -9.0143,
+   "lon": -77.646,
+   "z": 5324,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel, Hütte, Moränenlager und Sattel nach OpenStreetMap. Das Höhenraster zeigt den Gipfel deutlich zu niedrig, die Linien der Wände sind nur grob.",
+ "bemerkung_fehlend": "Auf der Südwand soll es weitere schlecht dokumentierte Routen geben.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE",
+   "name": "Südwestrücken (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "C. Kogan",
+    "G. Kogan",
+    "R. Leininger",
+    "M. Lenoir"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD+, 30 bis 45 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel Pisco Huandoy Este",
+     "lat": -9.0143,
+     "lon": -77.646,
+     "z": 5324,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Südwestrücken",
+     "lat": -9.0138,
+     "lon": -77.6418,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone am Rücken",
+     "lat": -9.0125,
+     "lon": -77.6375,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter dem Gipfelkamm",
+     "lat": -9.0108,
+     "lon": -77.6345,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg zum Lager",
+     "von_z": 4660,
+     "bis_z": 4935,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 4935,
+     "bis_z": 5324,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher vom Sattel",
+     "von_z": 5324,
+     "bis_z": 5380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Flacher Rücken mit Spalten",
+     "von_z": 5380,
+     "bis_z": 5520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Hänge zur Eiswand",
+     "von_z": 5520,
+     "bis_z": 5680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Eisstufe und Gipfelkamm",
+     "von_z": 5680,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282",
+    "https://www.summitpost.org/mountain/rock/150282/pisco.html",
+    "https://explorersweb.com/?p=96663"
+   ],
+   "offen": "12. Juli 1951. Die Eisstufe unter dem Gipfel ist meist etwa 3 m hoch. SummitPost nennt nur Anfangsbuchstaben der Vornamen, an anderer Stelle Ceninger statt Leininger. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 South-West Ridge",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/150282/pisco.html normal route",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PISCO_ALTERNATE_RIDGE_GLACIER_ROUTE",
+   "name": "Zweiter Grat über den Gletscher (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "ohne_linie": true,
+   "offen": "Die alte Liste nennt 1955. In den gelesenen Texten kommt keine solche Route vor, auch die Seite des Gratverlaufs ist unbekannt. Vermutlich kein eigener Weg.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 alle Routen",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/150282/pisco.html alle Routen",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru",
+    "Seite geöffnet https://explorersweb.com/the-pisco-debate-new-route-or-variation/ south face routes"
+   ]
+  },
+  {
+   "id": "MM_NEU_PISCO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über den Südwestrücken)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "C. Kogan",
+    "G. Kogan",
+    "R. Leininger",
+    "M. Lenoir"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel Pisco Huandoy Este",
+     "lat": -9.0143,
+     "lon": -77.646,
+     "z": 5324,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Südwestrücken",
+     "lat": -9.0138,
+     "lon": -77.6418,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone am Rücken",
+     "lat": -9.0125,
+     "lon": -77.6375,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter dem Gipfelkamm",
+     "lat": -9.0108,
+     "lon": -77.6345,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränenweg zum Lager",
+     "von_z": 4660,
+     "bis_z": 4935,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 4935,
+     "bis_z": 5324,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher vom Sattel",
+     "von_z": 5324,
+     "bis_z": 5380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Flacher Rücken mit Spalten",
+     "von_z": 5380,
+     "bis_z": 5520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Hänge zur Eiswand",
+     "von_z": 5520,
+     "bis_z": 5680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Eisstufe und Gipfelkamm",
+     "von_z": 5680,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282",
+    "https://www.summitpost.org/mountain/rock/150282/pisco.html"
+   ],
+   "offen": "Gleich wie der Normalweg.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 South-West Ridge",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PISCO_STANDARD_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PISCO_ABSTIEG",
+   "name": "Abstieg wie der Aufstieg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -9.02319,
+     "lon": -77.64179,
+     "z": 4935,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel Pisco Huandoy Este",
+     "lat": -9.0143,
+     "lon": -77.646,
+     "z": 5324,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Moränenlager",
+     "von_z": 4660,
+     "bis_z": 4935,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Zurück zum Sattel",
+     "von_z": 4935,
+     "bis_z": 5324,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Rücken hinab mit kurzer Eisstufe",
+     "von_z": 5324,
+     "bis_z": 5752,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "offen": "Werte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 descent",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ]
+  },
+  {
+   "id": "MM_NEU_PISCO_SUEDOSTPFEILER_1976",
+   "name": "Südostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": [
+    "R. Tuliszka",
+    "J. Mancincowski"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 500 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Südostseite",
+     "lat": -9.018,
+     "lon": -77.629,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostpfeilers",
+     "lat": -9.0145,
+     "lon": -77.6285,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südostpfeilers",
+     "lat": -9.0125,
+     "lon": -77.63,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südostgrat",
+     "lat": -9.0108,
+     "lon": -77.6313,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 5060,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 5450,
+     "bis_z": 5620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 5620,
+     "bis_z": 5752,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "offen": "11. August 1976. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 South-East Buttress",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/150282/pisco.html South-East Buttress",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_SUEDOSTPFEILER_VARIANTE_1981",
+   "name": "Südostpfeiler, Variante (Bougnaud und Wilson)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": [
+    "M. Bougnaud",
+    "R. Wilson"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 420 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher rechts unter dem Pfeiler",
+     "lat": -9.0175,
+     "lon": -77.63,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Variante",
+     "lat": -9.0142,
+     "lon": -77.6297,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne neben dem Pfeiler",
+     "lat": -9.0122,
+     "lon": -77.6309,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat oberhalb der Variante",
+     "lat": -9.0107,
+     "lon": -77.6317,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher zum Einstieg",
+     "von_z": 5070,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Steiler Ausstieg",
+     "von_z": 5500,
+     "bis_z": 5640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 5640,
+     "bis_z": 5752,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282",
+    "https://publications.americanalpineclub.org/articles/12198217702/South-America-Peru-Pisco-Oeste-South-Face"
+   ],
+   "offen": "24. Juni 1981. Ein Bericht von 1982 nennt eine neue Südwandroute von Christian Bougnard im Juni, wohl dieselbe. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 Variation",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198217702/South-America-Peru-Pisco-Oeste-South-Face south face",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_SUEDWAND_BARRAND_SOLO_1977",
+   "name": "Südwand (Barrand allein, 350 m)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "M. Barrand"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 350 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": -9.017,
+     "lon": -77.6325,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwand Mitte",
+     "lat": -9.0132,
+     "lon": -77.6328,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": -9.0115,
+     "lon": -77.6328,
+     "z": 5540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5080,
+     "bis_z": 5380,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5380,
+     "bis_z": 5540,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5540,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "offen": "26. Juli 1977. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 South Face 350 m",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/150282/pisco.html South Face",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_SUEDWAND_400_1977",
+   "name": "Südwand (400 m)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "M. Barrand",
+    "C. Bougnaud",
+    "P. Vallençant"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 400 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem linken Wandteil",
+     "lat": -9.0172,
+     "lon": -77.6345,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwand links",
+     "lat": -9.0135,
+     "lon": -77.635,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand links Mitte",
+     "lat": -9.0116,
+     "lon": -77.6341,
+     "z": 5530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg links",
+     "lat": -9.0103,
+     "lon": -77.6333,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5070,
+     "bis_z": 5350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Eisfeld",
+     "von_z": 5350,
+     "bis_z": 5530,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Steile Zone",
+     "von_z": 5530,
+     "bis_z": 5680,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gipfelwechte",
+     "von_z": 5680,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "offen": "30. Juli 1977. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 South Face 400 m",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/150282/pisco.html South Face",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_FRANZOSEN_1978",
+   "name": "Südwand (Franzosen 1978)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Herve Thivierge",
+    "Jean-Paul Balmat",
+    "Daniel Monaci",
+    "Jean Fabre"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher mit Spalten im Süden",
+     "lat": -9.0168,
+     "lon": -77.6357,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seraczone unter der Wand",
+     "lat": -9.014,
+     "lon": -77.6362,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felswand links",
+     "lat": -9.012,
+     "lon": -77.6354,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand links",
+     "lat": -9.0106,
+     "lon": -77.6342,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-pisco-debate-new-route-or-variation/"
+    },
+    {
+     "name": "Gletscher mit Eistürmen",
+     "von_z": 5080,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-pisco-debate-new-route-or-variation/"
+    },
+    {
+     "name": "Verschneiter Fels",
+     "von_z": 5300,
+     "bis_z": 5480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-pisco-debate-new-route-or-variation/"
+    },
+    {
+     "name": "Steilwand",
+     "von_z": 5480,
+     "bis_z": 5640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-pisco-debate-new-route-or-variation/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5640,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/the-pisco-debate-new-route-or-variation/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/the-pisco-debate-new-route-or-variation/",
+    "https://explorersweb.com/?p=96663"
+   ],
+   "offen": "Laut Thivierge fast die Linie der Brüder Pou, nach deren Angabe weiter links. Unten und oben Unterschiede. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/the-pisco-debate-new-route-or-variation/ 1978 French route",
+    "Seite geöffnet https://explorersweb.com/?p=96663 Thivierge",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_PISCO_SOUR_2024",
+   "name": "Pisco Sour (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "erstbegeher": [
+    "Eneko Pou",
+    "Iker Pou",
+    "Micher Quito"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6, 640 m, bis 85 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Spaltengletscher im Süden",
+     "lat": -9.017,
+     "lon": -77.6335,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth der Eistürme",
+     "lat": -9.0138,
+     "lon": -77.6343,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felswand mit losem Schnee",
+     "lat": -9.0118,
+     "lon": -77.6337,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzte Seillänge",
+     "lat": -9.0104,
+     "lon": -77.633,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Refugio",
+     "von_z": 4660,
+     "bis_z": 5080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=96663"
+    },
+    {
+     "name": "Zerrissener Gletscher",
+     "von_z": 5080,
+     "bis_z": 5320,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=96663"
+    },
+    {
+     "name": "Verschneiter Fels",
+     "von_z": 5320,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=96663"
+    },
+    {
+     "name": "Steileis",
+     "von_z": 5500,
+     "bis_z": 5680,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=96663"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5680,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=96663"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/?p=96663",
+    "https://explorersweb.com/the-pisco-debate-new-route-or-variation/"
+   ],
+   "offen": "Ein Zug in 20 Stunden vom Refugio. Ob neu oder Wiederholung der Route von 1978 ist umstritten. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/?p=96663 Pisco Sour",
+    "Seite geöffnet https://explorersweb.com/the-pisco-debate-new-route-or-variation/ 2024 Pou route",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_CAMINO_SECRETO",
+   "name": "El Camino Secreto de Hermann Kichner (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Florian Burger",
+    "Beto Pinto"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10- A1, 50 bis 90 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem rechten Wandteil",
+     "lat": -9.0172,
+     "lon": -77.6312,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwand rechts",
+     "lat": -9.0134,
+     "lon": -77.6312,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand rechts Mitte",
+     "lat": -9.0116,
+     "lon": -77.6318,
+     "z": 5530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg rechts",
+     "lat": -9.0103,
+     "lon": -77.6322,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52912"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5080,
+     "bis_z": 5350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52912"
+    },
+    {
+     "name": "Fels mit künstlicher Stelle",
+     "von_z": 5350,
+     "bis_z": 5530,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52912"
+    },
+    {
+     "name": "Steileis",
+     "von_z": 5530,
+     "bis_z": 5680,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52912"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5680,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=52912"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=52912"
+   ],
+   "offen": "Ende August, Jahr nicht gelesen. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=52912 El Camino Secreto",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ]
+  },
+  {
+   "id": "MM_NEU_PISCO_VIA_TRAVERSIADE",
+   "name": "Via Traversiade (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": [
+    "Tarcisio Bello",
+    "Ivan Camolini",
+    "Michele Grigenti",
+    "Bruno Castegnaro"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, bis 90 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher vor der Südwand",
+     "lat": -9.0165,
+     "lon": -77.6318,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Südwand",
+     "lat": -9.013,
+     "lon": -77.632,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Mitte",
+     "lat": -9.0114,
+     "lon": -77.6323,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinnen",
+     "lat": -9.0104,
+     "lon": -77.6326,
+     "z": 5670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne",
+     "von_z": 4660,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329901/"
+    },
+    {
+     "name": "Gletscher zur Randkluft",
+     "von_z": 5100,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329901/"
+    },
+    {
+     "name": "Steile Mitte",
+     "von_z": 5400,
+     "bis_z": 5560,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329901/"
+    },
+    {
+     "name": "Eisrinnen",
+     "von_z": 5560,
+     "bis_z": 5670,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329901/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5670,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329901/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200329901/"
+   ],
+   "offen": "21. August, zehn Stunden. Jahr aus dem Erscheinungsjahr geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200329901/ Via Traversiade",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PISCO_OSTWAND_1977",
+   "name": "Ostwand direkt zum Gipfel (Bouchard und Meunier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "John Bouchard",
+    "Marie Meunier"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher im Südosten",
+     "lat": -9.015,
+     "lon": -77.6255,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Ostwand",
+     "lat": -9.011,
+     "lon": -77.6265,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -9.0097,
+     "lon": -77.629,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": -9.0096,
+     "lon": -77.6308,
+     "z": 5530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Osten",
+     "von_z": 4660,
+     "bis_z": 5050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Gletscher ins Becken",
+     "von_z": 5050,
+     "bis_z": 5220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5220,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5320,
+     "bis_z": 5530,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 5530,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+   ],
+   "offen": "Erste Begehung der Ostwand laut Anmerkung der Schriftleitung. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct east face 1977",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_OSTWAND_CANADIAN_NON_DIRECT_1998",
+   "name": "Canadian Non-Direct (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": [
+    "Chris Geisler",
+    "S. Gaston"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 5.9 WI4+, 90 Grad, 400 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher im Südosten",
+     "lat": -9.015,
+     "lon": -77.6255,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg ins Ostbecken",
+     "lat": -9.0108,
+     "lon": -77.626,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Ostwand",
+     "lat": -9.0089,
+     "lon": -77.6292,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilzone der Ostwand",
+     "lat": -9.0087,
+     "lon": -77.6305,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg über der Ostwand",
+     "lat": -9.0091,
+     "lon": -77.6317,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Osten",
+     "von_z": 4660,
+     "bis_z": 5050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Gletscher ins Becken",
+     "von_z": 5050,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Zur Randkluft",
+     "von_z": 5200,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Untere Seillängen",
+     "von_z": 5340,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Steilzone mit Fels",
+     "von_z": 5500,
+     "bis_z": 5650,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5650,
+     "bis_z": 5752,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct",
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "offen": "Im Mai. SummitPost nennt Geisler und Gaston für die Ostwand, als dieselbe Route angenommen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199930503/South-America-Peru-Cordillera-Blanca-Pisco-West-East-Face-Canadian-Non-Direct Canadian Non-Direct",
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 East Face",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_NORDOSTGRAT_1983",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": [
+    "L. Apollonio",
+    "D. Baldassi",
+    "A. Orlini"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 300 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Perú",
+     "lat": -9.02959,
+     "lon": -77.62945,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher im Südosten",
+     "lat": -9.015,
+     "lon": -77.6255,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken im Osten",
+     "lat": -9.0095,
+     "lon": -77.6255,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -9.0055,
+     "lon": -77.6285,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Nordostgrats",
+     "lat": -9.0072,
+     "lon": -77.6303,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pisco",
+     "lat": -9.00961,
+     "lon": -77.63252,
+     "z": 5752,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Osten",
+     "von_z": 4660,
+     "bis_z": 5050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Gletscher ins Becken",
+     "von_z": 5050,
+     "bis_z": 5220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Zum Gratfuß",
+     "von_z": 5220,
+     "bis_z": 5320,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5320,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5500,
+     "bis_z": 5752,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pisco-oeste-western-pisco/150282"
+   ],
+   "offen": "20. Juni 1983. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 North-East Ridge",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/150282/pisco.html North-East Ridge",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PISCO_MISS_YOU_BABY_2012",
+   "name": "Miss You Baby (Felssporn von Parón)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": [
+    "Darfur Hefti",
+    "Gian Marco"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c+, etwa 300 m",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager im Paróntal",
+     "lat": -8.996,
+     "lon": -77.645,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Felssporns",
+     "lat": -9.0,
+     "lon": -77.638,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Felssporns",
+     "lat": -9.0035,
+     "lon": -77.636,
+     "z": 5250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Parón",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/urus-este-south-ridge-huamashraju-west-face-pisco-miss-you-baby-various-ascents/"
+    },
+    {
+     "name": "Felssporn",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/urus-este-south-ridge-huamashraju-west-face-pisco-miss-you-baby-various-ascents/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/urus-este-south-ridge-huamashraju-west-face-pisco-miss-you-baby-various-ascents/"
+   ],
+   "offen": "August 2012, wohl Erstbegehung. Die Wandseite ist nur aus dem Zustieg von Parón geschlossen. Der Sporn endet vermutlich weit unter dem Gipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/urus-este-south-ridge-huamashraju-west-face-pisco-miss-you-baby-various-ascents/ Miss You Baby",
+    "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
+    "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
