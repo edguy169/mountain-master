@@ -705,7 +705,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 161.1 Devils Tower (1 Ziele, 14 Einträge)
 
-- [ ] Devils Tower (1559 m), 14, `recherche/massiv_127/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_DEVILS_TOWER.json`
+- [x] Devils Tower (1559 m), 14, `recherche/massiv_127/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_DEVILS_TOWER.json`
 
 ### Stück 185.1 Franconia Notch (1 Ziele, 0 Einträge)
 

@@ -524,7 +524,7 @@
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1975,
-   "erstbegeher": null,
+   "erstbegeher": "Dennis Horning, Judd Jennerjahn",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "vor_1963": false,
@@ -537,23 +537,16 @@
    "wegpunkte": [
     {
      "name": "Assembly Line, Einstieg",
-     "lat": 44.59129,
-     "lon": -104.71449,
-     "z": 1430,
+     "lat": 44.59127,
+     "lon": -104.71446,
+     "z": 1500,
      "genau": "geschätzt"
     },
     {
-     "name": "Assembly Line, Stand 1",
-     "lat": 44.59111,
-     "lon": -104.7147,
-     "z": 1475,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Assembly Line, Ende der Risse",
-     "lat": 44.59091,
-     "lon": -104.71494,
-     "z": 1525,
+     "name": "Assembly Line, Ende der Handriss Verschneidung",
+     "lat": 44.5908,
+     "lon": -104.71505,
+     "z": 1545,
      "genau": "geschätzt"
     },
     {
@@ -566,10 +559,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Handriss, erste Seillänge",
-     "von_z": 1430,
-     "bis_z": 1475,
-     "baustein": "Riss",
+     "name": "Steile Verschneidung mit durchgehendem Handriss, etwa 43 Meter",
+     "von_z": 1500,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 85,
@@ -579,54 +572,41 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
+     "quelle": "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b9241f54-f1ec-5969-8aa1-4a248b9c4a34/assembly-line"
     },
     {
-     "name": "Handriss, zweite Seillänge",
-     "von_z": 1475,
-     "bis_z": 1525,
-     "baustein": "Riss",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
-    },
-    {
-     "name": "Leichtes Gelände zum Gipfel",
-     "von_z": 1525,
+     "name": "Zum Gipfel",
+     "von_z": 1545,
      "bis_z": 1559,
      "baustein": "Leichter Fels",
-     "fels": 2,
+     "fels": 3,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
+     "quelle": "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b9241f54-f1ec-5969-8aa1-4a248b9c4a34/assembly-line"
     }
    ],
    "stufe": "B",
    "gesucht": [
     "Devils Tower Assembly Line El Cracko Diablo Mr. Clean El Matador route descriptions first ascent Mountain Project",
     "Devils Tower Assembly Line route pitches Frank Sanders first ascent; El Cracko Diablo route pitches first ascent",
-    "Devils Tower Assembly Line first ascent year, El Cracko Diablo first ascent year climbers"
+    "Devils Tower Assembly Line first ascent year, El Cracko Diablo first ascent year climbers",
+    "Devils Tower Assembly Line 5.9 hand crack route description left of Broken Tree"
    ],
    "quellen": [
-    "https://www.devilstowerlodge.com/Routes/Assembly-Line.html",
+    "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b9241f54-f1ec-5969-8aa1-4a248b9c4a34/assembly-line",
+    "https://www.mountainproject.com/route/105715028",
+    "https://summitpost.org/new-wave/155478",
     "https://www.mountainproject.com/route/105715166/broken-tree",
-    "https://www.mountainproject.com/area/105714267/devils-tower"
+    "https://www.devilstowerlodge.com/Routes/Assembly-Line.html"
    ],
-   "offen": "Jahr 1975 aus der alten Liste, in keiner gelesenen Quelle bestätigt, Erstbegeher nicht gelesen. Zustieg über das Band von Broken Tree. Länge der Seillängen geschätzt. Linie auf der Karte geschätzt.",
-   "jahr_genau": "wahrscheinlich"
+   "offen": "Beginnt oben auf dem Band Teachers Lounge, Zustieg zum Beispiel über New Wave oder Broken Tree. Linie auf der Karte geschätzt.",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_DEVILS_TOWER_WALT_BAILEY_MEMORIAL",
@@ -869,7 +849,7 @@
     "https://gearjunkie.com/?p=555",
     "https://www.devilstowerlodge.com/Routes/ElCrackoDiablo.html"
    ],
-   "offen": "Jahr 1973 aus der alten Liste, in keiner gelesenen Quelle bestätigt, Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "offen": "Jahr 1973 aus der alten Liste, in keiner gelesenen Quelle bestätigt, Erstbegeher nicht gelesen. Eine Routenliste nennt 5.9. Linie auf der Karte geschätzt.",
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -1534,7 +1514,8 @@
     "https://www.mountainproject.com/route/105715082/new-wave?print=1",
     "https://www.mountainproject.com/route/105715166/broken-tree",
     "https://www.mountainproject.com/area/105714267/devils-tower",
-    "https://summitpost.org/broken-tree/622986"
+    "https://summitpost.org/broken-tree/622986",
+    "https://summitpost.org/new-wave/155478"
    ],
    "offen": "Etwa 67 Meter, endet auf dem Band Teachers Lounge unter dem Gipfel. Vorname von Larsen nicht gelesen. Linie auf der Karte geschätzt.",
    "jahr_genau": "belegt",
