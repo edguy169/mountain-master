@@ -1,0 +1,251 @@
+{
+ "nr": 96,
+ "name": "Ecuadorian Andes, Sangay",
+ "ordner": "massiv_96_ecuadorian_andes_sangay",
+ "stueck": "114.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  96
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32717,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 3500,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 87,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Sangay",
+   "lat": -2.0046,
+   "lon": -78.34165,
+   "z": 5286,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_SANGAY",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "bild_aufnahmen": [
+  "S2B_17MQT_20190830_0_L2A",
+  "S2B_17MQT_20210131_0_L2A",
+  "S2B_17MQT_20230908_0_L2A",
+  "S2B_17MQT_20240912_0_L2A",
+  "S2A_17MQT_20220908_0_L2A",
+  "S2A_17MQT_20220918_0_L2A",
+  "S2A_17MQT_20211013_0_L2A",
+  "S2B_17MQT_20200824_0_L2A",
+  "S2B_17MQT_20210610_0_L2A",
+  "S2A_17MQT_20210705_0_L2A",
+  "S2B_17MQT_20220615_0_L2A",
+  "S2C_17MQT_20261116_0_L2A",
+  "S2A_17MQT_20221227_0_L2A",
+  "S2C_17MQT_20260729_0_L2A",
+  "S2B_17MQT_20170721_0_L2A",
+  "S2A_17MQT_20170606_0_L2A",
+  "S2B_17MQT_20200206_0_L2A",
+  "S2A_17MQT_20190527_0_L2A",
+  "S2B_17MQT_20200804_0_L2A",
+  "S2B_17MQT_20220913_0_L2A",
+  "S2C_17MQT_20260430_0_L2A",
+  "S2B_17MQT_20230819_0_L2A",
+  "S2A_17MQT_20180412_0_L2A",
+  "S2A_17MQT_20240828_0_L2A",
+  "S2A_17MQT_20250115_0_L2A",
+  "S2A_17MQT_20230903_0_L2A",
+  "S2B_17MQT_20221003_0_L2A",
+  "S2B_17MQT_20240126_0_L2A",
+  "S2B_17MQT_20211227_0_L2A",
+  "S2A_17MQT_20200211_0_L2A",
+  "S2A_17MQT_20240808_0_L2A",
+  "S2B_17MQT_20180107_0_L2A",
+  "S2A_17MQT_20191004_0_L2A",
+  "S2B_17MQT_20190711_0_L2A",
+  "S2B_17MQT_20220715_0_L2A",
+  "S2C_17MQT_20260120_0_L2A",
+  "S2B_17MQT_20250808_0_L2A",
+  "S2B_17MQT_20171118_0_L2A",
+  "S2B_17MQT_20241201_0_L2A",
+  "S2A_17MQT_20190825_0_L2A",
+  "S2B_17MQT_20240624_0_L2A",
+  "S2B_17MQT_20251206_0_L2A",
+  "S2C_17MQT_20251201_0_L2A",
+  "S2A_17MQT_20190517_0_L2A",
+  "S2B_17MQT_20241101_0_L2A",
+  "S2A_17MQT_20231013_0_L2A",
+  "S2A_17MQT_20171103_0_L2A",
+  "S2B_17MQT_20171208_0_L2A",
+  "S2A_17MQT_20200908_0_L2A",
+  "S2A_17MQT_20220521_0_L2A",
+  "S2A_17MQT_20241116_0_L2A",
+  "S2A_17MQT_20241017_0_L2A",
+  "S2B_17MQT_20190303_0_L2A",
+  "S2A_17MQT_20170716_0_L2A",
+  "S2A_17MQT_20200610_0_L2A",
+  "S2A_17MQT_20230317_0_L2A",
+  "S2B_17MQT_20180924_0_L2A",
+  "S2B_17MQT_20230620_0_L2A",
+  "S2A_17MQT_20180929_0_L2A",
+  "S2A_17MQT_20231102_0_L2A",
+  "S2A_17MQT_20210804_0_L2A",
+  "S2A_17MQT_20190716_0_L2A",
+  "S2A_17MQT_20240927_0_L2A",
+  "S2B_17MQT_20201102_0_L2A",
+  "S2A_17MQT_20250706_0_L2A",
+  "S2B_17MQT_20220814_0_L2A",
+  "S2B_17MQT_20171009_0_L2A",
+  "S2B_17MQT_20241022_0_L2A",
+  "S2C_17MQT_20260520_0_L2A",
+  "S2C_17MQT_20250922_0_L2A"
+ ],
+ "wegpunkte_berichtigt": {
+  "ROUTE_SANGAY_WEST_RIDGE|Fuß des Westrückens": [
+   -2.0046,
+   -78.3663,
+   3900
+  ],
+  "ROUTE_SANGAY_WEST_RIDGE|Unterer Westrücken": [
+   -2.0046,
+   -78.3559,
+   4400
+  ],
+  "ROUTE_SANGAY_WEST_RIDGE|Oberer Westrücken": [
+   -2.004322,
+   -78.348541,
+   4950
+  ],
+  "MM_NEU_SANGAY_OSTFLANKE_1966|Lager im Urwald Ost": [
+   -2.0046,
+   -78.3135,
+   3500
+  ],
+  "MM_NEU_SANGAY_OSTFLANKE_1966|Fuß der Ostflanke": [
+   -2.0046,
+   -78.324,
+   4100
+  ],
+  "MM_NEU_SANGAY_OSTFLANKE_1966|Gletscher der Ostflanke": [
+   -2.0046,
+   -78.3336,
+   4800
+  ],
+  "MM_NEU_SANGAY_SUEDOSTHAENGE_1971|Lager Südost": [
+   -2.0181,
+   -78.3282,
+   3900
+  ],
+  "MM_NEU_SANGAY_SUEDOSTHAENGE_1971|Unterer Südosthang": [
+   -2.0126,
+   -78.3337,
+   4500
+  ],
+  "MM_NEU_SANGAY_SUEDOSTHAENGE_1971|Oberer Südosthang": [
+   -2.008,
+   -78.3382,
+   5000
+  ],
+  "Gipfel Sangay": [
+   -2.004627,
+   -78.341624,
+   5305
+  ]
+ },
+ "orte_korrektur": {
+  "Lager La Playa": {
+   "lat": -2.0203,
+   "lon": -78.3745,
+   "z": 3605
+  }
+ },
+ "wegpunkte_grund": "Lagen nach Höhenlinien und Satellitenbild neu gesetzt, die Recherche hatte sie geschätzt. Die Linien bleiben geschätzt.",
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "eis_heute": true,
+  "gras_bis": 4400
+ },
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_SANGAY_NORTHWEST_NORMAL_ROUTE",
+   "abschnitt": "Asche und Geröll",
+   "setze": {
+    "fels": 1,
+    "baustein": "Weg und Geröll"
+   },
+   "grund": "Der Normalweg ist laut SummitPost und American Alpine Journal ein Gehweg über Asche und Geröll ohne Kletterei. Fels 4 aus der Recherche war geschätzt, hier steht Fels 1 (geschätzt)."
+  },
+  {
+   "route": "MM_NEU_SANGAY_LEICHTESTER_WEG",
+   "abschnitt": "Asche und Geröll",
+   "setze": {
+    "fels": 1,
+    "baustein": "Weg und Geröll"
+   },
+   "grund": "Der Normalweg ist laut SummitPost und American Alpine Journal ein Gehweg über Asche und Geröll ohne Kletterei. Fels 4 aus der Recherche war geschätzt, hier steht Fels 1 (geschätzt)."
+  },
+  {
+   "route": "ROUTE_SANGAY_WEST_RIDGE",
+   "abschnitt": "Steiler Rücken",
+   "setze": {
+    "eis": 3,
+    "baustein": "Firnhang"
+   },
+   "grund": "Laut American Alpine Journal 1967 liegt auf der Westseite kein Eis, der Hang ist rund 35 Grad steil. Deshalb Firnhang (gefrorene Asche und Firn wie am Normalweg) statt Eiswand, geschätzt."
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "schnee_ab": 4700,
+ "offen_punkte": [
+  "Der Sangay ist fast immer in Wolken, keine Aufnahme zeigt ihn ganz frei. Das Satellitenbild ist deshalb aus 70 Aufnahmen von 2017 bis 2026 zusammengesetzt, je Bildpunkt nur aus denen ohne Wolke und ohne Neuschnee. Das Bauprogramm kann das nicht selbst, das Bild wurde mit einem eigenen kleinen Programm gerechnet (bild_klar.py, liegt bei der Meldung). Ein paar dunkle Flecken am Kegel sind Reste von Wolkenschatten.",
+  "Gletscher heute keine. Das Archiv (um 2000) hat 6,4 km², die Bilder zeigen am Gipfel nur Asche und zeitweise Neuschnee. Die Eisabschnitte der alten Routen (Ostflanke 1966 mit Spalten) sind deshalb als Firn auf gefrorener Asche gebaut.",
+  "Gipfelhöhe 5286 m nach dem Smithsonian Vulkanverzeichnis, die alte Liste hatte 5230 m. Die Höhendaten (2011 bis 2014) zeigen 5305 m. Der Gipfel lag in der Kartenliste 250 m zu weit nordöstlich und ist berichtigt.",
+  "Die Gipfelkrater fehlen in den groben Höhendaten und ändern sich mit jedem Ausbruch, der Gipfel ist deshalb eine glatte Kuppe.",
+  "Lager La Playa ist geschätzt. Es liegt jetzt dort, wo der Reitweg aus OpenStreetMap 3600 m erreicht, rund 650 m südwestlich der Lage aus der Recherche.",
+  "Normalweg nach dem Reitweg aus OpenStreetMap über die Südwestflanke. Westrücken, Ostflanke und Südosthänge sind gerade Linien auf der richtigen Bergseite, ihr genauer Verlauf ist nicht überliefert.",
+  "Normalweg im Abschnitt Asche und Geröll mit Fels 1 statt Fels 4, die Quellen nennen ihn einen Gehweg. Westrücken als Firnhang statt Eiswand, weil die Westseite laut Quelle kein Eis hat. Beides geschätzt.",
+  "Über die Südostflanke gehen heute die Glutlawinen des Vulkans ab. Die Route von 1971 liegt in dieser Zone, die Rinne der letzten Jahre fehlt in den Höhendaten.",
+  "Baumgrenze 3500 m, Gras bis 4400 m und Schnee ab 4700 m sind geschätzt. Gestein Andesit mit Asche, brüchig laut Recherche."
+ ]
+}
