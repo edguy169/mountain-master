@@ -215,7 +215,7 @@
      "quelle": "https://publications.americanalpineclub.org/articles/12201134701"
     },
     {
-     "name": "Kurze Steilstufe unter dem Gipfel",
+     "name": "Steile Stufe bis 70 Grad kurz unter dem Gipfel, mit Wechten",
      "von_z": 5950,
      "bis_z": 6112,
      "baustein": "Eiswand",
@@ -228,21 +228,22 @@
      "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201134701"
+     "quelle": "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/12201134701",
     "https://www.sichuanmountainguide.com/minya-konka-range/mt-reddomain.html",
-    "https://www.sohu.com/a/280178671_100256540"
+    "https://www.sohu.com/a/280178671_100256540",
+    "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "Reddomain 1999 Japanese first ascent west ridge camps fixed ropes 6112 Sichuan",
+    "勒多曼因 西山脊 传统路线 C1 C2 冲顶 雪脊 裂缝 攀登行程 6112米",
+    "Reddomain Remember Chris 2011 north face Yan Dongdong Zhou Peng pitches rib couloir account"
    ],
-   "offen": "Belegt: zwei Lager am Westgrat, Fixseile, gefährliche Wechten und Hänge bis 70 Grad kurz unter dem Gipfel, Zustieg von Süden. Manche Quellen nennen eine geführte chinesische Studentengruppe oder die Universität Hokkaido. Lagen geschätzt",
+   "offen": "Belegt: zwei Lager am Westgrat, Fixseile, gefährliche Wechten und Hänge bis 70 Grad kurz unter dem Gipfel, Zustieg von Süden. Die Wiederholung von 2006 ging in 17 Stunden hin und zurück von einem Lager bei 5000 m. Manche Quellen nennen eine geführte chinesische Studentengruppe oder die Universität Hokkaido. Lagen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -258,7 +259,7 @@
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -270,7 +271,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 auf dem Hängegletscher",
+     "name": "Ende der Moräne",
+     "lat": 29.7405,
+     "lon": 101.8195,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher mit Lager",
      "lat": 29.7385,
      "lon": 101.8235,
      "z": 5200,
@@ -291,6 +299,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Fuß des Eiswulsts unter dem Gipfel",
+     "lat": 29.7329,
+     "lon": 101.837,
+     "z": 6082,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Reddomain",
      "lat": 29.73264,
      "lon": 101.83736,
@@ -300,65 +315,113 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne, steiler Schnee und loser Fels mit heiklen Tritten",
+     "name": "Moräne bergauf",
      "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
+    },
+    {
+     "name": "Steiler Schnee zum Westgrat",
+     "von_z": 4850,
+     "bis_z": 5050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
+    },
+    {
+     "name": "Loser Fels und heikle Tritte bis auf den Hängegletscher",
+     "von_z": 5050,
      "bis_z": 5200,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 2,
+     "baustein": "Felsgrat",
+     "fels": 3,
      "eis": 2,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 50,
+     "griffe": 1,
      "haken": 0,
      "fest": "brüchig",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201134701"
+     "quelle": "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
     },
     {
-     "name": "Gemischter Grat aus Schnee und Fels bis zur Rinne",
+     "name": "Fels und Schnee auf der Gratschneide bis zur Schneerinne",
      "von_z": 5200,
      "bis_z": 5400,
-     "baustein": "Felsgrat",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 50,
+     "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201134701"
+     "quelle": "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
     },
     {
-     "name": "Lange weiche Schneehänge durch Spalten",
+     "name": "Langer Schneeweg zwischen Spalten, Abstand zur Gratkante halten",
      "von_z": 5400,
-     "bis_z": 6112,
-     "baustein": "Firnhang",
+     "bis_z": 6082,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/"
+    },
+    {
+     "name": "Letzter Eiswulst von rund 30 m, meist ohne Seil",
+     "von_z": 6082,
+     "bis_z": 6112,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12201134701"
+     "quelle": "https://www.nationalgeographic.com/adventure/article/first-ski-descent-in-chinas-minya-konka-against-the-clouds"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/12201134701",
-    "https://www.sohu.com/a/280178671_100256540"
+    "https://www.sohu.com/a/280178671_100256540",
+    "https://americanalpineclub.org/publications/aaj/reddomain-6112m-second-ascent-first-ski-descent-via-west-ridge/",
+    "https://www.nationalgeographic.com/adventure/article/first-ski-descent-in-chinas-minya-konka-against-the-clouds"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "Backstrom Chin Monego Rigby Reddomain 2009 ski descent north access hanging glacier"
    ],
-   "offen": "Belegt: Basislager 4500 m, Lager 1 bei 5200 m, Anschluss an die japanische Linie in einer Schneerinne um 5400 m, Skiabfahrt mit zwei kurzen Abseilstellen. Gipfel durch eine große Spalte geteilt. Lagen geschätzt",
+   "offen": "Belegt: Basislager 4500 m, Lager bei 5200 m auf einem Hängegletscher, Anschluss an die japanische Linie in einer Schneerinne um 5400 m, Gipfeltag rund 12 Stunden, letzter Eiswulst von rund 30 m, Skiabfahrt mit Abseilstellen. Gipfel durch eine große Spalte geteilt. Grade, Zwischenhöhen und Lagen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -493,11 +556,10 @@
     "https://americanalpineclub.org/publications/aaj/minya-konka-range-reddomain-north-face-2010-attempt-and-2011-success-remember-chris-jiazi-west-face-liberal-dance-xiao-gongga-little-konka-5928m-south-face-thrill/"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "勒多曼因 鳄鱼脊 2011 西壁 西北山脊 攀登记录",
+    "勒多曼因 鳄鱼脊 路线 2011年9月 彭晓龙 柳扬 苏荣钦"
    ],
-   "offen": "Belegt ist nur: September 2011, Westwand und Nordwestgrat, neue Linie, laut AAJ eine Variante des Westgrats. Verlauf und Schwierigkeit geschätzt",
+   "offen": "Belegt ist nur: September 2011, Westwand und Nordwestgrat, neue Linie, laut AAJ eine Variante des Westgrats. Keine Quelle nennt den Verlauf, deshalb bleibt er grob und geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -601,7 +663,7 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-range-reddomain-north-face-2010-attempt-and-2011-success-remember-chris-jiazi-west-face-liberal-dance-xiao-gongga-little-konka-5928m-south-face-thrill/"
     },
     {
-     "name": "Vereiste Mittelrippe",
+     "name": "Vereiste Mittelrippe zum linken Rand der Rinne, am kurzen Seil",
      "von_z": 5300,
      "bis_z": 5700,
      "baustein": "Firnhang",
@@ -617,7 +679,7 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-range-reddomain-north-face-2010-attempt-and-2011-success-remember-chris-jiazi-west-face-liberal-dance-xiao-gongga-little-konka-5928m-south-face-thrill/"
     },
     {
-     "name": "Am Rand der Rinne aufwärts",
+     "name": "Rinne mit laufender Sicherung am ganzen Seil",
      "von_z": 5700,
      "bis_z": 5930,
      "baustein": "Rinne",
@@ -633,7 +695,7 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-range-reddomain-north-face-2010-attempt-and-2011-success-remember-chris-jiazi-west-face-liberal-dance-xiao-gongga-little-konka-5928m-south-face-thrill/"
     },
     {
-     "name": "Langer verwickelter Grat zum Gipfel",
+     "name": "Vier lange Seillängen zum Gipfel",
      "von_z": 5930,
      "bis_z": 6112,
      "baustein": "Firngrat",
@@ -655,11 +717,9 @@
     "https://www.thebmc.co.uk/modules/article.aspx?id=4578"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "Reddomain Remember Chris 2011 north face Yan Dongdong Zhou Peng pitches rib couloir account"
    ],
-   "offen": "Belegt: Zelt bei 5111 m, Rippe, Anschluss an die Rinne bei 5700 m, 1000 m, Gipfel am 8. Oktober um 15:42 Uhr. Abstieg nicht beschrieben. Lagen geschätzt",
+   "offen": "Belegt: Zelt bei 5111 m, Aufbruch am 8. Oktober um 6:47 Uhr, Rippe, Anschluss an die Rinne bei 5700 m, vier lange Seillängen, 1000 m, AI2 mit 55 Grad, Gipfel um 15:42 Uhr. Abstieg nicht beschrieben. Höhen über 5700 m und Lagen geschätzt. 2010 kehrten Yan, Chan und Normand auf der Rippe um und seilten zehnmal ab",
    "jahr_genau": "belegt"
   },
   {
@@ -674,7 +734,7 @@
    "frei_bis_1962": null,
    "grad_original": "D+ AI3 M4 60°",
    "grad_uiaa": null,
-   "wert_fels": 4,
+   "wert_fels": 5,
    "wert_eis": 5,
    "mixed": "M4",
    "linie_art": "rinne",
@@ -708,17 +768,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberkante des Hängegletschers",
-     "lat": 29.7364,
-     "lon": 101.8399,
-     "z": 5700,
+     "name": "Schulter mit Querspalte",
+     "lat": 29.736,
+     "lon": 101.8398,
+     "z": 5800,
      "genau": "geschätzt"
     },
     {
-     "name": "Gratlinie im Osten",
-     "lat": 29.73403,
-     "lon": 101.83847,
-     "z": 5930,
+     "name": "Kleiner Grat vor der Südostseite",
+     "lat": 29.7334,
+     "lon": 101.8385,
+     "z": 6012,
      "genau": "geschätzt"
     },
     {
@@ -731,13 +791,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg und Eis zum Lager 1",
+     "name": "Weg und Geröll zum Lager 1",
      "von_z": 4500,
      "bis_z": 5020,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 25,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -747,23 +807,23 @@
      "quelle": "https://www.sohu.com/a/280178671_100256540"
     },
     {
-     "name": "Gletscher mit Spalten zum Wandfuß",
+     "name": "Gletscher am Seil zum Wandfuß, Spalten",
      "von_z": 5020,
      "bis_z": 5300,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.sohu.com/a/280178671_100256540"
+     "quelle": "https://bbs.8264.com/thread-5516394-1-40464366.html"
     },
     {
-     "name": "Steiler Hang mit körnigem Schnee",
+     "name": "Tiefer Schnee, 50 bis höchstens 60 Grad",
      "von_z": 5300,
      "bis_z": 5450,
      "baustein": "Firnhang",
@@ -774,70 +834,248 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sohu.com/a/280178671_100256540"
+     "quelle": "https://bbs.8264.com/thread-5516394-1-40464366.html"
     },
     {
-     "name": "Rinne mit senkrechtem Eiskamin",
+     "name": "Steilstufe mit dünnem Schnee über Eis, fast 70 Grad",
      "von_z": 5450,
-     "bis_z": 5650,
-     "baustein": "Rinne",
-     "fels": 2,
+     "bis_z": 5550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
      "eis": 5,
-     "steil_grad": 60,
-     "griffe": 1,
+     "steil_grad": 70,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.sohu.com/a/280178671_100256540"
+     "quelle": "https://bbs.8264.com/thread-5516394-1-40464366.html"
     },
     {
-     "name": "Brüchiger Rand des Hängegletschers und Mixedquerung",
-     "von_z": 5650,
-     "bis_z": 5930,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
+     "name": "Eisrinne um 65 Grad mit einem Eiskamin von gut 10 m",
+     "von_z": 5550,
+     "bis_z": 5750,
+     "baustein": "Rinne",
+     "fels": 2,
      "eis": 5,
-     "steil_grad": 60,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.sohu.com/a/280178671_100256540"
-    },
-    {
-     "name": "Harter Schnee bis zum Gipfel",
-     "von_z": 5930,
-     "bis_z": 6112,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
+     "steil_grad": 65,
+     "griffe": 1,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.sohu.com/a/280178671_100256540"
+    },
+    {
+     "name": "Flache Schulter um 40 Grad mit Querspalte",
+     "von_z": 5750,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bbs.8264.com/thread-5516394-1-40464366.html"
+    },
+    {
+     "name": "Eis und Platten mit 60 Grad, M4, stellenweise dünnes Eis auf glattem Fels",
+     "von_z": 5850,
+     "bis_z": 6012,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bbs.8264.com/thread-5516394-1-40464366.html"
+    },
+    {
+     "name": "Harter Schneehang um 50 Grad auf der Südostseite, 100 m zum Gipfel",
+     "von_z": 6012,
+     "bis_z": 6112,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bbs.8264.com/thread-5516394-1-40464366.html"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.sohu.com/a/280178671_100256540",
-    "https://m.8264.com/thread-5516394-1-40464366.html"
+    "https://m.8264.com/thread-5516394-1-40464366.html",
+    "https://bbs.8264.com/thread-5516394-1-40464366.html"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "勒多曼因 高中毕业 路线 绳距 冰壁 营地 攀登报告 2018",
+    "勒多曼因 高中毕业 北壁新路线 冰烟囱 40次下降 首登",
+    "高中毕业 勒多曼因 北壁 S-3 S-4 S-5 冰沟 冰烟囱 海拔5500 冰岩混合 肩部"
    ],
-   "offen": "Belegt: Basislager 4500 m, Lager 1 bei 5020 m, Wandfuß um 5300 m, 1100 m, Eiskamin von gut 10 m, Abstieg auf der Linie mit mehr als 40 Abseilstellen. Zwischenhöhen und Lagen geschätzt",
+   "offen": "Belegt: Basislager 4500 m, Lager 1 bei 5020 m, Wandfuß um 5300 m, 1100 m, D+ AI3 M4 60 Grad, Steilstufe um 5500 m, Eiskamin von gut 10 m, Schulter, Mixedstück M4, letzte 100 m mit 50 Grad, Abstieg auf der Linie mit mehr als 40 Abseilstellen. Zwischenhöhen und Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_REDDOMAIN_ZWEITER_ATEM",
+   "name": "Nordwand: Zweiter Atem, 第二呼吸 (2025)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": "Zhu Peng, Kou Qiaoqiao",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "70 bis 80°",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Eissee",
+     "lat": 29.746,
+     "lon": 101.81,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter der Nordwand",
+     "lat": 29.744,
+     "lon": 101.829,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 29.74347,
+     "lon": 101.83597,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte rechts der üblichen Linie",
+     "lat": 29.7385,
+     "lon": 101.8375,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Reddomain",
+     "lat": 29.73264,
+     "lon": 101.83736,
+     "z": 6112,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll zur Gletscheroberkante",
+     "von_z": 4500,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://caa1993.org.cn/content/20/2998.shtml"
+    },
+    {
+     "name": "Gletscher mit Spalten zum Wandfuß",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://caa1993.org.cn/content/20/2998.shtml"
+    },
+    {
+     "name": "Erste 30 bis 40 m wie die übliche Linie, dann Querung nach rechts",
+     "von_z": 5300,
+     "bis_z": 5400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://caa1993.org.cn/content/20/2998.shtml"
+    },
+    {
+     "name": "Steile Nordwand mit 70 bis 80 Grad, stellenweise fast senkrecht",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://caa1993.org.cn/content/20/2998.shtml"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 5900,
+     "bis_z": 6112,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://caa1993.org.cn/content/20/2998.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://caa1993.org.cn/content/20/2998.shtml"
+   ],
+   "gesucht": [
+    "勒多曼因 第二呼吸 新路线 朱鹏 寇侨侨 北壁 2025年11月 绳距"
+   ],
+   "offen": "Belegt: Lager um 5100 m, Aufbruch am 7. November 2025 um 5:30 Uhr, die ersten 30 bis 40 m wie die übliche Linie, dann nach rechts, 70 bis 80 Grad, Gipfel zwischen 18 und 19 Uhr, beim Abstieg Spaltensturz und Rettung. Höhen in der Wand, Aufteilung und Lagen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -853,7 +1091,7 @@
    "grad_original": "AD+",
    "grad_uiaa": null,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -872,10 +1110,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneerinne, wo beide Westgratzustiege zusammenkommen",
-     "lat": 29.73514,
-     "lon": 101.82681,
-     "z": 5400,
+     "name": "Überstieg über die Wechte auf den Grat",
+     "lat": 29.7355,
+     "lon": 101.827,
+     "z": 5500,
      "genau": "geschätzt"
     },
     {
@@ -883,6 +1121,13 @@
      "lat": 29.73653,
      "lon": 101.8325,
      "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles Stück unter dem Gipfel",
+     "lat": 29.7338,
+     "lon": 101.8355,
+     "z": 5950,
      "genau": "geschätzt"
     },
     {
@@ -895,82 +1140,116 @@
    ],
    "abschnitte": [
     {
-     "name": "Wiesen und Schutt vom Eissee zum Lager 1",
+     "name": "Wiese, Geröll, Fels und Schnee, rund 4 km",
      "von_z": 4500,
      "bis_z": 5250,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 30,
-     "griffe": 1,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/362827385"
-    },
-    {
-     "name": "Steiler Hang hinauf auf den Westgrat",
-     "von_z": 5250,
-     "bis_z": 5400,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
-    },
-    {
-     "name": "Grat mit Wechte, die auf die andere Seite überstiegen wird",
-     "von_z": 5400,
-     "bis_z": 5750,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 1,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
-    },
-    {
-     "name": "Querende Schneehänge zum flachen Gipfel",
-     "von_z": 5750,
-     "bis_z": 6112,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
      "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/362827385"
+     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
+    },
+    {
+     "name": "Steil auf den Westgrat, brüchige Felsschneide mit Fixseil",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
+    },
+    {
+     "name": "Über die Wechte, dann rund 200 m Eis und Schnee mit 50 bis 60 Grad neben dem Grat",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
+    },
+    {
+     "name": "Querung der Schneehänge mit 30 bis 40 Grad",
+     "von_z": 5750,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
+    },
+    {
+     "name": "Steilstücke mit 60 bis 70 Grad, ausgesetzt",
+     "von_z": 5950,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
+    },
+    {
+     "name": "Flacher werdender Schnee zur Gipfelfläche",
+     "von_z": 6050,
+     "bis_z": 6112,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://zhuanlan.zhihu.com/p/362827385",
     "https://www.masherbrum.cn/cn/pd.jsp?id=52",
-    "https://publications.americanalpineclub.org/articles/12201134701"
+    "https://publications.americanalpineclub.org/articles/12201134701",
+    "https://zhuanlan.zhihu.com/p/393609933",
+    "https://bbs.517sc.com/forum.php?mod=viewthread&tid=2050701"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "勒多曼因 西山脊 传统路线 C1 C2 冲顶 雪脊 裂缝 攀登行程 6112米",
+    "勒多曼因 攀登报告 C1 5250 C2 5750 冲顶 山友 坡度",
+    "勒多曼因 西山脊 C1到C2 岩石山脊 冰雪坡 冲顶 难点 坡度 登顶游记"
    ],
-   "offen": "Heute übliche Führungslinie mit Basislager 4550 m, Lager 1 bei 5250 m und Lager 2 bei 5750 m, etwa AD+. Lagen geschätzt",
+   "offen": "Heute übliche Führungslinie mit Lager 1 bei 5250 m und Lager 2 bei 5750 m, etwa AD+. Lager 1 nach Lager 2 rund 1,2 km, Gipfeltag rund 1 km. Manche Anbieter nennen 5200 und 5700 m. Zwischenhöhen und Lagen geschätzt",
    "verlauf": "gelaende",
    "jahr_genau": "belegt"
   },
@@ -987,7 +1266,7 @@
    "grad_original": "AD+",
    "grad_uiaa": null,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -1006,10 +1285,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneerinne, wo beide Westgratzustiege zusammenkommen",
-     "lat": 29.73514,
-     "lon": 101.82681,
-     "z": 5400,
+     "name": "Überstieg über die Wechte auf den Grat",
+     "lat": 29.7355,
+     "lon": 101.827,
+     "z": 5500,
      "genau": "geschätzt"
     },
     {
@@ -1017,6 +1296,13 @@
      "lat": 29.73653,
      "lon": 101.8325,
      "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles Stück unter dem Gipfel",
+     "lat": 29.7338,
+     "lon": 101.8355,
+     "z": 5950,
      "genau": "geschätzt"
     },
     {
@@ -1029,80 +1315,114 @@
    ],
    "abschnitte": [
     {
-     "name": "Wiesen und Schutt vom Eissee zum Lager 1",
+     "name": "Wiese, Geröll, Fels und Schnee, rund 4 km",
      "von_z": 4500,
      "bis_z": 5250,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 30,
-     "griffe": 1,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/362827385"
-    },
-    {
-     "name": "Steiler Hang hinauf auf den Westgrat",
-     "von_z": 5250,
-     "bis_z": 5400,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
-    },
-    {
-     "name": "Grat mit Wechte, die auf die andere Seite überstiegen wird",
-     "von_z": 5400,
-     "bis_z": 5750,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 1,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
-    },
-    {
-     "name": "Querende Schneehänge zum flachen Gipfel",
-     "von_z": 5750,
-     "bis_z": 6112,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
      "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://zhuanlan.zhihu.com/p/362827385"
+     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
+    },
+    {
+     "name": "Steil auf den Westgrat, brüchige Felsschneide mit Fixseil",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
+    },
+    {
+     "name": "Über die Wechte, dann rund 200 m Eis und Schnee mit 50 bis 60 Grad neben dem Grat",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
+    },
+    {
+     "name": "Querung der Schneehänge mit 30 bis 40 Grad",
+     "von_z": 5750,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.masherbrum.cn/cn/pd.jsp?id=52"
+    },
+    {
+     "name": "Steilstücke mit 60 bis 70 Grad, ausgesetzt",
+     "von_z": 5950,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
+    },
+    {
+     "name": "Flacher werdender Schnee zur Gipfelfläche",
+     "von_z": 6050,
+     "bis_z": 6112,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/393609933"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://zhuanlan.zhihu.com/p/362827385",
     "https://www.masherbrum.cn/cn/pd.jsp?id=52",
-    "https://publications.americanalpineclub.org/articles/12201134701"
+    "https://publications.americanalpineclub.org/articles/12201134701",
+    "https://zhuanlan.zhihu.com/p/393609933",
+    "https://bbs.517sc.com/forum.php?mod=viewthread&tid=2050701"
    ],
    "gesucht": [
-    "勒多曼因峰 北壁 东壁 首登 路线 营地海拔 西脊 攀登路线",
-    "Reddomain 6112m new route north face 2011 Yan Dongdong Zhou Peng Remember Chris first ascent 1999 west ridge",
-    "勒多曼因 高中毕业 鳄鱼脊线 西山脊 首登 1999"
+    "勒多曼因 西山脊 传统路线 C1 C2 冲顶 雪脊 裂缝 攀登行程 6112米",
+    "勒多曼因 攀登报告 C1 5250 C2 5750 冲顶 山友 坡度",
+    "勒多曼因 西山脊 C1到C2 岩石山脊 冰雪坡 冲顶 难点 坡度 登顶游记"
    ],
    "offen": "Abstieg auf dem Normalweg. Punkte und Abschnitte in Aufstiegsrichtung. Im Oktober 2026 starben beim Abstieg um 5400 m zwei Menschen durch Absturz",
    "verlauf": "gelaende",
