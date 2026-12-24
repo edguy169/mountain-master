@@ -1,0 +1,1522 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_KITCHENER",
+ "name": "Mount Kitchener",
+ "hoehe": 3505,
+ "lat": 52.21734,
+ "lon": -117.32152,
+ "offen": "Lage der Linien in der Nordwand ist nicht belegt.",
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Kalk",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen K2 und Kitchener",
+   "lat": 52.219,
+   "lon": -117.2968,
+   "z": 2885,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount K2",
+   "lat": 52.2219,
+   "lon": -117.29,
+   "z": 3090,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Kitchener",
+   "lat": 52.21734,
+   "lon": -117.32152,
+   "z": 3505,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kitchener"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_KITCHENER_SOUTHWEST_SLOPES_NORMAL_ROUTE",
+   "name": "Südwestflanke (Normalweg, meist mit Ski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "erstbegeher": "Alfred Ostheimer, Hans Fuhrer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld bei Little Snow Dome",
+     "lat": 52.1627,
+     "lon": -117.29066,
+     "z": 2855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Snow Dome",
+     "lat": 52.16881,
+     "lon": -117.32419,
+     "z": 3081,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Snow Dome",
+     "lat": 52.17766,
+     "lon": -117.323,
+     "z": 3223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Snow Dome",
+     "lat": 52.18739,
+     "lon": -117.31712,
+     "z": 3458,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke vor dem Kitchener",
+     "lat": 52.19759,
+     "lon": -117.33215,
+     "z": 3262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 52.21226,
+     "lon": -117.32812,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe mit Spalten und Seracs",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Auf das Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2855,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Weit über das Eisfeld",
+     "von_z": 2855,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Nach Norden",
+     "von_z": 2897,
+     "bis_z": 3081,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hang zum Snow Dome",
+     "von_z": 3081,
+     "bis_z": 3223,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Zur Schulter",
+     "von_z": 3223,
+     "bis_z": 3458,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hinab in die Senke",
+     "von_z": 3458,
+     "bis_z": 3262,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hinauf zur Flanke",
+     "von_z": 3262,
+     "bis_z": 3385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Südwestflanke zum Gipfel",
+     "von_z": 3385,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-kitchener/737868 (Southwest Slopes)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kitchener (Southwest Slopes, Normal Route)",
+    "Mount Kitchener summitpost routes north face Grand Central Couloir Ramp Route southwest slopes first ascent"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-kitchener/737868",
+    "https://en.wikipedia.org/wiki/Mount_Kitchener"
+   ],
+   "offen": "Linie folgt dem kartierten Weg. Unterwegs geht es vom Snow Dome ein Stück runter. Im alten Bestand stand als Erstbegeher Ian Fraser, die Quellen nennen Ostheimer und Fuhrer.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_KITCHENER_GRAND_CENTRAL_COULOIR",
+   "name": "Grand Central Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Jeff Lowe, Mike Weis",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "V 5.9 A2 WI5, rund 1050 m (heute V AI4 M6)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unter der Nordwand",
+     "lat": 52.224,
+     "lon": -117.321,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Bergschrund",
+     "lat": 52.223,
+     "lon": -117.3213,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Bergschrund",
+     "lat": 52.222,
+     "lon": -117.3214,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge der Rinne",
+     "lat": 52.2204,
+     "lon": -117.3215,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eispilz",
+     "lat": 52.2195,
+     "lon": -117.3215,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe rechts",
+     "lat": 52.2187,
+     "lon": -117.321,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe unter dem höchsten Punkt",
+     "lat": 52.2179,
+     "lon": -117.321,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bergschrund am Wandfuß",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    },
+    {
+     "name": "Eis und fauler Schnee ohne Seil",
+     "von_z": 2650,
+     "bis_z": 2830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    },
+    {
+     "name": "Fünfzehn Seillängen Eis bis zur Enge",
+     "von_z": 2830,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    },
+    {
+     "name": "Kaminartige Länge, dann dünnes Eis",
+     "von_z": 3150,
+     "bis_z": 3250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    },
+    {
+     "name": "Unter einem Eispilz hinaus",
+     "von_z": 3250,
+     "bis_z": 3330,
+     "baustein": "Raueis und Eispilz",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    },
+    {
+     "name": "Kompakter Fels und Rippe rechts",
+     "von_z": 3330,
+     "bis_z": 3445,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    },
+    {
+     "name": "Eis und Wechte am Ausstieg",
+     "von_z": 3445,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197632600"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197632600 (Grand Central Couloir)",
+    "Seite geöffnet https://www.summitpost.org/mount-kitchener/737868 (Grand Central Couloir)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kitchener (Grand Central Couloir)",
+    "Mount Kitchener Grand Central Couloir 1975 Jeff Lowe Mike Weis route description"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197632600",
+    "https://www.summitpost.org/mount-kitchener/737868",
+    "https://en.wikipedia.org/wiki/Mount_Kitchener"
+   ],
+   "offen": "Ohne Biwak in rund 26 Stunden. Die Linie in der Wand ist geschätzt, der Bericht nennt die mittlere Rinne unter dem breiten Gipfel.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_KITCHENER_NORTH_FACE",
+   "name": "Nordwand, Ramp Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Chris Jones, Jeff Lowe, Graham Thompson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "V 5.8 A1",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß westlich der Rinne",
+     "lat": 52.227,
+     "lon": -117.325,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Rampe",
+     "lat": 52.2245,
+     "lon": -117.325,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe",
+     "lat": 52.2225,
+     "lon": -117.325,
+     "z": 3066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 52.2205,
+     "lon": -117.325,
+     "z": 3297,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Rand",
+     "lat": 52.2185,
+     "lon": -117.325,
+     "z": 3451,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Eis",
+     "von_z": 2500,
+     "bis_z": 2850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Rampe",
+     "von_z": 2850,
+     "bis_z": 3066,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Steiler Fels mit Hakenhilfe",
+     "von_z": 3066,
+     "bis_z": 3297,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3297,
+     "bis_z": 3451,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Flacher Schnee zum Gipfel",
+     "von_z": 3451,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-kitchener/737868 (Ramp Route)",
+    "Mount Kitchener North Face 1971 first ascent George Lowe Chris Jones route American Alpine Journal",
+    "Mount Kitchener north face 1971 Ramp Route Chris Jones Jeff Lowe Graham Thompson American Alpine Journal 1972"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-kitchener/737868",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20229-234%20Connor%20N%20America.pdf"
+   ],
+   "offen": "Nur Jahr, Namen, Wand und Grad sind belegt. Wo die Rampe in der Wand liegt, ist nicht belegt, Linie und Gelände sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KITCHENER_DIREKTE_NORDWAND",
+   "name": "Nordwand, neue direkte Route (Beall, Greenwood, Wood, Homer)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Bob Beall, Brian Greenwood, Rob Wood, George Homer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V, 30 Seillängen am Seil",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß östlich der Rinne",
+     "lat": 52.224,
+     "lon": -117.318,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des seilfreien Vorbaus",
+     "lat": 52.2225,
+     "lon": -117.318,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "lat": 52.2205,
+     "lon": -117.318,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 52.2185,
+     "lon": -117.3185,
+     "z": 3279,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau ohne Seil",
+     "von_z": 2420,
+     "bis_z": 2790,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-kichener-north-face/"
+    },
+    {
+     "name": "Eislängen",
+     "von_z": 2790,
+     "bis_z": 3010,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-kichener-north-face/"
+    },
+    {
+     "name": "Fels mit Glasur",
+     "von_z": 3010,
+     "bis_z": 3279,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-kichener-north-face/"
+    },
+    {
+     "name": "Fauler Fels und Ausstieg",
+     "von_z": 3279,
+     "bis_z": 3505,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-kichener-north-face/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-kichener-north-face/ (North Face, neue direkte Route)",
+    "Mount Kitchener North Face 1971 first ascent George Lowe Chris Jones route American Alpine Journal"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-kichener-north-face/"
+   ],
+   "offen": "Im Jahrbuch AAJ 1973 steht August, das Jahr der Begehung wird nicht genannt. Linie und Grade der Abschnitte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_KITCHENER_OSTGRAT",
+   "name": "Ostgrat über Mount K2",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "II, 5.2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer nach der Querung des Sunwapta",
+     "lat": 52.22,
+     "lon": -117.25,
+     "z": 1961,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat an der Baumgrenze",
+     "lat": 52.22111,
+     "lon": -117.265,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiefer im Grat",
+     "lat": 52.22361,
+     "lon": -117.2775,
+     "z": 2739,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount K2",
+     "lat": 52.2219,
+     "lon": -117.29,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen K2 und Kitchener",
+     "lat": 52.219,
+     "lon": -117.2968,
+     "z": 2885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des kleinen Gletschers",
+     "lat": 52.218,
+     "lon": -117.3042,
+     "z": 3029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke untere Ecke des Gletschers",
+     "lat": 52.21778,
+     "lon": -117.3083,
+     "z": 3177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Gipfelgrat",
+     "lat": 52.2171,
+     "lon": -117.3135,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem höchsten Punkt",
+     "lat": 52.21722,
+     "lon": -117.3167,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Fluss auf den Grat",
+     "von_z": 1961,
+     "bis_z": 2367,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Schiefer und Schutt",
+     "von_z": 2367,
+     "bis_z": 2739,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Kurze Stufen zum K2",
+     "von_z": 2739,
+     "bis_z": 3090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Geröll hinab in den Sattel",
+     "von_z": 3090,
+     "bis_z": 2885,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Geröll und Schnee zum Gletscher",
+     "von_z": 2885,
+     "bis_z": 3029,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Links am Gletscher",
+     "von_z": 3029,
+     "bis_z": 3177,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Gletscherhang zur Scharte",
+     "von_z": 3177,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Ausgesetzte Scharte mit schlechtem Fels",
+     "von_z": 3400,
+     "bis_z": 3465,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    },
+    {
+     "name": "Gipfelgrat mit großen Wechten",
+     "von_z": 3465,
+     "bis_z": 3505,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-ii-5-2/737849"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/east-ridge-ii-5-2/737849 (East Ridge)",
+    "Seite geöffnet https://www.summitpost.org/mount-kitchener/737868 (East Ridge)"
+   ],
+   "quellen": [
+    "https://summitpost.org/east-ridge-ii-5-2/737849"
+   ],
+   "offen": "Jahr aus der Seite, die die erste Begehung des Ostgrats 1955 erwähnt, ohne Namen. Vom K2 geht es ein Stück runter. Linie nach dem Gelände und der Beschreibung geschätzt.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KITCHENER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld bei Little Snow Dome",
+     "lat": 52.1627,
+     "lon": -117.29066,
+     "z": 2855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Snow Dome",
+     "lat": 52.16881,
+     "lon": -117.32419,
+     "z": 3081,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Snow Dome",
+     "lat": 52.17766,
+     "lon": -117.323,
+     "z": 3223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Snow Dome",
+     "lat": 52.18739,
+     "lon": -117.31712,
+     "z": 3458,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke vor dem Kitchener",
+     "lat": 52.19759,
+     "lon": -117.33215,
+     "z": 3262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 52.21226,
+     "lon": -117.32812,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe mit Spalten und Seracs",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Auf das Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2855,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Weit über das Eisfeld",
+     "von_z": 2855,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Nach Norden",
+     "von_z": 2897,
+     "bis_z": 3081,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hang zum Snow Dome",
+     "von_z": 3081,
+     "bis_z": 3223,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Zur Schulter",
+     "von_z": 3223,
+     "bis_z": 3458,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hinab in die Senke",
+     "von_z": 3458,
+     "bis_z": 3262,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hinauf zur Flanke",
+     "von_z": 3262,
+     "bis_z": 3385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Südwestflanke zum Gipfel",
+     "von_z": 3385,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://www.summitpost.org/mount-kitchener/737868",
+    "https://en.wikipedia.org/wiki/Mount_Kitchener"
+   ],
+   "offen": "Wie die Südwestflanke. Vom Snow Dome geht es ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_KITCHENER_SOUTHWEST_SLOPES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KITCHENER_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld bei Little Snow Dome",
+     "lat": 52.1627,
+     "lon": -117.29066,
+     "z": 2855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Snow Dome",
+     "lat": 52.16881,
+     "lon": -117.32419,
+     "z": 3081,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Snow Dome",
+     "lat": 52.17766,
+     "lon": -117.323,
+     "z": 3223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Snow Dome",
+     "lat": 52.18739,
+     "lon": -117.31712,
+     "z": 3458,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke vor dem Kitchener",
+     "lat": 52.19759,
+     "lon": -117.33215,
+     "z": 3262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 52.21226,
+     "lon": -117.32812,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kitchener",
+     "lat": 52.21734,
+     "lon": -117.32152,
+     "z": 3505,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe mit Spalten und Seracs",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Auf das Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2855,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Weit über das Eisfeld",
+     "von_z": 2855,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Nach Norden",
+     "von_z": 2897,
+     "bis_z": 3081,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hang zum Snow Dome",
+     "von_z": 3081,
+     "bis_z": 3223,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Zur Schulter",
+     "von_z": 3223,
+     "bis_z": 3458,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hinab in die Senke",
+     "von_z": 3458,
+     "bis_z": 3262,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Hinauf zur Flanke",
+     "von_z": 3262,
+     "bis_z": 3385,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    },
+    {
+     "name": "Südwestflanke zum Gipfel",
+     "von_z": 3385,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-kitchener/737868"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://www.summitpost.org/mount-kitchener/737868",
+    "https://en.wikipedia.org/wiki/Mount_Kitchener"
+   ],
+   "offen": "Wie die Südwestflanke. Vom Snow Dome geht es ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_KITCHENER_SOUTHWEST_SLOPES_NORMAL_ROUTE"
+  }
+ ]
+}
