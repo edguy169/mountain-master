@@ -1,0 +1,1491 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_MAWENZI",
+ "name": "Mawenzi",
+ "hoehe": 5149,
+ "lat": -3.0933,
+ "lon": 37.4564,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "zersetzte Lava",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hans Meyer Peak",
+   "lat": -3.0933,
+   "lon": 37.4564,
+   "z": 5149,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+  },
+  {
+   "art": "huette",
+   "name": "Mawenzi-Hütte",
+   "lat": -3.0979,
+   "lon": 37.4487,
+   "z": 4524,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+  },
+  {
+   "art": "huette",
+   "name": "Mawenzi Tarn Hut",
+   "lat": -3.0796,
+   "lon": 37.4565,
+   "z": 4315,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+  },
+  {
+   "art": "markant",
+   "name": "Nordecke",
+   "lat": -3.09,
+   "lon": 37.4568,
+   "z": 5136,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MAWENZI_HANS_MEYER_PEAK_OEHLER_COULOIR_NORMAL_ROUTE",
+   "name": "Oehler-Rinne (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Eduard Oehler",
+    "Fritz Klute"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Oehler-Rinne",
+     "lat": -3.0932,
+     "lon": 37.4518,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oehler-Rinne",
+     "lat": -3.0923,
+     "lon": 37.4535,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zur Nordecke",
+     "lat": -3.0915,
+     "lon": 37.4562,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Rinnenfuß",
+     "von_z": 4524,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+    },
+    {
+     "name": "Brüchige Rinne, unterer Teil",
+     "von_z": 4700,
+     "bis_z": 4850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 4850,
+     "bis_z": 5080,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 5080,
+     "bis_z": 5149,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/151954/mawenzi.html",
+    "https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+   ],
+   "gesucht": [
+    "Mawenzi Hans Meyer Peak Oehler Couloir 1912 aus den Suchtreffern zum Kilimanjaro",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/151954/mawenzi.html (Normalweg Oehler Couloir)",
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (29. Juli 1912)",
+    "Mawenzi new route west face north face Nordecke ridge climbed 1950s Mountain Club of Kenya Firmin Hicks Mawenzi South Peak first ascent"
+   ],
+   "offen": "29. Juli 1912. Wegpunkte in der Rinne geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_NORDWESTKAR",
+   "name": "Variante durch das Nordwestkar",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "R. E. Caukwell",
+    "P. A. Campbell",
+    "D. Bell",
+    "G. Low",
+    "L. Benito"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, 400 m",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schutt im Nordwestkar",
+     "lat": -3.091,
+     "lon": 37.4515,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Rinne und Grat",
+     "lat": -3.0905,
+     "lon": 37.454,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zur Nordecke",
+     "lat": -3.0915,
+     "lon": 37.4562,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ins Kar",
+     "von_z": 4524,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Linke der zwei Rinnen",
+     "von_z": 4700,
+     "bis_z": 4920,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Grat und kleine Rinne zur Oehler-Rinne",
+     "von_z": 4920,
+     "bis_z": 5080,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 5080,
+     "bis_z": 5149,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/151954/mawenzi.html",
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/151954/mawenzi.html (North-West Corrie Variation 1951)",
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Route 1 Nordwestkar)",
+    "Mawenzi new route west face north face Nordecke ridge climbed 1950s Mountain Club of Kenya Firmin Hicks Mawenzi South Peak first ascent"
+   ],
+   "offen": "1951, fünf Stunden. Wegpunkte geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_NORDOSTGRAT",
+   "name": "Nordostgrat über die Nordecke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grade III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi Tarn Hut",
+     "lat": -3.0796,
+     "lon": 37.4565,
+     "z": 4315,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schutt unter dem Nordostgrat",
+     "lat": -3.085,
+     "lon": 37.4585,
+     "z": 4540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Scharte im Nordostgrat",
+     "lat": -3.0875,
+     "lon": 37.459,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordecke",
+     "lat": -3.09,
+     "lon": 37.4568,
+     "z": 5136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Schutt zwischen Nordsporn und Grat",
+     "von_z": 4315,
+     "bis_z": 4540,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Band nach links zur Scharte",
+     "von_z": 4540,
+     "bis_z": 4850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Klemmblock und Grat rechts haltend",
+     "von_z": 4850,
+     "bis_z": 5136,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 52,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Leichte Scharte zum Hans Meyer Peak",
+     "von_z": 5136,
+     "bis_z": 5149,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ewpnet.com/kclimbin.htm",
+    "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Route 2 Nordostgrat III)",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/151954/mawenzi.html (Gipfelnamen und Lage)",
+    "Mawenzi Nordecke ridge aus der Suche zu neuen Routen",
+    "Tilman Shipton 1930 Nordecke aus den Suchtreffern"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen. Vom Gipfel der Nordecke geht es kurz runter in die Scharte.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MAWENZI_NORDECKE_1930",
+   "name": "Nordecke (Shipton und Tilman)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Eric Shipton",
+    "Bill Tilman"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestseite",
+     "lat": -3.09,
+     "lon": 37.453,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordecke",
+     "lat": -3.09,
+     "lon": 37.4568,
+     "z": 5136,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt",
+     "von_z": 4524,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbmountkilimanjaro.com/?p=5056"
+    },
+    {
+     "name": "Fels zur Nordecke",
+     "von_z": 4750,
+     "bis_z": 5136,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbmountkilimanjaro.com/?p=5056"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.climbmountkilimanjaro.com/?p=5056"
+   ],
+   "gesucht": [
+    "Nordecke 1930 climbmountkilimanjaro After Meyer aus den Suchtreffern"
+   ],
+   "offen": "Nur der Name ist belegt. Sie erreichten die Nordecke 1930 aus Versehen, die Linie fehlt.",
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_LONDT_SUEDGIPFEL_1924",
+   "name": "Südgipfel (Londt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1924,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "George Londt"
+   ],
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mawenzi-Sattel Südwest",
+     "lat": -3.102,
+     "lon": 37.449,
+     "z": 4482,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Londt-Südgipfel",
+     "lat": -3.101,
+     "lon": 37.4555,
+     "z": 4945,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Sattel runter",
+     "von_z": 4524,
+     "bis_z": 4482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbmountkilimanjaro.com/?p=5056"
+    },
+    {
+     "name": "Südwestflanke",
+     "von_z": 4482,
+     "bis_z": 4945,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbmountkilimanjaro.com/?p=5056"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.climbmountkilimanjaro.com/?p=5056",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+   ],
+   "gesucht": [
+    "Londt 1924 South Peak climbmountkilimanjaro aus den Suchtreffern",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf (Südwestseite zum Südgipfel)"
+   ],
+   "offen": "Nur der Name ist belegt. Londt wollte 1924 zum Hauptgipfel und kam auf den Südgipfel. Linie geschätzt, zuerst kurz runter.",
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_PURTSCHELLER_1889",
+   "name": "Purtscheller-Spitze (Meyer und Purtscheller)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1889,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Hans Meyer",
+    "Ludwig Purtscheller"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager im Sattel",
+     "lat": -3.0983,
+     "lon": 37.4091,
+     "z": 4346,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": -3.0945,
+     "lon": 37.453,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Purtscheller-Spitze",
+     "lat": -3.0945,
+     "lon": 37.4568,
+     "z": 5120,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Sattel",
+     "von_z": 4346,
+     "bis_z": 4524,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193645500"
+    },
+    {
+     "name": "Schuttflanke",
+     "von_z": 4524,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193645500"
+    },
+    {
+     "name": "Fels zur Spitze",
+     "von_z": 4800,
+     "bis_z": 5120,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193645500"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193645500",
+    "https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193645500 (15. Oktober 1889 Purtscheller Peak)",
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (Versuche am Mawenzi)"
+   ],
+   "offen": "Nur der Name ist belegt. Oktober 1889 auf eine Nebenspitze, Seite und Linie geschätzt.",
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_OSTWAND_THOMSON",
+   "name": "Ostwand durch die Rinne Thomson's Horror",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Thomson",
+    "Edwards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eisrinne",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Great Barranco",
+     "lat": -3.092,
+     "lon": 37.475,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -3.0915,
+     "lon": 37.4625,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisrinne",
+     "lat": -3.0913,
+     "lon": 37.4585,
+     "z": 4860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zur Nordecke",
+     "lat": -3.0915,
+     "lon": 37.4562,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durch die Schlucht zum Wandfuß",
+     "von_z": 3590,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 4400,
+     "bis_z": 4860,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 58,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    },
+    {
+     "name": "Eisrinne, rund 210 m",
+     "von_z": 4860,
+     "bis_z": 5080,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": "klein",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 5080,
+     "bis_z": 5149,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+   ],
+   "gesucht": [
+    "Mawenzi east face first ascent Thomson Edwards ice couloir 1964",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf (Thomson Horror)"
+   ],
+   "offen": "Erste Begehung der Ostwand, Jahr fehlt, um 1971 schon mehrere Jahre her. Unterer Teil geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MAWENZI_OSTWAND_LATHAM_1970",
+   "name": "Ostwand zur Latham-Spitze (Lörtscher und Fileki)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Fritz Lörtscher",
+    "Fileki"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III bis IV, Stellen V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Biwak im Great Barranco",
+     "lat": -3.096,
+     "lon": 37.47,
+     "z": 4098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter der Latham-Spitze",
+     "lat": -3.0965,
+     "lon": 37.4625,
+     "z": 4359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drei Steilstufen",
+     "lat": -3.097,
+     "lon": 37.4595,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Latham-Spitze",
+     "lat": -3.0975,
+     "lon": 37.4575,
+     "z": 5087,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Einstieg",
+     "von_z": 4098,
+     "bis_z": 4359,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 204-210 Africa.pdf"
+    },
+    {
+     "name": "Unterer Wandteil mit Steilstufen",
+     "von_z": 4359,
+     "bis_z": 4700,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": "klein",
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 204-210 Africa.pdf"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 4700,
+     "bis_z": 5087,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 52,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 204-210 Africa.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 204-210 Africa.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 204-210 Africa.pdf (Ostwand 5. bis 7. März 1970)",
+    "Mawenzi east face Lortscher 1970 aus den Suchtreffern"
+   ],
+   "offen": "März 1970, rund 14 Stunden in der Wand. Wegpunkte geschätzt, endet auf der Latham-Spitze.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_SUEDGIPFEL_OSTWAND",
+   "name": "Ostwand des Südgipfels (Lörtscher allein)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Fritz Lörtscher"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Great Barranco Süd",
+     "lat": -3.1,
+     "lon": 37.47,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand des Südgipfels",
+     "lat": -3.1005,
+     "lon": 37.461,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Londt-Südgipfel",
+     "lat": -3.101,
+     "lon": 37.4555,
+     "z": 4945,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4100,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+    },
+    {
+     "name": "Ostwand und Grat",
+     "von_z": 4450,
+     "bis_z": 4945,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 58,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf (Ostwand Südgipfel)"
+   ],
+   "offen": "Nur der Name ist belegt. Allein, nachdem der Führer Kisaka umkehrte. Jahr fehlt, gedruckt 1971.",
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MAWENZI_GRATUEBERSCHREITUNG",
+   "name": "Gratüberschreitung von Süd nach Nord (Lörtscher)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Fritz Lörtscher"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grat mit Türmen",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Sattel Südwest",
+     "lat": -3.102,
+     "lon": 37.449,
+     "z": 4482,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Londt-Südgipfel",
+     "lat": -3.101,
+     "lon": 37.4555,
+     "z": 4945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Latham-Spitze",
+     "lat": -3.0975,
+     "lon": 37.4575,
+     "z": 5087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Purtscheller-Spitze",
+     "lat": -3.0945,
+     "lon": 37.4568,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 4482,
+     "bis_z": 4945,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+    },
+    {
+     "name": "Türme zur Latham-Spitze",
+     "von_z": 4945,
+     "bis_z": 5087,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+    },
+    {
+     "name": "Hauptgrat zur Purtscheller-Spitze",
+     "von_z": 5087,
+     "bis_z": 5120,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 5120,
+     "bis_z": 5149,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf (Überschreitung Nordgrat)"
+   ],
+   "offen": "Verlauf nur als Gipfelfolge belegt, zwischen den Spitzen geht es runter und wieder auf, mit Abseilen an der Latham-Spitze. Jahr fehlt, gedruckt 1971.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MAWENZI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Oehler-Rinne)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Eduard Oehler",
+    "Fritz Klute"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Oehler-Rinne",
+     "lat": -3.0932,
+     "lon": 37.4518,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oehler-Rinne",
+     "lat": -3.0923,
+     "lon": 37.4535,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zur Nordecke",
+     "lat": -3.0915,
+     "lon": 37.4562,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Rinnenfuß",
+     "von_z": 4524,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+    },
+    {
+     "name": "Brüchige Rinne, unterer Teil",
+     "von_z": 4700,
+     "bis_z": 4850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 4850,
+     "bis_z": 5080,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 5080,
+     "bis_z": 5149,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/151954/mawenzi.html",
+    "https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+   ],
+   "gesucht": [
+    "Mawenzi Hans Meyer Peak Oehler Couloir 1912 aus den Suchtreffern zum Kilimanjaro",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/151954/mawenzi.html (Normalweg Oehler Couloir)",
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (29. Juli 1912)",
+    "Mawenzi new route west face north face Nordecke ridge climbed 1950s Mountain Club of Kenya Firmin Hicks Mawenzi South Peak first ascent"
+   ],
+   "offen": "Gleiche Linie wie die Oehler-Rinne.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MAWENZI_HANS_MEYER_PEAK_OEHLER_COULOIR_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MAWENZI_ABSTIEG",
+   "name": "Üblicher Abstieg (Oehler-Rinne)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Eduard Oehler",
+    "Fritz Klute"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Mawenzi-Hütte",
+     "lat": -3.0979,
+     "lon": 37.4487,
+     "z": 4524,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Oehler-Rinne",
+     "lat": -3.0932,
+     "lon": 37.4518,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oehler-Rinne",
+     "lat": -3.0923,
+     "lon": 37.4535,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zur Nordecke",
+     "lat": -3.0915,
+     "lon": 37.4562,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hans Meyer Peak",
+     "lat": -3.0933,
+     "lon": 37.4564,
+     "z": 5149,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Rinnenfuß",
+     "von_z": 4524,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/151954/mawenzi.html"
+    },
+    {
+     "name": "Brüchige Rinne, unterer Teil",
+     "von_z": 4700,
+     "bis_z": 4850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 4850,
+     "bis_z": 5080,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 5080,
+     "bis_z": 5149,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/151954/mawenzi.html",
+    "https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+   ],
+   "gesucht": [
+    "Mawenzi Hans Meyer Peak Oehler Couloir 1912 aus den Suchtreffern zum Kilimanjaro",
+    "Seite geöffnet https://www.summitpost.org/mountain/rock/151954/mawenzi.html (Normalweg Oehler Couloir)",
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (29. Juli 1912)",
+    "Mawenzi new route west face north face Nordecke ridge climbed 1950s Mountain Club of Kenya Firmin Hicks Mawenzi South Peak first ascent"
+   ],
+   "offen": "Gleiche Linie abwärts, oft mit Abseilen.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MAWENZI_HANS_MEYER_PEAK_OEHLER_COULOIR_NORMAL_ROUTE"
+  }
+ ]
+}
