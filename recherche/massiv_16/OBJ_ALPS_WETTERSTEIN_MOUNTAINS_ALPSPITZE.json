@@ -92,10 +92,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Felsstollen",
-     "lat": 47.43346,
-     "lon": 11.05097,
-     "z": 2100,
+     "name": "Erster Felsstollen",
+     "lat": 47.434,
+     "lon": 11.05085,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Felsstollen",
+     "lat": 47.4331,
+     "lon": 11.051,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der gesicherten Rinne",
+     "lat": 47.4322,
+     "lon": 11.0532,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
@@ -106,10 +120,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Ostgrats",
-     "lat": 47.42944,
-     "lon": 11.0543,
-     "z": 2260,
+     "name": "Felsturm am Ostgrat",
+     "lat": 47.4295,
+     "lon": 11.0542,
+     "z": 2280,
      "genau": "geschätzt"
     },
     {
@@ -129,30 +143,30 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg und Quergang des Nordwandsteigs",
+     "name": "Schilderweg unter die Felswände bis zum Drahtseil",
      "von_z": 2040,
      "bis_z": 2075,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Drahtseil und zwei Felsstollen",
+     "name": "Flache gesicherte Stelle zum ersten Stollen",
      "von_z": 2075,
-     "bis_z": 2100,
+     "bis_z": 2095,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 0,
+     "steil_grad": 25,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -161,14 +175,46 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Geröll, Leiter und gesicherte Rinne",
-     "von_z": 2100,
+     "name": "Durch die zwei Stollen",
+     "von_z": 2095,
+     "bis_z": 2105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    },
+    {
+     "name": "Geröll und Stufen, kurze Leiter und Felsband",
+     "von_z": 2105,
+     "bis_z": 2150,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    },
+    {
+     "name": "Steile gesicherte Rinne und flache Leiter ins Oberkar",
+     "von_z": 2150,
      "bis_z": 2200,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
      "steil_grad": 55,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -177,9 +223,9 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Steigspuren durchs Oberkar",
+     "name": "Steigspuren nach links zum Felsturm",
      "von_z": 2200,
-     "bis_z": 2260,
+     "bis_z": 2280,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -193,8 +239,8 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Ostgrat, teils gesichert, Stellen I",
-     "von_z": 2260,
+     "name": "Grat, teils Drahtseil, teils Schrofen mit Stellen I",
+     "von_z": 2280,
      "bis_z": 2450,
      "baustein": "Felsgrat",
      "fels": 1,
@@ -209,14 +255,14 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Geröll und Schrofen zum Gipfel",
+     "name": "Geröllfeld und gestufte Schrofen zum Gipfel",
      "von_z": 2450,
      "bis_z": 2628,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -231,14 +277,11 @@
     "https://origin-production.wikiwand.com/en/Alpspitze",
     "https://summitpost.org/mountain/577392"
    ],
-   "offen": "Erstbesteigung nur als wahrscheinlich genannt, vermutlich über die Ostflanke. Heutiger Weg mit Sicherungen",
+   "offen": "Heutiger Weg mit Sicherungen. Erstbesteigung nur als wahrscheinlich genannt, vermutlich über die Ostflanke. Höhen der Zwischenpunkte geschätzt",
    "gesucht": [
+    "Alpspitze Ostgrat Normalweg Nordwandsteig Oberkar Höhenmeter Verlauf Tourenbeschreibung",
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -268,6 +311,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Weggabelung zur Ferrata",
+     "lat": 47.4352,
+     "lon": 11.0505,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Einstieg der Ferrata",
      "lat": 47.434378,
      "lon": 11.050222,
@@ -275,17 +325,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Klammerreihe im unteren Teil",
-     "lat": 47.4328,
-     "lon": 11.0496,
-     "z": 2220,
+     "name": "Steinröschenscharte mit Steigbuch",
+     "lat": 47.433,
+     "lon": 11.049,
+     "z": 2180,
      "genau": "geschätzt"
     },
     {
-     "name": "Stoarösl-Scharte",
-     "lat": 47.431,
-     "lon": 11.0465,
-     "z": 2420,
+     "name": "Kammstufe",
+     "lat": 47.4318,
+     "lon": 11.0478,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig zum Jubiläumsgrat",
+     "lat": 47.4302,
+     "lon": 11.0468,
+     "z": 2540,
      "genau": "geschätzt"
     },
     {
@@ -298,25 +355,89 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg von der Bergstation",
+     "name": "Wanderweg und kurzer gesicherter Steig zur Gabelung",
      "von_z": 2040,
-     "bis_z": 2082,
+     "bis_z": 2060,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.davplus.de/uploads/images/1NXavf8V961xZTBx1SZkRw/alpspitz-ferrata.pdf"
+     "quelle": "https://www.bergwelten.com/t/ks/37647"
     },
     {
-     "name": "Klammern und Bügelleitern A/B",
+     "name": "Zustieg zum Einstieg unter der Nordwand",
+     "von_z": 2060,
+     "bis_z": 2082,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/37647"
+    },
+    {
+     "name": "Steiler Start mit Klammern und zwei Leitern, Stufe B",
      "von_z": 2082,
-     "bis_z": 2220,
+     "bis_z": 2180,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/37647"
+    },
+    {
+     "name": "Gesicherte Geröllpfade und Querungen mit Stiften zur Kammstufe",
+     "von_z": 2180,
+     "bis_z": 2380,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/37647"
+    },
+    {
+     "name": "Leichte Kletterei Stufe A zum Abzweig",
+     "von_z": 2380,
+     "bis_z": 2540,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/37647"
+    },
+    {
+     "name": "Steiler Schlussanstieg mit vielen Klammern zum Gipfelkreuz",
+     "von_z": 2540,
+     "bis_z": 2628,
      "baustein": "Steile Wand",
      "fels": 2,
      "eis": 0,
@@ -327,54 +448,19 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.davplus.de/uploads/images/1NXavf8V961xZTBx1SZkRw/alpspitz-ferrata.pdf"
-    },
-    {
-     "name": "Gesicherte Stufen und Bänder zur Scharte",
-     "von_z": 2220,
-     "bis_z": 2420,
-     "baustein": "Leichter Fels",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 50,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.davplus.de/uploads/images/1NXavf8V961xZTBx1SZkRw/alpspitz-ferrata.pdf"
-    },
-    {
-     "name": "Drahtseil und Bügel zum Gipfelkreuz",
-     "von_z": 2420,
-     "bis_z": 2628,
-     "baustein": "Rinne",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 50,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.davplus.de/uploads/images/1NXavf8V961xZTBx1SZkRw/alpspitz-ferrata.pdf"
+     "quelle": "https://www.bergwelten.com/t/ks/37647"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.davplus.de/uploads/images/1NXavf8V961xZTBx1SZkRw/alpspitz-ferrata.pdf",
-    "https://www.bergwelten.com/t/ks/37647"
+    "https://www.bergwelten.com/t/ks/37647",
+    "https://www.davplus.de/uploads/images/1NXavf8V961xZTBx1SZkRw/alpspitz-ferrata.pdf"
    ],
-   "offen": "Baujahr nicht gefunden, nach 1963 angenommen. Punkte an der Wand geschätzt",
+   "offen": "Stationen und Höhen nach bergwelten. Baujahr nicht gefunden, nach 1963 angenommen. Lage der Punkte geschätzt",
    "gesucht": [
+    "Alpspitz-Ferrata Verlauf Klammern Leitern Höhenmeter Einstieg Schöngänge Beschreibung",
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
    "vor_1963": false
   },
@@ -471,14 +557,11 @@
     "https://www.thecrag.com/en/climbing/germany/area/6852964641",
     "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=35484"
    ],
-   "offen": "Route am Vorbau, endet unter dem Gipfel. Lage geschätzt",
+   "offen": "Nachgesucht. Keine Seite beschreibt den Verlauf, belegt ist nur eine Route am Vorbau. Lage und Abschnitte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "Alpspitze Nordwand \"Innovation\" Kletterroute 8 Seillängen 7- Topo",
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -501,24 +584,31 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Adam-Platte",
-     "lat": 47.4318,
-     "lon": 11.0492,
-     "z": 2350,
+     "name": "Beginn der Adamplatte über dem Herzl",
+     "lat": 47.4319,
+     "lon": 11.0494,
+     "z": 2330,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Adam-Platte",
+     "name": "Stand nach zwei Längen (Adamplatte)",
      "lat": 47.4315,
      "lon": 11.0492,
-     "z": 2489,
+     "z": 2390,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstiegsplatten Adam-Platte",
-     "lat": 47.4305,
-     "lon": 11.0492,
-     "z": 2510,
+     "name": "Mitte der Plattenrampe",
+     "lat": 47.4308,
+     "lon": 11.0488,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Ferrata",
+     "lat": 47.4299,
+     "lon": 11.0478,
+     "z": 2580,
      "genau": "geschätzt"
     },
     {
@@ -531,67 +621,79 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Plattenlängen über dem Band",
-     "von_z": 2350,
-     "bis_z": 2430,
-     "baustein": "Platte",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/adamplatte-bw3-alpspitze/"
-    },
-    {
-     "name": "Mittlere Platten und Rippen",
-     "von_z": 2430,
-     "bis_z": 2510,
-     "baustein": "Leichter Fels",
+     "name": "Zwei Längen zur auffälligen Platte hinüber",
+     "von_z": 2330,
+     "bis_z": 2390,
+     "baustein": "Quergang",
      "fels": 3,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
+    },
+    {
+     "name": "Erste drei Längen auf der Plattenrampe, Stelle 4 minus",
+     "von_z": 2390,
+     "bis_z": 2470,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
+    },
+    {
+     "name": "Drei weitere Längen auf der Rampe bis unter den Gipfel",
+     "von_z": 2470,
+     "bis_z": 2580,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/adamplatte-bw3-alpspitze/"
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
     },
     {
-     "name": "Leichte Rampe zum Gipfel",
-     "von_z": 2510,
+     "name": "Über die Ferrata zum Gipfelkreuz",
+     "von_z": 2580,
      "bis_z": 2628,
      "baustein": "Leichter Fels",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 40,
-     "griffe": 2,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/adamplatte-bw3-alpspitze/"
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/",
     "https://www.bergsteigen.com/touren/klettern/adamplatte-bw3-alpspitze/",
     "https://www.thecrag.com/en/climbing/germany/area/6852964641"
    ],
-   "offen": "Beginnt am Band in der Wandmitte. Lage geschätzt",
+   "offen": "Beginnt über dem Schneefeld Herzl in der Wandmitte. Aufteilung in zwei und sechs Längen nach bergtour-online, Höhen geschätzt",
    "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "Adamplatte Alpspitze Seillängen Topo Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -614,24 +716,38 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg KG-Ausbildungsweg",
+     "name": "Tunneleingang mit Aufschrift KG",
      "lat": 47.434,
      "lon": 11.0478,
      "z": 2100,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte KG-Ausbildungsweg",
-     "lat": 47.432599999999994,
+     "name": "Kleiner Pfeiler über dem Einstieg",
+     "lat": 47.4338,
      "lon": 11.0478,
-     "z": 2364,
+     "z": 2130,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstiegsplatten KG-Ausbildungsweg",
-     "lat": 47.4305,
+     "name": "Großes Band am Herzl",
+     "lat": 47.4322,
      "lon": 11.0478,
-     "z": 2510,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Adamplatte über dem Herzl",
+     "lat": 47.4319,
+     "lon": 11.0494,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Ferrata",
+     "lat": 47.4299,
+     "lon": 11.0478,
+     "z": 2580,
      "genau": "geschätzt"
     },
     {
@@ -644,83 +760,94 @@
    ],
    "abschnitte": [
     {
-     "name": "Steiler Start um die Kante und Plattenlängen IV+",
+     "name": "Erste Länge um die Kante, senkrecht auf einen Pfeiler, Querung links",
      "von_z": 2100,
-     "bis_z": 2225,
-     "baustein": "Platte",
+     "bis_z": 2130,
+     "baustein": "Steile Wand",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/germany/area/6852964641"
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
     },
     {
-     "name": "Falllinie zum großen Band",
-     "von_z": 2225,
-     "bis_z": 2350,
-     "baustein": "Leichter Fels",
+     "name": "Sechs Längen meist in Falllinie zum großen Band",
+     "von_z": 2130,
+     "bis_z": 2300,
+     "baustein": "Platte",
      "fels": 4,
      "eis": 0,
      "steil_grad": 55,
      "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/germany/area/6852964641"
-    },
-    {
-     "name": "Gehgelände am Band und erste obere Längen",
-     "von_z": 2350,
-     "bis_z": 2510,
-     "baustein": "Weg und Geröll",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 35,
-     "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/germany/area/6852964641"
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
     },
     {
-     "name": "Obere Wand zum Gipfel",
-     "von_z": 2510,
-     "bis_z": 2628,
-     "baustein": "Steile Wand",
-     "fels": 4,
+     "name": "Gehgelände links zur Gedenktafel am Herzl",
+     "von_z": 2300,
+     "bis_z": 2330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
+     "steil_grad": 25,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/germany/area/6852964641"
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
+    },
+    {
+     "name": "Acht Längen über die Adamplatte, Stelle 4 minus",
+     "von_z": 2330,
+     "bis_z": 2580,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
+    },
+    {
+     "name": "Über die Ferrata zum Gipfelkreuz",
+     "von_z": 2580,
+     "bis_z": 2628,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.thecrag.com/en/climbing/germany/area/6852964641",
-    "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/"
+    "https://www.bergtour-online.de/bergtouren/alpine-bergtouren/alpineklettertouren/schwereklettertouren/alpspitze-nordwand/",
+    "https://www.thecrag.com/en/climbing/germany/area/6852964641"
    ],
-   "offen": "Lage geschätzt",
+   "offen": "Verlauf der üblichen Kombination mit der Adamplatte nach bergtour-online. Höhen der Stände geschätzt",
    "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "KG-Ausbildungsweg Alpspitze Nordwand Seillängen Beschreibung"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -819,14 +946,9 @@
     "https://www.bergsteigen.com/touren/klettern/bw3-alpspitze/",
     "https://www.thecrag.com/en/climbing/germany/area/6852964641"
    ],
-   "offen": "Endet am Band unter dem oberen Wandteil. Die Seiten nennen 4 und 5",
+   "offen": "Nachgesucht. Keine Seite gibt die Längen einzeln an, belegt sind helle Platten als Start, 340 m und Grad 4. Endet am Schuttfeld unter dem oberen Wandteil. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "BW3 Alpspitze Nordwand Sockel Seillängen Tourenbericht Platten"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -926,14 +1048,7 @@
     "https://www.bergsteigen.com/touren/klettern/nebel-partie-alpspitze-nordwand/"
    ],
    "offen": "Die beiden Seiten nennen verschiedene Grade. Einstieg auf 2075 m belegt",
-   "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true
@@ -1032,14 +1147,7 @@
     "https://www.ukclimbing.com/logbook/crags/alpspitze-15975/alpspitz-plaisir-703971"
    ],
    "offen": "Lage geschätzt. Ein Verlag nennt 6+",
-   "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true
@@ -1137,14 +1245,7 @@
     "https://www.thecrag.com/en/climbing/germany/area/6852964641"
    ],
    "offen": "Verlauf nicht beschrieben, Punkte geschätzt",
-   "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true
@@ -1242,14 +1343,7 @@
     "https://www.thecrag.com/en/climbing/germany/area/6852964641"
    ],
    "offen": "Verlauf nur aus dem Namen, Punkte geschätzt",
-   "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true
@@ -1347,14 +1441,7 @@
     "https://www.thecrag.com/en/climbing/germany/area/6852964641"
    ],
    "offen": "Verlauf nicht beschrieben, Punkte geschätzt",
-   "gesucht": [
-    "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true
@@ -1390,10 +1477,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Felsstollen",
-     "lat": 47.43346,
-     "lon": 11.05097,
-     "z": 2100,
+     "name": "Erster Felsstollen",
+     "lat": 47.434,
+     "lon": 11.05085,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Felsstollen",
+     "lat": 47.4331,
+     "lon": 11.051,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der gesicherten Rinne",
+     "lat": 47.4322,
+     "lon": 11.0532,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
@@ -1404,10 +1505,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Ostgrats",
-     "lat": 47.42944,
-     "lon": 11.0543,
-     "z": 2260,
+     "name": "Felsturm am Ostgrat",
+     "lat": 47.4295,
+     "lon": 11.0542,
+     "z": 2280,
      "genau": "geschätzt"
     },
     {
@@ -1427,30 +1528,30 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg und Quergang des Nordwandsteigs",
+     "name": "Schilderweg unter die Felswände bis zum Drahtseil",
      "von_z": 2040,
      "bis_z": 2075,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Drahtseil und zwei Felsstollen",
+     "name": "Flache gesicherte Stelle zum ersten Stollen",
      "von_z": 2075,
-     "bis_z": 2100,
+     "bis_z": 2095,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 0,
+     "steil_grad": 25,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -1459,14 +1560,46 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Geröll, Leiter und gesicherte Rinne",
-     "von_z": 2100,
+     "name": "Durch die zwei Stollen",
+     "von_z": 2095,
+     "bis_z": 2105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    },
+    {
+     "name": "Geröll und Stufen, kurze Leiter und Felsband",
+     "von_z": 2105,
+     "bis_z": 2150,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    },
+    {
+     "name": "Steile gesicherte Rinne und flache Leiter ins Oberkar",
+     "von_z": 2150,
      "bis_z": 2200,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
      "steil_grad": 55,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -1475,9 +1608,9 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Steigspuren durchs Oberkar",
+     "name": "Steigspuren nach links zum Felsturm",
      "von_z": 2200,
-     "bis_z": 2260,
+     "bis_z": 2280,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -1491,8 +1624,8 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Ostgrat, teils gesichert, Stellen I",
-     "von_z": 2260,
+     "name": "Grat, teils Drahtseil, teils Schrofen mit Stellen I",
+     "von_z": 2280,
      "bis_z": 2450,
      "baustein": "Felsgrat",
      "fels": 1,
@@ -1507,14 +1640,14 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Geröll und Schrofen zum Gipfel",
+     "name": "Geröllfeld und gestufte Schrofen zum Gipfel",
      "von_z": 2450,
      "bis_z": 2628,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -1525,16 +1658,15 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/",
+    "https://origin-production.wikiwand.com/en/Alpspitze",
+    "https://summitpost.org/mountain/577392"
    ],
    "offen": "Gleiche Linie wie der Ostgratanstieg",
    "gesucht": [
+    "Alpspitze Ostgrat Normalweg Nordwandsteig Oberkar Höhenmeter Verlauf Tourenbeschreibung",
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -1572,10 +1704,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Felsstollen",
-     "lat": 47.43346,
-     "lon": 11.05097,
-     "z": 2100,
+     "name": "Erster Felsstollen",
+     "lat": 47.434,
+     "lon": 11.05085,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Felsstollen",
+     "lat": 47.4331,
+     "lon": 11.051,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der gesicherten Rinne",
+     "lat": 47.4322,
+     "lon": 11.0532,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
@@ -1586,10 +1732,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Ostgrats",
-     "lat": 47.42944,
-     "lon": 11.0543,
-     "z": 2260,
+     "name": "Felsturm am Ostgrat",
+     "lat": 47.4295,
+     "lon": 11.0542,
+     "z": 2280,
      "genau": "geschätzt"
     },
     {
@@ -1609,30 +1755,30 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg und Quergang des Nordwandsteigs",
+     "name": "Schilderweg unter die Felswände bis zum Drahtseil",
      "von_z": 2040,
      "bis_z": 2075,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Drahtseil und zwei Felsstollen",
+     "name": "Flache gesicherte Stelle zum ersten Stollen",
      "von_z": 2075,
-     "bis_z": 2100,
+     "bis_z": 2095,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 0,
+     "steil_grad": 25,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -1641,14 +1787,46 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Geröll, Leiter und gesicherte Rinne",
-     "von_z": 2100,
+     "name": "Durch die zwei Stollen",
+     "von_z": 2095,
+     "bis_z": 2105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    },
+    {
+     "name": "Geröll und Stufen, kurze Leiter und Felsband",
+     "von_z": 2105,
+     "bis_z": 2150,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    },
+    {
+     "name": "Steile gesicherte Rinne und flache Leiter ins Oberkar",
+     "von_z": 2150,
      "bis_z": 2200,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
      "steil_grad": 55,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -1657,9 +1835,9 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Steigspuren durchs Oberkar",
+     "name": "Steigspuren nach links zum Felsturm",
      "von_z": 2200,
-     "bis_z": 2260,
+     "bis_z": 2280,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -1673,8 +1851,8 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Ostgrat, teils gesichert, Stellen I",
-     "von_z": 2260,
+     "name": "Grat, teils Drahtseil, teils Schrofen mit Stellen I",
+     "von_z": 2280,
      "bis_z": 2450,
      "baustein": "Felsgrat",
      "fels": 1,
@@ -1689,14 +1867,14 @@
      "quelle": "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
     },
     {
-     "name": "Geröll und Schrofen zum Gipfel",
+     "name": "Geröllfeld und gestufte Schrofen zum Gipfel",
      "von_z": 2450,
      "bis_z": 2628,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 0,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -1707,16 +1885,15 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/"
+    "https://www.bergsteigen.com/touren/klettersteig/nordwandsteig-ostgrat-alpspitze/",
+    "https://origin-production.wikiwand.com/en/Alpspitze",
+    "https://summitpost.org/mountain/577392"
    ],
    "offen": "Von unten nach oben beschrieben",
    "gesucht": [
+    "Alpspitze Ostgrat Normalweg Nordwandsteig Oberkar Höhenmeter Verlauf Tourenbeschreibung",
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
-    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge",
-    "Alpspitze Erstbesteigung 1825 1826 Nordwand erstmals durchstiegen 1913",
-    "Alpspitz-Ferrata Klettersteig erbaut Jahr Stoarösl Scharte Geschichte",
-    "Alpspitze Nordwand KG-Weg Adamplatte Alpspitzplaisir Erstbegehung Innovation Route",
-    "Alpspitze Nordwand KG-Weg Erstbegeher Jahr BW3 Mecki-Pfeiler Erstbegehung"
+    "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
