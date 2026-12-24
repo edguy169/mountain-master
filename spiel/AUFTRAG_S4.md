@@ -90,3 +90,17 @@ Beides als Allererstes anlegen und hochladen, noch ohne Rechnung dahinter.
 | 2 Direttissima am Eiger | An der neuen Eiger-Karte aus 4c noch einmal messen. Erst wenn es dann nicht passt, 12 % |
 | 3, 4 | So lassen |
 | 5 Suche trifft echte Routen nicht genau | An den neuen Karten noch einmal messen, danach Risse, Rinnen und Grate etwas bevorzugen (L4) |
+
+## Nachtrag S4b (S4.5b), 24.12.2026: Länge zählt mit, Routen dürfen in der Wand enden (P340)
+
+Vom Auftraggeber entschieden, Regeln stehen im Konzept v449 (P340). Ordner `spiel/kern/Wert/` und `spiel/kern/Linien/`.
+
+1. **Länge.** Wert = Berg mal Stufe mal Länge mal Rekorde mal Rang. Länge = Höhenmeter vom Einstieg bis zum Ende, geteilt durch 500, höchstens 1. Die 500 steht in `daten/tourwert.json`. Der erste Mensch auf einem Gipfel bekommt immer den vollen Wert. Gilt für Ansehen und Ruhm, große Preise bleiben unverändert. Bei Überschreitungen zählt die Länge nur für den ersten Gipfel des Zugs, danach gilt 1.
+2. **Ende in der Wand.** Eine eigene Linie darf in der Wand enden, wenn das vor dem Losgehen so geplant ist und man dort abseilen kann. Sie zählt am Ende als neue Route ohne Gipfel. Umkehren ist ein Versuch, es zählt der höchste Punkt (P190).
+3. **Verlängern.** Endet auch die Verlängerung in der Wand, zählen nur die neuen Meter. Geht sie bis oben, ist es eine eigene neue Route mit vollem Wert.
+4. **Eine Route steckt in einer längeren.** Es zählt nur die lange. Das rechnet `WandZuEnde` schon so, dafür eine feste Lage.
+5. **Linien malen und vorschlagen.** Die gemalte Linie darf in der Wand enden. Die Suche schlägt solche Linien vor, wenn dem Kletterer die ganze Wand zu schwer ist oder die Zeit nur für einen Tag reicht. Der Kletterer sagt dazu, dass es keinen Gipfel gibt und dass man abseilt.
+6. **Karte mit solchen Routen** zum Prüfen: `mountain-master-maps/massiv_128_wadi_rum` (Goldfinger, Inferno, Towering Inferno). Beispielwerte aus dem Konzept: 16, 42 und 116 als neue Route, Eiger-Nordwand bleibt 630. Die Stufe kann durch die Gefahr anders ausfallen, dann im Bericht nennen und nichts hinbiegen.
+7. Beispielwerte in vorhandenen Prüfungen anpassen, wo die Länge sie ändert, und jede Änderung im Bericht nennen.
+
+Eigene Prüfungen je Regel, Bericht `spiel/BERICHT_S4b.md` ergänzen, `STAND.md` pflegen, hochladen.
