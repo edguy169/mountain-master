@@ -134,7 +134,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Piz Cengalo (3369 m), 5, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_CENGALO.json`
 - [x] Piz Scerscen (3971 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_SCERSCEN.json`
 - [x] Piz Roseg (3937 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_ROSEG.json`
-- [ ] Crast' Agüzza (3870 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_CRAST_AGUZZA.json`
+- [x] Crast' Agüzza (3870 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_CRAST_AGUZZA.json`
 - [ ] Piz Zupò (3996 m), 2, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_ZUPO.json`
 - [ ] Piz Morteratsch (3751 m), 2, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_MORTERATSCH.json`
 - [ ] Monte Disgrazia (3678 m), 2, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_MONTE_DISGRAZIA.json`

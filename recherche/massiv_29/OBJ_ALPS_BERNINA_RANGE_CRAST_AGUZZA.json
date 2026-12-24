@@ -1,0 +1,580 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_CRAST_AGUZZA",
+ "name": "Crast' Agüzza",
+ "hoehe": 3870,
+ "lat": 46.37083,
+ "lon": 9.91806,
+ "gestein": [
+  {
+   "was": "Spitzer Felsgipfel aus Granit über den Gletschern",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Marco e Rosa",
+   "lat": 46.3756,
+   "lon": 9.9125,
+   "z": 3609,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CRAST_AGUZZA_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. J. Weilenmann und J. A. Specht mit Franz Pöll und Jakob Pfitschner",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "WS, 2a",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Fuss des Westgrats",
+     "lat": 46.3715,
+     "lon": 9.916,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratturm",
+     "lat": 46.3711,
+     "lon": 9.917,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crast' Agüzza",
+     "lat": 46.37083,
+     "lon": 9.91806,
+     "z": 3870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbogen, Firn und Geröll zur Schulter",
+     "von_z": 3609,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+    },
+    {
+     "name": "Erster Aufschwung",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+    },
+    {
+     "name": "Gratschneide, Stufen nordseitig umgangen",
+     "von_z": 3820,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/",
+    "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+   ],
+   "gesucht": [
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "17. Juli 1865, der SAC nennt den 17. Juni."
+  },
+  {
+   "id": "MM_NEU_CRAST_AGUZZA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Weilenmann und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Fuss des Westgrats",
+     "lat": 46.3715,
+     "lon": 9.916,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratturm",
+     "lat": 46.3711,
+     "lon": 9.917,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crast' Agüzza",
+     "lat": 46.37083,
+     "lon": 9.91806,
+     "z": 3870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbogen, Firn und Geröll zur Schulter",
+     "von_z": 3609,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+    },
+    {
+     "name": "Erster Aufschwung",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+    },
+    {
+     "name": "Gratschneide, Stufen nordseitig umgangen",
+     "von_z": 3820,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+   ],
+   "gesucht": [
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "Gleiche Linie wie der Westgrat, so führt ihn der SAC als Normalweg.",
+   "gleich_wie": "ROUTE_CRAST_AGUZZA_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CRAST_AGUZZA_ABSTIEG",
+   "name": "Abstieg über den Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1865,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Weilenmann und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Fuss des Westgrats",
+     "lat": 46.3715,
+     "lon": 9.916,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratturm",
+     "lat": 46.3711,
+     "lon": 9.917,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crast' Agüzza",
+     "lat": 46.37083,
+     "lon": 9.91806,
+     "z": 3870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbogen, Firn und Geröll zur Schulter",
+     "von_z": 3609,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+    },
+    {
+     "name": "Erster Aufschwung",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+    },
+    {
+     "name": "Gratschneide, Stufen nordseitig umgangen",
+     "von_z": 3820,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+   ],
+   "gesucht": [
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_CRAST_AGUZZA_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_CRAST_AGUZZA_EAST_RIDGE_FROM_FUORCLA_DA_L_ARGIENT_NORMAL_ROUTE",
+   "name": "Ostgrat von der Fuorcla da l'Argient",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emil Burckhardt mit Hans Grass und Peter Egger",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla da l'Argient",
+     "lat": 46.3695,
+     "lon": 9.9215,
+     "z": 3705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Ostgrat",
+     "lat": 46.3703,
+     "lon": 9.9198,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crast' Agüzza",
+     "lat": 46.37083,
+     "lon": 9.91806,
+     "z": 3870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Fuorcla da l'Argient",
+     "von_z": 3609,
+     "bis_z": 3705,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    },
+    {
+     "name": "Felsiger Ostgrat",
+     "von_z": 3705,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3800,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+   ],
+   "gesucht": [
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "August 1874. Wikipedia nennt ihn den üblichen Anstieg."
+  },
+  {
+   "id": "ROUTE_CRAST_AGUZZA_EASTWEST_RIDGE_TRAVERSE",
+   "name": "Überschreitung Ost nach West",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1874,
+   "jahr_genau": "belegt",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla da l'Argient",
+     "lat": 46.3695,
+     "lon": 9.9215,
+     "z": 3705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Ostgrat",
+     "lat": 46.3703,
+     "lon": 9.9198,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crast' Agüzza",
+     "lat": 46.37083,
+     "lon": 9.91806,
+     "z": 3870,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Fuorcla da l'Argient",
+     "von_z": 3609,
+     "bis_z": 3705,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    },
+    {
+     "name": "Felsiger Ostgrat",
+     "von_z": 3705,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3800,
+     "bis_z": 3870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+   ],
+   "gesucht": [
+    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
+    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+   ],
+   "offen": "Aufstieg über den Ostgrat, Abstieg über den Westgrat. Gespeichert bis zum Gipfel. Jahr aus der Liste, nicht bestätigt.",
+   "gleich_wie": "ROUTE_CRAST_AGUZZA_EAST_RIDGE_FROM_FUORCLA_DA_L_ARGIENT_NORMAL_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Keine eigene Route durch eine der Felswände beschrieben gefunden."
+}
