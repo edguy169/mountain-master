@@ -760,8 +760,84 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
- "leichteste_frei_grund": {},
+ "leichteste_frei": {
+  "Grandes Jorasses, Pointe Croz, Nordwand": 4,
+  "Aiguille Noire de Peuterey, Südostwand": 4,
+  "e01a053": 2,
+  "Mont Maudit, Südostwand 2": 4,
+  "Grand Capucin, Südostwand 2": 6,
+  "e01a085": 3,
+  "e01a151": 4,
+  "e01a156": 3,
+  "e01a174": 4,
+  "e01a196": 3,
+  "e01a277": 2,
+  "e01a298": 4,
+  "e01a327": 3,
+  "e01a353": 3,
+  "e01a374": 4,
+  "e01a724": 4,
+  "e01a931": 5,
+  "e01a938": 3,
+  "e01a939": 3,
+  "e01a940": 5,
+  "e01a985": 5,
+  "e01a1121": 4,
+  "e01a1159": 2,
+  "e01a1348": 5,
+  "e01a1351": 4,
+  "e01a1355": 3,
+  "Grand Combin, Ostwand": 5,
+  "e06a095": 3,
+  "e06a108": 3,
+  "Aiguille de Triolet, Ostwand 2": 3,
+  "e08a071": 4,
+  "Aiguille du Jardin, Südwand": 4,
+  "e09a154": 4,
+  "Grande Rocheuse, Nordwand": 3,
+  "e10a314": 5,
+  "e10a321": 4,
+  "e10a356": 4
+ },
+ "leichteste_frei_grund": {
+  "Grandes Jorasses, Pointe Croz, Nordwand": "Le Linceul (rechter Einstieg) führt mit Fels 4 und Eis 4 durch diese Wand bis auf 4.178 m. Die Prüfung zählt die Route nicht mit, weil sie mit weniger als der Hälfte ihrer Felder in diesem Netz liegt.",
+  "Aiguille Noire de Peuterey, Südostwand": "Die Routen „Ostgrat, gewöhnlicher Weg (vom Rifugio Borelli)“, „Südgrat (vom Rifugio Borelli)“, „Peuterey-Integral, erster Teil über den Südgrat der Aiguille Noire“, „Versuch Südgrat zur Pointe Gamba, Preuss und Vallepiana 1913“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a053": "Die Routen „Frendo-Pfeiler (Nordwand)“, „Eugster Direct (nur Name)“, „Nordwand, Traces de Serpent (nur Name)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 2. (aus den echten Routen, stueck.py wandwerte)",
+  "Mont Maudit, Südostwand 2": "Die Route „Voie Crétier (Voie des Italiens), Südostwand über dem Brenva-Gletscher“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Grand Capucin, Südostwand 2": "Die Route „Directe des Capucins (Ostwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a085": "Die Route „Südwestcouloir (Couloir au Bout de la Monde)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a151": "Die Route „Nordwand, Mary Poppins (nur Name)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a156": "Die Route „Normalweg über den Südgrat (nur Name mit Angaben)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a174": "Die Route „Brenva-Wand, La Poire“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a196": "Die Routen „Erste Besteigung 1927 von der Mer-de-Glace-Seite“, „Roc-Grépon-Überschreitung (Aufstieg zur Roc)“, „Südpfeiler, Cordier und Ramouillet (nur Name)“, „Grande Falaise de Séloge, über die Roc zum Grépon“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a277": "Die Route „Pilier de la Quille, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a298": "Die Routen „Südwestwand (vom Plan de l’Aiguille über Nantillons-Gletscher und Charmoz-Grépon-Rinne)“, „Ostpfeiler (nur Name)“, „Nordostgrat, ganze Länge (nur Name)“, „Nordwestgrat, Weg Allain und Schatz (vom Montenvers)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a327": "Die Route „Historische Route 1865 vom Glacier de Miage zum Grat Tricot-Bionnassay“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a353": "Die Route „Nordwand, Couloir Chéré (Aiguille du Midi)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a374": "Die Route „Frendo-Pfeiler (Nordwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a724": "Die Route „Westwand, Mittlerer Sporn (nur Name)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a931": "Die Routen „Supercouloir, Ostwand“, „Goulotte Albinoni-Gabarrou, Ostwand“, „Pinocchio, Ostwand“, „Little Whipper, Ostwand“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a938": "Die Route „Couloir Gervasutti, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a939": "Die Route „Südwestcouloir (Couloir au Bout de la Monde)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a940": "Die Routen „Südwestsporn“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a985": "Die Routen „Südgrat (vom Rifugio Borelli)“, „Peuterey-Integral, erster Teil über den Südgrat der Aiguille Noire“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a1121": "Die Route „Vol de Nuit, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a1159": "Die Route „Mallory-Porter (Nordwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a1348": "Die Routen „Supercouloir, Ostwand“, „Vol de Nuit, Ostwand“, „Pinocchio, Ostwand“, „Little Whipper, Ostwand“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a1351": "Die Route „Scotch on the Rocks, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a1355": "Die Route „Couloir Gervasutti, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Grand Combin, Ostwand": "Die Route „Nordostwand, Rechter Sporn (nur Name)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a095": "Die Route „Westgrat, Arête du Meitin (von der Cabane de Valsorey über den Combin de Valsorey)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a108": "Die Route „Meitin-Grat (Westgrat) von der Cabane de Valsorey“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Aiguille de Triolet, Ostwand 2": "Die Route „Nordostgrat über den Pré-de-Bar-Gletscher“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e08a071": "Die Routen „Hirondelles-Grat (Nordostgrat) zur Pointe Walker“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "Aiguille du Jardin, Südwand": "Die Route „Jardin-Grat (Aiguille du Jardin, Grande Rocheuse, Verte)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e09a154": "Die Route „Nant-Blanc-Wand, Charlet-Platonov“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Grande Rocheuse, Nordwand": "Die Route „Cordier-Couloir (Nordostwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a314": "Die Route „Nordwand, Colton-MacIntyre“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a321": "Die Route „Nordwand, A Leï“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a356": "Die Route „Rochefort-Grat, Überschreitung zur Dent du Géant“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
  "grob_rand": [
   0.15,
   0.2,
@@ -974,12 +1050,190 @@
  "einheit_haupt": false,
  "bild_anzahl": 4,
  "osm_teile": 8,
- "leichteste_frei_netz": {},
+ "leichteste_frei_netz": {
+  "e01a005": 4,
+  "e01a053": 2,
+  "e01a064": 4,
+  "e01a082": 6,
+  "e01a085": 3,
+  "e01a151": 4,
+  "e01a156": 3,
+  "e01a174": 4,
+  "e01a196": 3,
+  "e01a277": 2,
+  "e01a298": 4,
+  "e01a327": 3,
+  "e01a353": 3,
+  "e01a374": 4,
+  "e01a724": 4,
+  "e01a931": 5,
+  "e01a938": 3,
+  "e01a939": 3,
+  "e01a940": 5,
+  "e01a985": 5,
+  "e01a1121": 4,
+  "e01a1159": 2,
+  "e01a1348": 5,
+  "e01a1351": 4,
+  "e01a1355": 3,
+  "e06a005": 5,
+  "e06a095": 3,
+  "e06a108": 3,
+  "e08a043": 3,
+  "e08a071": 4,
+  "e09a012": 4,
+  "e09a154": 4,
+  "e09a229": 3,
+  "e10a314": 5,
+  "e10a321": 4,
+  "e10a356": 4
+ },
  "folgt_auch": {
   "ROUTE_AIGUILLE_DE_BIONNASSAY_BIONNASSAYMONT_BLANC_TRAVERSE": "ROUTE_AIGUILLE_DE_BIONNASSAY_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
   "ROUTE_AIGUILLE_DE_TR_LA_T_TE_TR_LA_T_TE_TRAVERSE": "ROUTE_AIGUILLE_DE_TR_LA_T_TE_GLACIER_DE_TR_LA_T_TE_NORMAL_ROUTE",
   "ROUTE_AIGUILLE_DU_FOU_SOUTH_FACE_AMERICAN_DIRECT_VOIE_AM_RICAINE": "ROUTE_AIGUILLE_DU_FOU_SOUTH_FACE_AMERICAN_ROUTE",
   "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_FIRST_WINTER_ASCENT_1888": "ROUTE_ROCHER_DE_LA_TOURNETTE_TOURNETTE_SPUR_HISTORIC_ROUTE_1872"
  },
- "folgt_auch_grund": "Dieselbe Linie mit zwei Namen oder eine spätere Begehung derselben Route (gleich_wie in der Recherche, alle Wegpunkte gleich). Der rechte Ast des Y-Couloirs an der Aiguille Verte steht nicht hier, er bekommt eine eigene Linie neben dem linken"
+ "folgt_auch_grund": "Dieselbe Linie mit zwei Namen oder eine spätere Begehung derselben Route (gleich_wie in der Recherche, alle Wegpunkte gleich). Der rechte Ast des Y-Couloirs an der Aiguille Verte steht nicht hier, er bekommt eine eigene Linie neben dem linken",
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_AIGUILLES_DU_DIABLE_POINTE_CARMEN_UEBERSCHREITUNG_VOM_COL_DU_DIABLE",
+   "abschnitt": "Zwei Abseilstellen zu je 30 m",
+   "setze": {
+    "abseilen": false,
+    "fels": 4,
+    "eis": 0
+   }
+  },
+  {
+   "route": "MM_NEU_AIGUILLES_DU_DIABLE_POINTE_MEDIANE_UEBERSCHREITUNG_VOM_COL_DU_DIABLE",
+   "abschnitt": "Zwei Abseilstellen zu je 30 m",
+   "setze": {
+    "abseilen": false,
+    "fels": 4,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLES_DU_DIABLE_AIGUILLES_DU_DIABLE_TRAVERSE",
+   "abschnitt": "Zwei Abseile von 30 m an der Nordwestwand der Chaubert",
+   "setze": {
+    "abseilen": false,
+    "fels": 4,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLE_BLANCHE_DE_PEUTEREY_PEUTEREY_INTEGRAL_CONTINUATION",
+   "abschnitt": "Vierzehn Abseilstellen",
+   "setze": {
+    "abseilen": false,
+    "fels": 4,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_GRAND_PILIER_D_ANGLE_PEUTEREY_INTEGRAL",
+   "abschnitt": "Vierzehn Abseilstellen",
+   "setze": {
+    "abseilen": false,
+    "fels": 4,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLE_DU_MIDI_MIDI_PLAN_TRAVERSE",
+   "abschnitt": "Abseilen auf der Envers-Seite",
+   "setze": {
+    "abseilen": false,
+    "fels": 3,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLE_DU_PLAN_MIDI_PLAN_TRAVERSE",
+   "abschnitt": "Abseilen auf der Envers-Seite",
+   "setze": {
+    "abseilen": false,
+    "fels": 3,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_DIGITAL_CRACK",
+   "abschnitt": "Abseilen vom Ende des Cosmiques",
+   "setze": {
+    "abseilen": false,
+    "fels": 3,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLE_DU_MIDI_EUGSTER_DIRECT",
+   "abschnitt": "Wand (Verlauf unbekannt",
+   "setze": {
+    "fels": 4,
+    "eis": 4
+   }
+  },
+  {
+   "route": "ROUTE_MONT_BLANC_PEUTEREY_INTEGRAL",
+   "abschnitt": "Südgrat der Aiguille Noire",
+   "setze": {
+    "fels": 6
+   }
+  },
+  {
+   "route": "ROUTE_AIGUILLE_DU_DRU_DRU_TRAVERSE",
+   "abschnitt": "Abseilen vom Petit Dru",
+   "setze": {
+    "abseilen": false,
+    "fels": 4,
+    "eis": 0
+   }
+  },
+  {
+   "route": "ROUTE_MONT_BLANC_GO_TER_ROUTE",
+   "abschnitt": "Felsrippe (Aiguille du Goûter)",
+   "setze": {
+    "fels": 2
+   }
+  },
+  {
+   "route": "ROUTE_GRANDES_JORASSES_ROCHEFORT_GRANDES_JORASSES_TRAVERSE",
+   "abschnitt": "Abstieg und Gratfelsen",
+   "setze": {
+    "bis_z": 3825
+   }
+  },
+  {
+   "route": "ROUTE_GRANDES_JORASSES_ROCHEFORT_GRANDES_JORASSES_TRAVERSE",
+   "abschnitt": "Westgrat mit Felstürmen",
+   "setze": {
+    "von_z": 3825
+   }
+  }
+ ],
+ "abschnitt_korrektur_grund": "Mehrere Abseilstellen hintereinander, die schräg am Grat entlang führen oder kürzer sind als ein Feld. In der Karte liegen Anfang und Ende nicht übereinander, deshalb wird dort abgeklettert, der Grad ist geschätzt. Eugster Direct führt durch eine 900 m hohe Nordwandrinne, der geschätzte Grad 2 passt nicht zum Gelände. Der Südgrat der Aiguille Noire hat in seiner eigenen Recherche Fels 6, dieselbe Stelle gilt auch im Peuterey-Integral. Goûter-Route: Vergleichstabelle im Konzept, Fels 2 und Eis 2, so steht es auch in der Recherche zur Aiguille du Goûter.",
+ "stein_regel": {
+  "stark": [
+   "Querung des unteren Grand Couloir",
+   "Grand Couloir, Querung",
+   "Felsstürz",
+   "Whymper-Couloir, im Mittel"
+  ],
+  "mittel": [
+   "Rinne",
+   "rinne",
+   "Couloir",
+   "couloir",
+   "Goulotte",
+   "Nordwand",
+   "Nordostwand",
+   "Nordwestwand",
+   "Eiscouloir",
+   "Petit Dru)"
+  ],
+  "grund": "Die Recherche hat 838 von 927 Abschnitten mit Steinschlag als markant eingetragen, damit wären auch die sonnigen Granitwände (Grand Capucin, Südwand der Aiguille du Midi) überall so gefährlich wie das Couloir du Goûter. Stufe 3 von Hand gilt nur an bekannten Stellen, Stufe 2 in Rinnen und Nordwänden, sonst zählt die Rechnung aus dem Gelände."
+ }
 }
