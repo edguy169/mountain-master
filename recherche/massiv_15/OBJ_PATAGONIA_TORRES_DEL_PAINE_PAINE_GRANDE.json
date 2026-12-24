@@ -1,0 +1,836 @@
+{
+ "ziel": "OBJ_PATAGONIA_TORRES_DEL_PAINE_PAINE_GRANDE",
+ "name": "Paine Grande",
+ "hoehe": 2884,
+ "lat": -51.00331,
+ "lon": -73.10166,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Miozän), die Kappen mancher Gipfel dunkles metamorphes Gestein",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cordillera_Paine"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Paine Grande",
+   "lat": -51.00331,
+   "lon": -73.10166,
+   "z": 2884,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Rand des Waldes über dem Lago Grey",
+   "lat": -51.0035,
+   "lon": -73.15,
+   "z": 400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf 1500 m (Winterbesteigung 2011)",
+   "lat": -51.0034,
+   "lon": -73.13,
+   "z": 1500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+  },
+  {
+   "art": "lager",
+   "name": "Rand des Hochplateaus (Lager auf 2300 m)",
+   "lat": -51.0033,
+   "lon": -73.112,
+   "z": 2300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Gipfelpyramide",
+   "lat": -51.0033,
+   "lon": -73.105,
+   "z": 2584,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand (Valle Francés)",
+   "lat": -51.003,
+   "lon": -73.085,
+   "z": 900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountain-forecast.com/peaks/Paine-Grande/climbing-notes"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2884 m in der Massivliste und bei Pataclimb (frühere Angaben 3050 m, nach Pataclimb und AAJ stimmt 2884 m per GPS). Das Lager am Waldrand liegt mit 400 m über dem Lago Grey nach Pataclimb, das Lager von 1500 m und der Plateaurand mit 2300 m stehen bei Pataclimb. Der Fuß der Gipfelpyramide liegt mit 2584 m auf den 300 m der Pyramide nach Pataclimb. Der Fuß der Ostwand liegt nur geschätzt bei 900 m. Alle Lagen außer dem Gipfel sind geschätzt.",
+ "bemerkung_fehlend": "Der Gipfel hat nach Pataclimb mehrere Gipfel (Cumbre Central, Punta Bariloche als Südgipfel, Nordgipfel), die Datei beschreibt den Hauptgipfel. Die Besteigung des Berges ist bis 2018 in fünf Besteigungen belegt (1957, 2000, 2011, 2016, 2018), die ersten Versuche von 1954 und 1955 sind nur als Versuch und Platzhalter aufgeführt. Die Variante von 2016 (AAJ 2017, Garibotti) wurde nur als Titel gesehen und steht nicht als eigener Eintrag. Die Wegstrecken des Zustiegs sind nach den Höhen von Pataclimb angesetzt. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_PAINE_GRANDE_RUTA_ITALIANA",
+   "name": "Ruta Italiana (Westseite, erste Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Jean Bich, Leonardo Carrel, Toni Gobbi, Camillo Pelissier und Pierino Pession (Italien) unter Guido Monzino, 27. Dezember 1957; zweite Besteigung Rolando Garibotti und Bruno Sourzac, 28. Oktober 2000, an einem Tag; dritte und erste Winterbesteigung María Paz Ibarra und Camilo Rada, August 2011; vierte Nicolás Gutierrez, Cristóbal und Diego Señoret, Mai 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Pyramide 300 m, fünf Längen 55 bis 90 Grad (Pataclimb); acht Längen 2011",
+   "grad_uiaa": "IV, Eis 90 Grad",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager am Rand des Waldes über dem Lago Grey",
+     "lat": -51.0035,
+     "lon": -73.15,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 1500 m (Winterbesteigung 2011)",
+     "lat": -51.0034,
+     "lon": -73.13,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Hochplateaus (Lager auf 2300 m)",
+     "lat": -51.0033,
+     "lon": -73.112,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -51.0033,
+     "lon": -73.105,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paine Grande",
+     "lat": -51.00331,
+     "lon": -73.10166,
+     "z": 2884,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll durch den Wald zum Lager auf 1500 m",
+     "von_z": 400,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Firnhänge und Couloir von rund 55 Grad zum Rand des Plateaus, Spalten",
+     "von_z": 1500,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Flacher Gletscher über das Hochplateau zum Fuß der Pyramide",
+     "von_z": 2300,
+     "bis_z": 2584,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Gipfelpyramide, fünf Längen von 55 bis 90 Grad (Gesamtgrad)",
+     "von_z": 2584,
+     "bis_z": 2884,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html",
+    "https://publications.americanalpineclub.org/articles/12200130100/South-America-Chile-Southern-Patagonia-Torres-del-Paine-National-Park-Cerro-Paine-Grande-Second-Ascent-and-New-Route",
+    "https://wikimili.com/en/Cerro_Paine_Grande",
+    "https://gripped.com/?p=26038",
+    "https://publications.americanalpineclub.org/articles/13201214119/Cerro-Paine-Grande-Variation"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12200130100/South-America-Chile-Southern-Patagonia-Torres-del-Paine-National-Park-Cerro-Paine-Grande-Second-Ascent-and-New-Route"
+   ],
+   "offen": "Die Seite gibt die Einzelstrecken mit Höhen an (Lager 400, 1500, Plateaurand 2300 m, Pyramide 300 m mit fünf Längen von 55 bis 90 Grad, in der Winterbesteigung acht Längen). Der Grad der Pyramide ist aus den 90 Grad abgeleitet, Fels 4 ist angesetzt. Die Bergsteiger der Erstbesteigung biwakierten auf 2300 m zwischen Punta Bariloche und Punta Central und brauchten zwei Anläufe an einem Tag. Garibotti und Sourzac stiegen 2400 m in rund 18 Stunden hin und zurück, bei der Pyramide wählten sie ein 55 Grad Couloir links im Kessel unter der Cumbre Central. Der Abstieg erfolgte mit einem Pickel und vier Abalakov Ankern. Die Haken Angabe entfällt, weil kein Fels ab 6 steckt. Höhen der Zwischenpunkte sind angesetzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PAINE_GRANDE_SOUTHWEST_FACE_ESTILO_ANDINO",
+   "name": "Estilo Andino (Südwestwand der Pyramide)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Max Didier und Cristóbal Señoret (Chile), Juni 2018, erste Begehung der Südwestwand, fünfte Besteigung des Berges",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "300 m, bis 90 Grad und WI4 (Pataclimb, Gripped)",
+   "grad_uiaa": "III, WI4",
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager am Rand des Waldes über dem Lago Grey",
+     "lat": -51.0035,
+     "lon": -73.15,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 1500 m (Winterbesteigung 2011)",
+     "lat": -51.0034,
+     "lon": -73.13,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Hochplateaus (Lager auf 2300 m)",
+     "lat": -51.0033,
+     "lon": -73.112,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -51.0033,
+     "lon": -73.105,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paine Grande",
+     "lat": -51.00331,
+     "lon": -73.10166,
+     "z": 2884,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll durch den Wald zum Lager auf 1500 m",
+     "von_z": 400,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Firnhänge und Couloir von rund 55 Grad zum Rand des Plateaus, Spalten",
+     "von_z": 1500,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Flacher Gletscher über das Hochplateau zum Fuß der Pyramide",
+     "von_z": 2300,
+     "bis_z": 2584,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Südwestwand der Pyramide ganz links der bestehenden Linien, stark bereift, bis 90 Grad und WI4, dann Westgrat mit Wechten (Gesamtgrad)",
+     "von_z": 2584,
+     "bis_z": 2884,
+     "baustein": "Raueis und Eispilz",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html",
+    "https://gripped.com/?p=26038",
+    "https://wikimili.com/en/Cerro_Paine_Grande"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Abruf https://gripped.com/?p=26038"
+   ],
+   "offen": "Die Linie hat rund 300 m und führt links der bestehenden Linien über die stark bereifte Westkante zum Gipfel. Der Zustieg ist wie bei der Ruta Italiana angesetzt. Die Seite nennt Schwierigkeiten bis 90 Grad und WI4. Fels 3 ist angesetzt. Abstieg nach der Quelle nicht beschrieben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PAINE_GRANDE_EAST_FACE_DAVIES_LOMAX",
+   "name": "Ostwand (Davies und Lomax)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "John und Hilton Davies und Chris Lomax (Südafrika), Gipfel am 9. Dezember 1984 nach vier Tagen im Aufstieg; Abstieg über die Westseite in weiteren vier Tagen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bis M6 und 90 Grad, lawinengefährlich (Pataclimb, AAJ 1986)",
+   "grad_uiaa": "V, M6",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand",
+     "lat": -51.003,
+     "lon": -73.085,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Ostwand",
+     "lat": -51.00311,
+     "lon": -73.09088,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochplateau Ostwand",
+     "lat": -51.00322,
+     "lon": -73.09676,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paine Grande",
+     "lat": -51.00331,
+     "lon": -73.10166,
+     "z": 2884,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostwand durch lawinengefährdetes Gelände zum Hochplateau, bis M6 und 90 Grad (Gesamtgrad)",
+     "von_z": 900,
+     "bis_z": 2300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Hochplateau und Gipfelpyramide (nicht beschrieben, Gesamtgrad wie bei der Westroute)",
+     "von_z": 2300,
+     "bis_z": 2884,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html",
+    "https://publications.americanalpineclub.org/articles/12198620701/South-America-ArgentineChilean-Patagonia-Paine-Grande-East-Face-1984",
+    "https://www.mountain-forecast.com/peaks/Paine-Grande/climbing-notes"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12198620701/South-America-ArgentineChilean-Patagonia-Paine-Grande-East-Face-1984",
+    "Abruf https://www.mountain-forecast.com/peaks/Paine-Grande/climbing-notes"
+   ],
+   "offen": "Pataclimb zählt die Route als Versuch, weil sie das Hochplateau erreichte, das AAJ 1986 und John Davies auf Mountain Forecast berichten die Besteigung des Gipfels am 9. Dezember 1984. Der Einstieg im Valle Francés folgt einem großen Grat, der halb hinauf führt. Höhen des Einstiegs und der Zwischenpunkte sind angesetzt. Der Teil über das Plateau und die Pyramide ist nicht beschrieben, der Eintrag setzt den Gesamtgrad der Westroute an.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PAINE_GRANDE_ATTEMPT_1954_SUEDOSTWAND",
+   "name": "Versuch 1954 (Südostwand, Club Andino Bariloche)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Versuch 1954 (Südostwand, Club Andino Bariloche)",
+     "lat": -51.003,
+     "lon": -73.085,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Versuch 1954 (Südostwand, Club Andino Bariloche)",
+     "lat": -51.00305,
+     "lon": -73.08752,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Versuch 1954 (Südostwand, Club Andino Bariloche)",
+     "lat": -51.00309,
+     "lon": -73.09004,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 900,
+     "bis_z": 1500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html"
+   ],
+   "offen": "Nur der Name ist belegt. Herbert Schmoll und Toncek Pangerc vom Club Andino Bariloche kamen 1954 an der Südostwand in einer Lawine ums Leben, danach fanden Otto Meiling und Augusto Vallmitjana im November 1954 den westlichen Zugang zum Plateau. Der Eintrag zeigt nur angesetzte Höhen am Fuß der Wand.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PAINE_GRANDE_NORDGIPFEL_WESTWAND_1969",
+   "name": "Nordgipfel Westwand (Japaner)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": "Yoshimasa Takeuchi (Leiter), Tatsunda Matsuzawa und Yoshimichi Kohata (Japan), 1969, zwei Wochen Fixseile, drei Tage mit drei Biwaks und 50 Abseilstellen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "750 m steile Westwand (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordgipfel",
+     "lat": -51.00336,
+     "lon": -73.12325,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Nordgipfel",
+     "lat": -51.00331,
+     "lon": -73.11425,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Nordgipfel",
+     "lat": -51.0033,
+     "lon": -73.10584,
+     "z": 2550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Westwand des Nordgipfels (Gesamtgrad angenommen)",
+     "von_z": 1800,
+     "bis_z": 2550,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html"
+   ],
+   "offen": "Die Seite nennt nur 750 m steile Westwand mit Fixseilen und 50 Abseilstellen. Es ist nicht belegt, ob der Nordgipfel der Hauptgipfel ist. Der Eintrag endet deshalb unter dem Gipfel, Höhen und Grad sind angenommen. Kurz darauf machten Yoshinori Adachi und Kazuo Shirokura die dritte Besteigung der Cumbre Central.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PAINE_GRANDE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Ruta Italiana",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Jean Bich, Leonardo Carrel, Toni Gobbi, Camillo Pelissier und Pierino Pession (Italien) unter Guido Monzino, 27. Dezember 1957; zweite Besteigung Rolando Garibotti und Bruno Sourzac, 28. Oktober 2000, an einem Tag; dritte und erste Winterbesteigung María Paz Ibarra und Camilo Rada, August 2011; vierte Nicolás Gutierrez, Cristóbal und Diego Señoret, Mai 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Pyramide 300 m, fünf Längen 55 bis 90 Grad (Pataclimb); acht Längen 2011",
+   "grad_uiaa": "IV, Eis 90 Grad",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager am Rand des Waldes über dem Lago Grey",
+     "lat": -51.0035,
+     "lon": -73.15,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf 1500 m (Winterbesteigung 2011)",
+     "lat": -51.0034,
+     "lon": -73.13,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Hochplateaus (Lager auf 2300 m)",
+     "lat": -51.0033,
+     "lon": -73.112,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -51.0033,
+     "lon": -73.105,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paine Grande",
+     "lat": -51.00331,
+     "lon": -73.10166,
+     "z": 2884,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll durch den Wald zum Lager auf 1500 m",
+     "von_z": 400,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Firnhänge und Couloir von rund 55 Grad zum Rand des Plateaus, Spalten",
+     "von_z": 1500,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Flacher Gletscher über das Hochplateau zum Fuß der Pyramide",
+     "von_z": 2300,
+     "bis_z": 2584,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Gipfelpyramide, fünf Längen von 55 bis 90 Grad (Gesamtgrad)",
+     "von_z": 2584,
+     "bis_z": 2884,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html",
+    "https://publications.americanalpineclub.org/articles/12200130100/South-America-Chile-Southern-Patagonia-Torres-del-Paine-National-Park-Cerro-Paine-Grande-Second-Ascent-and-New-Route"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html"
+   ],
+   "offen": "Die Ruta Italiana ist die einzige Route, die alle Besteigungen bis 2016 nutzten, und die beiden anderen Routen haben Eis bis 90 Grad und M6. Dass sie die leichteste ist, ist ein Vergleich und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Ruta Italiana.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PAINE_GRANDE_RUTA_ITALIANA"
+  },
+  {
+   "id": "MM_NEU_PAINE_GRANDE_ABSTIEG",
+   "name": "Üblicher Abstieg über die Pyramide und das Plateau (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Nach Pataclimb Abstieg der Besteigungen von 1957 bis 2016 über dieselbe Westroute",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Pyramide mit Abalakov Ankern",
+   "grad_uiaa": "Eis",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rand des Hochplateaus (Lager auf 2300 m)",
+     "lat": -51.0033,
+     "lon": -73.112,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -51.0033,
+     "lon": -73.105,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paine Grande",
+     "lat": -51.00331,
+     "lon": -73.10166,
+     "z": 2884,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gang über das Hochplateau zurück zum Rand",
+     "von_z": 2300,
+     "bis_z": 2584,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html"
+    },
+    {
+     "name": "Abseilen über die Gipfelpyramide mit Abalakov Ankern",
+     "von_z": 2584,
+     "bis_z": 2884,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/painegrande.html",
+     "abseilen": true,
+     "hoehe_m": 300
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/painegrande.html",
+    "https://publications.americanalpineclub.org/articles/12200130100/South-America-Chile-Southern-Patagonia-Torres-del-Paine-National-Park-Cerro-Paine-Grande-Second-Ascent-and-New-Route"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Paine Grande routes first ascent 1957 second ascent 2000 Garibotti Sourzac",
+    "Paine Grande east face 1984 Davies Lomax",
+    "Paine Grande southwest face 2018 Estilo Andino Señoret Didier",
+    "Abruf https://wikimili.com/en/Cerro_Paine_Grande",
+    "Abruf https://pataclimb.com/climbingareas/painegrande.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12200130100/South-America-Chile-Southern-Patagonia-Torres-del-Paine-National-Park-Cerro-Paine-Grande-Second-Ascent-and-New-Route"
+   ],
+   "offen": "Garibotti und Sourzac stiegen im Jahr 2000 mit einem Pickel und vier Abalakov Ankern über die Pyramide ab, die Zahl der Abseilstellen ist aus den Höhen gerechnet. Der Eintrag zeigt nur das Plateau und die Pyramide, der weitere Abstieg ist nicht beschrieben (Plateaurand, Lager 1500, Lager 400 m).",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
