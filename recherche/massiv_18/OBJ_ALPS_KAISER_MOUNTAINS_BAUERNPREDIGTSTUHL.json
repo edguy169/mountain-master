@@ -39,7 +39,7 @@
    "frei_bis_1962": false,
    "grad_original": "6+ oder 5+ A0, 200 m",
    "grad_uiaa": "VI+",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
@@ -48,21 +48,35 @@
      "name": "Einstieg Rittlerkante (Südwestkante)",
      "lat": 47.5607,
      "lon": 12.3247,
-     "z": 1960,
+     "z": 1950,
      "genau": "geschätzt"
     },
     {
-     "name": "Rittlerkante (Südwestkante), Unterer Kantenteil oben",
+     "name": "Rittlerkante, Stand bei einem Köpfel an der Kante",
      "lat": 47.5608,
-     "lon": 12.325,
-     "z": 2010,
+     "lon": 12.3248,
+     "z": 1968,
      "genau": "geschätzt"
     },
     {
-     "name": "Rittlerkante (Südwestkante), Schlüsselstelle 6+ oben",
+     "name": "Rittlerkante, Stand über dem überhängenden Riss",
      "lat": 47.5609,
-     "lon": 12.3253,
-     "z": 2070,
+     "lon": 12.325,
+     "z": 2004,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rittlerkante, Stand nach dem Kamin",
+     "lat": 47.561,
+     "lon": 12.3252,
+     "z": 2044,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rittlerkante, Stand nach der abdrängenden Wandstelle",
+     "lat": 47.5611,
+     "lon": 12.3255,
+     "z": 2087,
      "genau": "geschätzt"
     },
     {
@@ -70,71 +84,107 @@
      "lat": 47.56118,
      "lon": 12.3257,
      "z": 2119,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Unterer Kantenteil",
-     "von_z": 1960,
-     "bis_z": 2010,
-     "baustein": "Felsgrat",
-     "fels": 5,
+     "name": "Schlucht und gestufte Wand zur Kante",
+     "von_z": 1950,
+     "bis_z": 1968,
+     "baustein": "Leichter Fels",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/sw-kante-rittlerkante.html"
-    },
-    {
-     "name": "Schlüsselstelle 6+",
-     "von_z": 2010,
-     "bis_z": 2070,
-     "baustein": "Steile Wand",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
-     "haken": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/sw-kante-rittlerkante.html"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 25
     },
     {
-     "name": "Ausstieg über die Südwand",
-     "von_z": 2070,
-     "bis_z": 2119,
-     "baustein": "Kamin",
+     "name": "Riss und überhängender Riss",
+     "von_z": 1968,
+     "bis_z": 2004,
+     "baustein": "Riss",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 2,
+     "steil_grad": 85,
+     "griffe": 3,
      "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/sw-kante-rittlerkante.html"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 40
+    },
+    {
+     "name": "Riss, Band und Stemmkamin",
+     "von_z": 2004,
+     "bis_z": 2044,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 45
+    },
+    {
+     "name": "Kamin, Überhang und glatte Wandstelle",
+     "von_z": 2044,
+     "bis_z": 2087,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 45
+    },
+    {
+     "name": "Kante und glatte Platte zum Gipfel",
+     "von_z": 2087,
+     "bis_z": 2119,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 35
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/sw-kante-rittlerkante.html",
     "https://www.thecrag.com/de/klettern/austria/area/12499345"
    ],
-   "offen": "Die Erstbegeher umgingen die letzte schwere Länge. Grad ist die heutige Bewertung",
+   "offen": "Die Erstbegeher umgingen die letzte schwere Länge. Grad ist die heutige Bewertung. Höhen der Stände aus den Seillängen geschätzt",
    "gesucht": [
+    "Rittlerkante Bauernpredigtstuhl Südwestkante Seillängen Tourenbericht",
     "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -241,11 +291,11 @@
    ],
    "offen": "Einstiegsvariante, oben wie die Rittlerkante",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "\"Gildeneinstieg\" Rittlerkante Bauernpredigtstuhl Einstiegsvariante",
+    "Bauernpredigtstuhl Gildeneinstieg 1946 Erstbegehung Kaiser",
+    "Rittlerkante Gildeneinstieg 7- A0 direkter Einstieg Tourenbericht",
+    "Gildeneinstieg Bauernspitz Wilder Kaiser Topo Variante",
+    "Stripsenjoch Bauernpredigtstuhl Gildeneinstieg Schubert Kletterführer Einstiegsvariante Südwestkante"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -351,11 +401,11 @@
    ],
    "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
+    "Bauernpredigtstuhl \"Südwestschlucht\" Route Erstbegehung",
+    "Bauernpredigtstuhl Südwestschlucht Anstieg Schlucht Haltstock",
     "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
+    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung"
    ],
    "vor_1963": true
   },
@@ -460,11 +510,11 @@
    ],
    "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
+    "Bauernpredigtstuhl \"Stroblwand\" Kletterroute Strobl",
+    "Bauernpredigtstuhl Stroblwand Schwierigkeit Topo",
+    "Stroblwand Ellmauer Tor Westwand Bauernpredigtstuhl Erstbegeher Strobl",
     "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante"
    ],
    "vor_1963": false
   },
@@ -479,7 +529,7 @@
    "frei_bis_1962": false,
    "grad_original": "6+ oder 6- A0, 220 m",
    "grad_uiaa": "VI+",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -488,21 +538,56 @@
      "name": "Einstieg Alte Westwand",
      "lat": 47.5612,
      "lon": 12.3245,
-     "z": 1945,
+     "z": 1950,
      "genau": "geschätzt"
     },
     {
-     "name": "Alte Westwand, Einstiegsrisse oben",
+     "name": "Alte Westwand, Stand über der Verschneidung mit Klemmblock",
+     "lat": 47.5612,
+     "lon": 12.3246,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand unter der Rissverschneidung",
+     "lat": 47.5612,
+     "lon": 12.3247,
+     "z": 2004,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand über der Rissverschneidung",
      "lat": 47.5612,
      "lon": 12.3249,
-     "z": 1995,
+     "z": 2026,
      "genau": "geschätzt"
     },
     {
-     "name": "Alte Westwand, Schlüssellänge 6+ oben",
-     "lat": 47.5612,
+     "name": "Alte Westwand, Stand nach dem großen Quergang",
+     "lat": 47.561,
+     "lon": 12.3251,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand über dem Überhang",
+     "lat": 47.5611,
+     "lon": 12.3252,
+     "z": 2058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand am Ende der steilen Wand",
+     "lat": 47.5611,
      "lon": 12.3253,
-     "z": 2060,
+     "z": 2082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand am Grat",
+     "lat": 47.5611,
+     "lon": 12.3255,
+     "z": 2104,
      "genau": "geschätzt"
     },
     {
@@ -510,71 +595,155 @@
      "lat": 47.56118,
      "lon": 12.3257,
      "z": 2119,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Einstiegsrisse",
-     "von_z": 1945,
-     "bis_z": 1995,
-     "baustein": "Riss",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 82,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/alte-westwand-1.html"
-    },
-    {
-     "name": "Schlüssellänge 6+",
-     "von_z": 1995,
-     "bis_z": 2060,
+     "name": "Verschneidung mit Klemmblock",
+     "von_z": 1950,
+     "bis_z": 1980,
      "baustein": "Verschneidung",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 3,
-     "haken": 3,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/alte-westwand-1.html"
-    },
-    {
-     "name": "Kamine zum Gipfel",
-     "von_z": 2060,
-     "bis_z": 2119,
-     "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 2,
+     "steil_grad": 80,
+     "griffe": 3,
      "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/alte-westwand-1.html"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/Yv8B7iq3Kl0YKb17U10fAA/alte-westwand_bauernpredigtstuhl_kaiser.pdf",
+     "laenge_m": 35
+    },
+    {
+     "name": "Rechts haltend zum Stand unter der Rissverschneidung",
+     "von_z": 1980,
+     "bis_z": 2004,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/Yv8B7iq3Kl0YKb17U10fAA/alte-westwand_bauernpredigtstuhl_kaiser.pdf",
+     "laenge_m": 30
+    },
+    {
+     "name": "Rissverschneidung mit alten Haken",
+     "von_z": 2004,
+     "bis_z": 2026,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/Yv8B7iq3Kl0YKb17U10fAA/alte-westwand_bauernpredigtstuhl_kaiser.pdf",
+     "laenge_m": 25
+    },
+    {
+     "name": "Platte und ausgesetzte Querung nach links",
+     "von_z": 2026,
+     "bis_z": 2040,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/Yv8B7iq3Kl0YKb17U10fAA/alte-westwand_bauernpredigtstuhl_kaiser.pdf"
+    },
+    {
+     "name": "Kurze Überhangstelle",
+     "von_z": 2040,
+     "bis_z": 2058,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/Yv8B7iq3Kl0YKb17U10fAA/alte-westwand_bauernpredigtstuhl_kaiser.pdf"
+    },
+    {
+     "name": "Steile Länge nach dem Überhang",
+     "von_z": 2058,
+     "bis_z": 2082,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 35
+    },
+    {
+     "name": "Schrofige Länge",
+     "von_z": 2082,
+     "bis_z": 2104,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 40
+    },
+    {
+     "name": "Grat zum Gipfelkreuz",
+     "von_z": 2104,
+     "bis_z": 2119,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 30
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/Yv8B7iq3Kl0YKb17U10fAA/alte-westwand_bauernpredigtstuhl_kaiser.pdf",
+    "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/654_Topo_323408f1-49d5-44cb-8f84-d92979634f4e_altewestwand_bauernpredigtstuhl.pdf",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/alte-westwand-1.html",
     "https://www.thecrag.com/de/klettern/austria/area/12499345"
    ],
-   "offen": "Grad ist die heutige Bewertung",
+   "offen": "Grad ist die heutige Bewertung. Für die vierte und fünfte Seillänge ist im Topo keine Länge lesbar. Höhen der Stände geschätzt",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "Alte Westwand Bauernpredigtstuhl Seillängen Quergang Topo Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -599,21 +768,42 @@
      "name": "Einstieg Lucke-Strobl-Riss",
      "lat": 47.5614,
      "lon": 12.3244,
-     "z": 1945,
+     "z": 1950,
      "genau": "geschätzt"
     },
     {
-     "name": "Lucke-Strobl-Riss, Verschneidung und Quergang oben",
+     "name": "Lucke-Strobl-Riss, Stand über der Rissverschneidung",
      "lat": 47.5614,
-     "lon": 12.3249,
-     "z": 2005,
+     "lon": 12.3247,
+     "z": 1988,
      "genau": "geschätzt"
     },
     {
-     "name": "Lucke-Strobl-Riss, Überhangriss 7- oben",
+     "name": "Lucke-Strobl-Riss, Stand über dem steilen Riss",
      "lat": 47.5613,
+     "lon": 12.325,
+     "z": 2025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand über dem Überhang",
+     "lat": 47.5611,
+     "lon": 12.3252,
+     "z": 2058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand am Ende der steilen Wand",
+     "lat": 47.5611,
      "lon": 12.3253,
-     "z": 2065,
+     "z": 2082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand, Stand am Grat",
+     "lat": 47.5611,
+     "lon": 12.3255,
+     "z": 2104,
      "genau": "geschätzt"
     },
     {
@@ -621,72 +811,123 @@
      "lat": 47.56118,
      "lon": 12.3257,
      "z": 2119,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung und Quergang",
-     "von_z": 1945,
-     "bis_z": 2005,
+     "name": "Rissverschneidung vom Boden weg",
+     "von_z": 1950,
+     "bis_z": 1988,
      "baustein": "Verschneidung",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 82,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/lucke-strobl-riss.html"
-    },
-    {
-     "name": "Überhangriss 7-",
-     "von_z": 2005,
-     "bis_z": 2065,
-     "baustein": "Riss",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 95,
-     "griffe": 3,
-     "haken": 3,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/lucke-strobl-riss.html"
-    },
-    {
-     "name": "Gemeinsam mit der Alten Westwand",
-     "von_z": 2065,
-     "bis_z": 2119,
-     "baustein": "Leichter Fels",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 80,
      "griffe": 3,
      "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/lucke-strobl-riss.html"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/lucke-strobl-riss.html",
+     "laenge_m": 40
+    },
+    {
+     "name": "Anhaltend steiler Riss",
+     "von_z": 1988,
+     "bis_z": 2025,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://klapfklettern.at/routen/lucke-strobl-riss-bauernpredigtstuhl-7/",
+     "laenge_m": 40
+    },
+    {
+     "name": "Oberer Teil der Risslinie",
+     "von_z": 2025,
+     "bis_z": 2058,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 40
+    },
+    {
+     "name": "Steile Länge nach dem Überhang",
+     "von_z": 2058,
+     "bis_z": 2082,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 35
+    },
+    {
+     "name": "Schrofige Länge",
+     "von_z": 2082,
+     "bis_z": 2104,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 40
+    },
+    {
+     "name": "Grat zum Gipfelkreuz",
+     "von_z": 2104,
+     "bis_z": 2119,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499345",
+     "laenge_m": 30
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499345",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/lucke-strobl-riss.html",
     "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=8361",
     "https://klapfklettern.at/routen/lucke-strobl-riss-bauernpredigtstuhl-7/"
    ],
-   "offen": "Alpinwiki nennt den 26. Juni. Damals mit VI bewertet",
+   "offen": "Alpinwiki nennt den 26. Juni. Damals mit VI bewertet. Drei eigene Seillängen, dann gemeinsam mit der Alten Westwand. Die Einzellängen sind aus der Gesamtlänge geschätzt",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "Lucke-Strobl-Riss Bauernpredigtstuhl Seillängen Überhangriss Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -790,13 +1031,10 @@
    "quellen": [
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/bauernpredigtstuhl.html"
    ],
-   "offen": "Verlauf geschätzt",
+   "offen": "Verlauf geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "Bauernpredigtstuhl Nordgrat III Beschreibung Verlauf Aufstieg",
+    "Bauernpredigtstuhl Nordgrat Erstbegehung 1904 Route vom Ellmauer Tor"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -818,21 +1056,21 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Einstieg Leichtester Weg über den Nordgrat",
+     "name": "Einstieg Nordgrat",
      "lat": 47.5621,
      "lon": 12.3252,
      "z": 2040,
      "genau": "geschätzt"
     },
     {
-     "name": "Leichtester Weg über den Nordgrat, Aufstieg zum Grat oben",
+     "name": "Nordgrat, Aufstieg zum Grat oben",
      "lat": 47.5618,
      "lon": 12.3255,
      "z": 2070,
      "genau": "geschätzt"
     },
     {
-     "name": "Leichtester Weg über den Nordgrat, Gratzacken oben",
+     "name": "Nordgrat, Gratzacken oben",
      "lat": 47.5615,
      "lon": 12.3256,
      "z": 2095,
@@ -903,11 +1141,8 @@
    ],
    "offen": "Es gibt keinen Weg ohne Kletterei. Gleiche Linie wie der Nordgrat",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "Bauernpredigtstuhl Nordgrat III Beschreibung Verlauf Aufstieg",
+    "Bauernpredigtstuhl Nordgrat Erstbegehung 1904 Route vom Ellmauer Tor"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -937,17 +1172,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Abseilstand",
-     "lat": 47.5607,
-     "lon": 12.3249,
-     "z": 1985,
+     "name": "Absatz am unteren Ende der Abseilpiste",
+     "lat": 47.5606,
+     "lon": 12.3248,
+     "z": 1955,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Abseilstand",
+     "name": "Oberster Haken der Abseilpiste",
+     "lat": 47.5607,
+     "lon": 12.3252,
+     "z": 2035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilhaken über dem Drahtseil",
+     "lat": 47.5608,
+     "lon": 12.3253,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte südlich unter dem Gratsporn",
      "lat": 47.5609,
-     "lon": 12.3254,
-     "z": 2065,
+     "lon": 12.3258,
+     "z": 2095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilhaken am Gratsporn östlich unter dem Gipfel",
+     "lat": 47.5611,
+     "lon": 12.3259,
+     "z": 2115,
      "genau": "geschätzt"
     },
     {
@@ -955,73 +1211,124 @@
      "lat": 47.56118,
      "lon": 12.3257,
      "z": 2119,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Abklettern und Schrofen am Fuß",
+     "name": "Trittspuren vom Wandfuß zum Absatz",
      "von_z": 1925,
-     "bis_z": 1985,
+     "bis_z": 1955,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/"
+    },
+    {
+     "name": "Vier mal 20 m abseilen",
+     "von_z": 1955,
+     "bis_z": 2035,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 80,
+     "abseilen": true,
+     "hoehe_m": 80
+    },
+    {
+     "name": "5 m am Drahtseil",
+     "von_z": 2035,
+     "bis_z": 2040,
      "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 5
+    },
+    {
+     "name": "Brüchiges Gratstück und rot markierte Spuren",
+     "von_z": 2040,
+     "bis_z": 2095,
+     "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/bauernpredigtstuhl.html"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/"
     },
     {
-     "name": "Vier mal 20 m Abseilen",
-     "von_z": 1985,
-     "bis_z": 2065,
+     "name": "20 m abseilen",
+     "von_z": 2095,
+     "bis_z": 2115,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 88,
+     "steil_grad": 80,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/bauernpredigtstuhl.html",
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+     "laenge_m": 20,
      "abseilen": true,
-     "hoehe_m": 80
+     "hoehe_m": 20
     },
     {
-     "name": "Gipfelblock",
-     "von_z": 2065,
+     "name": "Kante und kleine Scharte zum Gipfel",
+     "von_z": 2115,
      "bis_z": 2119,
-     "baustein": "Kamin",
+     "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/bauernpredigtstuhl.html"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rittlerkante/"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/rittlerkante/",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/lucke-strobl-riss.html",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/bauernpredigtstuhl.html",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/sw-kante-rittlerkante.html"
    ],
-   "offen": "Von unten nach oben beschrieben, beim Abstieg wird abgeseilt",
+   "offen": "Von unten nach oben beschrieben, beim Abstieg wird abgeseilt. Höhen der Stände geschätzt",
    "gesucht": [
-    "Bauernpredigtstuhl Alte Westwand Rittlerkante Lucke-Strobl-Riss Schmittrinne Erstbegehung Wilder Kaiser",
-    "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante",
-    "Bauernpredigtstuhl Nordgrat 1904 Bögle Hartmann Südwestschlucht erste Ersteigung",
-    "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
-    "Bauernpredigtstuhl Erstbesteigung 1896 Goinger Halt Türme Geschichte"
+    "Bauernpredigtstuhl Abstieg Abseilpiste 4x20 m Gratsporn Scharte Beschreibung"
    ],
    "vor_1963": null
   }
