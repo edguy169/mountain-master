@@ -71,7 +71,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .papier { filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45)); }
 .blatt { height: 100%; background: #E0D7C3 url("bild/papier.jpg"); padding: 22px; color: var(--tinte); display: flex; flex-direction: column; }
 .unterschrift { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 17px; }
-.unterschrift h2 { font-size: 34px; line-height: 1.05; font-weight: 700; }
+.unterschrift h2 { font-size: 34px; line-height: 1.12; font-weight: 700; }
 .unterschrift span { flex: none; }
 .bergbild { width: 100%; flex: none; object-fit: cover; display: block; }
 .bergbild.ohne svg { display: block; width: 100%; height: 100%; }

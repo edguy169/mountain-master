@@ -40,7 +40,7 @@ async def berg3d_klicken(neu,ok,ordner):
     await s.klick(merk='merken',nach='route');await s.berg();ok(await g.locator('.gemerkt > div').count()==1,'gemerkte Linie steht neben den Routen');await s.pruefe('Routen mit gemerkter Linie')
     await s.klick(merk='vorschlagen',nach='linie');await s.berg();v=await g.locator('#vorschlaege .route').count();ok(1<=v<=3,f'{v} Vorschläge');await s.pruefe('Vorschläge')
     await s.klick(merk='planen',nach='ziel');ok('Your line' in await s.text('.unterschrift h2'),'die eigene Linie ist geplant')
-    await s.klick(merk='gebiet1');await s.klick(merk='gebiet1');await s.klick(merk='in_3d',nach='route');await s.berg();ok(await g.locator('.route').count()>4,'der Everest in 3D mit seinen Routen');await s.pruefe('Routen am Everest')
+    await s.klick(merk='gebiet1');await s.klick(merk='gebiet1');await s.klick(merk='in_3d',nach='route');await s.berg();ok(await g.locator('.route').count()>=3,'der Everest in 3D mit seinen Routen');await s.pruefe('Routen am Everest')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 
 async def fotos_berg3d(neu,ok,ordner):

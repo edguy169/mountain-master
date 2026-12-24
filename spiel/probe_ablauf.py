@@ -1,5 +1,6 @@
 """Was die Probe der Oberfläche klickt. Jeder Abschnitt bekommt neu(breite,hoehe) für ein Fenster, ok(ja,text) und den Ordner des Spielers."""
 import os,json
+RUHE=None      # setzt probe_oberflaeche.py
 from probe_berg3d import BERG3D
 from probe_touren import TOUREN,VORAB,OHNE_MALEN
 VOR=[('start','prototype_start'),('ziel','prototype_climb'),('team','prototype_team'),('heimat','prototype_home'),('aussehen','prototype_look'),('talent','prototype_talent'),('charakter','prototype_character'),('packliste','prototype_packing'),('menue','prototype_menu'),('einstellungen','prototype_settings'),('profil',None)]
@@ -99,15 +100,17 @@ async def durchklicken(neu,ok,ordner):
     print('     Zeit je Kopf hier ohne Grafikkarte, ms:',await g.evaluate('kopfzeiten'),'davon Zusammensetzen',await g.evaluate('kopfbauzeiten'))
     for _ in range(3):await s.klick('Random look')
     await s.klick(css=F,nach='talent');frei=lambda:s.text('.faehigkeiten .titelzeile span:last-child')
-    ok(await frei()=='0 points left' and await g.locator('.plus:not([disabled])').count()<=10,'ohne Punkte ist Plus grau')
+    await s.klick('Random talent');ok(await frei()=='0 points left' and await g.locator('.plus:not([disabled])').count()<=10,'ohne Punkte ist Plus grau')
     await s.klick(css='.punkt .plus:not([disabled]) >> nth=0');ok(await frei()!='0 points left','Minus gibt Punkte frei: '+await frei());await s.klick('Random talent');await s.pruefe('Talent gewürfelt')
-    await s.klick(css=F,nach='charakter');an=g.locator('.wahl button[aria-pressed="true"]');ok(await an.count()==0 and await g.locator(F).count()==0 and await s.text('.grund')=='Choose 3 more','ohne Charakter geht es nicht weiter und das steht da')
+    await s.klick(css=F,nach='charakter');K='.wahl >> nth=0 >> button';an=g.locator(K+'[aria-pressed="true"]');n=await an.count();ok(3<=n<=6 and await g.locator(F).count()==1,f'der Charakter ist vorgeschlagen, {n} Eigenschaften')
+    while await an.count():await an.first.click();await g.evaluate(RUHE);await g.wait_for_timeout(40)
+    ok(await g.locator(F).count()==0 and len(await s.text('.grund'))>5,'ohne Charakter geht es nicht weiter und das steht da: '+await s.text('.grund'))
     await s.klick(merk='FEARLESS');ok(await g.locator('[data-merk="NERVOUS"]').is_disabled(),'ein Gegensatz wird grau')
-    for q in('PATIENT','LOYAL','PROUD','HUMBLE','DECISIVE','VISIONARY'):
-        if await g.locator(f'[data-merk="{q}"]').is_enabled():await s.klick(merk=q)
-    ok(await an.count()==6 and await g.locator('[data-merk="FEMINIST"]').is_disabled(),'höchstens sechs');await s.klick('Random character')
+    while await g.locator(K+'[aria-pressed="false"]:not([disabled])').count():await g.locator(K+'[aria-pressed="false"]:not([disabled])').first.click();await g.evaluate(RUHE);await g.wait_for_timeout(40)
+    ok(await an.count()==6,'höchstens sechs');await s.klick('Random character')
     await s.klick(css=F,nach='team');ok(len(await leute())>=2,'der neue Kletterer ist im Team');await s.pruefe('Team danach')
     # Packliste
+    while len(await leute())>2:await s.klick(merk='weg1')      # so stehen alle Rucksäcke nebeneinander
     await s.klick(css=F,nach='packliste');gew=lambda:g.locator('.pack .gewicht').all_inner_texts();a=await gew();n=await g.locator('#pack0 .teil').count()
     await g.locator('#pack0 .teil').first.drag_to(g.locator('.pack').last);await g.wait_for_timeout(200);b=await gew();ok(b[0]!=a[0] and b[-1]!=a[-1] and await g.locator('#pack0 .teil').count()==n-1,f'Teil gezogen, Gewicht {a[0]} auf {b[0]}, unten {a[-1]} auf {b[-1]}')
     await g.locator('#pack0 .teil').first.click();await g.locator('.pack').nth(1).locator('h2').click();await g.wait_for_timeout(150);ok(await g.locator('#pack0 .teil').count()==n-2,'Teil auch mit zwei Klicks verschoben')

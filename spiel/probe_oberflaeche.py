@@ -84,6 +84,8 @@ class Seite:
     async def foto(s,name):
         await s.koepfe();await s.berg();await s.g.mouse.move(2,2);await s.g.evaluate('document.fonts.ready');await s.g.wait_for_timeout(80);await s.g.screenshot(path=f'{FOTOS}/{name}',type='jpeg',quality=88)
 
+import probe_ablauf
+probe_ablauf.RUHE=RUHE
 from probe_ablauf import ABLAUF    # was geklickt wird, je Abschnitt eine Funktion
 
 async def main():
