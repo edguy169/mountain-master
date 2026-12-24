@@ -89,24 +89,31 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Ellmauer Tor, Einstieg in der Rinne",
-     "lat": 47.5662,
-     "lon": 12.3193,
-     "z": 1975,
+     "name": "Ellmauer Tor, Westseite",
+     "lat": 47.5659,
+     "lon": 12.3188,
+     "z": 1995,
      "genau": "geschätzt"
     },
     {
-     "name": "Schöllhornrinne",
+     "name": "Einstieg am Schuttband unter der tiefen Schlucht",
+     "lat": 47.5664,
+     "lon": 12.3173,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Christaturmscharte",
      "lat": 47.5672,
-     "lon": 12.3178,
-     "z": 2045,
+     "lon": 12.3166,
+     "z": 2105,
      "genau": "geschätzt"
     },
     {
-     "name": "Herrweg über die Bänder",
+     "name": "Fuß der Schöllhornrinne",
      "lat": 47.5684,
-     "lon": 12.3172,
-     "z": 2110,
+     "lon": 12.317,
+     "z": 2115,
      "genau": "geschätzt"
     },
     {
@@ -119,67 +126,83 @@
    ],
    "abschnitte": [
     {
-     "name": "Schöllhornrinne",
-     "von_z": 1975,
-     "bis_z": 2045,
+     "name": "Durch Schutt westwärts in den Winkel zwischen Christaturm und Karlspitze",
+     "von_z": 1995,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html"
+    },
+    {
+     "name": "Tiefe Schlucht zwischen Christaturm und Hinterer Karlspitze",
+     "von_z": 2010,
+     "bis_z": 2105,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html"
     },
     {
-     "name": "Herrweg mit kurzem Kamin III",
-     "von_z": 2045,
-     "bis_z": 2110,
-     "baustein": "Kamin",
+     "name": "Querung auf der Westseite",
+     "von_z": 2105,
+     "bis_z": 2115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html"
+    },
+    {
+     "name": "Schöllhornrinne mit Stelle III",
+     "von_z": 2115,
+     "bis_z": 2186,
+     "baustein": "Rinne",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
-    },
-    {
-     "name": "Gipfelschrofen",
-     "von_z": 2110,
-     "bis_z": 2186,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.freytagberndt.com/media/pcs-share/pdflb/9783945271940_20251002125156.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html",
+    "https://www.freytagberndt.com/media/pcs-share/pdflb/9783945271940_20251002125156.pdf",
     "https://www.thecrag.com/de/klettern/austria/area/1529162217",
     "https://en.wikipedia.com/wiki/Fleischbank",
     "https://summitpost.org/fleischbank/293951"
    ],
-   "offen": "Die Datenliste nennt den Weg Nordgrat, die Quellen nennen als Normalweg den Herrweg. Punkte geschätzt",
+   "offen": "Die Datenliste nennt den Weg Nordgrat, die Quellen nennen als Normalweg den Herrweg. 400 m Weglänge, Wandhöhe 200 m. Welche Rinne die Stelle III trägt, ist nicht genannt. Punkte geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Herrweg Normalweg Schöllhornrinne Routenbeschreibung Christaturm Nordgrat",
+    "Herrweg Schöllhornrinne Fleischbank Schöllhorn Widauer 1886 Aufstieg",
+    "Fleischbank Abstieg Herrweg Abseilpiste Christaturmscharte Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -201,39 +224,67 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Dülferführe in der Ostwand",
+     "name": "Einstieg am Beginn des Bandes, 165 m unter dem Ellmauer Tor",
      "lat": 47.5692,
      "lon": 12.32,
-     "z": 1850,
+     "z": 1830,
      "genau": "geschätzt"
     },
     {
-     "name": "Dülferführe in der Ostwand, Ende Band in die Wand",
-     "lat": 47.56919,
-     "lon": 12.31955,
-     "z": 1910,
-     "genau": "geschätzt"
+     "name": "Kopf der Plattenrippe",
+     "lat": 47.5694,
+     "lon": 12.3198,
+     "z": 1840,
+     "genau": "belegt"
     },
     {
-     "name": "Dülferführe in der Ostwand, Ende Verschneidungen im unteren Teil",
-     "lat": 47.56919,
-     "lon": 12.31888,
+     "name": "Kleine Höhle",
+     "lat": 47.5693,
+     "lon": 12.3196,
+     "z": 1855,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des ersten Quergangs",
+     "lat": 47.5693,
+     "lon": 12.3192,
+     "z": 1915,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schuttterrasse nach dem ersten Quergang",
+     "lat": 47.5691,
+     "lon": 12.3191,
+     "z": 1930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn des zweiten Quergangs",
+     "lat": 47.5693,
+     "lon": 12.3187,
+     "z": 1970,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweite Schuttterrasse am Fuß des Pfeilers",
+     "lat": 47.5691,
+     "lon": 12.3184,
      "z": 2000,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Dülferführe in der Ostwand, Ende Seilquergänge",
-     "lat": 47.56918,
-     "lon": 12.31835,
-     "z": 2070,
-     "genau": "geschätzt"
+     "name": "Links um den Pfeiler herum",
+     "lat": 47.5691,
+     "lon": 12.3181,
+     "z": 2035,
+     "genau": "belegt"
     },
     {
-     "name": "Dülferführe in der Ostwand, Ende Risse und Kamine oben",
-     "lat": 47.56917,
-     "lon": 12.31775,
-     "z": 2150,
-     "genau": "geschätzt"
+     "name": "Ende der Ausstiegsrisse",
+     "lat": 47.5692,
+     "lon": 12.3178,
+     "z": 2100,
+     "genau": "belegt"
     },
     {
      "name": "Gipfel Fleischbank",
@@ -245,41 +296,59 @@
    ],
    "abschnitte": [
     {
-     "name": "Band in die Wand",
-     "von_z": 1850,
-     "bis_z": 1910,
+     "name": "Band auf und ab nach rechts zur Plattenrippe",
+     "von_z": 1830,
+     "bis_z": 1840,
      "baustein": "Quergang",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 3,
+     "steil_grad": 60,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 50
     },
     {
-     "name": "Verschneidungen im unteren Teil",
-     "von_z": 1910,
-     "bis_z": 2000,
-     "baustein": "Verschneidung",
+     "name": "Um die Kante, senkrechte Wand, Platte und Riss zur Höhle",
+     "von_z": 1840,
+     "bis_z": 1855,
+     "baustein": "Steile Wand",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 85,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988"
     },
     {
-     "name": "Seilquergänge",
-     "von_z": 2000,
-     "bis_z": 2070,
+     "name": "Überhang mit Trittleiter, Grasplatten und zwei enge Risse",
+     "von_z": 1855,
+     "bis_z": 1915,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 55
+    },
+    {
+     "name": "Erster Quergang mit Seil nach links",
+     "von_z": 1915,
+     "bis_z": 1930,
      "baustein": "Quergang",
      "fels": 6,
      "eis": 0,
@@ -290,12 +359,47 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 30
     },
     {
-     "name": "Risse und Kamine oben",
-     "von_z": 2070,
-     "bis_z": 2150,
+     "name": "Rampe und steile Platten",
+     "von_z": 1930,
+     "bis_z": 1970,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 40
+    },
+    {
+     "name": "Zweiter Quergang oberhalb des Überhangs",
+     "von_z": 1970,
+     "bis_z": 2000,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 50
+    },
+    {
+     "name": "Enge Kamine rechts am Pfeiler",
+     "von_z": 2000,
+     "bis_z": 2035,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -306,11 +410,29 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 40
     },
     {
-     "name": "Ausstieg",
-     "von_z": 2150,
+     "name": "Überhängender Kamin und Riss",
+     "von_z": 2035,
+     "bis_z": 2100,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+     "laenge_m": 55
+    },
+    {
+     "name": "Rinnen zum Ausstieg nördlich vom Gipfel",
+     "von_z": 2100,
      "bis_z": 2186,
      "baustein": "Leichter Fels",
      "fels": 3,
@@ -320,23 +442,24 @@
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/1529162988"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.thecrag.com/en/climbing/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/duelfer-ostwand.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.freytagberndt.com/media/pcs-share/pdflb/9783945271940_20251002125156.pdf",
     "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Höhen aus Dülfers eigener Beschreibung von 1912, Grade je Stelle nach den 14 Seillängen bei theCrag. Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Dülfer Fleischbank Ostwand Seillängen Seilquergang Topo Beschreibung",
+    "Dülfer route Fleischbank east face 1912 traverse pitches trip report",
+    "Dülferführe Fleischbank Ostwand Seilquergänge Ausstiegsrisse Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -438,15 +561,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank \"Huberrath-Verschneidung\" \"Frustlos\" \"Kleine Harmonie\" Ostwand Route",
+    "Fleischbank \"Huber-Rath-Verschneidung\" \"Erotisches Abenteuer\" \"Long Shoat\" Topo",
+    "Fleischbank Kaisergebirge \"Kleine Harmonie\" \"Erotisches Abenteuer\" \"Potzblitz\" \"Huberrath\" \"Zeitreise\""
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -468,31 +590,38 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Neue Ostwand (Schubert-Pohlke)",
+     "name": "Einstieg am Ende des Dülferbandes",
      "lat": 47.5694,
-     "lon": 12.31992,
-     "z": 1860,
+     "lon": 12.3199,
+     "z": 1850,
      "genau": "geschätzt"
     },
     {
-     "name": "Neue Ostwand (Schubert-Pohlke), Ende Untere Platten",
-     "lat": 47.56933,
-     "lon": 12.31917,
-     "z": 1960,
+     "name": "Stand nach der ersten Seillänge",
+     "lat": 47.5694,
+     "lon": 12.3195,
+     "z": 1890,
      "genau": "geschätzt"
     },
     {
-     "name": "Neue Ostwand (Schubert-Pohlke), Ende Technische Passagen, frei 8",
-     "lat": 47.56924,
-     "lon": 12.31827,
-     "z": 2080,
+     "name": "Ende der überhängenden Zone",
+     "lat": 47.5694,
+     "lon": 12.3191,
+     "z": 1937,
      "genau": "geschätzt"
     },
     {
-     "name": "Neue Ostwand (Schubert-Pohlke), Ende Obere Längen 6-",
-     "lat": 47.5692,
-     "lon": 12.31775,
-     "z": 2150,
+     "name": "Stand in den Rissen und Verschneidungen",
+     "lat": 47.5693,
+     "lon": 12.3186,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neue Ostwand trifft den Nordgrat",
+     "lat": 47.5693,
+     "lon": 12.3178,
+     "z": 2170,
      "genau": "geschätzt"
     },
     {
@@ -505,81 +634,100 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Platten",
-     "von_z": 1860,
-     "bis_z": 1960,
-     "baustein": "Platte",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 75,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
-    },
-    {
-     "name": "Technische Passagen, frei 8",
-     "von_z": 1960,
-     "bis_z": 2080,
+     "name": "Brüchige erste Länge links der Rissrinne",
+     "von_z": 1850,
+     "bis_z": 1890,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
      "steil_grad": 95,
      "griffe": 4,
-     "haken": 3,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+     "laenge_m": 45
     },
     {
-     "name": "Obere Längen 6-",
-     "von_z": 2080,
-     "bis_z": 2150,
-     "baustein": "Riss",
+     "name": "Überhängende Zone links der Dülferführe",
+     "von_z": 1890,
+     "bis_z": 1937,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/neue-ostwand-schubert.html",
+     "laenge_m": 55
+    },
+    {
+     "name": "Platten, Risse und Verschneidungen",
+     "von_z": 1937,
+     "bis_z": 2020,
+     "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/neue-ostwand-schubert.html",
+     "laenge_m": 97
     },
     {
-     "name": "Ausstieg",
-     "von_z": 2150,
+     "name": "Risse und Kamine, immer links haltend",
+     "von_z": 2020,
+     "bis_z": 2170,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/neue-ostwand-schubert.html",
+     "laenge_m": 200
+    },
+    {
+     "name": "Kurz über den Nordgrat",
+     "von_z": 2170,
      "bis_z": 2186,
-     "baustein": "Leichter Fels",
+     "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 40,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/neue-ostwand-schubert.html"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/neue-ostwand-schubert.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162988"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Seillängen mit 397 m nach theCrag, stadler-markus nennt 360 m. Frei 8, mit Haken 6 A1. Höhen der Stände aus den Längen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "\"Neue Ostwand\" Fleischbank Schubert Pohlke Seillängen Verlauf",
+    "\"Neue Ostwand\" Fleischbank 1975 Schubert Tourenbericht Kamine Nordgrat",
+    "Fleischbank Ostwand Schubert-Pohlke Route Klettern 8 oder A1 Topo"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -704,15 +852,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank \"Huberrath-Verschneidung\" \"Frustlos\" \"Kleine Harmonie\" Ostwand Route",
+    "Fleischbank Kletterroute \"Frustlos\" \"Kleine Harmonie\" \"Potzblitz\" \"Mythomania\" \"Odyssee\"",
+    "Fleischbank Erstbegehung Hoffmann \"Zeichensprache\" \"Troja\" \"Schlichtweg\" \"Frustlos\" Ostwand"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -814,15 +961,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank \"Huberrath-Verschneidung\" \"Frustlos\" \"Kleine Harmonie\" Ostwand Route",
+    "Fleischbank Kletterroute \"Frustlos\" \"Kleine Harmonie\" \"Potzblitz\" \"Mythomania\" \"Odyssee\"",
+    "Fleischbank Kaisergebirge \"Kleine Harmonie\" \"Erotisches Abenteuer\" \"Potzblitz\" \"Huberrath\" \"Zeitreise\""
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -924,15 +1070,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Potzblitz\" \"Erotisches Abenteuer\" \"Mythomania\" Erstbegeher",
+    "Fleischbank Kletterroute \"Frustlos\" \"Kleine Harmonie\" \"Potzblitz\" \"Mythomania\" \"Odyssee\"",
+    "Fleischbank Kaisergebirge \"Kleine Harmonie\" \"Erotisches Abenteuer\" \"Potzblitz\" \"Huberrath\" \"Zeitreise\""
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1034,15 +1179,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Potzblitz\" \"Erotisches Abenteuer\" \"Mythomania\" Erstbegeher",
+    "Fleischbank \"Huber-Rath-Verschneidung\" \"Erotisches Abenteuer\" \"Long Shoat\" Topo",
+    "Fleischbank Kaisergebirge \"Kleine Harmonie\" \"Erotisches Abenteuer\" \"Potzblitz\" \"Huberrath\" \"Zeitreise\""
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1144,15 +1288,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Potzblitz\" \"Erotisches Abenteuer\" \"Mythomania\" Erstbegeher",
+    "Fleischbank Kletterroute \"Frustlos\" \"Kleine Harmonie\" \"Potzblitz\" \"Mythomania\" \"Odyssee\"",
+    "Fleischbank Ostwand Wolfgang Müller \"Kopf ohne Welt\" \"Schön wars\" \"Mythomania\" \"Odyssee\""
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1255,15 +1398,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/austria/area/1529162988",
-    "https://www.bergsteigen.com/news/neuigkeiten/odyssee-2/"
+    "https://www.bergsteigen.com/news/neuigkeiten/odyssee-2/",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Odyssee\" \"Schlichtweg\" \"Skrupellos\" Kletterroute",
+    "Fleischbank Kletterroute \"Frustlos\" \"Kleine Harmonie\" \"Potzblitz\" \"Mythomania\" \"Odyssee\"",
+    "Fleischbank Ostwand Wolfgang Müller \"Kopf ohne Welt\" \"Schön wars\" \"Mythomania\" \"Odyssee\""
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1388,15 +1530,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Odyssee\" \"Schlichtweg\" \"Skrupellos\" Kletterroute",
+    "Wilder Kaiser \"Schlichtweg\" \"Skrupellos\" \"Skalpell\" \"Troja\" Fleischbank Seillängen",
+    "Fleischbank Erstbegehung Hoffmann \"Zeichensprache\" \"Troja\" \"Schlichtweg\" \"Frustlos\" Ostwand"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1498,15 +1639,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Odyssee\" \"Schlichtweg\" \"Skrupellos\" Kletterroute",
+    "Wilder Kaiser \"Schlichtweg\" \"Skrupellos\" \"Skalpell\" \"Troja\" Fleischbank Seillängen",
+    "Fleischbank Reinmiedl \"Skrupellos\" \"Skalpell\" \"Long Shoat\" \"Slowly Upstairs\" Klettern"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1608,15 +1748,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Skalpell\" \"Troja\" \"Long Shoat\" Erstbegehung",
+    "Wilder Kaiser \"Schlichtweg\" \"Skrupellos\" \"Skalpell\" \"Troja\" Fleischbank Seillängen",
+    "Fleischbank Reinmiedl \"Skrupellos\" \"Skalpell\" \"Long Shoat\" \"Slowly Upstairs\" Klettern"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1718,15 +1857,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Skalpell\" \"Troja\" \"Long Shoat\" Erstbegehung",
+    "Wilder Kaiser \"Schlichtweg\" \"Skrupellos\" \"Skalpell\" \"Troja\" Fleischbank Seillängen",
+    "Fleischbank Erstbegehung Hoffmann \"Zeichensprache\" \"Troja\" \"Schlichtweg\" \"Frustlos\" Ostwand"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1828,15 +1966,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Skalpell\" \"Troja\" \"Long Shoat\" Erstbegehung",
+    "Fleischbank \"Huber-Rath-Verschneidung\" \"Erotisches Abenteuer\" \"Long Shoat\" Topo",
+    "Fleischbank Reinmiedl \"Skrupellos\" \"Skalpell\" \"Long Shoat\" \"Slowly Upstairs\" Klettern"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1938,15 +2075,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Zeichensprache\" \"Zeitreise\" \"Schön wars\" \"Kopf ohne Welt\" \"Slowly Upstairs\"",
+    "Fleischbank Reinmiedl \"Skrupellos\" \"Skalpell\" \"Long Shoat\" \"Slowly Upstairs\" Klettern",
+    "\"Zeitreise\" \"Slowly upstairs\" \"Kopf ohne Welt\" \"Schön wars\" Fleischbank Kletterführer"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2071,15 +2207,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Zeichensprache\" \"Zeitreise\" \"Schön wars\" \"Kopf ohne Welt\" \"Slowly Upstairs\"",
+    "Fleischbank Ostwand Wolfgang Müller \"Kopf ohne Welt\" \"Schön wars\" \"Mythomania\" \"Odyssee\"",
+    "\"Zeitreise\" \"Slowly upstairs\" \"Kopf ohne Welt\" \"Schön wars\" Fleischbank Kletterführer"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2101,24 +2236,38 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Vertical Tango",
+     "name": "Einstieg über die Dülferführe",
+     "lat": 47.5692,
+     "lon": 12.3198,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach rechts am vierten Stand",
      "lat": 47.569,
-     "lon": 12.3197,
-     "z": 1890,
+     "lon": 12.3194,
+     "z": 1910,
      "genau": "geschätzt"
     },
     {
-     "name": "Vertical Tango, Ende Erster Tanz",
-     "lat": 47.56906,
-     "lon": 12.31895,
-     "z": 1990,
+     "name": "Über der Schlüssellänge 9/9+",
+     "lat": 47.569,
+     "lon": 12.3188,
+     "z": 1985,
      "genau": "geschätzt"
     },
     {
-     "name": "Vertical Tango, Ende Überhängende Längen 9/9+",
-     "lat": 47.56911,
+     "name": "Ende der schweren Längen",
+     "lat": 47.5691,
      "lon": 12.3182,
-     "z": 2090,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vertical Tango trifft den Nordgrat",
+     "lat": 47.5693,
+     "lon": 12.3178,
+     "z": 2115,
      "genau": "geschätzt"
     },
     {
@@ -2131,66 +2280,101 @@
    ],
    "abschnitte": [
     {
-     "name": "Erster Tanz",
-     "von_z": 1890,
-     "bis_z": 1990,
-     "baustein": "Steile Wand",
-     "fels": 8,
+     "name": "Erste zwei Längen über die Dülferführe",
+     "von_z": 1850,
+     "bis_z": 1910,
+     "baustein": "Platte",
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 90,
-     "griffe": 4,
-     "haken": 3,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
-    },
-    {
-     "name": "Überhängende Längen 9/9+",
-     "von_z": 1990,
-     "bis_z": 2090,
-     "baustein": "Dach und Überhang",
-     "fels": 8,
-     "eis": 0,
-     "steil_grad": 105,
-     "griffe": 5,
-     "haken": 3,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
-    },
-    {
-     "name": "Schlusslängen",
-     "von_z": 2090,
-     "bis_z": 2186,
-     "baustein": "Verschneidung",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 70,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+     "laenge_m": 60
+    },
+    {
+     "name": "Steile Wand bis über die Schlüssellänge (7+, 8-, 9/9+)",
+     "von_z": 1910,
+     "bis_z": 1985,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+     "laenge_m": 90
+    },
+    {
+     "name": "Obere Längen (5, 8-, 6+)",
+     "von_z": 1985,
+     "bis_z": 2070,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+     "laenge_m": 100
+    },
+    {
+     "name": "Letzte Länge zum Grat",
+     "von_z": 2070,
+     "bis_z": 2115,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/vertical-tango.html",
+     "laenge_m": 40
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 2115,
+     "bis_z": 2186,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/vertical-tango.html"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/vertical-tango.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162988",
     "https://summitpost.org/fleischbank/293951"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Endet auf dem Nordgrat, etwa 15 Minuten unter dem Gipfel. Wandhöhe 260 m. Höhen der Stände aus den Seillängen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "\"Vertical Tango\" Fleischbank Seillängen Schreder Gründler Reiter",
+    "\"Vertical Tango\" Fleischbank Kletterbericht 9+ Nordgrat Ausstieg",
+    "Vertical Tango Fleischbank Ostwand Schreder 1993 Seillängen Topo"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2292,15 +2476,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Zeichensprache\" \"Zeitreise\" \"Schön wars\" \"Kopf ohne Welt\" \"Slowly Upstairs\"",
+    "Fleischbank Erstbegehung Hoffmann \"Zeichensprache\" \"Troja\" \"Schlichtweg\" \"Frustlos\" Ostwand",
+    "\"Zeichensprache\" Fleischbank Hoffmann Bucher 1993 Route Ostwand"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2403,15 +2586,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/austria/area/1529162988",
-    "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/kaisergebirge/fleischbank_zeitreise.pdf"
+    "https://www.stadler-markus.de/hidrive-copy/images/klettern/alpinklettern/pdfs/kaisergebirge/fleischbank_zeitreise.pdf",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Zeichensprache\" \"Zeitreise\" \"Schön wars\" \"Kopf ohne Welt\" \"Slowly Upstairs\"",
+    "Fleischbank Kaisergebirge \"Kleine Harmonie\" \"Erotisches Abenteuer\" \"Potzblitz\" \"Huberrath\" \"Zeitreise\"",
+    "\"Zeitreise\" \"Slowly upstairs\" \"Kopf ohne Welt\" \"Schön wars\" Fleischbank Kletterführer"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2536,15 +2718,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Ostwand \"Zeichensprache\" \"Zeitreise\" \"Schön wars\" \"Kopf ohne Welt\" \"Slowly Upstairs\"",
+    "Fleischbank Ostwand Wolfgang Müller \"Kopf ohne Welt\" \"Schön wars\" \"Mythomania\" \"Odyssee\"",
+    "\"Zeitreise\" \"Slowly upstairs\" \"Kopf ohne Welt\" \"Schön wars\" Fleischbank Kletterführer"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2566,24 +2747,31 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Delirium",
+     "name": "Einstieg am linken Rand des Plattenschusses",
      "lat": 47.5688,
-     "lon": 12.31977,
-     "z": 1880,
+     "lon": 12.3198,
+     "z": 1850,
      "genau": "geschätzt"
     },
     {
-     "name": "Delirium, Ende Fiebrige Wand",
-     "lat": 47.56892,
-     "lon": 12.31902,
-     "z": 1980,
+     "name": "Beginn der überhängenden Zone",
+     "lat": 47.5689,
+     "lon": 12.3193,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
-     "name": "Delirium, Ende Delirium 11-",
-     "lat": 47.56905,
-     "lon": 12.3182,
-     "z": 2090,
+     "name": "Ende der vier überhängenden Längen",
+     "lat": 47.569,
+     "lon": 12.3187,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delirium trifft den Nordgrat",
+     "lat": 47.5693,
+     "lon": 12.3178,
+     "z": 2140,
      "genau": "geschätzt"
     },
     {
@@ -2596,66 +2784,82 @@
    ],
    "abschnitte": [
     {
-     "name": "Fiebrige Wand",
-     "von_z": 1880,
-     "bis_z": 1980,
-     "baustein": "Steile Wand",
-     "fels": 8,
+     "name": "Plattenschuss mit Stellen 3 bis 5",
+     "von_z": 1850,
+     "bis_z": 1920,
+     "baustein": "Platte",
+     "fels": 5,
      "eis": 0,
-     "steil_grad": 95,
-     "griffe": 5,
-     "haken": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/delirium.html",
+     "laenge_m": 100
     },
     {
-     "name": "Delirium 11-",
-     "von_z": 1980,
-     "bis_z": 2090,
+     "name": "Vier stark überhängende Längen (bis 8c)",
+     "von_z": 1920,
+     "bis_z": 2010,
      "baustein": "Dach und Überhang",
      "fels": 9,
      "eis": 0,
-     "steil_grad": 110,
+     "steil_grad": 105,
      "griffe": 5,
      "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/delirium-8c/"
     },
     {
-     "name": "Oberteil",
-     "von_z": 2090,
-     "bis_z": 2186,
-     "baustein": "Platte",
-     "fels": 8,
+     "name": "Alpine Längen nach rechts auf dem leichtesten Weg",
+     "von_z": 2010,
+     "bis_z": 2140,
+     "baustein": "Steile Wand",
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 85,
-     "griffe": 5,
-     "haken": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/delirium.html"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 2140,
+     "bis_z": 2186,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/delirium.html"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
-    "https://www.bergsteigen.com/news/neuigkeiten/delirium-8c/"
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/delirium.html",
+    "https://www.bergsteigen.com/news/neuigkeiten/delirium-8c/",
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
    ],
-   "offen": "Höchster Grad laut theCrag, daher Wert 9. Lage geschätzt",
+   "offen": "Höchster Grad laut theCrag, daher Wert 9. Endet auf dem Nordgrat. Höhen aus den Seillängen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "\"Delirium\" Fleischbank Hemetzberger 8c Seillängen Verlauf",
+    "Delirium multipitch Fleischbank Hemetzberger overhanging pitches exit ridge",
+    "Delirium Fleischbank Ostwand Topo Plattenschuss Scheffler-Siegert Nordgrat"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2671,44 +2875,91 @@
    "frei_bis_1962": null,
    "grad_original": "VII, erste Route mit UIAA 7 in den Alpen",
    "grad_uiaa": "VII",
-   "wert_fels": 7,
+   "wert_fels": 8,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Einstieg Pumprisse",
+     "name": "Einstieg in der Rinne links vom Fleischbankpfeiler",
      "lat": 47.5723,
      "lon": 12.319,
-     "z": 1500,
+     "z": 1530,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Pumprisse",
-     "lat": 47.5721,
-     "lon": 12.3184,
+     "name": "Beginn des Quergangs über den Rebitschrissen",
+     "lat": 47.5722,
+     "lon": 12.3187,
      "z": 1620,
      "genau": "geschätzt"
     },
     {
-     "name": "Fleischbankpfeiler, Ausstieg Pumprisse",
+     "name": "Rissystem rechts um die Pfeilerkante",
+     "lat": 47.5722,
+     "lon": 12.3185,
+     "z": 1628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der ersten Risslänge",
+     "lat": 47.5721,
+     "lon": 12.3182,
+     "z": 1675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Fleischbankpfeilers",
      "lat": 47.5719,
      "lon": 12.3178,
-     "z": 1745,
-     "genau": "geschätzt"
+     "z": 1749,
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustiegslängen am Pfeiler",
-     "von_z": 1500,
-     "bis_z": 1590,
+     "name": "Zustieg über den Brandler-Einstieg oder die unteren Rebitschrisse (4, 4, 6-, 6/A0)",
+     "von_z": 1530,
+     "bis_z": 1620,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 75,
      "griffe": 3,
      "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/pumprisse.html",
+     "laenge_m": 120
+    },
+    {
+     "name": "Technischer Quergang um die Kante (A1 oder frei 8+)",
+     "von_z": 1620,
+     "bis_z": 1628,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/pumprisse.html"
+    },
+    {
+     "name": "Breite Risse (7, 6-)",
+     "von_z": 1628,
+     "bis_z": 1675,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -2716,31 +2967,15 @@
      "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529164377"
     },
     {
-     "name": "Pumprisse, breite Risse 7",
-     "von_z": 1590,
-     "bis_z": 1680,
+     "name": "Ausstiegsrisse zum Pfeilerkopf (6+, 7, 7-)",
+     "von_z": 1675,
+     "bis_z": 1749,
      "baustein": "Riss",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 90,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529164377"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 1680,
-     "bis_z": 1745,
-     "baustein": "Kamin",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 75,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -2750,16 +2985,16 @@
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/pumprisse.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529164377",
+    "https://app.bergsteigen.com/fileadmin/userdaten/import/topos/pumprisse_wilder_kaiser_topo_klettern_1.pdf",
     "https://www.ukclimbing.com/logbook/crag.php?id=11357"
    ],
-   "offen": "Am Fleischbankpfeiler, endet unter dem Hauptgipfel. Lage geschätzt",
+   "offen": "Am Fleischbankpfeiler, endet unter dem Hauptgipfel. Der Quergang ist frei schwerer als der Routengrad VII und zählt hier mit dem freien Grad. Höhen aus den Seillängen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Pumprisse Fleischbankpfeiler Seillängen Tourenbericht Kiene Karl Riss",
+    "Pumprisse Tourenbericht Quergang Rissverschneidung Pfeilergipfel Wandbuch",
+    "Pumprisse Fleischbankpfeiler Kiene Karl 1977 Verlauf Einstieg Brandler"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -2785,34 +3020,48 @@
      "name": "Einstieg Des Kaisers neue Kleider",
      "lat": 47.5723,
      "lon": 12.3186,
-     "z": 1500,
+     "z": 1520,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Des Kaisers neue Kleider",
+     "name": "Erster Stand auf der schrägen Rampe",
+     "lat": 47.5722,
+     "lon": 12.3184,
+     "z": 1545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über den ersten beiden schweren Längen",
      "lat": 47.5721,
-     "lon": 12.318,
-     "z": 1620,
+     "lon": 12.3182,
+     "z": 1600,
      "genau": "geschätzt"
     },
     {
-     "name": "Fleischbankpfeiler, Ausstieg Des Kaisers neue Kleider",
-     "lat": 47.5719,
-     "lon": 12.3174,
-     "z": 1745,
+     "name": "Über der ersten Länge 8b+",
+     "lat": 47.572,
+     "lon": 12.318,
+     "z": 1655,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Fleischbankpfeilers",
+     "lat": 47.5719,
+     "lon": 12.3177,
+     "z": 1749,
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Sockelplatten 8b",
-     "von_z": 1500,
-     "bis_z": 1600,
+     "name": "Erste Länge zur Rampe (6b)",
+     "von_z": 1520,
+     "bis_z": 1545,
      "baustein": "Platte",
-     "fels": 8,
+     "fels": 7,
      "eis": 0,
-     "steil_grad": 85,
-     "griffe": 5,
+     "steil_grad": 75,
+     "griffe": 4,
      "haken": 4,
      "fest": "normal",
      "markant": false,
@@ -2821,33 +3070,49 @@
      "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529164377"
     },
     {
-     "name": "Schlüssellängen X+",
-     "von_z": 1600,
-     "bis_z": 1690,
-     "baustein": "Dach und Überhang",
+     "name": "Erste kompakte Wand (7c, 8a+)",
+     "von_z": 1545,
+     "bis_z": 1600,
+     "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 110,
+     "steil_grad": 90,
      "griffe": 5,
      "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529164377"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/des-kaisers-neue-kleider.html"
     },
     {
-     "name": "Ausstiegsplatten",
-     "von_z": 1690,
-     "bis_z": 1745,
-     "baustein": "Platte",
+     "name": "Steilster Teil des Pfeilers (7b+, 8b+)",
+     "von_z": 1600,
+     "bis_z": 1655,
+     "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 95,
      "griffe": 5,
-     "haken": 3,
+     "haken": 4,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/des-kaisers-neue-kleider.html"
+    },
+    {
+     "name": "Obere Längen (8a, 6b, 8b+, 6c)",
+     "von_z": 1655,
+     "bis_z": 1749,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529164377"
@@ -2855,16 +3120,13 @@
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/des-kaisers-neue-kleider.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529164377",
     "https://www.ukclimbing.com/logbook/crag.php?id=11357"
    ],
-   "offen": "Am Fleischbankpfeiler. Lage geschätzt",
+   "offen": "Endet auf dem Fleischbankpfeiler, abgeseilt wird über die Route. 240 m nach stadler-markus, 300 m nach bergsteigen.com. Höhen aus den Seillängen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "\"Des Kaisers neue Kleider\" Fleischbankpfeiler Seillängen Glowacz Verlauf"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -2887,43 +3149,106 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Einstieg Dülferriss von Südosten",
+     "name": "Einstieg links am Einstiegsband, gegenüber vom schiefen Turm",
      "lat": 47.5685,
-     "lon": 12.31933,
-     "z": 1940,
+     "lon": 12.3193,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
-     "name": "Dülferriss von Südosten, Ende Wandrinne",
-     "lat": 47.56869,
+     "name": "Fast waagrechte Rampe unter dem feinen Riss",
+     "lat": 47.5686,
+     "lon": 12.3191,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische, wo der Riss nach rechts umbiegt",
+     "lat": 47.5687,
      "lon": 12.3188,
-     "z": 2010,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Dülferriss von Südosten, Ende Dülfers Riss",
-     "lat": 47.56899,
-     "lon": 12.31798,
-     "z": 2120,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Fleischbank",
-     "lat": 47.56917,
-     "lon": 12.3175,
-     "z": 2186,
+     "z": 1990,
      "genau": "belegt"
+    },
+    {
+     "name": "Absatz über der Rissgabelung",
+     "lat": 47.5688,
+     "lon": 12.3186,
+     "z": 2025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Klemmblock im oberen Drittel",
+     "lat": 47.5689,
+     "lon": 12.3182,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fleischbankscharte",
+     "lat": 47.569,
+     "lon": 12.3176,
+     "z": 2140,
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Wandrinne",
-     "von_z": 1940,
-     "bis_z": 2010,
-     "baustein": "Rinne",
+     "name": "Aus der Steinernen Rinne durch die Mulde zur Rampe",
+     "von_z": 1920,
+     "bis_z": 1950,
+     "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
      "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+    },
+    {
+     "name": "Überhängender feiner Riss (6-)",
+     "von_z": 1950,
+     "bis_z": 1990,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 40
+    },
+    {
+     "name": "Gelber brüchiger Überhang und Gabelung (5+)",
+     "von_z": 1990,
+     "bis_z": 2025,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+    },
+    {
+     "name": "Rinne zum Klemmblock",
+     "von_z": 2025,
+     "bis_z": 2080,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -2933,52 +3258,34 @@
      "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
     },
     {
-     "name": "Dülfers Riss",
-     "von_z": 2010,
-     "bis_z": 2120,
-     "baustein": "Riss",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
-    },
-    {
-     "name": "Zum Gipfel",
-     "von_z": 2120,
-     "bis_z": 2186,
-     "baustein": "Leichter Fels",
+     "name": "Rinnen nach rechts und links zur Scharte",
+     "von_z": 2080,
+     "bis_z": 2140,
+     "baustein": "Rinne",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 50,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/duelferriss.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162217"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Endet in der Fleischbankscharte. Dülfer nennt eine schwerere Fortsetzung über den Krafftriss zum Gipfel. Höhen aus Dülfers Beschreibung und der Wandhöhe 250 m geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Dülferriss Fleischbank Südost Kletterei Seillängen Beschreibung"
    ],
    "vor_1963": true,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_FLEISCHBANK_WIESSNER_ROSSI",
@@ -2989,39 +3296,60 @@
    "erstbegeher": "Fritz Wiessner und Roland Rossi",
    "rang_bis_1962": 5,
    "frei_bis_1962": true,
-   "grad_original": "6+, 430 m",
+   "grad_original": "VI+, 270 m (theCrag zählt 430 m Seillängen)",
    "grad_uiaa": "VI+",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Südostwand (Wiessner-Rossi)",
+     "name": "Einstieg rechts am Einstiegsband, 10 m links vom schiefen Turm",
      "lat": 47.5686,
-     "lon": 12.3197,
-     "z": 1890,
+     "lon": 12.3195,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
-     "name": "Südostwand (Wiessner-Rossi), Ende Vorbau zur Südostwand",
-     "lat": 47.56875,
+     "name": "Ende des Vorbaus auf einem Drittel der Wand",
+     "lat": 47.5687,
      "lon": 12.3191,
-     "z": 1970,
+     "z": 2000,
      "genau": "geschätzt"
     },
     {
-     "name": "Südostwand (Wiessner-Rossi), Ende Risse der Südostwand",
-     "lat": 47.56897,
-     "lon": 12.31827,
-     "z": 2080,
+     "name": "Nach dem Seilquergang",
+     "lat": 47.5689,
+     "lon": 12.3188,
+     "z": 2030,
      "genau": "geschätzt"
     },
     {
-     "name": "Südostwand (Wiessner-Rossi), Ende Schlüsselstelle 6+",
-     "lat": 47.56906,
-     "lon": 12.3179,
-     "z": 2130,
+     "name": "Über dem Rossi-Überhang",
+     "lat": 47.5689,
+     "lon": 12.3186,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band vor dem oberen Teil",
+     "lat": 47.569,
+     "lon": 12.3183,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des oberen Steilteils",
+     "lat": 47.569,
+     "lon": 12.3181,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des oberen Steilteils",
+     "lat": 47.5691,
+     "lon": 12.3178,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
@@ -3034,25 +3362,94 @@
    ],
    "abschnitte": [
     {
-     "name": "Vorbau zur Südostwand",
-     "von_z": 1890,
-     "bis_z": 1970,
+     "name": "Vorbau (3)",
+     "von_z": 1920,
+     "bis_z": 2000,
      "baustein": "Leichter Fels",
-     "fels": 4,
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 100
     },
     {
-     "name": "Risse der Südostwand",
-     "von_z": 1970,
-     "bis_z": 2080,
+     "name": "Risse und Seilquergang (6)",
+     "von_z": 2000,
+     "bis_z": 2030,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostwand-wiessner-rossi.html",
+     "laenge_m": 60
+    },
+    {
+     "name": "Rossi-Überhang (6+)",
+     "von_z": 2030,
+     "bis_z": 2045,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostwand-wiessner-rossi.html",
+     "laenge_m": 30
+    },
+    {
+     "name": "Steile Länge zum Band (6+)",
+     "von_z": 2045,
+     "bis_z": 2070,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 35
+    },
+    {
+     "name": "Zickzack durch die Südostwand (3, 4)",
+     "von_z": 2070,
+     "bis_z": 2105,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 75
+    },
+    {
+     "name": "Oberer Steilteil (6+, 6)",
+     "von_z": 2105,
+     "bis_z": 2150,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -3060,55 +3457,39 @@
      "griffe": 3,
      "haken": 1,
      "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
-    },
-    {
-     "name": "Schlüsselstelle 6+",
-     "von_z": 2080,
-     "bis_z": 2130,
-     "baustein": "Verschneidung",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 70
     },
     {
-     "name": "Ausstiegsfels",
-     "von_z": 2130,
+     "name": "Gipfelfels (3)",
+     "von_z": 2150,
      "bis_z": 2186,
      "baustein": "Leichter Fels",
-     "fels": 4,
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
+     "steil_grad": 45,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 60
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostwand-wiessner-rossi.html",
+    "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+    "https://www.bergsteigen.com/touren/klettern/wiessner-rossi/"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Höhen aus den Seillängen und der Wandhöhe 250 m geschätzt. bergsteigen.com nennt den Einstieg bei 2000 m, das passt nicht zur Wandhöhe",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Wiessner-Rossi Fleischbank Südostwand Seillängen Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -3130,24 +3511,45 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Aschenbrenner-Lucke",
-     "lat": 47.56955,
-     "lon": 12.31992,
+     "name": "Einstieg im plattigen unteren Wandteil",
+     "lat": 47.5693,
+     "lon": 12.3199,
      "z": 1860,
      "genau": "geschätzt"
     },
     {
-     "name": "Aschenbrenner-Lucke, Ende Unterer Wandteil",
-     "lat": 47.56942,
-     "lon": 12.3191,
-     "z": 1970,
+     "name": "Waagrechtes Band unter der Überhangzone",
+     "lat": 47.5694,
+     "lon": 12.3194,
+     "z": 1900,
      "genau": "geschätzt"
     },
     {
-     "name": "Aschenbrenner-Lucke, Ende Quergang und Wulst 7+",
-     "lat": 47.56931,
-     "lon": 12.31835,
-     "z": 2070,
+     "name": "Über der überhängenden Einstiegswand",
+     "lat": 47.5695,
+     "lon": 12.3192,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schmuck-Kamins",
+     "lat": 47.5695,
+     "lon": 12.319,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne oberhalb der Rebitsch-Spiegl-Führe",
+     "lat": 47.5692,
+     "lon": 12.3186,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aschenbrenner-Lucke trifft den Nordgrat",
+     "lat": 47.5693,
+     "lon": 12.3178,
+     "z": 2125,
      "genau": "geschätzt"
     },
     {
@@ -3160,10 +3562,58 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
+     "name": "Parallele Risse (4+, 2)",
      "von_z": 1860,
-     "bis_z": 1970,
+     "bis_z": 1900,
      "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html"
+    },
+    {
+     "name": "Überhängende Einstiegswand nach rechts (7+ oder 6/A0)",
+     "von_z": 1900,
+     "bis_z": 1935,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html"
+    },
+    {
+     "name": "Wand zum Schmuck-Kamin (5, 4)",
+     "von_z": 1935,
+     "bis_z": 1955,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html"
+    },
+    {
+     "name": "Quergang nach links über den ganzen Pfeiler",
+     "von_z": 1955,
+     "bis_z": 2000,
+     "baustein": "Quergang",
      "fels": 5,
      "eis": 0,
      "steil_grad": 80,
@@ -3171,54 +3621,53 @@
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
-    },
-    {
-     "name": "Quergang und Wulst 7+",
-     "von_z": 1970,
-     "bis_z": 2070,
-     "baustein": "Quergang",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 4,
-     "haken": 3,
-     "fest": "normal",
-     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html"
     },
     {
-     "name": "Oberer Wandteil",
-     "von_z": 2070,
-     "bis_z": 2186,
-     "baustein": "Kamin",
+     "name": "Rinne hinauf zum Nordgrat (bis 6)",
+     "von_z": 2000,
+     "bis_z": 2125,
+     "baustein": "Rinne",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 70,
      "griffe": 3,
      "haken": 1,
      "fest": "normal",
      "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 2125,
+     "bis_z": 2186,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/aschenbrenner-lucke.html",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162988"
    ],
-   "offen": "Grad ist die heutige freie Bewertung. Lage geschätzt",
+   "offen": "Grad ist die heutige freie Bewertung. 500 m Weg, Wandhöhe 280 m. Höhen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Aschenbrenner Lucke Fleischbank Ostwand 1930 Routenverlauf Quergang Wulst",
+    "Aschenbrenner-Lucke Führe Fleischbank Ostwand Beschreibung Linie"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -3240,31 +3689,45 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Südostverschneidung",
+     "name": "Einstieg unter dem Doppelriss",
      "lat": 47.5684,
-     "lon": 12.31963,
-     "z": 1900,
+     "lon": 12.3196,
+     "z": 1890,
      "genau": "geschätzt"
     },
     {
-     "name": "Südostverschneidung, Ende Zustiegsfels",
-     "lat": 47.56862,
-     "lon": 12.31902,
-     "z": 1980,
+     "name": "Ende der Einstiegsrisse",
+     "lat": 47.5685,
+     "lon": 12.3192,
+     "z": 1970,
      "genau": "geschätzt"
     },
     {
-     "name": "Südostverschneidung, Ende Große Verschneidung",
-     "lat": 47.56891,
+     "name": "Fuß der großen Verschneidung",
+     "lat": 47.5687,
+     "lon": 12.3189,
+     "z": 2005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der großen Verschneidung",
+     "lat": 47.5688,
+     "lon": 12.3186,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der steilen Verschneidung",
+     "lat": 47.5689,
      "lon": 12.3182,
-     "z": 2090,
+     "z": 2088,
      "genau": "geschätzt"
     },
     {
-     "name": "Südostverschneidung, Ende Rissausstieg",
-     "lat": 47.56907,
-     "lon": 12.31775,
-     "z": 2150,
+     "name": "Absatz über dem Grasband, rechts der glatten Platte",
+     "lat": 47.569,
+     "lon": 12.318,
+     "z": 2112,
      "genau": "geschätzt"
     },
     {
@@ -3277,82 +3740,117 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustiegsfels",
-     "von_z": 1900,
-     "bis_z": 1980,
-     "baustein": "Leichter Fels",
-     "fels": 4,
+     "name": "Einstiegsrisse und Kamin (6, 5+)",
+     "von_z": 1890,
+     "bis_z": 1970,
+     "baustein": "Riss",
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
-    },
-    {
-     "name": "Große Verschneidung",
-     "von_z": 1980,
-     "bis_z": 2090,
-     "baustein": "Verschneidung",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
-     "haken": 3,
-     "fest": "normal",
-     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostverschneidung.html",
+     "laenge_m": 100
     },
     {
-     "name": "Rissausstieg",
-     "von_z": 2090,
-     "bis_z": 2150,
+     "name": "Länge zur großen Verschneidung (6)",
+     "von_z": 1970,
+     "bis_z": 2005,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 45
     },
     {
-     "name": "Gipfelstufe",
-     "von_z": 2150,
+     "name": "Steile Verschneidung (7+, 7+)",
+     "von_z": 2005,
+     "bis_z": 2050,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostverschneidung.html",
+     "laenge_m": 60
+    },
+    {
+     "name": "Obere Verschneidung (7-, 6+)",
+     "von_z": 2050,
+     "bis_z": 2088,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 50
+    },
+    {
+     "name": "Ausstiegsriss durch eine Rissverschneidung (7)",
+     "von_z": 2088,
+     "bis_z": 2112,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostverschneidung.html",
+     "laenge_m": 30
+    },
+    {
+     "name": "Grasige Bänder mit wenig Haken zum Gipfel",
+     "von_z": 2112,
      "bis_z": 2186,
      "baustein": "Leichter Fels",
-     "fels": 3,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217",
+     "laenge_m": 95
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/suedostverschneidung.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162217",
     "https://www.bergsteigen.com/touren/klettern/fleischbank-suedost-verschneidung/"
    ],
-   "offen": "Am 1. und 2. Juli 1944 mit den ersten Bohrhaken im Kaiser. Grad ist die heutige freie Bewertung",
+   "offen": "Am 1. und 2. Juli 1944 mit den ersten Bohrhaken im Kaiser. Grad ist die heutige freie Bewertung. Der Ausstiegsriss ist links über die Wiessner-Rossi umgehbar. Höhen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Südostverschneidung Moser Weiß Seillängen Tourenbericht Verschneidung"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -3374,24 +3872,38 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Rebitsch-Spiegl-Führe",
+     "name": "Einstieg an zwei Bohrhaken unter dem Dülferband",
      "lat": 47.5693,
-     "lon": 12.31977,
-     "z": 1880,
+     "lon": 12.3198,
+     "z": 1800,
+     "genau": "belegt"
+    },
+    {
+     "name": "Über den Rebitschrissen",
+     "lat": 47.5693,
+     "lon": 12.3192,
+     "z": 1905,
      "genau": "geschätzt"
     },
     {
-     "name": "Rebitsch-Spiegl-Führe, Ende Erste Seillängen 6-",
-     "lat": 47.56927,
-     "lon": 12.31917,
-     "z": 1960,
+     "name": "Stand in der tiefen Schlucht",
+     "lat": 47.5692,
+     "lon": 12.3187,
+     "z": 1990,
      "genau": "geschätzt"
     },
     {
-     "name": "Rebitsch-Spiegl-Führe, Ende Rebitschrisse 7",
-     "lat": 47.56921,
+     "name": "Unter der überhängenden Gipfelwand",
+     "lat": 47.5692,
      "lon": 12.3182,
-     "z": 2090,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe von Rebitsch-Spiegl auf den Nordgrat",
+     "lat": 47.5693,
+     "lon": 12.3178,
+     "z": 2085,
      "genau": "geschätzt"
     },
     {
@@ -3404,10 +3916,27 @@
    ],
    "abschnitte": [
     {
-     "name": "Erste Seillängen 6-",
-     "von_z": 1880,
-     "bis_z": 1960,
-     "baustein": "Steile Wand",
+     "name": "Rissansatz und Rebitschrisse (6-, 7, 7-)",
+     "von_z": 1800,
+     "bis_z": 1905,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+     "laenge_m": 130
+    },
+    {
+     "name": "Lange Länge in die Schlucht (5+, 6)",
+     "von_z": 1905,
+     "bis_z": 1990,
+     "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
@@ -3417,53 +3946,69 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+     "laenge_m": 85
     },
     {
-     "name": "Rebitschrisse 7",
-     "von_z": 1960,
-     "bis_z": 2090,
-     "baustein": "Riss",
-     "fels": 7,
+     "name": "Risse und Kamine leicht links (6-)",
+     "von_z": 1990,
+     "bis_z": 2060,
+     "baustein": "Kamin",
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 90,
+     "steil_grad": 80,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/rebitsch-spiegl.html",
+     "laenge_m": 70
     },
     {
-     "name": "Ausstieg",
-     "von_z": 2090,
-     "bis_z": 2186,
-     "baustein": "Verschneidung",
-     "fels": 5,
+     "name": "Rampe nach rechts auf den Nordgrat",
+     "von_z": 2060,
+     "bis_z": 2085,
+     "baustein": "Quergang",
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
+     "steil_grad": 55,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/rebitsch-spiegl.html"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 2085,
+     "bis_z": 2186,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitsch-spiegl-fuehre/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/rebitsch-spiegl.html",
     "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.bergsteigen.com/touren/klettern/rebitsch-spiegl-fuehre/",
     "https://www.ukclimbing.com/logbook/crags/fleischbank-11357/rebitschspiegl-147239"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Wandhöhe 250 m, 290 bis 300 m Kletterei, danach etwa 15 Minuten leicht zum Gipfel. Höhen aus den Seillängen geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Rebitsch-Spiegl Fleischbank Ostwand Rebitschrisse Seillängen Topo"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -3565,16 +4110,11 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Grad ist die heutige freie Bewertung. Lage geschätzt",
-   "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
-   ],
+   "gesucht": [],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -3675,16 +4215,11 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Lage an der Wand geschätzt",
-   "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
-   ],
+   "gesucht": [],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -3785,16 +4320,11 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/de/klettern/austria/area/1529162988"
+    "https://www.thecrag.com/de/klettern/austria/area/1529162988",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/fleischbank.html"
    ],
    "offen": "Damals technisch geklettert, der Grad ist die freie Bewertung von 2013. Lage geschätzt",
-   "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
-   ],
+   "gesucht": [],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -3815,24 +4345,31 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Ellmauer Tor, Einstieg in der Rinne",
-     "lat": 47.5662,
-     "lon": 12.3193,
-     "z": 1975,
+     "name": "Ellmauer Tor, Westseite",
+     "lat": 47.5659,
+     "lon": 12.3188,
+     "z": 1995,
      "genau": "geschätzt"
     },
     {
-     "name": "Schöllhornrinne",
+     "name": "Einstieg am Schuttband unter der tiefen Schlucht",
+     "lat": 47.5664,
+     "lon": 12.3173,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Christaturmscharte",
      "lat": 47.5672,
-     "lon": 12.3178,
-     "z": 2045,
+     "lon": 12.3166,
+     "z": 2105,
      "genau": "geschätzt"
     },
     {
-     "name": "Herrweg über die Bänder",
+     "name": "Fuß der Schöllhornrinne",
      "lat": 47.5684,
-     "lon": 12.3172,
-     "z": 2110,
+     "lon": 12.317,
+     "z": 2115,
      "genau": "geschätzt"
     },
     {
@@ -3845,66 +4382,83 @@
    ],
    "abschnitte": [
     {
-     "name": "Schöllhornrinne",
-     "von_z": 1975,
-     "bis_z": 2045,
+     "name": "Durch Schutt westwärts in den Winkel zwischen Christaturm und Karlspitze",
+     "von_z": 1995,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html"
+    },
+    {
+     "name": "Tiefe Schlucht zwischen Christaturm und Hinterer Karlspitze",
+     "von_z": 2010,
+     "bis_z": 2105,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html"
     },
     {
-     "name": "Herrweg mit kurzem Kamin III",
-     "von_z": 2045,
-     "bis_z": 2110,
-     "baustein": "Kamin",
+     "name": "Querung auf der Westseite",
+     "von_z": 2105,
+     "bis_z": 2115,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html"
+    },
+    {
+     "name": "Schöllhornrinne mit Stelle III",
+     "von_z": 2115,
+     "bis_z": 2186,
+     "baustein": "Rinne",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
-    },
-    {
-     "name": "Gipfelschrofen",
-     "von_z": 2110,
-     "bis_z": 2186,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/austria/area/1529162217"
+     "quelle": "https://www.freytagberndt.com/media/pcs-share/pdflb/9783945271940_20251002125156.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/austria/area/1529162217",
-    "https://en.wikipedia.com/wiki/Fleischbank"
+    "https://en.wikipedia.com/wiki/Fleischbank",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herrweg-schoellhornrinne.html",
+    "https://www.freytagberndt.com/media/pcs-share/pdflb/9783945271940_20251002125156.pdf",
+    "https://summitpost.org/fleischbank/293951"
    ],
    "offen": "Gleiche Linie wie der Normalweg",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Herrweg Normalweg Schöllhornrinne Routenbeschreibung Christaturm Nordgrat",
+    "Herrweg Schöllhornrinne Fleischbank Schöllhorn Widauer 1886 Aufstieg",
+    "Fleischbank Abstieg Herrweg Abseilpiste Christaturmscharte Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -3919,9 +4473,9 @@
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "I bis III, Abseilen",
-   "grad_uiaa": "III",
-   "wert_fels": 3,
+   "grad_original": "I bis II, fünf bis sechs Mal abseilen",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "rinne",
@@ -3934,21 +4488,21 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Abseilstellen an der Hinteren Karlspitze",
-     "lat": 47.566,
-     "lon": 12.3175,
-     "z": 2030,
+     "name": "Fuß der Abseilpiste",
+     "lat": 47.5659,
+     "lon": 12.318,
+     "z": 2005,
      "genau": "geschätzt"
     },
     {
-     "name": "Band an der Karlspitze",
+     "name": "Erster Abseilhaken am Nordostgrat der Hinteren Karlspitze",
      "lat": 47.5663,
-     "lon": 12.3169,
-     "z": 2090,
+     "lon": 12.317,
+     "z": 2095,
      "genau": "geschätzt"
     },
     {
-     "name": "Christascharte",
+     "name": "Scharte zwischen Christaturm und Hinterer Karlspitze",
      "lat": 47.5672,
      "lon": 12.3166,
      "z": 2105,
@@ -3964,25 +4518,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Schrofen vom Tor",
+     "name": "Schutt vom Ellmauer Tor zum Fuß der Abseilstellen",
      "von_z": 1995,
-     "bis_z": 2030,
+     "bis_z": 2005,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
-     "griffe": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/fleischbank/293951"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/"
     },
     {
-     "name": "Abseilstellen, drei mal 20 m oder einmal 60 m",
-     "von_z": 2030,
-     "bis_z": 2090,
+     "name": "Fünf bis sechs Abseilstellen",
+     "von_z": 2005,
+     "bis_z": 2095,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -3993,55 +4547,52 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/fleischbank/293951",
+     "quelle": "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/",
      "abseilen": true,
-     "hoehe_m": 60
+     "hoehe_m": 90
     },
     {
-     "name": "Steigspur zur Christascharte",
-     "von_z": 2090,
+     "name": "Nordostgrat der Hinteren Karlspitze, I bis II",
+     "von_z": 2095,
      "bis_z": 2105,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
+     "baustein": "Felsgrat",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 0,
+     "steil_grad": 40,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/fleischbank/293951"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/"
     },
     {
-     "name": "Rot markierte Rinnen mit Abseilhaken zum Gipfel",
+     "name": "Südwestrinne (Schöllhornrinne) mit Abseilhaken zum Gipfel, I bis II",
      "von_z": 2105,
      "bis_z": 2186,
      "baustein": "Rinne",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/fleischbank/293951"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://summitpost.org/fleischbank/293951",
-    "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/"
+    "https://www.bergsteigen.com/touren/klettern/fleischbank-ostwand-duelfer/",
+    "https://www.freytagberndt.com/media/pcs-share/pdflb/9783945271940_20251002125156.pdf",
+    "https://summitpost.org/fleischbank/293951"
    ],
    "offen": "Von unten nach oben beschrieben, beim Abstieg wird abgeseilt. Punkte geschätzt",
    "gesucht": [
-    "Fleischbank Ostwand Routen Erstbegehung Dülfer 1912 Rebitsch Pumprisse Wilder Kaiser",
-    "thecrag Wilder Kaiser Fleischbank Ostwand Routen Erstbegehung",
-    "Fleischbank Kaisergebirge Koordinaten Gipfel 2187 m Steinerne Rinne Herrweg Normalweg",
-    "Fleischbank Ostwand Mythomania Odyssee Vertical Tango Troja Zeichensprache Erstbegehung Hoffmann",
-    "Wiessner Rossi Fleischbank Südostwand 1925 Aschenbrenner Lucke 1930 Rebitsch Spiegl 1946 Geschichte"
+    "Fleischbank Abstieg Herrweg Abseilpiste Christaturmscharte Beschreibung"
    ],
    "vor_1963": null
   }
