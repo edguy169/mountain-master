@@ -33,6 +33,8 @@ Alle acht Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind bearbeitet. In
 | 7 | Gut zusammengearbeitet | Zählt einmal je Woche, am dritten gemeinsamen Tag im selben Trupp, mit +4 Vertrauen und +5 Sympathie |
 | 8 | Schwere Tage | Zählen auf jeder Tour des Spielers. Anlässe sind drei Sturmtage, knappes Essen, Schwerverletzte oder Tote und Streit ums Umkehren |
 
+Geprüft unter Linux mit neun neuen Prüfungen in `kern.tests/Leiten/ExpeditionNotTests.cs`, alle grün. Der Gesamtlauf am Ende (rund 11 Minuten) brach bei den Szenen ab, weil der Speicher der Maschine nicht für zwei Läufe zugleich reichte. Den fehlenden Rest habe ich einzeln nachgeholt. Zusammen sind es 484 Prüfungen in Ordnung und eine rot, alle Proben sind gleich. Die rote war `NotfalltourTests.Begleiten_und_Tote_mitnehmen` aus S4c. Mit dem neuesten Stand von S4c ist sie grün. Danach kam S6.4 dazu, deshalb startet meine Prüfung zum Speichern jetzt die Expedition so wie das Spiel. Rot ist dort noch `TexteTests.In_der_Oberflaeche_steht_kein_Text`, ein fester Text in `seiten_tour.js` aus S6.4. Unter Windows ist nichts gelaufen.
+
 **Dazu gekommen**
 
 - **Zelte haben in den Lagern jetzt einen Zustand** (P118). Sie leiden im Sturm, werden geflickt, flachgelegt und vom Schnee befreit. Vorher war das ein einfacher Wurf.

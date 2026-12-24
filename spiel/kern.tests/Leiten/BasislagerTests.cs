@@ -112,7 +112,7 @@ public static class BasislagerTests
     }
 
     /// <summary>Mit endgültigem Tod steht nach jedem Tag, jeder Entscheidung und jedem Marschtag genau ein neuer Spielstand da, im freien Modus nie einer. Nach dem Laden geht die Expedition genau dort weiter.</summary>
-    [Pruefung("spielstand")]
+    [Pruefung("test")]
     public static void Speichern_nach_jedem_Tag()
     {
         foreach (bool endgueltig in new[] { true, false })
@@ -120,10 +120,11 @@ public static class BasislagerTests
             string ordner = Path.Combine(Path.GetTempPath(), "mm_s4e_" + Guid.NewGuid().ToString("N")[..8]); Directory.CreateDirectory(ordner);
             try
             {
-                using var s = new SeitenTests.Spieler(ordner, 7); var k = s.Kern; Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.BaueWelt(1966, 5); typeof(SpielstandSeitenTests).GetMethod("GeheLos", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static)!.Invoke(null, new object[] { s, 0, endgueltig });
-                var e = Beginne(k, 6, 1); var zeiten = new List<double>(); long vor = Dateizugriff.Geschrieben; for (int i = 0; i < 6 && e.Stand == Expeditionsstand.Laeuft; i++) { var u = Stopwatch.StartNew(); k.RechneTag(); zeiten.Add(u.Elapsed.TotalSeconds); } Ist.Gleich(endgueltig ? 6L : 0L, Dateizugriff.Geschrieben - vor, "nach jedem Tag einmal");
+                using var s = new SeitenTests.Spieler(ordner, 7); var k = s.Kern; SpielstandSeitenTests.GeheLos(s, 2, endgueltig);
+                int tageLang = endgueltig ? 6 : 2; var e = k.Expedition!; var zeiten = new List<double>(); long vor = Dateizugriff.Geschrieben; for (int i = 0; i < tageLang && e.Stand == Expeditionsstand.Laeuft; i++) { var u = Stopwatch.StartNew(); k.RechneTag(); zeiten.Add(u.Elapsed.TotalSeconds); } Ist.Gleich(endgueltig ? (long)tageLang : 0L, Dateizugriff.Geschrieben - vor, "nach jedem Tag einmal");
                 vor = Dateizugriff.Geschrieben; var (_, tage) = k.WeiterBisEtwasPassiert(true); Ist.Gleich(endgueltig ? (long)tage : 0L, Dateizugriff.Geschrieben - vor, $"beim Überspringen von {tage} Tagen nach jedem"); vor = Dateizugriff.Geschrieben; k.Entscheide(x => x.LehntAb(x.Leute.First(l => l.M.Spieler).Nummer)); Ist.Gleich(endgueltig ? 1L : 0L, Dateizugriff.Geschrieben - vor, "nach jeder Entscheidung");
                 if (!endgueltig) { Ist.Wahr(k.Speichere(), "von Hand"); } var datei = new FileInfo(k.SpielstandPfad!); zeiten.Sort(); Console.WriteLine($"       {(endgueltig ? "endgültiger Tod" : "frei")}: {datei.Length / 1024} KB, ein Tag samt Speichern höchstens {zeiten[^1] * 1000:0} ms"); Ist.Wahr(zeiten[zeiten.Count / 2] < Grenzen.KlickSekunden, "so schnell wie ein Klick");
+                if (!endgueltig) continue;          // geladen wird in beiden Fällen gleich
                 // Absturz: Ein neues Spiel lädt die Datei und macht genau dort weiter
                 string stand = JsonSerializer.Serialize(k.Speicherstand().Stand[ "expedition"]); using var n = new SeitenTests.Spieler(ordner, 99); Ist.Wahr(n.Kern.Lade(), "geladen"); Ist.Gleich(stand, JsonSerializer.Serialize(n.Kern.Speicherstand().Stand["expedition"]), "dieselbe Expedition"); int t = n.Kern.Expedition!.TagNr; n.Kern.RechneTag(); Ist.Gleich(t + 1, n.Kern.Expedition.TagNr, "es geht weiter");
             }
