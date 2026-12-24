@@ -945,7 +945,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 296.1 Tibesti, Toussidé (1 Ziele, 1 Einträge)
 
-- [ ] Toussidé (3315 m), 1, `recherche/massiv_241/OBJ_AFRICA_SAHARA_TOUSSIDE.json`
+- [x] Toussidé (3315 m), 1, `recherche/massiv_241/OBJ_AFRICA_SAHARA_TOUSSIDE.json`
 
 ### Stück 227.1 Mulanje Massif (1 Ziele, 15 Einträge)
 
