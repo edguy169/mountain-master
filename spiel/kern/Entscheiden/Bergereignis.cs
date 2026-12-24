@@ -282,6 +282,15 @@ public static class Bergereignisse
         new("berg.getrennt_weiter", Ereignisgruppe.Andere, false, Keine, Keine, "Jede geht für sich"),
         new("berg.vorbeigelassen", Ereignisgruppe.Andere, false, Keine, Keine, "Sie lassen die Schnelleren vorbei"),
         new("berg.konkurrenten", Ereignisgruppe.Andere, false, Keine, Keine, "Eine andere Gruppe will auch als Erste hinauf (P285)"),
+        new("berg.andere_gesehen", Ereignisgruppe.Andere, false, Keine, Keine, "Man sieht andere Leute am Berg"),
+        new("berg.andere_kommen_herunter", Ereignisgruppe.Andere, false, new[] { "wer" }, Keine, "Eine Gruppe kommt von oben und erzählt, wie es dort ist"),
+        new("berg.andere_waren_zuerst", Ereignisgruppe.Andere, false, Keine, Keine, "Eine andere Gruppe war zuerst oben"),
+        new("berg.engstelle", Ereignisgruppe.Andere, false, Keine, Keine, "An einer Engstelle muss man auf eine andere Gruppe warten"),
+        new("berg.teilen_abgelehnt", Ereignisgruppe.Andere, false, Keine, Keine, "Eine andere Gruppe erlaubt nicht, dass man ihre Seile oder ihr Lager benutzt"),
+        new("berg.teilen_erlaubt", Ereignisgruppe.Andere, false, Keine, Keine, "Man darf Seile, Spur oder Lager einer anderen Gruppe benutzen"),
+        new("berg.ueberholt", Ereignisgruppe.Andere, false, Keine, Keine, "Man geht an einer langsameren Gruppe vorbei"),
+        new("berg.warnung_rufen", Ereignisgruppe.Gefahr, false, new[] { "wer" }, Keine, "Leute aus einem anderen Team warnen vor etwas weiter oben"),
+        new("berg.zusammen_frage", Ereignisgruppe.Andere, false, new[] { "wer" }, Keine, "Eine andere Gruppe fragt, ob man zusammen weitergeht"),
 
         // Not
         new("berg.braucht_hilfe", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Er kommt nicht mehr allein hinunter"),
@@ -301,6 +310,9 @@ public static class Bergereignisse
         new("berg.tot", Ereignisgruppe.Not, false, new[] { "wer" }, new[] { "ursache" }, "Er ist tot"),
         new("berg.seilschaft_tot", Ereignisgruppe.Not, false, Keine, Keine, "Eine ganze Seilschaft kommt nicht zurück oder stirbt zusammen"),
         new("berg.abschied", Ereignisgruppe.Not, false, new[] { "wer", "wen" }, Keine, "Man nimmt Abschied von einem Toten"),
+        new("berg.notruf_gehoert", Ereignisgruppe.Not, false, Keine, Keine, "Man hört Rufe oder sieht ein Notsignal"),
+        new("berg.hilfe_angeboten", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Jemand meldet sich, um einen Verletzten hinunterzubringen oder zu suchen"),
+        new("berg.hilfe_verweigert", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Jemand traut sich nicht zu helfen"),
 
         // Gipfel
         new("berg.gipfel_nah", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Es fehlt nicht mehr viel"),

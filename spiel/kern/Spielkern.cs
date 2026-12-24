@@ -100,6 +100,7 @@ public sealed partial class Spielkern : IDisposable
         SpeichereMarsch(stand);
         SpeichereBeziehungen(stand);
         SpeichereNotfall(stand);
+        SpeichereTeams(stand);
         SpeichereSeiten(stand);
         // Zuletzt, was alles drinsteht. Fehlt beim Laden etwas davon, ist die Datei beschädigt
         stand[TeileListe] = new System.Text.Json.Nodes.JsonArray(stand.Select(p => (System.Text.Json.Nodes.JsonNode?)p.Key).ToArray());
@@ -133,6 +134,7 @@ public sealed partial class Spielkern : IDisposable
             LadeExpedition(s.Stand, wuerfel);
             LadeMarsch(s.Stand, wuerfel);
             LadeNotfall(s.Stand);
+            LadeTeams(s.Stand, wuerfel);
             LadeSeiten(s.Stand);
             Wuerfel = wuerfel;
         }
@@ -147,7 +149,7 @@ public sealed partial class Spielkern : IDisposable
         _laedt = false;
         if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
-    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, ExpeditionImStand, MarschImStand, BeziehungenImStand, NotfallImStand, "werte" };
+    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, ExpeditionImStand, MarschImStand, BeziehungenImStand, NotfallImStand, TeamsImStand, "werte" };
 
     /// <summary>Unter diesem Namen steht im Spielstand, welche Teile er hat.</summary>
     public const string TeileListe = "teile";

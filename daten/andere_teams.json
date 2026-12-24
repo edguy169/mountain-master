@@ -1,0 +1,41 @@
+{
+ "_hinweis": "Zahlen für andere Teams am Berg (S4.6) aus P80, P91, P93 und P116. Wie viel an welchem Berg los ist, steht in wie_viel_los.json, Konkurrenten in am_selben_berg.json, Firmen in firmen_am_berg.json.",
+ "hobbyleute": {
+  "quelle": "P91",
+  "leute_je_gruppe": [1, 5],
+  "grundniveau_prozent": {"2": 25, "3": 45, "4": 30},
+  "genau": 0.5,
+  "darunter": 0.25,
+  "darueber": 0.25,
+  "hoechstens": 4,
+  "staerke_ab_grundniveau": 3,
+  "eine_auf_5": 0.15,
+  "zwei_auf_5": 0.07,
+  "eine_auf_6": 0.03
+ },
+ "andrang": {
+  "quelle": "Konzept, Wie viel los ist",
+  "schwere": {"3": 1, "4": 0.6, "5": 0.2, "6": 0.03},
+  "zustieg_bis_stunden": [[2, 1], [4, 0.5], [8, 0.2]],
+  "zustieg_weiter": 0.05,
+  "wetter": {"bestes": 1.2, "maessig": 0.55, "schlecht": 0.2, "sturm": 0},
+  "hoechstens_m": 6000
+ },
+ "begegnen": {
+  "rufweite_m": 300,
+  "_rufweite": "ANNAHME: so weit wie in P104 alles aus der Nähe zu sehen ist",
+  "vorlassen_unter_tempo": 0.8,
+  "_vorlassen": "P170"
+ },
+ "fern": {
+  "ab_m": 5000,
+  "_ab_m": "ANNAHME: in einem Stück der Karte zählt als weit weg, wer so weit vom Spieler ist und nicht an demselben Berg"
+ },
+ "firmen": {
+  "normalwege": {
+   "Everest Süd": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", "seite": "sued"},
+   "Everest Nord": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL", "seite": "nord"}
+  },
+  "_normalwege": "Woran man die Route in der Karte erkennt. Der Prototyp hat nur den Everest"
+ }
+}
