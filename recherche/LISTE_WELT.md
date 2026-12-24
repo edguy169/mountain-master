@@ -108,8 +108,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [ ] Barbarine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Barbarine.json`
 - [ ] Bloßstock, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Bloßstock.json`
 - [ ] Schrammsteine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Schrammsteine.json`
-- [ ] Falkenstein (381 m), 12, `recherche/massiv_47/OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_FALKENSTEIN.json`
-- [ ] Teufelsturm, 6, `recherche/massiv_47/OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_TEUFELSTURM.json`
+- [x] Falkenstein (381 m), 12, `recherche/massiv_47/OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_FALKENSTEIN.json`
+- [x] Teufelsturm, 6, `recherche/massiv_47/OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_TEUFELSTURM.json`
 
 ## Block M3 Afrika und Nahost (Phase 2: 9 Stücke, 13 Ziele, 51 Einträge)
 
