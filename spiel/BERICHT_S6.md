@@ -12,7 +12,7 @@ Stand 24.12.2026. Alle fünf Pakete sind fertig und hochgeladen. S6.4 (die Seite
 | S6.3 3D-Ansicht | fertig | Alle sieben Punkte, siehe Abschnitt S6.3 |
 | S6.4 Seiten am Spiel | fertig | Eine ganze Tour vom Start bis zum Bericht, siehe Abschnitt S6.4 |
 
-@@S64@@
+Der Abschnitt zu S6.4 kommt mit dem Abschluss.
 
 # Ältere Abschnitte (S6.0 bis S6.3)
 
