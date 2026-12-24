@@ -116,8 +116,8 @@
    "endet_unter_gipfel": true
   },
   {
-   "id": "MM_NEU_SCHRAMMSTEINE_NEUER_NORDWEG",
-   "name": "Neuer Nordweg (Hochscharte beim Meurerturm)",
+   "id": "MM_NEU_SCHRAMMSTEINE_VORDERER_TORSTEIN_ALTERWEG",
+   "name": "Vorderer Torstein Alter Weg",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": null,
@@ -126,74 +126,42 @@
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "VIIb",
-   "grad_uiaa": "VI",
-   "wert_fels": 6,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Hochscharte",
-     "lat": 50.91214,
-     "lon": 14.20401,
-     "z": 370,
+     "name": "Hochscharte am Meurerturm",
+     "lat": 50.91304,
+     "lon": 14.20351,
+     "z": 365,
      "genau": "geschätzt"
     },
     {
      "name": "Absatz mit Abseilöse",
-     "lat": 50.91222,
-     "lon": 14.20406,
-     "z": 388,
+     "lat": 50.91312,
+     "lon": 14.20346,
+     "z": 385,
      "genau": "geschätzt"
     },
     {
-     "name": "Kopf über der Rinne",
-     "lat": 50.91226,
-     "lon": 14.20411,
-     "z": 398,
+     "name": "Gipfel Vorderer Torstein",
+     "lat": 50.91324,
+     "lon": 14.20341,
+     "z": 400,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Kamin in der Nordwand",
-     "von_z": 370,
-     "bis_z": 380,
+     "von_z": 365,
+     "bis_z": 375,
      "baustein": "Kamin",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
-    },
-    {
-     "name": "Enger Kamin zum Absatz",
-     "von_z": 380,
-     "bis_z": 388,
-     "baustein": "Kamin",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
-    },
-    {
-     "name": "Querung um die Ecke",
-     "von_z": 388,
-     "bis_z": 389,
-     "baustein": "Quergang",
-     "fels": 5,
+     "fels": 3,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 2,
@@ -202,30 +170,62 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/schrammsteine/area/224216316"
     },
     {
-     "name": "Rinne zum Gipfel",
-     "von_z": 389,
-     "bis_z": 398,
-     "baustein": "Rinne",
-     "fels": 4,
+     "name": "Enger Kamin zum Absatz",
+     "von_z": 375,
+     "bis_z": 385,
+     "baustein": "Kamin",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 85,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/schrammsteine/area/224216316"
+    },
+    {
+     "name": "Querung um die Ecke",
+     "von_z": 385,
+     "bis_z": 386,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/schrammsteine/area/224216316"
+    },
+    {
+     "name": "Rinne zum Gipfel",
+     "von_z": 386,
+     "bis_z": 400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/schrammsteine/area/224216316"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.thecrag.com/es/escalar/germany/sachsische-schweiz/schrammsteine/area/224787219/nodes"
+    "https://www.thecrag.com/de/klettern/germany/sachsische-schweiz/schrammsteine/area/224216316"
    ],
-   "offen": "Kamin 10 m, enger Kamin zum Absatz mit Abseilöse, um die Ecke queren, Rinne zum Gipfel. Ob er auf den Meurerturm oder den Vorderen Torstein führt, ist nicht sicher. Jahr und Erstbegeher nicht gefunden. Höhen und Schwierigkeit je Abschnitt geschätzt.",
+   "offen": "Berichtigt: diese Beschreibung gehört zum Alten Weg (III, 35 m), vorher stand sie falsch bei einem Neuen Nordweg VIIb. Jahr und Erstbegeher nicht gefunden. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Schrammsteine Hoher Torstein Vorderer Torstein Meurerturm Alter Weg Erstbesteigung Kletterweg Beschreibung"
    ],
@@ -243,32 +243,89 @@
    "wichtig": "C",
    "jahr": 1906,
    "jahr_genau": "belegt",
-   "erstbegeher": "Rudolf Fehrmann",
+   "erstbegeher": "Rudolf Fehrmann, Oliver Perry-Smith",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "VIIb",
    "grad_uiaa": "VI",
-   "wert_fels": null,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://en.wikipedia.com/wiki/Rudolf_Fehrmann"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südwestseite Dreifingerturm",
+     "lat": 50.91184,
+     "lon": 14.20471,
+     "z": 332,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler mit Abseilöse",
+     "lat": 50.91194,
+     "lon": 14.20477,
+     "z": 348,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dreifingerturm",
+     "lat": 50.91204,
+     "lon": 14.20481,
+     "z": 370,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Enger Kamin auf den Pfeiler",
+     "von_z": 332,
+     "bis_z": 348,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4350"
+    },
+    {
+     "name": "Enger Riss zum Gipfel",
+     "von_z": 348,
+     "bis_z": 370,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4350"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Rudolf_Fehrmann",
+    "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4350"
+   ],
+   "offen": "Enger Kamin auf den Pfeiler und enger Riss belegt (3.9.1906), 38 m. Ringzahl geschätzt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
-    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost",
+    "Schrammsteine Dreifingerturm \"Südriss\" VIIb Fehrmann 1906 Kletterweg Beschreibung"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_SCHRAMMTORWAECHTER_NORDWAND",
@@ -283,27 +340,100 @@
    "frei_bis_1962": true,
    "grad_original": "VIIIb",
    "grad_uiaa": "VII",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite Schrammtorwächter",
+     "lat": 50.91204,
+     "lon": 14.20551,
+     "z": 307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Ring",
+     "lat": 50.91194,
+     "lon": 14.20556,
+     "z": 328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Schrammtorwächter",
+     "lat": 50.91184,
+     "lon": 14.20551,
+     "z": 357,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang und Schulterriss zum zweiten Ring",
+     "von_z": 307,
+     "bis_z": 328,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=999"
+    },
+    {
+     "name": "Kleine Verschneidung und Querung zum vierten Ring",
+     "von_z": 328,
+     "bis_z": 343,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=999"
+    },
+    {
+     "name": "Ausstieg über Reibung in der Ostseite",
+     "von_z": 343,
+     "bis_z": 357,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=999"
+    }
+   ],
+   "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/zh_hans/climbing/germany/sachsische-schweiz/schrammsteine/route/224179461",
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=999"
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. Bei der Erstbegehung 5 Ringe, einer später entfernt. Gipfel 357 m.",
+   "offen": "Quergang, Schulterriss, Verschneidung und Reibungsausstieg belegt, heute 4 Ringe (anfangs 5). Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
-    "Schrammtorwächter Nordwand Häntzschel 1936 Ostwand Walpert Schrammsteine klettern"
+    "Schrammtorwächter Nordwand Häntzschel 1936 Ostwand Walpert Schrammsteine klettern",
+    "\"Schrammtorwächter\" \"Nordwand\" VIIIb Häntzschel Beschreibung Ringe Wand gipfelbuch"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_TORSTEIN_HERBSTWEG",
@@ -318,26 +448,99 @@
    "frei_bis_1962": true,
    "grad_original": "VIIIa",
    "grad_uiaa": "VII-",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Einstieg Herbstweg",
+     "lat": 50.91381,
+     "lon": 14.20117,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss in Wandmitte",
+     "lat": 50.91394,
+     "lon": 14.20112,
+     "z": 388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Torstein",
+     "lat": 50.91406,
+     "lon": 14.20107,
+     "z": 425,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 355,
+     "bis_z": 388,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.seilwurf.de/hirsch/classic/classic.html"
+    },
+    {
+     "name": "Oberer Riss und Wand",
+     "von_z": 388,
+     "bis_z": 412,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 412,
+     "bis_z": 425,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
    "stufe": "C",
    "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://www.seilwurf.de/hirsch/classic/classic.html",
+    "http://db-sandsteinklettern.gipfelbuch.de/weg.php?gipfelid=4387"
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "offen": "Belegt ist nur, dass es ein Rissweg ist (15.10.1944). Wandseite, Linie und Höhen sind ganz geschätzt.",
    "gesucht": [
-    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost",
+    "\"Hoher Torstein\" \"Herbstweg\" VIIIa Häntzschel 1944 Beschreibung Riss Wand gipfelbuch"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_DREIFINGERTURM_OSTRISSE",
@@ -346,66 +549,237 @@
    "wichtig": "C",
    "jahr": 1947,
    "jahr_genau": "belegt",
-   "erstbegeher": "Harry Rost",
+   "erstbegeher": "Harry Rost, G. Große, G. Seidel",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "VIIIb (RP VIIIc)",
    "grad_uiaa": "VII",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite Dreifingerturm",
+     "lat": 50.91204,
+     "lon": 14.20511,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Ring im Riss",
+     "lat": 50.91204,
+     "lon": 14.20496,
+     "z": 338,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dreifingerturm",
+     "lat": 50.91204,
+     "lon": 14.20481,
+     "z": 370,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Riss zum zweiten Ring",
+     "von_z": 315,
+     "bis_z": 338,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=2343"
+    },
+    {
+     "name": "Schulterriss zum letzten Ring",
+     "von_z": 338,
+     "bis_z": 355,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=2343"
+    },
+    {
+     "name": "Überhängende Hangelrippen zum Gipfel",
+     "von_z": 355,
+     "bis_z": 370,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=2343"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://www.teufelsturm.de/wege/bewertungen/anzeige.php?wegnr=2343",
+    "https://www.sandsteinbilder.com/historie-1/"
+   ],
+   "offen": "Risse, Ringe und Hangelrippen belegt (11.10.1947), etwa 55 m. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
-    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost",
+    "Dreifingerturm \"Ostrisse\" Harry Rost 1947 \"Südostrisse\" VIIIb Beschreibung Ringe gipfelbuch"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_MEURERTURM_WESTWAND",
    "name": "Meurerturm Westwand",
    "art": "ROUTE",
-   "wichtig": "C",
+   "wichtig": "A",
    "jahr": 1949,
    "jahr_genau": "belegt",
-   "erstbegeher": "Harry Rost",
+   "erstbegeher": "Harry Rost, H. Wünsche, H. Schöne",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "VIIIb",
    "grad_uiaa": "VII",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westwand, linker Riss",
+     "lat": 50.91279,
+     "lon": 14.20346,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Ring",
+     "lat": 50.91279,
+     "lon": 14.20359,
+     "z": 368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestkante",
+     "lat": 50.91266,
+     "lon": 14.20361,
+     "z": 378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meurerturm",
+     "lat": 50.91274,
+     "lon": 14.20371,
+     "z": 390,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Handriss über das Band",
+     "von_z": 335,
+     "bis_z": 350,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4331"
+    },
+    {
+     "name": "Rissspur und Wand zum zweiten Ring",
+     "von_z": 350,
+     "bis_z": 368,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4331"
+    },
+    {
+     "name": "Querung um die Südwestkante",
+     "von_z": 368,
+     "bis_z": 378,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4331"
+    },
+    {
+     "name": "Südwand linkshaltend",
+     "von_z": 378,
+     "bis_z": 390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4331"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "http://db-sandsteinklettern.gipfelbuch.de/weg_t.php?gipfelid=4331",
+    "http://www.on-sight.de/gebiete/lineal.html"
+   ],
+   "offen": "Verlauf belegt (11.9.1949), 55 m. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
-    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost"
+    "Hoher Torstein Herbstweg Dreifingerturm Südriss Südostrisse Meurerturm Westwand klettern Häntzschel Rost",
+    "Meurerturm \"Westwand\" Harry Rost 1949 VIIIb Kletterweg Beschreibung gipfelbuch"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_TORSTEIN_WESTPFEILER",
@@ -414,32 +788,106 @@
    "wichtig": "C",
    "jahr": 1969,
    "jahr_genau": "belegt",
-   "erstbegeher": "Bernd Arnold",
+   "erstbegeher": "Bernd Arnold, Günter Lamm, W. Nolte, K. Schäfer, Heinz Zirnstein",
    "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "VIIIc",
    "grad_uiaa": "VII+",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westpfeiler",
+     "lat": 50.91324,
+     "lon": 14.20311,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 50.91324,
+     "lon": 14.20329,
+     "z": 378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vorderer Torstein",
+     "lat": 50.91324,
+     "lon": 14.20341,
+     "z": 400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 340,
+     "bis_z": 360,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Pfeilerwand",
+     "von_z": 360,
+     "bis_z": 378,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 378,
+     "bis_z": 400,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
    "stufe": "C",
    "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://www.skalnioblasti.cz/5_index.asp?cmd=6&skala_id=15860",
+    "https://www.seilwurf.de/hirsch/classic/classic.html"
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "offen": "Westpfeiler, Datum (11.5.1969) und Grad belegt, die Linie ist ganz geschätzt.",
    "gesucht": [
-    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf"
+    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf",
+    "\"Vorderer Torstein\" \"Westpfeiler\" Bernd Arnold 1969 VIIIc Beschreibung Ringe gipfelbuch"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_MEURERTURM_LINEAL",
@@ -454,17 +902,89 @@
    "frei_bis_1962": null,
    "grad_original": "IXa",
    "grad_uiaa": "VIII-",
-   "wert_fels": null,
+   "wert_fels": 8,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westwand, rechter Riss",
+     "lat": 50.91269,
+     "lon": 14.20346,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des rechten Risses",
+     "lat": 50.9127,
+     "lon": 14.20355,
+     "z": 358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meurerturm",
+     "lat": 50.91274,
+     "lon": 14.20371,
+     "z": 390,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Rechter Handriss",
+     "von_z": 335,
+     "bis_z": 358,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.on-sight.de/gebiete/lineal.html"
+    },
+    {
+     "name": "Am ersten Ring vorbei in die Wandmitte",
+     "von_z": 358,
+     "bis_z": 372,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.on-sight.de/gebiete/lineal.html"
+    },
+    {
+     "name": "Gerade durch die Wandmitte zum Gipfel",
+     "von_z": 372,
+     "bis_z": 390,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.on-sight.de/gebiete/lineal.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "http://www.on-sight.de/gebiete/lineal.html"
+   ],
+   "offen": "Rechter Riss, dann gerade durch die Wandmitte belegt. Ringzahl geschätzt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf"
    ],
@@ -473,7 +993,7 @@
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_TORSTEIN_NORDWAND",
@@ -482,32 +1002,122 @@
    "wichtig": "C",
    "jahr": 1971,
    "jahr_genau": "belegt",
-   "erstbegeher": "Bernd Arnold",
+   "erstbegeher": "Bernd Arnold, Günter Lamm",
    "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "VIIIc (IXa)",
    "grad_uiaa": "VII+",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwand Vorderer Torstein",
+     "lat": 50.91349,
+     "lon": 14.20341,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Ring Nordwand",
+     "lat": 50.91336,
+     "lon": 14.20341,
+     "z": 370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vorderer Torstein",
+     "lat": 50.91324,
+     "lon": 14.20341,
+     "z": 400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg bis zum zweiten Ring",
+     "von_z": 340,
+     "bis_z": 358,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/view.php?akce=new&cisloclanku=2024090001"
+    },
+    {
+     "name": "Schlüsselstelle zum dritten Ring",
+     "von_z": 358,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/view.php?akce=new&cisloclanku=2024090001"
+    },
+    {
+     "name": "Wand zum vierten und fünften Ring",
+     "von_z": 370,
+     "bis_z": 388,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/view.php?akce=new&cisloclanku=2024090001"
+    },
+    {
+     "name": "Leichterer Ausstieg",
+     "von_z": 388,
+     "bis_z": 400,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/view.php?akce=new&cisloclanku=2024090001"
+    }
+   ],
    "stufe": "C",
    "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://www.horyinfo.cz/view.php?akce=new&cisloclanku=2024090001",
+    "https://www.skalnioblasti.cz/5_index.asp?cmd=6&skala_id=15860"
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "offen": "Nordwand mit mindestens 5 Ringen belegt, Schlüsselstelle zwischen 2. und 3. Ring. Die Linie ist geschätzt.",
    "gesucht": [
-    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf"
+    "Schrammsteine Kletterwege Meurerturm \"Lineal\" \"Route Zehn\" Vorderer Torstein Westpfeiler Erstbegehung Verlauf",
+    "\"Vorderer Torstein\" \"Nordwand\" VIIIc Arnold 1971 Beschreibung Ringe Einstieg gipfelbuch"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SCHRAMMSTEINE_LEICHTESTER_WEG",
@@ -587,7 +1197,7 @@
    "quellen": [
     "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
    ],
-   "offen": "Leichtester gefundener Weg der Gruppe, führt nicht auf den Hohen Torstein.",
+   "offen": "Leichtester gefundener Weg mit belegtem Jahr, führt nicht auf den Hohen Torstein.",
    "gesucht": [
     "Schrammsteine Hoher Torstein Vorderer Torstein Meurerturm Alter Weg Erstbesteigung Kletterweg Beschreibung"
    ],
@@ -612,24 +1222,82 @@
    "frei_bis_1962": null,
    "grad_original": "Abseilen",
    "grad_uiaa": "",
-   "wert_fels": null,
+   "wert_fels": 0,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Scharte am Hohen Torstein Abseilseite",
+     "lat": 50.91406,
+     "lon": 14.20142,
+     "z": 380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenabsatz beim Abseilen",
+     "lat": 50.91406,
+     "lon": 14.20125,
+     "z": 402,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hoher Torstein",
+     "lat": 50.91406,
+     "lon": 14.20107,
+     "z": 425,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Abseilstrecke",
+     "von_z": 380,
+     "bis_z": 402,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 22
+    },
+    {
+     "name": "Obere Abseilstrecke",
+     "von_z": 402,
+     "bis_z": 425,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 23
+    }
+   ],
    "stufe": "C",
    "quellen": [
     "https://www.thecrag.com/pt/escalando/germany/sachsische-schweiz/schrammsteine/route/224087091"
    ],
-   "offen": "Der Abstieg vom höchsten Punkt (Hoher Torstein) ist nicht belegt, deshalb ohne Linie.",
+   "offen": "Abstieg vom Hohen Torstein nicht belegt, ganz geschätzt. Wird von oben nach unten begangen.",
    "gesucht": [],
    "sicherung": "Abseilen an vorhandenen Abseilösen.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   }
  ]
 }
