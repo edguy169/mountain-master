@@ -1056,7 +1056,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Shakh-i-Khabud (6190 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_SHAKH_I_KHABUD.json`
 - [x] Koh-i-Sisgeikh (6130 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_SISGEIKH.json`
 - [x] Koh-i-Jumi (6000 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_JUMI.json`
-- [ ] Koh-i-Askival (5870 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_ASKIVAL.json`
+- [x] Koh-i-Askival (5870 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_ASKIVAL.json`
 
 ### Stück 222.1 Central Hindu Kush, Koh-e Bandaka (1 Ziele, 3 Einträge)
 
