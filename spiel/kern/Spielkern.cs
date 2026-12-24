@@ -91,6 +91,7 @@ public sealed partial class Spielkern : IDisposable
         var stand = new System.Text.Json.Nodes.JsonObject();
         SpeichereKletterer(stand);
         SpeichereKoerper(stand);
+        _vorausschau?.Vergiss();        // was sie sich beim Überlegen gemerkt haben, steht nicht im Stand. Mit und ohne Laden muss es gleich weitergehen
         SpeichereWelt(stand);
         SpeichereBewegung(stand);
         SpeichereLager(stand);

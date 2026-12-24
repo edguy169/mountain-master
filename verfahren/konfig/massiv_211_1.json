@@ -1,0 +1,296 @@
+{
+ "nr": 172,
+ "name": "Cordillera Darwin, Monte Sarmiento",
+ "ordner": "massiv_172_cordillera_darwin_monte_sarmiento",
+ "stueck": "211.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  172
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 500,
+ "schneegrenze": 750,
+ "hauptwind_grad": 269,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Monte Sarmiento",
+   "lat": -54.449933,
+   "lon": -70.831398,
+   "z": 2207,
+   "id": "OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 125 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a013": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "wegpunkte_berichtigt": {
+  "Strand an der Nordseite": [
+   -54.413,
+   -70.9174,
+   1
+  ],
+  "Wald über dem Strand": [
+   -54.41431,
+   -70.86953,
+   600
+  ],
+  "Ufer an der Südwestseite": [
+   -54.4722,
+   -70.9452,
+   1
+  ],
+  "Küste am Magdalena Kanal": [
+   -54.431,
+   -70.9204,
+   20
+  ],
+  "Waldgürtel im Westen": [
+   -54.431,
+   -70.877,
+   636
+  ],
+  "Schiaparelli Gletscher": [
+   -54.4362,
+   -70.86226,
+   900
+  ],
+  "Bahía Escandallo": [
+   -54.452,
+   -70.708,
+   1
+  ],
+  "Gletscher im Norden": [
+   -54.4327,
+   -70.84,
+   1400
+  ],
+  "Randkluft unter der Nordwand": [
+   -54.445565,
+   -70.837835,
+   1750
+  ],
+  "Nordwand des Westgipfels": [
+   -54.4465,
+   -70.838,
+   1900
+  ],
+  "Randkluft im Osten der Wand": [
+   -54.446551,
+   -70.838033,
+   1900
+  ],
+  "Umkehrpunkt unter den Eispilzen": [
+   -54.4468,
+   -70.8425,
+   2065
+  ],
+  "Überhang aus Blumenkohleis": [
+   -54.4473,
+   -70.8422,
+   2105
+  ],
+  "Oberer Nordgrat": [
+   -54.4394,
+   -70.8443,
+   1698
+  ],
+  "Randkluft unter dem Ostgipfel": [
+   -54.4472,
+   -70.832,
+   1800
+  ],
+  "Raueisrinne": [
+   -54.4482,
+   -70.8318,
+   1950
+  ]
+ },
+ "orte_korrektur": {
+  "Strand an der Nordseite (Basislager)": {
+   "lat": -54.413,
+   "lon": -70.9174,
+   "z": 1
+  }
+ },
+ "wegpunkte_grund": "Ufer, Strand und Bucht liegen am Meer, die Recherche hatte sie auf Gletscher und Hänge gelegt. Punkte in den Gipfelwänden auf die Höhe im Gelände gerückt",
+ "gras_bis": 750,
+ "gipfel_dazu": [
+  {
+   "name": "Monte Sarmiento Westgipfel",
+   "lat": -54.44773,
+   "lon": -70.84183,
+   "z": 2145,
+   "suche_m": 100
+  }
+ ],
+ "zwischenpunkte": [
+  {
+   "route": "ROUTE_MONTE_SARMIENTO_ORIGINAL_NORTH_FACE_ROUTE",
+   "von": "Ufer an der Südwestseite",
+   "nach": "Lovisato Gletscher",
+   "punkte": [
+    [
+     "Tal des Lovisato",
+     -54.4712,
+     -70.905,
+     24
+    ]
+   ]
+  },
+  {
+   "route": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_LEICHTESTER_WEG",
+   "von": "Ufer an der Südwestseite",
+   "nach": "Lovisato Gletscher",
+   "punkte": [
+    [
+     "Tal des Lovisato",
+     -54.4712,
+     -70.905,
+     24
+    ]
+   ]
+  },
+  {
+   "route": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_ABSTIEG",
+   "von": "Ufer an der Südwestseite",
+   "nach": "Lovisato Gletscher",
+   "punkte": [
+    [
+     "Tal des Lovisato",
+     -54.4712,
+     -70.905,
+     24
+    ]
+   ]
+  },
+  {
+   "route": "ROUTE_MONTE_SARMIENTO_SOUTH_FACE_SOUTHWEST_RIDGE_ROUTE",
+   "von": "Ufer an der Südwestseite",
+   "nach": "Lager 1 am Fuß des Südwestgrats",
+   "punkte": [
+    [
+     "Tal des Lovisato",
+     -54.4712,
+     -70.905,
+     24
+    ]
+   ]
+  },
+  {
+   "route": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_ODISEA",
+   "von": "Oberer Nordgrat",
+   "nach": "Umkehrpunkt unter den Eispilzen",
+   "punkte": [
+    [
+     "Nordgrat über der Schulter",
+     -54.442,
+     -70.845,
+     1831
+    ],
+    [
+     "Nordgrat unter dem Gipfelaufbau",
+     -54.4445,
+     -70.844,
+     1905
+    ]
+   ]
+  },
+  {
+   "route": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_VERSUCH_AGNOLOTTI",
+   "von": "Oberer Nordgrat",
+   "nach": "Überhang aus Blumenkohleis",
+   "punkte": [
+    [
+     "Nordgrat über der Schulter",
+     -54.442,
+     -70.845,
+     1831
+    ],
+    [
+     "Nordgrat unter dem Gipfelaufbau",
+     -54.4445,
+     -70.844,
+     1905
+    ]
+   ]
+  },
+  {
+   "route": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_VERSUCH_SUEDOSTGRAT",
+   "von": "Bahía Escandallo",
+   "nach": "Fuß des Südostgrats",
+   "punkte": [
+    [
+     "Tal zum See",
+     -54.458,
+     -70.723,
+     25
+    ],
+    [
+     "Ostende des Sees",
+     -54.4667,
+     -70.7407,
+     60
+    ],
+    [
+     "Südufer des Sees",
+     -54.4692,
+     -70.757,
+     45
+    ],
+    [
+     "Westende des Sees",
+     -54.466,
+     -70.7742,
+     120
+    ]
+   ]
+  }
+ ],
+ "offen_punkte": [
+  "Alle Höhen stammen aus dem 30-m-Modell von Copernicus. Die Raueispilze an beiden Gipfeln fehlen darin, die Gipfel sind auf 2207 m und 2145 m gehoben.",
+  "Der Strand an der Nordseite ist nur als Strand am Magdalena Kanal belegt. Seine Lage am Westufer nördlich des Gletschersees und der Pfad durch den Wald zum Col Norte sind geschätzt.",
+  "Das Ufer im Südwesten liegt an der Mündung des Lovisato in den Seno Negri, so steht es im Bericht von 1995. Der Weg durch das Tal bis unter die Südseite ist geschätzt.",
+  "Von wo Mauri und Maffei 1956 den Südgrat erreichten, sagen die Quellen nicht eindeutig. Die Karte führt die Route wie die Recherche aus dem Tal des Lovisato hinauf.",
+  "Die Caleta Escandallo liegt am Seno Martínez im Osten, 8 km vom Gipfel. Der Zustieg von 1993 am See entlang zum Südostgrat ist geschätzt.",
+  "Der Gletscher, über den Conway 1898 von Westen kam, heißt in der Recherche Schiaparelli, in der Landkarte Conway. Die Linie liegt auf dem Gletscher im Westen.",
+  "Gestein nicht belegt. Die Cordillera Darwin besteht aus umgewandeltem Schiefer, das ist hier angenommen. Fast alles liegt unter Eis.",
+  "Baumgrenze 500 m und Schneegrenze 750 m nach Arbeiten über den Schiaparelli Gletscher, nicht am Berg selbst gemessen.",
+  "Die Punkte in den Gipfelwänden sind nach Höhe und Beschreibung gesetzt, genaue Linien gibt es in keiner Quelle."
+ ],
+ "leichteste_frei_grund": {
+  "e01a013": "Die Route „Westgipfel, Nordwand der Ragni di Lecco (1986)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a013": 4
+ }
+}

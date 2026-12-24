@@ -10,6 +10,7 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 67.1 Pedraforca | 34 km² | 13.437 | 6, 0 | 5,4 | ja, ja | 1 Route (Abstieg) | Zwei Linien in der Nordwand des Calderer sind geschätzt (Homedes, Directíssima) |
 | 68.1 Montserrat | 64 km² | 36.095 | 7, 1 | 9,1 | ja, ja | 6 Routen | Wände sind im Gelände niedriger als in der Recherche, die Abschnitte entsprechend gestaucht. Neue Höhenquelle Katalonien (2 m) |
 | 153.1 Sierra Nevada | 93 km² | 28.556 | 5, 2 | 8,9 | ja, ja | 2 Routen, 2 Hütten und Pässe | Refugio de la Caldera und die Route von 1951 geschätzt (später nachsehen) |
+| 69.1 Picos de Europa | 152 km² | 90.669 | 27, 4 | 26,0 | ja, ja | 27 Routen (Naranjo stand 130 m daneben), 2 Orte | Verlauf in den Wänden geschätzt. Torre Cerredo Westwand, welche Route links liegt, ist unklar (später nachsehen) |
 
 ## Hängt
 

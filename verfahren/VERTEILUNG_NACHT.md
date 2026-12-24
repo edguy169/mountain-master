@@ -129,12 +129,12 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 ## Liste D, Patagonien, Feuerland, Antarktis
 
-- [ ] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
+- [x] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
 - [x] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
 - [x] 234.1 Southern Patagonian Icefield, Cerro Mayo, 113 km²
 - [x] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
-- [ ] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
-- [ ] 211.1 Cordillera Darwin, Monte Sarmiento, 113 km²
+- [x] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
+- [x] 211.1 Cordillera Darwin, Monte Sarmiento, 113 km²
 - [ ] 212.1 Cordillera Darwin, Monte Darwin, 113 km², Gipfel weit weg: Monte Darwin 15,6 km
 - [ ] 213.1 Cordillera Darwin, Monte Italia, 113 km²
 - [ ] 91.1 Bariloche mit Frey, Cerro Catedral, 113 km²
@@ -190,9 +190,9 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 - [x] 79.1 Kanadische Rockies, Mount Robson, 113 km²
 - [x] 80.1 Kanadische Rockies, Mount Assiniboine, 113 km²
-- [ ] 81.1 Banff und Bow Valley, 551 km²
-- [ ] 82.1 Kanadische Rockies, Mount Temple, 337 km²
-- [ ] 83.1 Kanadische Rockies, North Twin Peak, 528 km²
+- [x] 81.1 Banff und Bow Valley, 551 km²
+- [x] 82.1 Kanadische Rockies, Mount Temple, 337 km²
+- [x] 83.1 Kanadische Rockies, North Twin Peak, 528 km²
 - [ ] 84.1 Kanadische Rockies, Mount Edith Cavell, 113 km²
 - [ ] 198.1 Bugaboos, 148 km²
 - [ ] 215.1 Selkirk Mountains, 113 km²
@@ -220,8 +220,8 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 161.1 Devils Tower, 113 km²
 - [x] 256.1 Black Canyon of the Gunnison, 113 km², Gipfel weit weg: North Chasm View Wall 1,7 km
 - [ ] 171.1 Smith Rock State Park, Felsen
-- [ ] 164.1 Damaraland / Spitzkoppe, 113 km²
-- [ ] 155.1 Warrumbungles, 123 km²
+- [x] 164.1 Damaraland / Spitzkoppe, 113 km²
+- [x] 155.1 Warrumbungles, 123 km²
 - [ ] 299.1 Hoggar / Ahaggar, 113 km²
 - [ ] 103.1 Cederberg, 250 km²
 - [ ] 101.1 Tafelberg bei Kapstadt, 113 km²
@@ -264,7 +264,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 66.1 Pyrenäen, Mallos de Riglos, 113 km²
 - [x] 67.1 Katalonische Berge, Pedraforca, 113 km²
 - [x] 68.1 Katalonische Berge, Montserrat, 113 km²
-- [ ] 69.1 Picos de Europa, 147 km²
+- [x] 69.1 Picos de Europa, 147 km²
 - [x] 153.1 Sierra Nevada, 113 km²
 - [ ] 154.1 Korsika, 113 km²
 - [ ] 150.1 Apennin, 113 km²
@@ -371,7 +371,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 ## Liste O, Tian Shan, Pamir, Hindukusch
 
 - [x] 199.1 Pamir-Alai, 233 km², Gipfel weit weg: Rocky Ak-Su 2,9 km
-- [ ] 124.1 Central Tien Shan, 757 km²
+- [x] 124.1 Central Tien Shan, 757 km²
 - [ ] 239.1 Western Kokshaal-Too, 448 km² (Lage Pik Sabor berichtigt)
 - [ ] 87.1 Ala Archa / Kyrgyz Ala-Too, 154 km²
 - [ ] 88.1 Transili-Alatau, 299 km²

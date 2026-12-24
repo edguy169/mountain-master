@@ -8,6 +8,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 245.1 Ismoil Somoni | 606 km² (Liste 436) | 236.829 | 61, 6 | 31,4 | ja, ja | 222 von 305, bis 11,4 km (Pik Leningrad) |
 | 199.1 Pamir-Alai | 303 km² (Liste 233) | 135.201 | 35, 4 | 30,2 | ja, ja | 122 von 197, bis 33 km (Pik Slesova im falschen Tal) |
 | 268.1 Independence Peak | 198 km² (Liste 113) | 56.364 | 16, 4 | 9,4 | ja, ja | 28 von 71, bis 2,2 km |
+| 124.1 Khan Tengri und Pobeda | 620 km² (Liste 757) | 274.013 | 46, 12 | 51,5 | ja, ja | 185 von 310, bis 8 km |
 
 ## Höhen der NASA
 
@@ -39,6 +40,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - **245.1.** Größer als in der Liste, weil drei Überschreitungen außerhalb des Kastens beginnen, Kasten in `daten/karten.json` angepasst. Pik Chochlow, Iswestija, Clara Zetkin und Patriot sind im Gelände 108 bis 177 m niedriger als in der Landkarte und so gelassen. Genaue Linien in den Wänden und Gestein geschätzt. Drei Meldungen der Lageprüfung angesehen, sie meinen Nebengipfel und sind kein Fehler.
 - **199.1.** Pik Slesova stand in Liste und Recherche 33 km zu weit westlich, richtig ist 39.6114, 70.3066 (Landkarte und zwei Kletterseiten). Kartenliste und Kasten berichtigt, die Recherche nicht. Zwei Türme nachgeformt, weil sie in den Höhen fehlen, Form geschätzt. **Schwach:** Drei Linien der Wall of Dykes (The Last Laugh, Vivere la Vita, The Philosopher’s Stone) weichen in Wandmitte bis 100 m aus und kreuzen sich, auch nach drei Bauten. Die Einstiege am Pik Slesova liegen 100 bis 300 m zu hoch, die Routen sind dort zu kurz.
 - **268.1.** Größer wegen des Zustiegs von Süden. Gestein Granit und Baumgrenze geschätzt. Bei Kondakow, Staroselz, Studenin und Chazkewitsch ist nur die Bergseite belegt. Pik Tumanny ist nicht eindeutig (Landkarte 6.542 m, Gelände 6.460 m) und fehlt unter den Nebengipfeln.
+- **124.1.** 87 % NASA, Lücken vor allem in den steilen Wänden, die dadurch zu weich sind. Marmorwand 6.146 statt 6.400 m (Gelände 6.130 m), Kartenliste berichtigt. Gestein und der Südgrat des Pobeda von China geschätzt. Am Pobeda Ost und Pik Walichanow steht je eine kleine künstliche Spitze.
 
 ## Hängt
 

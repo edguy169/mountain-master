@@ -109,7 +109,8 @@ def bild(d,K,A,xa,yb,h,w,res):
             auf+=[a for a in i_.get('aufnahmen',[]) if a not in auf]
         d.requests.post=alt;info['aufnahmen']=auf;t=sorted(str(a.get('datum',a) if isinstance(a,dict) else a) for a in auf)
         if t and isinstance(auf[0],dict) and auf[0].get('datum'):info['datum']='%s bis %s'%(t[0][:4],t[-1][:4])
-    np.save(A+'bild.npy',b);json.dump(info,open(A+'bild.json','w'),default=str);print('Bild',b.shape,'leer %.2f %%'%(float((b[::5,::5].sum(2)<=0).mean())*100),flush=True)
+    np.save(A+'bild.npy',b);json.dump(info,open(A+'bild.json','w'),default=str);leer_=float((b[::5,::5].sum(2)<=0).mean())*100;print('Bild',b.shape,'leer %.2f %%'%leer_,flush=True)
+    if leer_>5:print('! ACHTUNG, das Satellitenbild ist zu %d %% leer, dort sind Farben und Boden falsch. Andere Aufnahmen wählen (bild_aufnahmen, bild_monate oder mehr mit bild_anzahl)'%leer_,flush=True)
 def grob_laden(d,K,A,b):
     gr=K.get('grob_rand') or (K.get('grenze') or {}).get('rand_grad') or ([.2,.25,.2,.25] if (K.get('grenze') or {}).get('dazu') is not None else [.05,.1,.06,.09]);B0=(b[0]-gr[0],b[1]-gr[1],b[2]+gr[2],b[3]+gr[3]);z,zl,_=d.dem(*B0,K['epsg'],30,hma=False)
     np.save(A+'grob.npy',z);json.dump(dict(ziel=list(zl)[:6],form=list(z.shape),B=B0),open(A+'grob.json','w'))

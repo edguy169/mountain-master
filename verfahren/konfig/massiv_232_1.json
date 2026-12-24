@@ -1,0 +1,698 @@
+{
+ "nr": 187,
+ "name": "Southern Patagonian Icefield, Cerro Murallón",
+ "ordner": "massiv_187_southern_patagonian_icefield_cerro_murallon",
+ "stueck": "232.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  187
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 700,
+ "schneegrenze": 1200,
+ "hauptwind_grad": 273,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Cerro Murallón",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     -49.795,
+     -73.435,
+     3500
+    ]
+   },
+   {
+    "name": "Cerro Riso Patrón",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     -49.582,
+     -73.677,
+     3500
+    ]
+   },
+   {
+    "name": "Cerro Don Bosco",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     -49.757,
+     -73.41,
+     3000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Cerro Murallón",
+   "lat": -49.79778,
+   "lon": -73.42478,
+   "z": 2831,
+   "id": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON",
+   "suche_m": 150
+  },
+  {
+   "name": "Cerro Riso Patrón",
+   "lat": -49.5787,
+   "lon": -73.67697,
+   "z": 2550,
+   "id": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_RISO_PATRON",
+   "suche_m": 150
+  },
+  {
+   "name": "Cerro Don Bosco",
+   "lat": -49.75722,
+   "lon": -73.41694,
+   "z": 2515,
+   "id": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_DON_BOSCO",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Sattel nordwestlich des Riso Patrón",
+   "lat": -49.563,
+   "lon": -73.745,
+   "art": "pass"
+  },
+  {
+   "name": "Tal nördlich des Riso Patrón",
+   "lat": -49.532,
+   "lon": -73.712,
+   "art": "tal"
+  },
+  {
+   "name": "Eissattel nordöstlich des Riso Patrón",
+   "lat": -49.549,
+   "lon": -73.628,
+   "art": "pass"
+  },
+  {
+   "name": "Inlandeis nördlich der mittleren Kette",
+   "lat": -49.588,
+   "lon": -73.535,
+   "art": "tal"
+  },
+  {
+   "name": "Inlandeis östlich der mittleren Kette",
+   "lat": -49.62,
+   "lon": -73.44,
+   "art": "tal"
+  },
+  {
+   "name": "Inlandeis nördlich des Don Bosco",
+   "lat": -49.7,
+   "lon": -73.4,
+   "art": "tal"
+  },
+  {
+   "name": "Upsala-Gletscher nördlich des Don Bosco",
+   "lat": -49.725,
+   "lon": -73.342,
+   "art": "tal"
+  },
+  {
+   "name": "Mündung des Don-Bosco-Gletschers in den Upsala-Gletscher",
+   "lat": -49.752,
+   "lon": -73.325,
+   "art": "tal"
+  },
+  {
+   "name": "Upsala-Gletscher östlich des Murallón",
+   "lat": -49.79,
+   "lon": -73.325,
+   "art": "tal"
+  },
+  {
+   "name": "Mündung des Cono-Gletschers in den Upsala-Gletscher",
+   "lat": -49.835,
+   "lon": -73.335,
+   "art": "tal"
+  },
+  {
+   "name": "Cono-Gletscher südlich des Murallón",
+   "lat": -49.835,
+   "lon": -73.42,
+   "art": "tal"
+  },
+  {
+   "name": "Eissattel zwischen Murallón und Cerro Cono",
+   "lat": -49.835,
+   "lon": -73.475,
+   "art": "pass"
+  },
+  {
+   "name": "Inlandeis westlich des Murallón",
+   "lat": -49.8,
+   "lon": -73.545,
+   "art": "tal"
+  },
+  {
+   "name": "Inlandeis westlich der Hochfläche",
+   "lat": -49.75,
+   "lon": -73.55,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscher westlich der mittleren Kette",
+   "lat": -49.71,
+   "lon": -73.58,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscherende südöstlich des Riso Patrón",
+   "lat": -49.675,
+   "lon": -73.63,
+   "art": "tal"
+  },
+  {
+   "name": "Senke südlich des Riso Patrón",
+   "lat": -49.672,
+   "lon": -73.7,
+   "art": "tal"
+  },
+  {
+   "name": "Ende des Fjords südwestlich des Riso Patrón",
+   "lat": -49.652,
+   "lon": -73.748,
+   "art": "tal"
+  },
+  {
+   "name": "Tal westlich des Riso Patrón",
+   "lat": -49.6,
+   "lon": -73.728,
+   "art": "tal"
+  }
+ ],
+ "grenze_regel": "Rundherum um Riso Patrón, die mittlere Kette, Don Bosco und Murallón. Im Westen durch die Täler am Fjord, im Osten auf dem Upsala-Gletscher, im Süden auf dem Cono-Gletscher, dazwischen über das flache Inlandeis",
+ "hoehen_name": "Copernicus DEM GLO-30 (30 m, auf 5 m gerechnet), die Wände des Murallón nach Beschreibung steiler gestellt, Gipfel auf ihre Höhe gehoben",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "formen": [
+  {
+   "name": "Wände des Murallón (Nordwand, Ostwand, Südwand)",
+   "linie": [
+    [
+     -49.78499,
+     -73.44988
+    ],
+    [
+     -49.78535,
+     -73.44891
+    ],
+    [
+     -49.78561,
+     -73.4478
+    ],
+    [
+     -49.78556,
+     -73.44639
+    ],
+    [
+     -49.78534,
+     -73.44521
+    ],
+    [
+     -49.78506,
+     -73.44411
+    ],
+    [
+     -49.78479,
+     -73.44294
+    ],
+    [
+     -49.78458,
+     -73.4417
+    ],
+    [
+     -49.78432,
+     -73.44059
+    ],
+    [
+     -49.78405,
+     -73.43949
+    ],
+    [
+     -49.78387,
+     -73.43818
+    ],
+    [
+     -49.78403,
+     -73.43692
+    ],
+    [
+     -49.78444,
+     -73.43601
+    ],
+    [
+     -49.78504,
+     -73.43536
+    ],
+    [
+     -49.7858,
+     -73.43503
+    ],
+    [
+     -49.78669,
+     -73.43488
+    ],
+    [
+     -49.78764,
+     -73.43474
+    ],
+    [
+     -49.78858,
+     -73.43463
+    ],
+    [
+     -49.78934,
+     -73.43427
+    ],
+    [
+     -49.78996,
+     -73.4337
+    ],
+    [
+     -49.79054,
+     -73.43306
+    ],
+    [
+     -49.79106,
+     -73.43232
+    ],
+    [
+     -49.79142,
+     -73.4314
+    ],
+    [
+     -49.79152,
+     -73.43001
+    ],
+    [
+     -49.79177,
+     -73.42889
+    ],
+    [
+     -49.79209,
+     -73.42788
+    ],
+    [
+     -49.79247,
+     -73.42692
+    ],
+    [
+     -49.79287,
+     -73.42601
+    ],
+    [
+     -49.7932,
+     -73.42502
+    ],
+    [
+     -49.79349,
+     -73.42397
+    ],
+    [
+     -49.79369,
+     -73.42278
+    ],
+    [
+     -49.79361,
+     -73.4214
+    ],
+    [
+     -49.79365,
+     -73.42001
+    ],
+    [
+     -49.79386,
+     -73.41882
+    ],
+    [
+     -49.79411,
+     -73.41765
+    ],
+    [
+     -49.79445,
+     -73.41666
+    ],
+    [
+     -49.79489,
+     -73.4158
+    ],
+    [
+     -49.79524,
+     -73.41488
+    ],
+    [
+     -49.79549,
+     -73.41375
+    ],
+    [
+     -49.79588,
+     -73.41283
+    ],
+    [
+     -49.79646,
+     -73.41217
+    ],
+    [
+     -49.79713,
+     -73.41163
+    ],
+    [
+     -49.7978,
+     -73.41118
+    ],
+    [
+     -49.79855,
+     -73.41076
+    ],
+    [
+     -49.79941,
+     -73.41054
+    ],
+    [
+     -49.80034,
+     -73.41062
+    ],
+    [
+     -49.80112,
+     -73.41091
+    ],
+    [
+     -49.8018,
+     -73.41138
+    ],
+    [
+     -49.80239,
+     -73.41201
+    ],
+    [
+     -49.80281,
+     -73.41285
+    ],
+    [
+     -49.80306,
+     -73.414
+    ],
+    [
+     -49.80326,
+     -73.41525
+    ],
+    [
+     -49.80349,
+     -73.41645
+    ],
+    [
+     -49.80355,
+     -73.41795
+    ],
+    [
+     -49.80375,
+     -73.41913
+    ],
+    [
+     -49.80417,
+     -73.42008
+    ],
+    [
+     -49.80454,
+     -73.42097
+    ],
+    [
+     -49.80462,
+     -73.42229
+    ],
+    [
+     -49.80441,
+     -73.42348
+    ],
+    [
+     -49.80419,
+     -73.42467
+    ],
+    [
+     -49.80397,
+     -73.42579
+    ],
+    [
+     -49.80371,
+     -73.42691
+    ],
+    [
+     -49.80345,
+     -73.42803
+    ],
+    [
+     -49.80319,
+     -73.42915
+    ],
+    [
+     -49.80287,
+     -73.43017
+    ],
+    [
+     -49.80251,
+     -73.43111
+    ],
+    [
+     -49.80216,
+     -73.4321
+    ],
+    [
+     -49.80182,
+     -73.43308
+    ],
+    [
+     -49.80147,
+     -73.43407
+    ],
+    [
+     -49.80112,
+     -73.43505
+    ],
+    [
+     -49.80083,
+     -73.43617
+    ],
+    [
+     -49.80065,
+     -73.43736
+    ],
+    [
+     -49.80047,
+     -73.43862
+    ],
+    [
+     -49.80035,
+     -73.43994
+    ],
+    [
+     -49.80063,
+     -73.44107
+    ],
+    [
+     -49.80122,
+     -73.44165
+    ],
+    [
+     -49.80195,
+     -73.44204
+    ],
+    [
+     -49.80276,
+     -73.44234
+    ],
+    [
+     -49.80362,
+     -73.44248
+    ],
+    [
+     -49.80456,
+     -73.44257
+    ],
+    [
+     -49.80542,
+     -73.4427
+    ],
+    [
+     -49.80636,
+     -73.4428
+    ],
+    [
+     -49.80726,
+     -73.44286
+    ],
+    [
+     -49.80804,
+     -73.44317
+    ],
+    [
+     -49.80857,
+     -73.44391
+    ],
+    [
+     -49.809,
+     -73.4448
+    ],
+    [
+     -49.80946,
+     -73.44561
+    ],
+    [
+     -49.80991,
+     -73.44644
+    ],
+    [
+     -49.81021,
+     -73.44748
+    ],
+    [
+     -49.81022,
+     -73.44894
+    ],
+    [
+     -49.81029,
+     -73.45039
+    ],
+    [
+     -49.81066,
+     -73.45129
+    ],
+    [
+     -49.81121,
+     -73.452
+    ]
+   ],
+   "halb": 250,
+   "grad": 78,
+   "weit": 420,
+   "quelle": "Lage der Wandmitte aus Copernicus (Höhenlinie 2150 m). Die Wände sind laut den Berichten der Erstbegeher rund 1000 m hoch und fast senkrecht, in den groben Höhen sind sie über 500 m Breite verschmiert. Steilheit 78 Grad geschätzt"
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "ROUTE_CERRO_MURALLN_NORTH_PILLAR_FIRST_ASCENT_ROUTE|Fuß der Torre Ben": [
+   -49.79431,
+   -73.41418,
+   1876
+  ],
+  "ROUTE_CERRO_MURALLN_NORTH_PILLAR_FIRST_ASCENT_ROUTE|Kopf der Torre Ben (Biwak)": [
+   -49.79539,
+   -73.4145,
+   2156
+  ],
+  "ROUTE_CERRO_MURALLN_NORTH_PILLAR_FIRST_ASCENT_ROUTE|Oberer Pfeiler": [
+   -49.7958,
+   -73.41504,
+   2522
+  ],
+  "ROUTE_CERRO_MURALLN_EAST_FACE|Verschneite Schulter": [
+   -49.79996,
+   -73.40969,
+   1884
+  ],
+  "ROUTE_CERRO_MURALLN_EAST_FACE|Biwakband links unter der Gipfelwand": [
+   -49.79926,
+   -73.41131,
+   2470
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_LOST_WORLD|Felsstufen rechts des Pfeilers": [
+   -49.7835,
+   -73.4367,
+   1860
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_LOST_WORLD|Kopf des ersten Pfeilers": [
+   -49.78413,
+   -73.43681,
+   2183
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_LOST_WORLD|Steiler Felsteil des Hauptpfeilers": [
+   -49.78458,
+   -73.43958,
+   2431
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_GONE_WITH_THE_WIND|Einstieg des unteren Pfeilers": [
+   -49.78911,
+   -73.4286,
+   1630
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_GONE_WITH_THE_WIND|Kopf des unteren Pfeilers": [
+   -49.79141,
+   -73.42956,
+   2107
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_GONE_WITH_THE_WIND|Biwakband unter der Gipfelwand": [
+   -49.79226,
+   -73.4294,
+   2350
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_GONE_WITH_THE_WIND|Obere Kopfwand": [
+   -49.79371,
+   -73.43018,
+   2558
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_PILAR_DEL_SOL_NACIENTE|Einstieg am Pfeilerfuß": [
+   -49.8038,
+   -73.41422,
+   1650
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_PILAR_DEL_SOL_NACIENTE|Beginn der orangefarbenen Gipfelwand": [
+   -49.80306,
+   -73.41598,
+   2328
+  ],
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_PILAR_DEL_SOL_NACIENTE|Mixedstelle unter dem Pfeilerkopf": [
+   -49.80266,
+   -73.41648,
+   2483
+  ]
+ },
+ "orte_korrektur": {
+  "Torre Ben": {
+   "lat": -49.79539,
+   "lon": -73.4145,
+   "z": 2153
+  },
+  "Südostpfeiler": {
+   "lat": -49.80306,
+   "lon": -73.41598,
+   "z": 2329
+  }
+ },
+ "wegpunkte_grund": "Die Wände des Murallón sind steiler gestellt worden. Die geschätzten Punkte der Recherche liegen jetzt an der nächsten Stelle mit der beschriebenen Höhe, auf derselben Bergseite",
+ "offen_punkte": [
+  "Cerro Murallón: Kartenliste und OpenStreetMap legen den Gipfel auf den Westgipfel (2748 m im Höhenmodell). Der höchste Punkt im Höhenmodell liegt 2,1 km weiter östlich (2809 m), dort steht jetzt der Hauptgipfel mit 2831 m. Die Quellen sind sich nicht einig, ob die Routen von 1984 und 2017 den höchsten Punkt oder einen Vorgipfel im Osten erreicht haben",
+  "Die Wände des Murallón sind im Höhenmodell zu flach (rund 57 Grad). Sie sind entlang der Wandmitte auf 78 Grad gestellt, die Steilheit ist geschätzt. Die Wand ist im Bild weiß, weil das Gletscherarchiv sie als Eis führt, in Wahrheit ist es Fels mit Raueis",
+  "Alle Wegpunkte und Lager der Recherche sind geschätzt. Am Murallón liegen 15 Wandpunkte jetzt an der nächsten Stelle mit der beschriebenen Höhe, auf derselben Bergseite",
+  "Die Grenze ist von Hand gesetzt und läuft im Osten auf dem Upsala-Gletscher rund 2 km über den Kasten der Kartenliste hinaus, weil der Felsstock östlich des Murallón sonst mitten durchgeschnitten würde. Fläche 577 km² statt 507 km²",
+  "Der Südgipfel des Riso Patrón heißt in OpenStreetMap Cerro Verdugo. Gestein an Riso Patrón und Don Bosco ist nicht belegt, angenommen ist brüchiger Granit",
+  "Schneegrenze 1200 m und Baumgrenze 700 m sind aus dem Wissen über die Gegend angesetzt, nicht nachgeschlagen"
+ ]
+}

@@ -1,0 +1,1366 @@
+{
+ "nr": 78,
+ "name": "Banff und Bow Valley",
+ "ordner": "massiv_78_banff_und_bow_valley",
+ "stueck": "81.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  78,
+  79
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2300,
+ "schneegrenze": 2850,
+ "hauptwind_grad": 282,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Mount Louis",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umkreis": [
+     51.21542,
+     -115.67957,
+     330
+    ]
+   },
+   {
+    "name": "Yamnuska Südwand",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umkreis": [
+     51.1236,
+     -115.1165,
+     420
+    ]
+   },
+   {
+    "name": "Rundle Ostende, Ostwand",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umkreis": [
+     51.0786,
+     -115.4176,
+     330
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Rundle",
+   "lat": 51.14873,
+   "lon": -115.49424,
+   "z": 2949,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_RUNDLE",
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Louis",
+   "lat": 51.21542,
+   "lon": -115.67957,
+   "z": 2682,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LOUIS",
+   "suche_m": 150
+  },
+  {
+   "name": "Yamnuska",
+   "lat": 51.12413,
+   "lon": -115.11834,
+   "z": 2240,
+   "id": "NEU|Bow Valley|Yamnuska",
+   "suche_m": 60
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze": {
+  "prom": 100,
+  "dazu": [
+   [
+    51.2421,
+    -115.4215
+   ],
+   [
+    51.2052,
+    -115.3841
+   ],
+   [
+    51.1612,
+    -115.2557
+   ],
+   [
+    51.1712,
+    -115.272
+   ],
+   [
+    51.1483,
+    -115.4942
+   ],
+   [
+    51.1428,
+    -115.322
+   ],
+   [
+    51.2188,
+    -115.6981
+   ],
+   [
+    51.1098,
+    -115.4543
+   ],
+   [
+    51.2009,
+    -115.6909
+   ],
+   [
+    51.1577,
+    -115.2893
+   ],
+   [
+    51.1562,
+    -115.1928
+   ],
+   [
+    51.0844,
+    -115.4295
+   ],
+   [
+    51.0981,
+    -115.258
+   ],
+   [
+    51.1187,
+    -115.2277
+   ],
+   [
+    51.1559,
+    -115.3331
+   ],
+   [
+    51.0877,
+    -115.2674
+   ],
+   [
+    51.1413,
+    -115.1728
+   ],
+   [
+    51.124,
+    -115.2596
+   ],
+   [
+    51.2063,
+    -115.6701
+   ],
+   [
+    51.0903,
+    -115.2211
+   ],
+   [
+    51.1537,
+    -115.2379
+   ],
+   [
+    51.1142,
+    -115.143
+   ],
+   [
+    51.145,
+    -115.1508
+   ],
+   [
+    51.1472,
+    -115.1327
+   ],
+   [
+    51.1243,
+    -115.1194
+   ],
+   [
+    51.2019,
+    -115.6342
+   ],
+   [
+    51.2004,
+    -115.5776
+   ],
+   [
+    51.0747,
+    -115.1574
+   ],
+   [
+    51.2362,
+    -115.4037
+   ],
+   [
+    51.1246,
+    -115.4693
+   ],
+   [
+    51.1774,
+    -115.5538
+   ]
+  ],
+  "weg": []
+ },
+ "gipfel_heben": true,
+ "tuerme": [
+  {
+   "name": "Mount Louis",
+   "lat": 51.21542,
+   "lon": -115.67957,
+   "z": 2682,
+   "flanke": 70,
+   "grat_m": 40,
+   "grat_grad": 50
+  }
+ ],
+ "formen": [
+  {
+   "name": "Yamnuska Südwand",
+   "linie": [
+    [
+     51.12137,
+     -115.12244
+    ],
+    [
+     51.12142,
+     -115.12205
+    ],
+    [
+     51.12156,
+     -115.12152
+    ],
+    [
+     51.12182,
+     -115.12094
+    ],
+    [
+     51.12214,
+     -115.12035
+    ],
+    [
+     51.12245,
+     -115.11977
+    ],
+    [
+     51.1227,
+     -115.11919
+    ],
+    [
+     51.12288,
+     -115.11861
+    ],
+    [
+     51.12303,
+     -115.11803
+    ],
+    [
+     51.12322,
+     -115.11745
+    ],
+    [
+     51.12347,
+     -115.11687
+    ],
+    [
+     51.12373,
+     -115.11629
+    ],
+    [
+     51.12395,
+     -115.11571
+    ],
+    [
+     51.12412,
+     -115.11513
+    ],
+    [
+     51.12428,
+     -115.11455
+    ],
+    [
+     51.12446,
+     -115.11397
+    ],
+    [
+     51.12467,
+     -115.11339
+    ],
+    [
+     51.12486,
+     -115.11281
+    ],
+    [
+     51.125,
+     -115.11223
+    ],
+    [
+     51.12512,
+     -115.11166
+    ],
+    [
+     51.12526,
+     -115.11108
+    ],
+    [
+     51.12543,
+     -115.1105
+    ],
+    [
+     51.12563,
+     -115.10993
+    ],
+    [
+     51.12586,
+     -115.1094
+    ]
+   ],
+   "halb": 75,
+   "grad": 77,
+   "weit": 190,
+   "quelle": "Lage aus Copernicus, Sentinel-2 und OpenStreetMap, Steilheit aus der Recherche (70 bis 90 Grad, Mittel geschätzt)"
+  },
+  {
+   "name": "Rundle Ostende, Ostwand",
+   "linie": [
+    [
+     51.0741,
+     -115.41939
+    ],
+    [
+     51.07434,
+     -115.41933
+    ],
+    [
+     51.07468,
+     -115.41925
+    ],
+    [
+     51.07503,
+     -115.41911
+    ],
+    [
+     51.07539,
+     -115.41884
+    ],
+    [
+     51.07574,
+     -115.41847
+    ],
+    [
+     51.0761,
+     -115.41811
+    ],
+    [
+     51.07645,
+     -115.41785
+    ],
+    [
+     51.07681,
+     -115.41769
+    ],
+    [
+     51.07717,
+     -115.41759
+    ],
+    [
+     51.07753,
+     -115.41755
+    ],
+    [
+     51.07789,
+     -115.41753
+    ],
+    [
+     51.07825,
+     -115.41752
+    ],
+    [
+     51.07861,
+     -115.4175
+    ],
+    [
+     51.07897,
+     -115.41749
+    ],
+    [
+     51.07933,
+     -115.41748
+    ],
+    [
+     51.07969,
+     -115.41746
+    ],
+    [
+     51.08004,
+     -115.41743
+    ],
+    [
+     51.0804,
+     -115.41736
+    ],
+    [
+     51.08076,
+     -115.41727
+    ],
+    [
+     51.08112,
+     -115.41719
+    ],
+    [
+     51.08148,
+     -115.41709
+    ],
+    [
+     51.08183,
+     -115.41696
+    ],
+    [
+     51.08216,
+     -115.41685
+    ]
+   ],
+   "halb": 75,
+   "grad": 75,
+   "weit": 190,
+   "quelle": "Lage aus Copernicus und Sentinel-2, Steilheit aus der Recherche (65 bis 90 Grad, Mittel geschätzt)"
+  }
+ ],
+ "grat_nachformen": [
+  {
+   "name": "Mount Louis Nordostgrat",
+   "punkte": [
+    [
+     51.21542,
+     -115.67957,
+     2680
+    ],
+    [
+     51.216009,
+     -115.678912,
+     2590
+    ],
+    [
+     51.217187,
+     -115.677596,
+     2270
+    ]
+   ],
+   "flanke": 62,
+   "rau": 0.03
+  },
+  {
+   "name": "Mount Louis Ostgrat",
+   "punkte": [
+    [
+     51.21542,
+     -115.67957,
+     2680
+    ],
+    [
+     51.215439,
+     -115.67871,
+     2605
+    ],
+    [
+     51.215495,
+     -115.67613,
+     2290
+    ]
+   ],
+   "flanke": 62,
+   "rau": 0.03
+  },
+  {
+   "name": "Mount Louis Südostseite",
+   "punkte": [
+    [
+     51.21542,
+     -115.67957,
+     2680
+    ],
+    [
+     51.214721,
+     -115.678455,
+     2520
+    ],
+    [
+     51.213831,
+     -115.677035,
+     2290
+    ]
+   ],
+   "flanke": 56,
+   "rau": 0.03
+  },
+  {
+   "name": "Mount Louis Südrippe",
+   "punkte": [
+    [
+     51.21542,
+     -115.67957,
+     2680
+    ],
+    [
+     51.214614,
+     -115.679458,
+     2545
+    ],
+    [
+     51.214166,
+     -115.679395,
+     2470
+    ]
+   ],
+   "flanke": 64,
+   "rau": 0.03
+  },
+  {
+   "name": "Mount Louis Südwestgrat",
+   "punkte": [
+    [
+     51.21542,
+     -115.67957,
+     2680
+    ],
+    [
+     51.214849,
+     -115.680582,
+     2535
+    ],
+    [
+     51.214037,
+     -115.682021,
+     2475
+    ]
+   ],
+   "flanke": 64,
+   "rau": 0.03
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "Gipfel Yamnuska": [
+   51.12413,
+   -115.11834,
+   2240
+  ],
+  "Gipfel Westende": [
+   51.14873,
+   -115.49424,
+   2949
+  ]
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_LOUIS_KAIN_ROUTE": {
+   "punkte": [
+    [
+     "Fuß der Nordostplatten",
+     51.216369,
+     -115.676721,
+     2300
+    ],
+    [
+     "Untere Nordostplatten",
+     51.215976,
+     -115.677376,
+     2353
+    ],
+    [
+     "Abseilstelle am Ostgrat",
+     51.21545,
+     -115.678208,
+     2539
+    ],
+    [
+     "Querung auf der Südostseite",
+     51.215137,
+     -115.678392,
+     2527
+    ],
+    [
+     "Fuß der Perren Risse",
+     51.215243,
+     -115.679038,
+     2602
+    ],
+    [
+     "Ausstieg der Perren Risse",
+     51.215398,
+     -115.679372,
+     2673
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2353,
+    2539,
+    2527,
+    2602,
+    2673
+   ]
+  },
+  "ROUTE_MOUNT_LOUIS_GMOSER_ROUTE": {
+   "punkte": [
+    [
+     "Platten westlich des Südostgrats",
+     51.213469,
+     -115.67739,
+     2296
+    ],
+    [
+     "Unter dem Verschneidungssystem",
+     51.213947,
+     -115.677925,
+     2343
+    ],
+    [
+     "Linke Verschneidung",
+     51.214343,
+     -115.678275,
+     2459
+    ],
+    [
+     "Querung auf der Südostseite",
+     51.214871,
+     -115.678526,
+     2530
+    ],
+    [
+     "Fuß der Perren Risse",
+     51.215243,
+     -115.679038,
+     2602
+    ],
+    [
+     "Ausstieg der Perren Risse",
+     51.215398,
+     -115.679372,
+     2673
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2343,
+    2459,
+    2530,
+    2602,
+    2673
+   ]
+  },
+  "MM_NEU_MOUNT_LOUIS_GARGOYLE": {
+   "punkte": [
+    [
+     "Einsamer Baum über dem Zustieg",
+     51.214332,
+     -115.676681,
+     2297
+    ],
+    [
+     "Gelbes Dach",
+     51.214657,
+     -115.677375,
+     2389
+    ],
+    [
+     "Lange Verschneidung links",
+     51.214829,
+     -115.677797,
+     2450
+    ],
+    [
+     "Schlucht zum Ostgrat",
+     51.215121,
+     -115.678448,
+     2528
+    ],
+    [
+     "Fuß der Perren Risse",
+     51.215243,
+     -115.679038,
+     2602
+    ],
+    [
+     "Ausstieg der Perren Risse",
+     51.215398,
+     -115.679372,
+     2673
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2389,
+    2450,
+    2528,
+    2602,
+    2673
+   ]
+  },
+  "ROUTE_MOUNT_LOUIS_KOR_FULLER_ROUTE": {
+   "punkte": [
+    [
+     "Schuttkegel unter der Südostwand",
+     51.213497,
+     -115.678573,
+     2362
+    ],
+    [
+     "Linke Verschneidung unter dem Dach",
+     51.213959,
+     -115.678857,
+     2401
+    ],
+    [
+     "Gemeinsame Rippe der Südwand",
+     51.214349,
+     -115.67936,
+     2492
+    ],
+    [
+     "Obere Südrippe",
+     51.214787,
+     -115.679355,
+     2555
+    ],
+    [
+     "Fuß der Perren Risse",
+     51.215243,
+     -115.679038,
+     2602
+    ],
+    [
+     "Ausstieg der Perren Risse",
+     51.215398,
+     -115.679372,
+     2673
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2401,
+    2492,
+    2555,
+    2602,
+    2673
+   ]
+  },
+  "ROUTE_MOUNT_LOUIS_GREENWOOD_MACKAY_ROUTE": {
+   "punkte": [
+    [
+     "Fuß der Südwandrippe",
+     51.213309,
+     -115.679688,
+     2403
+    ],
+    [
+     "Untere Südrippe",
+     51.213847,
+     -115.67957,
+     2430
+    ],
+    [
+     "Gemeinsame Rippe der Südwand",
+     51.214349,
+     -115.67936,
+     2492
+    ],
+    [
+     "Obere Südrippe",
+     51.214787,
+     -115.679355,
+     2555
+    ],
+    [
+     "Fuß der Perren Risse",
+     51.215243,
+     -115.679038,
+     2602
+    ],
+    [
+     "Ausstieg der Perren Risse",
+     51.215398,
+     -115.679372,
+     2673
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2430,
+    2492,
+    2555,
+    2602,
+    2673
+   ]
+  },
+  "ROUTE_MOUNT_LOUIS_HOMAGE_TO_THE_SPIDER": {
+   "punkte": [
+    [
+     "Sattel am Nordende",
+     51.21694,
+     -115.677229,
+     2245
+    ],
+    [
+     "Fuß der großen Verschneidung",
+     51.216636,
+     -115.677761,
+     2337
+    ],
+    [
+     "Verschneidung nach der Rinne",
+     51.216302,
+     -115.678347,
+     2494
+    ],
+    [
+     "Mittelalterliche Gasse",
+     51.215908,
+     -115.678983,
+     2599
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2337,
+    2494,
+    2599
+   ]
+  },
+  "ROUTE_MOUNT_LOUIS_DIAMOND_FACE": {
+   "punkte": [
+    [
+     "Fuß der Nordostplatten",
+     51.216369,
+     -115.676721,
+     2300
+    ],
+    [
+     "Untere Nordostplatten",
+     51.215976,
+     -115.677376,
+     2353
+    ],
+    [
+     "Band unter dem Diamanten",
+     51.215797,
+     -115.678081,
+     2492
+    ],
+    [
+     "Mitte des Diamanten",
+     51.215588,
+     -115.678633,
+     2584
+    ],
+    [
+     "Spitze des Diamanten",
+     51.215509,
+     -115.679134,
+     2661
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2353,
+    2492,
+    2584,
+    2661
+   ]
+  },
+  "MM_NEU_MOUNT_LOUIS_THE_SHINING": {
+   "punkte": [
+    [
+     "Fuß der Nordostplatten",
+     51.216369,
+     -115.676721,
+     2300
+    ],
+    [
+     "Untere Nordostplatten",
+     51.215976,
+     -115.677376,
+     2353
+    ],
+    [
+     "Band unter dem Diamanten",
+     51.215893,
+     -115.678152,
+     2489
+    ],
+    [
+     "Zentrum der Diamantwand",
+     51.215753,
+     -115.678752,
+     2563
+    ],
+    [
+     "Oberkante der Diamantplatte",
+     51.215597,
+     -115.679208,
+     2666
+    ],
+    [
+     "Gipfel Mount Louis",
+     51.21542,
+     -115.67957,
+     2682
+    ]
+   ],
+   "enden": [
+    2353,
+    2489,
+    2563,
+    2666
+   ]
+  },
+  "MM_NEU_YAMNUSKA_GRILLMAIR_CHIMNEYS": {
+   "punkte": [
+    [
+     "Einstieg unter der abgesetzten Felsnadel",
+     51.123011,
+     -115.1171,
+     1848
+    ],
+    [
+     "Kamin hinter der Nadel",
+     51.123335,
+     -115.1171,
+     1968
+    ],
+    [
+     "Kamin mit Klemmblock",
+     51.123443,
+     -115.1171,
+     2020
+    ],
+    [
+     "Schuttband",
+     51.123578,
+     -115.1171,
+     2081
+    ],
+    [
+     "Ausstieg durch das Loch am Grat",
+     51.123739,
+     -115.1171,
+     2143
+    ]
+   ],
+   "enden": [
+    1968,
+    2020,
+    2081
+   ]
+  },
+  "MM_NEU_YAMNUSKA_CALGARY_ROUTE": {
+   "punkte": [
+    [
+     "Fuß der alten Kaminrinne",
+     51.122164,
+     -115.1196,
+     1870
+    ],
+    [
+     "Unterer Kamin",
+     51.122478,
+     -115.1196,
+     1976
+    ],
+    [
+     "Obere Verschneidung",
+     51.122676,
+     -115.1196,
+     2097
+    ],
+    [
+     "Ausstieg der Calgary Route",
+     51.122892,
+     -115.1196,
+     2167
+    ],
+    [
+     "Gipfel Yamnuska",
+     51.12413,
+     -115.11834,
+     2233
+    ]
+   ],
+   "enden": [
+    1976,
+    2097,
+    2167
+   ]
+  },
+  "MM_NEU_YAMNUSKA_DIRETTISSIMA": {
+   "punkte": [
+    [
+     "Einstieg am großen Block über dem Schuttkegel",
+     51.122626,
+     -115.1182,
+     1854
+    ],
+    [
+     "Verschneidung mit Dächern",
+     51.122896,
+     -115.1182,
+     1953
+    ],
+    [
+     "Quergang unter dem Dach",
+     51.123013,
+     -115.1182,
+     2020
+    ],
+    [
+     "Großer Klemmblock",
+     51.123157,
+     -115.1182,
+     2094
+    ],
+    [
+     "Ausstieg am Gipfelgrat",
+     51.123355,
+     -115.1182,
+     2168
+    ],
+    [
+     "Gipfel Yamnuska",
+     51.12413,
+     -115.11834,
+     2233
+    ]
+   ],
+   "enden": [
+    1953,
+    2020,
+    2094,
+    2168
+   ]
+  },
+  "MM_NEU_YAMNUSKA_KAHL_WALL": {
+   "punkte": [
+    [
+     "Einstieg am Ende des Kletterwegs",
+     51.123321,
+     -115.1164,
+     1850
+    ],
+    [
+     "Kamin der Kahl Wand",
+     51.123564,
+     -115.1164,
+     1925
+    ],
+    [
+     "Platten unter dem Dach",
+     51.123699,
+     -115.1164,
+     1994
+    ],
+    [
+     "Obere Verschneidung",
+     51.123825,
+     -115.1164,
+     2061
+    ],
+    [
+     "Ausstieg der Kahl Wand",
+     51.124049,
+     -115.1164,
+     2150
+    ]
+   ],
+   "enden": [
+    1925,
+    1994,
+    2061
+   ]
+  },
+  "MM_NEU_YAMNUSKA_FORBIDDEN_CORNER": {
+   "punkte": [
+    [
+     "Einstieg rechts vom klotzigen Pfeiler",
+     51.123681,
+     -115.1154,
+     1847
+    ],
+    [
+     "Große Ecke",
+     51.123888,
+     -115.1154,
+     1908
+    ],
+    [
+     "Querung mit Felsnadel",
+     51.124041,
+     -115.1154,
+     1997
+    ],
+    [
+     "Obere Ecke",
+     51.124185,
+     -115.1154,
+     2084
+    ],
+    [
+     "Ausstieg der Forbidden Corner",
+     51.124409,
+     -115.1154,
+     2141
+    ]
+   ],
+   "enden": [
+    1908,
+    1997,
+    2084
+   ]
+  },
+  "MM_NEU_YAMNUSKA_RED_SHIRT": {
+   "punkte": [
+    [
+     "Einstieg in der rechts offenen Ecke",
+     51.124091,
+     -115.114,
+     1839
+    ],
+    [
+     "Kamin in V Form",
+     51.124289,
+     -115.114,
+     1882
+    ],
+    [
+     "Erster langer Quergang",
+     51.124424,
+     -115.114,
+     1955
+    ],
+    [
+     "Oberer Quergang",
+     51.124577,
+     -115.114,
+     2036
+    ],
+    [
+     "Ausstieg der Red Shirt Route",
+     51.124819,
+     -115.114,
+     2084
+    ]
+   ],
+   "enden": [
+    1882,
+    1955,
+    2036
+   ]
+  },
+  "MM_NEU_MOUNT_RUNDLE_REPROBATE": {
+   "punkte": [
+    [
+     "Fuß von Reprobate",
+     51.0772,
+     -115.416929,
+     1992
+    ],
+    [
+     "Unterer Teil von Reprobate",
+     51.0772,
+     -115.417344,
+     2102
+    ],
+    [
+     "Große Verschneidung",
+     51.0772,
+     -115.417715,
+     2251
+    ],
+    [
+     "Ausstieg von Reprobate",
+     51.0772,
+     -115.418273,
+     2348
+    ],
+    [
+     "Ostgipfel des Rundle",
+     51.08067,
+     -115.42108,
+     2543
+    ]
+   ],
+   "enden": [
+    2102,
+    2251,
+    2348
+   ]
+  },
+  "MM_NEU_MOUNT_RUNDLE_THE_ALT_LEFT": {
+   "punkte": [
+    [
+     "Fuß von The Alt-Left",
+     51.0762,
+     -115.417378,
+     1976
+    ],
+    [
+     "Unterer Teil von The Alt-Left",
+     51.0762,
+     -115.41785,
+     2096
+    ],
+    [
+     "Technische Verschneidung",
+     51.0762,
+     -115.418136,
+     2221
+    ],
+    [
+     "Ausstieg von The Alt-Left",
+     51.0762,
+     -115.418722,
+     2312
+    ],
+    [
+     "Ostgipfel des Rundle",
+     51.08067,
+     -115.42108,
+     2543
+    ]
+   ],
+   "enden": [
+    2096,
+    2221,
+    2312
+   ]
+  },
+  "MM_NEU_MOUNT_RUNDLE_DROPOUT": {
+   "punkte": [
+    [
+     "Fuß von Dropout",
+     51.0804,
+     -115.416702,
+     2007
+    ],
+    [
+     "Unterer Teil von Dropout",
+     51.0804,
+     -115.417146,
+     2108
+    ],
+    [
+     "Überhang mit breitem Riss",
+     51.0804,
+     -115.41766,
+     2299
+    ],
+    [
+     "Ausstieg von Dropout",
+     51.0804,
+     -115.418046,
+     2393
+    ],
+    [
+     "Ostgipfel des Rundle",
+     51.08067,
+     -115.42108,
+     2543
+    ]
+   ],
+   "enden": [
+    2108,
+    2299,
+    2393
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lage nach Führerbeschreibungen (SummitPost, Mountain Project, Gripped), Satellitenbild und OpenStreetMap",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "osm_ohne": [
+  "East End of Rundle Route",
+  "EEOR Ridge Scramble Route",
+  "Mount Rundle Traverse Route",
+  "Rundle Traverse Route",
+  "Mount Rundle Route",
+  "Yamnuska Traverse Trail",
+  "Old Yamnuska Traverse Trail",
+  "Mount Cory Route",
+  "Mount Edith Route",
+  "Mount Edith South Peak Route",
+  "Mount Edith Centre Peak Route",
+  "Mount Edith Descent Route"
+ ],
+ "wege_bis_z": 2216,
+ "offen_punkte": [
+  "Grenze: Die Karte umfasst die drei Ziele und das Gelände dazwischen (Mount Rundle, Mount Cory und Mount Louis, Mount Norquay, Tunnel Mountain, Mount Girouard bis Grotto Mountain und Yamnuska). Der Rand liegt in den Tälern von Bow River, Spray River und Lake Minnewanka. Zwischen Mount Louis und dem Kamm nach Norden kreuzt er einen Sattel auf rund 2550 m, einen tieferen gibt es dort nicht.",
+  "Höhen: Nur das Bow Valley hat genaue Laserhöhen von Kanada (28 % der Fläche). Alle drei Gipfel und ihre Kletterwände liegen außerhalb und kommen aus 30 m groben Höhen.",
+  "Mount Louis fehlt in den groben Höhen fast ganz (2.465 statt 2.682 m). Der Turm mit seinen Graten ist nach Beschreibung und Satellitenbild nachgeformt, seine genaue Form ist geschätzt.",
+  "Yamnuska Südwand und Ostwand am Ostende des Mount Rundle sind aus den groben Höhen auf 77 und 75 Grad geschärft. Lage und Höhe der Wände sind gemessen, die Steilheit ist aus der Recherche geschätzt.",
+  "Höchster Punkt des Mount Rundle: Die Recherche setzt das Ziel auf das Westende (2.949 m). Der Kamm 3 km weiter südöstlich ist nach den Höhendaten mit 2.998 m höher, auch Wikipedia nennt den dritten Gipfel als höchsten. Ziel und Routen bleiben am Westende, der höhere Gipfel steht als Nebengipfel in der Karte.",
+  "Gipfelhöhe am Westende: Die groben Höhen zeigen 2.898 m, angehoben auf 2.949 m.",
+  "Gipfel der Yamnuska: Der Punkt liegt 60 m nordwestlich der Angabe in der Landkarte auf der höchsten Stelle der groben Höhen, angehoben von 2.208 auf 2.240 m.",
+  "Gestein: Kalk der Rundle-Gruppe (https://en.wikipedia.org/wiki/Rundle_Group) und nach der Recherche. Brüchig überall, normal fest an Mount Louis, in der Yamnuska Südwand und in der Ostwand am Ostende. Die Umrisse dieser Bereiche sind geschätzt. Der weichere Untergrund im Vorland östlich der Yamnuska ist nicht getrennt.",
+  "Baumgrenze 2300 m und Schneegrenze 2850 m sind geschätzt. Gletscher gibt es in der Karte nicht.",
+  "Mount Louis, Lage der Routen: nach https://gripped.com/?p=25783, https://www.mountainproject.com/route/110824105/the-kain-route und https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664. Reihenfolge an der Südseite von West nach Ost Greenwood und MacKay, Kor und Fuller, Gmoser, Gargoyle. Die genaue Linie in der Wand bleibt geschätzt.",
+  "Gargoyle: In der Recherche westlich der Gmoser Route, liegt nach der Beschreibung östlich davon und ist versetzt.",
+  "The Alt-Left: In der Recherche nördlich von Reprobate. Nach https://gripped.com/?p=22696 beginnt sie bei True Grit, das südlich von Reprobate liegt, deshalb nach Süden versetzt.",
+  "Abstieg vom Mount Louis: In Wahrheit wird nach Westen und Südwesten abgeseilt (https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664). Die Recherche nennt keine Linie, deshalb steht der Abstieg als Verweis auf die Kain Route.",
+  "Wege über 2216 m und die Kletterwege an Mount Rundle, Mount Cory, Mount Edith und auf dem Kamm der Yamnuska gelten nicht als Wanderweg, weil sie leichte Kletterstellen haben. Dadurch endet auch der Wanderweg zum Cory Pass kurz unter dem Pass."
+ ]
+}

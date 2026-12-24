@@ -1,0 +1,5742 @@
+{
+ "nr": 99,
+ "name": "Central Tien Shan",
+ "ordner": "massiv_99_central_tien_shan",
+ "stueck": "124.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  99
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32644,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 3000,
+ "schneegrenze": 4500,
+ "hauptwind_grad": 269,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": [],
+  "text": "Geschätzt, keine geologische Karte. Marmor am Khan Tengri und an der Marmorwand nach der Recherche, am Pobeda dunkle geschichtete und umgewandelte Gesteine angenommen",
+  "gebiete": [
+   {
+    "name": "Marmor am Khan Tengri",
+    "gestein": "Marmor",
+    "fest": 2,
+    "umkreis": [
+     42.211,
+     80.175,
+     4300
+    ]
+   },
+   {
+    "name": "Tengri-Tag östlich davon",
+    "gestein": "Marmor",
+    "fest": 1,
+    "umkreis": [
+     42.216,
+     80.245,
+     4500
+    ]
+   },
+   {
+    "name": "Marmorwand und Karlytau",
+    "gestein": "Marmor",
+    "fest": 1,
+    "umkreis": [
+     42.281,
+     80.265,
+     5000
+    ]
+   },
+   {
+    "name": "Marmorplatten am Südgrat der Topografen",
+    "gestein": "Marmor",
+    "fest": 1,
+    "umkreis": [
+     42.036,
+     80.252,
+     1700
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Jengish Chokusu",
+   "lat": 42.035225,
+   "lon": 80.128029,
+   "z": 7439,
+   "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_JENGISH_CHOKUSU",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 84 m neben der Kartenliste"
+  },
+  {
+   "name": "Khan Tengri",
+   "lat": 42.211115,
+   "lon": 80.176132,
+   "z": 7010,
+   "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_KHAN_TENGRI",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 94 m neben der Kartenliste"
+  },
+  {
+   "name": "Military Topographers Peak",
+   "lat": 42.053199,
+   "lon": 80.249959,
+   "z": 6873,
+   "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MILITARY_TOPOGRAPHERS_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  },
+  {
+   "name": "Marble Wall",
+   "lat": 42.281902,
+   "lon": 80.268841,
+   "z": 6146,
+   "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MARBLE_WALL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 28 m neben der Kartenliste"
+  },
+  {
+   "name": "Chapaev Peak",
+   "lat": 42.198572,
+   "lon": 80.136082,
+   "z": 6371,
+   "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_CHAPAEV_PEAK",
+   "suche_m": 200,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 106 m neben der Kartenliste"
+  },
+  {
+   "name": "Gorky Peak",
+   "lat": 42.185943,
+   "lon": 80.086967,
+   "z": 6050,
+   "id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_GORKY_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 72 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Khan Tengri, Ostwand 2": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  143
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "hoehen_name": "NASA HMA 8 m (Kachel 143, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "gras_bis": 3800,
+ "grenze_punkte": [
+  {
+   "name": "Nördlicher Inyltschek unten",
+   "lat": 42.24,
+   "lon": 80.055,
+   "art": "tal"
+  },
+  {
+   "name": "Nördlicher Inyltschek Nordrand",
+   "lat": 42.249,
+   "lon": 80.1,
+   "art": "tal"
+  },
+  {
+   "name": "Nördlicher Inyltschek Nordbucht",
+   "lat": 42.255,
+   "lon": 80.155,
+   "art": "tal"
+  },
+  {
+   "name": "Nördlicher Inyltschek oben",
+   "lat": 42.262,
+   "lon": 80.195,
+   "art": "tal"
+  },
+  {
+   "name": "Becken westlich der Marmorwand",
+   "lat": 42.273,
+   "lon": 80.222,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel westlich des Karlytau",
+   "lat": 42.285,
+   "lon": 80.222,
+   "art": "pass"
+  },
+  {
+   "name": "Bajankol Westast",
+   "lat": 42.3,
+   "lon": 80.225,
+   "art": "tal"
+  },
+  {
+   "name": "Bajankol unten",
+   "lat": 42.322,
+   "lon": 80.238,
+   "art": "tal"
+  },
+  {
+   "name": "Bajankol Ost",
+   "lat": 42.32294,
+   "lon": 80.25726,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel am Pogranitschnik",
+   "lat": 42.31494,
+   "lon": 80.27313,
+   "art": "pass"
+  },
+  {
+   "name": "Ostgletscher Nord",
+   "lat": 42.30787,
+   "lon": 80.29505,
+   "art": "tal"
+  },
+  {
+   "name": "Ostgletscher",
+   "lat": 42.285,
+   "lon": 80.318,
+   "art": "tal"
+  },
+  {
+   "name": "Ostbecken",
+   "lat": 42.252,
+   "lon": 80.305,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel 5370",
+   "lat": 42.2222,
+   "lon": 80.2938,
+   "art": "pass"
+  },
+  {
+   "name": "Becken östlich des Inyltschekpasses",
+   "lat": 42.2,
+   "lon": 80.287,
+   "art": "tal"
+  },
+  {
+   "name": "Hang östlich Sorge",
+   "lat": 42.17,
+   "lon": 80.297,
+   "art": "tal"
+  },
+  {
+   "name": "Chrischtschaty-Pass",
+   "lat": 42.1482,
+   "lon": 80.2725,
+   "art": "pass"
+  },
+  {
+   "name": "Südlicher Inyltschek Ostarm",
+   "lat": 42.143,
+   "lon": 80.235,
+   "art": "tal"
+  },
+  {
+   "name": "Südlicher Inyltschek Oberlauf",
+   "lat": 42.1101,
+   "lon": 80.21379,
+   "art": "tal"
+  },
+  {
+   "name": "Becken nördlich der Topografen",
+   "lat": 42.088,
+   "lon": 80.222,
+   "art": "tal"
+  },
+  {
+   "name": "Firnbecken unter Nagel",
+   "lat": 42.083,
+   "lon": 80.25,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel 6050",
+   "lat": 42.0846,
+   "lon": 80.2712,
+   "art": "pass"
+  },
+  {
+   "name": "Tugbeltschi oben",
+   "lat": 42.075,
+   "lon": 80.31,
+   "art": "tal"
+  },
+  {
+   "name": "Tugbeltschi",
+   "lat": 42.04,
+   "lon": 80.325,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel 4970",
+   "lat": 42.0141,
+   "lon": 80.3064,
+   "art": "pass"
+  },
+  {
+   "name": "Tschonteren",
+   "lat": 42.0,
+   "lon": 80.27,
+   "art": "tal"
+  },
+  {
+   "name": "Tschonteren unten",
+   "lat": 41.985,
+   "lon": 80.24,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel am Pik Wisbor",
+   "lat": 41.998,
+   "lon": 80.213,
+   "art": "pass"
+  },
+  {
+   "name": "Südostgletscher",
+   "lat": 41.995,
+   "lon": 80.18,
+   "art": "tal"
+  },
+  {
+   "name": "Südgletscher",
+   "lat": 41.985,
+   "lon": 80.155,
+   "art": "tal"
+  },
+  {
+   "name": "Südsporn",
+   "lat": 41.985,
+   "lon": 80.14,
+   "art": "pass"
+  },
+  {
+   "name": "Südwestgletscher Ost",
+   "lat": 41.99,
+   "lon": 80.115,
+   "art": "tal"
+  },
+  {
+   "name": "Südwestgletscher",
+   "lat": 42.01,
+   "lon": 80.085,
+   "art": "tal"
+  },
+  {
+   "name": "Südwestgletscher West",
+   "lat": 42.022,
+   "lon": 80.055,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel 6170",
+   "lat": 42.0483,
+   "lon": 80.0264,
+   "art": "pass"
+  },
+  {
+   "name": "Dikij-Gletscher oben",
+   "lat": 42.062,
+   "lon": 80.035,
+   "art": "tal"
+  },
+  {
+   "name": "Dikij-Gletscher",
+   "lat": 42.1,
+   "lon": 80.055,
+   "art": "tal"
+  },
+  {
+   "name": "Dikij-Gletscher unten",
+   "lat": 42.137,
+   "lon": 80.05,
+   "art": "tal"
+  },
+  {
+   "name": "Südlicher Inyltschek unten",
+   "lat": 42.155,
+   "lon": 80.04,
+   "art": "tal"
+  },
+  {
+   "name": "Hubschrauberpass",
+   "lat": 42.1846,
+   "lon": 80.0593,
+   "art": "pass"
+  },
+  {
+   "name": "Nordtal am Gussew",
+   "lat": 42.215,
+   "lon": 80.062,
+   "art": "tal"
+  }
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Pik Jewgeni Abalakow",
+   "lat": 42.2017074,
+   "lon": 80.1145684,
+   "z": 5940,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Petka (Tschapajew Nord)",
+   "lat": 42.2172989,
+   "lon": 80.1465457,
+   "z": 6120,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Aktau",
+   "lat": 42.112,
+   "lon": 80.159,
+   "z": 6181,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Rapassow West",
+   "lat": 42.0650453,
+   "lon": 80.2843738,
+   "z": 6810,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Rapassow",
+   "lat": 42.0620384,
+   "lon": 80.2923024,
+   "z": 6814,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Rapassow Mitte",
+   "lat": 42.0543475,
+   "lon": 80.2933324,
+   "z": 6710,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Rapassow Süd",
+   "lat": 42.0497866,
+   "lon": 80.2937078,
+   "z": 6747,
+   "suche_m": 80
+  },
+  {
+   "name": "Schatjor Ost",
+   "lat": 42.2192248,
+   "lon": 80.2507981,
+   "z": 6637,
+   "suche_m": 80
+  },
+  {
+   "name": "Schatjor West",
+   "lat": 42.2166553,
+   "lon": 80.2285302,
+   "z": 6511,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Topografen West",
+   "lat": 42.0526546,
+   "lon": 80.2415656,
+   "z": 6816,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Sorge",
+   "lat": 42.1899475,
+   "lon": 80.2675509,
+   "z": 6210,
+   "suche_m": 80
+  },
+  {
+   "name": "Schneemärchen",
+   "lat": 42.1758559,
+   "lon": 80.2663708,
+   "z": 6020,
+   "suche_m": 80
+  },
+  {
+   "name": "Pik Prschewalski",
+   "lat": 42.23507,
+   "lon": 80.2841689,
+   "z": 6276,
+   "suche_m": 80
+  }
+ ],
+ "namen_umschrift": {
+  "托木尔峰 - Жеңиш чокусу - تۆمۈر چوققىسى": "Jengish Chokusu",
+  "Обелиск": "Obelisk",
+  "Памяти экипажа «Союза-10»": "Pik der Sojus-10-Besatzung",
+  "Неру 涅鲁峰": "Pik Neru",
+  "聂鲁峰 Важа Пшавела": "Wascha Pschawela",
+  "Песни Абая": "Pik Pesni Abaja",
+  "Кулуар-97": "Couloir 97",
+  "Хан Тәңірі - Хан-Теңири - 汗腾格里峰": "Khan Tengri",
+  "Хан-Теңири (Батыш ээри)": "Westsattel des Khan Tengri",
+  "Вертолётный": "Hubschrauberpass",
+  "пик Максима Горького": "Gorky Peak",
+  "пик Евгения Абалакова": "Pik Jewgeni Abalakow",
+  "Чапаев чокусу": "Chapaev Peak",
+  "Петьки": "Pik Petka (Tschapajew Nord)",
+  "Крупской": "Pik Krupskaja",
+  "Советской Киргизии": "Pik Sowjetkirgisien",
+  "Евгения Абалакова": "Abalakow-Pass",
+  "Советской Армении": "Pik Sowjetarmenien",
+  "小台兰峰": "Pobeda Ost",
+  "Чонтерен": "Tschonteren-Pass",
+  "Лавинный": "Lawinenspitze",
+  "Дикий": "Pik Dikij",
+  "Сланцевый": "Schieferspitze",
+  "Шипилова": "Pik Schipilow",
+  "чокусу Актау - 阿克套峰 - چوققا ئاقتاۋ": "Pik Aktau",
+  "Актау": "Aktau-Pass",
+  "Пирамида": "Piramida",
+  "阿克套山 / Трёхглавый": "Dreikopf",
+  "Ноктюрн": "Nocturne-Pass",
+  "Парашютный": "Fallschirmspitze",
+  "Северный": "Nordpass",
+  "Перо": "Pero",
+  "Северный Дикий": "Nördlicher Dikij-Pass",
+  "Пьедестал": "Piedestal",
+  "Гусева": "Pik Gussew",
+  "维兹伯峰": "Pik Wisbor",
+  "西维兹博尔峰": "Pik Wisbor West",
+  "台兰南峰": "Pik Rapassow Süd",
+  "Шығыс Шатыры - 东方帐篷": "Schatjor Ost",
+  "台兰西峰": "Military Topographers Peak",
+  "友谊峰 - دوستلۇقنىڭ يۇقىرى پەللىسى": "Pik Druschba",
+  "Иныльчекский": "Inyltschek-Pass",
+  "Хрищатого": "Chrischtschaty-Pass",
+  "台兰峰": "Pik Rapassow West",
+  "Высокий": "Hoher Pass",
+  "Рус чөмүлтүлгөнүнүн 1000 жылдыгы 罗斯受洗一千年纪念峰": "Pik 1000 Jahre Taufe der Rus",
+  "Нагела": "Pik Nagel",
+  "Батыс Шатыры - 西边帐篷": "Schatjor West",
+  "Кичиктерен": "Kitschik-Teren",
+  "Пржевальский - 普熱瓦爾斯基": "Pik Prschewalski"
+ },
+ "namen_dazu": [
+  {
+   "name": "Westschulter der Topografen",
+   "lat": 42.0610029,
+   "lon": 80.2289486,
+   "z": 6230.0
+  },
+  {
+   "name": "Pik Neru",
+   "lat": 42.04858,
+   "lon": 80.04048,
+   "z": 6701
+  },
+  {
+   "name": "Obelisk",
+   "lat": 42.0383247,
+   "lon": 80.1071531,
+   "z": 7200
+  }
+ ],
+ "orte_korrektur": {
+  "Basislager am südlichen Inyltschek-Gletscher (4000 m)": {
+   "lat": 42.156915,
+   "lon": 80.08914,
+   "z": 4043
+  },
+  "Basislager am nördlichen Inyltschek-Gletscher (4000 m)": {
+   "lat": 42.238428,
+   "lon": 80.148568,
+   "z": 4056
+  },
+  "Westsattel (5900 m)": {
+   "lat": 42.215961,
+   "lon": 80.15517,
+   "z": 5826
+  },
+  "Dikij-Pass (5230 m)": {
+   "lat": 42.067043,
+   "lon": 80.079305,
+   "z": 5075
+  },
+  "Tschonteren-Pass": {
+   "lat": 42.04913,
+   "lon": 80.213937,
+   "z": 5410
+  },
+  "Tschonteren-Pass (5500 m)": {
+   "lat": 42.04913,
+   "lon": 80.213937,
+   "z": 5410
+  },
+  "Lager auf dem Gletscher im Bajankol (4100 m)": {
+   "lat": 42.312967,
+   "lon": 80.247065,
+   "z": 4205
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_KHAN_TENGRI_WEST_RIDGE_NORMAL_ROUTE_FROM_SOUTH": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Lager 1 am Semjonow-Gletscher (4300 m)",
+     42.176777,
+     80.154239,
+     4268
+    ],
+    [
+     "Punkt auf 4331 m",
+     42.178906,
+     80.162081,
+     4331
+    ],
+    [
+     "Punkt auf 4447 m",
+     42.184023,
+     80.159834,
+     4447
+    ],
+    [
+     "Punkt auf 4647 m",
+     42.188943,
+     80.155288,
+     4647
+    ],
+    [
+     "Lager 3 im Semjonow-Kessel (5200 m)",
+     42.198069,
+     80.153167,
+     5250
+    ],
+    [
+     "Punkt auf 5367 m",
+     42.20513,
+     80.152044,
+     5367
+    ],
+    [
+     "Punkt auf 5618 m",
+     42.211447,
+     80.153776,
+     5618
+    ],
+    [
+     "Westsattel (5900 m)",
+     42.216012,
+     80.155957,
+     5840
+    ],
+    [
+     "Westrippe auf 6100 m",
+     42.213318,
+     80.163201,
+     6052
+    ],
+    [
+     "Westrippe auf 6400 m",
+     42.212628,
+     80.16745,
+     6330
+    ],
+    [
+     "Punkt auf 6506 m",
+     42.212283,
+     80.169515,
+     6506
+    ],
+    [
+     "Westrippe auf 6750 m",
+     42.211766,
+     80.172792,
+     6840
+    ],
+    [
+     "Punkt auf 6894 m",
+     42.211593,
+     80.173764,
+     6894
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    5840,
+    6052,
+    6894
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Lager 1 am Semjonow-Gletscher (4300 m)",
+     42.176777,
+     80.154239,
+     4268
+    ],
+    [
+     "Punkt auf 4331 m",
+     42.178906,
+     80.162081,
+     4331
+    ],
+    [
+     "Punkt auf 4447 m",
+     42.184023,
+     80.159834,
+     4447
+    ],
+    [
+     "Punkt auf 4647 m",
+     42.188943,
+     80.155288,
+     4647
+    ],
+    [
+     "Lager 3 im Semjonow-Kessel (5200 m)",
+     42.198069,
+     80.153167,
+     5250
+    ],
+    [
+     "Punkt auf 5367 m",
+     42.20513,
+     80.152044,
+     5367
+    ],
+    [
+     "Punkt auf 5618 m",
+     42.211447,
+     80.153776,
+     5618
+    ],
+    [
+     "Westsattel (5900 m)",
+     42.216012,
+     80.155957,
+     5840
+    ],
+    [
+     "Westrippe auf 6100 m",
+     42.213318,
+     80.163201,
+     6052
+    ],
+    [
+     "Westrippe auf 6400 m",
+     42.212628,
+     80.16745,
+     6330
+    ],
+    [
+     "Punkt auf 6506 m",
+     42.212283,
+     80.169515,
+     6506
+    ],
+    [
+     "Westrippe auf 6750 m",
+     42.211766,
+     80.172792,
+     6840
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    5840,
+    6840
+   ]
+  },
+  "ROUTE_KHAN_TENGRI_NORTH_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4139 m",
+     42.23713,
+     80.155857,
+     4139
+    ],
+    [
+     "Lager 1 auf der Nordostrippe (4500 m)",
+     42.232914,
+     80.158095,
+     4488
+    ],
+    [
+     "Punkt auf 4691 m",
+     42.229035,
+     80.157177,
+     4691
+    ],
+    [
+     "Punkt auf 5044 m",
+     42.225876,
+     80.156371,
+     5044
+    ],
+    [
+     "Lager 2 auf der Nordostrippe (5500 m)",
+     42.222413,
+     80.150843,
+     5482
+    ],
+    [
+     "Punkt auf 5725 m",
+     42.219964,
+     80.148452,
+     5725
+    ],
+    [
+     "Tschapajew-Schulter (6100 m)",
+     42.217423,
+     80.145821,
+     6112
+    ],
+    [
+     "Punkt auf 5928 m",
+     42.216639,
+     80.149466,
+     5928
+    ],
+    [
+     "Lager 3 im Westsattel (5850 m)",
+     42.215599,
+     80.154932,
+     5785
+    ],
+    [
+     "Punkt auf 6037 m",
+     42.213631,
+     80.162894,
+     6037
+    ],
+    [
+     "Westrippe auf 6400 m",
+     42.212628,
+     80.16745,
+     6330
+    ],
+    [
+     "Einstieg in die Gipfelrinne (6600 m)",
+     42.212289,
+     80.170362,
+     6581
+    ],
+    [
+     "Punkt auf 6837 m",
+     42.211859,
+     80.173155,
+     6837
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4488,
+    5482,
+    6112,
+    5785,
+    6581,
+    6837
+   ]
+  },
+  "ROUTE_KHAN_TENGRI_MARBLE_RIB_ROMANOV_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4313 m",
+     42.1728,
+     80.164583,
+     4313
+    ],
+    [
+     "Punkt auf 4334 m",
+     42.177381,
+     80.17542,
+     4334
+    ],
+    [
+     "Fuß der Marmorrippe (4500 m)",
+     42.1881,
+     80.188239,
+     4960
+    ],
+    [
+     "Lager auf der Marmorrippe (5150 m)",
+     42.190267,
+     80.188938,
+     5224
+    ],
+    [
+     "Biwak unter der Eiskappe (5450 m)",
+     42.19216,
+     80.189277,
+     5505
+    ],
+    [
+     "Punkt auf 5698 m",
+     42.196389,
+     80.188738,
+     5698
+    ],
+    [
+     "Punkt auf 5954 m",
+     42.200432,
+     80.187233,
+     5954
+    ],
+    [
+     "Schneegrat unter dem Felsfinger (6150 m)",
+     42.203568,
+     80.185013,
+     6102
+    ],
+    [
+     "Punkt auf 6312 m",
+     42.2058,
+     80.182319,
+     6312
+    ],
+    [
+     "Punkt auf 6487 m",
+     42.207141,
+     80.180848,
+     6487
+    ],
+    [
+     "Oberer Grat (6700 m)",
+     42.208926,
+     80.178644,
+     6709
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4960,
+    5505,
+    6102,
+    6487,
+    6709
+   ]
+  },
+  "ROUTE_KHAN_TENGRI_SOUTHWEST_FACE_UKRAINIAN_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4313 m",
+     42.1728,
+     80.164583,
+     4313
+    ],
+    [
+     "Fuß der Südwestwand (4340 m)",
+     42.186762,
+     80.165005,
+     4360
+    ],
+    [
+     "Punkt auf 4971 m",
+     42.191722,
+     80.165787,
+     4971
+    ],
+    [
+     "Punkt auf 5488 m",
+     42.196238,
+     80.167666,
+     5488
+    ],
+    [
+     "Ende des steilen Wandteils (6130 m)",
+     42.202742,
+     80.170245,
+     6111
+    ],
+    [
+     "Punkt auf 6519 m",
+     42.206633,
+     80.172859,
+     6519
+    ],
+    [
+     "Punkt auf 6760 m",
+     42.209344,
+     80.174035,
+     6760
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4360,
+    6111
+   ]
+  },
+  "ROUTE_KHAN_TENGRI_SOUTHWEST_BUTTRESS_SVIRIDENKO_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4313 m",
+     42.1728,
+     80.164583,
+     4313
+    ],
+    [
+     "Fuß des Südwestpfeilers (4500 m)",
+     42.189438,
+     80.161336,
+     4466
+    ],
+    [
+     "Punkt auf 5031 m",
+     42.193049,
+     80.1625,
+     5031
+    ],
+    [
+     "Biwak über dem unteren Felsriegel (5760 m)",
+     42.197299,
+     80.164866,
+     5742
+    ],
+    [
+     "Biwak am Pfeiler (5950 m)",
+     42.200111,
+     80.167615,
+     5963
+    ],
+    [
+     "Biwak am Pfeiler (6300 m)",
+     42.205392,
+     80.169302,
+     6295
+    ],
+    [
+     "Punkt auf 6506 m",
+     42.207249,
+     80.170792,
+     6506
+    ],
+    [
+     "Punkt auf 6799 m",
+     42.20979,
+     80.173545,
+     6799
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4466,
+    5742,
+    5963,
+    6295,
+    6506
+   ]
+  },
+  "ROUTE_KHAN_TENGRI_SOUTH_FACE_SHAMALO_KORABELNIKOV_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4313 m",
+     42.1728,
+     80.164583,
+     4313
+    ],
+    [
+     "Punkt auf 4415 m",
+     42.187694,
+     80.169231,
+     4415
+    ],
+    [
+     "Fuß der Südwestwand (4900 m)",
+     42.193128,
+     80.173399,
+     4883
+    ],
+    [
+     "Südwestwand auf 5800 m",
+     42.201286,
+     80.174443,
+     5801
+    ],
+    [
+     "Südwestwand auf 6500 m",
+     42.206469,
+     80.175042,
+     6499
+    ],
+    [
+     "Punkt auf 6723 m",
+     42.209352,
+     80.175247,
+     6723
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4883,
+    5801,
+    6499
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_OSTWAND_SCHUSTOW": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4313 m",
+     42.1728,
+     80.164583,
+     4313
+    ],
+    [
+     "Punkt auf 4446 m",
+     42.169405,
+     80.193684,
+     4446
+    ],
+    [
+     "Punkt auf 4531 m",
+     42.178491,
+     80.205071,
+     4531
+    ],
+    [
+     "Punkt auf 4783 m",
+     42.191099,
+     80.204914,
+     4783
+    ],
+    [
+     "Punkt auf 5079 m",
+     42.200062,
+     80.198745,
+     5079
+    ],
+    [
+     "Fuß der Ostwand (5020 m)",
+     42.203825,
+     80.195911,
+     5124
+    ],
+    [
+     "Punkt auf 5856 m",
+     42.20652,
+     80.188548,
+     5856
+    ],
+    [
+     "Punkt auf 5903 m",
+     42.20678,
+     80.187091,
+     5903
+    ],
+    [
+     "Ostwand auf 6400 m",
+     42.208732,
+     80.182947,
+     6344
+    ],
+    [
+     "Punkt auf 6405 m",
+     42.20891,
+     80.182703,
+     6405
+    ],
+    [
+     "Punkt auf 6617 m",
+     42.209529,
+     80.18112,
+     6617
+    ],
+    [
+     "Punkt auf 6652 m",
+     42.209346,
+     80.180638,
+     6652
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    5124,
+    5856,
+    5903,
+    6344,
+    6405,
+    6617,
+    6652
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_NORDRIPPE_KUSMIN": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4077 m",
+     42.238093,
+     80.164328,
+     4077
+    ],
+    [
+     "Punkt auf 4292 m",
+     42.23685,
+     80.17301,
+     4292
+    ],
+    [
+     "Biwak auf der Sichel (4700 m)",
+     42.234366,
+     80.178254,
+     4694
+    ],
+    [
+     "Biwak auf der Nordrippe (5200 m)",
+     42.227798,
+     80.179187,
+     5195
+    ],
+    [
+     "Punkt auf 5565 m",
+     42.225143,
+     80.179403,
+     5565
+    ],
+    [
+     "Höhle am Plateau (6200 m)",
+     42.218517,
+     80.178459,
+     6193
+    ],
+    [
+     "Mulde über den roten Felsen (6700 m)",
+     42.214716,
+     80.175964,
+     6701
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4292,
+    4694,
+    5195,
+    6193,
+    6701
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_NORDRIPPE_STUDENIN": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4121 m",
+     42.236905,
+     80.16192,
+     4121
+    ],
+    [
+     "Punkt auf 4177 m",
+     42.235378,
+     80.162546,
+     4177
+    ],
+    [
+     "Einstieg der Studenin-Rippe (4500 m)",
+     42.23081,
+     80.172241,
+     4494
+    ],
+    [
+     "Punkt auf 4993 m",
+     42.227139,
+     80.175197,
+     4993
+    ],
+    [
+     "Biwak Studenin 1968 (5800 m)",
+     42.222657,
+     80.178163,
+     5795
+    ],
+    [
+     "Punkt auf 5949 m",
+     42.222483,
+     80.179014,
+     5949
+    ],
+    [
+     "Punkt auf 6096 m",
+     42.22131,
+     80.178665,
+     6096
+    ],
+    [
+     "Punkt auf 6306 m",
+     42.217704,
+     80.178106,
+     6306
+    ],
+    [
+     "Punkt auf 6443 m",
+     42.216975,
+     80.177025,
+     6443
+    ],
+    [
+     "Biwak Studenin 1968 oben (6700 m)",
+     42.214716,
+     80.175964,
+     6701
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4494,
+    4993,
+    5795,
+    5949,
+    6096,
+    6306,
+    6443,
+    6701
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_NORDWAND_OSTPFEILER_CHUDJAKOW": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4121 m",
+     42.236905,
+     80.16192,
+     4121
+    ],
+    [
+     "Bergschrund unter dem Ostpfeiler (4100 m)",
+     42.229088,
+     80.164447,
+     4346
+    ],
+    [
+     "Punkt auf 4477 m",
+     42.227926,
+     80.165674,
+     4477
+    ],
+    [
+     "Punkt auf 4745 m",
+     42.224931,
+     80.168682,
+     4745
+    ],
+    [
+     "Punkt auf 4957 m",
+     42.224217,
+     80.169661,
+     4957
+    ],
+    [
+     "Punkt auf 5358 m",
+     42.222615,
+     80.172227,
+     5358
+    ],
+    [
+     "Punkt auf 5464 m",
+     42.222123,
+     80.172778,
+     5464
+    ],
+    [
+     "Ostpfeiler der Nordwand (6100 m)",
+     42.218501,
+     80.176279,
+     6098
+    ],
+    [
+     "Nordrippe auf 6500 m",
+     42.217247,
+     80.177264,
+     6393
+    ],
+    [
+     "Punkt auf 6798 m",
+     42.214086,
+     80.175973,
+     6798
+    ],
+    [
+     "Punkt auf 6843 m",
+     42.213545,
+     80.175858,
+     6843
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4346,
+    4477,
+    4745,
+    4957,
+    5358,
+    5464,
+    6098,
+    6393,
+    6798,
+    6843
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_NORDWAND_GORBENKO": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4121 m",
+     42.236905,
+     80.16192,
+     4121
+    ],
+    [
+     "Punkt auf 4265 m",
+     42.232231,
+     80.163194,
+     4265
+    ],
+    [
+     "Bergschrund am linken Pfeiler (4300 m)",
+     42.227917,
+     80.164462,
+     4451
+    ],
+    [
+     "Punkt auf 5097 m",
+     42.222412,
+     80.169079,
+     5097
+    ],
+    [
+     "Punkt auf 5399 m",
+     42.221074,
+     80.170914,
+     5399
+    ],
+    [
+     "Biwak Gorbenko (5450 m)",
+     42.220536,
+     80.171163,
+     5492
+    ],
+    [
+     "Punkt auf 6094 m",
+     42.217129,
+     80.173389,
+     6094
+    ],
+    [
+     "Punkt auf 6398 m",
+     42.216055,
+     80.174251,
+     6398
+    ],
+    [
+     "Biwak Gorbenko oben (6600 m)",
+     42.215247,
+     80.174625,
+     6595
+    ],
+    [
+     "Punkt auf 6717 m",
+     42.214753,
+     80.174813,
+     6717
+    ],
+    [
+     "Punkt auf 6893 m",
+     42.212729,
+     80.175142,
+     6893
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4451,
+    5097,
+    5399,
+    5492,
+    6094,
+    6398,
+    6595,
+    6717,
+    6893
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_NORDWAND_MYSLOWSKI": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4121 m",
+     42.236905,
+     80.16192,
+     4121
+    ],
+    [
+     "Punkt auf 4257 m",
+     42.232222,
+     80.161982,
+     4257
+    ],
+    [
+     "Fuß der Nordwand (4400 m)",
+     42.22638,
+     80.163634,
+     4627
+    ],
+    [
+     "Punkt auf 4976 m",
+     42.222347,
+     80.166353,
+     4976
+    ],
+    [
+     "Nordwand auf 5600 m",
+     42.2189,
+     80.169125,
+     5597
+    ],
+    [
+     "Nordwand auf 6400 m",
+     42.215319,
+     80.17208,
+     6402
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4627,
+    5597,
+    6402
+   ]
+  },
+  "MM_NEU_KHAN_TENGRI_NORDWAND_STUDENIN": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 4121 m",
+     42.236905,
+     80.16192,
+     4121
+    ],
+    [
+     "Punkt auf 4296 m",
+     42.232213,
+     80.16077,
+     4296
+    ],
+    [
+     "Fuß der Nordwand (4400 m)",
+     42.225734,
+     80.161462,
+     4749
+    ],
+    [
+     "Punkt auf 5105 m",
+     42.220979,
+     80.163948,
+     5105
+    ],
+    [
+     "Wandmitte Studenin (5700 m)",
+     42.217261,
+     80.166723,
+     5694
+    ],
+    [
+     "Biwak Studenin 1974 (6500 m)",
+     42.213605,
+     80.171738,
+     6495
+    ],
+    [
+     "Punkt auf 6594 m",
+     42.213248,
+     80.172228,
+     6594
+    ],
+    [
+     "Gipfel Khan Tengri",
+     42.211115,
+     80.176132,
+     7010
+    ]
+   ],
+   "enden": [
+    4749,
+    5694,
+    6495,
+    6594
+   ]
+  },
+  "ROUTE_MX_CHAPAEV_PEAK_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4268 m",
+     42.176777,
+     80.154239,
+     4268
+    ],
+    [
+     "Semjonowski-Gletscher (4500 m)",
+     42.189382,
+     80.153707,
+     4707
+    ],
+    [
+     "Semjonowski-Gletscher (5300 m)",
+     42.198967,
+     80.152913,
+     5294
+    ],
+    [
+     "Punkt auf 5367 m",
+     42.20513,
+     80.152044,
+     5367
+    ],
+    [
+     "Punkt auf 5618 m",
+     42.211447,
+     80.153776,
+     5618
+    ],
+    [
+     "Westsattel des Khan Tengri (5850 m)",
+     42.21532,
+     80.153725,
+     5734
+    ],
+    [
+     "Punkt auf 5807 m",
+     42.214563,
+     80.148888,
+     5807
+    ],
+    [
+     "Ostgrat auf 6100 m",
+     42.212136,
+     80.143409,
+     6053
+    ],
+    [
+     "Punkt auf 5953 m",
+     42.206874,
+     80.144267,
+     5953
+    ],
+    [
+     "Punkt auf 6145 m",
+     42.202805,
+     80.142142,
+     6145
+    ],
+    [
+     "Punkt auf 6303 m",
+     42.200536,
+     80.13975,
+     6303
+    ],
+    [
+     "Gipfel Pik Tschapajew",
+     42.198572,
+     80.136082,
+     6371
+    ]
+   ],
+   "enden": [
+    4707,
+    5294,
+    5734,
+    6053
+   ]
+  },
+  "MM_NEU_CHAPAEV_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4268 m",
+     42.176777,
+     80.154239,
+     4268
+    ],
+    [
+     "Semjonowski-Gletscher (4500 m)",
+     42.189382,
+     80.153707,
+     4707
+    ],
+    [
+     "Semjonowski-Gletscher (5300 m)",
+     42.198967,
+     80.152913,
+     5294
+    ],
+    [
+     "Punkt auf 5367 m",
+     42.20513,
+     80.152044,
+     5367
+    ],
+    [
+     "Punkt auf 5618 m",
+     42.211447,
+     80.153776,
+     5618
+    ],
+    [
+     "Westsattel des Khan Tengri (5850 m)",
+     42.21532,
+     80.153725,
+     5734
+    ],
+    [
+     "Punkt auf 5807 m",
+     42.214563,
+     80.148888,
+     5807
+    ],
+    [
+     "Ostgrat auf 6100 m",
+     42.212136,
+     80.143409,
+     6053
+    ],
+    [
+     "Punkt auf 5953 m",
+     42.206874,
+     80.144267,
+     5953
+    ],
+    [
+     "Punkt auf 6145 m",
+     42.202805,
+     80.142142,
+     6145
+    ],
+    [
+     "Punkt auf 6303 m",
+     42.200536,
+     80.13975,
+     6303
+    ],
+    [
+     "Gipfel Pik Tschapajew",
+     42.198572,
+     80.136082,
+     6371
+    ]
+   ],
+   "enden": [
+    4707,
+    5294,
+    5734,
+    6053
+   ]
+  },
+  "MM_NEU_CHAPAEV_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4268 m",
+     42.176777,
+     80.154239,
+     4268
+    ],
+    [
+     "Semjonowski-Gletscher (4500 m)",
+     42.189382,
+     80.153707,
+     4707
+    ],
+    [
+     "Semjonowski-Gletscher (5300 m)",
+     42.198967,
+     80.152913,
+     5294
+    ],
+    [
+     "Punkt auf 5367 m",
+     42.20513,
+     80.152044,
+     5367
+    ],
+    [
+     "Punkt auf 5618 m",
+     42.211447,
+     80.153776,
+     5618
+    ],
+    [
+     "Westsattel des Khan Tengri (5850 m)",
+     42.21532,
+     80.153725,
+     5734
+    ],
+    [
+     "Punkt auf 5807 m",
+     42.214563,
+     80.148888,
+     5807
+    ],
+    [
+     "Ostgrat auf 6100 m",
+     42.212136,
+     80.143409,
+     6053
+    ],
+    [
+     "Punkt auf 5953 m",
+     42.206874,
+     80.144267,
+     5953
+    ],
+    [
+     "Punkt auf 6145 m",
+     42.202805,
+     80.142142,
+     6145
+    ],
+    [
+     "Punkt auf 6303 m",
+     42.200536,
+     80.13975,
+     6303
+    ],
+    [
+     "Gipfel Pik Tschapajew",
+     42.198572,
+     80.136082,
+     6371
+    ]
+   ],
+   "enden": [
+    4707,
+    5294,
+    5734,
+    6053
+   ]
+  },
+  "MM_NEU_CHAPAEV_SUEDWAND_WESTTEIL": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Punkt auf 4239 m",
+     42.176623,
+     80.133657,
+     4239
+    ],
+    [
+     "Erstes Biwak in der Südwand (4470 m)",
+     42.180626,
+     80.133057,
+     4475
+    ],
+    [
+     "Zweites Biwak am Grat (4750 m)",
+     42.182694,
+     80.132545,
+     4755
+    ],
+    [
+     "Südwandgrat auf 5260 m",
+     42.188966,
+     80.12822,
+     5267
+    ],
+    [
+     "Südwandgrat auf 5700 m",
+     42.194003,
+     80.127424,
+     5706
+    ],
+    [
+     "Südwandgrat auf 6010 m",
+     42.195561,
+     80.130915,
+     6003
+    ],
+    [
+     "Gipfel Pik Tschapajew",
+     42.198572,
+     80.136082,
+     6371
+    ]
+   ],
+   "enden": [
+    4475,
+    4755,
+    5267,
+    5706,
+    6003
+   ]
+  },
+  "MM_NEU_CHAPAEV_SCHASCHKA": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4162 m",
+     42.168807,
+     80.112577,
+     4162
+    ],
+    [
+     "Punkt auf 4309 m",
+     42.179191,
+     80.116064,
+     4309
+    ],
+    [
+     "Hochfläche unter der Südwand (4700 m)",
+     42.184447,
+     80.114477,
+     4708
+    ],
+    [
+     "Südwand auf 5400 m",
+     42.193591,
+     80.120648,
+     5398
+    ],
+    [
+     "Westgrat auf 6100 m",
+     42.198508,
+     80.127605,
+     6008
+    ],
+    [
+     "Punkt auf 6195 m",
+     42.198047,
+     80.132153,
+     6195
+    ],
+    [
+     "Gipfel Pik Tschapajew",
+     42.198572,
+     80.136082,
+     6371
+    ]
+   ],
+   "enden": [
+    4309,
+    4708,
+    5398,
+    6008
+   ]
+  },
+  "MM_NEU_CHAPAEV_SUEDOSTGRAT": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4185 m",
+     42.168872,
+     80.121051,
+     4185
+    ],
+    [
+     "Fuß des Südostgrats (4150 m)",
+     42.177029,
+     80.151814,
+     4271
+    ],
+    [
+     "Punkt auf 4576 m",
+     42.181698,
+     80.149935,
+     4576
+    ],
+    [
+     "Südostgrat auf 5120 m",
+     42.186314,
+     80.146906,
+     5123
+    ],
+    [
+     "Punkt auf 5404 m",
+     42.189754,
+     80.143166,
+     5404
+    ],
+    [
+     "Punkt auf 5402 m",
+     42.192896,
+     80.141913,
+     5402
+    ],
+    [
+     "Südostgrat auf 6100 m",
+     42.197599,
+     80.138518,
+     6093
+    ],
+    [
+     "Grat unter dem Gipfel (6250 m)",
+     42.198223,
+     80.137662,
+     6245
+    ],
+    [
+     "Gipfel Pik Tschapajew",
+     42.198572,
+     80.136082,
+     6371
+    ]
+   ],
+   "enden": [
+    4271,
+    5123,
+    6093,
+    6245
+   ]
+  },
+  "ROUTE_MX_GORKY_PEAK_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Fuß des Südgrats (4300 m)",
+     42.166567,
+     80.08543,
+     4303
+    ],
+    [
+     "Punkt auf 4774 m",
+     42.17179,
+     80.085355,
+     4774
+    ],
+    [
+     "Südgrat auf 4900 m",
+     42.173231,
+     80.085334,
+     4906
+    ],
+    [
+     "Punkt auf 5331 m",
+     42.177739,
+     80.085995,
+     5331
+    ],
+    [
+     "Südgrat auf 5600 m",
+     42.180766,
+     80.087223,
+     5611
+    ],
+    [
+     "Gipfel Pik Gorki",
+     42.185943,
+     80.086967,
+     6077
+    ]
+   ],
+   "enden": [
+    4303,
+    4906,
+    5611
+   ]
+  },
+  "MM_NEU_GORKY_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Fuß des Südgrats (4300 m)",
+     42.166567,
+     80.08543,
+     4303
+    ],
+    [
+     "Punkt auf 4774 m",
+     42.17179,
+     80.085355,
+     4774
+    ],
+    [
+     "Südgrat auf 4900 m",
+     42.173231,
+     80.085334,
+     4906
+    ],
+    [
+     "Punkt auf 5331 m",
+     42.177739,
+     80.085995,
+     5331
+    ],
+    [
+     "Südgrat auf 5600 m",
+     42.180766,
+     80.087223,
+     5611
+    ],
+    [
+     "Gipfel Pik Gorki",
+     42.185943,
+     80.086967,
+     6077
+    ]
+   ],
+   "enden": [
+    4303,
+    4906,
+    5611
+   ]
+  },
+  "MM_NEU_GORKY_RECHTER_SUEDPFEILER": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4085 m",
+     42.165072,
+     80.095681,
+     4085
+    ],
+    [
+     "Fuß des rechten Südpfeilers (4300 m)",
+     42.170066,
+     80.095065,
+     4307
+    ],
+    [
+     "Punkt auf 4650 m",
+     42.175103,
+     80.094267,
+     4650
+    ],
+    [
+     "Rechter Südpfeiler auf 5000 m",
+     42.177636,
+     80.095683,
+     5007
+    ],
+    [
+     "Rechter Südpfeiler auf 5600 m",
+     42.182735,
+     80.091251,
+     5605
+    ],
+    [
+     "Gipfel Pik Gorki",
+     42.185943,
+     80.086967,
+     6077
+    ]
+   ],
+   "enden": [
+    4307,
+    5007,
+    5605
+   ]
+  },
+  "ROUTE_MX_GORKY_PEAK_SLOVENIA_DIRECT": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4085 m",
+     42.165072,
+     80.095681,
+     4085
+    ],
+    [
+     "Punkt auf 4600 m",
+     42.171342,
+     80.091354,
+     4600
+    ],
+    [
+     "Schneehöhle in der Wand (4750 m)",
+     42.17481,
+     80.091365,
+     4756
+    ],
+    [
+     "Unter dem ersten Schneefeld (5700 m)",
+     42.182583,
+     80.089135,
+     5706
+    ],
+    [
+     "Punkt auf 5850 m",
+     42.18433,
+     80.087959,
+     5850
+    ],
+    [
+     "Vorgipfel (6000 m)",
+     42.185229,
+     80.087825,
+     5998
+    ],
+    [
+     "Gipfel Pik Gorki",
+     42.185943,
+     80.086967,
+     6077
+    ]
+   ],
+   "enden": [
+    4756,
+    5706,
+    5850,
+    5998
+   ]
+  },
+  "MM_NEU_GORKY_NORDWESTWAND_ERMATSCHEK": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 3914 m",
+     42.23462,
+     80.121351,
+     3914
+    ],
+    [
+     "Punkt auf 4176 m",
+     42.223573,
+     80.090605,
+     4176
+    ],
+    [
+     "Punkt auf 4256 m",
+     42.209145,
+     80.08839,
+     4256
+    ],
+    [
+     "Fuß der Nordwestwand (4500 m)",
+     42.197855,
+     80.084313,
+     4490
+    ],
+    [
+     "Punkt auf 4722 m",
+     42.195106,
+     80.084049,
+     4722
+    ],
+    [
+     "Nordwestwand auf 5040 m",
+     42.19277,
+     80.08481,
+     5048
+    ],
+    [
+     "Nordwestwand auf 5520 m",
+     42.190076,
+     80.085818,
+     5522
+    ],
+    [
+     "Punkt auf 5665 m",
+     42.189536,
+     80.085825,
+     5665
+    ],
+    [
+     "Punkt auf 5946 m",
+     42.18793,
+     80.087665,
+     5946
+    ],
+    [
+     "Nordostgipfel (6010 m)",
+     42.186312,
+     80.088052,
+     6009
+    ]
+   ],
+   "enden": [
+    4490,
+    4722,
+    5048,
+    5522,
+    5665,
+    5946
+   ]
+  },
+  "MM_NEU_GORKY_NORDWESTWAND_LINKS_2004": {
+   "punkte": [
+    [
+     "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     42.238428,
+     80.148568,
+     4056
+    ],
+    [
+     "Punkt auf 3914 m",
+     42.23462,
+     80.121351,
+     3914
+    ],
+    [
+     "Punkt auf 4176 m",
+     42.223573,
+     80.090605,
+     4176
+    ],
+    [
+     "Punkt auf 4256 m",
+     42.209145,
+     80.08839,
+     4256
+    ],
+    [
+     "Fuß der Nordwestwand (4500 m)",
+     42.198786,
+     80.088175,
+     4549
+    ],
+    [
+     "Beginn der Felszone (5220 m)",
+     42.194054,
+     80.087698,
+     5226
+    ],
+    [
+     "Punkt auf 5357 m",
+     42.193157,
+     80.088074,
+     5357
+    ],
+    [
+     "Punkt auf 5603 m",
+     42.190724,
+     80.087988,
+     5603
+    ],
+    [
+     "Ende der Felszone (5900 m)",
+     42.187933,
+     80.088028,
+     5892
+    ],
+    [
+     "Nordostgipfel (6010 m)",
+     42.186312,
+     80.088052,
+     6009
+    ]
+   ],
+   "enden": [
+    4549,
+    5226,
+    5357,
+    5603,
+    5892
+   ]
+  },
+  "MM_NEU_GORKY_UEBERSCHREITUNG_KOTSCHETOW": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 3989 m",
+     42.163538,
+     80.072702,
+     3989
+    ],
+    [
+     "Fuß des SSW-Grats (4300 m)",
+     42.169773,
+     80.064136,
+     4470
+    ],
+    [
+     "Punkt auf 4859 m",
+     42.173968,
+     80.065103,
+     4859
+    ],
+    [
+     "SSW-Grat auf 5000 m",
+     42.176068,
+     80.068584,
+     5004
+    ],
+    [
+     "Punkt auf 5463 m",
+     42.182424,
+     80.069399,
+     5463
+    ],
+    [
+     "SSW-Grat auf 5700 m",
+     42.185383,
+     80.073291,
+     5708
+    ],
+    [
+     "Punkt auf 5849 m",
+     42.1859,
+     80.081639,
+     5849
+    ],
+    [
+     "Gipfel Pik Gorki",
+     42.185943,
+     80.086967,
+     6077
+    ]
+   ],
+   "enden": [
+    4470,
+    5004,
+    5708
+   ]
+  },
+  "ROUTE_JENGISH_CHOKUSU_SOUTH_INYLCHEK_WEST_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4412 m",
+     42.077744,
+     80.099944,
+     4412
+    ],
+    [
+     "Lager 1 am Eisbruch",
+     42.06826,
+     80.096452,
+     4548
+    ],
+    [
+     "Punkt auf 4885 m",
+     42.06461,
+     80.09046,
+     4885
+    ],
+    [
+     "Punkt auf 4958 m",
+     42.064562,
+     80.084418,
+     4958
+    ],
+    [
+     "Dikij-Pass (5230 m)",
+     42.067043,
+     80.079305,
+     5075
+    ],
+    [
+     "Punkt auf 5395 m",
+     42.0609,
+     80.076977,
+     5395
+    ],
+    [
+     "Schneehöhle unter der Nordrippe (5700 m)",
+     42.056845,
+     80.076794,
+     5794
+    ],
+    [
+     "Punkt auf 5886 m",
+     42.056126,
+     80.076925,
+     5886
+    ],
+    [
+     "Lager 6000 m",
+     42.054821,
+     80.077004,
+     6006
+    ],
+    [
+     "Nordrippe des Westgipfels (6400 m)",
+     42.051132,
+     80.077541,
+     6396
+    ],
+    [
+     "Punkt auf 6757 m",
+     42.047403,
+     80.078622,
+     6757
+    ],
+    [
+     "Westschulter Wascha Pschawela (6918 m)",
+     42.044974,
+     80.078899,
+     6919
+    ],
+    [
+     "Punkt auf 6902 m",
+     42.043256,
+     80.083697,
+     6902
+    ],
+    [
+     "Punkt auf 6948 m",
+     42.040086,
+     80.092804,
+     6948
+    ],
+    [
+     "Westgrat beim Kamel (6880 m)",
+     42.039147,
+     80.099341,
+     7039
+    ],
+    [
+     "Punkt auf 6952 m",
+     42.038294,
+     80.105515,
+     6952
+    ],
+    [
+     "Punkt auf 7151 m",
+     42.037814,
+     80.113254,
+     7151
+    ],
+    [
+     "Vorgipfelgrat (7250 m)",
+     42.038045,
+     80.119896,
+     7202
+    ],
+    [
+     "Punkt auf 7417 m",
+     42.035475,
+     80.125368,
+     7417
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    5075,
+    5886,
+    6006,
+    6396,
+    6919,
+    7039,
+    7202
+   ]
+  },
+  "ROUTE_JENGISH_CHOKUSU_VAZHO_PSHAVELA_TRAVERSE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4412 m",
+     42.077744,
+     80.099944,
+     4412
+    ],
+    [
+     "Lager 1 am Eisbruch",
+     42.06826,
+     80.096452,
+     4548
+    ],
+    [
+     "Punkt auf 4885 m",
+     42.06461,
+     80.09046,
+     4885
+    ],
+    [
+     "Punkt auf 4958 m",
+     42.064562,
+     80.084418,
+     4958
+    ],
+    [
+     "Dikij-Pass (5230 m)",
+     42.067043,
+     80.079305,
+     5075
+    ],
+    [
+     "Punkt auf 5395 m",
+     42.0609,
+     80.076977,
+     5395
+    ],
+    [
+     "Schneehöhle unter der Nordrippe (5700 m)",
+     42.056845,
+     80.076794,
+     5794
+    ],
+    [
+     "Punkt auf 5886 m",
+     42.056126,
+     80.076925,
+     5886
+    ],
+    [
+     "Lager 6000 m",
+     42.054821,
+     80.077004,
+     6006
+    ],
+    [
+     "Nordrippe des Westgipfels (6400 m)",
+     42.051132,
+     80.077541,
+     6396
+    ],
+    [
+     "Punkt auf 6757 m",
+     42.047403,
+     80.078622,
+     6757
+    ],
+    [
+     "Westschulter Wascha Pschawela (6918 m)",
+     42.044974,
+     80.078899,
+     6919
+    ],
+    [
+     "Punkt auf 6902 m",
+     42.043256,
+     80.083697,
+     6902
+    ],
+    [
+     "Punkt auf 6948 m",
+     42.040086,
+     80.092804,
+     6948
+    ],
+    [
+     "Westgrat beim Kamel (6880 m)",
+     42.039147,
+     80.099341,
+     7039
+    ],
+    [
+     "Punkt auf 6952 m",
+     42.038294,
+     80.105515,
+     6952
+    ],
+    [
+     "Punkt auf 7151 m",
+     42.037814,
+     80.113254,
+     7151
+    ],
+    [
+     "Vorgipfelgrat (7250 m)",
+     42.038045,
+     80.119896,
+     7202
+    ],
+    [
+     "Punkt auf 7417 m",
+     42.035475,
+     80.125368,
+     7417
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    5075,
+    5794,
+    6919
+   ]
+  },
+  "MM_NEU_JENGISH_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4412 m",
+     42.077744,
+     80.099944,
+     4412
+    ],
+    [
+     "Lager 1 am Eisbruch",
+     42.06826,
+     80.096452,
+     4548
+    ],
+    [
+     "Punkt auf 4885 m",
+     42.06461,
+     80.09046,
+     4885
+    ],
+    [
+     "Punkt auf 4958 m",
+     42.064562,
+     80.084418,
+     4958
+    ],
+    [
+     "Dikij-Pass (5230 m)",
+     42.067043,
+     80.079305,
+     5075
+    ],
+    [
+     "Punkt auf 5395 m",
+     42.0609,
+     80.076977,
+     5395
+    ],
+    [
+     "Schneehöhle unter der Nordrippe (5700 m)",
+     42.056845,
+     80.076794,
+     5794
+    ],
+    [
+     "Punkt auf 5886 m",
+     42.056126,
+     80.076925,
+     5886
+    ],
+    [
+     "Lager 6000 m",
+     42.054821,
+     80.077004,
+     6006
+    ],
+    [
+     "Nordrippe des Westgipfels (6400 m)",
+     42.051132,
+     80.077541,
+     6396
+    ],
+    [
+     "Punkt auf 6757 m",
+     42.047403,
+     80.078622,
+     6757
+    ],
+    [
+     "Westschulter Wascha Pschawela (6918 m)",
+     42.044974,
+     80.078899,
+     6919
+    ],
+    [
+     "Punkt auf 6902 m",
+     42.043256,
+     80.083697,
+     6902
+    ],
+    [
+     "Punkt auf 6948 m",
+     42.040086,
+     80.092804,
+     6948
+    ],
+    [
+     "Westgrat beim Kamel (6880 m)",
+     42.039147,
+     80.099341,
+     7039
+    ],
+    [
+     "Punkt auf 6952 m",
+     42.038294,
+     80.105515,
+     6952
+    ],
+    [
+     "Punkt auf 7151 m",
+     42.037814,
+     80.113254,
+     7151
+    ],
+    [
+     "Vorgipfelgrat (7250 m)",
+     42.038045,
+     80.119896,
+     7202
+    ],
+    [
+     "Punkt auf 7417 m",
+     42.035475,
+     80.125368,
+     7417
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    5075,
+    5794,
+    6919,
+    7039,
+    7202
+   ]
+  },
+  "ROUTE_JENGISH_CHOKUSU_ZVEZDOCHKA_GLACIER_NORTH_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4482 m",
+     42.079737,
+     80.1247,
+     4482
+    ],
+    [
+     "Sockel der Abalakow-Rippe (4950 m)",
+     42.070106,
+     80.13142,
+     4943
+    ],
+    [
+     "Schneehöhle auf dem Plateau (5300 m)",
+     42.064882,
+     80.125508,
+     5248
+    ],
+    [
+     "Punkt auf 5695 m",
+     42.058576,
+     80.125232,
+     5695
+    ],
+    [
+     "Punkt auf 6011 m",
+     42.053623,
+     80.1253,
+     6011
+    ],
+    [
+     "Lager unter Felsen (6250 m)",
+     42.048362,
+     80.1264,
+     6242
+    ],
+    [
+     "Biwak unter Eistürmen (6650 m)",
+     42.043062,
+     80.128164,
+     6642
+    ],
+    [
+     "Felsgrat (7000 m)",
+     42.038757,
+     80.130639,
+     6995
+    ],
+    [
+     "Punkt auf 7199 m",
+     42.036683,
+     80.130184,
+     7199
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    4943,
+    6011,
+    6242,
+    6642,
+    7199
+   ]
+  },
+  "ROUTE_JENGISH_CHOKUSU_NORTH_FACE_DIRECT_PROJECT": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4422 m",
+     42.076886,
+     80.105396,
+     4422
+    ],
+    [
+     "Fuß der Nordwand (5000 m)",
+     42.058512,
+     80.111032,
+     5008
+    ],
+    [
+     "Biwak in der Nordwand (5250 m)",
+     42.054307,
+     80.114717,
+     5308
+    ],
+    [
+     "Biwak in der Nordwand (5900 m)",
+     42.04857,
+     80.118301,
+     6006
+    ],
+    [
+     "Biwak in der Nordwand (6700 m)",
+     42.041852,
+     80.122985,
+     6707
+    ],
+    [
+     "Punkt auf 6907 m",
+     42.04042,
+     80.124213,
+     6907
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    5008,
+    5308,
+    6006,
+    6907
+   ]
+  },
+  "MM_NEU_JENGISH_NORDWAND_SMIRNOW_DOLLAR": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4422 m",
+     42.076886,
+     80.105396,
+     4422
+    ],
+    [
+     "Fuß der Nordwand (4500 m)",
+     42.062491,
+     80.107411,
+     4778
+    ],
+    [
+     "Nordwand auf 5200 m",
+     42.054177,
+     80.109522,
+     5207
+    ],
+    [
+     "Nordwand auf 5900 m",
+     42.047445,
+     80.112516,
+     5892
+    ],
+    [
+     "Biwak unter einer Wechte (6650 m)",
+     42.042438,
+     80.117298,
+     6652
+    ],
+    [
+     "Grat unter der Felswand (7000 m)",
+     42.039401,
+     80.120481,
+     7006
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    4778,
+    5207,
+    5892,
+    6652,
+    7006
+   ]
+  },
+  "MM_NEU_JENGISH_NORDWAND_OSTGRAT_CHRISCHTSCHATY": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Bergschrund der Ostgratwand (5000 m)",
+     42.054567,
+     80.149034,
+     4995
+    ],
+    [
+     "Punkt auf 5592 m",
+     42.048157,
+     80.147065,
+     5592
+    ],
+    [
+     "Ostgratwand auf 6420 m",
+     42.039934,
+     80.14343,
+     6416
+    ],
+    [
+     "Punkt auf 6653 m",
+     42.038435,
+     80.141577,
+     6653
+    ],
+    [
+     "Ausstieg auf den Ostgrat (6970 m)",
+     42.035898,
+     80.133577,
+     6967
+    ],
+    [
+     "Punkt auf 7080 m",
+     42.035667,
+     80.132795,
+     7080
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    4995,
+    5592,
+    6416,
+    6967,
+    7080
+   ]
+  },
+  "MM_NEU_JENGISH_NORDOSTPFEILER_SCHURAWLEW": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Einstieg des Nordostpfeilers (4800 m)",
+     42.061097,
+     80.143025,
+     4808
+    ],
+    [
+     "Punkt auf 5185 m",
+     42.053124,
+     80.136727,
+     5185
+    ],
+    [
+     "Punkt auf 5257 m",
+     42.052671,
+     80.136371,
+     5257
+    ],
+    [
+     "Punkt auf 6018 m",
+     42.046834,
+     80.138746,
+     6018
+    ],
+    [
+     "Punkt auf 6062 m",
+     42.046653,
+     80.138627,
+     6062
+    ],
+    [
+     "Nordostpfeiler auf 6144 m",
+     42.046017,
+     80.13779,
+     6140
+    ],
+    [
+     "Punkt auf 6233 m",
+     42.045565,
+     80.137554,
+     6233
+    ],
+    [
+     "Punkt auf 6603 m",
+     42.042492,
+     80.136146,
+     6603
+    ],
+    [
+     "Punkt auf 6641 m",
+     42.042121,
+     80.134822,
+     6641
+    ],
+    [
+     "Punkt auf 6811 m",
+     42.040132,
+     80.133762,
+     6811
+    ],
+    [
+     "Punkt auf 6832 m",
+     42.039952,
+     80.133764,
+     6832
+    ],
+    [
+     "Ausstieg auf den Gipfelgrat (7000 m)",
+     42.0376,
+     80.132346,
+     6995
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    4808,
+    5185,
+    5257,
+    6018,
+    6062,
+    6140,
+    6233,
+    6603,
+    6641,
+    6811,
+    6832,
+    6995
+   ]
+  },
+  "MM_NEU_JENGISH_NORDWAND_SOKOLOW_EISBALKON": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Punkt auf 4813 m",
+     42.060187,
+     80.160018,
+     4813
+    ],
+    [
+     "Einstieg zum Eisbalkon (4800 m)",
+     42.050834,
+     80.155851,
+     4943
+    ],
+    [
+     "Punkt auf 5243 m",
+     42.048919,
+     80.152614,
+     5243
+    ],
+    [
+     "Punkt auf 5373 m",
+     42.046954,
+     80.154815,
+     5373
+    ],
+    [
+     "Lager 1 auf dem Eisbalkon (5500 m)",
+     42.046586,
+     80.153853,
+     5492
+    ],
+    [
+     "Punkt auf 6193 m",
+     42.039648,
+     80.153341,
+     6193
+    ],
+    [
+     "Lager 3 auf dem Grat (6650 m)",
+     42.037471,
+     80.151316,
+     6643
+    ],
+    [
+     "Punkt auf 6746 m",
+     42.036197,
+     80.14342,
+     6746
+    ],
+    [
+     "Punkt auf 6995 m",
+     42.035716,
+     80.133338,
+     6995
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    4943,
+    5243,
+    5373,
+    5492,
+    6193,
+    6643,
+    6995
+   ]
+  },
+  "MM_NEU_JENGISH_NORDWAND_KAMEL_SOKOLOW_GORELIK": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4428 m",
+     42.075962,
+     80.102387,
+     4428
+    ],
+    [
+     "Einstieg des Kamelpfeilers (4700 m)",
+     42.06269,
+     80.103964,
+     4700
+    ],
+    [
+     "Punkt auf 5059 m",
+     42.053894,
+     80.102094,
+     5059
+    ],
+    [
+     "Punkt auf 5365 m",
+     42.050957,
+     80.100866,
+     5365
+    ],
+    [
+     "Punkt auf 5644 m",
+     42.048707,
+     80.101019,
+     5644
+    ],
+    [
+     "Punkt auf 5834 m",
+     42.047349,
+     80.100192,
+     5834
+    ],
+    [
+     "Pfeiler zum Kamel (5900 m)",
+     42.046809,
+     80.1002,
+     5913
+    ],
+    [
+     "Punkt auf 6329 m",
+     42.043964,
+     80.099213,
+     6329
+    ],
+    [
+     "Punkt auf 6645 m",
+     42.041934,
+     80.098819,
+     6645
+    ],
+    [
+     "Kamel am Westgrat (6880 m)",
+     42.039147,
+     80.099341,
+     7039
+    ],
+    [
+     "Punkt auf 6948 m",
+     42.040086,
+     80.092804,
+     6948
+    ],
+    [
+     "Punkt auf 6902 m",
+     42.043256,
+     80.083697,
+     6902
+    ],
+    [
+     "Westgipfel Pik Pobeda (6918 m)",
+     42.044974,
+     80.078899,
+     6919
+    ]
+   ],
+   "enden": [
+    4700,
+    5059,
+    5365,
+    5644,
+    5834,
+    5913,
+    6329,
+    6645,
+    7039
+   ]
+  },
+  "MM_NEU_JENGISH_OSTGRAT_JEROCHIN": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Punkt auf 4867 m",
+     42.058482,
+     80.173334,
+     4867
+    ],
+    [
+     "Punkt auf 5044 m",
+     42.054176,
+     80.201185,
+     5044
+    ],
+    [
+     "Tschonteren-Pass",
+     42.04854,
+     80.213279,
+     5463
+    ],
+    [
+     "Punkt auf 5792 m",
+     42.044788,
+     80.211211,
+     5792
+    ],
+    [
+     "Schneehöhlen am Ostgrat (6200 m)",
+     42.040251,
+     80.206193,
+     6216
+    ],
+    [
+     "Ostgrat am Ostgipfel (6800 m)",
+     42.037176,
+     80.197955,
+     6812
+    ],
+    [
+     "Punkt auf 6544 m",
+     42.03845,
+     80.186945,
+     6544
+    ],
+    [
+     "Punkt auf 6526 m",
+     42.038204,
+     80.177766,
+     6526
+    ],
+    [
+     "Punkt auf 6554 m",
+     42.036568,
+     80.163289,
+     6554
+    ],
+    [
+     "Punkt auf 6881 m",
+     42.035477,
+     80.14953,
+     6881
+    ],
+    [
+     "Punkt auf 6752 m",
+     42.035908,
+     80.141007,
+     6752
+    ],
+    [
+     "Punkt auf 6906 m",
+     42.035677,
+     80.134124,
+     6906
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    5463,
+    6216,
+    6812
+   ]
+  },
+  "MM_NEU_JENGISH_SUEDGRAT_CHINA": {
+   "punkte": [
+    [
+     "Basis auf der Südseite (4800 m)",
+     42.005546,
+     80.139605,
+     4621
+    ],
+    [
+     "Punkt auf 4904 m",
+     42.007274,
+     80.129921,
+     4904
+    ],
+    [
+     "Punkt auf 5369 m",
+     42.00585,
+     80.120279,
+     5369
+    ],
+    [
+     "Südgrat auf 5800 m",
+     42.008909,
+     80.114018,
+     5792
+    ],
+    [
+     "Punkt auf 5988 m",
+     42.01322,
+     80.118366,
+     5988
+    ],
+    [
+     "Südgrat auf 6600 m",
+     42.019514,
+     80.122809,
+     6605
+    ],
+    [
+     "Punkt auf 6956 m",
+     42.025235,
+     80.123032,
+     6956
+    ],
+    [
+     "Punkt auf 7090 m",
+     42.03067,
+     80.127185,
+     7090
+    ],
+    [
+     "Gipfel Jengish Chokusu",
+     42.035225,
+     80.128029,
+     7439
+    ]
+   ],
+   "enden": [
+    5792,
+    6605
+   ]
+  },
+  "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_MAIN_SUMMIT_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4261 m",
+     42.165435,
+     80.142889,
+     4261
+    ],
+    [
+     "Punkt auf 4400 m",
+     42.163033,
+     80.18408,
+     4400
+    ],
+    [
+     "Punkt auf 4584 m",
+     42.143315,
+     80.197646,
+     4584
+    ],
+    [
+     "Punkt auf 4725 m",
+     42.116311,
+     80.199801,
+     4725
+    ],
+    [
+     "Punkt auf 4813 m",
+     42.101914,
+     80.201796,
+     4813
+    ],
+    [
+     "Punkt auf 4909 m",
+     42.091145,
+     80.207372,
+     4909
+    ],
+    [
+     "Punkt auf 5228 m",
+     42.083098,
+     80.215936,
+     5228
+    ],
+    [
+     "Inyltschek-Oberlauf unter dem Nordwestgrat (5300 m)",
+     42.075493,
+     80.223283,
+     5427
+    ],
+    [
+     "Nordwestgrat auf 5900 m",
+     42.06701,
+     80.227435,
+     5904
+    ],
+    [
+     "Punkt auf 6250 m",
+     42.061524,
+     80.22871,
+     6250
+    ],
+    [
+     "Punkt auf 6118 m",
+     42.059614,
+     80.232541,
+     6118
+    ],
+    [
+     "Nordwestgrat auf 6450 m",
+     42.057349,
+     80.237342,
+     6450
+    ],
+    [
+     "Pik Topografen West",
+     42.053143,
+     80.241501,
+     6816
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    5427,
+    5904,
+    6450
+   ]
+  },
+  "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_NORTHEAST_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4261 m",
+     42.165435,
+     80.142889,
+     4261
+    ],
+    [
+     "Punkt auf 4400 m",
+     42.163033,
+     80.18408,
+     4400
+    ],
+    [
+     "Punkt auf 4584 m",
+     42.143315,
+     80.197646,
+     4584
+    ],
+    [
+     "Punkt auf 4725 m",
+     42.116311,
+     80.199801,
+     4725
+    ],
+    [
+     "Punkt auf 4813 m",
+     42.101914,
+     80.201796,
+     4813
+    ],
+    [
+     "Punkt auf 4909 m",
+     42.091145,
+     80.207372,
+     4909
+    ],
+    [
+     "Punkt auf 5228 m",
+     42.083098,
+     80.215936,
+     5228
+    ],
+    [
+     "Inyltschek-Oberlauf unter dem Nordwestgrat (5300 m)",
+     42.075493,
+     80.223283,
+     5427
+    ],
+    [
+     "Punkt auf 5502 m",
+     42.076044,
+     80.238387,
+     5502
+    ],
+    [
+     "Fuß der Nordostseite (5700 m)",
+     42.070683,
+     80.251688,
+     5694
+    ],
+    [
+     "Nordostgrat auf 6100 m",
+     42.062358,
+     80.259521,
+     6094
+    ],
+    [
+     "Punkt auf 6125 m",
+     42.059506,
+     80.257318,
+     6125
+    ],
+    [
+     "Nordostgrat auf 6500 m",
+     42.054576,
+     80.253931,
+     6493
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    5694,
+    6094,
+    6493
+   ]
+  },
+  "MM_NEU_TOPOGRAFEN_WESTRUECKEN_TSCHONTEREN": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Oberer Swjosdotschka-Gletscher (4900 m)",
+     42.058482,
+     80.173334,
+     4867
+    ],
+    [
+     "Punkt auf 5044 m",
+     42.054176,
+     80.201185,
+     5044
+    ],
+    [
+     "Tschonteren-Pass (5500 m)",
+     42.04854,
+     80.213279,
+     5463
+    ],
+    [
+     "Punkt auf 5654 m",
+     42.052809,
+     80.218544,
+     5654
+    ],
+    [
+     "Westrücken auf 5900 m",
+     42.057441,
+     80.224167,
+     5894
+    ],
+    [
+     "Punkt auf 6179 m",
+     42.058873,
+     80.229528,
+     6179
+    ],
+    [
+     "Punkt auf 6118 m",
+     42.059614,
+     80.232541,
+     6118
+    ],
+    [
+     "Westrücken auf 6400 m",
+     42.057615,
+     80.236734,
+     6406
+    ],
+    [
+     "Pik Topografen West",
+     42.053143,
+     80.241501,
+     6816
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    4867,
+    5463,
+    5894,
+    6406
+   ]
+  },
+  "MM_NEU_TOPOGRAFEN_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Oberer Swjosdotschka-Gletscher (4900 m)",
+     42.058482,
+     80.173334,
+     4867
+    ],
+    [
+     "Punkt auf 5044 m",
+     42.054176,
+     80.201185,
+     5044
+    ],
+    [
+     "Tschonteren-Pass (5500 m)",
+     42.04854,
+     80.213279,
+     5463
+    ],
+    [
+     "Punkt auf 5654 m",
+     42.052809,
+     80.218544,
+     5654
+    ],
+    [
+     "Westrücken auf 5900 m",
+     42.057441,
+     80.224167,
+     5894
+    ],
+    [
+     "Punkt auf 6179 m",
+     42.058873,
+     80.229528,
+     6179
+    ],
+    [
+     "Punkt auf 6118 m",
+     42.059614,
+     80.232541,
+     6118
+    ],
+    [
+     "Westrücken auf 6400 m",
+     42.057615,
+     80.236734,
+     6406
+    ],
+    [
+     "Pik Topografen West",
+     42.053143,
+     80.241501,
+     6816
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    4867,
+    5463,
+    5894,
+    6406
+   ]
+  },
+  "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Oberer Swjosdotschka-Gletscher (4900 m)",
+     42.058482,
+     80.173334,
+     4867
+    ],
+    [
+     "Punkt auf 5044 m",
+     42.054176,
+     80.201185,
+     5044
+    ],
+    [
+     "Tschonteren-Pass (5500 m)",
+     42.04854,
+     80.213279,
+     5463
+    ],
+    [
+     "Punkt auf 5101 m",
+     42.0462,
+     80.220015,
+     5101
+    ],
+    [
+     "Punkt auf 4966 m",
+     42.040841,
+     80.226725,
+     4966
+    ],
+    [
+     "Lager in einer Spalte unter der Südwand (4840 m)",
+     42.04005,
+     80.23634,
+     4832
+    ],
+    [
+     "Schneeterrasse (5468 m)",
+     42.045122,
+     80.24063,
+     5475
+    ],
+    [
+     "Lager in der Wand (6056 m)",
+     42.047303,
+     80.243624,
+     6057
+    ],
+    [
+     "Große Spalte (6382 m)",
+     42.050107,
+     80.245404,
+     6380
+    ],
+    [
+     "Lager unter einem Überhang (6657 m)",
+     42.051567,
+     80.248287,
+     6652
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    4867,
+    5463,
+    4832,
+    5475,
+    6057,
+    6380,
+    6652
+   ]
+  },
+  "MM_NEU_TOPOGRAFEN_SUEDWESTWAND_LOST_WORLD": {
+   "punkte": [
+    [
+     "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     42.156915,
+     80.08914,
+     4043
+    ],
+    [
+     "Punkt auf 4047 m",
+     42.144365,
+     80.096581,
+     4047
+    ],
+    [
+     "Punkt auf 4086 m",
+     42.130004,
+     80.102834,
+     4086
+    ],
+    [
+     "Punkt auf 4126 m",
+     42.115605,
+     80.104247,
+     4126
+    ],
+    [
+     "Punkt auf 4202 m",
+     42.101177,
+     80.102032,
+     4202
+    ],
+    [
+     "Swjosdotschka-Gletscher (4300 m)",
+     42.090371,
+     80.102184,
+     4374
+    ],
+    [
+     "Punkt auf 4504 m",
+     42.078864,
+     80.128339,
+     4504
+    ],
+    [
+     "Punkt auf 4632 m",
+     42.069977,
+     80.144174,
+     4632
+    ],
+    [
+     "Oberer Swjosdotschka-Gletscher (4900 m)",
+     42.058482,
+     80.173334,
+     4867
+    ],
+    [
+     "Punkt auf 5044 m",
+     42.054176,
+     80.201185,
+     5044
+    ],
+    [
+     "Tschonteren-Pass (5500 m)",
+     42.04854,
+     80.213279,
+     5463
+    ],
+    [
+     "Punkt auf 5101 m",
+     42.0462,
+     80.220015,
+     5101
+    ],
+    [
+     "Punkt auf 4966 m",
+     42.040841,
+     80.226725,
+     4966
+    ],
+    [
+     "Einstieg der Südwestwand (4950 m)",
+     42.043413,
+     80.234186,
+     5054
+    ],
+    [
+     "Punkt auf 5243 m",
+     42.044817,
+     80.235437,
+     5243
+    ],
+    [
+     "Südwestwand auf 5600 m",
+     42.047354,
+     80.237703,
+     5596
+    ],
+    [
+     "Großes Band in der Wand (5900 m)",
+     42.048168,
+     80.238177,
+     5901
+    ],
+    [
+     "Punkt auf 6406 m",
+     42.049528,
+     80.23961,
+     6406
+    ],
+    [
+     "Nordwestgrat (6700 m)",
+     42.052193,
+     80.240847,
+     6692
+    ],
+    [
+     "Pik Topografen West",
+     42.053143,
+     80.241501,
+     6816
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    4867,
+    5463,
+    5054,
+    5243,
+    5596,
+    5901,
+    6406,
+    6692
+   ]
+  },
+  "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_RIDGE": {
+   "punkte": [
+    [
+     "Basis auf dem Tschonteren-Gletscher",
+     42.014031,
+     80.258451,
+     3990
+    ],
+    [
+     "Punkt auf 4208 m",
+     42.023091,
+     80.266801,
+     4208
+    ],
+    [
+     "Plateau unter der Ostwand (4400 m)",
+     42.032101,
+     80.267302,
+     4391
+    ],
+    [
+     "Punkt auf 4993 m",
+     42.038033,
+     80.258474,
+     4993
+    ],
+    [
+     "Südgrat auf 5100 m",
+     42.038797,
+     80.258163,
+     5118
+    ],
+    [
+     "Punkt auf 5496 m",
+     42.041439,
+     80.255897,
+     5496
+    ],
+    [
+     "Südgrat auf 5800 m",
+     42.044316,
+     80.255139,
+     5798
+    ],
+    [
+     "Punkt auf 6103 m",
+     42.047013,
+     80.254382,
+     6103
+    ],
+    [
+     "Punkt auf 6398 m",
+     42.049161,
+     80.252303,
+     6398
+    ],
+    [
+     "Punkt auf 6693 m",
+     42.051409,
+     80.251672,
+     6693
+    ],
+    [
+     "Gipfel Pik Topografen",
+     42.053199,
+     80.249959,
+     6873
+    ]
+   ],
+   "enden": [
+    4391,
+    4993,
+    5496,
+    5798,
+    6103,
+    6398,
+    6693
+   ]
+  },
+  "ROUTE_MARBLE_WALL_NORTHWEST_RIDGE_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Lager auf dem Gletscher im Bajankol (4100 m)",
+     42.312967,
+     80.247065,
+     4205
+    ],
+    [
+     "Punkt auf 4479 m",
+     42.308054,
+     80.25319,
+     4479
+    ],
+    [
+     "Grat beim Pogranitschnik (4900 m)",
+     42.304994,
+     80.260445,
+     4903
+    ],
+    [
+     "Nordgrat auf 5300 m",
+     42.297747,
+     80.260954,
+     5309
+    ],
+    [
+     "Punkt auf 5576 m",
+     42.29432,
+     80.260267,
+     5576
+    ],
+    [
+     "Nordgrat auf 5700 m",
+     42.289242,
+     80.261842,
+     5694
+    ],
+    [
+     "Punkt auf 5886 m",
+     42.285348,
+     80.265587,
+     5886
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    4903,
+    5309,
+    5694
+   ]
+  },
+  "MM_NEU_MARBLE_WALL_ABSTIEG": {
+   "punkte": [
+    [
+     "Lager auf dem Gletscher im Bajankol (4100 m)",
+     42.312967,
+     80.247065,
+     4205
+    ],
+    [
+     "Punkt auf 4479 m",
+     42.308054,
+     80.25319,
+     4479
+    ],
+    [
+     "Grat beim Pogranitschnik (4900 m)",
+     42.304994,
+     80.260445,
+     4903
+    ],
+    [
+     "Nordgrat auf 5300 m",
+     42.297747,
+     80.260954,
+     5309
+    ],
+    [
+     "Punkt auf 5576 m",
+     42.29432,
+     80.260267,
+     5576
+    ],
+    [
+     "Nordgrat auf 5700 m",
+     42.289242,
+     80.261842,
+     5694
+    ],
+    [
+     "Punkt auf 5886 m",
+     42.285348,
+     80.265587,
+     5886
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    4903,
+    5309,
+    5694
+   ]
+  },
+  "MM_NEU_MARBLE_WALL_OSTGRAT_LETAWET": {
+   "punkte": [
+    [
+     "Lager auf dem Gletscher im Bajankol (4100 m)",
+     42.312967,
+     80.247065,
+     4205
+    ],
+    [
+     "Punkt auf 4479 m",
+     42.308054,
+     80.25319,
+     4479
+    ],
+    [
+     "Pass am Pogranitschnik",
+     42.306068,
+     80.26656,
+     4843
+    ],
+    [
+     "Punkt auf 4638 m",
+     42.303252,
+     80.276905,
+     4638
+    ],
+    [
+     "Punkt auf 4401 m",
+     42.295673,
+     80.289123,
+     4401
+    ],
+    [
+     "Punkt auf 4915 m",
+     42.288946,
+     80.293444,
+     4915
+    ],
+    [
+     "Sattel im Ostgrat (4900 m)",
+     42.284222,
+     80.294163,
+     4908
+    ],
+    [
+     "Ostgrat auf 5600 m",
+     42.282405,
+     80.28442,
+     5605
+    ],
+    [
+     "Punkt auf 5944 m",
+     42.280292,
+     80.277774,
+     5944
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    4908,
+    5605
+   ]
+  },
+  "MM_NEU_MARBLE_WALL_NORDPFEILER_SCHIPILOW": {
+   "punkte": [
+    [
+     "Lager auf dem Gletscher im Bajankol (4100 m)",
+     42.312967,
+     80.247065,
+     4205
+    ],
+    [
+     "Punkt auf 4479 m",
+     42.308054,
+     80.25319,
+     4479
+    ],
+    [
+     "Pass am Pogranitschnik",
+     42.306068,
+     80.26656,
+     4843
+    ],
+    [
+     "Punkt auf 4667 m",
+     42.303687,
+     80.274473,
+     4667
+    ],
+    [
+     "Fuß des Nordpfeilers (4600 m)",
+     42.298101,
+     80.28127,
+     4606
+    ],
+    [
+     "Punkt auf 4994 m",
+     42.292894,
+     80.276781,
+     4994
+    ],
+    [
+     "Nordpfeiler auf 5300 m",
+     42.290214,
+     80.27299,
+     5299
+    ],
+    [
+     "Nordpfeiler auf 5800 m",
+     42.286675,
+     80.268907,
+     5808
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    4606,
+    5299,
+    5808
+   ]
+  },
+  "ROUTE_MARBLE_WALL_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Südlicher Gletscher (4600 m)",
+     42.257694,
+     80.264696,
+     4553
+    ],
+    [
+     "Punkt auf 4777 m",
+     42.262678,
+     80.269488,
+     4777
+    ],
+    [
+     "Südwand auf 5300 m",
+     42.26804,
+     80.270093,
+     5302
+    ],
+    [
+     "Südwand auf 5800 m",
+     42.276598,
+     80.270358,
+     5792
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    5302,
+    5792
+   ]
+  },
+  "MM_NEU_MARBLE_WALL_RECHTER_WESTSPORN": {
+   "punkte": [
+    [
+     "Talboden im Bajankol (3700 m)",
+     42.308834,
+     80.23498,
+     3826
+    ],
+    [
+     "Erstes Lager am rechten Westsporn (4200 m)",
+     42.300559,
+     80.24327,
+     4207
+    ],
+    [
+     "Punkt auf 4558 m",
+     42.297211,
+     80.247859,
+     4558
+    ],
+    [
+     "Zweites Lager am Westsporn (5200 m)",
+     42.295314,
+     80.253765,
+     5192
+    ],
+    [
+     "Punkt auf 5577 m",
+     42.290967,
+     80.257031,
+     5577
+    ],
+    [
+     "Punkt auf 5715 m",
+     42.28785,
+     80.262526,
+     5715
+    ],
+    [
+     "Drittes Lager am Nordwestgrat (6100 m)",
+     42.283065,
+     80.267615,
+     6046
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    4207,
+    5192,
+    6046
+   ]
+  },
+  "MM_NEU_MARBLE_WALL_KARLYTAU_UEBERSCHREITUNG": {
+   "punkte": [
+    [
+     "Lager auf dem Gletscher im Bajankol (4100 m)",
+     42.312967,
+     80.247065,
+     4205
+    ],
+    [
+     "Fuß des rechten Westsporns (4300 m)",
+     42.30169,
+     80.244166,
+     4341
+    ],
+    [
+     "Punkt auf 4390 m",
+     42.294458,
+     80.240007,
+     4390
+    ],
+    [
+     "Punkt auf 5192 m",
+     42.285614,
+     80.244055,
+     5192
+    ],
+    [
+     "Karlytau (5450 m)",
+     42.283649,
+     80.246626,
+     5467
+    ],
+    [
+     "Sattel hinter dem Karlytau (5200 m)",
+     42.284624,
+     80.251041,
+     5416
+    ],
+    [
+     "Punkt auf 5545 m",
+     42.287815,
+     80.257068,
+     5545
+    ],
+    [
+     "Nordwestgrat auf 5700 m",
+     42.288882,
+     80.261847,
+     5692
+    ],
+    [
+     "Punkt auf 5886 m",
+     42.285348,
+     80.265587,
+     5886
+    ],
+    [
+     "Gipfel Marmorwand",
+     42.281902,
+     80.268841,
+     6146
+    ]
+   ],
+   "enden": [
+    5192,
+    5416,
+    5692
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach Höhenlinien der NASA-Messung, Gipfeln, Pässen und Lagern in OpenStreetMap und der Beschreibung der Recherche",
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_ERMATSCHEK",
+   "abschnitt": "Weg um den Berg auf die Nordseite zum Wandfuß (4500 m)",
+   "setze": {
+    "name": "Vom Nordlager in das Seitental zum Wandfuß (4500 m)",
+    "baustein": "Flacher Gletscher",
+    "fels": 0,
+    "eis": 2
+   },
+   "grund": "Zugang vom nördlichen Inyltschek. Vom Südlager führt kein Weg um den Berg, ohne über einen Pass zu gehen"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_LINKS_2004",
+   "abschnitt": "Weg auf die Nordseite zum Wandfuß (4500 m)",
+   "setze": {
+    "name": "Vom Nordlager in das Seitental zum Wandfuß (4500 m)",
+    "baustein": "Flacher Gletscher",
+    "fels": 0,
+    "eis": 2
+   },
+   "grund": "Zugang vom nördlichen Inyltschek. Vom Südlager führt kein Weg um den Berg, ohne über einen Pass zu gehen"
+  },
+  {
+   "route": "MM_NEU_CHAPAEV_SUEDWAND_WESTTEIL",
+   "abschnitt": "Einstieg durch inneren Winkel und Wandstufen (R0 bis R5), 620 m, bis 85 Grad, erstes Biwak",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_CHAPAEV_SUEDWAND_WESTTEIL",
+   "abschnitt": "Sportgrat, Platte und verschneiter Fels (R11 bis R15), 780 m, oben 65 bis 70 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_CHAPAEV_SCHASCHKA",
+   "abschnitt": "Eis- und Mixedlänge um 65 bis 70 Grad, M4, Biwaks in Spalten",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_CHAPAEV_SUEDOSTGRAT",
+   "abschnitt": "Unterer Felsteil, 820 m um 70 Grad, Wand bei 75 Grad und Felstürme bis 80 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_CHAPAEV_SUEDOSTGRAT",
+   "abschnitt": "Langer Wechtengrat, 2320 m um 42 Grad, überhängende Wechten und 150 m Schnee-Eiswand um 75 bis 80 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_CHAPAEV_SUEDOSTGRAT",
+   "abschnitt": "Pfeiler, 300 m um 60 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_GORKY_PEAK_SLOVENIA_DIRECT",
+   "abschnitt": "Nachts durch Eis, Wasserfall und Fels bis unter das erste Schneefeld (5700 m)",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_GORKY_PEAK_SLOVENIA_DIRECT",
+   "abschnitt": "Erstes Schneefeld und Schnee-Eis-Kamin",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_ERMATSCHEK",
+   "abschnitt": "R7 bis R14, 400 m, 5A, 50 bis 65 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_ERMATSCHEK",
+   "abschnitt": "Schwerer Fels R15 bis R25, 550 m, 5B bis 6B, bis 80 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_ERMATSCHEK",
+   "abschnitt": "Zweite Steilzone R30 bis R36, 340 m, 5A bis 6B, bis 75 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_LINKS_2004",
+   "abschnitt": "Beginn der Felszone R19 bis R21, 150 m, 5A bis 5B",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_LINKS_2004",
+   "abschnitt": "Hauptschwierigkeiten R22 bis R27, rund 285 m, 6A bis 6B, 60 bis 75 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_GORKY_NORDWESTWAND_LINKS_2004",
+   "abschnitt": "R28 bis R36, 5A bis 6A, 50 bis 65 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_MARBLE_WALL_RECHTER_WESTSPORN",
+   "abschnitt": "Sporn bis zum zweiten Lager (5200 m), Hauptteil um 40 Grad, gemischt",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_MARBLE_WALL_RECHTER_WESTSPORN",
+   "abschnitt": "Sporn und Nordwestgrat bis zum dritten Lager (6100 m)",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_WEST_RIDGE_NORMAL_ROUTE_FROM_SOUTH",
+   "abschnitt": "Westrippe mit Fixseilen (6100 bis 6850 m), kurze Stellen der 4. und 5. Kategorie",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_NORTH_ROUTE",
+   "abschnitt": "Grat mit senkrechten Stufen, Zeltplatz bei 6400 m",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_MARBLE_RIB_ROMANOV_ROUTE",
+   "abschnitt": "Marmorgrat, rund 900 m lang, um 40 bis 50 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_MARBLE_RIB_ROMANOV_ROUTE",
+   "abschnitt": "Vorgipfelturm, rund 200 m mit 70 bis 75 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_SOUTHWEST_FACE_UKRAINIAN_ROUTE",
+   "abschnitt": "Steiler Hauptteil (4336 bis 6130 m), im Mittel 62 Grad, mehrere Stellen 6. Grades mit 80 bis 95 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_SOUTHWEST_BUTTRESS_SVIRIDENKO_ROUTE",
+   "abschnitt": "Unterer Felsriegel aus brüchigem Marmor, um 72 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_SOUTHWEST_BUTTRESS_SVIRIDENKO_ROUTE",
+   "abschnitt": "Obere schwarze Felsen, um 71 Grad, vereister Kamin (A2)",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_KHAN_TENGRI_SOUTHWEST_BUTTRESS_SVIRIDENKO_ROUTE",
+   "abschnitt": "Felswände im Wechsel mit Rinnen",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_KHAN_TENGRI_NORDRIPPE_KUSMIN",
+   "abschnitt": "Rippe mit Felswand (80 bis 85 Grad, 85 m) und glatten Platten (60 bis 65 Grad)",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_KHAN_TENGRI_NORDRIPPE_KUSMIN",
+   "abschnitt": "Höhle am Plateau, dann rote Felsen",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_KHAN_TENGRI_LEICHTESTER_WEG",
+   "abschnitt": "Westrippe mit Fixseilen (6100 bis 6850 m), kurze Stellen der 4. und 5. Kategorie",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_JENGISH_CHOKUSU_NORTH_FACE_DIRECT_PROJECT",
+   "abschnitt": "Felsriegel mit M4 bis M5 und WI2, Biwak bei 5900 m",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_JENGISH_CHOKUSU_NORTH_FACE_DIRECT_PROJECT",
+   "abschnitt": "Weitere Felsriegel, Biwak bei 6700 m",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_JENGISH_NORDWAND_SMIRNOW_DOLLAR",
+   "abschnitt": "Felsdreieck um 70 Grad (5200 bis 5900 m), Biwaks auf gebauten Plattformen",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_JENGISH_NORDWAND_SMIRNOW_DOLLAR",
+   "abschnitt": "Wand mit 60 Grad, Biwak unter einer Wechte",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_JENGISH_NORDWAND_SMIRNOW_DOLLAR",
+   "abschnitt": "Oberer Steilteil (6400 bis 6900 m, um 70 Grad)",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_RIDGE",
+   "abschnitt": "Plattenbuckel und verschneiter Fels (R1 bis R3), rund 800 m, 3+ bis 4+",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_RIDGE",
+   "abschnitt": "Schmaler Felsgrat mit Türmen und Wechten (R4 bis R6), 4 bis 5+, Wandstufen bis 80 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_RIDGE",
+   "abschnitt": "Wechtengrat und Fels mit Eis (R7 bis R15), bis 70 Grad, Rinne mit 10 m Wand bei 80 Grad",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_RIDGE",
+   "abschnitt": "Felswände und Türme (R17 bis R20), 70 bis 90 Grad, bis 5+ und 6",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_FACE",
+   "abschnitt": "18 Seillängen bis 6056 m",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_FACE",
+   "abschnitt": "9 Seillängen bis zur großen Spalte bei 6382 m",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "ROUTE_MX_MILITARY_TOPOGRAPHERS_PEAK_SOUTH_FACE",
+   "abschnitt": "12 Seillängen bis unter einen überhängenden Fels bei 6657 m",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_TOPOGRAFEN_SUEDWESTWAND_LOST_WORLD",
+   "abschnitt": "240 m schwerer Fels und 120 m in freier und technischer Kletterei",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_TOPOGRAFEN_SUEDWESTWAND_LOST_WORLD",
+   "abschnitt": "Glatte senkrechte Wand und Dachzone, technisch bis A4",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  },
+  {
+   "route": "MM_NEU_TOPOGRAFEN_SUEDWESTWAND_LOST_WORLD",
+   "abschnitt": "Großes Band und dünne Risse, fünf Seillängen und mehr, Band zum Südgrat",
+   "setze": {
+    "haken": 3
+   },
+   "grund": "Die Recherche schreibt „wenige“, das Programm braucht eine Zahl. 3 heißt schlecht abzusichern"
+  }
+ ],
+ "offen_punkte": [
+  "Höhen zu rund 87 Prozent aus der NASA-Messung mit 8 m. Gerade die steilsten Wände (Nordwand am Jengish Chokusu, Wände am Khan Tengri) hat die NASA nur lückenhaft gemessen, dort gilt Copernicus mit 30 m und die Wände sind zu weich.",
+  "Am Jengish Chokusu liegen NASA und Copernicus östlich des Gipfels bis 240 m auseinander. Es gilt die NASA, das flache Schneebecken dort kann zu hoch sein.",
+  "Die Marmorwand ist mit 6.146 m gebaut. Die Liste nennt 6.400 m, das Gelände zeigt rund 6.130 m.",
+  "Fast alle Lagen der Recherche waren geschätzt. Alle 53 Linien sind nach den Höhenlinien und nach Gipfeln, Pässen und Lagern in OpenStreetMap neu gelegt, die genaue Linie in den Wänden bleibt geschätzt.",
+  "Beide Routen der Nordwestwand am Pik Gorki beginnen am Nordlager, weil vom Südlager kein Weg ohne Pass auf die Nordseite führt.",
+  "Der Südgrat der Topografen beginnt auf dem Tschonteren-Gletscher in China, wie es der Bericht von 2006 sagt, nicht am Lager auf dem Inyltschek.",
+  "Die Route über das Kamel endet auf dem Westgipfel Wascha Pschawela, der nach OpenStreetMap 4 km westlich des Hauptgipfels steht.",
+  "Der Südgrat von China am Jengish Chokusu ist frei geschätzt, die Quellen nennen nur den Namen.",
+  "Die Grenze ist von Hand durch Gletschertäler und über zehn Pässe gelegt, die Karte hat 620 statt 757 km².",
+  "Gestein geschätzt: Marmor am Khan Tengri, im Tengri-Tag und an der Marmorwand nach der Recherche, sonst Schiefer.",
+  "Schneegrenze 4.500 m nach der Gleichgewichtslinie des Inyltschek-Gletschers (4.476 m). Baumgrenze 3.000 m und Wiese bis 3.800 m geschätzt, beides liegt fast ganz unter der Karte.",
+  "13 Nebengipfel sind auf die Höhe in OpenStreetMap angehoben, um 12 bis 94 m.",
+  "Der westliche Vorgipfel des Jengish Chokusu ist im Gelände fast so hoch wie der Hauptgipfel, in beiden Höhenquellen. Er ist auf 7.420 m begrenzt, damit er unter dem Hauptgipfel bleibt."
+ ],
+ "leichteste_frei_grund": {
+  "Khan Tengri, Ostwand 2": "Die Route „Mitte der Ostwand (Schustrow)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e04a049": 4
+ },
+ "namen": {
+  "Auezov": "Pik Auesow",
+  "Maylin": "Pik Mailin",
+  "Toreza": "Pik Thorez",
+  "Zholak-Too": "Scholak-Too",
+  "Darbaza-Tau": "Darbasa-Tau",
+  "Otkrytiy": "Pik Otkrytij",
+  "Edelweiss": "Edelweiß",
+  "Valihanova": "Pik Walichanow",
+  "Zorge": "Pik Sorge",
+  "Snezhnaya skazka": "Schneemärchen",
+  "Rapasova": "Pik Rapassow",
+  "Rapasova Central": "Pik Rapassow Mitte",
+  "Military Mopographers West": "Pik Topografen West",
+  "Nagel": "Pik Nagel",
+  "Nagel southern": "Südschulter des Pik Nagel",
+  "Pogrebetsky": "Pik Pogrebezki",
+  "Pogrebetsky Central": "Pik Pogrebezki Mitte",
+  "Pogrebetsky West": "Pik Pogrebezki West"
+ },
+ "spitzen_kappe": [
+  [
+   42.036594,
+   80.120381,
+   150,
+   7420
+  ]
+ ]
+}

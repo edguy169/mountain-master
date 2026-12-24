@@ -1,0 +1,1450 @@
+{
+ "nr": 73,
+ "name": "Picos de Europa",
+ "ordner": "massiv_73_picos_de_europa",
+ "stueck": "69.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  73
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "spanien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 3300,
+ "hauptwind_grad": 284,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Torre Cerredo",
+   "lat": 43.197759,
+   "lon": -4.852891,
+   "z": 2650,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_CANTABRIAN_MOUNTAINS_TORRE_CERREDO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 148 m neben der Kartenliste"
+  },
+  {
+   "name": "Picu Urriellu",
+   "lat": 43.200888,
+   "lon": -4.817783,
+   "z": 2519,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 134 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Posada de Valdeón",
+   "lat": 43.1515,
+   "lon": -4.919,
+   "art": "tal"
+  },
+  {
+   "name": "Cordiñanes",
+   "lat": 43.168,
+   "lon": -4.904,
+   "art": "tal"
+  },
+  {
+   "name": "Caín",
+   "lat": 43.2134,
+   "lon": -4.9052,
+   "art": "tal"
+  },
+  {
+   "name": "Poncebos",
+   "lat": 43.258,
+   "lon": -4.833,
+   "art": "tal"
+  },
+  {
+   "name": "Duje unter Sotres",
+   "lat": 43.2385,
+   "lon": -4.758,
+   "art": "tal"
+  },
+  {
+   "name": "Vegas del Toro",
+   "lat": 43.2056,
+   "lon": -4.7665,
+   "art": "tal"
+  },
+  {
+   "name": "Puertos de Áliva",
+   "lat": 43.1632,
+   "lon": -4.7666,
+   "art": "pass"
+  },
+  {
+   "name": "Espinama",
+   "lat": 43.1289,
+   "lon": -4.7747,
+   "art": "tal"
+  },
+  {
+   "name": "Fuente Dé",
+   "lat": 43.144,
+   "lon": -4.8115,
+   "art": "tal"
+  },
+  {
+   "name": "Collado de Remoña",
+   "lat": 43.1379,
+   "lon": -4.8567,
+   "art": "pass"
+  }
+ ],
+ "orte_korrektur": {
+  "Horcada Arenera": {
+   "lat": 43.209113,
+   "lon": -4.838926,
+   "z": 2278
+  },
+  "Jou de Cerredo": {
+   "lat": 43.198563,
+   "lon": -4.845419,
+   "z": 2220
+  },
+  "Tiros de la Torca": {
+   "lat": 43.200623,
+   "lon": -4.818612,
+   "z": 2279
+  },
+  "Loch der Cepeda": {
+   "lat": 43.200775,
+   "lon": -4.816401,
+   "z": 2459
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_PICU_URRIELLU_PIDAL_CAINEJO": {
+   "punkte": [
+    [
+     "Einstieg rechts vom Ypsilon der Ostwand",
+     43.202148,
+     -4.817267,
+     2152
+    ],
+    [
+     "Nische an der Llambrialina",
+     43.202123,
+     -4.817672,
+     2219
+    ],
+    [
+     "Nordwestschulter",
+     43.20175,
+     -4.818498,
+     2253
+    ],
+    [
+     "Kamine mit den Bäuchen",
+     43.201689,
+     -4.818348,
+     2318
+    ],
+    [
+     "Grosse Terrasse",
+     43.20162,
+     -4.818186,
+     2417
+    ],
+    [
+     "Punkt auf 2492 m",
+     43.201289,
+     -4.818016,
+     2492
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2219,
+    2253,
+    2318,
+    2417
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_ESPOLON_NOROESTE_REGIL": {
+   "punkte": [
+    [
+     "Einstieg am Nordwestsporn von der Vega",
+     43.202199,
+     -4.819114,
+     2023
+    ],
+    [
+     "Punkt auf 2080 m",
+     43.20197,
+     -4.8188,
+     2080
+    ],
+    [
+     "Nordwestschulter",
+     43.20175,
+     -4.818498,
+     2253
+    ],
+    [
+     "Kamine mit den Bäuchen",
+     43.201689,
+     -4.818348,
+     2318
+    ],
+    [
+     "Grosse Terrasse",
+     43.20162,
+     -4.818186,
+     2417
+    ],
+    [
+     "Punkt auf 2492 m",
+     43.201289,
+     -4.818016,
+     2492
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2253,
+    2318,
+    2417
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_VIA_CARLOS_REY": {
+   "punkte": [
+    [
+     "Tiefster Punkt des Nordwestsporns",
+     43.202482,
+     -4.819492,
+     1995
+    ],
+    [
+     "Anschluss an die Régil-Route",
+     43.201882,
+     -4.818699,
+     2112
+    ],
+    [
+     "Nordwestschulter",
+     43.20175,
+     -4.818498,
+     2253
+    ],
+    [
+     "Grosse Terrasse",
+     43.20162,
+     -4.818186,
+     2417
+    ],
+    [
+     "Punkt auf 2492 m",
+     43.201289,
+     -4.818016,
+     2492
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2112,
+    2253,
+    2417
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_DIRECTA_DE_LOS_MART_NEZ": {
+   "punkte": [
+    [
+     "Einstieg Südwand Mitte",
+     43.199874,
+     -4.81699,
+     2345
+    ],
+    [
+     "Erster Stand an der Nische",
+     43.199955,
+     -4.816992,
+     2378
+    ],
+    [
+     "Canalizos",
+     43.200144,
+     -4.817035,
+     2417
+    ],
+    [
+     "Südamphitheater",
+     43.200629,
+     -4.817098,
+     2463
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2378,
+    2417,
+    2463
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_PASO_HORIZONTAL_VICTOR_ROUTE": {
+   "punkte": [
+    [
+     "Einstieg am rechten Rand der Südwand",
+     43.199882,
+     -4.816522,
+     2320
+    ],
+    [
+     "Diedro-Kamin",
+     43.200007,
+     -4.816563,
+     2359
+    ],
+    [
+     "Waagrechte Querung nach links",
+     43.200111,
+     -4.816824,
+     2394
+    ],
+    [
+     "Südamphitheater",
+     43.200629,
+     -4.817098,
+     2463
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2359,
+    2394,
+    2463
+   ]
+  },
+  "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU_VIA_VICTOR": {
+   "punkte": [
+    [
+     "Einstieg Südwand links",
+     43.199868,
+     -4.817347,
+     2349
+    ],
+    [
+     "Zweiter Stand",
+     43.200004,
+     -4.817301,
+     2394
+    ],
+    [
+     "Loch zum Amphitheater",
+     43.200212,
+     -4.817234,
+     2443
+    ],
+    [
+     "Südamphitheater",
+     43.200629,
+     -4.817098,
+     2463
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2394,
+    2443,
+    2463
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_VIA_TEO": {
+   "punkte": [
+    [
+     "Einstieg unter dem Sporn rechts",
+     43.199869,
+     -4.816743,
+     2327
+    ],
+    [
+     "Nische unter dem grossen Dach",
+     43.20004,
+     -4.816773,
+     2382
+    ],
+    [
+     "Südamphitheater",
+     43.200629,
+     -4.817098,
+     2463
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2382,
+    2463
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_CEPEDA": {
+   "punkte": [
+    [
+     "Einstieg links vom Ypsilon",
+     43.201649,
+     -4.816329,
+     2299
+    ],
+    [
+     "Kopf des Ypsilon",
+     43.201407,
+     -4.816297,
+     2329
+    ],
+    [
+     "Anschluss an die Cepeda",
+     43.20096,
+     -4.816099,
+     2413
+    ],
+    [
+     "Loch der Cepeda",
+     43.200775,
+     -4.816401,
+     2459
+    ],
+    [
+     "Punkt auf 2479 m",
+     43.200828,
+     -4.817043,
+     2479
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2329,
+    2413,
+    2459
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_MART_NEZ_SOMOANO": {
+   "punkte": [
+    [
+     "Gemeinsamer Einstieg unter dem Dach",
+     43.201142,
+     -4.815944,
+     2330
+    ],
+    [
+     "Zentrale Nische",
+     43.20115,
+     -4.816006,
+     2338
+    ],
+    [
+     "Diedro unter den grossen Dächern",
+     43.201059,
+     -4.816065,
+     2390
+    ],
+    [
+     "Anschluss an die Cepeda",
+     43.20096,
+     -4.816099,
+     2413
+    ],
+    [
+     "Loch der Cepeda",
+     43.200775,
+     -4.816401,
+     2459
+    ],
+    [
+     "Punkt auf 2479 m",
+     43.200828,
+     -4.817043,
+     2479
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2338,
+    2390,
+    2413,
+    2459
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_AMISTAD_CON_EL_DIABLO": {
+   "punkte": [
+    [
+     "Gemeinsamer Einstieg unter dem Dach",
+     43.201142,
+     -4.815944,
+     2330
+    ],
+    [
+     "Umgedrehte Schuppe",
+     43.201043,
+     -4.815966,
+     2362
+    ],
+    [
+     "Zentralplatte",
+     43.200979,
+     -4.816026,
+     2386
+    ],
+    [
+     "Anschluss an die Cepeda",
+     43.20096,
+     -4.816099,
+     2413
+    ],
+    [
+     "Loch der Cepeda",
+     43.200775,
+     -4.816401,
+     2459
+    ],
+    [
+     "Punkt auf 2479 m",
+     43.200828,
+     -4.817043,
+     2479
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2362,
+    2386,
+    2413,
+    2459
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_CAINEJO": {
+   "punkte": [
+    [
+     "Einstieg rechts vom Vuelo del Dragón",
+     43.200722,
+     -4.815759,
+     2357
+    ],
+    [
+     "Orangefarbener Block",
+     43.200493,
+     -4.816036,
+     2416
+    ],
+    [
+     "Oberteil vor der Cepeda",
+     43.200688,
+     -4.816202,
+     2438
+    ],
+    [
+     "Loch der Cepeda",
+     43.200775,
+     -4.816401,
+     2459
+    ],
+    [
+     "Punkt auf 2479 m",
+     43.200828,
+     -4.817043,
+     2479
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2416,
+    2438,
+    2459
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_P_JARO_LOCO": {
+   "punkte": [
+    [
+     "Einstieg zwischen Espejismo de Verano und Somoano",
+     43.201365,
+     -4.816111,
+     2310
+    ],
+    [
+     "Mittlere Ostwand",
+     43.201229,
+     -4.816181,
+     2371
+    ],
+    [
+     "Anschluss an die Cepeda",
+     43.20096,
+     -4.816099,
+     2413
+    ],
+    [
+     "Loch der Cepeda",
+     43.200775,
+     -4.816401,
+     2459
+    ],
+    [
+     "Punkt auf 2479 m",
+     43.200828,
+     -4.817043,
+     2479
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2371,
+    2413,
+    2459
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_NANI": {
+   "punkte": [
+    [
+     "Rechter der zwei Risse an der Kante Süd zu Ost",
+     43.200081,
+     -4.815888,
+     2341
+    ],
+    [
+     "Diedro-Kamin der Nani",
+     43.200242,
+     -4.815954,
+     2389
+    ],
+    [
+     "Punkt auf 2405 m",
+     43.200376,
+     -4.815995,
+     2405
+    ],
+    [
+     "Orangefarbener Block",
+     43.200493,
+     -4.816036,
+     2416
+    ],
+    [
+     "Punkt auf 2430 m",
+     43.200503,
+     -4.816541,
+     2430
+    ],
+    [
+     "Südamphitheater",
+     43.200629,
+     -4.817098,
+     2463
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2389,
+    2405,
+    2416,
+    2463
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_RABAD_NAVARRO": {
+   "punkte": [
+    [
+     "Einstieg Westwand Rabadá",
+     43.200758,
+     -4.819145,
+     2099
+    ],
+    [
+     "Gran Diedro",
+     43.200743,
+     -4.818973,
+     2159
+    ],
+    [
+     "Cicatriz",
+     43.200691,
+     -4.818836,
+     2232
+    ],
+    [
+     "Tiros de la Torca",
+     43.200623,
+     -4.818612,
+     2279
+    ],
+    [
+     "Gran Travesía",
+     43.200932,
+     -4.818424,
+     2318
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2159,
+    2232,
+    2279,
+    2318,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_DIRECT_SIMA": {
+   "punkte": [
+    [
+     "Einstieg Westwand Directísima",
+     43.200893,
+     -4.819137,
+     2093
+    ],
+    [
+     "Kreuzung mit der Rabadá",
+     43.200834,
+     -4.818889,
+     2198
+    ],
+    [
+     "Oberer Wandteil",
+     43.201076,
+     -4.818392,
+     2372
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2198,
+    2372,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_MURCIANA_78": {
+   "punkte": [
+    [
+     "Einstieg rechts der Lastra Ifach",
+     43.200596,
+     -4.819165,
+     2105
+    ],
+    [
+     "Grosses Dach der dritten Länge",
+     43.200589,
+     -4.819042,
+     2133
+    ],
+    [
+     "Band nach der siebten Länge",
+     43.200541,
+     -4.818671,
+     2277
+    ],
+    [
+     "Oberer Wandteil Murciana",
+     43.200852,
+     -4.818336,
+     2358
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2133,
+    2277,
+    2358,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_LEIVA": {
+   "punkte": [
+    [
+     "Einstieg zwischen Sagitario und Cherokee Way",
+     43.200216,
+     -4.819265,
+     2149
+    ],
+    [
+     "Gelbe Rinne",
+     43.200345,
+     -4.819059,
+     2205
+    ],
+    [
+     "Tiros de la Torca",
+     43.200623,
+     -4.818612,
+     2279
+    ],
+    [
+     "Grosser Diedro von 150 m",
+     43.200753,
+     -4.818357,
+     2321
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2205,
+    2279,
+    2321
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_MEDITERR_NEO": {
+   "punkte": [
+    [
+     "Einstieg Westwand Mediterráneo",
+     43.201119,
+     -4.819107,
+     2084
+    ],
+    [
+     "Künstliche Längen im Mittelteil",
+     43.201114,
+     -4.818861,
+     2222
+    ],
+    [
+     "Oberer Wandteil Mediterráneo",
+     43.201175,
+     -4.818419,
+     2400
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2222,
+    2400,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_SUENOS_DE_INVIERNO": {
+   "punkte": [
+    [
+     "Einstieg Westwand Sueños",
+     43.201002,
+     -4.819128,
+     2089
+    ],
+    [
+     "Mittlere Westwand Sueños",
+     43.200998,
+     -4.81882,
+     2240
+    ],
+    [
+     "Oberer Wandteil Sueños",
+     43.201121,
+     -4.818405,
+     2383
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2240,
+    2383,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_PILAR_DEL_CANTABRICO": {
+   "punkte": [
+    [
+     "Einstieg am Überhang der Bermeja Pilar",
+     43.201517,
+     -4.818983,
+     2067
+    ],
+    [
+     "Ende der acht Bermeja-Längen",
+     43.20153,
+     -4.818738,
+     2194
+    ],
+    [
+     "Spornkante",
+     43.201598,
+     -4.81842,
+     2313
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2194,
+    2313,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_ZUNBELTZ": {
+   "punkte": [
+    [
+     "Einstieg links am Überhang Zunbeltz",
+     43.201698,
+     -4.818927,
+     2072
+    ],
+    [
+     "Linker Teil der Bermeja",
+     43.201682,
+     -4.818828,
+     2089
+    ],
+    [
+     "Vereinigung mit dem Pilar del Cantábrico",
+     43.201612,
+     -4.818691,
+     2210
+    ],
+    [
+     "Spornkante",
+     43.201598,
+     -4.81842,
+     2313
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2089,
+    2210,
+    2313,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_MAREJADA_FUERZA_6": {
+   "punkte": [
+    [
+     "Einstieg Bermeja Marejada",
+     43.201391,
+     -4.819016,
+     2073
+    ],
+    [
+     "Grösster Überhang der Westwand",
+     43.201385,
+     -4.818807,
+     2175
+    ],
+    [
+     "Oberer Wandteil Marejada",
+     43.201346,
+     -4.818412,
+     2399
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2175,
+    2399,
+    2475
+   ]
+  },
+  "ROUTE_PICU_URRIELLU_ORBAYU": {
+   "punkte": [
+    [
+     "Einstieg Bermeja Orbayu",
+     43.201273,
+     -4.81905,
+     2077
+    ],
+    [
+     "Vier neue Längen durch die Bermeja",
+     43.201266,
+     -4.818927,
+     2115
+    ],
+    [
+     "Längen der Mediterráneo",
+     43.201216,
+     -4.818654,
+     2292
+    ],
+    [
+     "Roca Solano",
+     43.201239,
+     -4.818372,
+     2432
+    ],
+    [
+     "Oberster Grat",
+     43.201287,
+     -4.818201,
+     2475
+    ],
+    [
+     "Gipfel Picu Urriellu",
+     43.200888,
+     -4.817783,
+     2519
+    ]
+   ],
+   "enden": [
+    2115,
+    2292,
+    2432,
+    2475
+   ]
+  },
+  "ROUTE_TORRE_CERREDO_JOU_DE_CERREDO_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Jou de Cerredo unter der Ostflanke",
+     43.198942,
+     -4.84937,
+     2399
+    ],
+    [
+     "Punkt auf 2407 m",
+     43.198742,
+     -4.84945,
+     2407
+    ],
+    [
+     "Punkt auf 2411 m",
+     43.198615,
+     -4.849508,
+     2411
+    ],
+    [
+     "Punkt auf 2412 m",
+     43.198506,
+     -4.849578,
+     2412
+    ],
+    [
+     "Punkt auf 2414 m",
+     43.198405,
+     -4.84971,
+     2414
+    ],
+    [
+     "Punkt auf 2428 m",
+     43.198309,
+     -4.850065,
+     2428
+    ],
+    [
+     "Punkt auf 2438 m",
+     43.198135,
+     -4.850219,
+     2438
+    ],
+    [
+     "Punkt auf 2450 m",
+     43.197891,
+     -4.850323,
+     2450
+    ],
+    [
+     "Punkt auf 2459 m",
+     43.1977,
+     -4.850415,
+     2459
+    ],
+    [
+     "Punkt auf 2465 m",
+     43.197617,
+     -4.850511,
+     2465
+    ],
+    [
+     "Punkt auf 2473 m",
+     43.197587,
+     -4.850707,
+     2473
+    ],
+    [
+     "Punkt auf 2492 m",
+     43.197779,
+     -4.851119,
+     2492
+    ],
+    [
+     "Einstieg in die Südostwand",
+     43.197655,
+     -4.851546,
+     2512
+    ],
+    [
+     "Punkt auf 2526 m",
+     43.197795,
+     -4.851797,
+     2526
+    ],
+    [
+     "Punkt auf 2541 m",
+     43.198055,
+     -4.851841,
+     2541
+    ],
+    [
+     "Punkt auf 2555 m",
+     43.198162,
+     -4.851919,
+     2555
+    ],
+    [
+     "Punkt auf 2566 m",
+     43.198269,
+     -4.851996,
+     2566
+    ],
+    [
+     "Obere Wandflanke",
+     43.198292,
+     -4.85223,
+     2585
+    ],
+    [
+     "Punkt auf 2589 m",
+     43.19821,
+     -4.852289,
+     2589
+    ],
+    [
+     "Punkt auf 2610 m",
+     43.19809,
+     -4.85247,
+     2610
+    ],
+    [
+     "Punkt auf 2618 m",
+     43.197999,
+     -4.852529,
+     2618
+    ],
+    [
+     "Punkt auf 2639 m",
+     43.197888,
+     -4.85271,
+     2639
+    ],
+    [
+     "Gipfel Torre Cerredo",
+     43.197759,
+     -4.852891,
+     2650
+    ]
+   ],
+   "enden": [
+    2512,
+    2585
+   ]
+  },
+  "ROUTE_TORRE_CERREDO_ESPOLON_NORTE_1975": {
+   "punkte": [
+    [
+     "Einstieg am Nordsporn",
+     43.199964,
+     -4.852958,
+     2358
+    ],
+    [
+     "Nische unter der Schulter",
+     43.199244,
+     -4.852911,
+     2456
+    ],
+    [
+     "Schulter des Nordsporns",
+     43.198913,
+     -4.852827,
+     2533
+    ],
+    [
+     "Punkt auf 2594 m",
+     43.198663,
+     -4.852697,
+     2594
+    ],
+    [
+     "Ende der Verschneidungen und Platten",
+     43.198375,
+     -4.852663,
+     2637
+    ],
+    [
+     "Punkt auf 2640 m",
+     43.198032,
+     -4.852727,
+     2640
+    ],
+    [
+     "Gipfel Torre Cerredo",
+     43.197759,
+     -4.852891,
+     2650
+    ]
+   ],
+   "enden": [
+    2456,
+    2533,
+    2637
+   ]
+  },
+  "ROUTE_TORRE_CERREDO_MALA_TIERRA": {
+   "punkte": [
+    [
+     "Einstieg Westwand links",
+     43.198127,
+     -4.855191,
+     2294
+    ],
+    [
+     "Mittlere Westwand Mala Tierra",
+     43.198092,
+     -4.854575,
+     2440
+    ],
+    [
+     "Ausstieg Westwand",
+     43.198046,
+     -4.854081,
+     2570
+    ],
+    [
+     "Punkt auf 2587 m",
+     43.19793,
+     -4.85345,
+     2587
+    ],
+    [
+     "Gipfel Torre Cerredo",
+     43.197759,
+     -4.852891,
+     2650
+    ]
+   ],
+   "enden": [
+    2440,
+    2570
+   ]
+  },
+  "ROUTE_TORRE_CERREDO_NOMADAS_EN_TIERRA_DE_NADIE": {
+   "punkte": [
+    [
+     "Einstieg Westwand Nómadas",
+     43.197497,
+     -4.855172,
+     2295
+    ],
+    [
+     "Mittlere Westwand Nómadas",
+     43.197544,
+     -4.854497,
+     2401
+    ],
+    [
+     "Ausstieg Westwand Nómadas",
+     43.197605,
+     -4.854031,
+     2560
+    ],
+    [
+     "Punkt auf 2590 m",
+     43.197678,
+     -4.853442,
+     2590
+    ],
+    [
+     "Gipfel Torre Cerredo",
+     43.197759,
+     -4.852891,
+     2650
+    ]
+   ],
+   "enden": [
+    2401,
+    2560
+   ]
+  }
+ },
+ "wegpunkte_grund": "Alle Linien von Hand auf das gemessene Gelände (5 m) gelegt. Der Turm des Urriellu liegt 130 m nördlich der Lage in der Recherche. Reihenfolge der Routen in den Wänden wie in der Recherche, der genaue Verlauf in der Wand bleibt geschätzt. Normalweg Torre Cerredo auf dem Pfad der Landkarte.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "bild_aufnahmen": [
+  "S2B_30TUN_20220710_0_L2A",
+  "S2A_30TUN_20230710_0_L2A",
+  "S2A_30TUN_20250810_0_L2A",
+  "S2B_30TUN_20250823_0_L2A",
+  "S2B_30TUN_20220819_0_L2A",
+  "S2B_30TUN_20200730_1_L2A"
+ ],
+ "offen_punkte": [
+  "Die Grenze ist von Hand durch die Täler gelegt (Cares, Duje, Áliva, Fuente Dé, Collado de Remoña), damit das ganze mittlere Massiv zusammenhängt. Vorschlag, so lassen.",
+  "Der Turm des Picu Urriellu liegt 130 m nördlich der Lage in der Recherche. Alle 23 Routen dort sind von Hand an die richtige Wand gelegt, die Reihenfolge in der Wand stammt aus der Recherche, der genaue Verlauf in der Wand ist geschätzt.",
+  "Die Wandfüße liegen im gemessenen Gelände höher als in der Recherche (Westwand rund 2.080 statt 2.020 m, Ostwand rund 2.330 statt 2.160 m). Es gilt das Gelände.",
+  "Torre Cerredo, Westwand. Mala Tierra liegt von vorn gesehen links, Nómadas rechts daneben, weil der Name des Einstiegs links sagt. Der Verlauf ist in der Recherche nicht gefunden, also geschätzt. Später nachsehen.",
+  "Der Normalweg der Torre Cerredo folgt dem Pfad der Landkarte über die Ostseite. Horcada Arenera und Jou de Cerredo stehen auf der Lage der Landkarte, die Recherche lag bis 1,5 km daneben.",
+  "Satellitenbild aus sechs von Hand gewählten Sommeraufnahmen, weil die selbst gewählten nur die Westhälfte zeigten.",
+  "Schneegrenze 3.300 m ist geschätzt, es gibt dort kein dauerhaftes Eis ausser einem Rest im Jou Negro."
+ ]
+}

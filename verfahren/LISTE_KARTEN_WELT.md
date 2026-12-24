@@ -113,12 +113,12 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 232.1 Southern Patagonian Icefield, Cerro Murallón | 3 | 507 | Copernicus 30 m |
+| [x] | 232.1 Southern Patagonian Icefield, Cerro Murallón | 3 | 507 | Copernicus 30 m |
 | [x] | 233.1 Southern Patagonian Icefield, Lautaro | 1 | 113 | Copernicus 30 m |
 | [x] | 234.1 Southern Patagonian Icefield, Cerro Mayo | 1 | 113 | Copernicus 30 m |
 | [x] | 252.1 Northern Patagonian Icefield, Monte San Lorenzo | 1 | 113 | Copernicus 30 m |
-| [ ] | 253.1 Northern Patagonian Icefield, Monte San Valentín | 1 | 113 | Copernicus 30 m |
-| [ ] | 211.1 Cordillera Darwin, Monte Sarmiento | 1 | 113 | Copernicus 30 m |
+| [x] | 253.1 Northern Patagonian Icefield, Monte San Valentín | 1 | 113 | Copernicus 30 m |
+| [x] | 211.1 Cordillera Darwin, Monte Sarmiento | 1 | 113 | Copernicus 30 m |
 | [ ] | 212.1 Cordillera Darwin, Monte Darwin | 1 | 113 | Copernicus 30 m |
 | [ ] | 213.1 Cordillera Darwin, Monte Italia | 1 | 113 | Copernicus 30 m |
 | [ ] | 91.1 Bariloche mit Frey, Cerro Catedral | 1 | 113 | Copernicus 30 m |
@@ -130,9 +130,9 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 |---|---|---|---|---|
 | [x] | 79.1 Kanadische Rockies, Mount Robson | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [x] | 80.1 Kanadische Rockies, Mount Assiniboine | 1 | 113 | Kanada HRDEM, wo vorhanden |
-| [ ] | 81.1 Banff und Bow Valley | 3 | 551 | Kanada HRDEM, wo vorhanden |
-| [ ] | 82.1 Kanadische Rockies, Mount Temple | 5 | 337 | Kanada HRDEM, wo vorhanden |
-| [ ] | 83.1 Kanadische Rockies, North Twin Peak | 6 | 528 | Kanada HRDEM, wo vorhanden |
+| [x] | 81.1 Banff und Bow Valley | 3 | 551 | Kanada HRDEM, wo vorhanden |
+| [x] | 82.1 Kanadische Rockies, Mount Temple | 5 | 337 | Kanada HRDEM, wo vorhanden |
+| [x] | 83.1 Kanadische Rockies, North Twin Peak | 6 | 528 | Kanada HRDEM, wo vorhanden |
 | [ ] | 84.1 Kanadische Rockies, Mount Edith Cavell | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
 | [ ] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
@@ -202,8 +202,8 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 161.1 Devils Tower | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 256.1 Black Canyon of the Gunnison | 2 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 171.1 Smith Rock State Park | 2 | Felsen | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 164.1 Damaraland / Spitzkoppe | 1 | 113 | Copernicus 30 m |
-| [ ] | 155.1 Warrumbungles | 2 | 123 | Copernicus 30 m |
+| [x] | 164.1 Damaraland / Spitzkoppe | 1 | 113 | Copernicus 30 m |
+| [x] | 155.1 Warrumbungles | 2 | 123 | Copernicus 30 m |
 | [ ] | 299.1 Hoggar / Ahaggar | 1 | 113 | Copernicus 30 m |
 | [ ] | 103.1 Cederberg | 2 | 250 | Copernicus 30 m |
 | [ ] | 101.1 Tafelberg bei Kapstadt | 1 | 113 | Copernicus 30 m |
@@ -240,7 +240,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 66.1 Pyrenäen, Mallos de Riglos | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [x] | 67.1 Katalonische Berge, Pedraforca | 1 | 113 | Copernicus 30 m |
 | [x] | 68.1 Katalonische Berge, Montserrat | 1 | 113 | Copernicus 30 m |
-| [ ] | 69.1 Picos de Europa | 2 | 147 | Copernicus 30 m |
+| [x] | 69.1 Picos de Europa | 2 | 147 | Copernicus 30 m |
 | [x] | 153.1 Sierra Nevada | 1 | 113 | Copernicus 30 m |
 | [ ] | 154.1 Korsika | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [ ] | 150.1 Apennin | 1 | 113 | Copernicus 30 m |
@@ -360,7 +360,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 105.1 Garhwal Himalaya, Meru Peak | 12 | 1208 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 106.1 Nanda Devi und Kumaon | 8 | 1126 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 107.1 Garhwal Himalaya, Panchachuli II | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 124.1 Central Tien Shan | 6 | 757 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 124.1 Central Tien Shan | 6 | 757 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 134.1 Rakaposhi-Haramosh Mountains, Rakaposhi | 5 | 1117 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 134.2 Hispar Muztagh, Kunyang Chhish | 6 | 962 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 135.1 Daxue Mountains | 7 | 723 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

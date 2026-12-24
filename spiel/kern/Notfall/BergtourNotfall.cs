@@ -357,7 +357,7 @@ public sealed partial class Bergtour
     /// </summary>
     private bool EntscheideNot(Berggruppe g, Notlage n, Mitglied opfer)
     {
-        n.Entschieden = true; n.Wieder = Morgen(g) is var mo && mo > g.Jetzt.AddHours(12) ? g.Jetzt.AddHours(12) : mo; var helfer = Helfer(g, n); if (helfer.Count == 0) return true;
+        n.Entschieden = true; n.Wieder = Morgen(g) is var mo && mo > g.Jetzt.AddHours(12) ? g.Jetzt.AddHours(12) : mo; var helfer = Helfer(g, n); if (helfer.Count == 0) return true; if (FragtSpieler(helfer)) V.Vergiss();
         var r = Rettung!; var d = r.Dienst; var liegen = Opfer(g, n); bool mithilft = HilftMit(opfer), spalte = n.Art == Notart.InDerSpalte; var ganz = spalte ? new Hinunterblick(false, 0, 99, 0) : Hinunter(g, liegen, mithilft, false); var ab = spalte ? ganz : Hinunter(g, liegen, mithilft, true);
         double haelt = Haelt(g, n, opfer, helfer), tag = r.Regeln.StundenAmTag; var (weg, an) = Hinab(g);
         // Hilfe von außen: wie lange, bis sie Bescheid wissen, und wie lange, bis jemand hier oder am Treffpunkt sein kann

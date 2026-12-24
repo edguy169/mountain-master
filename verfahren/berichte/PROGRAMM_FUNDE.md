@@ -33,3 +33,14 @@
 - **Ring bei zwei fernen Zielen (Liste O, 24.12.2026, behoben).** `neu.py` legte auch um zwei Berge in 20 km Abstand enge Ringe. Jetzt nur noch unter 6 km.
 - **Verweis bei leichtestem Weg und Abstieg lässt sich nicht aufheben (Liste N, 24.12.2026).** `folgt_route` mit null wirkt nicht, weil `bau.py` (rund um Zeile 656) beide immer zu Verweisen macht. Fällt nur an unbestiegenen Bergen auf (Gangkhar Puensum), dort zeigen sie auf einen gescheiterten Versuch. Nicht geändert. Vorschlag: an unbestiegenen Bergen beide weglassen.
 - **Ziel verschoben, Karte schon gebaut (Liste N).** `laden.py` übernimmt den alten Kasten aus `massive/ORDNER/massiv.json`. Dann auch diesen Ordner im eigenen Klon löschen, nicht nur `~/mm_arbeit`.
+
+- **Steiler Kamm wird zur Säge (Liste H, 25.12.2026, nicht geändert).** `hoehen_putzen.py`, `grat_nachformen` bei 5 m Raster. Vorschlag: Schalter `breite_m`. Umgehung: mehrere Linien nebeneinander.
+
+- **`grenze_dazu` wirkt mit `grenze_ring` nicht (Liste H, 25.12.2026, nicht geändert).** `grenze.py`, `ring`.
+
+- **Nachformen braucht bei sehr großen Karten zu viel Speicher (Liste G, 25.12.2026, nicht geändert).** `wandform.py` und `tuerme.py` mit `profil` rechnen über die ganze Karte und brechen bei rund 600 km² auf 5 m ab. Vorschlag: nur im Ausschnitt rechnen. Umgehung: `formen`, `grat_nachformen`, `tuerme` ohne `profil`.
+
+- **Löcher in den groben Höhen, Kanada (Liste G, 25.12.2026).** An sehr steilen Bergen fehlen bis 530 m. Das frei nutzbare CDEM von NRCan hat dort Werte, Beispiel `verfahren/nacht/flicken_83_1.py`. Vorschlag: eigene Quelle `quellen/cdem.py`.
+
+- **Routen laufen über Seen (Nacht D, 25.12.2026, Karte 211.1 Monte Sarmiento).** Die Routensuche behandelt Wasserfelder als begehbar. Die Route von 1993 läuft rund 150 m über das Westende eines Sees. Vorschlag: Wasserfelder in der Wegsuche sperren oder sehr teuer machen. Karte so hochgeladen.
+- **J, 25.12.2026. Satellitenbild nur halb gefüllt, ohne Warnung** (`laden.py` mit `daten.bild`, Picos de Europa, 48 % leer). Es zählt nur, wie wenig Wolken eine Aufnahme hat, nicht wie viel vom Stück sie deckt. Umgangen mit `bild_aufnahmen`. Vorschlag: Aufnahmen nach Abdeckung wählen und ab 5 % leer eine Zeile mit `!`.

@@ -1,0 +1,3296 @@
+{
+ "nr": 78,
+ "name": "Kanadische Rockies, North Twin Peak",
+ "ordner": "massiv_78_kanadische_rockies_north_twin_peak",
+ "stueck": "83.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  78
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2100,
+ "schneegrenze": 2700,
+ "hauptwind_grad": 280,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Mount Alberta",
+    "gestein": "Kalk",
+    "fest": 3,
+    "umkreis": [
+     52.2872,
+     -117.477,
+     2000
+    ],
+    "z": [
+     2500,
+     3700
+    ]
+   },
+   {
+    "name": "Mount Kitchener Nordwand",
+    "gestein": "Kalk",
+    "fest": 3,
+    "umkreis": [
+     52.2225,
+     -117.3215,
+     1100
+    ],
+    "z": [
+     2400,
+     3510
+    ]
+   },
+   {
+    "name": "Mount Athabasca Nordseite",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umkreis": [
+     52.1845,
+     -117.2035,
+     1000
+    ],
+    "z": [
+     2700,
+     3500
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Columbia",
+   "lat": 52.147156,
+   "lon": -117.441761,
+   "z": 3747,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_COLUMBIA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 89 m neben der Kartenliste"
+  },
+  {
+   "name": "North Twin Peak",
+   "lat": 52.223427,
+   "lon": -117.433733,
+   "z": 3730,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_NORTH_TWIN_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 54 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Alberta",
+   "lat": 52.28804,
+   "lon": -117.476441,
+   "z": 3619,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ALBERTA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 103 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Kitchener",
+   "lat": 52.217177,
+   "lon": -117.321915,
+   "z": 3505,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_KITCHENER",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 134 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Athabasca",
+   "lat": 52.180852,
+   "lon": -117.201065,
+   "z": 3491,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ATHABASCA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 50 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Andromeda",
+   "lat": 52.17786,
+   "lon": -117.2313,
+   "z": 3450,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ANDROMEDA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Mount Andromeda, Nordwestwand 2": 4,
+  "e01a009": 3,
+  "Mount Kitchener, Nordostwand": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Canadian Digital Elevation Model (CDEM), Natural Resources Canada, Open Government Licence Canada, an South Twin, Twins Tower, Mount Alberta und Mount Cromwell, wo Copernicus Löcher hat"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.12,
+  0.18,
+  0.12,
+  0.18
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Sunwaptatal bei Diadem Creek",
+   "lat": 52.306,
+   "lon": -117.336,
+   "art": "tal"
+  },
+  {
+   "name": "Sunwaptatal unter dem Woolley",
+   "lat": 52.265,
+   "lon": -117.3,
+   "art": "tal"
+  },
+  {
+   "name": "Sunwapta See",
+   "lat": 52.2185,
+   "lon": -117.236,
+   "art": "tal"
+  },
+  {
+   "name": "Sunwapta Pass",
+   "lat": 52.2155,
+   "lon": -117.17,
+   "art": "pass"
+  },
+  {
+   "name": "Hilda Creek",
+   "lat": 52.193,
+   "lon": -117.12,
+   "art": "tal"
+  },
+  {
+   "name": "Big Bend",
+   "lat": 52.178,
+   "lon": -117.052,
+   "art": "tal"
+  },
+  {
+   "name": "Saskatchewan Tal",
+   "lat": 52.16,
+   "lon": -117.135,
+   "art": "tal"
+  },
+  {
+   "name": "Saskatchewan Gletscher Zunge",
+   "lat": 52.139,
+   "lon": -117.2,
+   "art": "tal"
+  },
+  {
+   "name": "Castleguard Wiesen",
+   "lat": 52.1269,
+   "lon": -117.1954,
+   "art": "pass"
+  },
+  {
+   "name": "Castleguard Tal",
+   "lat": 52.083,
+   "lon": -117.212,
+   "art": "tal"
+  },
+  {
+   "name": "Thompson Pass",
+   "lat": 52.086,
+   "lon": -117.28,
+   "art": "pass"
+  },
+  {
+   "name": "Tal südlich der Trench",
+   "lat": 52.092,
+   "lon": -117.36,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel im Ausläufer des Südgrats",
+   "lat": 52.0905,
+   "lon": -117.392,
+   "art": "pass"
+  },
+  {
+   "name": "Bryce Creek",
+   "lat": 52.0905,
+   "lon": -117.4495,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscherpass zwischen Mount Columbia und Mount King Edward",
+   "lat": 52.1385,
+   "lon": -117.474,
+   "art": "pass"
+  },
+  {
+   "name": "Athabascatal unter Mount Columbia",
+   "lat": 52.1717,
+   "lon": -117.4693,
+   "art": "tal"
+  },
+  {
+   "name": "Athabascatal",
+   "lat": 52.195,
+   "lon": -117.505,
+   "art": "tal"
+  },
+  {
+   "name": "Athabascatal unter North Twin",
+   "lat": 52.25,
+   "lon": -117.525,
+   "art": "tal"
+  },
+  {
+   "name": "Mündung Habel Creek",
+   "lat": 52.311,
+   "lon": -117.553,
+   "art": "tal"
+  },
+  {
+   "name": "Habel Creek",
+   "lat": 52.3189,
+   "lon": -117.4744,
+   "art": "tal"
+  },
+  {
+   "name": "Gletscherpass nördlich des Mount Woolley",
+   "lat": 52.3258,
+   "lon": -117.4331,
+   "art": "pass"
+  },
+  {
+   "name": "Diadem Creek",
+   "lat": 52.3314,
+   "lon": -117.3838,
+   "art": "tal"
+  }
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "South Twin Peak",
+   "lat": 52.203125,
+   "lon": -117.434475,
+   "z": 3566,
+   "suche_m": 60
+  },
+  {
+   "name": "Twins Tower",
+   "lat": 52.226866,
+   "lon": -117.439352,
+   "z": 3627,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Cromwell",
+   "lat": 52.268869,
+   "lon": -117.392764,
+   "z": 3342,
+   "suche_m": 80
+  },
+  {
+   "name": "Mount Woolley",
+   "lat": 52.297195,
+   "lon": -117.42598,
+   "z": 3405,
+   "suche_m": 60
+  },
+  {
+   "name": "Diadem Peak",
+   "lat": 52.310537,
+   "lon": -117.421692,
+   "z": 3371,
+   "suche_m": 60
+  },
+  {
+   "name": "Mount Engelhard",
+   "lat": 52.275356,
+   "lon": -117.406483,
+   "z": 3270,
+   "suche_m": 60
+  },
+  {
+   "name": "Castleguard Mountain",
+   "lat": 52.110045,
+   "lon": -117.254381,
+   "z": 3078,
+   "suche_m": 100
+  },
+  {
+   "name": "Mount K2",
+   "lat": 52.2219,
+   "lon": -117.2897,
+   "z": 3090,
+   "suche_m": 60
+  },
+  {
+   "name": "Little Alberta",
+   "lat": 52.273995,
+   "lon": -117.438812,
+   "z": 2956,
+   "suche_m": 150
+  }
+ ],
+ "osm_ohne": [
+  "Mount King Edward Route",
+  "Stutfield / Cromwell Route",
+  "The Twins Route",
+  "Mount Columbia Route",
+  "Diadem Peak Route",
+  "Mount Andromeda Route",
+  "Mount Androlumbia Route",
+  "Columbia Icefield Route",
+  "Snow Dome - Kitchener Route",
+  "Boundary Peak Route",
+  "Big Bend Peak Route",
+  "Sask Junior Route"
+ ],
+ "wege_bis_z": 2700,
+ "orte_korrektur": {
+  "Lloyd-McKay-Hütte": {
+   "lat": 52.28689,
+   "lon": -117.43843,
+   "z": 2707
+  },
+  "AA-Sattel": {
+   "lat": 52.17775,
+   "lon": -117.21802,
+   "z": 3127
+  },
+  "Mount K2": {
+   "lat": 52.2222,
+   "lon": -117.2902,
+   "z": 3067
+  },
+  "Sattel zwischen K2 und Kitchener": {
+   "lat": 52.2199,
+   "lon": -117.2958,
+   "z": 2861
+  },
+  "Sattel vor dem North Twin": {
+   "lat": 52.2209,
+   "lon": -117.4148,
+   "z": 3228
+  },
+  "Silverhorn": {
+   "lat": 52.1816,
+   "lon": -117.207,
+   "z": 3426
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_NORTH_TWIN_PEAK_EAST_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Firnfeld unter dem Snow Dome",
+     52.18576,
+     -117.34013,
+     3164
+    ],
+    [
+     "Becken am Kopf des Columbia-Gletschers",
+     52.21273,
+     -117.3959,
+     3282
+    ],
+    [
+     "Sattel vor dem North Twin",
+     52.2209,
+     -117.4148,
+     3228
+    ],
+    [
+     "Fuß des Gipfelhangs",
+     52.21848,
+     -117.42052,
+     3336
+    ],
+    [
+     "Südostschulter",
+     52.22184,
+     -117.43203,
+     3644
+    ],
+    [
+     "Gipfel North Twin",
+     52.223427,
+     -117.433733,
+     3730
+    ]
+   ],
+   "enden": [
+    3282,
+    3228,
+    3336,
+    3644
+   ]
+  },
+  "ROUTE_NORTH_TWIN_PEAK_LOWE_JONES_NORTH_FACE": {
+   "punkte": [
+    [
+     "Zeltplatz unter der Nordwand",
+     52.2372,
+     -117.4322,
+     2196
+    ],
+    [
+     "Unteres Felsband, linker Teil",
+     52.2349,
+     -117.4322,
+     2291
+    ],
+    [
+     "Biwak am Bergschrund",
+     52.2341,
+     -117.4366,
+     2265
+    ],
+    [
+     "Zweites Felsband",
+     52.2322,
+     -117.4371,
+     2576
+    ],
+    [
+     "Schneeband quer durch die Wand",
+     52.2306,
+     -117.4373,
+     2832
+    ],
+    [
+     "Eisfleck unter der Rinne",
+     52.2286,
+     -117.4374,
+     3338
+    ],
+    [
+     "Ausstieg aus der Eisrinne",
+     52.2275,
+     -117.4375,
+     3493
+    ],
+    [
+     "Zwischen den Gipfeln des Twins Tower",
+     52.22665,
+     -117.43795,
+     3564
+    ],
+    [
+     "Gipfel North Twin",
+     52.223427,
+     -117.433733,
+     3730
+    ]
+   ],
+   "enden": [
+    2291,
+    2265,
+    2576,
+    2832,
+    3338,
+    3493,
+    3564
+   ]
+  },
+  "ROUTE_NORTH_TWIN_PEAK_NORTH_PILLAR_BLANCHARD_CHEESMOND": {
+   "punkte": [
+    [
+     "Einstieg am Nordpfeiler",
+     52.2352,
+     -117.4402,
+     2147
+    ],
+    [
+     "Ende des ersten Felsbands",
+     52.2338,
+     -117.4404,
+     2275
+    ],
+    [
+     "Biwak am kleinen Band",
+     52.2323,
+     -117.4409,
+     2572
+    ],
+    [
+     "Oberes Eisfeld",
+     52.2309,
+     -117.4408,
+     2906
+    ],
+    [
+     "Höhlenbiwak",
+     52.2293,
+     -117.4403,
+     3185
+    ],
+    [
+     "Beginn der Gipfelwand",
+     52.2284,
+     -117.4398,
+     3498
+    ],
+    [
+     "Oberkante der Gipfelwand",
+     52.2275,
+     -117.4392,
+     3588
+    ],
+    [
+     "Grat auf dem Twins Tower",
+     52.226977,
+     -117.438893,
+     3618
+    ],
+    [
+     "Gipfel North Twin",
+     52.223427,
+     -117.433733,
+     3730
+    ]
+   ],
+   "enden": [
+    2275,
+    2572,
+    2906,
+    3185,
+    3498,
+    3588,
+    3618
+   ]
+  },
+  "ROUTE_NORTH_TWIN_PEAK_HOUSE_PREZELJ_NORTH_FACE": {
+   "punkte": [
+    [
+     "Fuß der Wand links der alten Route",
+     52.2348,
+     -117.4338,
+     2254
+    ],
+    [
+     "Unterstes Felsband",
+     52.2336,
+     -117.4345,
+     2367
+    ],
+    [
+     "Treffpunkt mit Lowe-Jones",
+     52.2314,
+     -117.4367,
+     2720
+    ],
+    [
+     "Schneeband quer durch die Wand",
+     52.2306,
+     -117.4373,
+     2832
+    ],
+    [
+     "Eisfleck unter der Rinne",
+     52.2286,
+     -117.4374,
+     3338
+    ],
+    [
+     "Ausstiegsrinne",
+     52.2278,
+     -117.4362,
+     3450
+    ],
+    [
+     "Sattel zwischen North Twin und Twins Tower",
+     52.22595,
+     -117.4364,
+     3521
+    ],
+    [
+     "Gipfel North Twin",
+     52.223427,
+     -117.433733,
+     3730
+    ]
+   ],
+   "enden": [
+    2367,
+    2720,
+    2832,
+    3338,
+    3450,
+    3521
+   ]
+  },
+  "MM_NEU_NORTH_TWIN_PEAK_NORDWESTGRAT": {
+   "punkte": [
+    [
+     "Gletscher unter dem Nordwestgrat",
+     52.2336,
+     -117.4512,
+     2593
+    ],
+    [
+     "Couloir und Eisrinne",
+     52.2322,
+     -117.4488,
+     2773
+    ],
+    [
+     "Fuß des Felsgrats",
+     52.230216,
+     -117.445513,
+     3182
+    ],
+    [
+     "Biwak am Grat",
+     52.230309,
+     -117.444782,
+     3233
+    ],
+    [
+     "Tiefe Gratscharte",
+     52.229415,
+     -117.443309,
+     3356
+    ],
+    [
+     "Grat auf dem Twins Tower",
+     52.226977,
+     -117.438893,
+     3618
+    ],
+    [
+     "Gipfel North Twin",
+     52.223427,
+     -117.433733,
+     3730
+    ]
+   ],
+   "enden": [
+    2773,
+    3182,
+    3233,
+    3356,
+    3618
+   ]
+  },
+  "MM_NEU_NORTH_TWIN_PEAK_GANZER_NORDGRAT": {
+   "punkte": [
+    [
+     "Schieferhang am Nordende des Grats",
+     52.2398,
+     -117.469,
+     2667
+    ],
+    [
+     "Steile Türme am unteren Grat",
+     52.237695,
+     -117.464479,
+     2690
+    ],
+    [
+     "Nordgrat unter dem Son of Twin",
+     52.233849,
+     -117.45946,
+     2802
+    ],
+    [
+     "Son of Twin",
+     52.230331,
+     -117.450785,
+     3040
+    ],
+    [
+     "Sattel zwischen Son of Twin und Twins Tower",
+     52.230301,
+     -117.446832,
+     3096
+    ],
+    [
+     "Oberer Nordgrat",
+     52.229415,
+     -117.443309,
+     3356
+    ],
+    [
+     "Grat auf dem Twins Tower",
+     52.226977,
+     -117.438893,
+     3618
+    ],
+    [
+     "Sattel zwischen North Twin und Twins Tower",
+     52.22595,
+     -117.4364,
+     3521
+    ],
+    [
+     "Gipfel North Twin",
+     52.223427,
+     -117.433733,
+     3730
+    ]
+   ],
+   "enden": [
+    2690,
+    3040,
+    3096,
+    3618,
+    3521
+   ]
+  },
+  "ROUTE_MOUNT_ALBERTA_JAPANESE_ROUTE_NORTHEAST_RIDGE": {
+   "punkte": [
+    [
+     "Lloyd-McKay-Hütte",
+     52.28689,
+     -117.43843,
+     2707
+    ],
+    [
+     "Biwakplatz über den unteren Bändern",
+     52.2775,
+     -117.4672,
+     2664
+    ],
+    [
+     "Fuß der Ostwand",
+     52.279,
+     -117.4702,
+     2891
+    ],
+    [
+     "Ausstieg auf den Gipfelgrat",
+     52.279908,
+     -117.475328,
+     3333
+    ],
+    [
+     "Stufe im Gipfelgrat",
+     52.284402,
+     -117.475522,
+     3450
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2664,
+    2891,
+    3333,
+    3450
+   ]
+  },
+  "MM_NEU_MOUNT_ALBERTA_NORDOSTGRAT": {
+   "punkte": [
+    [
+     "Lloyd-McKay-Hütte",
+     52.28689,
+     -117.43843,
+     2707
+    ],
+    [
+     "Fuß des Nordostgrats",
+     52.2944,
+     -117.4668,
+     2818
+    ],
+    [
+     "Flacheres Stück in halber Höhe",
+     52.292654,
+     -117.469159,
+     2960
+    ],
+    [
+     "Beginn der Gipfelwand am Grat",
+     52.290977,
+     -117.47266,
+     3217
+    ],
+    [
+     "Oberer Nordostgrat",
+     52.289305,
+     -117.474769,
+     3488
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2818,
+    2960,
+    3217,
+    3488
+   ]
+  },
+  "ROUTE_MOUNT_ALBERTA_NORTH_FACE_BLANCHARDELZINGA": {
+   "punkte": [
+    [
+     "Lloyd-McKay-Hütte",
+     52.28689,
+     -117.43843,
+     2707
+    ],
+    [
+     "Schulter am Nordostgrat",
+     52.295,
+     -117.4655,
+     2836
+    ],
+    [
+     "Unter der Abseilstelle",
+     52.2962,
+     -117.4712,
+     2544
+    ],
+    [
+     "Gletscher unter der Nordwand",
+     52.2946,
+     -117.482,
+     2552
+    ],
+    [
+     "Sattel am Fuß des Nordwestgrats",
+     52.2896,
+     -117.4935,
+     2643
+    ],
+    [
+     "Unterer Nordwestgrat",
+     52.288808,
+     -117.486565,
+     2934
+    ],
+    [
+     "Felsaufbau von Westen",
+     52.288793,
+     -117.479161,
+     3393
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2552,
+    2643,
+    2934,
+    3393
+   ]
+  },
+  "ROUTE_MOUNT_ALBERTA_NORTH_FACE_LOWEGLIDDEN": {
+   "punkte": [
+    [
+     "Einstieg Lowe-Glidden",
+     52.2934,
+     -117.4757,
+     2703
+    ],
+    [
+     "Oberes Ende des ersten Felsbands",
+     52.2926,
+     -117.4757,
+     2815
+    ],
+    [
+     "Gelbes Band",
+     52.2912,
+     -117.4756,
+     3119
+    ],
+    [
+     "Verschneite Nische über der dritten Länge",
+     52.2904,
+     -117.4755,
+     3333
+    ],
+    [
+     "Kopf der Gipfelwand",
+     52.2891,
+     -117.475,
+     3510
+    ],
+    [
+     "Nordostgrat unter dem Gipfel",
+     52.28855,
+     -117.4753,
+     3553
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2815,
+    3119,
+    3333,
+    3510,
+    3553
+   ]
+  },
+  "ROUTE_MOUNT_ALBERTA_NORTH_FACE_ANDERSONHOUSE": {
+   "punkte": [
+    [
+     "Einstieg Anderson-House",
+     52.2933,
+     -117.4767,
+     2672
+    ],
+    [
+     "Schneefeld unter dem Gelben Band",
+     52.2924,
+     -117.4767,
+     2811
+    ],
+    [
+     "Gelbes Band, rechter Teil",
+     52.2911,
+     -117.4766,
+     3067
+    ],
+    [
+     "Verschneite Nische über der dritten Länge",
+     52.2904,
+     -117.4755,
+     3333
+    ],
+    [
+     "Kopf der Eissäule",
+     52.28985,
+     -117.4759,
+     3398
+    ],
+    [
+     "Oberes Ende der Querung",
+     52.2895,
+     -117.4767,
+     3401
+    ],
+    [
+     "Platten unter dem Grat",
+     52.2888,
+     -117.4766,
+     3539
+    ],
+    [
+     "Grat nördlich des höchsten Punkts",
+     52.28845,
+     -117.4764,
+     3590
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2811,
+    3067,
+    3333,
+    3398,
+    3401,
+    3539,
+    3590
+   ]
+  },
+  "MM_NEU_MOUNT_ALBERTA_BRAZEAU_WALSH": {
+   "punkte": [
+    [
+     "Lloyd-McKay-Hütte",
+     52.28689,
+     -117.43843,
+     2707
+    ],
+    [
+     "Schulter am Nordostgrat",
+     52.295,
+     -117.4655,
+     2836
+    ],
+    [
+     "Unter der Abseilstelle",
+     52.2962,
+     -117.4712,
+     2544
+    ],
+    [
+     "Gletscher unter der Nordwand",
+     52.295,
+     -117.4755,
+     2553
+    ],
+    [
+     "Einstieg Brazeau-Walsh",
+     52.2932,
+     -117.4746,
+     2759
+    ],
+    [
+     "Oberes Ende des unteren Eisfelds",
+     52.2912,
+     -117.4745,
+     3191
+    ],
+    [
+     "Ausstieg aus der Gipfelwand",
+     52.2899,
+     -117.4742,
+     3405
+    ],
+    [
+     "Nordostgrat unter dem Gipfel",
+     52.28855,
+     -117.4753,
+     3553
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2553,
+    2759,
+    3191,
+    3405,
+    3553
+   ]
+  },
+  "MM_NEU_MOUNT_ALBERTA_WESTWAND": {
+   "punkte": [
+    [
+     "Lloyd-McKay-Hütte",
+     52.28689,
+     -117.43843,
+     2707
+    ],
+    [
+     "Südende des Bergs",
+     52.2756,
+     -117.4735,
+     2880
+    ],
+    [
+     "Unter dem Südpfeiler",
+     52.2743,
+     -117.4786,
+     2844
+    ],
+    [
+     "Unter der südlichen Westwand",
+     52.2772,
+     -117.4842,
+     2529
+    ],
+    [
+     "Flacher Sattel unter der Westwand",
+     52.282,
+     -117.4845,
+     2602
+    ],
+    [
+     "Fuß der Felsrippe",
+     52.2852,
+     -117.4822,
+     3033
+    ],
+    [
+     "Oberkante der Westwand",
+     52.2868,
+     -117.4771,
+     3499
+    ],
+    [
+     "Gipfel Mount Alberta",
+     52.28804,
+     -117.476441,
+     3619
+    ]
+   ],
+   "enden": [
+    2880,
+    2602,
+    3033,
+    3499
+   ]
+  },
+  "ROUTE_MOUNT_COLUMBIA_NORTH_RIDGE": {
+   "punkte": [
+    [
+     "Lager unter der Gletscherzunge",
+     52.1668,
+     -117.4385,
+     2087
+    ],
+    [
+     "Einstieg in die Nordwand",
+     52.1612,
+     -117.4412,
+     2344
+    ],
+    [
+     "Serac im unteren Eisfeld",
+     52.1586,
+     -117.4432,
+     2611
+    ],
+    [
+     "Eisrampe unter den Seracs",
+     52.1565,
+     -117.4433,
+     2822
+    ],
+    [
+     "Zweites Eisfeld",
+     52.1541,
+     -117.4418,
+     3063
+    ],
+    [
+     "Scharte am Nordgrat",
+     52.153261,
+     -117.443941,
+     3215
+    ],
+    [
+     "Fuß des Schlussturms",
+     52.150385,
+     -117.443766,
+     3562
+    ],
+    [
+     "Oberkante des Schlussturms",
+     52.1494,
+     -117.442733,
+     3663
+    ],
+    [
+     "Gipfel Mount Columbia",
+     52.147156,
+     -117.441761,
+     3747
+    ]
+   ],
+   "enden": [
+    2344,
+    2611,
+    2822,
+    3063,
+    3215,
+    3562,
+    3663
+   ]
+  },
+  "ROUTE_MOUNT_COLUMBIA_WEST_RIDGE": {
+   "punkte": [
+    [
+     "Westseite unter dem Berg",
+     52.1435,
+     -117.4612,
+     2748
+    ],
+    [
+     "Unterer Westgrat",
+     52.144,
+     -117.455978,
+     2881
+    ],
+    [
+     "Mittlerer Westgrat",
+     52.144113,
+     -117.449987,
+     3123
+    ],
+    [
+     "Oberer Westgrat",
+     52.14458,
+     -117.445169,
+     3423
+    ],
+    [
+     "Gipfel Mount Columbia",
+     52.147156,
+     -117.441761,
+     3747
+    ]
+   ],
+   "enden": [
+    2881,
+    3123,
+    3423
+   ]
+  },
+  "ROUTE_MOUNT_KITCHENER_GRAND_CENTRAL_COULOIR": {
+   "punkte": [
+    [
+     "Unter der Nordwand",
+     52.2243,
+     -117.3208,
+     2427
+    ],
+    [
+     "Unterer Bergschrund",
+     52.223,
+     -117.3211,
+     2628
+    ],
+    [
+     "Oberer Bergschrund",
+     52.2219,
+     -117.3209,
+     2823
+    ],
+    [
+     "Enge der Rinne",
+     52.2201,
+     -117.3206,
+     3097
+    ],
+    [
+     "Eispilz",
+     52.2194,
+     -117.3207,
+     3227
+    ],
+    [
+     "Rippe rechts",
+     52.2187,
+     -117.3211,
+     3315
+    ],
+    [
+     "Eiskappe unter dem höchsten Punkt",
+     52.2179,
+     -117.3213,
+     3393
+    ],
+    [
+     "Gipfel Mount Kitchener",
+     52.217177,
+     -117.321915,
+     3505
+    ]
+   ],
+   "enden": [
+    2628,
+    2823,
+    3097,
+    3227,
+    3315,
+    3393
+   ]
+  },
+  "ROUTE_MOUNT_KITCHENER_NORTH_FACE": {
+   "punkte": [
+    [
+     "Wandfuß westlich der Rinne",
+     52.2257,
+     -117.324,
+     2572
+    ],
+    [
+     "Beginn der Rampe",
+     52.2242,
+     -117.3245,
+     2814
+    ],
+    [
+     "Rampe",
+     52.2225,
+     -117.3244,
+     3013
+    ],
+    [
+     "Obere Wand",
+     52.2205,
+     -117.3241,
+     3267
+    ],
+    [
+     "Ausstieg auf den Rand",
+     52.2187,
+     -117.3243,
+     3451
+    ],
+    [
+     "Gipfel Mount Kitchener",
+     52.217177,
+     -117.321915,
+     3505
+    ]
+   ],
+   "enden": [
+    2814,
+    3013,
+    3267,
+    3451
+   ]
+  },
+  "MM_NEU_MOUNT_KITCHENER_DIREKTE_NORDWAND": {
+   "punkte": [
+    [
+     "Wandfuß östlich der Rinne",
+     52.224,
+     -117.318,
+     2403
+    ],
+    [
+     "Ende des seilfreien Vorbaus",
+     52.2218,
+     -117.318,
+     2713
+    ],
+    [
+     "Mittlerer Wandteil",
+     52.2202,
+     -117.3183,
+     3005
+    ],
+    [
+     "Oberer Wandteil",
+     52.2186,
+     -117.3188,
+     3302
+    ],
+    [
+     "Gipfel Mount Kitchener",
+     52.217177,
+     -117.321915,
+     3505
+    ]
+   ],
+   "enden": [
+    2713,
+    3005,
+    3302
+   ]
+  },
+  "MM_NEU_MOUNT_KITCHENER_OSTGRAT": {
+   "punkte": [
+    [
+     "Ufer nach der Querung des Sunwapta",
+     52.2202,
+     -117.25,
+     1961
+    ],
+    [
+     "Grat an der Baumgrenze",
+     52.221094,
+     -117.264998,
+     2368
+    ],
+    [
+     "Schiefer im Grat",
+     52.223628,
+     -117.27753,
+     2734
+    ],
+    [
+     "Mount K2",
+     52.2222,
+     -117.2902,
+     3067
+    ],
+    [
+     "Sattel zwischen K2 und Kitchener",
+     52.2199,
+     -117.2958,
+     2861
+    ],
+    [
+     "Fuß des kleinen Gletschers",
+     52.218,
+     -117.301,
+     2970
+    ],
+    [
+     "Linke untere Ecke des Gletschers",
+     52.217,
+     -117.307,
+     3155
+    ],
+    [
+     "Scharte im Gipfelgrat",
+     52.216706,
+     -117.313056,
+     3393
+    ],
+    [
+     "Grat vor dem höchsten Punkt",
+     52.21722,
+     -117.3167,
+     3464
+    ],
+    [
+     "Gipfel Mount Kitchener",
+     52.217177,
+     -117.321915,
+     3505
+    ]
+   ],
+   "enden": [
+    2368,
+    2734,
+    3067,
+    2861,
+    2970,
+    3155,
+    3393,
+    3464
+   ]
+  },
+  "ROUTE_MOUNT_ATHABASCA_NORTH_GLACIER_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Oberer Gletscher",
+     52.18105,
+     -117.20972,
+     3330
+    ],
+    [
+     "Unter dem Silverhorn",
+     52.1812,
+     -117.2073,
+     3420
+    ],
+    [
+     "Grat vor dem höchsten Punkt",
+     52.18066,
+     -117.2024,
+     3462
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    2981,
+    3155,
+    3330,
+    3420,
+    3462
+   ]
+  },
+  "ROUTE_MOUNT_ATHABASCA_SILVERHORN": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Schneeschulter westlich des Silverhorn",
+     52.1836,
+     -117.2125,
+     3190
+    ],
+    [
+     "Fuß des Silverhorn-Pfeilers",
+     52.183629,
+     -117.207074,
+     3260
+    ],
+    [
+     "Mitte des Pfeilers",
+     52.182505,
+     -117.207215,
+     3370
+    ],
+    [
+     "Silverhorn",
+     52.181517,
+     -117.206918,
+     3428
+    ],
+    [
+     "Grat hinter dem Silverhorn",
+     52.1809,
+     -117.2046,
+     3421
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    3260,
+    3370,
+    3428,
+    3421
+   ]
+  },
+  "ROUTE_MOUNT_ATHABASCA_NORTH_FACE_REGULAR_ROUTE": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Schneeschulter westlich des Silverhorn",
+     52.1836,
+     -117.2125,
+     3190
+    ],
+    [
+     "Unter dem Silverhorn-Pfeiler",
+     52.185,
+     -117.2082,
+     3083
+    ],
+    [
+     "Kar unter der Nordwand",
+     52.1838,
+     -117.203,
+     3112
+    ],
+    [
+     "Bergschrund der Nordwand",
+     52.1829,
+     -117.203,
+     3152
+    ],
+    [
+     "Eiswand unter dem Felsband",
+     52.182,
+     -117.2027,
+     3278
+    ],
+    [
+     "Rinne im Felsband",
+     52.1815,
+     -117.2023,
+     3366
+    ],
+    [
+     "Ausstiegsrinne",
+     52.1812,
+     -117.2016,
+     3438
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    3112,
+    3152,
+    3278,
+    3366,
+    3438
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_NORDGRAT": {
+   "punkte": [
+    [
+     "Sattel zwischen Boundary Peak und Athabasca",
+     52.1934,
+     -117.19907,
+     2749
+    ],
+    [
+     "Unterer Nordgrat",
+     52.188632,
+     -117.19971,
+     2942
+    ],
+    [
+     "Mittlerer Nordgrat",
+     52.185308,
+     -117.197867,
+     3172
+    ],
+    [
+     "Gletscherstufe am Nordgrat",
+     52.18279,
+     -117.198294,
+     3321
+    ],
+    [
+     "Oberer Nordgrat",
+     52.181531,
+     -117.198654,
+     3445
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2942,
+    3172,
+    3321,
+    3445
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_AA_COL": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Gletscher unter dem AA-Sattel",
+     52.1803,
+     -117.2202,
+     2916
+    ],
+    [
+     "AA-Sattel",
+     52.17775,
+     -117.21802,
+     3127
+    ],
+    [
+     "Hang über dem AA-Sattel",
+     52.1797,
+     -117.2152,
+     3135
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Oberer Gletscher",
+     52.18105,
+     -117.20972,
+     3330
+    ],
+    [
+     "Unter dem Silverhorn",
+     52.1812,
+     -117.2073,
+     3420
+    ],
+    [
+     "Grat vor dem höchsten Punkt",
+     52.18066,
+     -117.2024,
+     3462
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2916,
+    3127,
+    3135,
+    3155,
+    3330,
+    3420,
+    3462
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_BYPASS": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Schneeschulter westlich des Silverhorn",
+     52.1836,
+     -117.2125,
+     3190
+    ],
+    [
+     "Unter dem Silverhorn-Pfeiler",
+     52.185,
+     -117.2082,
+     3083
+    ],
+    [
+     "Fuß der linken Wandseite",
+     52.184,
+     -117.201,
+     3116
+    ],
+    [
+     "Schneerinne links in der Wand",
+     52.183,
+     -117.2,
+     3231
+    ],
+    [
+     "Ausstieg auf den Nordgrat",
+     52.181576,
+     -117.198728,
+     3443
+    ],
+    [
+     "Querung in die Wand",
+     52.1817,
+     -117.1997,
+     3403
+    ],
+    [
+     "Eisrinne zurück zum Grat",
+     52.1813,
+     -117.1998,
+     3457
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    3116,
+    3231,
+    3443,
+    3403,
+    3457
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_HOURGLASS": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Schneeschulter westlich des Silverhorn",
+     52.1836,
+     -117.2125,
+     3190
+    ],
+    [
+     "Unter dem Silverhorn-Pfeiler",
+     52.185,
+     -117.2082,
+     3083
+    ],
+    [
+     "Rechter Wandfuß",
+     52.1836,
+     -117.2046,
+     3145
+    ],
+    [
+     "Enge der Sanduhr",
+     52.1825,
+     -117.2046,
+     3273
+    ],
+    [
+     "Ausstieg der Sanduhr",
+     52.1815,
+     -117.2044,
+     3376
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    3145,
+    3273,
+    3376
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_NORDWAND_VARIANTE": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Schneeschulter westlich des Silverhorn",
+     52.1836,
+     -117.2125,
+     3190
+    ],
+    [
+     "Unter dem Silverhorn-Pfeiler",
+     52.185,
+     -117.2082,
+     3083
+    ],
+    [
+     "Kar unter der Nordwand",
+     52.1838,
+     -117.203,
+     3112
+    ],
+    [
+     "Bergschrund der Nordwand",
+     52.1829,
+     -117.203,
+     3152
+    ],
+    [
+     "Abzweig nach links in der Nordwand",
+     52.182,
+     -117.2018,
+     3288
+    ],
+    [
+     "Eisstufe der Variante",
+     52.1816,
+     -117.2011,
+     3379
+    ],
+    [
+     "Grat über der Variante",
+     52.1812,
+     -117.2006,
+     3458
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    3112,
+    3152,
+    3288,
+    3379,
+    3458
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_NORDWAND_CARMAN": {
+   "punkte": [
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Moräne",
+     52.18915,
+     -117.22983,
+     2561
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Unter den Seracs",
+     52.18062,
+     -117.21742,
+     2981
+    ],
+    [
+     "Steilstufe des Nordgletschers",
+     52.1815,
+     -117.21431,
+     3155
+    ],
+    [
+     "Schneeschulter westlich des Silverhorn",
+     52.1836,
+     -117.2125,
+     3190
+    ],
+    [
+     "Unter dem Silverhorn-Pfeiler",
+     52.185,
+     -117.2082,
+     3083
+    ],
+    [
+     "Kar unter der Nordwand",
+     52.1838,
+     -117.203,
+     3112
+    ],
+    [
+     "Bergschrund der Nordwand",
+     52.1829,
+     -117.203,
+     3152
+    ],
+    [
+     "Unter der Rinne",
+     52.182,
+     -117.20245,
+     3279
+    ],
+    [
+     "Im Felsband östlich der alten Rinne",
+     52.18155,
+     -117.2019,
+     3365
+    ],
+    [
+     "Gipfel Mount Athabasca",
+     52.180852,
+     -117.201065,
+     3491
+    ]
+   ],
+   "enden": [
+    2561,
+    2847,
+    3112,
+    3152,
+    3279,
+    3365
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_MCKIBBIN": {
+   "punkte": [
+    [
+     "Einstieg McKibbin Route",
+     52.1927,
+     -117.2272,
+     2612
+    ],
+    [
+     "Mitte McKibbin Route",
+     52.1927,
+     -117.226,
+     2748
+    ],
+    [
+     "Oberes Drittel McKibbin Route",
+     52.1927,
+     -117.2251,
+     2839
+    ],
+    [
+     "Ausstieg McKibbin Route",
+     52.1927,
+     -117.2241,
+     2869
+    ]
+   ],
+   "enden": [
+    2748,
+    2839
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_ABDOMINAL_DRAIN": {
+   "punkte": [
+    [
+     "Einstieg The Abdominal Drain",
+     52.1922,
+     -117.2273,
+     2633
+    ],
+    [
+     "Mitte The Abdominal Drain",
+     52.1922,
+     -117.2263,
+     2784
+    ],
+    [
+     "Oberes Drittel The Abdominal Drain",
+     52.1922,
+     -117.2255,
+     2864
+    ],
+    [
+     "Ausstieg The Abdominal Drain",
+     52.1922,
+     -117.2245,
+     2899
+    ]
+   ],
+   "enden": [
+    2784,
+    2864
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_SLAWINSKI_TAKEDA": {
+   "punkte": [
+    [
+     "Einstieg Slawinski/Takeda",
+     52.1916,
+     -117.2276,
+     2629
+    ],
+    [
+     "Mitte Slawinski/Takeda",
+     52.1916,
+     -117.2264,
+     2803
+    ],
+    [
+     "Oberes Drittel Slawinski/Takeda",
+     52.1916,
+     -117.2256,
+     2887
+    ],
+    [
+     "Ausstieg Slawinski/Takeda",
+     52.1916,
+     -117.2246,
+     2937
+    ]
+   ],
+   "enden": [
+    2803,
+    2887
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_TOURIST_TRAP": {
+   "punkte": [
+    [
+     "Einstieg Tourist Trap Chimney",
+     52.1906,
+     -117.2283,
+     2715
+    ],
+    [
+     "Mitte Tourist Trap Chimney",
+     52.1906,
+     -117.227,
+     2792
+    ],
+    [
+     "Oberes Drittel Tourist Trap Chimney",
+     52.1906,
+     -117.2258,
+     2871
+    ],
+    [
+     "Ausstieg Tourist Trap Chimney",
+     52.1906,
+     -117.2243,
+     2957
+    ]
+   ],
+   "enden": [
+    2792,
+    2871
+   ]
+  },
+  "MM_NEU_MOUNT_ATHABASCA_EAST_CHIMNEY": {
+   "punkte": [
+    [
+     "Einstieg East Chimney",
+     52.1899,
+     -117.2294,
+     2600
+    ],
+    [
+     "Mitte East Chimney",
+     52.1899,
+     -117.2278,
+     2744
+    ],
+    [
+     "Oberes Drittel East Chimney",
+     52.1899,
+     -117.2262,
+     2823
+    ],
+    [
+     "Ausstieg East Chimney",
+     52.1899,
+     -117.2246,
+     2917
+    ]
+   ],
+   "enden": [
+    2744,
+    2823
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_SUEDGRAT": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Athabasca-Gletscher unter dem Steilaufschwung",
+     52.19378,
+     -117.25646,
+     2175
+    ],
+    [
+     "Rampe zum Columbia-Eisfeld",
+     52.18467,
+     -117.2712,
+     2319
+    ],
+    [
+     "Columbia-Eisfeld",
+     52.17128,
+     -117.2808,
+     2670
+    ],
+    [
+     "Sattel vor dem Südgrat",
+     52.16945,
+     -117.24912,
+     3100
+    ],
+    [
+     "Vereinigung mit dem Westgrat",
+     52.17586,
+     -117.245,
+     3303
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2175,
+    2319,
+    2670,
+    3100,
+    3303,
+    3352
+   ]
+  },
+  "ROUTE_MOUNT_ANDROMEDA_SKYLADDER": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Eisstraße der Schneebusse",
+     52.1985,
+     -117.2408,
+     2090
+    ],
+    [
+     "Moräne unter dem Nordkessel",
+     52.1912,
+     -117.2438,
+     2314
+    ],
+    [
+     "Gletscher unter der Nordwestschulter",
+     52.1858,
+     -117.2453,
+     2523
+    ],
+    [
+     "Bergschrund am Skyladder",
+     52.1811,
+     -117.2467,
+     2730
+    ],
+    [
+     "Oberkante der Skyladder-Wand",
+     52.1773,
+     -117.2456,
+     3215
+    ],
+    [
+     "Vereinigung mit dem Westgrat",
+     52.17586,
+     -117.245,
+     3303
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2523,
+    2730,
+    3215,
+    3303,
+    3352
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_NW_SHOULDER_DIRECT": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Eisstraße der Schneebusse",
+     52.1985,
+     -117.2408,
+     2090
+    ],
+    [
+     "Moräne unter dem Nordkessel",
+     52.1912,
+     -117.2438,
+     2314
+    ],
+    [
+     "Gletscher unter der Nordwestschulter",
+     52.1858,
+     -117.2453,
+     2523
+    ],
+    [
+     "Wandfuß östlich des Skyladder",
+     52.18,
+     -117.2453,
+     2811
+    ],
+    [
+     "Ausstieg NW Shoulder Direct",
+     52.1763,
+     -117.2442,
+     3314
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2523,
+    2811,
+    3314,
+    3352
+   ]
+  },
+  "ROUTE_MOUNT_ANDROMEDA_NORTHWEST_RIDGE": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Eisstraße der Schneebusse",
+     52.1985,
+     -117.2408,
+     2090
+    ],
+    [
+     "Moräne unter dem Nordkessel",
+     52.1912,
+     -117.2438,
+     2314
+    ],
+    [
+     "Gletscher unter der Nordwestschulter",
+     52.1858,
+     -117.2453,
+     2523
+    ],
+    [
+     "Unterer Nordwestgrat",
+     52.180085,
+     -117.249617,
+     2910
+    ],
+    [
+     "Nordwestschulter",
+     52.177706,
+     -117.248215,
+     3135
+    ],
+    [
+     "Vereinigung mit dem Westgrat",
+     52.17586,
+     -117.245,
+     3303
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2523,
+    2910,
+    3135,
+    3303,
+    3352
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_PHOTO_FINISH": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Eisstraße der Schneebusse",
+     52.1985,
+     -117.2408,
+     2090
+    ],
+    [
+     "Moräne unter dem Nordkessel",
+     52.1912,
+     -117.2438,
+     2314
+    ],
+    [
+     "Gletscher unter der Nordwestschulter",
+     52.1858,
+     -117.2453,
+     2523
+    ],
+    [
+     "Boden des Nordkessels",
+     52.1806,
+     -117.2418,
+     2785
+    ],
+    [
+     "Fuß von Photo Finish",
+     52.1784,
+     -117.2437,
+     2997
+    ],
+    [
+     "Ausstieg Photo Finish",
+     52.176,
+     -117.2426,
+     3292
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2523,
+    2785,
+    2997,
+    3292,
+    3352
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_NORDWAND": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Eisstraße der Schneebusse",
+     52.1985,
+     -117.2408,
+     2090
+    ],
+    [
+     "Moräne unter dem Nordkessel",
+     52.1912,
+     -117.2438,
+     2314
+    ],
+    [
+     "Gletscher unter der Nordwestschulter",
+     52.1858,
+     -117.2453,
+     2523
+    ],
+    [
+     "Boden des Nordkessels",
+     52.1806,
+     -117.2418,
+     2785
+    ],
+    [
+     "Untere Nordwand",
+     52.1778,
+     -117.2385,
+     3031
+    ],
+    [
+     "Ausstieg Nordwand",
+     52.17575,
+     -117.2358,
+     3322
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2523,
+    2785,
+    3031,
+    3322,
+    3352
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_NORDKESSEL_1976": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Eisstraße der Schneebusse",
+     52.1985,
+     -117.2408,
+     2090
+    ],
+    [
+     "Moräne unter dem Nordkessel",
+     52.1912,
+     -117.2438,
+     2314
+    ],
+    [
+     "Gletscher unter der Nordwestschulter",
+     52.1858,
+     -117.2453,
+     2523
+    ],
+    [
+     "Boden des Nordkessels",
+     52.1806,
+     -117.2418,
+     2785
+    ],
+    [
+     "Unter den Seracs",
+     52.1781,
+     -117.2413,
+     2953
+    ],
+    [
+     "Rampe durch die Seracs",
+     52.1759,
+     -117.2403,
+     3224
+    ],
+    [
+     "Westgrat vor dem Gipfelaufbau",
+     52.1751,
+     -117.2366,
+     3352
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     52.17555,
+     -117.23455,
+     3357
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2523,
+    2785,
+    2953,
+    3224,
+    3352
+   ]
+  },
+  "ROUTE_MOUNT_ANDROMEDA_SHOOTING_GALLERY": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Pfad an der Moräne",
+     52.1912,
+     -117.2322,
+     2427
+    ],
+    [
+     "Am Rand des Gletschers",
+     52.1874,
+     -117.2283,
+     2653
+    ],
+    [
+     "Gletscher unter der Nordostwand",
+     52.1838,
+     -117.2275,
+     2768
+    ],
+    [
+     "Einstieg der Shooting Gallery",
+     52.1825,
+     -117.2316,
+     2798
+    ],
+    [
+     "Mitte der Shooting Gallery",
+     52.1812,
+     -117.2325,
+     3019
+    ],
+    [
+     "Ausstieg am Nordgrat",
+     52.180208,
+     -117.23353,
+     3165
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2768,
+    2798,
+    3019,
+    3165
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_ASTEROID_ALLEY": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Pfad an der Moräne",
+     52.1912,
+     -117.2322,
+     2427
+    ],
+    [
+     "Am Rand des Gletschers",
+     52.1874,
+     -117.2283,
+     2653
+    ],
+    [
+     "Gletscher unter der Nordostwand",
+     52.1838,
+     -117.2275,
+     2768
+    ],
+    [
+     "Ende der Schneerinne",
+     52.1815,
+     -117.2318,
+     2923
+    ],
+    [
+     "Unter dem ersten Klemmblock",
+     52.1804,
+     -117.2317,
+     3055
+    ],
+    [
+     "Ausstieg Asteroid Alley",
+     52.178907,
+     -117.232426,
+     3338
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2768,
+    2923,
+    3055,
+    3338
+   ]
+  },
+  "ROUTE_MOUNT_ANDROMEDA_ANDROMEDA_STRAIN": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Pfad an der Moräne",
+     52.1912,
+     -117.2322,
+     2427
+    ],
+    [
+     "Am Rand des Gletschers",
+     52.1874,
+     -117.2283,
+     2653
+    ],
+    [
+     "Gletscher unter der Nordostwand",
+     52.1838,
+     -117.2275,
+     2768
+    ],
+    [
+     "Einstieg Andromeda Strain",
+     52.1806,
+     -117.2262,
+     2853
+    ],
+    [
+     "Unter dem Hockeyschläger-Riss",
+     52.1797,
+     -117.2263,
+     2881
+    ],
+    [
+     "Zurück in der Rinne",
+     52.1788,
+     -117.2272,
+     3052
+    ],
+    [
+     "Eiswulst am Ausstieg",
+     52.178,
+     -117.2281,
+     3280
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2768,
+    2853,
+    2881,
+    3052,
+    3280
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_DTCB": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Pfad an der Moräne",
+     52.1912,
+     -117.2322,
+     2427
+    ],
+    [
+     "Am Rand des Gletschers",
+     52.1874,
+     -117.2283,
+     2653
+    ],
+    [
+     "Gletscher unter der Nordostwand",
+     52.1838,
+     -117.2275,
+     2768
+    ],
+    [
+     "Wandfuß DTCB",
+     52.1802,
+     -117.2239,
+     2888
+    ],
+    [
+     "Beginn der Felsen DTCB",
+     52.1793,
+     -117.224,
+     2912
+    ],
+    [
+     "Verschneidung links vom Andromeda Strain",
+     52.1785,
+     -117.2243,
+     2997
+    ],
+    [
+     "Unter der großen Wechte",
+     52.1777,
+     -117.2248,
+     3174
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2768,
+    2888,
+    2912,
+    2997,
+    3174
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_PRACTICE_GULLIES": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Pfad an der Moräne",
+     52.1912,
+     -117.2322,
+     2427
+    ],
+    [
+     "Am Rand des Gletschers",
+     52.1874,
+     -117.2283,
+     2653
+    ],
+    [
+     "Fuß der Übungsrinnen",
+     52.1804,
+     -117.2205,
+     2911
+    ],
+    [
+     "Mitte der Übungsrinnen",
+     52.1792,
+     -117.2207,
+     2945
+    ],
+    [
+     "Ausstieg auf den Ostgrat",
+     52.177447,
+     -117.219988,
+     3197
+    ]
+   ],
+   "enden": [
+    2911,
+    2945
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_OSTGRAT": {
+   "punkte": [
+    [
+     "Parkplatz am Athabasca-Gletscher",
+     52.20729,
+     -117.23424,
+     1975
+    ],
+    [
+     "Parkplatz an der Snocoach-Straße",
+     52.19487,
+     -117.23411,
+     2302
+    ],
+    [
+     "Pfad an der Moräne",
+     52.1912,
+     -117.2322,
+     2427
+    ],
+    [
+     "Am Rand des Gletschers",
+     52.1874,
+     -117.2283,
+     2653
+    ],
+    [
+     "Gletscherrand",
+     52.1834,
+     -117.22285,
+     2847
+    ],
+    [
+     "Gletscher unter dem AA-Sattel",
+     52.1803,
+     -117.2202,
+     2916
+    ],
+    [
+     "AA-Sattel",
+     52.17775,
+     -117.21802,
+     3127
+    ],
+    [
+     "Unterer Ostgrat",
+     52.177447,
+     -117.219988,
+     3197
+    ],
+    [
+     "Mittlerer Ostgrat",
+     52.176987,
+     -117.225689,
+     3310
+    ],
+    [
+     "Oberer Ostgrat",
+     52.177745,
+     -117.228837,
+     3363
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    2916,
+    3127,
+    3197,
+    3310,
+    3363
+   ]
+  },
+  "MM_NEU_MOUNT_ANDROMEDA_SUEDOSTGRAT": {
+   "punkte": [
+    [
+     "Saskatchewan-Gletscher unter dem Südostgrat",
+     52.1555,
+     -117.213,
+     2839
+    ],
+    [
+     "Südostschulter",
+     52.161182,
+     -117.215741,
+     3176
+    ],
+    [
+     "Senke im Südostgrat",
+     52.169,
+     -117.2183,
+     3013
+    ],
+    [
+     "Rippe unter dem Ostgrat",
+     52.174121,
+     -117.219533,
+     3208
+    ],
+    [
+     "Mittlerer Ostgrat",
+     52.176987,
+     -117.225689,
+     3310
+    ],
+    [
+     "Oberer Ostgrat",
+     52.177745,
+     -117.228837,
+     3363
+    ],
+    [
+     "Gipfel Mount Andromeda",
+     52.17786,
+     -117.2313,
+     3444
+    ]
+   ],
+   "enden": [
+    3176,
+    3013,
+    3310,
+    3363
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Höhenlinien, Landkarte und den Beschreibungen der Recherche",
+ "leichteste_frei_grund": {
+  "Mount Andromeda, Nordwestwand 2": "Die Routen „Westpfeiler, Slawinski/Takeda“, „Westpfeiler, McKibbin Route“, „Westpfeiler, The Abdominal Drain“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a009": "Die Route „North East Face Practice Gullies“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Mount Kitchener, Nordostwand": "Die Route „Grand Central Couloir“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a004": 4,
+  "e01a009": 3,
+  "e02a001": 4
+ },
+ "offen_punkte": [
+  "Die kanadischen 2-m-Höhen decken hier 0 Prozent, deshalb Copernicus mit 30 m.",
+  "Copernicus hat Löcher an South Twin, Twins Tower, Mount Alberta und Mount Cromwell (bis rund 530 m zu tief). Dort sind die amtlichen Höhen CDEM von NRCan eingesetzt, angepasst um 11 m in der Lage und 5 m in der Höhe. Das geschah in der Rohdatei roh_copernicus.npy außerhalb des Programms. Werden die Höhen neu geladen, fehlt das und muss wiederholt werden, oder man nimmt die Höhen der fertigen Karte (Quelle fertige_karte).",
+  "Der Twins Tower ist danach noch um 126 m auf 3627 m angehoben, die übrigen Nebengipfel um 34 bis 82 m.",
+  "Baumgrenze 2100 m und Schneegrenze 2700 m sind geschätzt.",
+  "Die Festigkeit des Kalks ist brüchig, am Mount Alberta und in der Nordwand des Mount Kitchener sehr brüchig, an der Nordseite des Mount Athabasca normal (Recherche).",
+  "Fast alle Routen sind nach Satellitenbild und Höhenlinien neu gelegt, die genaue Linie in den großen Wänden bleibt geschätzt.",
+  "Die fünf kurzen Routen am Westpfeiler des Mount Athabasca lagen am falschen Berg (Mount Andromeda). Sie liegen jetzt am Ende des Nordwestgrats, die Abstände untereinander sind geschätzt.",
+  "Die Routen in der Nordwand des Mount Athabasca kommen über den Normalweg und unter dem Silverhorn durch. Ein Zustieg über den nördlichen Gletscher ist auch möglich.",
+  "Die Hütte am Mount Alberta liegt nach einer einzelnen Netzangabe bei 52.28689, -117.43843.",
+  "Die Grenze ist von Hand durch die Täler gesetzt, sie quert die Pässe zum Mount King Edward (2734 m) und nördlich des Mount Woolley (2781 m).",
+  "Lageprüfung: North West Shoulder Direct ist richtig, die Wand schaut nach Norden und die Schulter liegt westlich des Gipfels."
+ ]
+}

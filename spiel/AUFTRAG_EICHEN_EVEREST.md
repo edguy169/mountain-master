@@ -1,4 +1,4 @@
-# Auftrag Eichen am Everest, Kraft und Erholung (S4e, wartet auf FIX-6)
+# Auftrag Eichen am Everest, Kraft und Erholung (S4e, wartet auf FIX-6 und die Kälte im Zelt aus FIX-W)
 
 **Entscheidung des Auftraggebers (24.12.2026).** Eingestellt werden Kraft und Erholung **für alle**, nicht nur für die Hochträger. Alle benutzen dasselbe System, es gibt keine eigene Regel für Hochträger. An den Tagen im Planer wird nicht gedreht, bis das System stimmt. Verglichen wird mit echten Expeditionen.
 
@@ -27,10 +27,15 @@ Weitere Tagesabläufe dürfen dazu, zuerst Himalayan Journal, Alpine Journal, Am
 
 ## Zu tun
 
+**Zuerst Punkt 6** (Auftraggeber, 25.12.2026): 9 Stunden gegen 3 bis 7 Tage für dasselbe Stück ist ein Fehler und kein Feinabstimmen. Ursache finden und beheben, bevor an Kraft und Erholung gedreht wird, denn unnötiges Umkehren verfälscht jede Messung.
+
 1. **Messen, wo die Kraft hingeht.** Je Person und Tag für alle im Team: Energie vorher und nachher, was sie gekostet hat (Weg, Last, Schnee, Höhe, Nacht), was die Ruhe bringt, wie die Obergrenze fällt. Dann sagen, welcher Teil von den echten Abläufen abweicht.
 2. **Einstellen für alle.** Zielbild: Bis rund 7.000 m trägt einer mit passender Ausdauer an zwei von drei Tagen, darüber jeden zweiten Tag und höchstens zwei bis drei Mal hintereinander, dann Ruhe weiter unten. Ungefähr ein Drittel des Teams ruht, nicht zwei Drittel.
 3. **Getrennt davon die Werte der einfachen Hochträger prüfen.** Das ist nicht das System, sondern ihr Können: Mindestens Kraft 3 und Höhe 3, aber Ausdauer oft nur 2,5. Wer von Beruf Lasten trägt, braucht auch eine Mindestausdauer. Vorschlag mit Zahlen in den Bericht, noch nicht ändern.
 4. **Ziel.** Je 30 Expeditionen: 19 und 37 Leute mit Können 8 rund 80 %, 12 und 20 mit Können 8 rund die Hälfte, kleine Teams nur mit Elite-Können und selten. Erster Gipfel meist Tag 40 bis 55. Tote wie bisher, eher weniger als mehr.
 5. **Nichts anderes kaputt machen.** Weil es für alle gilt, vorher und nachher auf demselben Stand: je 1.000 Touren The Nose, Eiger-Nordwand, Westflanke, dazu die Abenteuer mit den längsten Wegen und die Vergleichszeiten aus dem Konzept (Messner und Habeler am Eiger und ab Südsattel).
+
+6. **Eine Schätzung für Etappen** (aus S6.4). Beim Einteilen steht „Camp 1, about 9 hours“, unterwegs schätzt der Kletterer dasselbe Stück auf 3 bis 7 Tage, weil er im Eisbruch jeden Fehlversuch mitrechnet. Oft kehrt die Gruppe dann um. Für beides dieselbe Schätzung nehmen und prüfen, ob das auch in den Expeditionen ohne Spieler Umkehren auslöst.
+7. **Zu zweit, der andere will nicht mit** (aus S6.4). Leitet der Spieler, fragt das Spiel, ob er allein weitergeht oder abbricht, statt die Expedition zu beenden.
 
 Bericht `spiel/BERICHT_EICHEN_EVEREST.md`.
