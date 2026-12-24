@@ -574,10 +574,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Gipfel Crast' Agüzza",
+     "name": "Crast' Agüzza, höchster Punkt",
      "lat": 46.37083,
      "lon": 9.91806,
      "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Fuß des Westgrats",
+     "lat": 46.37125,
+     "lon": 9.9164,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn unter der Nordflanke",
+     "lat": 46.3731,
+     "lon": 9.9155,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Marco e Rosa, Ende der Überschreitung",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
      "genau": "geschätzt"
     }
    ],
@@ -629,20 +650,65 @@
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
+    },
+    {
+     "name": "Westgrat abwärts, steilere Aufschwünge auf der Nordseite umgehen",
+     "von_z": 3870,
+     "bis_z": 3760,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
+    },
+    {
+     "name": "Geröll, Fels und Firn schräg unter der Nordflanke hinab",
+     "von_z": 3760,
+     "bis_z": 3640,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
+    },
+    {
+     "name": "Über den Gletscher zurück zur Hütte",
+     "von_z": 3640,
+     "bis_z": 3609,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza",
-    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
    ],
    "gesucht": [
     "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
     "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Crast' Agüzza traversata cresta est cresta ovest dal rifugio Marco e Rosa descrizione",
+    "Seite geöffnet https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/ Westgrat der Überschreitung"
    ],
-   "offen": "Aufstieg über den Ostgrat, Abstieg über den Westgrat. Gespeichert bis zum Gipfel. Jahr aus der Liste, nicht bestätigt.",
-   "gleich_wie": "ROUTE_CRAST_AGUZZA_EAST_RIDGE_FROM_FUORCLA_DA_L_ARGIENT_NORMAL_ROUTE"
+   "offen": "Über den Ostgrat rauf, über den Westgrat runter zur Hütte, endet also unter dem Gipfel. Westgrat nach dem SAC-Tourenportal (dort WS, 2a). Höhen und Koordinaten am Westgrat geschätzt. Jahr aus der Liste, nicht bestätigt.",
+   "endet_unter_gipfel": true
   }
  ],
  "bemerkung_orte": "Lage geschätzt.",
