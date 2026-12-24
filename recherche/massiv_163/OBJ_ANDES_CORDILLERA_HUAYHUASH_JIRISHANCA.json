@@ -1,0 +1,3083 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA",
+ "name": "Jirishanca",
+ "hoehe": 6094,
+ "lat": -10.25165,
+ "lon": -76.90311,
+ "gestein": [
+  {
+   "was": "Ostwand und Ostpfeiler",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura"
+  },
+  {
+   "was": "Untere Südostwand",
+   "gestein": "Kalk, in der Ostwand fest und rau, sonst stellenweise schlecht",
+   "fest": "normal",
+   "quelle": "https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Jirishanca",
+   "lat": -10.25165,
+   "lon": -76.90311,
+   "z": 6094,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+  },
+  {
+   "art": "gipfel",
+   "name": "Jirishanca Norte",
+   "lat": -10.23554,
+   "lon": -76.90728,
+   "z": 6015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager über dem Carhuacocha",
+   "lat": -10.25029,
+   "lon": -76.88727,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+  },
+  {
+   "art": "scharte",
+   "name": "Colle El Toro",
+   "lat": -10.259,
+   "lon": -76.915,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JIRISHANCA_EAST_BUTTRESS_EGGER_JUNGMAIR",
+   "name": "Ostpfeiler und Ostgrat (Egger und Jungmair)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": [
+    "Toni Egger",
+    "Siegfried Jungmair"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "ED1 (heutige Einschätzung)",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -10.24732,
+     "lon": -76.89682,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der ersten Bastion",
+     "lat": -10.24928,
+     "lon": -76.89967,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Ostgrat am oberen Pfeiler",
+     "lat": -10.2501,
+     "lon": -76.90086,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Ostgrats unter den Eispilzen",
+     "lat": -10.25072,
+     "lon": -76.90176,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Lager II unter der Ostwand",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura"
+    },
+    {
+     "name": "Erste Bastion, senkrechter Kalk und Eistunnel",
+     "von_z": 5050,
+     "bis_z": 5300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura"
+    },
+    {
+     "name": "Drei hängende Eisfelder",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura"
+    },
+    {
+     "name": "Zweite Bastion, brüchige Felsnase",
+     "von_z": 5500,
+     "bis_z": 5850,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Gipfelgrat unter den Wechten auf der Nordseite",
+     "von_z": 5850,
+     "bis_z": 6094,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Egger Jungmair 1957 Jirishanca Erstbesteigung Ostpfeiler Route Lager Carhuacocha Jahrbuch",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura Ostpfeiler 1957",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Ostpfeiler",
+    "Seite geöffnet https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/ Weg von 1957"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195810603/South-America-Peru-Jirishhanca-and-Yerupaj-Chico-Cordillera-Huayhuash-and-Ascents-in-the-Cordillera-Raura",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru",
+    "https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/"
+   ],
+   "offen": "Ersteigung 12. Juli 1957 mit festen Seilen nach einem ersten Versuch bis Ende Juni. Die Bewertung ED1 ist eine heutige Einschätzung, Fels und Eis in Stufen sind geschätzt. Punkte und Höhen der Bastionen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_SOUTHEAST_FACE_JAPANESE_ROUTE",
+   "name": "Südostwand (Japanerweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": [
+    "Japanische Expedition unter Masayuki Shinohara"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem rechten Felsgürtel",
+     "lat": -10.25333,
+     "lon": -76.89675,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Kante des rechten Felsgürtels",
+     "lat": -10.25267,
+     "lon": -76.89923,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Ostgrat am oberen Pfeiler",
+     "lat": -10.2501,
+     "lon": -76.90086,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Ostgrats unter den Eispilzen",
+     "lat": -10.25072,
+     "lon": -76.90176,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Linke Kante der Felswand, technisch mit Haken und festen Seilen",
+     "von_z": 5050,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Querung zum Ostpfeiler",
+     "von_z": 5600,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Oberer Ostpfeiler",
+     "von_z": 5700,
+     "bis_z": 5850,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Ostgrat mit Eisdächern und Pilzen",
+     "von_z": 5850,
+     "bis_z": 5900,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Gipfelaufbau, Eisrinnen und Wechten",
+     "von_z": 5900,
+     "bis_z": 6094,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Shinohara 1973 Jirishanca southeast face Japanese first ascent AAJ 1974 49 days",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Japanerweg",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/ Japanerweg"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru",
+    "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+   ],
+   "offen": "Erste Ersteigung der Südostwand nach 49 Tagen mit Hakenkletterei und Eisschrauben. Grad nicht genannt, alle Stufen geschätzt. Lage der Linie in der Wand geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_SOUTHEAST_FACE_FEAR_AND_LOATHING",
+   "name": "Südostwand, Fear and Loathing",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": [
+    "Al Powell",
+    "Nick Bullock"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3, Scottish VII, M6+ A2, 900 m",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in das mittlere Couloir",
+     "lat": -10.25414,
+     "lon": -76.89684,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung des Couloirs unter einem Überhang",
+     "lat": -10.25374,
+     "lon": -76.89786,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des 100 m hohen Eisfalls",
+     "lat": -10.25306,
+     "lon": -76.89955,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Ostgrats unter den Eispilzen",
+     "lat": -10.25072,
+     "lon": -76.90176,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eispilz kurz vor dem höchsten Punkt",
+     "lat": -10.2514,
+     "lon": -76.90284,
+     "z": 6055,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf"
+    },
+    {
+     "name": "Couloir und Schneehang",
+     "von_z": 5050,
+     "bis_z": 5300,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf"
+    },
+    {
+     "name": "Rampen mit Stufen bis 80 Grad",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf"
+    },
+    {
+     "name": "Eisfall mit Ausstieg M6+ und A2",
+     "von_z": 5600,
+     "bis_z": 5750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf"
+    },
+    {
+     "name": "Ausstieg zum Ostgrat",
+     "von_z": 5750,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf"
+    },
+    {
+     "name": "Ostgrat über Eiswände und Pilze",
+     "von_z": 5850,
+     "bis_z": 6055,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Bullock Powell Fear and Loathing Jirishanca 2003 grade ED pitches alpine style",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf Fear and Loathing",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Fear and Loathing"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-03-25.pdf",
+    "https://mef.org.uk/expeditions/jirishanca-re-match",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Die Seilschaft meinte zuerst oben zu sein und stellte später fest, dass sie wohl 60 bis 80 m vor dem höchsten Punkt stand. Punkte in der Karte geschätzt. 15. bis 18. Juni 2003.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_EAST_SOUTHEAST_FACE_TAMBO_CHURROS_Y_AMIGOS",
+   "name": "Südostwand, Tambo, Churros y Amigos",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": [
+    "Aymeric Clouet",
+    "Didier Jourdain"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED3/4, 7a A2 95° M4",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefster und steilster Punkt der Felswand",
+     "lat": -10.25198,
+     "lon": -76.89672,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der ersten Bastion der Franzosen",
+     "lat": -10.25192,
+     "lon": -76.89782,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung zum Japanerweg",
+     "lat": -10.25267,
+     "lon": -76.89923,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der letzten Bastion",
+     "lat": -10.25255,
+     "lon": -76.90091,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+    },
+    {
+     "name": "Erste Bastion mit Gras, Schlamm und Haken",
+     "von_z": 5050,
+     "bis_z": 5300,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+    },
+    {
+     "name": "Schneerampe und Freikletterei nach links",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+    },
+    {
+     "name": "Verschneidung, Platten und Kamin",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+    },
+    {
+     "name": "Eisdach, schlechter Fels, Eisrillen und Wechten",
+     "von_z": 5800,
+     "bis_z": 6094,
+     "baustein": "Raueis und Eispilz",
+     "fels": 4,
+     "eis": 8,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/ Tambo Churros y Amigos",
+    "Seite geöffnet https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/ französische Route",
+    "Jirishanca east face new route 2001 AAJ 2002 attempt Italians rock face northeast ridge"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/tambo-churros-y-amigos-one-crazy-adventure-on-the-southeast-face-of-jirishanca/",
+    "https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/",
+    "https://www.summitpost.org/mountain/rock/150647/jirishanca.html"
+   ],
+   "offen": "Vom 29. August bis 10. September 2003, ohne Bohrhaken. 1100 m Länge. Punkte in der Karte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUERTE",
+   "name": "Südostwand, Suerte mit Ostpfeiler (Italienerweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": [
+    "Stefano DeLuca",
+    "Alessandro Piccini",
+    "Paolo Stoppini"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2003: 6c+ A2 Eis 5+; 2022 frei: 5.13a WI6+ M7",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts des gelben Überhangs",
+     "lat": -10.24997,
+     "lon": -76.89675,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Rampe nach rechts",
+     "lat": -10.25039,
+     "lon": -76.89834,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakhöhle und oberes Biwak unter den Eisdächern",
+     "lat": -10.2501,
+     "lon": -76.90086,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Ostgrats unter den Eispilzen",
+     "lat": -10.25072,
+     "lon": -76.90176,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-jirishanca-suerte-to-east-buttress/"
+    },
+    {
+     "name": "Zehn Seillängen Kalk mit Bohrhaken",
+     "von_z": 5050,
+     "bis_z": 5300,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/buena-suerte-the-first-free-ascent-of-jirishancas-southeast-face/"
+    },
+    {
+     "name": "Rampe mit Wassereis und gemischtem Gelände",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-jirishanca-suerte-to-east-buttress/"
+    },
+    {
+     "name": "Zwei überhängende Eisdächer im Ostpfeiler",
+     "von_z": 5700,
+     "bis_z": 5850,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 8,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/buena-suerte-the-first-free-ascent-of-jirishancas-southeast-face/"
+    },
+    {
+     "name": "Eispilze und Eisröhren auf der Nordseite zum Gipfel",
+     "von_z": 5850,
+     "bis_z": 6094,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/buena-suerte-the-first-free-ascent-of-jirishancas-southeast-face/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-jirishanca-suerte-to-east-buttress/ Suerte",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/buena-suerte-the-first-free-ascent-of-jirishancas-southeast-face/ Suerte Integral",
+    "Jirishanca east face new route 2001 AAJ 2002 attempt Italians rock face northeast ridge"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-jirishanca-suerte-to-east-buttress/",
+    "https://americanalpineclub.org/publications/aaj/buena-suerte-the-first-free-ascent-of-jirishancas-southeast-face/",
+    "https://www.montagna.tv/205614/jirishanca-due-cordate-in-vetta-a-pochi-minuti-di-distanza-per-le-prima-salita-in-stile-alpino/amp/"
+   ],
+   "offen": "Die Italiener kamen 2003 bis zum Ostpfeiler auf etwa 5700 m. Vom Wandfuß bis auf den Gipfel und frei zuerst am 21. bis 24. Juli 2022 durch Josh Wharton und Vince Anderson. 2012 kamen Deutsche auf dieser Verbindung bis 100 m unter den Gipfel.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_KOLIBRI",
+   "name": "Ostwand, Kolibri (bis Ostgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2025,
+   "erstbegeher": [
+    "Dani Arnold",
+    "Alexander Huber",
+    "Simon Gietl"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 8 A2, 31 SL",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß zwischen Franzosen und Italienern",
+     "lat": -10.25113,
+     "lon": -76.8971,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrampe der Italienerroute",
+     "lat": -10.25124,
+     "lon": -76.89838,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Risse auf den Ostgrat",
+     "lat": -10.25123,
+     "lon": -76.90152,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": -10.2512,
+     "lon": -76.90232,
+     "z": 6028,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/"
+    },
+    {
+     "name": "Plattige, teils überhängende untere Wand",
+     "von_z": 5050,
+     "bis_z": 5400,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/"
+    },
+    {
+     "name": "Drei Seillängen auf der Eisrampe",
+     "von_z": 5400,
+     "bis_z": 5500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.daniarnold.ch/news/kolibri-neue-route-am-jirishanca-peru"
+    },
+    {
+     "name": "Direkte Linie aus Rissen und Verschneidungen",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.daniarnold.ch/news/kolibri-neue-route-am-jirishanca-peru"
+    },
+    {
+     "name": "Steiler Ostgrat mit Schnee und Eis zum Ostgipfel",
+     "von_z": 5800,
+     "bis_z": 6028,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.daniarnold.ch/news/kolibri-neue-route-am-jirishanca-peru"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://en.daniarnold.ch/news/kolibri-neue-route-am-jirishanca-peru Kolibri",
+    "Seite geöffnet https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/ Kolibri",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib"
+   ],
+   "quellen": [
+    "https://en.daniarnold.ch/news/kolibri-neue-route-am-jirishanca-peru",
+    "https://explorersweb.com/climb-of-the-year-a-new-route-on-jirishanca-in-the-andes/",
+    "https://www.bergsteigen.com/news/expeditionen/dream-team-gietl-arnold-huber-gelingt-erstbegehung-in-den-anden-kolibri/"
+   ],
+   "offen": "Vom 13. bis 15. Juli 2025, 31 Seillängen, 1030 m, zwei Biwaks. Endet auf dem Ostgipfel (6028 m), der Hauptgipfel wurde nicht erstiegen.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_REINO_HONGO",
+   "name": "Südsüdostsporn, Reino Hongo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2022,
+   "erstbegeher": [
+    "Alik Berg",
+    "Quentin Roberts"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI AI5+ M7 90° Schnee, 1000 m",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südsüdostsporns",
+     "lat": -10.25666,
+     "lon": -76.89955,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler mit Eishöhle unter der Wechte",
+     "lat": -10.25508,
+     "lon": -76.89962,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilzgrat unter der Südabbruchwand",
+     "lat": -10.25396,
+     "lon": -76.903,
+     "z": 5880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sporn",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5300,
+     "bis_z": 5400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    },
+    {
+     "name": "Grat aus Eistürmen und Pilzen",
+     "von_z": 5400,
+     "bis_z": 5880,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    },
+    {
+     "name": "Südabbruch mit Verschneidung, Schlüsselstelle",
+     "von_z": 5880,
+     "bis_z": 6000,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    },
+    {
+     "name": "Eisdächer und Querung am Gipfelgrat",
+     "von_z": 6000,
+     "bis_z": 6094,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/ Reino Hongo",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/new-climb-jirishanca-peru-alik-berg-quentin-roberts.html Reino Hongo",
+    "Jirishanca west face routes 1971 Caldwell Bowlin southwest face, 2000s new route west face Jirishanca"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/",
+    "https://www.planetmountain.com/en/news/alpinism/new-climb-jirishanca-peru-alik-berg-quentin-roberts.html"
+   ],
+   "offen": "Vom 21. bis 24. Juli 2022. Abstieg über den Ostpfeiler und die Bohrhaken der Suerte. Punkte und Höhen geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_SOUTHEAST_FACE_DIRETTISSIMA",
+   "name": "Südostwand, Direttissima (nicht begangen)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinschlagtrichter unter der Wandmitte",
+     "lat": -10.25394,
+     "lon": -76.89735,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbrunder Felsgürtel",
+     "lat": -10.25306,
+     "lon": -76.89955,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Kopfwand mit Eiszapfen",
+     "lat": -10.25253,
+     "lon": -76.90091,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Lawinentrichter",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Trichter zum Felsgürtel",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Felsgürtel und gemischte Kopfwand",
+     "von_z": 5600,
+     "bis_z": 5850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Eiszapfenkappe zum Gipfel",
+     "von_z": 5850,
+     "bis_z": 6094,
+     "baustein": "Dach und Überhang",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Direttissima",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib",
+    "Jirishanca east face new route 2001 AAJ 2002 attempt Italians rock face northeast ridge",
+    "Bullock Powell Fear and Loathing Jirishanca 2003 grade ED pitches alpine style",
+    "Jirishanca east face attempt 2000 new route AAJ 2001 Huayhuash climbers retreated rock wall"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Nur als Ziel genannt, ein Versuch ist nicht belegt. Die ganze Linie und alle Werte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_TO_SOUTH_RIDGE",
+   "name": "Südsüdostsporn zum Südgrat (Versuch 2000)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": [
+    "Pavle Kozjek",
+    "Marjan Kovač",
+    "Aritza Monasterio"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang der Rinne links vom Sporn",
+     "lat": -10.25597,
+     "lon": -76.89872,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Südabbruch",
+     "lat": -10.25458,
+     "lon": -76.90014,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt unter dem Südabbruch",
+     "lat": -10.25343,
+     "lon": -76.9013,
+     "z": 5800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sporn",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    },
+    {
+     "name": "Rinne links vom Sporn",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    },
+    {
+     "name": "Tiefer Schnee unter dem Südabbruch",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Jirishanca east face attempt 2000 new route AAJ 2001 Huayhuash climbers retreated rock wall",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/ Versuch 2000",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Versuch 2000",
+    "Jirishanca east face new route 2001 AAJ 2002 attempt Italians rock face northeast ridge",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/dragon-mushrooms-the-first-ascent-of-reino-hongo-on-jirishanca/",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Nach 23 Stunden im Alpinstil wegen tiefen Schnees umgekehrt. Höchster Punkt und Grade geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_EAST_FACE_NEW_ROUTE",
+   "name": "Ostwand, neue Linie (Eintrag ungeklärt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ostwand links der Italiener",
+     "lat": -10.25118,
+     "lon": -76.89765,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Felswand",
+     "lat": -10.25134,
+     "lon": -76.89947,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat über der Felswand",
+     "lat": -10.25151,
+     "lon": -76.90147,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200128302"
+    },
+    {
+     "name": "Untere Felswand",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200128302"
+    },
+    {
+     "name": "Obere Felswand mit Eis",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200128302"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 5800,
+     "bis_z": 6094,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200128302"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Jirishanca east face attempt 2000 new route AAJ 2001 Huayhuash climbers retreated rock wall",
+    "Jirishanca east face new route 2001 AAJ 2002 attempt Italians rock face northeast ridge",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib",
+    "Jirishanca west face routes 1971 Caldwell Bowlin southwest face, 2000s new route west face Jirishanca",
+    "Jirishanca west face 1970s 1980s new route AAJ 2003 routes west southwest faces Slovenian French Japanese ascent"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200128302",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Die Quelle des alten Eintrags ließ sich nicht öffnen. Ob es eine eigene Linie, wie weit man kam, wer und wann, ist offen. Linie und Werte sind vollständig geschätzt."
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_NORTH_RIDGE",
+   "name": "Nordgrat zum Nordgipfel (Jirishanca Norte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Glen Denny",
+    "Gary Colliver"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wiesenlager auf der Moräne nördlich des Ninacocha",
+     "lat": -10.21621,
+     "lon": -76.88764,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager am Fuß des Grats",
+     "lat": -10.22816,
+     "lon": -76.89978,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisabbruch über dem Schneefeld",
+     "lat": -10.23064,
+     "lon": -76.90547,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe im Grat",
+     "lat": -10.23165,
+     "lon": -76.90584,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher unter der Gipfelkuppe",
+     "lat": -10.23385,
+     "lon": -76.90665,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jirishanca Norte",
+     "lat": -10.23554,
+     "lon": -76.90728,
+     "z": 6015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+    },
+    {
+     "name": "150 m Kalk am Gratfuß",
+     "von_z": 5000,
+     "bis_z": 5150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 5,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+    },
+    {
+     "name": "Schneefeld und 25 m Eisüberhang, rechts umgangen",
+     "von_z": 5150,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+    },
+    {
+     "name": "Schneefelder und 60 m hohe Felsstufe",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+    },
+    {
+     "name": "Gemischtes Gelände und Rinne im Hängegletscher",
+     "von_z": 5500,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+    },
+    {
+     "name": "Gipfelkuppe, etwa 45 Grad Schnee",
+     "von_z": 5850,
+     "bis_z": 6015,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Jirishanca north ridge 1964 Colliver Denny first ascent north summit",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf Nordgrat 1964",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Nordgrat",
+    "\"Jirishanca Norte\" OR \"Jirishanca North\" peak height metres Huayhuash map north summit"
+   ],
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1965/PDF/AAJ_1965_14_2_275.pdf",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Gipfelerfolg am 30. Juli 1964, am 31. Juli auch Leif Patterson und Leslie Wilson. Führt nur auf den Nordgipfel, der Übergang zum Hauptgipfel ist nie begangen worden. Lage des Nordgipfels nach dem Höhenmodell (dort nur 5813 m), Höhe 6015 m nach dem Bericht.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JIRISHANCA_WEST_RIB_CASSIN_ROUTE",
+   "name": "Westwand, Westrippe (Cassinweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Casimiro Ferrari",
+    "Giuseppe Lafranconi",
+    "Riccardo Cassin und Gefährten"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (heutige Einschätzung), Eis um 70°, Fels IV+",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an zwei kleinen Seen im Westen",
+     "lat": -10.24169,
+     "lon": -76.94089,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle El Toro",
+     "lat": -10.259,
+     "lon": -76.915,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Westwand",
+     "lat": -10.2525,
+     "lon": -76.915,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand",
+     "lat": -10.25217,
+     "lon": -76.90912,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe unter den Seracs",
+     "lat": -10.25201,
+     "lon": -76.9073,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishöhle, zweites Biwak",
+     "lat": -10.25184,
+     "lon": -76.90529,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Colle El Toro",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Abstieg auf den Gletscher unter der Wand",
+     "von_z": 5300,
+     "bis_z": 5120,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5120,
+     "bis_z": 5400,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Geschwungene Eisrippe",
+     "von_z": 5400,
+     "bis_z": 5600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Unter überhängenden Seracs, viel Stufenschlagen",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Felsseillänge IV+ und senkrechte Stellen",
+     "von_z": 5800,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cavac.at/cavacopedia/Jirishanca"
+    },
+    {
+     "name": "Weiche Gipfelkappe aus Schnee und Eis",
+     "von_z": 5950,
+     "bis_z": 6094,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cassin 1969 Jirishanca parete ovest via dei Ragni prima salita descrizione 900 m",
+    "Cassin Jirishanca West Face 1969 West Rib ascent Lecco route description Alpine Journal 1970",
+    "Cassin 1969 Jirishanca spedizione Ragni Lecco parete ovest campo seracco cresta vetta 7 luglio Airoldi Lafranconi",
+    "Seite geöffnet https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf Westwand 1969",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru West Rib"
+   ],
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru",
+    "https://www.planetmountain.com/en/news/alpinism/jirishanca-chico-and-the-via-dei-ragni-climb-in-peru.html"
+   ],
+   "offen": "Gipfel am 6. Juli 1969 durch Ferrari und Lafranconi. Zur Seilschaft gehörten auch Airoldi, Alippi, Liati und Zucchi. Die Route führt vom Colle El Toro erst wieder runter zum Lager. Lage aller Punkte und die Höhen der Abschnitte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTH_FACE_BOWLIN_CALDWELL",
+   "name": "Südwand (Bowlin und Caldwell)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": [
+    "Jon Bowlin",
+    "Dean Caldwell"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager an zwei kleinen Seen im Westen",
+     "lat": -10.24169,
+     "lon": -76.94089,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher südwestlich unter dem Berg",
+     "lat": -10.26694,
+     "lon": -76.93002,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrund am Fuß der Südwand",
+     "lat": -10.25696,
+     "lon": -76.90406,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Ecke zwischen Süd- und Westwand",
+     "lat": -10.25466,
+     "lon": -76.90365,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg von Westen",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/"
+    },
+    {
+     "name": "Zustieg über den oberen Gletscher",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/"
+    },
+    {
+     "name": "Untere Wandmitte, Schnee und Eis",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/"
+    },
+    {
+     "name": "Steiles Eis mit dünner Kruste",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/"
+    },
+    {
+     "name": "Felsband mit 4 m Überhang, Klemmkeile",
+     "von_z": 5900,
+     "bis_z": 5970,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/"
+    },
+    {
+     "name": "Dünne Eisrinne und Schneeausstieg",
+     "von_z": 5970,
+     "bis_z": 6094,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Jirishanca west face routes 1971 Caldwell Bowlin southwest face, 2000s new route west face Jirishanca",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/ Südwand 1971",
+    "\"Jirishanca\" west face 2002 new route Huayhuash climbers AAJ 2003 southwest face"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-south-face-of-jirishanca/",
+    "https://publications.americanalpineclub.org/articles/12197204300/The-South-Face-of-Jirishanca",
+    "https://Www.Wikipedia.org/wiki/Jirishanca"
+   ],
+   "offen": "Vom 31. Juli bis 3. August 1971, Gipfel am 2. August. Anderswo als Südwestwand geführt. Grad nicht genannt, Stufen und Lage geschätzt. Zustieg nicht beschrieben und geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTHWEST_FACE_1982",
+   "name": "Südwestwand (Drlík und Stejskal)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Slávek Drlík",
+    "Stejskal"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager an zwei kleinen Seen im Westen",
+     "lat": -10.24169,
+     "lon": -76.94089,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Bergschrund",
+     "lat": -10.25669,
+     "lon": -76.91197,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Bergschrund unter dem Eiscouloir",
+     "lat": -10.25507,
+     "lon": -76.90912,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": -10.25363,
+     "lon": -76.90659,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 4500,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Fast überhängendes Eis am Schrund, dann Schneefeld",
+     "von_z": 5400,
+     "bis_z": 5600,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Zentrales Couloir, 70 Grad",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Gipfelwand mit glatten Platten und Querungen",
+     "von_z": 5800,
+     "bis_z": 5980,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    },
+    {
+     "name": "Rille und Durchstieg durch die Wechte",
+     "von_z": 5980,
+     "bis_z": 6094,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Jirishanca west face 1970s 1980s new route AAJ 2003 routes west southwest faces Slovenian French Japanese ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/ Südwestwand 1982",
+    "Jirishanca parete ovest via nuova francese OR slovena OR giapponese 1977 1984 Huayhuash west face ascent Jirishanca"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/czechoslovaks-in-the-cordillera-huayhuash/",
+    "https://publications.americanalpineclub.org/articles/12198306900/Czechoslovaks-in-the-Cordillera-Huayhuash"
+   ],
+   "offen": "Vom 11. bis 14. Juni 1982. Vorname von Stejskal nicht genannt. Grad nicht genannt, Werte und Lage geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WEST_FACE_PONHOLZER_BUERGER",
+   "name": "Westwand in Falllinie (Ponholzer und Bürger)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Toni Ponholzer",
+    "Mario Bürger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels III bis IV, Eis 70 bis 80°",
+   "grad_uiaa": 4,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zeltlager auf dem Gletscher im Westen",
+     "lat": -10.24455,
+     "lon": -76.91561,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Hängegletscher",
+     "lat": -10.24909,
+     "lon": -76.91282,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der langen Querung",
+     "lat": -10.25012,
+     "lon": -76.9058,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile obere Wand",
+     "lat": -10.25057,
+     "lon": -76.90501,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stark zerrissener Gletscher",
+     "von_z": 5200,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/"
+    },
+    {
+     "name": "Lange Querung unter dem Hängegletscher im Blankeis",
+     "von_z": 5400,
+     "bis_z": 5600,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/"
+    },
+    {
+     "name": "Falllinie, gemischtes Gelände",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/"
+    },
+    {
+     "name": "Aufsteilendes Eis bis 80 Grad",
+     "von_z": 5800,
+     "bis_z": 5940,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/"
+    },
+    {
+     "name": "Fels III bis IV und überwechteter Gipfelgrat",
+     "von_z": 5940,
+     "bis_z": 6094,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ponholzer Bürger 1987 Jirishanca Westwand Peru Expedition Yerupaja Westwand",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/ Westwand Ponholzer",
+    "Jirishanca west face 1970s 1980s new route AAJ 2003 routes west southwest faces Slovenian French Japanese ascent"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-other-ranges-yerupaja-and-jirishanca-west-face/",
+    "https://publications.americanalpineclub.org/articles/12198816102/South-America-PeruOther-Ranges-Yerupaj-and-Jirishanca-West-Face"
+   ],
+   "offen": "Am 8. und 9. August. Das Jahr 1987 ist aus dem Erscheinungsjahr des Jahrbuchs (1988) geschlossen. Das Zeltlager lag laut Bericht auf 5250 m. Punkte in der Karte geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WSW_VERSUCH_1964",
+   "name": "Versuch von Westsüdwesten (1964)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Leif Patterson",
+    "Geoffrey Wood",
+    "Christopher Smith"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Gletscher im Westen",
+     "lat": -10.24329,
+     "lon": -76.91783,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghost Col mit Lager II",
+     "lat": -10.259,
+     "lon": -76.915,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchste Spalte in der Rillenwand",
+     "lat": -10.25363,
+     "lon": -76.90659,
+     "z": 5500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisbruch zum Sattel",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash"
+    },
+    {
+     "name": "Gerillte Wand beim Flugzeugwrack, etwa 60 Grad",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Jirishanca north ridge 1964 Colliver Denny first ascent north summit",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash Versuch 1964"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196421000/South-America-Peru-Attempt-on-Yerupaj-Cordillera-Huayhuash"
+   ],
+   "offen": "Am 30. Juni nach einer Lawine abgebrochen. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_OSTWAND_VERSUCH_1972",
+   "name": "Versuch der Japaner in der Ostwand (1972)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Moji Alpine Club unter Yoshijiro Fujishiro"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter einem Pfeiler der unteren Wand",
+     "lat": -10.25319,
+     "lon": -76.89728,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt der Japaner 1972",
+     "lat": -10.25286,
+     "lon": -76.89852,
+     "z": 5486,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-central-peru-jirishancam-east-face-attempt-cordillera-huayhuash/"
+    },
+    {
+     "name": "Untere Wand über dem Pfeiler",
+     "von_z": 5100,
+     "bis_z": 5486,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-central-peru-jirishancam-east-face-attempt-cordillera-huayhuash/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-central-peru-jirishancam-east-face-attempt-cordillera-huayhuash/ Versuch 1972",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Versuch 1972"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-central-peru-jirishancam-east-face-attempt-cordillera-huayhuash/",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Höhe 18000 Fuß nach dem Bericht. Das Jahr 1972 nach der Übersicht. Lage in der Wand geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUEDGRAT_VERSUCH_1974",
+   "name": "Versuch der Österreicher links zum Südgrat (1974)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": [
+    "Österreichische Expedition unter Jürgen Gumpold"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Carhuacocha",
+     "lat": -10.25029,
+     "lon": -76.88727,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß ganz links",
+     "lat": -10.2603,
+     "lon": -76.89432,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat nahe dem Sattel zum Yerupajá Chico",
+     "lat": -10.2593,
+     "lon": -76.9066,
+     "z": 5677,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum linken Wandteil",
+     "von_z": 4500,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Felsklettern bis 5.10a auf den Südgrat",
+     "von_z": 5050,
+     "bis_z": 5677,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Gumpold 1974 Jirishanca Austrian attempt southeast face south ridge col Yerupaja Chico AAJ 1975",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru Versuch 1974"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Am Südgrat umgekehrt. Linie und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westwand (Cassinweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Casimiro Ferrari",
+    "Giuseppe Lafranconi",
+    "Riccardo Cassin und Gefährten"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an zwei kleinen Seen im Westen",
+     "lat": -10.24169,
+     "lon": -76.94089,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle El Toro",
+     "lat": -10.259,
+     "lon": -76.915,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Westwand",
+     "lat": -10.2525,
+     "lon": -76.915,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand",
+     "lat": -10.25217,
+     "lon": -76.90912,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe unter den Seracs",
+     "lat": -10.25201,
+     "lon": -76.9073,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishöhle, zweites Biwak",
+     "lat": -10.25184,
+     "lon": -76.90529,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Colle El Toro",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Abstieg auf den Gletscher unter der Wand",
+     "von_z": 5300,
+     "bis_z": 5120,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5120,
+     "bis_z": 5400,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Geschwungene Eisrippe",
+     "von_z": 5400,
+     "bis_z": 5600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Unter überhängenden Seracs, viel Stufenschlagen",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Felsseillänge IV+ und senkrechte Stellen",
+     "von_z": 5800,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cavac.at/cavacopedia/Jirishanca"
+    },
+    {
+     "name": "Weiche Gipfelkappe aus Schnee und Eis",
+     "von_z": 5950,
+     "bis_z": 6094,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Jirishanca west face routes 1971 Caldwell Bowlin southwest face, 2000s new route west face Jirishanca",
+    "Jirishanca climbing history all routes hummingbird peak southeast face AAJ Toni Egger 1957 Cassin west rib"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru",
+    "https://summitpost.org/jirishanca-west-side/6216",
+    "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+   ],
+   "offen": "Einen leichten Weg gibt es nicht. Die Westseite gilt als die üblichere Seite (um TD). Die Wahl ist eine Einschätzung. Die Route führt vom Colle El Toro erst wieder runter.",
+   "gleich_wie": "ROUTE_JIRISHANCA_WEST_RIB_CASSIN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_ABSTIEG",
+   "name": "Abstieg durch Abseilen über den Cassinweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Casimiro Ferrari",
+    "Giuseppe Lafranconi",
+    "Riccardo Cassin und Gefährten"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an zwei kleinen Seen im Westen",
+     "lat": -10.24169,
+     "lon": -76.94089,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle El Toro",
+     "lat": -10.259,
+     "lon": -76.915,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Westwand",
+     "lat": -10.2525,
+     "lon": -76.915,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand",
+     "lat": -10.25217,
+     "lon": -76.90912,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe unter den Seracs",
+     "lat": -10.25201,
+     "lon": -76.9073,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishöhle, zweites Biwak",
+     "lat": -10.25184,
+     "lon": -76.90529,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -10.25165,
+     "lon": -76.90311,
+     "z": 6094,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Colle El Toro",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Abstieg auf den Gletscher unter der Wand",
+     "von_z": 5300,
+     "bis_z": 5120,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5120,
+     "bis_z": 5400,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Geschwungene Eisrippe",
+     "von_z": 5400,
+     "bis_z": 5600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+    },
+    {
+     "name": "Unter überhängenden Seracs, viel Stufenschlagen",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    },
+    {
+     "name": "Felsseillänge IV+ und senkrechte Stellen",
+     "von_z": 5800,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cavac.at/cavacopedia/Jirishanca"
+    },
+    {
+     "name": "Weiche Gipfelkappe aus Schnee und Eis",
+     "von_z": 5950,
+     "bis_z": 6094,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Cassin Jirishanca West Face 1969 West Rib ascent Lecco route description Alpine Journal 1970"
+   ],
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1970_files/AJ%201970%201-8%20Cassin%20Jirishanca.pdf",
+    "https://publications.americanalpineclub.org/articles/12200404800/Jirishanca-A-Climbing-History-of-the-Hummingbird-Peaks-Southeast-Face-Peru"
+   ],
+   "offen": "Abgeseilt wird in umgekehrter Richtung der gezeigten Linie, der Weg führt dabei runter. Wahl der Linie ist eine Einschätzung.",
+   "gleich_wie": "ROUTE_JIRISHANCA_WEST_RIB_CASSIN_ROUTE"
+  }
+ ]
+}

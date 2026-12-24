@@ -1461,7 +1461,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 197.1 Cordillera Huayhuash (3 Ziele, 25 Einträge)
 
 - [x] Siula Grande (6344 m), 10, `recherche/massiv_163/OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE.json`
-- [ ] Jirishanca (6094 m), 10, `recherche/massiv_163/OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA.json`
+- [x] Jirishanca (6094 m), 10, `recherche/massiv_163/OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA.json`
 - [ ] Yerupajá (6635 m), 5, `recherche/massiv_163/OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA.json`
 
 ### Stück 213.1 Cordillera Darwin, Monte Italia (1 Ziele, 2 Einträge)
