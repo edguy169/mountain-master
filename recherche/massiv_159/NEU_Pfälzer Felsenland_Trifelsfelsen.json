@@ -1,0 +1,932 @@
+{
+ "ziel": "NEU|Pfälzer Felsenland|Trifelsfelsen",
+ "name": "Trifelsfelsen",
+ "hoehe": 495,
+ "lat": 49.19552,
+ "lon": 7.97875,
+ "bemerkung": "Alle Höhen am Fels geschätzt. Befristete Sperren zum Vogelschutz beachten.",
+ "gestein": [
+  {
+   "was": "Trifels-Burgfelsen",
+   "gestein": "Buntsandstein (harter Sandstein)",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=154253"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Trifelsfelsen Gipfel",
+   "lat": 49.19552,
+   "lon": 7.97875,
+   "z": 495,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=154253"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß Südseite",
+   "lat": 49.19532,
+   "lon": 7.9786,
+   "z": 452,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz unter der Burg",
+   "lat": 49.19444,
+   "lon": 7.98001,
+   "z": 384,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TRIFELS_ALTE_WESTWAND",
+   "name": "Alte Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Reithofer",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Alte Westwand Einstieg",
+     "lat": 49.1954,
+     "lon": 7.97825,
+     "z": 452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand Stufe 1",
+     "lat": 49.19546,
+     "lon": 7.9785,
+     "z": 474,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Westwand Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge, Grad 2",
+     "von_z": 452,
+     "bis_z": 474,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "2. Seillänge, Grad 6",
+     "von_z": 474,
+     "bis_z": 495,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: 45 m, zwei Seillängen (Grad 2 und 6), Erstbegehung 1954 Paul Reithofer. Höhen, Lage und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Trifels \"Alte Westwand\" Klettern Reithofer 1954 Seillängen"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 45,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_TRIFELS_ALTER_PFEILERWEG",
+   "name": "Alter Pfeilerweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudi Lorenz",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6-, 8+/9-",
+   "grad_uiaa": "IX-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Alter Pfeilerweg Einstieg",
+     "lat": 49.19536,
+     "lon": 7.9785,
+     "z": 452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alter Pfeilerweg Stufe 1",
+     "lat": 49.19544,
+     "lon": 7.97863,
+     "z": 474,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alter Pfeilerweg Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge, Grad 6-",
+     "von_z": 452,
+     "bis_z": 474,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "2. Seillänge, heute frei 8+/9-",
+     "von_z": 474,
+     "bis_z": 495,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: zwei Seillängen (6- und frei 8+/9-), Erstbegehung 1954 Rudi Lorenz. Die zweite Länge wurde damals wohl mit Haken geklettert, belegt ist das nicht. Höhen, Lage und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Trifels \"Pfeilerweg\" Klettern Rudi Lorenz 1954 Alter Pfeilerweg Verlauf"
+   ],
+   "endet_unter_gipfel": false,
+   "seillaengen": 2
+  },
+  {
+   "id": "MM_NEU_TRIFELS_DIAGONALE_PFEILERWEG",
+   "name": "Diagonale zum Pfeilerweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudi Lorenz",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Diagonale zum Pfeilerweg Einstieg",
+     "lat": 49.19533,
+     "lon": 7.97855,
+     "z": 455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonale zum Pfeilerweg Stufe 1",
+     "lat": 49.19543,
+     "lon": 7.97865,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonale zum Pfeilerweg Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 485,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Schrägteil",
+     "von_z": 455,
+     "bis_z": 470,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "Oberer Schrägteil bis unter den Gipfel",
+     "von_z": 470,
+     "bis_z": 485,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: Grad 4, 30 m, Erstbegehung 1954 Rudi Lorenz. Der Verlauf schräg nach oben ist aus dem Namen abgeleitet, alles Weitere geschätzt.",
+   "gesucht": [
+    "Trifels Klettern \"Diagonale zum Pfeilerweg\" Lorenz Route"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_TRIFELS_NEUER_PFEILERWEG",
+   "name": "Neuer Pfeilerweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hans-Peter Dietrich",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Neuer Pfeilerweg Einstieg",
+     "lat": 49.19538,
+     "lon": 7.97866,
+     "z": 465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neuer Pfeilerweg Stufe 1",
+     "lat": 49.19545,
+     "lon": 7.9787,
+     "z": 476,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neuer Pfeilerweg Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 487,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 465,
+     "bis_z": 476,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "Schlüsselstelle und Ausstieg",
+     "von_z": 476,
+     "bis_z": 487,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: Grad 7-, 22 m, Erstbegehung 1970 Hans-Peter Dietrich. Höhen, Lage und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Trifels Klettern \"Neuer Pfeilerweg\" Dietrich 1970 Route"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 22
+  },
+  {
+   "id": "MM_NEU_TRIFELS_ABBA_ZAPPA",
+   "name": "Abba-Zappa",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Peter Kaiser",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Abba-Zappa Einstieg",
+     "lat": 49.19531,
+     "lon": 7.9788,
+     "z": 462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abba-Zappa Stufe 1",
+     "lat": 49.19541,
+     "lon": 7.97877,
+     "z": 472,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abba-Zappa Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 482,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegswand",
+     "von_z": 462,
+     "bis_z": 472,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 472,
+     "bis_z": 482,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: Grad 4+, 20 m, Erstbegehung 1984 Peter Kaiser. Höhen, Lage und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Trifels Klettern \"Abba-Zappa\" Peter Kaiser 1984"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 20
+  },
+  {
+   "id": "MM_NEU_TRIFELS_KLAMOTTE",
+   "name": "Klamotte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Peter Kaiser",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Klamotte Einstieg",
+     "lat": 49.19532,
+     "lon": 7.97888,
+     "z": 462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Klamotte Stufe 1",
+     "lat": 49.19542,
+     "lon": 7.97881,
+     "z": 472,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Klamotte Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 482,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 462,
+     "bis_z": 472,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 472,
+     "bis_z": 482,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: Grad 6, 20 m, Erstbegehung 1984 Peter Kaiser. Höhen, Lage und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Trifels Klettern Route \"Klamotte\" Kaiser 1984 Buntsandstein"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 20
+  },
+  {
+   "id": "MM_NEU_TRIFELS_BAERBELWEG",
+   "name": "Bärbelweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bärbelweg Einstieg",
+     "lat": 49.19529,
+     "lon": 7.97872,
+     "z": 460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bärbelweg Stufe 1",
+     "lat": 49.19541,
+     "lon": 7.97874,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bärbelweg Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 480,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 460,
+     "bis_z": 470,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 470,
+     "bis_z": 480,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: Grad 5- und 20 m. Jahr und Erstbegeher nicht genannt. Höhen, Lage und Art der Kletterei geschätzt.",
+   "gesucht": [
+    "Trifels Klettern \"Bärbelweg\" Route Buntsandstein"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 20
+  },
+  {
+   "id": "MM_NEU_TRIFELS_ZICK_ZACK_WEG",
+   "name": "Zick-Zack-Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zick-Zack-Weg Einstieg",
+     "lat": 49.19545,
+     "lon": 7.97828,
+     "z": 455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zick-Zack-Weg Stufe 1",
+     "lat": 49.19547,
+     "lon": 7.97844,
+     "z": 468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zick-Zack-Weg Stufe 2",
+     "lat": 49.1955,
+     "lon": 7.97859,
+     "z": 482,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zick-Zack-Weg Ausstieg",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "1. Seillänge",
+     "von_z": 455,
+     "bis_z": 468,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "2. Seillänge",
+     "von_z": 468,
+     "bis_z": 482,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    },
+    {
+     "name": "3. Seillänge zum Gipfel",
+     "von_z": 482,
+     "bis_z": 495,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/trifels"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/trifels",
+    "https://www.summitpost.org/view_object.php?object_id=154253"
+   ],
+   "offen": "Belegt: Grad 6 und drei Seillängen. Jahr und Erstbegeher nicht genannt. Höhen, Lage und Art der Kletterei geschätzt, der Zickzack ist aus dem Namen abgeleitet.",
+   "gesucht": [
+    "Trifels \"Zick-Zack-Weg\" Klettern Burgfelsen Route"
+   ],
+   "endet_unter_gipfel": false,
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_TRIFELSFELSEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (durch die Burg über die kleine Brücke)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Burg",
+     "lat": 49.19444,
+     "lon": 7.98001,
+     "z": 384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Burgeingang",
+     "lat": 49.19545,
+     "lon": 7.9793,
+     "z": 478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trifelsfelsen über die kleine Brücke",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Parkplatz zur Burg",
+     "von_z": 384,
+     "bis_z": 478,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=154253"
+    },
+    {
+     "name": "Durch die Burg und über die Brücke auf den Felsen",
+     "von_z": 478,
+     "bis_z": 495,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=154253"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=154253",
+    "https://www.thecrag.com/de/klettern/germany/trifels"
+   ],
+   "offen": "Belegt: Von der Burg führt ein Weg über eine kleine Brücke auf den Felsen. Die Burg kostet Eintritt. Wegpunkte geschätzt.",
+   "gesucht": [],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TRIFELSFELSEN_ABSTIEG",
+   "name": "Abstieg durch die Burg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Burg",
+     "lat": 49.19444,
+     "lon": 7.98001,
+     "z": 384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Burgeingang",
+     "lat": 49.19545,
+     "lon": 7.9793,
+     "z": 478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trifelsfelsen über die kleine Brücke",
+     "lat": 49.19552,
+     "lon": 7.97875,
+     "z": 495,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Parkplatz zur Burg",
+     "von_z": 384,
+     "bis_z": 478,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=154253"
+    },
+    {
+     "name": "Durch die Burg und über die Brücke auf den Felsen",
+     "von_z": 478,
+     "bis_z": 495,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=154253"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=154253",
+    "https://www.thecrag.com/de/klettern/germany/trifels"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, von oben nach unten.",
+   "gesucht": [],
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_TRIFELSFELSEN_LEICHTESTER_WEG"
+  }
+ ]
+}

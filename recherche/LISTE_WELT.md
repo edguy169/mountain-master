@@ -547,7 +547,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 193.1 Pfälzer Felsenland (3 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Trifelsfelsen, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Trifelsfelsen.json`
+- [x] Trifelsfelsen, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Trifelsfelsen.json`
 - [ ] Asselstein, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Asselstein.json`
 - [ ] Teufelstisch, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Teufelstisch.json`
 
