@@ -107,7 +107,7 @@ public static class TeamsMiteinanderTests
         static string Bild(Spielkern k) => Ohne(JsonSerializer.Serialize(k.Speicherstand())); int kb = 0; var hatte = new HashSet<string>();
         Spielkern Baue(int i) { var k = TeamHilfe.Kern(1990, 9 + i); k.Wuerfel.Seed($"speichern|{i}"); var tag = GuterTag(k, new DateOnly(1990, 7, 1)); if (i > 0) Spieler(k, Mittellegi, tag, 3, 7, i == 1 ? Spielweise.BeiGefahr : Spielweise.Ueberspringen, Neutral); k.BeginneMitAnderen(tag); for (int j = 0; j < 10; j++) { var l = Leute(k, 2, 5 + j % 4, Neutral); k.LegeTeamAn(l, j % 3 == 0 ? Nordwand : Mittellegi, tag, beginn: Um(tag, 3 + j * .05)); if (j > 0) MoegenSich(k, l, l.Select(n => n - 2), 85); if (i == 1) MoegenSich(k, l, k.Bergtour!.Gruppen[0].Leute.Select(m => m.Nummer), 85); } return k; }
         void Weiter(Spielkern k, int schritte, DateTime ende) { while (schritte-- > 0) { if (k.Gemeinschaft!.Frage is not null) k.Gemeinschaft.Antworte(true); else if (k.Bergtour?.Frage is { } f) k.Bergtour.Antworte(f.Rat.Nr); else if (k.Bergtour?.Notfrage is { } n) k.Bergtour.AntworteNotfall(n.Rat); else if (!k.SchrittAmBerg(ende) && !(k.Gemeinschaft.Frage is not null || k.Bergtour?.Frage is not null || k.Bergtour?.Notfrage is not null)) return; } }
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < 3 || i < 7 && !hatte.Contains("am Seil"); i++)
         {
             using var k = Baue(i); var ende = Um(k.Gemeinschaft!.Heute, 40); if (i == 2) { Weiter(k, 60, ende); k.Koerperregeln.Verletze(k.Gemeinschaft.Teams.First(t => t.Art == Teamart.Eigen && t.AmBerg).Leute.First().Koerper, Zustandsart.Beinbruch, Stufe.Schwer); }
             for (int punkt = 0; punkt < 3; punkt++)

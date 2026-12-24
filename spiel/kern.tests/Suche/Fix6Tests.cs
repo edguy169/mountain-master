@@ -96,8 +96,9 @@ public static class Fix6Tests
     [Pruefung("test")]
     public static void Fund_4_Tod_beim_Bauen_steht_da()
     {
-        using var l = NotfalltourTests.Eiger(3, 3, zelt: true); var g = l.Gruppe; Ist.Wahr(!l.Tour.Fertig, "sie sind am Berg"); Setze(g, "Jetzt", g.Jetzt.Date.AddHours(22)); Setze(g, "Gebaut", false); NotfalltourTests.Bricht(l, 1, Stufe.SehrSchwer); var m = g.Leute[1]; Setze(m.Koerper, "Durchgehalten", .9999); Ist.Wahr(m.Lebt, "noch lebt er");
-        Rufe(l.Tour, "Ruhe", g, 1.0, true, false); Ist.Wahr(!m.Lebt, "er stirbt dabei"); Ist.Wahr(l.Tour.Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot), "das steht im Verlauf"); Ist.Wahr(l.Tour.Ereignisse.Any(e => e.Kennung == "berg.tot" && e.Beteiligte.Contains(m.Nummer)), "und wird erzählt");
+        NotfalltourTests.Lage? da = null; for (int s = 1; s <= 12 && da is null; s++) { var x = NotfalltourTests.Eiger(s, 3, stelle: .1 + .05 * s, zelt: true); Setze(x.Gruppe, "Jetzt", x.Gruppe.Jetzt.Date.AddHours(20)); if (!x.Tour.Fertig && (double)((System.Runtime.CompilerServices.ITuple)Rufe(x.Tour.V, "Nachtlager", x.Gruppe.Lebende.ToList(), x.Gruppe.Feld, true, x.Gruppe.Jetzt)!)[2]! > .2) da = x; else x.Dispose(); }
+        using var l = da ?? throw new PruefungFehlt("nirgends muss etwas gebaut werden"); var g = l.Gruppe; Setze(g, "Gebaut", false); NotfalltourTests.Bricht(l, 1, Stufe.SehrSchwer); var m = g.Leute[1]; Setze(m.Koerper, "Durchgehalten", .9999); Ist.Wahr(m.Lebt, "noch lebt er");
+        Rufe(l.Tour, "Ruhe", g, .2, true, false); Ist.Wahr(!m.Lebt, "er stirbt dabei"); Ist.Wahr(l.Tour.Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot), "das steht im Verlauf"); Ist.Wahr(l.Tour.Ereignisse.Any(e => e.Kennung == "berg.tot" && e.Beteiligte.Contains(m.Nummer)), "und wird erzählt");
     }
 
     /// <summary>Fund 5: Jede Sauerstoffflasche gibt es nur einmal, im Lager oder am Körper. Wer abends im Lager ist, hat seine abgelegt.</summary>
