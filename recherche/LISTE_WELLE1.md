@@ -296,7 +296,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 - [x] Mount Deborah (3761 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DEBORAH.json`
 - [x] Mount Hayes (4216 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HAYES.json`
-- [ ] Mount Moffit (3969 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT.json`
+- [x] Mount Moffit (3969 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT.json`
 
 ## Stück 12.1 Alaska Range, Mount Russell (1 Ziele, 3 Einträge)
 

@@ -1,0 +1,1537 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT",
+ "name": "Mount Moffit",
+ "hoehe": 3969,
+ "lat": 63.56833,
+ "lon": -146.39861,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Granit, auf dem unteren Teil mäßiger Fels, dazu Diorit, leichter aber loser (AAJ 2007)",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+  },
+  {
+   "was": "Nordostgrat",
+   "gestein": "brüchiger Schiefer an den unteren Gratflanken, fester Gneis an den Türmen (AAJ 2026)",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Moffit",
+   "lat": 63.56833,
+   "lon": -146.39861,
+   "z": 3969,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Moffit"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+   "lat": 63.612,
+   "lon": -146.435,
+   "z": 1453,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+   "lat": 63.5815,
+   "lon": -146.43,
+   "z": 2957,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+   "lat": 63.5905,
+   "lon": -146.434,
+   "z": 2469,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel am Fuß des Westgrats (Lage und Höhe aus dem Gitter)",
+   "lat": 63.5305,
+   "lon": -146.531,
+   "z": 2792,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach Wikipedia (63 34 06 N, 146 23 55 W), Höhe 3.969 m (Liste und AAJ), das Höhengitter zeigt 3.963 m. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
+ "bemerkung_fehlend": "Die Liste führt drei Routen. Nur der Nordwestgrat (1942) ist als Route belegt, er ist auch der Weg der Erstbesteigung. Für einen Westgrat und eine Südwand gibt es in keiner gelesenen Quelle eine Begehung, beide Einträge sind rein aus dem Höhengitter geschätzt. Neu gefunden sind die Nordwand Miller-Teale 1989, die Entropy Wall 2006, Longing for Light 2020 (endet auf dem Nordostgrat unter dem Gipfel) und die Enthalpy Ridge 2025. Nicht eingetragen ist der Versuch am Nordostgrat von Brown, Tobin und Thrasher 2006 (Tok Air Service, ohne Ergebnis). Nicht lesbar oder nicht gefunden waren ein Bericht über die erste Winterbesteigung 1996, der volle Bericht der Miller-Teale-Route und Berichte über die zweite bis vierte Besteigung des Nordwestgrats außer 1975. Das Gestein ist in den Berichten nur für die Nordwand und den Nordostgrat benannt.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestgrat, auch Westlicher Nordgrat (1942)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1942,
+   "erstbegeher": "Benjamin Ferris und William Shand (12. August 1942), Sterling Hendricks war am 11. August abgereist, Wikipedia nennt alle drei als Erstbesteiger",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alaska Grade 4, AI3, 600 Fuß Eiswand von 65 Grad",
+   "grad_uiaa": "Eis 5, Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+     "lat": 63.612,
+     "lon": -146.435,
+     "z": 1453,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+     "lat": 63.5905,
+     "lon": -146.434,
+     "z": 2469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+     "lat": 63.5815,
+     "lon": -146.43,
+     "z": 2957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Bergschrund unter der Eiswand (Höhe geschätzt)",
+     "lat": 63.58,
+     "lon": -146.428,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberende der Eiswand von rund 600 Fuß (Höhe geschätzt)",
+     "lat": 63.578,
+     "lon": -146.425,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Plateau nach den Gendarmen (Höhe geschätzt)",
+     "lat": 63.574,
+     "lon": -146.417,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneebedeckter Geröllrücken vom Basislager auf 5.000 Fuß bis 7.500 Fuß",
+     "von_z": 1453,
+     "bis_z": 2286,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Vergletscherter Grat zur Schulter auf 8.100 Fuß und zum Hochlager auf 9.700 Fuß, darüber zu steil für Zelte",
+     "von_z": 2286,
+     "bis_z": 3050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Unterer Bergschrund, im Abstieg abgeseilt",
+     "von_z": 3050,
+     "bis_z": 3090,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Blaueis mit dünner Kruste, Traverse von rund 65 Grad, danach überhängender Schrund und Eiswand von rund 600 Fuß, rund 40 Stufen geschlagen, 200 Fuß Seil zurückgelassen",
+     "von_z": 3090,
+     "bis_z": 3250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Schmaler Grat von rund 500 Fuß mit Schnee und Felsgendarmen und Wechten, ein Gendarm ohne Umgehung",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Wechtengrat zum Doppelgipfel, höherer Ostgipfel, Gipfelfläche mit Spalte",
+     "von_z": 3500,
+     "bis_z": 3969,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194233500",
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-mount-moffit-northwest-ridge-1975/",
+    "https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "offen": "Belegt durch Ferris im AAJ 1942 (Basislager 4.750 Fuß am Fuß des Blitz-Grats, 11. August Schulter auf 8.100 Fuß nach vier Stunden, Lager auf 9.700 Fuß zwischen Seracs, 12. August Aufbruch 5 Uhr, Bergschrund angeseilt, Blaueis, Traverse von rund 65 Grad, überhängender Schrund, rund 600 Fuß Wand in drei Stunden mit rund 40 Stufen, Grat von rund 500 Fuß mit Gendarmen und Wechten, Gipfel 13.30 Uhr, Abstieg mit Abseilen am Schrund, Lager 17 Uhr) und durch Tok Air Service (Landung auf dem Trident-Gletscher, rund 8 Meilen talwärts zum Fuß des Grats, Klettern beginnt auf 5.000 Fuß, Lager auf 9.700 bis 10.000 Fuß, Schlüsselstelle 600 Fuß Schnee und Eis von 65 Grad, Abstieg wie der Aufstieg mit Wegmarken). Der Ferris-Bericht nennt den Berg nicht mit Namen (rund 13.000 Fuß, zehn Meilen östlich des Hayes), die Zuordnung folgt Wikipedia und dem AAJ 1977. Die Höhen des Bergschrunds, der Wand und der Gendarmen sind geschätzt, ebenso die Gipfelhöhe nach der Wegbeschreibung (Aneroid 13.200 Fuß, Karte 12.800 Fuß). Zweite Besteigung 1975 (Sallee, Buchanan, Jennings und Irving, Lager auf 7.000 und 9.800 Fuß, Fixseile an einer Wand von 600 Fuß und am Grat, Gipfel am 29. Juli), erste Winterbesteigung 1996 (Waitman, Litzo). Die Gruppe von 1942 ließ ein Fixseil zurück, deshalb Rang 3. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Mount Moffit Tok Air Service eastern Alaska Range",
+    "Abruf https://publications.americanalpineclub.org/articles/12194233500",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-mount-moffit-northwest-ridge-1975/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_MOUNT_MOFFIT_WEST_RIDGE",
+   "name": "Westgrat (Südwestgrat, keine Begehung belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Namen unbekannt, keine Begehung in den gelesenen Quellen belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung",
+   "grad_uiaa": "Fels 3, Eis 3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel am Fuß des Westgrats (Lage und Höhe aus dem Gitter)",
+     "lat": 63.5305,
+     "lon": -146.531,
+     "z": 2792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf rund 3.000 m (Lage aus dem Gitter)",
+     "lat": 63.5555,
+     "lon": -146.464,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf rund 3.400 m (Lage aus dem Gitter)",
+     "lat": 63.564,
+     "lon": -146.427,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf rund 3.800 m (Lage aus dem Gitter)",
+     "lat": 63.5675,
+     "lon": -146.415,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westgrat vom Sattel aufwärts, überwechtet",
+     "von_z": 2792,
+     "bis_z": 3000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    },
+    {
+     "name": "Mittlerer Westgrat, Felsstufen mit Schnee und Eis",
+     "von_z": 3000,
+     "bis_z": 3400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    },
+    {
+     "name": "Oberer Westgrat zum Gipfelaufbau",
+     "von_z": 3400,
+     "bis_z": 3800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3800,
+     "bis_z": 3969,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/",
+    "https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "offen": "Dieser Eintrag ist rein geschätzt. Tok Air Service nennt als einzige Route auf der Westseite den Nordwestgrat, keine gelesene Quelle nennt eine Begehung eines Westgrats oder Südwestgrats. Nur der AAJ-Bericht über die Entropy Wall erwähnt, dass die Seilschaft beim Abstieg zuerst fälschlich auf den Südwestgrat kam und zurückging, der Grat ist also bekannt, aber nicht als Route beschrieben. Verlauf aus dem Höhengitter (Sattel auf rund 2.790 m, Westgrat zum Gipfel), die Abschnitte sind Annahmen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Mount Moffit Alaska Range first ascent route",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "ROUTE_MOUNT_MOFFIT_SOUTH_FACE",
+   "name": "Südseite (keine Begehung belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Namen unbekannt, keine Begehung in den gelesenen Quellen belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung",
+   "grad_uiaa": "Fels 3, Eis 3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher am Fuß der Südseite (Lage und Höhe aus dem Gitter)",
+     "lat": 63.505,
+     "lon": -146.395,
+     "z": 1766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite auf rund 2.300 m (Lage aus dem Gitter)",
+     "lat": 63.521,
+     "lon": -146.394,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite auf rund 2.900 m (Lage aus dem Gitter)",
+     "lat": 63.525,
+     "lon": -146.389,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseite auf rund 3.500 m (Lage aus dem Gitter)",
+     "lat": 63.563,
+     "lon": -146.391,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hänge am Fuß der Südseite",
+     "von_z": 1766,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    },
+    {
+     "name": "Steile Südwand mit Schnee und Eis",
+     "von_z": 2900,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    },
+    {
+     "name": "Obere Südwand zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 3969,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://en.wikipedia.org/wiki/Mount_Moffit",
+    "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+   ],
+   "offen": "Dieser Eintrag ist rein geschätzt. Keine gelesene Quelle nennt eine Südwand oder eine Route auf der Südseite des Moffit (Tok Air Service nennt nur Nordwestgrat und Nordwand, die Seite von Wikipedia hat ein Foto von Süden). Verlauf aus dem Höhengitter, die Abschnitte sind Annahmen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Mount Moffit Alaska Range first ascent route",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Moffit",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/",
+    "Treffer https://mountainfieldguide.com/mount-moffit/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_MOUNT_MOFFIT_NORTH_FACE_MILLER_TEALE",
+   "name": "Nordwand, Miller-Teale-Route über den Eisfall rechts der Felswand (1989)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Brian Teale und Harvey Miller (1989, nicht gemeldet)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 4, VI AI4, mehr als dreißig Seillängen von 100 m",
+   "grad_uiaa": "Eis 6",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Nordwand auf dem Gletscherspur (2.300 m unter dem Gipfel, Lage aus dem Gitter)",
+     "lat": 63.607,
+     "lon": -146.385,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des gefrorenen Wasserfalls der Nordwand (Höhe geschätzt)",
+     "lat": 63.589,
+     "lon": -146.376,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld unter den Seracs der Nordwand (Höhe geschätzt)",
+     "lat": 63.578,
+     "lon": -146.381,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eishänge der Nordwand (Höhe geschätzt)",
+     "lat": 63.5705,
+     "lon": -146.391,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, gefrorener Wasserfall, rund ein Drittel der Wand",
+     "von_z": 1670,
+     "bis_z": 2440,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Eisrinnen und Eisfelder, rechts niedrigere Neigung unter den Seracs, über einen Tag unter Seracs",
+     "von_z": 2440,
+     "bis_z": 3100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Obere Eishänge unter dem Gipfelkamm",
+     "von_z": 3100,
+     "bis_z": 3750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3750,
+     "bis_z": 3969,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "https://alpinist.com/climbing-notes/mt-moffit/",
+    "https://alpinist.com/?p=56906",
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch Jed Brown im AAJ 2007 (erste Route auf der Nordwand, 2.300 m Eislinie rechts der zentralen Felswand, unteres Drittel gefrorener Wasserfall, oben links dauerhaft steiles Eis und Mixed oder rechts flacheres Eis unter Seracs, die beiden gingen rechts und verbrachten mehr als einen Tag unter den Seracs, nicht gemeldet) und die Bildunterschrift bei Alpinist (Alaska Grade 4, VI AI4, über dreißig Seillängen von 100 m, Harvey und Teale 1989). Tok Air Service nennt Teales Route einen Alleingang, das widerspricht den anderen Quellen. Der Abstieg ist nicht beschrieben, üblich ist der Nordwestgrat. Wandhöhen sind aus der Angabe 2.300 m und dem Gitter abgeleitet, die Abschnitte geschätzt. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Mount Moffit Tok Air Service eastern Alaska Range",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "Abruf https://alpinist.com/climbing-notes/mt-moffit/",
+    "Treffer https://alpinist.com/?p=56906",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_MOUNT_MOFFIT_ENTROPY_WALL",
+   "name": "Entropy Wall, direkte Nordwand (2006)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": "Jed Brown und Colin Haley (Anfang Juli 2006, nach Alpinist 10. bis 13. Juli)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A2 WI4+, 2.300 bis 2.400 m",
+   "grad_uiaa": "Fels 6, Eis 6",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Entropy Wall (Lage aus dem Gitter)",
+     "lat": 63.608,
+     "lon": -146.4,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Eisfeld der Entropy Wall (Höhe geschätzt)",
+     "lat": 63.603,
+     "lon": -146.391,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak auf dem Granitpfeiler (Höhe geschätzt)",
+     "lat": 63.594,
+     "lon": -146.379,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak in der Schneepilzhöhle unter dem Dach (Höhe geschätzt)",
+     "lat": 63.584,
+     "lon": -146.377,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Eisfeld der Entropy Wall (Höhe geschätzt)",
+     "lat": 63.5815,
+     "lon": -146.378,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandoberkante der Entropy Wall (Höhe geschätzt)",
+     "lat": 63.5785,
+     "lon": -146.381,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Gipfel, Schneeband zum Biwak (Höhe geschätzt)",
+     "lat": 63.5725,
+     "lon": -146.387,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Granitwand bis zum unteren Eisfeld, freie Kletterei an mäßigem Fels und Hakentechnik am festen Granit",
+     "von_z": 1670,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Unteres Eisfeld",
+     "von_z": 2050,
+     "bis_z": 2150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Steiler Kamin zu kleinen Absätzen und zum ersten Biwak",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "19 Seillängen am ersten Tag, sechs weitere am zweiten Tag, meist Hakentechnik an gutem Granit bis zum Schneepilz Biwak unter dem Dach",
+     "von_z": 2300,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Dach von vier Metern mit dünnem Handriss in Hakentechnik, erster Sturz von Colin Haley",
+     "von_z": 2650,
+     "bis_z": 2700,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 0,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "von_z": 2700,
+     "bis_z": 2820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Gemischter Kopf mit Schneeschlitz, Granitkamin, hängendem Band und WI4+ Eis, rund 250 m Eis und Mixed",
+     "von_z": 2820,
+     "bis_z": 3070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    },
+    {
+     "name": "Eishänge zum Gipfel, ein paar hundert Meter, Biwak auf einem Schneeband, Gipfel im Sturm",
+     "von_z": 3070,
+     "bis_z": 3969,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "https://alpinist.com/climbing-notes/mt-moffit/",
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://alpinist.com/?p=56906"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch Jed Brown im AAJ 2007 und seinen Bericht bei Alpinist (Flug am 4. Juli, 19 Seillängen am ersten Tag, Biwak auf einem Granitpfeiler, sechs weitere Längen zum Schneepilz Biwak unter dem Dach, am dritten Tag Hakentechnik zum oberen Eisfeld, gemischter Kopf mit WI4+, Gipfel im Schneesturm, Abstieg zuerst fälschlich über den Südwestgrat, dann zurück und über den Nordwestgrat, 38 Stunden zurück zum Lager) und durch Tok Air Service (rund 1.400 m Wand in 35 Seillängen und 900 m Schnee und Eis darüber, zwei Biwaks an der Wand). Die Quellen widersprechen sich bei den Daten (AAJ Wand am 9. Juli, Alpinist 10. bis 13. Juli) und bei der Länge (2.300 m und 2.400 m). Die Höhen der Biwaks und Eisfelder sind aus Tok Air Service (Wand 1.400 m, danach 900 m Schnee und Eis) und dem Gitter geschätzt. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Mount Moffit Tok Air Service eastern Alaska Range",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "Abruf https://alpinist.com/climbing-notes/mt-moffit/",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Treffer https://alpinist.com/?p=56906"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_MOUNT_MOFFIT_LONGING_FOR_LIGHT",
+   "name": "Longing for Light, Nordseite der Nordostschulter (2020)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2020,
+   "erstbegeher": "Alex Hansen, Benjamin Lieber und Austin Schmitz (13. Oktober 2020, erster Versuch zwei Tage davor)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI5 R, 700 bis 800 m",
+   "grad_uiaa": "Eis 6",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Talboden am Trident-Gletscher (Höhe geschätzt)",
+     "lat": 63.6035,
+     "lon": -146.365,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerinnen unter dem Steileis (Höhe geschätzt)",
+     "lat": 63.5965,
+     "lon": -146.37,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steileis unter dem Rücken (Höhe geschätzt)",
+     "lat": 63.59,
+     "lon": -146.373,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordostgrat (8.400 Fuß, Lage aus dem Gitter)",
+     "lat": 63.587,
+     "lon": -146.371,
+     "z": 2560,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinnen vom Talboden",
+     "von_z": 1760,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/peak-9630-dewilde-style-mt-moffit-longing-for-light/"
+    },
+    {
+     "name": "Steiles Eis, die schweren Seillängen am Seil gesichert",
+     "von_z": 2100,
+     "bis_z": 2400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/peak-9630-dewilde-style-mt-moffit-longing-for-light/"
+    },
+    {
+     "name": "Steilerer Schnee nahe dem Kamm bis zum Ausstieg auf den Nordostgrat",
+     "von_z": 2400,
+     "bis_z": 2560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/peak-9630-dewilde-style-mt-moffit-longing-for-light/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/peak-9630-dewilde-style-mt-moffit-longing-for-light/",
+    "https://www.planetmountain.com/en/news/alpinism/alaska-autumn-nets-two-big-new-climbs-in-hayes-range.html",
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den AAJ-Bericht von 2021 und Planet Mountain (Landung am Trident-Gletscher, Schneerinnen, Steileis und steilerer Schnee nahe dem Kamm, im Wechsel gleichzeitig geklettert und gesichert, 17 Seillängen abgeseilt, Ende tief in der Nacht, Ausstieg auf den Nordostgrat auf rund 8.400 Fuß, der Gipfel wurde absichtlich nicht mehr erstiegen). Länge nach dem AAJ 800 m, nach Planet Mountain 700 m. Planet Mountain nennt die Linie links an der Nordwand, der AAJ stellt sie links der Entropy Wall und der Miller-Teale-Route dar, sie endet aber auf dem Nordostgrat, im Gitter liegt der Ausstieg deshalb auf der Ostseite der Nordwand, die Lage ist geschätzt. Die Route endet auf 2.560 m, weit unter dem Gipfel. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Abruf https://americanalpineclub.org/publications/aaj/peak-9630-dewilde-style-mt-moffit-longing-for-light/",
+    "Treffer https://www.planetmountain.com/en/news/alpinism/alaska-autumn-nets-two-big-new-climbs-in-hayes-range.html",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_MOFFIT_ENTHALPY_RIDGE",
+   "name": "Enthalpy Ridge, Nordostgrat (2025)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": "Dane Steadman und Cody Winckler (April 2025, drei Tage)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung im Bericht, rund 2.600 m Höhengewinn",
+   "grad_uiaa": "Fels 5, Eis 4",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gratfuß am unteren Trident-Gletscher (Lage aus dem Gitter, 2.600 m unter dem Gipfel)",
+     "lat": 63.625,
+     "lon": -146.375,
+     "z": 1368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm, Zelt auf dem Turm (Höhe geschätzt)",
+     "lat": 63.5955,
+     "lon": -146.37,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Türme (Höhe geschätzt)",
+     "lat": 63.585,
+     "lon": -146.375,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak auf dem Grat (Höhe geschätzt)",
+     "lat": 63.5775,
+     "lon": -146.377,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneemulde unter dem Gipfel, Biwak der Gipfelnacht (Höhe geschätzt)",
+     "lat": 63.571,
+     "lon": -146.394,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Gratflanken aus brüchigem Schiefer",
+     "von_z": 1368,
+     "bis_z": 2150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+    },
+    {
+     "name": "Erster Turm, gleichzeitig geklettert, Zelt auf dem Turm",
+     "von_z": 2150,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+    },
+    {
+     "name": "Rund eine Meile Türme aus festem Gneis, der zweite Turm der größte, Umgehung auf der Ostseite",
+     "von_z": 2600,
+     "bis_z": 3000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+    },
+    {
+     "name": "Hängegletscher, Seracs und Bergschrund über den Türmen",
+     "von_z": 3000,
+     "bis_z": 3600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+    },
+    {
+     "name": "Oberer Grat zur Schneemulde unter dem Gipfel, Gipfelnacht",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3850,
+     "bis_z": 3969,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/",
+    "https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt durch den AAJ-Bericht von Dane Steadman (April 2025, rund 2.600 m bis zum Gipfel, auf dem unteren Teil brüchiger Schiefer, in der Mitte rund eine Meile Türme aus festem Gneis mit Umgehungsbändern auf der Ostseite, darüber Hängegletscher, Seracs und Bergschrund, gleichzeitig geklettert, drei Biwaks, Gipfel um 19 Uhr, Abstieg über den Nordwestgrat in rund neun Stunden). Der Bericht nennt keine Grade, keine Seillängen und keine Höhen der Lager, alle Abschnitte sind geschätzt. Der Bericht nennt den Nordwestgrat die Route der Erstbesteigung von 1941, die anderen Quellen nennen 1942. Brown nannte den Nordostgrat 2007 noch unbegangen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_MOUNT_MOFFIT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 4, AI3, 600 Fuß Eiswand von 65 Grad",
+   "grad_uiaa": "Eis 5, Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+     "lat": 63.612,
+     "lon": -146.435,
+     "z": 1453,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+     "lat": 63.5905,
+     "lon": -146.434,
+     "z": 2469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+     "lat": 63.5815,
+     "lon": -146.43,
+     "z": 2957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Bergschrund unter der Eiswand (Höhe geschätzt)",
+     "lat": 63.58,
+     "lon": -146.428,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberende der Eiswand von rund 600 Fuß (Höhe geschätzt)",
+     "lat": 63.578,
+     "lon": -146.425,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Plateau nach den Gendarmen (Höhe geschätzt)",
+     "lat": 63.574,
+     "lon": -146.417,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneebedeckter Geröllrücken vom Basislager auf 5.000 Fuß bis 7.500 Fuß",
+     "von_z": 1453,
+     "bis_z": 2286,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Vergletscherter Grat zur Schulter auf 8.100 Fuß und zum Hochlager auf 9.700 Fuß, darüber zu steil für Zelte",
+     "von_z": 2286,
+     "bis_z": 3050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Unterer Bergschrund, im Abstieg abgeseilt",
+     "von_z": 3050,
+     "bis_z": 3090,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Blaueis mit dünner Kruste, Traverse von rund 65 Grad, danach überhängender Schrund und Eiswand von rund 600 Fuß, rund 40 Stufen geschlagen, 200 Fuß Seil zurückgelassen",
+     "von_z": 3090,
+     "bis_z": 3250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Schmaler Grat von rund 500 Fuß mit Schnee und Felsgendarmen und Wechten, ein Gendarm ohne Umgehung",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Wechtengrat zum Doppelgipfel, höherer Ostgipfel, Gipfelfläche mit Spalte",
+     "von_z": 3500,
+     "bis_z": 3969,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194233500",
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-mount-moffit-northwest-ridge-1975/",
+    "https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "offen": "Als leichtester Weg gilt der Nordwestgrat, Wikipedia nennt ihn den Normalweg (Alaska Grade 4, ernst, stark überwechtet). Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mount Moffit Tok Air Service eastern Alaska Range",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Moffit",
+    "Treffer https://cavac.at/cavacopedia/Mount%20Moffit"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_MOFFIT_ABSTIEG",
+   "name": "Üblicher Abstieg, Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 4, AI3, 600 Fuß Eiswand von 65 Grad",
+   "grad_uiaa": "Eis 5, Fels 3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+     "lat": 63.612,
+     "lon": -146.435,
+     "z": 1453,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+     "lat": 63.5905,
+     "lon": -146.434,
+     "z": 2469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+     "lat": 63.5815,
+     "lon": -146.43,
+     "z": 2957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Bergschrund unter der Eiswand (Höhe geschätzt)",
+     "lat": 63.58,
+     "lon": -146.428,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberende der Eiswand von rund 600 Fuß (Höhe geschätzt)",
+     "lat": 63.578,
+     "lon": -146.425,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Plateau nach den Gendarmen (Höhe geschätzt)",
+     "lat": 63.574,
+     "lon": -146.417,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Moffit",
+     "lat": 63.56833,
+     "lon": -146.39861,
+     "z": 3969,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneebedeckter Geröllrücken vom Basislager auf 5.000 Fuß bis 7.500 Fuß",
+     "von_z": 1453,
+     "bis_z": 2286,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Vergletscherter Grat zur Schulter auf 8.100 Fuß und zum Hochlager auf 9.700 Fuß, darüber zu steil für Zelte",
+     "von_z": 2286,
+     "bis_z": 3050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Unterer Bergschrund, im Abstieg abgeseilt",
+     "von_z": 3050,
+     "bis_z": 3090,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Blaueis mit dünner Kruste, Traverse von rund 65 Grad, danach überhängender Schrund und Eiswand von rund 600 Fuß, rund 40 Stufen geschlagen, 200 Fuß Seil zurückgelassen",
+     "von_z": 3090,
+     "bis_z": 3250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Schmaler Grat von rund 500 Fuß mit Schnee und Felsgendarmen und Wechten, ein Gendarm ohne Umgehung",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    },
+    {
+     "name": "Wechtengrat zum Doppelgipfel, höherer Ostgipfel, Gipfelfläche mit Spalte",
+     "von_z": 3500,
+     "bis_z": 3969,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194233500",
+    "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-mount-moffit-northwest-ridge-1975/",
+    "https://en.wikipedia.org/wiki/Mount_Moffit"
+   ],
+   "offen": "Tok Air Service empfiehlt den Abstieg auf dem Weg des Aufstiegs mit Wegmarken. Die Seilschaften von 2006 (Entropy Wall) und 2025 (Enthalpy Ridge) stiegen über den Nordwestgrat ab, die Gruppe von 1942 seilte am Bergschrund ab. Wegpunkte in Aufstiegsrichtung. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. ",
+   "gesucht": [
+    "Mount Moffit Alaska Range first ascent route",
+    "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
+    "Abruf https://tokairservice.com/eastern-alaska-range/mount-moffit",
+    "Abruf https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
+    "Abruf https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
