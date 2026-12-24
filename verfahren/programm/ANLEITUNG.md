@@ -121,6 +121,7 @@ Wie ein Schalter genau aussieht, steht am Anfang der Datei, die ihn liest: `grep
 Vorlagen mit Umrissen und Routen: `landschaft/g8/konfig/massiv_152.json` (Granit, einzeln stehende Türme) und `massiv_148.json` (Sandsteinwände). Erklärt sind alle Schalter in `klettergarten.py`.
 1. `python3 neu.py STUECK` legt die Konfig an: je Recherchedatei ein Fels mit Nullpunkt, alle Routen unter `linien`, dazu die feinste freie Höhenquelle unter `scan_quellen`. Alle Koordinaten sind Meter vom Nullpunkt (Ost, Nord).
 2. `python3 kletter.py KARTE karte FELS aus.jpg 150` zeigt den Laserscan von oben mit Meternetz, Landkarte und Wegpunkten. Liegt der Fels woanders, `nullpunkt` ändern (auch `gipfel` lat, lon). `kletter.py KARTE osm FELS 300` nennt Felsen und Kletterpunkte der Landkarte.
+   **Schnell und als Regelfall:** `python3 kletter.py KARTE rechnen` rechnet Umriss, Oberkante, Gipfel und Lage aller Routen selbst. Schritt 2 bis 4 von Hand nur, wo das Ergebnis falsch ist.
 3. `fuss` (Fußlinie, der Fels liegt LINKS der Laufrichtung) und `oben` (je Fußpunkt ein Punkt an der Oberkante) eintragen, bei freien Türmen `rund`. Hat ein Fels mehrere Wände: `teile`. Mit `karte` und `netz` ansehen, bis die Säulen sauber von unten nach oben laufen und sich nicht kreuzen.
 4. Je Route `bei` (Meter vom Nullpunkt, ein Punkt genügt meist) unter `linien`.
 5. `kletter.py KARTE wege NAME=LON,LAT|LON,LAT` und die Namen in `wege_zwischen` eintragen. Alle Felsen einer Karte müssen am Ende ein zusammenhängendes Stück sein.
