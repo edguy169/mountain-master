@@ -297,7 +297,7 @@ public static class Fix6Tests
 
     // ---- Der Suchlauf selbst ------------------------------------------------------------------------------------------------------------------------------------
 
-    private static void Suche(string art, int ab, int zahl) { for (int nr = ab; nr < ab + zahl; nr++) { var e = Zufallslauf.Einer(art, nr); Ist.Wahr(e.Fehler is null, $"{art} {nr}: {e.Fehler} @ {e.Wo}"); } }
+    private static void Suche(string art, int ab, int zahl) { for (int nr = ab; nr < ab + zahl; nr++) { GC.Collect(); var e = Zufallslauf.Einer(art, nr); Ist.Wahr(e.Fehler is null, $"{art} {nr}: {e.Fehler} @ {e.Wo}"); } }
     /// <summary>Ein kleiner Teil des Suchlaufs. Mehr davon: dotnet run -- zufall expedition --zahl 200.</summary>
     [Pruefung("test")]
     public static void Zufaellige_Expeditionen() => Suche("expedition", 1, 3);

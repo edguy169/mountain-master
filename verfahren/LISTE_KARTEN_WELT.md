@@ -150,10 +150,10 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 203.1 Saint Elias Mountains, Mount Blackburn | 1 | 113 | ArcticDEM 2 m |
 | [x] | 204.1 Saint Elias Mountains, Mount Bona | 1 | 113 | ArcticDEM 2 m |
 | [x] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
-| [ ] | 206.1 Saint Elias Mountains, Mount Vancouver | 1 | 113 | ArcticDEM 2 m |
-| [ ] | 267.1 Wrangell Mountains | 2 | 366 | ArcticDEM 2 m |
+| [x] | 206.1 Saint Elias Mountains, Mount Vancouver | 1 | 113 | ArcticDEM 2 m |
+| [x] | 267.1 Wrangell Mountains | 2 | 366 | ArcticDEM 2 m |
 | [x] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
-| [ ] | 240.1 Baffin Island, Walker Citadel | 2 | 214 | ArcticDEM 2 m |
+| [x] | 240.1 Baffin Island, Walker Citadel | 2 | 214 | ArcticDEM 2 m |
 | [ ] | 241.1 Baffin Island, Scott Island towers | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 270.1 Ellesmere Island, Barbeau Peak | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 271.1 Ellesmere Island, Commonwealth Mountain | 1 | 113 | ArcticDEM 2 m |
@@ -247,7 +247,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 169.1 Verdon Gorge | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [ ] | 179.1 Calanques | 2 | Felsen | IGN Frankreich 1 bis 5 m |
 | [ ] | 189.1 La Pedriza | 1 | Felsen | Copernicus 30 m |
-| [ ] | 248.1 High Atlas, Jebel Toubkal | 2 | 161 | Copernicus 30 m |
+| [x] | 248.1 High Atlas, Jebel Toubkal | 2 | 161 | Copernicus 30 m |
 | [ ] | 249.1 High Atlas, M'Goun | 1 | 113 | Copernicus 30 m |
 
 ## W12 Großbritannien und Skandinavien

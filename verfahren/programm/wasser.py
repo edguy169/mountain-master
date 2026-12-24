@@ -37,6 +37,12 @@ def rechnen(K,A):
                 if not (ufer[b][m].any() or h<=2 or (c[q]>=1e5 and not wueste)):continue
                 b2=tuple(slice(max(0,s.start-k),s.stop+k) for s in b);m2=lab[b2]==q;u=(ndi.distance_transform_edt(~m2)<=k)&(zz[b2]<h+1.5)      # am Rand ist die Fläche durch das Glätten der Höhen schon leicht geneigt
                 W[b2]|=u.astype('u1')
+        import quellen
+        if 'arktis' in quellen.liste(K):      # im ArcticDEM ist das Meer unruhig (Wellen, Eisschollen), völlig eben ist dort nichts: große zusammenhängende Flächen unter 3 m sind Meer
+            m=ndi.binary_opening(zz<3,np.ones((3,3)))
+            if os.path.exists(A+'eis.npy'):m&=~np.load(A+'eis.npy',mmap_mode='r').astype(bool)
+            lab,n=ndi.label(m)
+            if n:c=np.bincount(lab.ravel())*res*res;c[0]=0;W[(c>=1e6)[lab]]=1
         n1=float(W.sum())*res*res/1e6-n0
     f=A+'wasser.%d.npy'%os.getpid();np.save(f,W);os.replace(f,A+'wasser.npy');print('Wasser km²: Umrisse %.2f (dabei %d Ringe aus %d Uferstücken), dazu ebene Flächen %.2f'%(n0,len(R),len(auf),n1),flush=True);return W
 def raster(K,A):

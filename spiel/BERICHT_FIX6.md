@@ -44,7 +44,13 @@ Dazu die 15 verdrehten Stellen, die RED-C bis jetzt als unbemerkt gemeldet hat. 
 
 `dotnet run -- zufall expedition` oder `zufall szenen`, mit `--nr` ein einzelner Lauf, mit `--spur` steht dabei, was er tut. Mit `zwilling-szenen` und `zwilling-expedition` läuft jeder Lauf einmal mit und einmal ohne Laden, beides muss gleich enden.
 
-@@LAUF@@
+| Lauf | Zahl | Abstürze und Widersprüche | Dabei |
+|---|---|---|---|
+| Expeditionen, jede vierte am Everest | 200 | **0** | 919 Mal geladen, 1.000 Etappen Feld für Feld gespielt |
+| Touren in Szenen, Nose, Eiger-Nordwand, Westflanke, teils mit anderen Teams | 200 | **0** | 260 Mal geladen |
+| Mit und ohne Laden | 40 Touren, 16 Expeditionen | **0** | Alle enden gleich |
+
+Geprüft wird dabei nach jedem Tag, dass keine Vorräte unter null fallen, keine Flasche doppelt da ist, der Leiter da ist, jeder Tod gemeldet ist, niemand in zwei Gruppen steht und am Ende keiner vergessen wurde.
 
 ## Vorher und nachher
 
@@ -69,4 +75,6 @@ Ausgedachter Everest aus den Prüfungen, je 60 Expeditionen. Die Werte bleiben f
 
 ## Für andere Chats
 
-@@ANDERE@@
+- **S6:** Nach dem Abbrechen ist die Expedition nicht sofort vorbei, `Expedition.ZiehtAb` ist dann wahr. Die Seite könnte das sagen, etwa mit „Abstieg“ im Kopf. Einen neuen Text habe ich dafür nicht angelegt.
+- **S6 und S4d:** Der neue Knopf im Notfall heißt `Nothandlung.SauerstoffGeben` und kommt von selbst in die Szenen.
+- **WM:** Ausgeloste feste Partner beim Start der Karriere mit `Seilpartner.BeginneFest(a, b)` eintragen.

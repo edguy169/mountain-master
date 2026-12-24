@@ -12,6 +12,9 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 209.1 | Auyuittuq (Thor, Asgard, Odin, Tête Blanche) | 324 | 119.192 | 32, 8 | 40,5 | ja, ja | alle 32 Linien neu gesetzt. Beide Asgard-Türme 250 bis 400 m, Thor 530 m daneben, zwei Routen vertauscht. Liste berichtigt | In der Westwand des Thor fehlt den Höhen ein Stück von 600 mal 400 m, dort ist die Wand geschätzt. Parkhütten fehlen |
 | 204.1 | Mount Bona | 195 | 50.706 | 5, 2 | 8,9 | ja, ja | Einstieg des Südgrats 1,7 km auf der falschen Seite, Landeplatz 1,1 km gerückt | Höhe 5.005 m wie in der Recherche, die 5.044 m der Liste passen nicht zu den Messungen (4.999 m). Alter Vulkan aus Andesit. Grenze im Süden mit zwei schmalen Gletscherzungen |
 | 205.1 | Mount Lucania, Steele und Wood | 593 | 176.757 | 19, 6 | 23,9 | ja, ja | 1 als falsch gemeldet, angesehen, stimmt (nur der Name nennt Norden, die Route kommt von Westen). Linien hat das Programm gelegt, geschätzt | Höhen ArcticDEM, Gipfel 5.238 statt 5.226 m. Granit geschätzt |
+| 267.1 | Mount Sanford und Mount Wrangell | 608 | 107.926 | 7, 4 | 21 | ja, ja | keine, Linien hat das Programm gelegt | Höhen ArcticDEM, Sanford 4.947 statt 4.949 m, Wrangell 4.320 statt 4.317 m. Andesit. Die Ostgrenze läuft gerade über die Eiskuppel des Wrangell, siehe Frage 3 |
+| 240.1 | Walker Citadel und Polar Sun Spire | 133, davon 63 Meer | 41.099 | 7, 2 | 11,6 | ja, ja | Kartenliste lag 21 und 15 km daneben, berichtigt. Drei Nordwandrouten von Hand unter den Turm gelegt | Polar Sun Spire 1.376 statt 1.401 m, Walker Citadel 1.357 m, dafür gibt es drei verschiedene Angaben |
+| 206.1 | Mount Vancouver | 317 | 88.369 | 6, 2 | 12,3 | ja, ja | Kartenliste lag 2,7 km daneben auf dem Good Neighbor Peak, berichtigt | Höhen ArcticDEM, Gipfel 4.798 statt 4.812 m. Schiefer geschätzt, Linien hat das Programm gelegt |
 
 ## Hängt
 
@@ -26,9 +29,11 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | ArcticDEM hat am Logan zwei rechteckige Stücke, die bis 1.000 m falsch liegen | falsche Südwand | neuer Schalter `quelle_ohne`, dort füllt die nächste Quelle. Die Karte Logan ist schon richtig gebaut |
 | `lagen.py gipfel` bricht ab, wenn Gipfel der Landkarte nur teils eine Höhe haben | Gipfel von Hand geprüft | behoben |
 | `lagen.py rechnen` überdeckt von Hand gesetzte Punkte ohne Meldung | gesetzte Lagen gehen verloren | wird umgangen, steht als Hinweis im Auftrag der Agenten |
+| Das Meer ist im ArcticDEM unruhig und wurde Wald und Wiese | falscher Boden in Fjorden | behoben, große Flächen unter 3 m sind jetzt Meer |
 | Für Baffin und Ellesmere fehlten die Gletscherdaten | Karten ohne Eis | die richtigen Gletscherdaten sind eingetragen |
 
 ## Fragen mit Vorschlag
 
 1. **Eigenes Stück für Agdlerussakasit?** Der Berg mit der Thumbnail-Wand steht weit weg von den anderen vier. Vorschlag: ein eigenes kleines Stück anlegen, seine Lage vorher am Höhenmodell prüfen.
 2. **Höhe des Ketil?** Die Liste sagt 1.715 m, Landkarten nennen 2.003 m, gemessen sind 1.747 m. Gebaut ist der Messwert, die Soll-Höhe der Karte ist dafür auf 1.747 gesetzt. Vorschlag: so lassen.
+3. **Mount Wrangell breiter bauen?** Die Karte endet im Osten gerade auf der flachen Eiskuppel, rund 2 km neben dem Gipfel. Vorschlag: so lassen, dort gibt es keine Route.

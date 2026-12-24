@@ -175,10 +175,10 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 203.1 Saint Elias Mountains, Mount Blackburn, 113 km²
 - [x] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
 - [x] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
-- [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
-- [ ] 267.1 Wrangell Mountains, 366 km²
+- [x] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
+- [x] 267.1 Wrangell Mountains, 366 km²
 - [x] 209.1 Baffin Island, Auyuittuq, 519 km²
-- [ ] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
+- [x] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
 - [ ] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
 - [ ] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
 - [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
@@ -271,7 +271,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 169.1 Verdon Gorge, 113 km², Gipfel weit weg: Escalès Wall 2,7 km
 - [ ] 179.1 Calanques, Felsen, Grande Candelle ohne Lage, En-Vau ohne Lage
 - [ ] 189.1 La Pedriza, Felsen, El Yelmo ohne Lage
-- [ ] 248.1 High Atlas, Jebel Toubkal, 161 km²
+- [x] 248.1 High Atlas, Jebel Toubkal, 161 km²
 - [ ] 249.1 High Atlas, M'Goun, 113 km²
 - [x] 56.1 Ben Nevis und Glencoe, 294 km²
 - [ ] 57.1 Central Cairngorms, 175 km²
@@ -323,6 +323,11 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 28.1 Vercors und Chartreuse, Grand Veymont, 157 km²
 - [ ] 29.1 Vercors und Chartreuse, Dent de Crolles, 113 km²
 - [ ] 32.1 Grigna und Resegone, 255 km²
+
+Japan und Huangshan macht seit 00:45 Uhr Liste P (E-Chat), diese Karten hier nicht mehr bauen.
+
+## Liste P, Japan und Huangshan (E-Chat, seit 00:45 Uhr)
+
 - [ ] 40.1 Hida-Gebirge, Hotaka-dake, 204 km², Kita-Hotaka-dake mit Takidani ohne Lage, Byōbu-iwa am Hotaka ohne Lage
 - [ ] 41.1 Hida-Gebirge, Norden, 440 km²
 - [ ] 42.1 Tanigawa-Gebirge, 127 km²

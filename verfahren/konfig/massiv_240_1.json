@@ -1,0 +1,175 @@
+{
+ "nr": 194,
+ "name": "Baffin Island, Walker Citadel",
+ "ordner": "massiv_194_baffin_island_walker_citadel",
+ "stueck": "240.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  194
+ ],
+ "landschaft": "alpen",
+ "grenzen": [
+  70.515,
+  -71.54,
+  70.595,
+  -71.19
+ ],
+ "epsg": 32619,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 4,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 0,
+ "schneegrenze": 900,
+ "hauptwind_grad": 300,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Walker Citadel",
+   "lat": 70.569469,
+   "lon": -71.478326,
+   "z": 1357,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_WALKER_CITADEL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 277 m neben der Recherche, Höhe aus ArcticDEM"
+  },
+  {
+   "name": "Polar Sun Spire",
+   "lat": 70.546787,
+   "lon": -71.24483,
+   "z": 1376,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_POLAR_SUN_SPIRE",
+   "suche_m": 150,
+   "lage": "auf den Turm über dem Fjord gesetzt wie in OpenStreetMap, 1,7 km neben der Recherche, Höhe aus ArcticDEM"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "kachel_km": null,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die Kartenliste lag 21 und 15 km daneben. Die Karte ist ein Rechteck am Sam Ford Fjord um die echten Berge (70,515 bis 70,595 Nord, 71,54 bis 71,19 West).",
+  "Walker Citadel liegt auf der höchsten Stelle der Höhen (1357 m), 277 m neben der Recherche und passend zur Landkarte. Die Recherche nennt 1274 m, die Liste 1501 m.",
+  "Polar Sun Spire liegt auf dem Turm direkt über dem Fjord wie in der Landkarte, 1,7 km neben der Recherche. ArcticDEM misst dort 1376 m, bekannt sind 1401 m, die Spitze ist also rund 25 m zu niedrig.",
+  "Der Fjord ist im ArcticDEM unruhig (Meereis). Alles Zusammenhängende unter 3 m ist von Hand auf 0 m geebnet, damit es als Meer gilt.",
+  "Die drei Nordwandrouten am Polar Sun Spire sind von Hand gerade vom Meereis unter den Turm gelegt (Mitte, links davon der Ostpfeiler, rechts Superbalance), die genaue Linie in der Wand ist geschätzt. Alle anderen Linien hat das Programm selbst gelegt. Der Südostpfeiler der Walker Citadel liegt laut Prüfung eher südlich als südöstlich.",
+  "Granit fest 0, kein Wald, Firnlinie 900 m geschätzt."
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_POLAR_SUN_SPIRE_NORTH_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Meereis unter der Nordwand",
+     70.55415,
+     -71.24483,
+     0
+    ],
+    [
+     "Wandfuß rechts",
+     70.55123,
+     -71.24483,
+     442
+    ],
+    [
+     "Obere Wandmitte",
+     70.5489,
+     -71.24483,
+     971
+    ],
+    [
+     "Höchster Punkt",
+     70.54679,
+     -71.24483,
+     1376
+    ]
+   ],
+   "enden": [
+    442,
+    971
+   ]
+  },
+  "MM_NEU_POLAR_SUN_NORWEGER": {
+   "punkte": [
+    [
+     "Meereis im Nordosten",
+     70.55285,
+     -71.23755,
+     0
+    ],
+    [
+     "Fuß des Ostpfeilers",
+     70.55033,
+     -71.24057,
+     492
+    ],
+    [
+     "Hängezeltlager 4",
+     70.5476,
+     -71.24386,
+     1082
+    ],
+    [
+     "Höchster Punkt",
+     70.54679,
+     -71.24483,
+     1376
+    ]
+   ],
+   "enden": [
+    492,
+    1082
+   ]
+  },
+  "MM_NEU_POLAR_SUN_SUPERBALANCE": {
+   "punkte": [
+    [
+     "Meereis vor der Wandmitte",
+     70.55419,
+     -71.25373,
+     0
+    ],
+    [
+     "Rissfolge Boomerang",
+     70.55222,
+     -71.25136,
+     460
+    ],
+    [
+     "Verschneidung Arena",
+     70.55015,
+     -71.24888,
+     988
+    ],
+    [
+     "Höchster Punkt",
+     70.54679,
+     -71.24483,
+     1376
+    ]
+   ],
+   "enden": [
+    460,
+    988
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nordwand von Hand gerade unter den Turm gelegt"
+}

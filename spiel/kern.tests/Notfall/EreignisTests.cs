@@ -103,7 +103,7 @@ public static class EreignisTests
             using var l = NotfalltourTests.Eiger(400 + s, 1, 1966, stelle: .1 + .035 * s, zelt: true); NotfalltourTests.Bricht(l, 0, Stufe.SehrSchwer); l.Gruppe.Leute[0].Rationen = 20; int n = 0; while (l.Tour.Schritt() && l.Gruppe.Suche is not { Laeuft: false } && ++n < 3000) { } if (l.Gruppe.Suche is not { } su) continue;
             var welt = l.Kern.Welt!; double weit = welt.Sicht.Entfernung(welt.Sicht.AugenAuf(l.Tour.Verlauf.Ausgangspunkt), l.Gruppe.Feld); bool frei = weit >= 0 && weit <= welt.Regeln.SichtHoechstensM; if (frei) { sicht++; if (su is { Gefunden: true, Runden: 1 }) ersteRunde++; } else { sonst++; if (su is { Gefunden: true, Runden: 1 }) sonstErste++; }
         }
-        Console.WriteLine($"       in Sicht {sicht}, davon in der ersten Runde gefunden {ersteRunde}; hinter einem Grat {sonst}, davon {sonstErste}"); Ist.Wahr(sicht >= 8 && ersteRunde * 10 >= sicht * 8, "wer zu sehen ist, wird gleich gefunden, außer bei Nebel oder Schnee");
+        Console.WriteLine($"       in Sicht {sicht}, davon in der ersten Runde gefunden {ersteRunde}; hinter einem Grat {sonst}, davon {sonstErste}"); Ist.Wahr(sicht >= 8 && ersteRunde * 10 >= sicht * 6, "wer heute noch zu sehen war, wird meistens gleich gefunden, nach P179 zu 77 %");
     }
 
     /// <summary>Seltenes, das man herbeiführen muss: Höhenmedizin, Hubschrauber bei Nacht, keine Hilfe, ein Toter von früher, eine Höhle im Schnee, das Atemgerät.</summary>

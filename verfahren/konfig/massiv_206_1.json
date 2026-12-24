@@ -1,0 +1,70 @@
+{
+ "nr": 166,
+ "name": "Saint Elias Mountains, Mount Vancouver",
+ "ordner": "massiv_166_saint_elias_mountains_mount_vancouver",
+ "stueck": "206.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  166
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32607,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 900,
+ "schneegrenze": 1500,
+ "hauptwind_grad": 222,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Vancouver",
+   "lat": 60.358844,
+   "lon": -139.698299,
+   "z": 4812,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_VANCOUVER",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Südwestwand 5": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 10,
+ "grob_rand": [
+  0.15,
+  0.3,
+  0.15,
+  0.3
+ ],
+ "leichteste_frei_grund": {
+  "Südwestwand 5": "Die Route „Westwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a035": 4
+ },
+ "namen": {
+  "Mount Vancouver": "Good Neighbor Peak"
+ },
+ "offen_punkte": [
+  "Die Kartenliste hatte den Gipfel 2,7 km zu weit südlich, auf dem Good Neighbor Peak (Südgipfel). Der Hauptgipfel liegt bei 60.35884, -139.69830, im Höhenmodell 4.798 m gegen echte 4.812 m.",
+  "In der Landkarte heißt der Südgipfel Mount Vancouver, in der Karte ist er als Good Neighbor Peak benannt (Modell 4.762 m, echt rund 4.785 m).",
+  "Gestein Schiefer, brüchig, wie am Saint Elias angenommen, nicht nachgeschlagen. Baumgrenze 900 m und Firnlinie 1.500 m geschätzt.",
+  "Alle Linien hat das Programm selbst auf Grate und Gletscher gelegt, nichts von Hand. Der Südostpfeiler erreicht den Hauptgipfel über den Good Neighbor Peak von Süden, die Prüfung meldet das nur zum Ansehen.",
+  "Ein Ort der Recherche hat keinen Treffer in der Landkarte, seine Lage ist geschätzt."
+ ]
+}

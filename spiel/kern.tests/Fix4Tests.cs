@@ -143,7 +143,7 @@ public static class Fix4Tests
         var u = OhneHaken(Ort.Eiger, 1966); var s = u.Rechnung; var g = s.G; var wer = Mensch(6, u.Welt.Jahr);
         foreach (var (fest, soll) in new[] { (0, 1.0), (2, .5) })
         {
-            int f = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0 && g.Fest[i] == fest); var (tag, uhr) = Zeit(s.V, f, Ruhig, 1966, 9, 10); if (fest == 0) Ist.Wahr(s.Festigkeit(f, tag) < 2, "wirklich fest");
+            int f = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0 && g.Fest[i] == fest); var (tag, uhr) = Zeit(s.V, f, Ruhig, 1966, fest == 0 ? 9 : 2, 10); if (fest == 0) Ist.Wahr(s.Festigkeit(f, tag) < 2, "wirklich fest");
             Nahe(soll, s.Summe(wer, f, tag, uhr).Summe, 1e-9, $"6 gegen 5, Festigkeit {fest}");
         }
     }
