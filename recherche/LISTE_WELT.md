@@ -1117,7 +1117,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Distaghil Sar (7885 m), 3, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_DISTAGHIL_SAR.json`
 - [x] Kanjut Sar (7760 m), 2, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_KANJUT_SAR.json`
 - [x] Trivor (7577 m), 2, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_TRIVOR.json`
-- [ ] Yukshin Gardan Sar (7530 m), 2, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_YUKSHIN_GARDAN_SAR.json`
+- [x] Yukshin Gardan Sar (7530 m), 2, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_YUKSHIN_GARDAN_SAR.json`
 - [ ] Momhil Sar (7343 m), 1, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_MOMHIL_SAR.json`
 
 ## Block M23 Asien 3 (Phase 3: 8 Stücke, 32 Ziele, 63 Einträge)

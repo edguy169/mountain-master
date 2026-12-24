@@ -1,0 +1,1450 @@
+{
+ "ziel": "OBJ_KARAKORAM_HISPAR_MUZTAGH_YUKSHIN_GARDAN_SAR",
+ "name": "Yukshin Gardan Sar",
+ "hoehe": 7530,
+ "lat": 36.25,
+ "lon": 75.375,
+ "gestein": [
+  {
+   "was": "Nordgrat",
+   "gestein": "unbekannt",
+   "fest": "sehr brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Yukshin Gardan Sar",
+   "lat": 36.25027,
+   "lon": 75.37333,
+   "z": 7530,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar"
+  },
+  {
+   "art": "scharte",
+   "name": "Nordsattel am Nordgrat",
+   "lat": 36.27,
+   "lon": 75.3722,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Yutmaru Sar",
+   "lat": 36.242,
+   "lon": 75.3648,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Yazghil 1984",
+   "lat": 36.32018,
+   "lon": 75.31989,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": 1984,
+   "lager": 0,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_YUKSHIN_GARDAN_SAR_SOUTH_RIDGE_VIA_YAZGHIL_GLACIER",
+   "name": "Von Süden über den Yazghil-Gletscher zum Gipfelgrat (Österreicher und Pakistani 1984, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Willi Bauer, Walter Bergmayr, Willi Brandecker und Reinhard Streif (26. Juni 1984, Leitung Rudolf Wurzer)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; äußerst schwierig und gefährlich, Eis bis 60 Grad",
+   "grad_uiaa": "III bis IV (geschätzt), Eis um 60 Grad",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager rechte Moräne Yazghil-Gletscher (4000 m)",
+     "lat": 36.32018,
+     "lon": 75.31989,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (4400 m)",
+     "lat": 36.29082,
+     "lon": 75.32711,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II nach Seitengletscher und Seitenrippe (5150 m)",
+     "lat": 36.26782,
+     "lon": 75.31112,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III nach 300 m Rinne (5050 m)",
+     "lat": 36.26373,
+     "lon": 75.30701,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV im großen Firnbecken (6150 m)",
+     "lat": 36.24408,
+     "lon": 75.305,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V unter der Gipfelwand (6700 m)",
+     "lat": 36.24504,
+     "lon": 75.35967,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereister Felsaufschwung und Scharte (7150 m)",
+     "lat": 36.24835,
+     "lon": 75.366,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grund der Eisrinne (7000 m)",
+     "lat": 36.24773,
+     "lon": 75.367,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat (7350 m)",
+     "lat": 36.25004,
+     "lon": 75.37117,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yukshin Gardan Sar",
+     "lat": 36.25027,
+     "lon": 75.37333,
+     "z": 7530,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yazghil-Gletscher",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Seitengletscher und Seitenrippe",
+     "von_z": 4400,
+     "bis_z": 5150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Abstieg durch eine Rinne und zerrissener Gletscher",
+     "von_z": 5150,
+     "bis_z": 5050,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "800 m Eiswand (40 Grad) zum Firnbecken",
+     "von_z": 5050,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Acht Kilometer langes Firnbecken",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Steiler Schnee zum vereisten Felsaufschwung",
+     "von_z": 6700,
+     "bis_z": 7150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "150 m Abstieg in der Eisrinne (60 Grad)",
+     "von_z": 7150,
+     "bis_z": 7000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "45-Grad-Hang zum Gipfelgrat",
+     "von_z": 7000,
+     "bis_z": 7350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 7350,
+     "bis_z": 7530,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar",
+    "https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar",
+    "https://publications.americanalpineclub.org/articles/12198728802"
+   ],
+   "offen": "Lagerhöhen belegt, Lagen auf der Karte geschätzt. Zweimal geht es runter (Lager III und die Eisrinne oben). Spanier wiederholten den Weg 1986 und erreichten den Gipfel am 9. Juli.",
+   "gesucht": [
+    "Yukshin Gardan Sar 1984 first ascent Austrian south ridge Yazghil Glacier Pakistani north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar (Erstbesteigung AAJ 1985)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198728802 (Spanier)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar (Besteigungen)",
+    "Yukshin Gardan Sar Chronik himalaya-info Erstbesteigung 1984 Versuche Stelzig"
+   ]
+  },
+  {
+   "id": "MM_NEU_YUKSHIN_SUEDSATTEL_1984",
+   "name": "Über den Sattel zum Yutmaru Sar und den Südgrat (Japaner und Pakistani 1984, zweite Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Japanisch-pakistanische Gruppe um Akira Suzuki mit Sher Khan (23. Juli 1984)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; im Alpinstil",
+   "grad_uiaa": "III (geschätzt), Eis um 55 Grad",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager Yazghil-Gletscher (4100 m)",
+     "lat": 36.31,
+     "lon": 75.32,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Rand des Yazghil-Gletschers (5000 m)",
+     "lat": 36.26101,
+     "lon": 75.32844,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Yazghil-Becken (6200 m)",
+     "lat": 36.236,
+     "lon": 75.335,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Yukshin Gardan Sar und Yutmaru Sar (6650 m)",
+     "lat": 36.24209,
+     "lon": 75.36491,
+     "z": 6640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat (7100 m)",
+     "lat": 36.24809,
+     "lon": 75.36571,
+     "z": 7110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yukshin Gardan Sar",
+     "lat": 36.25027,
+     "lon": 75.37333,
+     "z": 7530,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechts den Yazghil-Gletscher hinauf",
+     "von_z": 4100,
+     "bis_z": 5000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    },
+    {
+     "name": "Steilstufe zum oberen Becken",
+     "von_z": 5000,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    },
+    {
+     "name": "Oberes Becken zum Sattel",
+     "von_z": 6200,
+     "bis_z": 6640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    },
+    {
+     "name": "Südgrat unten",
+     "von_z": 6640,
+     "bis_z": 7110,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    },
+    {
+     "name": "Südgrat zum Gipfel",
+     "von_z": 7110,
+     "bis_z": 7530,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198532401",
+    "https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar"
+   ],
+   "offen": "Belegt sind oberes Becken, Sattel (21. Juli) und Gipfel. Steilheit und Lagen geschätzt. Wikipedia nennt das denselben Weg wie die Erstbesteigung, die Japaner beschreiben aber den Sattel.",
+   "gesucht": [
+    "Yukshin Gardan Sar 1984 first ascent Austrian south ridge Yazghil Glacier Pakistani north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198532401 (zweite Besteigung)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar (Besteigungen)",
+    "Yukshin Gardan Sar expedition attempt 1980s 1990s 2000s new route climbers"
+   ]
+  },
+  {
+   "id": "ROUTE_YUKSHIN_GARDAN_SAR_NORTH_RIDGE",
+   "name": "Nordgrat von der Yazghil-Seite (Japaner 1984), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Versuch: japanisch-pakistanische Expedition 1984",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; senkrechter, brüchiger Fels über 6500 m",
+   "grad_uiaa": "V bis VI (geschätzt), Eis um 60 Grad",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Yazghil-Gletscher (3780 m)",
+     "lat": 36.33482,
+     "lon": 75.32978,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Nordsattel (4700 m)",
+     "lat": 36.27527,
+     "lon": 75.34367,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel (5500 m)",
+     "lat": 36.27009,
+     "lon": 75.37178,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Eishang (6100 m)",
+     "lat": 36.26341,
+     "lon": 75.37455,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt an den senkrechten Felsen (6500 m)",
+     "lat": 36.26041,
+     "lon": 75.37489,
+     "z": 6550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yazghil-Gletscher",
+     "von_z": 3850,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    },
+    {
+     "name": "Hang zum Nordsattel",
+     "von_z": 4700,
+     "bis_z": 5550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    },
+    {
+     "name": "Eishang zum Grat",
+     "von_z": 5550,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+    },
+    {
+     "name": "Brüchiger, fast senkrechter Fels",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532401"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198532401",
+    "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf",
+    "https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar"
+   ],
+   "offen": "Belegt sind Basislager 3780 m, Nordgrat und Umkehr wegen senkrechten brüchigen Fels über 6500 m. Zustieg zum Sattel und Abschnitte darunter geschätzt.",
+   "gesucht": [
+    "Yukshin Gardan Sar 1984 first ascent Austrian south ridge Yazghil Glacier Pakistani north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198532401 (Nordgratversuch)",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf (Vorgeschichte 2025)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar (Versuch)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_YUKSHIN_NORDGRAT_OST_2025",
+   "name": "Nordgrat vom Yukshin-Gardan-Gletscher (Wright, Hutchins, Ragazzo 2025), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": "Versuch: Christopher Wright, Michael Hutchins und Stefano Ragazzo (Juli 2025)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Eis 50 bis 70 Grad, schlecht zu sichernder Fels",
+   "grad_uiaa": "Eis 50 bis 70 Grad",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (rund 4000 m)",
+     "lat": 36.32871,
+     "lon": 75.44111,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gletscher (4400 m)",
+     "lat": 36.27681,
+     "lon": 75.40501,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe (4900 m)",
+     "lat": 36.26791,
+     "lon": 75.38622,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel von Osten (5500 m)",
+     "lat": 36.27036,
+     "lon": 75.37231,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am scharfen Grat (6100 m)",
+     "lat": 36.26402,
+     "lon": 75.37391,
+     "z": 6150,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fast spaltenfreier Gletscher",
+     "von_z": 3750,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+    },
+    {
+     "name": "Felsrippe",
+     "von_z": 4700,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+    },
+    {
+     "name": "Steiler Gletscher zum Sattel",
+     "von_z": 5000,
+     "bis_z": 5550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+    },
+    {
+     "name": "Eiswand zum messerscharfen Grat",
+     "von_z": 5550,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf"
+   ],
+   "offen": "Abbruch nach einer Fußverletzung durch ein Eisgerät. Die 400 m hohe Felsstufe (6500 bis 6900 m) wurde nicht erreicht. Lagen geschätzt.",
+   "gesucht": [
+    "Yukshin Gardan Sar expedition attempt 1980s 1990s 2000s new route climbers",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF_25-33.pdf (Bericht 2025)",
+    "Yukshin Gardan Sar 1984 first ascent Austrian south ridge Yazghil Glacier Pakistani north ridge"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_YUKSHIN_VOM_KUNYANG_1981",
+   "name": "Langer Weg vom Kunyang-Gletscher über den oberen Yazghil (Japaner 1981), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Versuch: Jindai Mountain Club, Leitung Shigenobu Otake",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; sehr langer Zustieg",
+   "grad_uiaa": "II (geschätzt), Eis um 45 Grad",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager südlich des Bularung Sar (4350 m)",
+     "lat": 36.26092,
+     "lon": 75.17764,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager (5200 m)",
+     "lat": 36.24865,
+     "lon": 75.20827,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager (5850 m)",
+     "lat": 36.23946,
+     "lon": 75.26232,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager C südwestlich des Gipfels (6300 m)",
+     "lat": 36.234,
+     "lon": 75.335,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (rund 6800 m)",
+     "lat": 36.24504,
+     "lon": 75.36133,
+     "z": 6800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Kunyang-Gletscher nach Osten",
+     "von_z": 4350,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-yukshin-gardan-sar-attempt/"
+    },
+    {
+     "name": "Anstieg zum oberen Yazghil",
+     "von_z": 5200,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-yukshin-gardan-sar-attempt/"
+    },
+    {
+     "name": "Vom Lager C zur Gipfelwand",
+     "von_z": 6300,
+     "bis_z": 6800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-yukshin-gardan-sar-attempt/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-yukshin-gardan-sar-attempt/"
+   ],
+   "offen": "Die Höhe 22300 Fuß als höchster Punkt ist in der Quelle unvollständig gedruckt, Jahr aus dem Jahrbuch 1982 abgeleitet. Ganzer Verlauf geschätzt.",
+   "gesucht": [
+    "Yukshin Gardan Sar expedition attempt 1980s 1990s 2000s new route climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-pakistan-yukshin-gardan-sar-attempt/ (AAJ 1982)",
+    "Yukshin Gardan Sar Chronik himalaya-info Erstbesteigung 1984 Versuche Stelzig"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_YUKSHIN_SUEDOSTWAND_2015",
+   "name": "Südostwand vom Yukshin-Gardan-Gletscher (Farrell und Jiduc 2015), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2015,
+   "erstbegeher": "Versuch: Mathew Farrell und Sergiu Jiduc",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad bekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der westlichen Seitenmoräne (3700 m)",
+     "lat": 36.31155,
+     "lon": 75.42746,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5800 m)",
+     "lat": 36.24676,
+     "lon": 75.39055,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6400 m)",
+     "lat": 36.247,
+     "lon": 75.382,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 3750,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://semicircle-potato-j88g.squarespace.com/mountaineering/yukshin-gardan-sar"
+    },
+    {
+     "name": "Wand bis Lager 2",
+     "von_z": 4700,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://semicircle-potato-j88g.squarespace.com/mountaineering/yukshin-gardan-sar"
+    },
+    {
+     "name": "Wand bis Lager 3",
+     "von_z": 5800,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://semicircle-potato-j88g.squarespace.com/mountaineering/yukshin-gardan-sar"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://semicircle-potato-j88g.squarespace.com/mountaineering/yukshin-gardan-sar"
+   ],
+   "offen": "Belegt sind Basislager 3700 m, Lager 2 und 3 und die Südostwand. Höchster Punkt nicht genannt, hier Lager 3. Linie und Steilheit geschätzt.",
+   "gesucht": [
+    "Yukshin Gardan Sar expedition attempt 1980s 1990s 2000s new route climbers",
+    "Seite geöffnet https://semicircle-potato-j88g.squarespace.com/mountaineering/yukshin-gardan-sar (Bericht der Bergsteiger)",
+    "Yukshin Gardan Sar Chronik himalaya-info Erstbesteigung 1984 Versuche Stelzig"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_YUKSHIN_GARDAN_SAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südseite und Gipfelgrat vom Yazghil-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Willi Bauer, Walter Bergmayr, Willi Brandecker und Reinhard Streif (26. Juni 1984, Leitung Rudolf Wurzer)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; äußerst schwierig und gefährlich, Eis bis 60 Grad",
+   "grad_uiaa": "III bis IV (geschätzt), Eis um 60 Grad",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager rechte Moräne Yazghil-Gletscher (4000 m)",
+     "lat": 36.32018,
+     "lon": 75.31989,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (4400 m)",
+     "lat": 36.29082,
+     "lon": 75.32711,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II nach Seitengletscher und Seitenrippe (5150 m)",
+     "lat": 36.26782,
+     "lon": 75.31112,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III nach 300 m Rinne (5050 m)",
+     "lat": 36.26373,
+     "lon": 75.30701,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV im großen Firnbecken (6150 m)",
+     "lat": 36.24408,
+     "lon": 75.305,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V unter der Gipfelwand (6700 m)",
+     "lat": 36.24504,
+     "lon": 75.35967,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereister Felsaufschwung und Scharte (7150 m)",
+     "lat": 36.24835,
+     "lon": 75.366,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grund der Eisrinne (7000 m)",
+     "lat": 36.24773,
+     "lon": 75.367,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat (7350 m)",
+     "lat": 36.25004,
+     "lon": 75.37117,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yukshin Gardan Sar",
+     "lat": 36.25027,
+     "lon": 75.37333,
+     "z": 7530,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yazghil-Gletscher",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Seitengletscher und Seitenrippe",
+     "von_z": 4400,
+     "bis_z": 5150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Abstieg durch eine Rinne und zerrissener Gletscher",
+     "von_z": 5150,
+     "bis_z": 5050,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "800 m Eiswand (40 Grad) zum Firnbecken",
+     "von_z": 5050,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Acht Kilometer langes Firnbecken",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Steiler Schnee zum vereisten Felsaufschwung",
+     "von_z": 6700,
+     "bis_z": 7150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "150 m Abstieg in der Eisrinne (60 Grad)",
+     "von_z": 7150,
+     "bis_z": 7000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "45-Grad-Hang zum Gipfelgrat",
+     "von_z": 7000,
+     "bis_z": 7350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 7350,
+     "bis_z": 7530,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar",
+    "https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar",
+    "https://publications.americanalpineclub.org/articles/12198728802"
+   ],
+   "offen": "Lagerhöhen belegt, Lagen auf der Karte geschätzt. Zweimal geht es runter (Lager III und die Eisrinne oben). Spanier wiederholten den Weg 1986 und erreichten den Gipfel am 9. Juli.",
+   "gesucht": [
+    "Yukshin Gardan Sar 1984 first ascent Austrian south ridge Yazghil Glacier Pakistani north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar (Erstbesteigung AAJ 1985)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198728802 (Spanier)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar (Besteigungen)",
+    "Yukshin Gardan Sar Chronik himalaya-info Erstbesteigung 1984 Versuche Stelzig"
+   ],
+   "gleich_wie": "ROUTE_YUKSHIN_GARDAN_SAR_SOUTH_RIDGE_VIA_YAZGHIL_GLACIER"
+  },
+  {
+   "id": "ROUTE_YUKSHIN_GARDAN_SAR_ABSTIEG",
+   "name": "Üblicher Abstieg: zurück über das Firnbecken zum Yazghil-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Willi Bauer, Walter Bergmayr, Willi Brandecker und Reinhard Streif (26. Juni 1984, Leitung Rudolf Wurzer)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; äußerst schwierig und gefährlich, Eis bis 60 Grad",
+   "grad_uiaa": "III bis IV (geschätzt), Eis um 60 Grad",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager rechte Moräne Yazghil-Gletscher (4000 m)",
+     "lat": 36.32018,
+     "lon": 75.31989,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I (4400 m)",
+     "lat": 36.29082,
+     "lon": 75.32711,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II nach Seitengletscher und Seitenrippe (5150 m)",
+     "lat": 36.26782,
+     "lon": 75.31112,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III nach 300 m Rinne (5050 m)",
+     "lat": 36.26373,
+     "lon": 75.30701,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV im großen Firnbecken (6150 m)",
+     "lat": 36.24408,
+     "lon": 75.305,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V unter der Gipfelwand (6700 m)",
+     "lat": 36.24504,
+     "lon": 75.35967,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereister Felsaufschwung und Scharte (7150 m)",
+     "lat": 36.24835,
+     "lon": 75.366,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grund der Eisrinne (7000 m)",
+     "lat": 36.24773,
+     "lon": 75.367,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat (7350 m)",
+     "lat": 36.25004,
+     "lon": 75.37117,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yukshin Gardan Sar",
+     "lat": 36.25027,
+     "lon": 75.37333,
+     "z": 7530,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yazghil-Gletscher",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Seitengletscher und Seitenrippe",
+     "von_z": 4400,
+     "bis_z": 5150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Abstieg durch eine Rinne und zerrissener Gletscher",
+     "von_z": 5150,
+     "bis_z": 5050,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "800 m Eiswand (40 Grad) zum Firnbecken",
+     "von_z": 5050,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Acht Kilometer langes Firnbecken",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Abseilen am vereisten Felsaufschwung",
+     "von_z": 6700,
+     "bis_z": 7150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar",
+     "abseilen": true,
+     "hoehe_m": 450
+    },
+    {
+     "name": "150 m Abstieg in der Eisrinne (60 Grad)",
+     "von_z": 7150,
+     "bis_z": 7000,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "45-Grad-Hang zum Gipfelgrat",
+     "von_z": 7000,
+     "bis_z": 7350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 7350,
+     "bis_z": 7530,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar",
+    "https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar",
+    "https://publications.americanalpineclub.org/articles/12198728802"
+   ],
+   "offen": "Abstieg 1984 und 1986 auf dem Aufstiegsweg mit Biwaks, unterwegs geht es runter und wieder hoch. Abseilstellen geschätzt.",
+   "gesucht": [
+    "Yukshin Gardan Sar 1984 first ascent Austrian south ridge Yazghil Glacier Pakistani north ridge",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198532200/Asia-Pakistan-Yukshin-Gardan-Sar (Erstbesteigung AAJ 1985)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198728802 (Spanier)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Yukshin_Gardan_Sar (Besteigungen)",
+    "Yukshin Gardan Sar Chronik himalaya-info Erstbesteigung 1984 Versuche Stelzig"
+   ],
+   "gleich_wie": "ROUTE_YUKSHIN_GARDAN_SAR_SOUTH_RIDGE_VIA_YAZGHIL_GLACIER"
+  }
+ ]
+}
