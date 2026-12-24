@@ -1,0 +1,1988 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_ANTISANA",
+ "name": "Antisana",
+ "hoehe": 5758,
+ "lat": -0.4845,
+ "lon": -78.14231,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12199519502"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Antisana",
+   "lat": -0.4845,
+   "lon": -78.14231,
+   "z": 5758,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Antisana Este",
+   "lat": -0.4872,
+   "lon": -78.1411,
+   "z": 5580,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Antisana Sur",
+   "lat": -0.4955,
+   "lon": -78.1455,
+   "z": 5580,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199519502"
+  },
+  {
+   "art": "lager",
+   "name": "Lager West",
+   "lat": -0.4835,
+   "lon": -78.169,
+   "z": 4620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Südwand",
+   "lat": -0.496,
+   "lon": -78.139,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+  }
+ ],
+ "bemerkung_orte": "Hauptgipfel nach OpenStreetMap, Ostgipfel nach dem Bericht, der Rest geschätzt.",
+ "bemerkung_fehlend": "Wege an weiteren Nebengipfeln sind nicht gelesen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_ANTISANA_NORTHWEST_NORMAL_ROUTE",
+   "name": "Klassische Linie von 1880 (Nordwesten)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Edward Whymper",
+    "Jean-Antoine Carrel",
+    "Louis Carrel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "III",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager West",
+     "lat": -0.4835,
+     "lon": -78.169,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne West",
+     "lat": -0.4825,
+     "lon": -78.157,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher Nordwest",
+     "lat": -0.4815,
+     "lon": -78.15,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone",
+     "lat": -0.4822,
+     "lon": -78.146,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Antisana",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4620,
+     "bis_z": 4950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4950,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Spalten und Seracs",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Gipfelhang mit großer Spalte",
+     "von_z": 5500,
+     "bis_z": 5758,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/153309/antisana.html",
+    "https://mountainproject.com/route/111625398/standard-route",
+    "https://www.jagged-globe.co.uk/news/report.php?id=765"
+   ],
+   "offen": "Laut einem Bericht von 2009 war die klassische Linie sechs Jahre wegen einer großen Spalte nicht begehbar. Linie geschätzt.",
+   "gesucht": [
+    "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
+    "Antisana escalada cumbre máxima ruta normal cara oeste arista suroeste cara este primera ascensión",
+    "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ANTISANA_WESTFLANKE_HEUTE",
+   "name": "Heutiger Normalweg über die Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager West",
+     "lat": -0.4835,
+     "lon": -78.169,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne unter der Westwand",
+     "lat": -0.4875,
+     "lon": -78.157,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher der Westflanke",
+     "lat": -0.4885,
+     "lon": -78.15,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelkamm",
+     "lat": -0.4866,
+     "lon": -78.1452,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Antisana",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4620,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4980,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Steilstufen",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 5600,
+     "bis_z": 5758,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+    "https://www.jagged-globe.co.uk/news/report.php?id=765"
+   ],
+   "offen": "Der Weg ändert sich mit den Spalten von Jahr zu Jahr. Linie geschätzt.",
+   "gesucht": [
+    "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf normal west face route"
+   ]
+  },
+  {
+   "id": "ROUTE_ANTISANA_SOUTHWEST_RIDGE",
+   "name": "Südwestrücken (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südwest",
+     "lat": -0.5,
+     "lon": -78.162,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestrückens",
+     "lat": -0.495,
+     "lon": -78.155,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken oben",
+     "lat": -0.4895,
+     "lon": -78.149,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Antisana",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Rücken",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Oberer Rücken",
+     "von_z": 5400,
+     "bis_z": 5758,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/153309/antisana.html",
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "Die alte Liste nennt 1955, nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
+    "Antisana escalada cumbre máxima ruta normal cara oeste arista suroeste cara este primera ascensión",
+    "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
+   ]
+  },
+  {
+   "id": "ROUTE_ANTISANA_EAST_FACE",
+   "name": "Ostwand (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Ost",
+     "lat": -0.483,
+     "lon": -78.118,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -0.4838,
+     "lon": -78.13,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Mitte",
+     "lat": -0.4842,
+     "lon": -78.1365,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Antisana",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4650,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    },
+    {
+     "name": "Wand",
+     "von_z": 5450,
+     "bis_z": 5758,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/rock/153309/antisana.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mountain/rock/153309/antisana.html",
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "Die alte Liste nennt 1955, nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
+    "Antisana escalada cumbre máxima ruta normal cara oeste arista suroeste cara este primera ascensión",
+    "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
+   ]
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SI_HAY_MERENGUE_2020",
+   "name": "Sí Hay Merengue (Antisana Este, Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2020,
+   "erstbegeher": [
+    "Joshua Jarrin",
+    "Juliana García",
+    "Francisco Pulluquitin"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, AI4, M3, 500 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Südwand",
+     "lat": -0.496,
+     "lon": -78.139,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trümmertrichter",
+     "lat": -0.4935,
+     "lon": -78.14,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband über der Randkluft",
+     "lat": -0.4915,
+     "lon": -78.1406,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eistürme",
+     "lat": -0.489,
+     "lon": -78.141,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelkamm Este",
+     "lat": -0.4872,
+     "lon": -78.1411,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gletscher und Trichter",
+     "von_z": 5000,
+     "bis_z": 5180,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Felsband",
+     "von_z": 5180,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Schneerampen",
+     "von_z": 5300,
+     "bis_z": 5480,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Seracriegel mit Raueis",
+     "von_z": 5480,
+     "bis_z": 5580,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "13. und 14. Dezember. Endet am Ostgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Sí Hay Merengue"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_1964",
+   "name": "Erstbegehung über Nordwestgletscher und Westgrat (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Bernbaum",
+    "Leonardo Droira",
+    "Rómulo Pazmino"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Erstbegehung über Nordwestgletscher und Westgrat",
+     "lat": -0.4895,
+     "lon": -78.1545,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Erstbegehung über Nordwestgletscher und Westgrat",
+     "lat": -0.4945,
+     "lon": -78.1498,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch",
+     "von_z": 4880,
+     "bis_z": 5330,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5330,
+     "bis_z": 5580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+    "https://publications.americanalpineclub.org/articles/12196544201"
+   ],
+   "offen": "Lager unter dem Eisbruch bei rund 4900 m. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Erstbegehung über Nordwestgletscher und Westgrat"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_NORDWEST_2001",
+   "name": "Route Connelly und Stock (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Tim Connelly",
+    "Stock"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 65 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Route Connelly und Stock",
+     "lat": -0.4925,
+     "lon": -78.15,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Route Connelly und Stock",
+     "lat": -0.4942,
+     "lon": -78.1475,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwestwand unten",
+     "von_z": 5120,
+     "bis_z": 5380,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Nordwestwand oben",
+     "von_z": 5380,
+     "bis_z": 5580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+    "https://publications.americanalpineclub.org/articles/12200126902"
+   ],
+   "offen": "14. Februar, Basislager bei 4600 m. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Route Connelly und Stock"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_NORDWEST_1982",
+   "name": "Nordwestwandroute 1982 (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": [
+    "J. Anhalzer",
+    "F. Cáceres",
+    "D. Moreno",
+    "R. Reinoso",
+    "N. de la Torre",
+    "H. Torres"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestwandroute 1982",
+     "lat": -0.4932,
+     "lon": -78.1505,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Nordwestwandroute 1982",
+     "lat": -0.4946,
+     "lon": -78.1478,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 5120,
+     "bis_z": 5370,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 5370,
+     "bis_z": 5580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+    "https://publications.americanalpineclub.org/articles/12198419801"
+   ],
+   "offen": "Ende 1982, dritte Besteigung des Südgipfels. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Nordwestwandroute 1982"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_VARIANTE_2005",
+   "name": "Variante zur Route von 1982 (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": [
+    "N. Miranda",
+    "R. Acosta"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD, 100 Grad, 600 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Variante zur Route von 1982",
+     "lat": -0.4938,
+     "lon": -78.1508,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Variante zur Route von 1982",
+     "lat": -0.495,
+     "lon": -78.148,
+     "z": 5360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eiswand",
+     "von_z": 5100,
+     "bis_z": 5360,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Senkrechtes Eis",
+     "von_z": 5360,
+     "bis_z": 5580,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "27. November. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Variante zur Route von 1982"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_TRUENOS_2005",
+   "name": "Truenos y Centellas (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": [
+    "I. Espinosa",
+    "F. Jácome",
+    "G. Navarrete"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 90 Grad, UIAA IV, 650 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Truenos y Centellas",
+     "lat": -0.495,
+     "lon": -78.151,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Truenos y Centellas",
+     "lat": -0.4956,
+     "lon": -78.1482,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemischte Wand",
+     "von_z": 5080,
+     "bis_z": 5340,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Steileis",
+     "von_z": 5340,
+     "bis_z": 5580,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "26. Oktober. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Truenos y Centellas"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_CHIQUITIN_2005",
+   "name": "Espolón del Chiquitín (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": [
+    "F. Iza",
+    "R. Sandoval",
+    "B. Shlauri",
+    "R. Solari"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 90 Grad, UIAA V, 700 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Espolón del Chiquitín",
+     "lat": -0.497,
+     "lon": -78.1505,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Espolón del Chiquitín",
+     "lat": -0.4964,
+     "lon": -78.148,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felssporn",
+     "von_z": 5080,
+     "bis_z": 5340,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Obere Eishänge",
+     "von_z": 5340,
+     "bis_z": 5580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "26. Oktober, oben gemeinsam mit Truenos y Centellas. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Espolón del Chiquitín"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_NINOS_2006",
+   "name": "Cosa de Niños Chismosos (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": [
+    "R. Cáceres",
+    "S. Carrasco",
+    "I. Espinosa",
+    "N. Miranda"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED-, 6a+, A2, 90 Grad, 700 m",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Cosa de Niños Chismosos",
+     "lat": -0.496,
+     "lon": -78.1512,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Cosa de Niños Chismosos",
+     "lat": -0.496,
+     "lon": -78.1485,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felswand",
+     "von_z": 5070,
+     "bis_z": 5350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Steileis",
+     "von_z": 5350,
+     "bis_z": 5580,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "20. April. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Cosa de Niños Chismosos"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_PLEGARIA_1993",
+   "name": "Vía de la Plegaria (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": [
+    "Alcócer",
+    "Freire",
+    "Llano"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Vía de la Plegaria",
+     "lat": -0.4995,
+     "lon": -78.144,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Vía de la Plegaria",
+     "lat": -0.4975,
+     "lon": -78.1445,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Brüchige Südwand",
+     "von_z": 5100,
+     "bis_z": 5380,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Südostsporn und Gipfelkamm",
+     "von_z": 5380,
+     "bis_z": 5580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+    "https://publications.americanalpineclub.org/articles/12199519502"
+   ],
+   "offen": "27. Dezember. Sehr unsicherer Fels mit losem Eis. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Vía de la Plegaria"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_PIENSA_2006",
+   "name": "El Que Piensa Pierde (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": [
+    "X. Carrera",
+    "R. Garrido",
+    "J. García",
+    "P. García",
+    "A. Lazzat",
+    "M. Moine"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 65 Grad, 650 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß El Que Piensa Pierde",
+     "lat": -0.4996,
+     "lon": -78.1452,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte El Que Piensa Pierde",
+     "lat": -0.4976,
+     "lon": -78.1455,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Variante unten",
+     "von_z": 5090,
+     "bis_z": 5370,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Linke Variante oben",
+     "von_z": 5370,
+     "bis_z": 5580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "20. April. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf El Que Piensa Pierde"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_SUR_RECHTE_VARIANTE",
+   "name": "Rechte Variante zur Vía de la Plegaria (Antisana Sur)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": [
+    "J. F. Dueñas",
+    "A. Lazzati",
+    "E. Oña",
+    "H. Pineda",
+    "F. Salcedo",
+    "F. Varela"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD+, UIAA V+, 650 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Rechte Variante zur Vía de la Plegaria",
+     "lat": -0.4994,
+     "lon": -78.1428,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Rechte Variante zur Vía de la Plegaria",
+     "lat": -0.4974,
+     "lon": -78.1436,
+     "z": 5390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Sur",
+     "lat": -0.4955,
+     "lon": -78.1455,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Variante unten",
+     "von_z": 5100,
+     "bis_z": 5390,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Rechte Variante oben",
+     "von_z": 5390,
+     "bis_z": 5580,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "Der Bericht nennt Oktober 2005, die Bildunterschrift Oktober 2006. Endet am Südgipfel. Die Zuordnung zum Südgipfel ist aus dem Zusammenhang des Berichts geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf Rechte Variante zur Vía de la Plegaria"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_ESTE_1974",
+   "name": "Antisana Este vom Hauptgipfel über den Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": [
+    "Miguel Andrade",
+    "Hugo Torres"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager West",
+     "lat": -0.4835,
+     "lon": -78.169,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher der Westflanke",
+     "lat": -0.4885,
+     "lon": -78.15,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Antisana Este",
+     "lat": -0.4872,
+     "lon": -78.1411,
+     "z": 5580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4620,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Westflanke",
+     "von_z": 5300,
+     "bis_z": 5758,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Grat hinab nach Osten",
+     "von_z": 5758,
+     "bis_z": 5580,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "Vom Hauptgipfel geht es runter zum Ostgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANTISANA_NORESTE_1972",
+   "name": "Antisana Noreste, erste Besteigung",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Leonardo Meneses",
+    "Hugo Torres"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "ohne_linie": true,
+   "offen": "Nebengipfel. Der Weg war nicht zu lesen.",
+   "gesucht": [
+    "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ANTISANA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager West",
+     "lat": -0.4835,
+     "lon": -78.169,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne unter der Westwand",
+     "lat": -0.4875,
+     "lon": -78.157,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher der Westflanke",
+     "lat": -0.4885,
+     "lon": -78.15,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelkamm",
+     "lat": -0.4866,
+     "lon": -78.1452,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Antisana",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4620,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4980,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Steilstufen",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 5600,
+     "bis_z": 5758,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf",
+    "https://www.jagged-globe.co.uk/news/report.php?id=765"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf normal route"
+   ],
+   "gleich_wie": "MM_NEU_ANTISANA_WESTFLANKE_HEUTE"
+  },
+  {
+   "id": "MM_NEU_ANTISANA_ABSTIEG",
+   "name": "Abstieg über die Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager West",
+     "lat": -0.4835,
+     "lon": -78.169,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne unter der Westwand",
+     "lat": -0.4875,
+     "lon": -78.157,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher der Westflanke",
+     "lat": -0.4885,
+     "lon": -78.15,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelkamm",
+     "lat": -0.4866,
+     "lon": -78.1452,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Antisana",
+     "lat": -0.4845,
+     "lon": -78.14231,
+     "z": 5758,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Lager",
+     "von_z": 4620,
+     "bis_z": 4980,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 4980,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Steilstufen hinab",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    },
+    {
+     "name": "Vom Gipfel",
+     "von_z": 5600,
+     "bis_z": 5758,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215737.pdf"
+   ],
+   "offen": "Früh absteigen.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf descent"
+   ]
+  }
+ ]
+}

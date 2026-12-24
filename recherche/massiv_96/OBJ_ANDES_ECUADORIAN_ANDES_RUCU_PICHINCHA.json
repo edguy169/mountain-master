@@ -1,0 +1,771 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_RUCU_PICHINCHA",
+ "name": "Rucu Pichincha",
+ "hoehe": 4696,
+ "lat": -0.16271,
+ "lon": -78.56671,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Vulkangestein und Sand",
+   "fest": "brüchig",
+   "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Rucu Pichincha",
+   "lat": -0.16271,
+   "lon": -78.56671,
+   "z": 4696,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+  },
+  {
+   "art": "station",
+   "name": "Bergstation der Seilbahn",
+   "lat": -0.1865,
+   "lon": -78.537,
+   "z": 3950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel unter dem Gipfelkopf",
+   "lat": -0.1642,
+   "lon": -78.5675,
+   "z": 4630,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach der Massivliste, der Rest geschätzt.",
+ "bemerkung_fehlend": "Die Sportkletterrouten in der Nähe sind nicht aufgenommen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_RUCU_PICHINCHA_HISTORIC_NORMAL_ROUTE",
+   "name": "Normalweg von der Seilbahn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA I bis II",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn",
+     "lat": -0.1865,
+     "lon": -78.537,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kammweg",
+     "lat": -0.176,
+     "lon": -78.55,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandhang",
+     "lat": -0.168,
+     "lon": -78.564,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfelkopf",
+     "lat": -0.1642,
+     "lon": -78.5675,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rucu Pichincha",
+     "lat": -0.16271,
+     "lon": -78.56671,
+     "z": 4696,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad auf dem Kamm",
+     "von_z": 3950,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Querung an der Flanke",
+     "von_z": 4300,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Steiler Sandhang",
+     "von_z": 4500,
+     "bis_z": 4630,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 4630,
+     "bis_z": 4696,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_rucu.pdf",
+    "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303"
+   ],
+   "offen": "Die alte Liste nennt 1950, nicht belegt. Am Sandhang hat es keinen Schnee, er ist als gleich steil gewertet. Linie geschätzt.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history",
+    "Rucu Pichincha integral de los Pichinchas travesía arista Padre Encantado Guagua",
+    "Rucu Pichincha ruta normal arenal cumbre desde teleférico descripción escalada"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUCU_PICHINCHA_PASO_DE_LA_MUERTE",
+   "name": "Ostgrat über den Paso de la Muerte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn",
+     "lat": -0.1865,
+     "lon": -78.537,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat bei der Bärenhöhle",
+     "lat": -0.173,
+     "lon": -78.552,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de la Muerte",
+     "lat": -0.165,
+     "lon": -78.5635,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rucu Pichincha",
+     "lat": -0.16271,
+     "lon": -78.56671,
+     "z": 4696,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Grat",
+     "von_z": 3950,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Luftiger Ostgrat",
+     "von_z": 4350,
+     "bis_z": 4520,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Paso und Gipfelfelsen",
+     "von_z": 4520,
+     "bis_z": 4696,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632",
+    "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_rucu.pdf"
+   ],
+   "offen": "Nur für Geübte. Linie geschätzt.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUCU_PICHINCHA_FELSGRAT_DIREKT",
+   "name": "Direkt über den Felsrücken",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn",
+     "lat": -0.1865,
+     "lon": -78.537,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Felsrückens",
+     "lat": -0.172,
+     "lon": -78.561,
+     "z": 4380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Freier Platz am Rücken",
+     "lat": -0.168,
+     "lon": -78.5645,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rucu Pichincha",
+     "lat": -0.16271,
+     "lon": -78.56671,
+     "z": 4696,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3950,
+     "bis_z": 4380,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303"
+    },
+    {
+     "name": "Auf dem Rücken",
+     "von_z": 4380,
+     "bis_z": 4500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303"
+    },
+    {
+     "name": "Links unter dem Grat",
+     "von_z": 4500,
+     "bis_z": 4696,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303"
+   ],
+   "offen": "Linie geschätzt.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
+   ]
+  },
+  {
+   "id": "ROUTE_RUCU_PICHINCHA_RIDGE_TRAVERSE_ALTERNATE_SUMMIT_ROUTE",
+   "name": "Überschreitung der Pichinchas vom Padre Encantado",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Padre Encantado",
+     "lat": -0.17035,
+     "lon": -78.57673,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ladrillos",
+     "lat": -0.1611,
+     "lon": -78.57697,
+     "z": 4577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rucu Pichincha",
+     "lat": -0.16271,
+     "lon": -78.56671,
+     "z": 4696,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamm nach Norden",
+     "von_z": 4600,
+     "bis_z": 4577,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_rucu.pdf"
+    },
+    {
+     "name": "Aufschwung zum Rucu",
+     "von_z": 4577,
+     "bis_z": 4696,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_rucu.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_rucu.pdf",
+    "https://summitpost.org/guagua-rucu-pichincha/additions-corrections/150303",
+    "https://summitpost.org/la-travesia-guagua-rucu/161604"
+   ],
+   "offen": "Als Gratüberschreitung der alten Liste gedeutet. Dazwischen geht es kurz runter. Die alte Liste nennt 1955, nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history",
+    "Rucu Pichincha integral de los Pichinchas travesía arista Padre Encantado Guagua",
+    "Rucu Pichincha ruta normal arenal cumbre desde teleférico descripción escalada"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUCU_PICHINCHA_VIA_DE_LAS_AGUJAS",
+   "name": "Vía de las Agujas",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://Summitpost.org/in-memory-of-a-fallen-friend/312164"
+   ],
+   "ohne_linie": true,
+   "offen": "Nur der Name ist belegt, die Seite nicht.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUCU_PICHINCHA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA I bis II",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn",
+     "lat": -0.1865,
+     "lon": -78.537,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kammweg",
+     "lat": -0.176,
+     "lon": -78.55,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandhang",
+     "lat": -0.168,
+     "lon": -78.564,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfelkopf",
+     "lat": -0.1642,
+     "lon": -78.5675,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rucu Pichincha",
+     "lat": -0.16271,
+     "lon": -78.56671,
+     "z": 4696,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad auf dem Kamm",
+     "von_z": 3950,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Querung an der Flanke",
+     "von_z": 4300,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Steiler Sandhang",
+     "von_z": 4500,
+     "bis_z": 4630,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 4630,
+     "bis_z": 4696,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632",
+    "https://www.turismo.gob.ec/wp-content/uploads/downloads/2019/04/infografia_rucu.pdf"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
+   ],
+   "gleich_wie": "ROUTE_RUCU_PICHINCHA_HISTORIC_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_RUCU_PICHINCHA_ABSTIEG",
+   "name": "Abstieg zur Seilbahn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergstation der Seilbahn",
+     "lat": -0.1865,
+     "lon": -78.537,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kammweg",
+     "lat": -0.176,
+     "lon": -78.55,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandhang",
+     "lat": -0.168,
+     "lon": -78.564,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfelkopf",
+     "lat": -0.1642,
+     "lon": -78.5675,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rucu Pichincha",
+     "lat": -0.16271,
+     "lon": -78.56671,
+     "z": 4696,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamm hinab",
+     "von_z": 3950,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Flanke zurück",
+     "von_z": 4300,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Sandhang hinab",
+     "von_z": 4500,
+     "bis_z": 4630,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    },
+    {
+     "name": "Gipfelfelsen hinab",
+     "von_z": 4630,
+     "bis_z": 4696,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://no.wikiloc.com/mountaineering-trails/rucu-pichincha-4696-m-xxl-route-ruta-xxl-xxl-strecke-52406632"
+   ],
+   "offen": "Nachmittags droht Gewitter.",
+   "gesucht": [
+    "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
+   ]
+  }
+ ]
+}
