@@ -54,3 +54,19 @@ Dateien nur beim Start und beim Betreten einer Gegend lesen, geschrieben wird nu
 ## Bericht
 
 `spiel/BERICHT_S6.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
+
+## Nachtrag S6.3, 3D-Ansicht im Spiel (freigegeben 24.12.2026)
+
+FIX-3 und Schritt 4c sind angenommen, S6.3 kann beginnen.
+
+1. **Ansicht einhängen.** `ansicht/` läuft im Spiel auf der Seite Am Berg und beim Aussuchen der Route, an der Brücke statt über einen eigenen Server. Sie liest die gepackten Karten aus 4c. Es gibt nur ein Programm für die Ansicht, keine zweite Fassung im Spiel.
+2. **Werte je Feld kommen vom Kern**, mit dem, was der Kletterer weiß (S1.4), nicht was wirklich dort ist. Ein Klick auf ein Feld zeigt, was im Konzept unter P325 steht, Häufigkeit nur in Worten.
+3. **Bauliste** aus `STAND.md` abarbeiten (eigener Punkt, Kamera, Nebel und Nacht, andere Leute, verirrt, Schnee, Tageszeit, Lager, Fixseile, Spuren). Die Muster für Spalten und Wechten zeichnet der Kartenbau am Everest, hier nur lesen, was die Karte liefert.
+4. **Linie mit gedrückter Maustaste ziehen (P333).** Der Kern dafür ist fertig, `Linienplaner` mit `AusStrich`, `Tippe`, `Zuruecknehmen`, `Markiere`, `Umwege`, `Vorschlaege`, `Beurteile` (siehe `spiel/BERICHT_S4b.md`). Dazu Umwege per Klick und „3 fields never seen“.
+5. **Wert der Tour** beim Planen (`Tourwertung.Schaetze`) und im Bericht (`Tourbericht.Zeilen`).
+6. **Tempo.** Eine Gegend ist in unter 5 Sekunden da (P324), beim Drehen flüssig, auch am Eiger. Kein Zugriff aufs Internet.
+7. Jede Seite an Bildschirmfotos prüfen, beide Größen, Englisch und Deutsch.
+
+Was S4a noch nicht liefert (Entscheidungen, Fragen), bleibt mit Beispielwerten stehen und wird mit S5.1 angeschlossen. Bericht in `spiel/BERICHT_S6.md` ergänzen, danach warten.
+
+Frage aus FIX-3: Am Anfang steht „Tod endgültig“, wie vorgeschlagen.

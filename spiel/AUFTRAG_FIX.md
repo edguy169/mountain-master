@@ -44,3 +44,7 @@ Kein Fehler oder später: K16 und K30 (Entscheidung in `spiel/AUFTRAG_RED.md`), 
 ## Bericht
 
 `spiel/BERICHT_FIX1.md`, `BERICHT_FIX2.md`, `BERICHT_FIX3.md`: je Fund behoben oder nicht, wie, und welche Prüfung ihn jetzt bemerkt. Dazu die eigene Zeile in `STAND.md`. Nach FIX-1 die 1.000 Touren aus S3a noch einmal rechnen und mit vorher vergleichen. Danach warten.
+
+## Abnahme
+
+FIX-2 und FIX-3 sind am 24.12.2026 angenommen. Der leichte Schlaf (K23) wirkt ab dem Notfall (S4.4). Das Gepäck mit Zustand, Kaufjahr und letztem Einsatztag kommt mit S4a in den Spielstand.
