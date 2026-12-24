@@ -351,10 +351,10 @@
    "name": "Nordwestgrat vom Agassizjoch (Agassizgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1868,
+   "erstbegeher": "G. E. Foster (mit Führern, Namen nicht genannt)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS (Wikipedia deutsch, 3 bis 4 Stunden ab Agassizjoch), AD (Wikipedia englisch)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -529,9 +529,10 @@
     "https://www.bergwelten.com/t/b/28276",
     "https://powderguide.com/en/magazine/tourentipps/tourentipp-finsteraarhorn-ii",
     "https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
-    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    "https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "https://www.sac-cas.ch/de/die-alpen/gletscherfahrten-in-den-berner-und-walliser-alpen-7068/"
    ],
-   "offen": "Jahr und Erstbegeher des Agassizgrats sind in keiner gelesenen Quelle genannt (sieben Suchen, auch auf Deutsch; SAC-Routenportal und Wikipedia nennen nur Grad und Zeit). Der Platzhalter 1905 in daten/routen.json („Herbert Hofmann“, Quelle „gewürfelt“) ist nicht belegt, das Jahr bleibt offen. Alpine Journal 1867 erwähnt den Pass zwischen Finsteraarhorn und Agassizhorn (Agassizjoch) nur als Übergang, nicht den Grat. Die Linie ist der Grat vom Agassizjoch (3747 m, Wikipedia deutsch, im Raster ebenfalls 3747) über den Nordwestgrat zum Hugisattel und Gipfel. Der Zustieg zum Joch von der Hütte ist nirgends beschrieben und nach dem Raster gelegt: über den Weg der Normalroute bis 3350 m, dann nach Norden auf dem Gletscher der Westflanke. Rund 1000 m hohe Nordostwand auf der anderen Seite des Grats (Powderguide). Grad der Gratstücke geschätzt (Fels III), die Quellen nennen nur ZS. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "offen": "Alpine Journal 1867 erwähnt den Pass zwischen Finsteraarhorn und Agassizhorn (Agassizjoch) nur als Übergang, nicht den Grat. Die Linie ist der Grat vom Agassizjoch (3747 m, Wikipedia deutsch, im Raster ebenfalls 3747) über den Nordwestgrat zum Hugisattel und Gipfel. Der Zustieg zum Joch von der Hütte ist nirgends beschrieben und nach dem Raster gelegt: über den Weg der Normalroute bis 3350 m, dann nach Norden auf dem Gletscher der Westflanke. Rund 1000 m hohe Nordostwand auf der anderen Seite des Grats (Powderguide). Grad der Gratstücke geschätzt (Fels III), die Quellen nennen nur ZS. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m). Nachtrag 1963. Jahr 1868 nach dem SAC Jahrbuch 1873 (Déchy): G. E. Foster erreichte als Erster den Gipfel von Grindelwald über Finsteraarjoch und Agassizjoch und dann über den Grat.",
    "gesucht": [
     "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
     "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
@@ -549,19 +550,20 @@
     "Abruf https://www.bergwelten.com/t/b/28276",
     "Abruf https://powderguide.com/en/magazine/tourentipps/tourentipp-finsteraarhorn-ii",
     "Abruf https://alpinejournal.org.uk/Contents/Contents_2004_files/AJ 2004 176-182 Venables Finsteraarhorn.pdf",
-    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/"
+    "Abruf https://www.bergsteigen.com/touren/hochtour/finsteraarhorn-nomalweg-ueber-suedwestflanke-und-nordwestgrat/",
+    "Finsteraarhorn Agassizgrat Erstbegehung Nordwestgrat erstmals begangen Jahr Agassizjoch"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE",
    "name": "Südostgrat von der Oberaarjochhütte (Gemschlicke)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
+   "jahr": 1923,
+   "erstbegeher": "Hans Pfändler mit Fritz Suter und Gottfried Bohren",
+   "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "D (Bergsteigen.com, Wikipedia englisch), S mit III UIAA (Wikipedia deutsch), Schlüsselstelle V+ oder VI- (Bergsteigen.com, 14 bis 15 Stunden)",
    "grad_uiaa": "V",
@@ -762,9 +764,11 @@
     "https://www.summitpost.org/mountain/rock/150587/finsteraarhorn.html",
     "https://www.summitpost.org/view_object.php?object_id=389152",
     "https://www.bergwelten.com/h/oberaarjochhuette",
-    "https://mail.alpinejournal.org.uk/Contents/Contents_1877_files/AJ 1877 Vol 8 269-274 Gardiner Alps.pdf"
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1877_files/AJ 1877 Vol 8 269-274 Gardiner Alps.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/ii-berner-alpen-1-4487/",
+    "https://www.sac-cas.ch/de/die-alpen/finsteraarhorn-suedostgrat-4475/"
    ],
-   "offen": "Der Platzhalter in daten/routen.json (1915, „Jacques Marchand“, Quelle „gewürfelt“) ist nicht belegt. Ein sicheres Jahr für den ganzen Südostgrat habe ich nicht gefunden (elf Suchen). Belegt ist: Am 16. August 1812 sollen Abbühl, Bortis und Volken über die Ostflanke des Südostgrats den Gipfel erreicht haben (Wikipedia deutsch über Flickr-Text, Bergwelten, Wikipedia englisch), Farrar (AJ 1913) hält das nicht für bewiesen und meint, sie seien an einem Nebengipfel (Punkt 3883, „Meyers Spitze“) geblieben, Henry Cordier (AJ 1877) hält die Erzählung für unmöglich. Cordier mit Jakob Anderegg wiederholte 1876 als Erster die Route von Meyer (Farrar), ob bis zum Hauptgipfel, steht nicht in der gelesenen Zusammenfassung. 1905 (Macdonald) und 1907 (Fynn) stiegen die Strecke Grat bis Gipfel mit Zeitnahme (Farrar). Der Ausgangspunkt der heutigen Route ist die Oberaarjochhütte (3258 m, Wikipedia, Bergwelten) über Oberaarjoch (3216 m) und Gemschlicke (3342 m, SummitPost, im Raster 3341 m); die Wegpunkte folgen Bergsteigen.com. Weil die Hütte etwas über dem Joch steht und dahinter der Kessel des Galmigletschers liegt, geht die Höhe am Anfang runter (3258 auf 3040 m). Der Gratverlauf ist aus dem Raster gelegt. Zwischen Punkt 3604 und Punkt 3694 beschreibt Bergsteigen.com einen kurzen Abstieg zum Schneesattel, das Raster zeigt ihn nicht deutlich und er ist deshalb nicht als eigener Wegpunkt eingetragen. Höhen der Türme 3694, 3787, 3883 und Vorgipfel 4167 stammen aus der Beschreibung. Die Quellen widersprechen sich im Grad (D gegen S mit III), die Schlüsselstelle V+ gilt bei Bergsteigen.com für die Variante, in der Rinne ist es leichter. Fels V ist deshalb der höchste Abschnittswert. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "offen": "Der Platzhalter in daten/routen.json (1915, „Jacques Marchand“, Quelle „gewürfelt“) ist nicht belegt. Belegt ist: Am 16. August 1812 sollen Abbühl, Bortis und Volken über die Ostflanke des Südostgrats den Gipfel erreicht haben (Wikipedia deutsch über Flickr-Text, Bergwelten, Wikipedia englisch), Farrar (AJ 1913) hält das nicht für bewiesen und meint, sie seien an einem Nebengipfel (Punkt 3883, „Meyers Spitze“) geblieben, Henry Cordier (AJ 1877) hält die Erzählung für unmöglich. Cordier mit Jakob Anderegg wiederholte 1876 als Erster die Route von Meyer (Farrar), ob bis zum Hauptgipfel, steht nicht in der gelesenen Zusammenfassung. 1905 (Macdonald) und 1907 (Fynn) stiegen die Strecke Grat bis Gipfel mit Zeitnahme (Farrar). Der Ausgangspunkt der heutigen Route ist die Oberaarjochhütte (3258 m, Wikipedia, Bergwelten) über Oberaarjoch (3216 m) und Gemschlicke (3342 m, SummitPost, im Raster 3341 m); die Wegpunkte folgen Bergsteigen.com. Weil die Hütte etwas über dem Joch steht und dahinter der Kessel des Galmigletschers liegt, geht die Höhe am Anfang runter (3258 auf 3040 m). Der Gratverlauf ist aus dem Raster gelegt. Zwischen Punkt 3604 und Punkt 3694 beschreibt Bergsteigen.com einen kurzen Abstieg zum Schneesattel, das Raster zeigt ihn nicht deutlich und er ist deshalb nicht als eigener Wegpunkt eingetragen. Höhen der Türme 3694, 3787, 3883 und Vorgipfel 4167 stammen aus der Beschreibung. Die Quellen widersprechen sich im Grad (D gegen S mit III), die Schlüsselstelle V+ gilt bei Bergsteigen.com für die Variante, in der Rinne ist es leichter. Fels V ist deshalb der höchste Abschnittswert. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m). Nachtrag 1963. Die Alpen 1930 führt am 9. August 1923 die erste Begehung des ganzen Südostgrats von der Gemslücke (Pfändler, Suter, Bohren). Eine Gesellschaft um Oskar Hug und Rudolf Wyss hielt ihre Begehung vom 4. August 1927 für die erste, deshalb nur wahrscheinlich. Teile des Grats waren schon früher begangen.",
    "gesucht": [
     "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
     "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
@@ -786,9 +790,10 @@
     "Abruf https://www.bergwelten.com/h/oberaarjochhuette",
     "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1877_files/AJ 1877 Vol 8 269-274 Gardiner Alps.pdf",
     "Treffer https://en.wikipedia.org/wiki/Oberaarjoch_Hut",
-    "Treffer https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m"
+    "Treffer https://www.bergwelten.com/a/bergportrait-finsteraarhorn-4-273-m",
+    "Finsteraarhorn Südostgrat erste vollständige Begehung von der Gemslücke Jahr"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {

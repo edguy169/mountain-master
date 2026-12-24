@@ -150,7 +150,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Aletschhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN.json`
   - Westnordwestgrat über das Sattelhorn von der Hollandiahütte (`ROUTE_ALETSCHHORN_WEST_NORTHWEST_RIDGE`)
   - Südsüdostgrat von der Oberaletschhütte (Überschreitung mit Abstieg über den Südwestgrat) (`ROUTE_ALETSCHHORN_SOUTHEAST_RIDGE`)
-- [ ] Finsteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
+- [x] Finsteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
   - Nordwestgrat vom Agassizjoch (Agassizgrat) (`ROUTE_FINSTERAARHORN_INTEGRAL_NORTHWEST_RIDGE_AGASSIZGRAT`)
   - Südostgrat von der Oberaarjochhütte (Gemschlicke) (`ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE`)
 - [ ] Schreckhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN.json`
