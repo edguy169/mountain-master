@@ -55,7 +55,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Freigegeben am 24.12.2026 |
 | RED 2 | Zwei Prüfungen für S4 und S5. Auftrag `spiel/AUFTRAG_RED.md`, Runde 2 | Freigegeben am 24.12.2026 |
 | WM-G | World Mode, Gerüst samt Kalender. Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
-| D1 | World Mode, Daten Berge (A28, A29, A50). Auftrag `recherche/AUFTRAG_DATEN_WM.md` | Freigegeben am 24.12.2026 |
+| D1 | World Mode, Daten Berge (A28, A29, A50). Auftrag `recherche/AUFTRAG_DATEN_WM.md` | Freigegeben am 24.12.2026. Fertig am 24.12.2026. `daten/bergwerte.json` und `daten/erstbesteigungen.json` für alle 4118 Ziele, `daten/tote_bis_1962.json` mit 184 Einträgen. Ruhm und Tote sind meist geschätzt, Einzelheiten in `recherche/BERICHT_D1.md`. Abnahme offen |
 | D2 | World Mode, Daten Orte und Wege (A39, A40, A47). Auftrag `recherche/AUFTRAG_DATEN_WM.md` | Freigegeben am 24.12.2026. Fertig am 24.12.2026. `daten/orte.json` mit 268 Gebirgen, 28 Häfen und Flugplätzen, 85 Wohnorten und 164 Bergregionen, dazu 17 neue Anmärsche und das erste Dorf an allen 125 Basislagern. Vieles ist geschätzt, Einzelheiten in `recherche/BERICHT_D2.md`. Abnahme offen |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
