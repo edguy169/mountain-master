@@ -1040,7 +1040,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 298.1 Admiralty Mountains (1 Ziele, 1 Einträge)
 
-- [ ] Mount Minto (4163 m), 1, `recherche/massiv_243/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_MINTO.json`
+- [x] Mount Minto (4163 m), 1, `recherche/massiv_243/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_MINTO.json`
 
 ## Block M21 Asien 1 (Phase 3: 10 Stücke, 28 Ziele, 78 Einträge)
 

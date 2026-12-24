@@ -1,0 +1,360 @@
+{
+ "ziel": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_MINTO",
+ "name": "Mount Minto",
+ "hoehe": 4163,
+ "lat": -71.78666,
+ "lon": 168.75,
+ "offen": "",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "umgewandeltes Sedimentgestein mit etwas Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198514300/Mountaineering-in-Antarctica"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Minto",
+   "lat": -71.7868,
+   "lon": 168.75043,
+   "z": 4163,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_MINTO_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Greg Mortimer, Lincoln Hall, Jonathan Chester, Lyle Closs, Glenn Singleman, Chris Hilton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "technisch leicht",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats (etwa 3050 m)",
+     "lat": -71.804,
+     "lon": 168.741,
+     "z": 3098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der leichten Felsen",
+     "lat": -71.798,
+     "lon": 168.747,
+     "z": 3476,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Firngrats",
+     "lat": -71.79,
+     "lon": 168.747,
+     "z": 3934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Minto",
+     "lat": -71.7868,
+     "lon": 168.75043,
+     "z": 4163,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Fels am unteren Grat",
+     "von_z": 3098,
+     "bis_z": 3476,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    },
+    {
+     "name": "Eleganter Firngrat",
+     "von_z": 3476,
+     "bis_z": 3934,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3934,
+     "bis_z": 4163,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/",
+    "https://publications.americanalpineclub.org/articles/12199914100"
+   ],
+   "gesucht": [
+    "Mount Minto Admiralty Mountains 1988 Australian first ascent route Mortimer Hall south face ice couloir",
+    "\"Mount Minto\" first ascent 1988 Lincoln Hall Mortimer route south ridge summit 18 February; earlier attempts German GANOVEX 1980s Minto",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/ south ridge 1988",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Minto February 1988"
+   ],
+   "offen": "Februar 1988, rund 130 km Schlittenziehen bis zum Berg, am Gipfeltag etwa 50 Grad unter null. Abschnitte nach dem Bericht (je etwa 450 m Fels und Firngrat, 150 m Gipfelhang), Linie auf dem Grat geschätzt. Die Spieldaten nennen 1967, richtig ist 1988. Ein österreichisches Team wollte den Berg 1986, sein Schiff sank vorher."
+  },
+  {
+   "id": "MM_NEU_MINTO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Greg Mortimer, Lincoln Hall, Jonathan Chester, Lyle Closs, Glenn Singleman, Chris Hilton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "technisch leicht",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats (etwa 3050 m)",
+     "lat": -71.804,
+     "lon": 168.741,
+     "z": 3098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der leichten Felsen",
+     "lat": -71.798,
+     "lon": 168.747,
+     "z": 3476,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Firngrats",
+     "lat": -71.79,
+     "lon": 168.747,
+     "z": 3934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Minto",
+     "lat": -71.7868,
+     "lon": 168.75043,
+     "z": 4163,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Fels am unteren Grat",
+     "von_z": 3098,
+     "bis_z": 3476,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    },
+    {
+     "name": "Eleganter Firngrat",
+     "von_z": 3476,
+     "bis_z": 3934,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3934,
+     "bis_z": 4163,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/",
+    "https://publications.americanalpineclub.org/articles/12199914100"
+   ],
+   "gesucht": [
+    "Mount Minto Admiralty Mountains 1988 Australian first ascent route Mortimer Hall south face ice couloir",
+    "\"Mount Minto\" first ascent 1988 Lincoln Hall Mortimer route south ridge summit 18 February; earlier attempts German GANOVEX 1980s Minto",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/ south ridge 1988",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Minto February 1988"
+   ],
+   "offen": "Februar 1988, rund 130 km Schlittenziehen bis zum Berg, am Gipfeltag etwa 50 Grad unter null. Abschnitte nach dem Bericht (je etwa 450 m Fels und Firngrat, 150 m Gipfelhang), Linie auf dem Grat geschätzt. Die Spieldaten nennen 1967, richtig ist 1988. Ein österreichisches Team wollte den Berg 1986, sein Schiff sank vorher.",
+   "gleich_wie": "ROUTE_MOUNT_MINTO_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MINTO_ABSTIEG",
+   "name": "Üblicher Abstieg über den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Greg Mortimer, Lincoln Hall, Jonathan Chester, Lyle Closs, Glenn Singleman, Chris Hilton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "technisch leicht",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats (etwa 3050 m)",
+     "lat": -71.804,
+     "lon": 168.741,
+     "z": 3098,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der leichten Felsen",
+     "lat": -71.798,
+     "lon": 168.747,
+     "z": 3476,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Firngrats",
+     "lat": -71.79,
+     "lon": 168.747,
+     "z": 3934,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Minto",
+     "lat": -71.7868,
+     "lon": 168.75043,
+     "z": 4163,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Fels am unteren Grat",
+     "von_z": 3098,
+     "bis_z": 3476,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    },
+    {
+     "name": "Eleganter Firngrat",
+     "von_z": 3476,
+     "bis_z": 3934,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3934,
+     "bis_z": 4163,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/",
+    "https://publications.americanalpineclub.org/articles/12199914100"
+   ],
+   "gesucht": [
+    "Mount Minto Admiralty Mountains 1988 Australian first ascent route Mortimer Hall south face ice couloir",
+    "\"Mount Minto\" first ascent 1988 Lincoln Hall Mortimer route south ridge summit 18 February; earlier attempts German GANOVEX 1980s Minto",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-northern-victoria-land-mount-minto/ south ridge 1988",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Minto February 1988"
+   ],
+   "offen": "Februar 1988, rund 130 km Schlittenziehen bis zum Berg, am Gipfeltag etwa 50 Grad unter null. Abschnitte nach dem Bericht (je etwa 450 m Fels und Firngrat, 150 m Gipfelhang), Linie auf dem Grat geschätzt. Die Spieldaten nennen 1967, richtig ist 1988. Ein österreichisches Team wollte den Berg 1986, sein Schiff sank vorher.",
+   "gleich_wie": "ROUTE_MOUNT_MINTO_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
