@@ -376,7 +376,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 61.1 Hohe Tatra (9 Ziele, 17 Einträge)
 
-- [ ] Gánok (2462 m), 3, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GANOK.json`
+- [x] Gánok (2462 m), 3, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GANOK.json`
 - [ ] Malý Kežmarský štít (2513 m), 2, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MALY_KEZMARSKY_STIT.json`
 - [ ] Zamarła Turnia (2179 m), 2, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_ZAMARA_TURNIA.json`
 - [ ] Mnich (2068 m), 2, `recherche/massiv_68/OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MNICH.json`
