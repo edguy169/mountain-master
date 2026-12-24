@@ -1,0 +1,1503 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_YARI",
+ "name": "Mount Yari",
+ "hoehe": 3180,
+ "lat": 36.34194,
+ "lon": 137.6475,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Yari",
+   "lat": 36.34194,
+   "lon": 137.6475,
+   "z": 3180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+  },
+  {
+   "art": "huette",
+   "name": "Yarigatake Berghütte",
+   "lat": 36.3406,
+   "lon": 137.6473,
+   "z": 3080,
+   "genau": "geschätzt",
+   "baujahr": 1926,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+  },
+  {
+   "art": "huette",
+   "name": "Sessho Hütte",
+   "lat": 36.3395,
+   "lon": 137.6527,
+   "z": 2870,
+   "genau": "geschätzt",
+   "baujahr": 1922,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_YARI_YARISAWA_NORMAL_ROUTE",
+   "name": "Normalweg durch das Yarisawa (槍沢)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg, am Gipfel Ketten und Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lagerplatz Babadaira",
+     "lat": 36.3262,
+     "lon": 137.672,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig zum Mizumata Sattel",
+     "lat": 36.3318,
+     "lon": 137.6693,
+     "z": 2120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach Tengupara",
+     "lat": 36.3338,
+     "lon": 137.6625,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grünes Band",
+     "lat": 36.3368,
+     "lon": 137.6568,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sessho Hütte",
+     "lat": 36.3395,
+     "lon": 137.6527,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg im Yarisawa",
+     "von_z": 2000,
+     "bis_z": 2120,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Schneefeld oder Schutt im Talschluss",
+     "von_z": 2120,
+     "bis_z": 2360,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Steiler Weg zum Grünen Band",
+     "von_z": 2360,
+     "bis_z": 2720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Schutthang zur unteren Hütte",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Zickzack zur oberen Hütte",
+     "von_z": 2870,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Gipfelturm mit Ketten und Leitern",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4956",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=244300",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=35284"
+   ],
+   "offen": "Von Kamikochi durch das Tal, hier ab dem Lagerplatz Babadaira eingetragen. Erste Besteigung des Berges 1828 durch den Mönch 播隆, sein genauer Weg ist nicht belegt, daher kein Jahr. Punkte nach Geländehöhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (槍沢ルート)",
+    "Seite geöffnet https://www.yamakei-online.com/cl_record/detail.php?id=244300 (槍沢 Aufstiegsbericht)",
+    "槍ヶ岳 槍沢ルート 解説 ババ平 天狗原分岐 グリーンバンド 殺生ヒュッテ 穂先 鎖 はしご"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_YARI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Yarisawa, 槍沢)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Leicht Lagerplatz Babadaira",
+     "lat": 36.3262,
+     "lon": 137.672,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Abzweig zum Mizumata Sattel",
+     "lat": 36.3318,
+     "lon": 137.6693,
+     "z": 2120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Abzweig nach Tengupara",
+     "lat": 36.3338,
+     "lon": 137.6625,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Grünes Band",
+     "lat": 36.3368,
+     "lon": 137.6568,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Sessho Hütte",
+     "lat": 36.3395,
+     "lon": 137.6527,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg im Yarisawa",
+     "von_z": 2000,
+     "bis_z": 2120,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Schneefeld oder Schutt im Talschluss",
+     "von_z": 2120,
+     "bis_z": 2360,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Steiler Weg zum Grünen Band",
+     "von_z": 2360,
+     "bis_z": 2720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Schutthang zur unteren Hütte",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Zickzack zur oberen Hütte",
+     "von_z": 2870,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Gipfelturm mit Ketten und Leitern",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4956",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=35284"
+   ],
+   "offen": "Gilt im Wanderführer als gut für den ersten Besuch. Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yama-ya/detail.php?id=4956 (槍沢ルート)",
+    "槍ヶ岳 槍沢ルート 解説 ババ平 天狗原分岐 グリーンバンド 殺生ヒュッテ 穂先 鎖 はしご"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_YARI_YARISAWA_NORMAL_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_YARI_ABSTIEG",
+   "name": "Abstieg durch das Yarisawa",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Lagerplatz Babadaira",
+     "lat": 36.3262,
+     "lon": 137.672,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Abzweig zum Mizumata Sattel",
+     "lat": 36.3318,
+     "lon": 137.6693,
+     "z": 2120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Abzweig nach Tengupara",
+     "lat": 36.3338,
+     "lon": 137.6625,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Grünes Band",
+     "lat": 36.3368,
+     "lon": 137.6568,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Sessho Hütte",
+     "lat": 36.3395,
+     "lon": 137.6527,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg im Yarisawa",
+     "von_z": 2000,
+     "bis_z": 2120,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Schneefeld oder Schutt im Talschluss",
+     "von_z": 2120,
+     "bis_z": 2360,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Steiler Weg zum Grünen Band",
+     "von_z": 2360,
+     "bis_z": 2720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Schutthang zur unteren Hütte",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Zickzack zur oberen Hütte",
+     "von_z": 2870,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    },
+    {
+     "name": "Gipfelturm mit Ketten und Leitern",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=244300"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4956",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=35284"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung. Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yama-ya/detail.php?id=4956 (槍沢 Abstieg)",
+    "槍ヶ岳 槍沢ルート 解説 ババ平 天狗原分岐 グリーンバンド 殺生ヒュッテ 穂先 鎖 はしご"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_YARI_YARISAWA_NORMAL_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_YARI_HIGASHIKAMA",
+   "name": "Ostgrat Higashikama (東鎌尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ost Sattel Mizumata",
+     "lat": 36.3378,
+     "lon": 137.668,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ost Oyari Hütte",
+     "lat": 36.3385,
+     "lon": 137.6545,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ost Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostgrat mit Leitern und Ketten",
+     "von_z": 2480,
+     "bis_z": 2870,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4956&pg=3"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "von_z": 2870,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4956&pg=3"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4956&pg=3"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4956&pg=3"
+   ],
+   "offen": "Teil des Höhenwegs von Nakabusa über den Tsubakuro. Hier ab dem Sattel Mizumata. Jahr der ersten Begehung nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (表銀座 東鎌尾根)",
+    "Seite geöffnet https://www.yamakei-online.com/yama-ya/detail.php?id=4956&pg=3 (東鎌尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_YARI_NISHIKAMA",
+   "name": "Westgrat Nishikama (西鎌尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1834,
+   "erstbegeher": [
+    "播隆"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "West Sugoroku Hütte",
+     "lat": 36.359,
+     "lon": 137.5888,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Sattel Senjo",
+     "lat": 36.3454,
+     "lon": 137.634,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Grat mit Ketten, es geht auf und ab",
+     "von_z": 2490,
+     "bis_z": 2700,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=174182"
+    },
+    {
+     "name": "Schutt und Fels zum Gipfelfuß",
+     "von_z": 2700,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=174182"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=174182"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=176457",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=174182",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Laut Kletterchronik ging 播隆 1834 vom Yari über diesen Grat weiter nach Westen, also in Gegenrichtung. Zwischendurch geht es mehrmals runter. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (裏銀座 西鎌尾根)",
+    "Seite geöffnet https://www.yamakei-online.com/cl_record/detail.php?id=174182 (西鎌尾根)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (西鎌尾根 播隆)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_YARI_HIDASAWA",
+   "name": "Weg durch die Hida Mulde (飛騨沢)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hida Yaridaira Hütte",
+     "lat": 36.324,
+     "lon": 137.6265,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hida Obere Hida Mulde",
+     "lat": 36.333,
+     "lon": 137.639,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hida Hida Sattel",
+     "lat": 36.3378,
+     "lon": 137.645,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hida Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Hida Mulde",
+     "von_z": 1990,
+     "bis_z": 2680,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Steiler Schutt zum Sattel",
+     "von_z": 2680,
+     "bis_z": 2990,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Grat zur Hütte",
+     "von_z": 2990,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳"
+   ],
+   "offen": "Von Shin Hotaka über die Yaridaira, hier ab der Hütte. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (槍平・飛騨沢ルート)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_YARI_NAKASAKI",
+   "name": "Nakasaki Grat (中崎尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nakasaki Berg Okumaru",
+     "lat": 36.324,
+     "lon": 137.6195,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nakasaki Nakasaki Grat",
+     "lat": 36.338,
+     "lon": 137.6275,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nakasaki Sattel Senjo",
+     "lat": 36.3454,
+     "lon": 137.634,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nakasaki Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat vom Okumaru",
+     "von_z": 2420,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Schutt und Fels zum Gipfelfuß",
+     "von_z": 2700,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3080,
+     "bis_z": 3180,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳"
+   ],
+   "offen": "Über Wasabidaira und Okumaru. Am Anfang geht es etwas runter. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (わさび平ルート 中崎尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_YARI_KITAKAMA_RIDGE",
+   "name": "Nordgrat Kitakama (北鎌尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1922,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kletterroute ohne Weg",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kita Ausgang der Nordgrat Schlucht",
+     "lat": 36.3665,
+     "lon": 137.6665,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kita Nordgrat Sattel",
+     "lat": 36.361,
+     "lon": 137.6562,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kita Turm Doppyo",
+     "lat": 36.3531,
+     "lon": 137.6555,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kita Flaches Stück Kitakamadaira",
+     "lat": 36.344,
+     "lon": 137.649,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Schlucht zum Sattel",
+     "von_z": 1900,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=181100"
+    },
+    {
+     "name": "Weglose Grattürme bis Doppyo",
+     "von_z": 2450,
+     "bis_z": 2880,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=181100"
+    },
+    {
+     "name": "Umgehungen und Türme",
+     "von_z": 2880,
+     "bis_z": 3010,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=181100"
+    },
+    {
+     "name": "Gipfelaufbau mit zwei Kaminen",
+     "von_z": 3010,
+     "bis_z": 3180,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=181100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=181100",
+    "https://yamap.com/activities/42556996/article",
+    "https://www.asahi-net.or.jp/~mv2s-kthr/kitakama/onepoint.htm",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Zugang von Kamikochi über den Sattel Mizumata oder durch das Takase Tal. 1920 wurde der Grat vom Gipfel her abgestiegen (小林喜作 und Begleiter), 1922 wetteiferten Studenten von Waseda und Gakushuin um die erste Überschreitung, die Quelle nennt das unsicher. Namen daher nicht eingetragen.",
+   "gesucht": [
+    "槍ヶ岳 北鎌尾根 北鎌のコル 天狗の腰掛 独標 北鎌平 チムニー ルート解説",
+    "Seite geöffnet https://yamap.com/activities/42556996/article (北鎌尾根)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (北鎌尾根)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (北鎌尾根)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_YARI_TORYO",
+   "name": "Ostrippe (槍ヶ岳東稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": [
+    "Walter Weston",
+    "根元清蔵",
+    "嘉代吉",
+    "谷口音吉"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostrippe Tenjo Schlucht",
+     "lat": 36.3465,
+     "lon": 137.6605,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostrippe Ostrippe Mitte",
+     "lat": 36.3432,
+     "lon": 137.6515,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Tenjo Schlucht auf die Rippe",
+     "von_z": 2320,
+     "bis_z": 2890,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Rippe zum Gipfel",
+     "von_z": 2890,
+     "bis_z": 3180,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Laut Wikipedia nur im Winter begangen, von der Tenjo Schlucht zum Gipfel. 1912 erstmals durch Walter Weston mit den Führern 根元清蔵, 嘉代吉 und 谷口音吉, erste Winterbegehung 1958 durch 南博人. Linie und Grad geschätzt.",
+   "gesucht": [
+    "槍ヶ岳 東稜 大槍東南稜 バリエーション 天上沢 登攀記録 ピッチ",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (槍ヶ岳東稜)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (槍ヶ岳東稜)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_YARI_OYARI_TONAN",
+   "name": "Südostrippe des Gipfelturms (大槍東南稜)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Suedost Sessho Hütte unten",
+     "lat": 36.3395,
+     "lon": 137.6527,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suedost Südostrippe Mitte",
+     "lat": 36.3408,
+     "lon": 137.6495,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rippe",
+     "von_z": 2870,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Rippe zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3180,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳"
+   ],
+   "offen": "Nur der Name ist belegt. Linie, Höhen und Grad geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "槍ヶ岳 東稜 大槍東南稜 バリエーション 天上沢 登攀記録 ピッチ",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (大槍東南稜)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_YARI_NISHIRYO_KOYARI",
+   "name": "Westrippe über den Koyari (小槍 西稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht laut Bergführern",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kosou Berghütte am Gipfelfuß",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kosou Fuß des kleinen Turms",
+     "lat": 36.3423,
+     "lon": 137.6462,
+     "z": 3085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kosou Spitze Koyari",
+     "lat": 36.3426,
+     "lon": 137.6465,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kosou Nebentürme Magoyari",
+     "lat": 36.3422,
+     "lon": 137.647,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.34194,
+     "lon": 137.6475,
+     "z": 3180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg um den Gipfelfuß",
+     "von_z": 3080,
+     "bis_z": 3085,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Kletterei auf den Koyari",
+     "von_z": 3085,
+     "bis_z": 3100,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Abseilen und Grat über die Nebentürme",
+     "von_z": 3100,
+     "bis_z": 3140,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    },
+    {
+     "name": "Letzte Stufe zum Gipfel",
+     "von_z": 3140,
+     "bis_z": 3180,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/槍ヶ岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/槍ヶ岳",
+    "https://www.yarigatake.co.jp/wp/wp-content/uploads/2024/09/a547c87b85fdce40fec6806968d56dab.pdf"
+   ],
+   "offen": "Vom Fuß des Koyari über zwei Nebentürme zum Gipfel, rund 120 Höhenmeter mit Abseilen von etwa 50 m. 伊藤愿 war 1927 erstmals allein auf dem Koyari. Jahr der Route nicht gefunden. Linie und Grad geschätzt.",
+   "gesucht": [
+    "槍ヶ岳 小槍 西稜 曾孫槍 孫槍 クライミング ピッチ グレード 記録",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/槍ヶ岳 (槍ヶ岳西稜)",
+    "Seite geöffnet https://www.yarigatake.co.jp/wp/wp-content/uploads/2024/09/a547c87b85fdce40fec6806968d56dab.pdf (小槍 西稜)"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_fehlend": "Gestein nicht belegt, weil keine gelesene Seite es nennt. Die Suche war zeitweise gesperrt."
+}
