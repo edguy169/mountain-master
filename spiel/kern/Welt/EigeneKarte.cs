@@ -1,0 +1,302 @@
+using System.Text;
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Welt;
+
+/// <summary>Wie sicher man etwas weiß (P168).</summary>
+public enum Wissensstufe : byte { Grau, Unsicher, ZiemlichSicher, Bekannt }
+
+/// <summary>Die drei Gefahren, die man an einem Feld übersehen kann.</summary>
+[Flags]
+public enum Gefahrenart : byte { Keine = 0, Lawine = 1, Steinschlag = 2, Serac = 4, Alle = 7 }
+
+/// <summary>Letzter Stand von etwas, das sich ändert (Lager, Seil, Leute). Neues zählt, Älteres überschreibt nie Neueres.</summary>
+public sealed record Stand(string Zustand, int Tag, string Von, int Feld = -1);
+
+/// <summary>
+/// Was die ganze Szene über eine Gegend weiß (P168). Es liegt einmal da und gilt für alle: Die bekannten Routen des Jahres sind ziemlich sicher, alles andere ist grau.
+/// </summary>
+public sealed class Szenewissen
+{
+    internal readonly byte[] Felder;
+
+    public Berg Berg { get; }
+
+    /// <summary>Die Szene weiß nichts.</summary>
+    public Szenewissen(Berg berg) { Berg = berg; Felder = new byte[berg.N]; }
+
+    /// <summary>Alles, was es in diesem Jahr gab. Von einem Versuch weiß man nur grob, wie weit er kam, das zählt als unsicher (Annahme).</summary>
+    public Szenewissen(Gelaende g, Weltjahr jahr) : this(g.Berg)
+    {
+        foreach (var r in g.Routen)
+            if (jahr.Routen[r.Nr] is Routenstand.Bekannt or Routenstand.Versuch)
+            {
+                byte w = Wissen.Packe(jahr.Routen[r.Nr] == Routenstand.Bekannt ? 2 : 1, jahr.Routen[r.Nr] == Routenstand.Bekannt ? 2 : 1, true, Gefahrenart.Keine);
+                foreach (int f in r.Felder) Felder[f] = Wissen.Besser(Felder[f], w);
+            }
+    }
+}
+
+/// <summary>
+/// Wissen über ein Feld in einem Byte: zwei Bit Schwierigkeit, zwei Bit Gefahr, ein Bit "weiß von jemandem, der dort war, ob es Griffe gibt" (P224)
+/// und drei Bit für Gefahren, die er übersehen hat. Eine übersehene Gefahr sagt er nicht an, er weiß nichts davon (P221).
+/// </summary>
+internal static class Wissen
+{
+    public static byte Packe(int schwer, int gefahr, bool griffe, Gefahrenart uebersehen) => (byte)(schwer | gefahr << 2 | (griffe ? 16 : 0) | (int)uebersehen << 5);
+    public static int Schwer(byte w) => w & 3;
+    public static int Gefahr(byte w) => w >> 2 & 3;
+    public static bool Griffe(byte w) => (w & 16) != 0;
+    public static Gefahrenart Uebersehen(byte w) => (Gefahrenart)(w >> 5);
+
+    /// <summary>Es zählt das Beste. Übersehen bleibt nur, was beide übersehen haben.</summary>
+    public static byte Besser(byte a, byte b)
+    {
+        int s = Math.Max(a & 3, b & 3), g = Math.Max(a & 12, b & 12);
+        int u = (a & 12) == 0 ? b & 0xE0 : (b & 12) == 0 ? a & 0xE0 : a & b & 0xE0;
+        return (byte)(s | g | (a | b) & 16 | u);
+    }
+}
+
+/// <summary>
+/// Die eigene Karte eines Kletterers (S1.4, P168, P179): was die Szene weiß, dazu was er selbst gesehen, geklettert oder erzählt bekommen hat,
+/// und der letzte Stand von allem, was sich ändert. Mit dem echten Berg rechnet niemand. Gegenstück ist die Klasse Wissen in verfahren/spiel/karte.py.
+/// Gespeichert wird nur, was über das Wissen der Szene hinausgeht.
+/// </summary>
+public sealed class EigeneKarte
+{
+    public Berg Berg { get; }
+    public Szenewissen Szene { get; private set; }
+    /// <summary>Kennung des Kletterers. Daraus kommt sein Irrtum je Feld, sie darf sich deshalb nie ändern.</summary>
+    public string Kennung { get; }
+
+    private byte[]? _eigen;                                         // null, solange er nur weiß, was alle wissen
+    private readonly Dictionary<string, Stand> _stand = new(StringComparer.Ordinal);
+    private readonly Dictionary<int, (double Zuschlag, int Bis)> _warnung = new();
+    private readonly HashSet<int> _abgesucht = new();
+    private readonly Dictionary<int, int> _zugeschaut = new();      // Platz -> Tage
+
+    // Schätzung nur für bekannte Felder, wird erst gebaut, wenn jemand fragt
+    private int[] _bekannt = Array.Empty<int>();
+    private double[] _irrSchwer = Array.Empty<double>(), _irrGefahr = Array.Empty<double>();
+    private bool _veraltet = true;
+
+    public EigeneKarte(Berg berg, string kennung, Szenewissen? szene = null)
+    {
+        Berg = berg; Kennung = kennung; Szene = szene ?? new Szenewissen(berg);
+        if (!ReferenceEquals(Szene.Berg, berg)) throw new ArgumentException("Das Wissen der Szene gehört zu einem anderen Berg", nameof(szene));
+    }
+
+    /// <summary>Die Szene hat dazugelernt (neue Route, neues Jahr).</summary>
+    public void SzeneLernt(Szenewissen neu)
+    {
+        if (!ReferenceEquals(neu.Berg, Berg)) throw new ArgumentException("Das Wissen der Szene gehört zu einem anderen Berg", nameof(neu));
+        Szene = neu; _veraltet = true;
+    }
+
+    internal byte Roh(int feld) => _eigen is null ? Szene.Felder[feld] : Wissen.Besser(Szene.Felder[feld], _eigen[feld]);
+    public Wissensstufe Schwierigkeit(int feld) => (Wissensstufe)Wissen.Schwer(Roh(feld));
+    public Wissensstufe Gefahr(int feld) => (Wissensstufe)Wissen.Gefahr(Roh(feld));
+    public Gefahrenart Uebersehen(int feld) => Wissen.Gefahr(Roh(feld)) == 0 ? Gefahrenart.Keine : Wissen.Uebersehen(Roh(feld));
+    public bool KenntGriffe(int feld) => Wissen.Griffe(Roh(feld));
+    public bool Grau(int feld) => Wissen.Schwer(Roh(feld)) == 0;
+
+    public IReadOnlyDictionary<string, Stand> Staende => _stand;
+    public IReadOnlyDictionary<int, (double Zuschlag, int Bis)> Warnungen => _warnung;
+    public ISet<int> Abgesucht => _abgesucht;
+
+    // ---- Lernen ----------------------------------------------------------------------------------------------------------------------
+
+    internal void Lerne(int feld, byte neu)
+    {
+        _eigen ??= new byte[Berg.N];
+        byte alt = _eigen[feld], jetzt = Wissen.Besser(alt, neu);
+        if (alt == jetzt) return;
+        _eigen[feld] = jetzt;
+        _veraltet = true;
+    }
+
+    /// <summary>Er kennt diese Felder jetzt mindestens so gut. Ohne eigene Angabe gilt die Stufe auch für die Gefahr. Verlernt wird nichts.</summary>
+    /// <param name="griffe">Weiß er auch, ob es Griffe gibt? Vom Bild und durchs Fernglas nur, wo man sie sieht (P224).</param>
+    public void Lerne(IEnumerable<int> felder, int stufe, int? gefahr = null, bool griffe = true)
+    {
+        byte w = Wissen.Packe(stufe, gefahr ?? stufe, griffe && stufe > 0, Gefahrenart.Keine);
+        foreach (int f in felder) Lerne(f, w);
+    }
+
+    /// <summary>Selbst gegangen: bekannt. Wie oft dort etwas kommt, weiß man davon noch nicht genau.</summary>
+    public void Geklettert(IEnumerable<int> felder) => Lerne(felder, 3, 2);
+
+    /// <summary>Er hört oder sieht, wie es um ein Ding steht (Lager, Seil, Gruppe). Gibt falsch, wenn er schon Neueres weiß.</summary>
+    public bool Erfaehrt(string ding, string zustand, int tag, string von = "", int feld = -1)
+    {
+        if (_stand.TryGetValue(ding, out var s) && s.Tag >= tag) return false;
+        _stand[ding] = new Stand(zustand, tag, von, feld);
+        return true;
+    }
+
+    /// <summary>Hier ist etwas abgegangen, und er weiß es. Danach hält er die Stelle eine Zeit lang für gefährlicher.</summary>
+    public void Passiert(IReadOnlyCollection<int> felder, int tag, Abgang art, Wissensregeln regeln)
+    {
+        var (z, d) = regeln.NachAbgang(art);
+        foreach (int f in felder) _warnung[f] = (z, tag + d);
+        Lerne(felder, 0, 2);
+    }
+
+    /// <summary>Er bekommt alles erzählt, was der andere weiß, jeweils eine Stufe schlechter. anteil und dinge bestimmt der Erzähler.</summary>
+    public void ErzaehltVon(EigeneKarte anderer, double anteil = 1, IReadOnlyCollection<string>? dinge = null, Zufall? wurf = null)
+    {
+        if (!ReferenceEquals(anderer.Berg, Berg)) throw new ArgumentException("Er erzählt von einem anderen Berg", nameof(anderer));
+        var m = anteil >= 1 ? null : (wurf ?? throw new ArgumentNullException(nameof(wurf))).Zahlen(Berg.N);
+        bool Sagt(int f) => m is null || m[f] < anteil;
+        for (int f = 0; f < Berg.N; f++)
+        {
+            byte w = anderer.Roh(f);
+            if ((w & 15) == 0 || !Sagt(f)) continue;
+            int s = Math.Max(Wissen.Schwer(w) - 1, 0), g = Math.Max(Wissen.Gefahr(w) - 1, 0);
+            if (s + g > 0) Lerne(f, Wissen.Packe(s, g, s > 0 && Wissen.Griffe(w), g > 0 ? Wissen.Uebersehen(w) : Gefahrenart.Keine));
+        }
+        foreach (var (f, v) in anderer._warnung)
+            if (Sagt(f) && v.Bis > (_warnung.TryGetValue(f, out var x) ? x.Bis : -1)) _warnung[f] = v;
+        foreach (var (d, s) in anderer._stand)
+            if (dinge is null || dinge.Contains(d)) Erfaehrt(d, s.Zustand, s.Tag, anderer.Kennung, s.Feld);
+    }
+
+    /// <summary>Tage, die er von diesem Platz aus schon zugeschaut hat, was abgeht.</summary>
+    public int Zugeschaut(int platz) => _zugeschaut.GetValueOrDefault(platz);
+    internal int SchautZu(int platz, int tage) => _zugeschaut[platz] = Zugeschaut(platz) + tage;
+
+    // ---- Schätzen ------------------------------------------------------------------------------------------------------------------------
+
+    private void Auffrischen()
+    {
+        if (!_veraltet) return;
+        var neu = new List<int>();
+        for (int f = 0; f < Berg.N; f++) if ((Roh(f) & 15) != 0) neu.Add(f);
+        if (!neu.SequenceEqual(_bekannt))
+        {
+            // Der Irrtum je Feld kommt aus einer festen Reihe, Zahl f für die Schwierigkeit und Zahl N + f für die Gefahr
+            _bekannt = neu.ToArray();
+            _irrSchwer = new double[_bekannt.Length]; _irrGefahr = new double[_bekannt.Length];
+            var r = new Zufall((long)Pruefzahl(Encoding.UTF8.GetBytes(Kennung)));
+            foreach (var ziel in new[] { _irrSchwer, _irrGefahr })
+                for (int f = 0, i = 0; f < Berg.N; f++)
+                {
+                    double x = r.Random();
+                    if (i < _bekannt.Length && _bekannt[i] == f) ziel[i++] = -1.0 + 2.0 * x;
+                }
+        }
+        _veraltet = false;
+    }
+
+    /// <summary>Schwierigkeit und Gefahr jedes Felds, wie er sie sich vorstellt. Graues bekommt die Annahme.</summary>
+    /// <param name="gelaende">Mit Gelände schätzt er Schweres ohne sichtbaren Riss nach Steilheit und Form (P224) und lässt übersehene Gefahren weg (P221).</param>
+    public void Schaetze(Blick wer, Wissensregeln regeln, int tag, double[] schwer, double[] gefahr, Feldschaetzung? gelaende = null)
+    {
+        Auffrischen();
+        Array.Fill(schwer, regeln.AnnahmeSchwer, 0, Berg.N);
+        Array.Fill(gefahr, regeln.AnnahmeGefahr, 0, Berg.N);
+        double v = wer.Hat(Zug.Pessimistisch) ? .5 : wer.Hat(Zug.Optimistisch) ? -.5 : 0;
+        var fs = Enumerable.Range(0, 4).Select(i => regeln.Spanne(i, wer.Orientierung)).ToArray();
+        var fg = Enumerable.Range(0, 4).Select(i => regeln.SpanneHaeufigkeit(i, wer.Risiko)).ToArray();
+        for (int i = 0; i < _bekannt.Length; i++)
+        {
+            int f = _bekannt[i];
+            byte w = Roh(f);
+            int s = Wissen.Schwer(w), g = Wissen.Gefahr(w);
+            if (s > 0)
+            {
+                double mitte = gelaende is null || Wissen.Griffe(w) || s == 3 ? Berg.Schwer[f] : gelaende.Mitte(f, s == 1 ? Sehweise.Bild : Sehweise.Fernglas);
+                schwer[f] = Math.Clamp(mitte + fs[s] * (_irrSchwer[i] + v), 1, 10);
+            }
+            if (g > 0)
+            {
+                double wahr = gelaende is null || Wissen.Uebersehen(w) == Gefahrenart.Keine ? Berg.Gefahr[f] : gelaende.GefahrOhne(f, Wissen.Uebersehen(w));
+                gefahr[f] = Math.Clamp(wahr + fg[g] * (_irrGefahr[i] + v), 0, 10);
+            }
+        }
+        foreach (var (f, (z, bis)) in _warnung) if (tag <= bis) gefahr[f] = Math.Min(10, gefahr[f] + z);
+    }
+
+    /// <summary>
+    /// Was die Karte für ein Feld anzeigt (P110): Stufe, geschätzte Mitte und die Spanne in ganzen Punkten, vom Bild etwa "4 bis 7". Grau hat keine Zahl.
+    /// </summary>
+    public (Wissensstufe Stufe, double Mitte, int Von, int Bis) Anzeige(int feld, Blick wer, Wissensregeln regeln, double[] geschaetzt)
+    {
+        var st = Schwierigkeit(feld);
+        if (st == Wissensstufe.Grau) return (st, 0, 0, 0);
+        double m = geschaetzt[feld];
+        if (st == Wissensstufe.Bekannt) return (st, m, (int)Math.Round(m), (int)Math.Round(m));
+        int breit = (int)Math.Round(2 * regeln.Spanne((int)st, wer.Orientierung), MidpointRounding.AwayFromZero);
+        int von = Math.Clamp((int)Math.Round(m - breit / 2.0, MidpointRounding.AwayFromZero), 1, 10 - breit);
+        return (st, m, von, von + breit);
+    }
+
+    /// <summary>CRC-32 wie zlib.crc32 in Python.</summary>
+    private static uint Pruefzahl(byte[] b)
+    {
+        uint c = 0xFFFFFFFF;
+        foreach (byte x in b)
+        {
+            c ^= x;
+            for (int k = 0; k < 8; k++) c = (c & 1) != 0 ? c >> 1 ^ 0xEDB88320 : c >> 1;
+        }
+        return ~c;
+    }
+
+    // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Nur was über die Szene hinausgeht. Felder stehen als Läufe (Abstand zum vorigen Lauf, Länge) je Wissen, das hält es klein.</summary>
+    public JsonObject Speichern()
+    {
+        var o = new JsonObject { ["kennung"] = Kennung };
+        if (_eigen is not null)
+        {
+            var jeWissen = new SortedDictionary<byte, (JsonArray Laeufe, int Ende)>();
+            for (int f = 0; f < Berg.N;)
+            {
+                byte w = _eigen[f];
+                int e = f + 1;
+                if (w == 0 || Wissen.Besser(Szene.Felder[f], w) == Szene.Felder[f]) { f = e; continue; }
+                while (e < Berg.N && _eigen[e] == w && Wissen.Besser(Szene.Felder[e], w) != Szene.Felder[e]) e++;
+                if (!jeWissen.TryGetValue(w, out var l)) l = (new JsonArray(), 0);
+                l.Laeufe.Add(f - l.Ende); l.Laeufe.Add(e - f);
+                jeWissen[w] = (l.Laeufe, e);
+                f = e;
+            }
+            if (jeWissen.Count > 0) o["felder"] = new JsonObject(jeWissen.Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value.Laeufe)));
+        }
+        if (_stand.Count > 0) o["stand"] = new JsonObject(_stand.OrderBy(p => p.Key, StringComparer.Ordinal).Select(p => KeyValuePair.Create(p.Key, (JsonNode?)new JsonArray(p.Value.Zustand, p.Value.Tag, p.Value.Von, p.Value.Feld))));
+        if (_warnung.Count > 0) o["warnung"] = new JsonArray(_warnung.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Zuschlag, p.Value.Bis)).ToArray());
+        if (_abgesucht.Count > 0) o["abgesucht"] = new JsonArray(_abgesucht.OrderBy(f => f).Select(f => (JsonNode?)f).ToArray());
+        if (_zugeschaut.Count > 0) o["zugeschaut"] = new JsonArray(_zugeschaut.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray());
+        return o;
+    }
+
+    public static EigeneKarte Laden(JsonObject o, Berg berg, Szenewissen szene)
+    {
+        var k = new EigeneKarte(berg, o["kennung"]!.GetValue<string>(), szene);
+        if (o["felder"] is JsonObject felder)
+        {
+            k._eigen = new byte[berg.N];
+            foreach (var (w, laeufe) in felder)
+            {
+                byte wissen = byte.Parse(w, System.Globalization.CultureInfo.InvariantCulture);
+                var l = laeufe!.AsArray();
+                int f = 0;
+                for (int i = 0; i + 1 < l.Count; i += 2)
+                {
+                    f += l[i]!.GetValue<int>();
+                    int n = l[i + 1]!.GetValue<int>();
+                    Array.Fill(k._eigen, wissen, f, n);
+                    f += n;
+                }
+            }
+        }
+        if (o["stand"] is JsonObject st) foreach (var (d, a) in st) k._stand[d] = new Stand(a![0]!.GetValue<string>(), a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]!.GetValue<int>());
+        if (o["warnung"] is JsonArray wa) foreach (var a in wa) k._warnung[a![0]!.GetValue<int>()] = (a[1]!.GetValue<double>(), a[2]!.GetValue<int>());
+        if (o["abgesucht"] is JsonArray ab) foreach (var a in ab) k._abgesucht.Add(a!.GetValue<int>());
+        if (o["zugeschaut"] is JsonArray zu) foreach (var a in zu) k._zugeschaut[a![0]!.GetValue<int>()] = a[1]!.GetValue<int>();
+        return k;
+    }
+}
