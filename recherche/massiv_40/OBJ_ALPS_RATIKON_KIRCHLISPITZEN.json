@@ -136,11 +136,7 @@
     "https://en.wikipedia.org/wiki/Kirchlispitzen"
    ],
    "offen": "In keiner gelesenen Quelle beschrieben, ganz geschätzt.",
-   "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
-   ],
+   "gesucht": [],
    "vor_1963": null
   },
   {
@@ -164,17 +160,24 @@
      "lat": 47.039,
      "lon": 9.783,
      "z": 2139,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wiesen unter den Türmen auf der Nordseite",
+     "lat": 47.0398,
+     "lon": 9.782,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
-     "name": "Bänder nach Nordosten",
-     "lat": 47.0402,
-     "lon": 9.779,
-     "z": 2260,
+     "name": "Schuttkessel unter dem Grat",
+     "lat": 47.0398,
+     "lon": 9.778,
+     "z": 2254,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg 7. Kirchlispitze",
+     "name": "Gipfel 7. Kirchlispitze",
      "lat": 47.0394,
      "lon": 9.7765,
      "z": 2350,
@@ -183,47 +186,63 @@
    ],
    "abschnitte": [
     {
-     "name": "Schutt vom Schweizertor",
+     "name": "Vom Schweizertor über die Wiesen auf der österreichischen Seite",
      "von_z": 2139,
-     "bis_z": 2260,
+     "bis_z": 2150,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 10,
      "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+     "quelle": "https://www.gulliver.it/?p=413587"
     },
     {
-     "name": "Bänder unter dem Gipfel",
-     "von_z": 2260,
-     "bis_z": 2350,
+     "name": "Steile Grashänge und Geröllrinne mit kleinen Felsstufen, schwache Spuren",
+     "von_z": 2150,
+     "bis_z": 2254,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
      "steil_grad": 35,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+     "quelle": "https://mono.gulliver.it/?p=435614"
+    },
+    {
+     "name": "Schrofen und kurze Rinne zum Gratende",
+     "von_z": 2254,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=413587"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf",
+    "https://www.gulliver.it/?p=413587",
+    "https://mono.gulliver.it/?p=435614"
    ],
-   "offen": "Hier in Aufstiegsrichtung eingetragen. Abseilen laut Führer nur im Notfall. Punkte geschätzt.",
+   "offen": "Hier in Aufstiegsrichtung eingetragen. Verlauf nach zwei italienischen Tourenberichten: vom Gipfelgrat durch eine kurze Rinne, dann Geröll und steiles Gras auf der Nordseite zum Schweizertor. Punkte geschätzt.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Kirchlispitzen Abstieg Schweizertor Bänder Kletterer Gipfel 7. Kirchlispitze Abseilen"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -305,11 +324,11 @@
     "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1957-9667/",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
    ],
-   "offen": "Welche der sieben Spitzen, sagt der Bericht nicht. Linie und Zwischenpunkte geschätzt, Wand etwa 300 m, 5 Stunden.",
+   "offen": "Die Meldung von 1957 sagt nicht, welche der sieben Spitzen. Wand etwa 300 m, guter Fels, 5 Stunden, bis IV, einzelne Stellen V, eine V+. Keine Quelle nennt den Verlauf.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Kirchlispitze Südwand Niedermann Hiebeler 1957 Kletterroute Seillängen",
+    "Toni Hiebeler Max Niedermann Kirchlispitze Südwand erste Begehung 1957 Riss Kamin",
+    "Kirchlispitzen Südwand 1957 neue Bergfahrten Niedermann Rätikon Kletterei Stunden"
    ],
    "vor_1963": true
   },
@@ -391,11 +410,12 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=51475"
    ],
-   "offen": "320 m. Erster IX- der Alpen laut DAV. Verlauf in der Wand nicht beschrieben, Punkte geschätzt.",
+   "offen": "320 m, links der Unendlichen Geschichte. Erster IX- der Alpen laut DAV. Keine Quelle nennt den Verlauf.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Amarcord Kirchlispitzen Scheel 1984 Seillängen IX- Route Beschreibung Topo",
+    "Amarcord Rätikon 7. Kirchlispitze Seillänge Kletterbericht Martin Scheel 1984 neunter Grad",
+    "Amarcord Kirchlispitze via arrampicata Martin Scheel Rätikon tiri",
+    "Amarcord 1984 erster IX- der Alpen Rätikon Scheel Route Verlauf Platten"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -419,15 +439,15 @@
     {
      "name": "Wandfuß unter der 4. Kirchlispitze",
      "lat": 47.037,
-     "lon": 9.7648,
+     "lon": 9.7654,
      "z": 2290,
      "genau": "geschätzt"
     },
     {
-     "name": "Band in Wandmitte, 4. Spitze links",
+     "name": "Stand vor der großen Länge",
      "lat": 47.0376,
-     "lon": 9.7648,
-     "z": 2390,
+     "lon": 9.7654,
+     "z": 2413,
      "genau": "geschätzt"
     },
     {
@@ -440,49 +460,98 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
+     "name": "Erste Länge (7b+)",
      "von_z": 2290,
-     "bis_z": 2390,
+     "bis_z": 2331,
      "baustein": "Platte",
-     "fels": 7,
+     "fels": 8,
      "eis": 0,
-     "steil_grad": 78,
-     "griffe": 1,
-     "haken": 1,
-     "fest": "fest",
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299"
+     "quelle": "https://www.planetmountain.com/en/photos/31425"
     },
     {
-     "name": "Schlüssellängen",
-     "von_z": 2390,
-     "bis_z": 2494,
-     "baustein": "Steile Wand",
+     "name": "Glatte Platte (8a)",
+     "von_z": 2331,
+     "bis_z": 2372,
+     "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "steil_grad": 84,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/photos/31425"
+    },
+    {
+     "name": "Technische Platte (8a)",
+     "von_z": 2372,
+     "bis_z": 2413,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/interviews/nina-caprez-and-marc-le-menestrel-repeat-hannibals-alptraum-in-ratikon.html"
+    },
+    {
+     "name": "Die große Länge (8a)",
+     "von_z": 2413,
+     "bis_z": 2454,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
      "markant": true,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/interviews/nina-caprez-and-marc-le-menestrel-repeat-hannibals-alptraum-in-ratikon.html"
+    },
+    {
+     "name": "Ausstiegslänge mit schwerem Boulder (7b+)",
+     "von_z": 2454,
+     "bis_z": 2494,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299"
+     "quelle": "https://www.planetmountain.com/en/news/interviews/nina-caprez-and-marc-le-menestrel-repeat-hannibals-alptraum-in-ratikon.html"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299",
     "https://www.planetmountain.com/en/photos/31425",
-    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699"
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699",
+    "https://www.planetmountain.com/en/news/interviews/nina-caprez-and-marc-le-menestrel-repeat-hannibals-alptraum-in-ratikon.html"
    ],
-   "offen": "220 m, weite Hakenabstände. Punkte geschätzt.",
+   "offen": "Fünf Seillängen rechts neben dem Silbergeier, glatter Kalk, sehr weite Hakenabstände. Eine Tourismusseite nennt sechs Längen. Höhen der Stände geschätzt, Länge laut DAV 220 m.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Hannibals Alptraum Kirchlispitze Scheel Bösch Seillängen 7b+ Bericht",
+    "Hannibal's Alptraum 4th Kirchlispitze pitches topo Caprez Le Menestrel slab",
+    "Hannibals Alptraum 1986 vierte Kirchlispitze Haken Skyhook Erstbegehung Wiederholung"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -511,10 +580,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Zentrale Wand Mitte",
+     "name": "Stand unter den Schlüssellängen",
      "lat": 47.0381,
+     "lon": 9.7766,
+     "z": 2171,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Schlüsselverschneidung",
+     "lat": 47.0385,
      "lon": 9.7765,
-     "z": 2200,
+     "z": 2223,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Dach",
+     "lat": 47.039,
+     "lon": 9.7766,
+     "z": 2299,
      "genau": "geschätzt"
     },
     {
@@ -527,64 +610,162 @@
    ],
    "abschnitte": [
     {
-     "name": "Längen 1 bis 4, VII+ bis IX+",
+     "name": "Kompakte Einstiegsplatten (VII+, dann VIII-)",
      "von_z": 2070,
-     "bis_z": 2180,
+     "bis_z": 2121,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
+    },
+    {
+     "name": "Steile glatte Platte (IX-)",
+     "von_z": 2121,
+     "bis_z": 2146,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
      "steil_grad": 82,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/"
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
     },
     {
-     "name": "Längen 5 und 6, X und X+",
-     "von_z": 2180,
-     "bis_z": 2240,
+     "name": "Platte der 7c+ Länge (IX+)",
+     "von_z": 2146,
+     "bis_z": 2171,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "steil_grad": 83,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/siebe-vanhee-erfolgreich-im-raetikon-unendliche-geschichte-gepunktet/"
+    },
+    {
+     "name": "Plattenboulder auf feinen Tritten (8b)",
+     "von_z": 2171,
+     "bis_z": 2197,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/siebe-vanhee-erfolgreich-im-raetikon-unendliche-geschichte-gepunktet/"
+    },
+    {
+     "name": "Schlüssellänge: heikle Einstiegsplatte in eine abdrängende Verschneidung (8b+)",
+     "von_z": 2197,
+     "bis_z": 2223,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/"
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
     },
     {
-     "name": "Längen 7 bis 11, VII bis IX-",
-     "von_z": 2240,
+     "name": "Platten darüber (VII und VIII+)",
+     "von_z": 2223,
+     "bis_z": 2274,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
+    },
+    {
+     "name": "Leichtere Platte mit weitem Hakenabstand (6b)",
+     "von_z": 2274,
+     "bis_z": 2299,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
+    },
+    {
+     "name": "Abdrängendes Dach (7b+)",
+     "von_z": 2299,
+     "bis_z": 2325,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
+    },
+    {
+     "name": "Ausstiegslänge (7a)",
+     "von_z": 2325,
      "bis_z": 2350,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 80,
-     "griffe": 1,
-     "haken": 2,
-     "fest": "fest",
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/"
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/",
-    "https://www.beatkammerlander.com/highlights/1991-unendliche-geschichte/"
+    "https://www.beatkammerlander.com/highlights/1991-unendliche-geschichte/",
+    "https://www.bergsteigen.com/news/expeditionen/unendliche-geschichte-1/",
+    "https://www.lacrux.com/klettern/siebe-vanhee-erfolgreich-im-raetikon-unendliche-geschichte-gepunktet/"
    ],
-   "offen": "320 m, 11 Seillängen. Die härtesten Längen liegen in der unteren Wandhälfte bis Mitte.",
+   "offen": "320 m, 11 Seillängen. Grade je Länge und Art der Schlüssellänge und der letzten drei Längen aus bergsteigen.com. Höhen der Stände gleichmäßig geschätzt. Andere Seiten nennen 400 bis 450 m Kletterlänge.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Unendliche Geschichte 7. Kirchlispitze Kammerlander Seillängen Grade Verlauf Topo",
+    "Neverending Story Kirchlispitze 8b+ multipitch crux slab dihedral roof pitch Zangerl",
+    "Unendliche Geschichte Rätikon Nina Caprez Babsi Zangerl Längen Platten Bericht Dach Verschneidung"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -606,17 +787,17 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Wandfuß unter der 4. Kirchlispitze",
-     "lat": 47.037,
-     "lon": 9.7652,
-     "z": 2290,
+     "name": "Einstieg auf halber Wandhöhe, 4. Spitze",
+     "lat": 47.0374,
+     "lon": 9.7649,
+     "z": 2270,
      "genau": "geschätzt"
     },
     {
-     "name": "Band in Wandmitte, 4. Spitze rechts",
-     "lat": 47.0376,
-     "lon": 9.7652,
-     "z": 2390,
+     "name": "Stand nach der dritten Länge",
+     "lat": 47.0378,
+     "lon": 9.7649,
+     "z": 2381,
      "genau": "geschätzt"
     },
     {
@@ -629,49 +810,115 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
-     "von_z": 2290,
-     "bis_z": 2390,
+     "name": "Einstiegsplatte (8b)",
+     "von_z": 2270,
+     "bis_z": 2307,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 78,
-     "griffe": 1,
-     "haken": 1,
-     "fest": "fest",
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.beatkammerlander.com/highlights/1994-silbergeier/"
+     "quelle": "https://www.ukclimbing.com/news/2025/06/lara_neumeier_climbs_silbergeier_8b+_multipitch-73994"
     },
     {
-     "name": "Schlüssellängen",
-     "von_z": 2390,
+     "name": "Steile Platte mit kleinen Leisten (7c+)",
+     "von_z": 2307,
+     "bis_z": 2344,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/2025/06/lara_neumeier_climbs_silbergeier_8b+_multipitch-73994"
+    },
+    {
+     "name": "Senkrechte Wand mit winzigen Tritten (8a+)",
+     "von_z": 2344,
+     "bis_z": 2381,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/2025/06/lara_neumeier_climbs_silbergeier_8b+_multipitch-73994"
+    },
+    {
+     "name": "Leichteste Länge (7a+)",
+     "von_z": 2381,
+     "bis_z": 2419,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/2025/06/lara_neumeier_climbs_silbergeier_8b+_multipitch-73994"
+    },
+    {
+     "name": "Schwerste Länge (8b+), am Ende leichter mit Sturzgefahr",
+     "von_z": 2419,
+     "bis_z": 2457,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/silbergeier-iv-kirchlispitze.html"
+    },
+    {
+     "name": "Ausstiegslänge mit Quergang nach links (7c+ bis 8a)",
+     "von_z": 2457,
      "bis_z": 2494,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
-     "markant": true,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.beatkammerlander.com/highlights/1994-silbergeier/"
+     "quelle": "https://www.ukclimbing.com/news/2025/06/lara_neumeier_climbs_silbergeier_8b+_multipitch-73994"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.beatkammerlander.com/highlights/1994-silbergeier/",
     "https://www.lacrux.com/?p=16260",
-    "https://www.planetmountain.com/en/photos/31425"
+    "https://www.planetmountain.com/en/photos/31425",
+    "https://www.planetmountain.com/en/routes/silbergeier-iv-kirchlispitze.html",
+    "https://www.ukclimbing.com/news/2025/06/lara_neumeier_climbs_silbergeier_8b+_multipitch-73994"
    ],
-   "offen": "Etwa 200 m, sehr guter Fels. Punkte geschätzt.",
+   "offen": "Sechs Seillängen nach UKClimbing, Zustieg über Fixseile zur Platte auf halber Höhe, Abstieg durch Abseilen über die Route. Länge je nach Quelle 160 bis 240 m. Höhen der Stände geschätzt.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Silbergeier Kirchlispitzen Seillängen 7c+ 8b+ Beschreibung Kammerlander",
+    "Silbergeier climbing report pitch 1 slab pitch 5 traverse Rätikon trip report",
+    "Hannibals Alptraum 1986 vierte Kirchlispitze Haken Skyhook Erstbegehung Wiederholung"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -700,10 +947,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Zentrale Wand rechts",
-     "lat": 47.0381,
+     "name": "Stand unter der ersten 8c Länge",
+     "lat": 47.0379,
      "lon": 9.7773,
-     "z": 2200,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der ersten 8c Länge",
+     "lat": 47.0382,
+     "lon": 9.7773,
+     "z": 2176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der schönsten 8b+ Länge",
+     "lat": 47.0388,
+     "lon": 9.7773,
+     "z": 2285,
      "genau": "geschätzt"
     },
     {
@@ -716,48 +977,163 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
+     "name": "Sehr glatte Platte mit nur drei Bohrhaken (6c)",
      "von_z": 2070,
-     "bis_z": 2200,
+     "bis_z": 2100,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/weekend-warm-up-climbers-tackle-mega-hard-alps-route-wogu-with-aplomb"
+    },
+    {
+     "name": "Ausgesetzte Platte, morgens oft nass (7a)",
+     "von_z": 2100,
+     "bis_z": 2130,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
      "steil_grad": 78,
-     "griffe": 1,
-     "haken": 1,
-     "fest": "fest",
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "weite Stürze",
      "alle_tage": null,
-     "quelle": "https://www.climbing.de/newstyp/featured/edu-marin-gelingt-wiederholung-von-wogue-8c-51637.html"
+     "quelle": "https://www.lacrux.com/en/klettern/babsi-zangerl-jacopo-larcher-wogue-8c/"
     },
     {
-     "name": "Schlüssellängen",
-     "von_z": 2200,
-     "bis_z": 2350,
+     "name": "Lange Länge von etwa 45 m, weiter Abstand, Boulder vor dem Stand (8c)",
+     "von_z": 2130,
+     "bis_z": 2176,
      "baustein": "Platte",
      "fels": 9,
      "eis": 0,
      "steil_grad": 86,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "weite Stürze",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/en/klettern/babsi-zangerl-jacopo-larcher-wogue-8c/"
+    },
+    {
+     "name": "Fersenhaken und weiter Hüftzug (8a)",
+     "von_z": 2176,
+     "bis_z": 2206,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/weekend-warm-up-climbers-tackle-mega-hard-alps-route-wogu-with-aplomb"
+    },
+    {
+     "name": "Kurze Länge von 12 m an winzigen Griffen (8b+)",
+     "von_z": 2206,
+     "bis_z": 2218,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.climbing.de/newstyp/featured/edu-marin-gelingt-wiederholung-von-wogue-8c-51637.html"
+     "quelle": "https://www.lacrux.com/en/klettern/babsi-zangerl-jacopo-larcher-wogue-8c/"
+    },
+    {
+     "name": "Die Badewanne, schwer zu lesen, scharfe Leisten (8b+)",
+     "von_z": 2218,
+     "bis_z": 2250,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/en/klettern/babsi-zangerl-jacopo-larcher-wogue-8c/"
+    },
+    {
+     "name": "Drei steile harte Stellen mit Ruhepunkten dazwischen (8b+)",
+     "von_z": 2250,
+     "bis_z": 2285,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/en/klettern/babsi-zangerl-jacopo-larcher-wogue-8c/"
+    },
+    {
+     "name": "Steile Länge (8a+)",
+     "von_z": 2285,
+     "bis_z": 2318,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/mythical-ratikon-masterpiece-wogu-nina-caprez-cedric-lachat.html"
+    },
+    {
+     "name": "Ausstiegslänge (7c+)",
+     "von_z": 2318,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/mythical-ratikon-masterpiece-wogu-nina-caprez-cedric-lachat.html"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.climbing.de/newstyp/featured/edu-marin-gelingt-wiederholung-von-wogue-8c-51637.html",
-    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699"
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699",
+    "https://www.planetmountain.com/en/news/climbing/mythical-ratikon-masterpiece-wogu-nina-caprez-cedric-lachat.html",
+    "https://www.lacrux.com/en/klettern/babsi-zangerl-jacopo-larcher-wogue-8c/",
+    "https://explorersweb.com/weekend-warm-up-climbers-tackle-mega-hard-alps-route-wogu-with-aplomb"
    ],
-   "offen": "250 m, 7 Seillängen, glatte Platten mit winzigen Griffen, Stürze bis 20 m.",
+   "offen": "Rechts der Unendlichen Geschichte, Zustieg über ein Grasband. Neun Seillängen, Grade nach Planetmountain, Reihenfolge und Stellen nach Lacrux. Länge je nach Quelle 250 bis 350 m. Höhen der Stände geschätzt.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "WoGü Kirchlispitzen 8c Seillängen Platten Beschreibung Ondra",
+    "WoGü Cédric Lachat pitches 8c slab roof Kirchlispitze description",
+    "WoGü Babsi Zangerl Jacopo Larcher neun Seillängen Einstiegsplatte Badewanne Rätikon"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -779,17 +1155,17 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Wandfuß 7. Kirchlispitze ganz links",
+     "name": "Wandfuß 7. Kirchlispitze, Einstieg der Sabra",
      "lat": 47.0374,
-     "lon": 9.7749,
+     "lon": 9.7778,
      "z": 2070,
      "genau": "geschätzt"
     },
     {
-     "name": "Zentrale Wand ganz links",
+     "name": "Übergang von der Sabra in die Dohle",
      "lat": 47.0381,
-     "lon": 9.7749,
-     "z": 2200,
+     "lon": 9.7778,
+     "z": 2190,
      "genau": "geschätzt"
     },
     {
@@ -802,34 +1178,50 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
+     "name": "Erste Längen gemeinsam mit der Sabra",
      "von_z": 2070,
-     "bis_z": 2200,
-     "baustein": "Verschneidung",
-     "fels": 7,
+     "bis_z": 2190,
+     "baustein": "Steile Wand",
+     "fels": 8,
      "eis": 0,
-     "steil_grad": 78,
-     "griffe": 1,
-     "haken": 1,
-     "fest": "fest",
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
     },
     {
-     "name": "Schlüssellängen",
+     "name": "Quergang aus der Sabra (60 m, VI+)",
+     "von_z": 2190,
+     "bis_z": 2200,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    },
+    {
+     "name": "Oberer Wandteil, oft VIII und VIII+, eine Länge IX-",
      "von_z": 2200,
      "bis_z": 2350,
-     "baustein": "Steile Wand",
+     "baustein": "Platte",
      "fels": 8,
      "eis": 0,
      "steil_grad": 88,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
      "markant": true,
-     "gefahr": null,
+     "gefahr": "Rückzug schwierig",
      "alle_tage": null,
      "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
     }
@@ -838,11 +1230,9 @@
    "quellen": [
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
    ],
-   "offen": "Wand 330 m, Kletterlänge 370 m, Rückzug oben schwierig. Verlauf geschätzt.",
+   "offen": "Wand 330 m, Kletterlänge 370 m. Üblicher Weg über die Sabra und dann in die Dohle. Höhe des Übergangs geschätzt. Näheres zum Verlauf nennt keine Quelle.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Dohle Jonathan Kirchlispitze Scheel Truninger 1986 Seillängen Tourenbericht"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -864,16 +1254,16 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Wandfuß 7. Kirchlispitze links außen",
+     "name": "Wandfuß 7. Kirchlispitze, Einstieg der Sabra",
      "lat": 47.0374,
-     "lon": 9.7753,
+     "lon": 9.7778,
      "z": 2070,
      "genau": "geschätzt"
     },
     {
-     "name": "Zentrale Wand links außen",
+     "name": "Zentrale Wand rechts außen",
      "lat": 47.0381,
-     "lon": 9.7753,
+     "lon": 9.7781,
      "z": 2200,
      "genau": "geschätzt"
     },
@@ -887,33 +1277,33 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
+     "name": "Unterer Wandteil, Längen zwischen V und VII",
      "von_z": 2070,
      "bis_z": 2200,
-     "baustein": "Riss",
+     "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 78,
-     "griffe": 1,
-     "haken": 1,
-     "fest": "fest",
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
     },
     {
-     "name": "Schlüssellängen",
+     "name": "Oberer Wandteil mit den Längen VIII- und VIII",
      "von_z": 2200,
      "bis_z": 2350,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
-     "markant": true,
+     "steil_grad": 86,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
@@ -923,11 +1313,9 @@
    "quellen": [
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
    ],
-   "offen": "Wand 350 m, Kletterlänge 370 m. Verlauf geschätzt.",
+   "offen": "Wand 350 m, Kletterlänge 370 m, vier Längen 8- und 8, vier weitere zwischen 5 und 7. Welche Länge wo liegt, nennt keine Quelle.",
    "gesucht": [
-    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
-    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
-    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+    "Kirchlispitze Sabra Route 1991 Morel Seillängen Bericht Rätikon"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -951,14 +1339,14 @@
     {
      "name": "Wandfuß 7. Kirchlispitze ganz rechts",
      "lat": 47.0374,
-     "lon": 9.7781,
+     "lon": 9.7785,
      "z": 2070,
      "genau": "geschätzt"
     },
     {
      "name": "Zentrale Wand ganz rechts",
      "lat": 47.0381,
-     "lon": 9.7781,
+     "lon": 9.7785,
      "z": 2200,
      "genau": "geschätzt"
     },
