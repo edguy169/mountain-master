@@ -109,7 +109,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 96.1 Cordillera Blanca, Ranrapalca, 245 km²
 - [x] 197.1 Cordillera Huayhuash, 172 km²
 - [x] 118.1 Cordillera Real, Huayna Potosí, 280 km²
-- [ ] 119.1 Cordillera Real, Illampu, 162 km²
+- [x] 119.1 Cordillera Real, Illampu, 162 km²
 - [ ] 120.1 Principal Cordillera, Aconcagua, 113 km²
 - [ ] 121.1 Principal Cordillera, Cerro Tupungato, 113 km²
 - [ ] 122.1 Principal Cordillera, Cerro Mercedario, 328 km²
