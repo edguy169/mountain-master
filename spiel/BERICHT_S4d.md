@@ -30,7 +30,7 @@ Stand 24.12.2026, abends. Beide Punkte sind fertig.
 - Die Karte eines Kletterers wird nur noch gelesen, wenn er seit dem letzten Mal etwas Neues weiß.
 - Das Einlesen selbst ist schneller, weil Zufallszahlen für unbekannte Felder übersprungen statt ausgerechnet werden.
 - **Das Ergebnis ist gleich geblieben.** 400 Teams an acht Tagen, vorher und nachher gerechnet, jede Tour gleich bis auf die letzte Stelle.
-- Dafür habe ich außer `kern/Linien` auch zwei kleine Stellen in `kern/Zufall.cs` und `kern/Welt/EigeneKarte.cs` geändert. Dort steckte mehr als die Hälfte der Zeit.
+- Dafür habe ich außer `kern/Linien` auch zwei kleine Stellen in `kern/Zufall.cs` und `kern/Welt/EigeneKarte.cs` geändert. Dort steckte der größte Teil der Zeit fürs Einlesen.
 
 **Geprüft** mit `--filter SteineUndTempoTests` (vier neue Prüfungen) und den betroffenen Prüfungen, alle grün. Rot ist nur `In_der_Oberflaeche_steht_kein_Text`. Die Prüfung hält in `seiten_tour.js` die Zeile „berglinie offen“ für einen Text. Das gehört zu S6, ich habe es nicht angefasst. Einen Gesamtlauf gab es für den Nachtrag nicht, unter Windows ist nichts gelaufen.
 
