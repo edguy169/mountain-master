@@ -1301,7 +1301,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Mount Waddington (4019 m), 5, `recherche/massiv_183/OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_WADDINGTON.json`
 - [x] Mount Combatant (3762 m), 5, `recherche/massiv_183/OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_COMBATANT.json`
 - [x] Mount Tiedemann (3838 m), 5, `recherche/massiv_183/OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_TIEDEMANN.json`
-- [ ] Serra Peaks (3642 m), 2, `recherche/massiv_183/OBJ_ALASKA_YUKON_COAST_MOUNTAINS_SERRA_PEAKS.json`
+- [x] Serra Peaks (3642 m), 2, `recherche/massiv_183/OBJ_ALASKA_YUKON_COAST_MOUNTAINS_SERRA_PEAKS.json`
 
 ### Stück 218.1 Mackenzie Mountains (1 Ziele, 2 Einträge)
 

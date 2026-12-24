@@ -1,0 +1,1980 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_SERRA_PEAKS",
+ "name": "Serra Peaks",
+ "hoehe": 3642,
+ "lat": 51.39971,
+ "lon": -125.2031,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Serra V",
+   "lat": 51.39131,
+   "lon": -125.21286,
+   "z": 3580,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Serra I",
+   "lat": 51.39115,
+   "lon": -125.19908,
+   "z": 3480,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "scharte",
+   "name": "Radiant Col",
+   "lat": 51.391,
+   "lon": -125.2175,
+   "z": 3355,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+  },
+  {
+   "art": "lager",
+   "name": "Sunny Knob",
+   "lat": 51.37218,
+   "lon": -125.20041,
+   "z": 2030,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/112057378/south-ridge"
+  },
+  {
+   "art": "huette",
+   "name": "Plummer Hut",
+   "lat": 51.37352,
+   "lon": -125.16468,
+   "z": 2663,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SERRA_PEAKS_MAIN_SUMMIT_RIDGE_ROUTE",
+   "name": "Hauptgipfel Serra IV über den Grat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Andy Kauffman",
+    "Dave Sowles"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "4",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tellot Glacier unter Serra III",
+     "lat": 51.396,
+     "lon": -125.209,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra III",
+     "lat": 51.39323,
+     "lon": -125.20693,
+     "z": 3631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra III und IV",
+     "lat": 51.3928,
+     "lon": -125.2087,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra IV (höchster Serra)",
+     "lat": 51.39215,
+     "lon": -125.21037,
+     "z": 3650,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne vom Tellot Glacier zur Scharte",
+     "von_z": 3240,
+     "bis_z": 3475,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Grat auf den Serra III",
+     "von_z": 3475,
+     "bis_z": 3631,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Abstieg zur Scharte vor dem Serra IV",
+     "von_z": 3631,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Bänder, Rinne um den Gratturm und Gipfelturm",
+     "von_z": 3520,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf",
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Waddington Range Serra IV first ascent 1955 OR 1956 OR 1957 Serra III Serra II first ascent climbers",
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf (CAJ 1955)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)"
+   ],
+   "offen": "Belegt: 25. Juli 1954, Erstbesteigung des höchsten Serra-Gipfels über den Serra III, dann Bänder und eine Rinne um einen Gratturm und den Gipfelturm. Ein Grad ist nicht genannt; Punkte und Werte geschätzt. Die Spielliste nennt 1960 und einen erfundenen Namen. Zum Serra III geht es vor dem Serra IV kurz runter."
+  },
+  {
+   "id": "ROUTE_SERRA_PEAKS_SERRA_TRAVERSE",
+   "name": "Überschreitung der Serra von V nach I",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Don Serl",
+    "Peter Croft",
+    "Greg Foweraker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Radiant Col",
+     "lat": 51.391,
+     "lon": -125.2175,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra V",
+     "lat": 51.39131,
+     "lon": -125.21286,
+     "z": 3580,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra IV und V",
+     "lat": 51.392,
+     "lon": -125.2118,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra IV (höchster Serra)",
+     "lat": 51.39215,
+     "lon": -125.21037,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra III und IV",
+     "lat": 51.3928,
+     "lon": -125.2087,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra III",
+     "lat": 51.39323,
+     "lon": -125.20693,
+     "z": 3631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra II",
+     "lat": 51.3916,
+     "lon": -125.20264,
+     "z": 3605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwand des Serra V, rechter Rand",
+     "von_z": 3355,
+     "bis_z": 3580,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Vier lange Abseillängen zur Scharte",
+     "von_z": 3580,
+     "bis_z": 3540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902",
+     "abseilen": true,
+     "hoehe_m": 140
+    },
+    {
+     "name": "Serra IV",
+     "von_z": 3540,
+     "bis_z": 3650,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Zum Serra III abwärts",
+     "von_z": 3650,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Gipfel des Serra III",
+     "von_z": 3520,
+     "bis_z": 3631,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Abwärts zur Scharte",
+     "von_z": 3631,
+     "bis_z": 3475,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Serra II",
+     "von_z": 3475,
+     "bis_z": 3605,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Serra Peaks Waddington Range Serra V Serra II first ascent Stanley Peak new routes history",
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "\"Serra\" Waddington 1951 first ascent Sierra Club Serra III OR Serra II Stiletto 1954 climbers American Alpine Journal"
+   ],
+   "offen": "Belegt: Ende Juli 1985, erste Überschreitung der Kette mit Serra V, IV, III, II und I als Abschluss der Waddington-Traverse. Die Linie hier endet am Serra II; der Weiterweg zum Serra I und zur Plummer Hut ist nicht gezeichnet. Die Scharten bringen mehrmals Höhenverlust (es geht runter). Grad für die Serra einzeln nicht genannt, Punkte geschätzt. Die Spielliste nennt 1960 und einen erfundenen Namen."
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_EAST_WEST_TRAVERSE_2023",
+   "name": "Überschreitung von Ost nach West (Serra I bis V)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ethan Berman",
+    "Matteo Agnoloni",
+    "Sebastian Pelletti"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Tellot Glacier",
+     "lat": 51.3975,
+     "lon": -125.203,
+     "z": 3215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra I",
+     "lat": 51.39115,
+     "lon": -125.19908,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra I und II",
+     "lat": 51.3912,
+     "lon": -125.2008,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra II",
+     "lat": 51.3916,
+     "lon": -125.20264,
+     "z": 3605,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra III",
+     "lat": 51.39323,
+     "lon": -125.20693,
+     "z": 3631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra III und IV",
+     "lat": 51.3928,
+     "lon": -125.2087,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra IV (höchster Serra)",
+     "lat": 51.39215,
+     "lon": -125.21037,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra IV und V",
+     "lat": 51.392,
+     "lon": -125.2118,
+     "z": 3540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwand des Serra I",
+     "von_z": 3215,
+     "bis_z": 3480,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Grat zur Scharte",
+     "von_z": 3480,
+     "bis_z": 3430,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Serra II über Nordosten",
+     "von_z": 3430,
+     "bis_z": 3605,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Abwärts zur Scharte",
+     "von_z": 3605,
+     "bis_z": 3475,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Zum Serra III",
+     "von_z": 3475,
+     "bis_z": 3631,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Grat abwärts",
+     "von_z": 3631,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Steiler Turm des Serra IV",
+     "von_z": 3520,
+     "bis_z": 3650,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Abseilen in die Scharte",
+     "von_z": 3650,
+     "bis_z": 3540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/",
+     "abseilen": true,
+     "hoehe_m": 60
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/",
+    "https://alpinist.com/features/2023-the-serra-traverse/"
+   ],
+   "gesucht": [
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers",
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://alpinist.com/features/2023-the-serra-traverse/ (Serra Traverse 2023)",
+    "Serra Peaks Waddington Range Serra V Serra II first ascent Stanley Peak new routes history"
+   ],
+   "offen": "Belegt: August 2023, von Serra I bis Serra V in Gegenrichtung zur Traverse von 1985. Die Linie hier endet in der Scharte vor dem Serra V, der Aufstieg dort steht als eigener Weg. Grade nur für Teile genannt, Punkte geschätzt; die Scharten bringen Höhenverlust (es geht runter). Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_SERRA_V_FIRST_ASCENT",
+   "name": "Serra V über Radiant Glacier und obere Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Dick Culbert",
+    "Glenn Woodsworth"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Radiant Glacier",
+     "lat": 51.398,
+     "lon": -125.218,
+     "z": 2943,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Radiant-Wand unter dem Col",
+     "lat": 51.3945,
+     "lon": -125.218,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Radiant Col",
+     "lat": 51.391,
+     "lon": -125.2175,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand des Serra V",
+     "lat": 51.3916,
+     "lon": -125.215,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra V",
+     "lat": 51.39131,
+     "lon": -125.21286,
+     "z": 3580,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Eisbruch des Radiant Glacier",
+     "von_z": 2943,
+     "bis_z": 3150,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/1964-serra-v/"
+    },
+    {
+     "name": "Steilstufe zum Col",
+     "von_z": 3150,
+     "bis_z": 3355,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/1964-serra-v/"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 3355,
+     "bis_z": 3450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/1964-serra-v/"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3450,
+     "bis_z": 3580,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/1964-serra-v/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/features/1964-serra-v/",
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Serra Peaks Waddington Range Serra V Serra II first ascent Stanley Peak new routes history",
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers",
+    "Seite geöffnet https://alpinist.com/features/1964-serra-v/ (Serra V 1964)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1990.pdf (CAJ 1990)"
+   ],
+   "offen": "Belegt: 1964, über den Eisbruch und die Stufe des Radiant Glacier zum Col zwischen Asperity und Serra V, dann der Gipfelturm; Biwak beim Abstieg. 1985 zweite Besteigung am rechten Rand der Nordwand (5.7 bis 5.8). Grad der Erstbesteigung nicht genannt, Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_THUNDERBIRD",
+   "name": "Serra V, Südpfeiler (The Thunderbird)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Guy Davis",
+    "Carl Diedrich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.10 A1",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Couloir östlich der Asperity-Südwand",
+     "lat": 51.386,
+     "lon": -125.2185,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südpfeilers",
+     "lat": 51.3878,
+     "lon": -125.2158,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Südpfeilers",
+     "lat": 51.3896,
+     "lon": -125.2142,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra V",
+     "lat": 51.39131,
+     "lon": -125.21286,
+     "z": 3580,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir und Bergschrund",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1990.pdf"
+    },
+    {
+     "name": "Schmale Gratkante",
+     "von_z": 3100,
+     "bis_z": 3350,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1990.pdf"
+    },
+    {
+     "name": "Siebzehn Seillängen am Pfeiler zum Gipfel",
+     "von_z": 3350,
+     "bis_z": 3580,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1990.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1990.pdf",
+    "https://gripped.com/?p=8934"
+   ],
+   "gesucht": [
+    "Serra Peaks Waddington Range Serra V Serra II first ascent Stanley Peak new routes history",
+    "\"Straight No Chaser\" Serra 2 Leclerc Harrington 2014 Thunderbird free ascent Serra 5",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1990.pdf (CAJ 1990)",
+    "Seite geöffnet https://gripped.com/?p=8934 (Leclerc 2014)",
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers"
+   ],
+   "offen": "Belegt: Sommer 1989, direkte Linie auf dem schmalen Südpfeiler, V 5.10 A1, etwa 550 m, 17 Seillängen; 2014 erstmals frei durch Andrew Rennie und Hannah Preston. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_DUCK_N_COVER",
+   "name": "Serra V, Duck 'n' Cover Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ethan Berman",
+    "Matteo Agnoloni",
+    "Sebastian Pelletti"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AI3 M6",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Tellot Glacier unter Serra III",
+     "lat": 51.396,
+     "lon": -125.209,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verstecktes Couloir in der Nordflanke",
+     "lat": 51.3938,
+     "lon": -125.2125,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Serra V",
+     "lat": 51.392,
+     "lon": -125.2135,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra V",
+     "lat": 51.39131,
+     "lon": -125.21286,
+     "z": 3580,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Einstieg",
+     "von_z": 3240,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Verstecktes Couloir mit blankem Eis",
+     "von_z": 3300,
+     "bis_z": 3470,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Gemischte Seillängen auf der Schulter",
+     "von_z": 3470,
+     "bis_z": 3580,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/",
+    "https://alpinist.com/features/2023-the-serra-traverse/"
+   ],
+   "gesucht": [
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers",
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://alpinist.com/features/2023-the-serra-traverse/ (Serra Traverse 2023)",
+    "\"Straight No Chaser\" Serra 2 Leclerc Harrington 2014 Thunderbird free ascent Serra 5"
+   ],
+   "offen": "Belegt: August 2023, 400 m, AI3 M6, davon 200 m Neuland, verbindet sich oben mit den Nordwandwegen; erste Besteigung des Serra V von Osten. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_NOREASTER",
+   "name": "Serra II, Nor'easter",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ethan Berman",
+    "Matteo Agnoloni",
+    "Sebastian Pelletti"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M5",
+   "grad_uiaa": "5",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Oberer Tellot Glacier",
+     "lat": 51.3975,
+     "lon": -125.203,
+     "z": 3215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bandsystem in der Nordostseite",
+     "lat": 51.392,
+     "lon": -125.2028,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra II",
+     "lat": 51.3916,
+     "lon": -125.20264,
+     "z": 3605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne zur Scharte",
+     "von_z": 3215,
+     "bis_z": 3475,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Ostseite und Bänder",
+     "von_z": 3475,
+     "bis_z": 3540,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    },
+    {
+     "name": "Vereister Kamin zum Gipfel",
+     "von_z": 3540,
+     "bis_z": 3605,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/"
+   ],
+   "gesucht": [
+    "Serra Peaks Waddington Range Serra V Serra II first ascent Stanley Peak new routes history",
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://alpinist.com/features/2023-the-serra-traverse/ (Serra Traverse 2023)",
+    "Serra II south ridge 5.9 Waddington mountain project route Serra Peaks"
+   ],
+   "offen": "Belegt: 2023, 230 m, M5, beginnt in der Ostseite, quert ein Bandsystem und endet über die Nordseite mit einem vereisten Kamin. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_SERRA_II_SOUTH_RIDGE",
+   "name": "Serra II, Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sunny Knob",
+     "lat": 51.37218,
+     "lon": -125.20041,
+     "z": 2030,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Phantom Tower",
+     "lat": 51.38481,
+     "lon": -125.20359,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Scharte hinter dem Phantom Tower",
+     "lat": 51.3868,
+     "lon": -125.2035,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöhe am Serra II",
+     "lat": 51.3895,
+     "lon": -125.203,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra II",
+     "lat": 51.3916,
+     "lon": -125.20264,
+     "z": 3605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Sunny Knob über Schrofen und Schneefelder",
+     "von_z": 2030,
+     "bis_z": 2935,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112057378/south-ridge"
+    },
+    {
+     "name": "Rechts am Turm vorbei und abseilen",
+     "von_z": 2935,
+     "bis_z": 3050,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112057378/south-ridge"
+    },
+    {
+     "name": "Schneefeld und Felspfeiler zum Grat",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112057378/south-ridge"
+    },
+    {
+     "name": "Ausgesetzter Grat und Gipfelblock",
+     "von_z": 3450,
+     "bis_z": 3605,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112057378/south-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/112057378/south-ridge",
+    "https://www.ubc-voc.com/?p=18493"
+   ],
+   "gesucht": [
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra",
+    "Serra II south ridge 5.9 Waddington mountain project route Serra Peaks",
+    "Seite geöffnet https://www.mountainproject.com/route/112057378/south-ridge (Serra 2 Südgrat)",
+    "Seite geöffnet https://www.ubc-voc.com/?p=18493 (Serra II 2022)",
+    "Seite geöffnet https://gripped.com/?p=8934 (Leclerc 2014)"
+   ],
+   "offen": "Belegt: etwa 1500 m von Sunny Knob am Phantom Tower vorbei, Stellen bis 5.9, Grad V, heute der bekannteste Weg am Serra II. Wer ihn zuerst ging, ist unbekannt. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_STRAIGHT_NO_CHASER",
+   "name": "Serra II, Straight No Chaser",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Marc-André Leclerc",
+    "Brette Harrington"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 5.11 A1",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sunny Knob",
+     "lat": 51.37218,
+     "lon": -125.20041,
+     "z": 2030,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Phantom Tower",
+     "lat": 51.38481,
+     "lon": -125.20359,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Scharte hinter dem Phantom Tower",
+     "lat": 51.3868,
+     "lon": -125.2035,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkte Wandstufe unter dem Südgrat",
+     "lat": 51.389,
+     "lon": -125.2036,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra II",
+     "lat": 51.3916,
+     "lon": -125.20264,
+     "z": 3605,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg wie beim Südgrat",
+     "von_z": 2030,
+     "bis_z": 2935,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8934"
+    },
+    {
+     "name": "Am Phantom Tower vorbei",
+     "von_z": 2935,
+     "bis_z": 3050,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8934"
+    },
+    {
+     "name": "Direkte Seillängen",
+     "von_z": 3050,
+     "bis_z": 3380,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8934"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 3380,
+     "bis_z": 3605,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=8934"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://gripped.com/?p=8934"
+   ],
+   "gesucht": [
+    "\"Straight No Chaser\" Serra 2 Leclerc Harrington 2014 Thunderbird free ascent Serra 5",
+    "Serra II south ridge 5.9 Waddington mountain project route Serra Peaks",
+    "Seite geöffnet https://gripped.com/?p=8934 (Leclerc 2014)",
+    "Seite geöffnet https://www.mountainproject.com/route/112057378/south-ridge (Serra 2 Südgrat)",
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra"
+   ],
+   "offen": "Belegt: 2014, schwerere direkte Variante zum Südgrat, TD+ 5.11 A1. Wo genau sie vom Südgrat abzweigt, ist nicht beschrieben; die Linie ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_SERRA_I_STILETTO_COL_1953",
+   "name": "Serra I von der Stiletto-Scharte",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1953,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Sterling Hendricks",
+    "Hubbard",
+    "Bullard",
+    "Lembeck",
+    "Showacre",
+    "Wexler"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Tellot Glacier",
+     "lat": 51.3975,
+     "lon": -125.203,
+     "z": 3215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Stiletto und Serra I",
+     "lat": 51.3902,
+     "lon": -125.197,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat des Serra I",
+     "lat": 51.3908,
+     "lon": -125.198,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra I",
+     "lat": 51.39115,
+     "lon": -125.19908,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf die Scharte",
+     "von_z": 3215,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-coast-range-mountains-1953/"
+    },
+    {
+     "name": "Fester Fels am Grat",
+     "von_z": 3250,
+     "bis_z": 3370,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-coast-range-mountains-1953/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 3370,
+     "bis_z": 3480,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-coast-range-mountains-1953/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-coast-range-mountains-1953/"
+   ],
+   "gesucht": [
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers",
+    "\"Serra\" Waddington 1951 first ascent Sierra Club Serra III OR Serra II Stiletto 1954 climbers American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-coast-range-mountains-1953/ (Coast Range 1953)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf (CAJ 1955)"
+   ],
+   "offen": "Belegt: 28. Juli 1953, sechs Bergsteiger in zwei Seilschaften, von der Scharte zwischen Stiletto und Serra mit schöner Felskletterei. Ob es die Erstbesteigung des Serra I war, sagt die Quelle nicht. Die Vornamen außer Hendricks fehlen dort. Punkte und Grad geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_SERRA_II_III_1950",
+   "name": "Serra II und III, erste Besteigung 1950",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1950,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Oscar Cook",
+    "Richard Houston",
+    "Allen Steck",
+    "Philip Bettler",
+    "James Wilson",
+    "William Long",
+    "William Dunmire",
+    "Raymond de Saussure"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Oberer Tellot Glacier",
+     "lat": 51.3975,
+     "lon": -125.203,
+     "z": 3215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra III",
+     "lat": 51.39323,
+     "lon": -125.20693,
+     "z": 3631,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Tellot Glacier zur Scharte",
+     "von_z": 3215,
+     "bis_z": 3475,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-a-c-sierra-nevada-section/"
+    },
+    {
+     "name": "Grat zum Serra III",
+     "von_z": 3475,
+     "bis_z": 3631,
+     "baustein": "Raueis und Eispilz",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-a-c-sierra-nevada-section/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/a-a-c-sierra-nevada-section/",
+    "https://www.mountainproject.com/route/106986754"
+   ],
+   "gesucht": [
+    "Waddington Range Serra IV first ascent 1955 OR 1956 OR 1957 Serra III Serra II first ascent climbers",
+    "\"Serra\" Waddington 1951 first ascent Sierra Club Serra III OR Serra II Stiletto 1954 climbers American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/a-a-c-sierra-nevada-section/ (erste Besteigungen 1950)",
+    "Seite geöffnet https://www.mountainproject.com/route/106986754 (Bravo Glacier 1950)",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf (CAJ 1955)"
+   ],
+   "offen": "Belegt ist nur, dass die Waddington-Gruppe von 1950 Serra II und Serra III erstmals bestieg; welche Mitglieder wo standen und über welchen Weg, steht dort nicht. Die ganze Linie ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_ATTEMPT_1947",
+   "name": "Versuch am höchsten Serra von 1947",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1947,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fred Beckey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Tiedemann-Seite südlich der Serra",
+     "lat": 51.3845,
+     "lon": -125.2115,
+     "z": 2806,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnbecken südlich von Serra I und II",
+     "lat": 51.3885,
+     "lon": -125.2045,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter der Y-Rinne",
+     "lat": 51.3903,
+     "lon": -125.21,
+     "z": 3566,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne ins Firnbecken",
+     "von_z": 2806,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/more-first-ascents-in-the-coast-range-of-british-columbia/"
+    },
+    {
+     "name": "Firn und Fels zum Grat",
+     "von_z": 3150,
+     "bis_z": 3566,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/more-first-ascents-in-the-coast-range-of-british-columbia/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/more-first-ascents-in-the-coast-range-of-british-columbia/"
+   ],
+   "gesucht": [
+    "Waddington Range Serra IV first ascent 1955 OR 1956 OR 1957 Serra III Serra II first ascent climbers",
+    "\"Serra\" Waddington 1951 first ascent Sierra Club Serra III OR Serra II Stiletto 1954 climbers American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/more-first-ascents-in-the-coast-range-of-british-columbia/ (Beckey 1947)",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf (CAJ 1955)",
+    "Serra Peaks first ascent Serra IV Serra III Serra II Serra I Waddington Range 1950s 1960s climbers"
+   ],
+   "offen": "Belegt: Juli 1947, Erkundung bis auf einen Grat bei etwa 3570 m unter der Y-förmigen Rinne; nach dem Tod von Charles Shiverick wurde der Versuch nicht fortgesetzt. Wer genau bis dorthin kam, ist nicht klar (Beckeys Gruppe). Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg zum höchsten Serra (über Serra III)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Andy Kauffman",
+    "Dave Sowles"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "4",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tellot Glacier unter Serra III",
+     "lat": 51.396,
+     "lon": -125.209,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra III",
+     "lat": 51.39323,
+     "lon": -125.20693,
+     "z": 3631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra III und IV",
+     "lat": 51.3928,
+     "lon": -125.2087,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra IV (höchster Serra)",
+     "lat": 51.39215,
+     "lon": -125.21037,
+     "z": 3650,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne vom Tellot Glacier zur Scharte",
+     "von_z": 3240,
+     "bis_z": 3475,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Grat auf den Serra III",
+     "von_z": 3475,
+     "bis_z": 3631,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Abstieg zur Scharte vor dem Serra IV",
+     "von_z": 3631,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Bänder, Rinne um den Gratturm und Gipfelturm",
+     "von_z": 3520,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf",
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Waddington Range Serra IV first ascent 1955 OR 1956 OR 1957 Serra III Serra II first ascent climbers",
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf (CAJ 1955)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)"
+   ],
+   "offen": "Einen leichten Weg gibt es nicht; gewählt ist der Grat der Erstbesteigung. Das ist eine Einschätzung, Punkte geschätzt. Vor dem Serra IV geht es kurz runter.",
+   "gleich_wie": "ROUTE_SERRA_PEAKS_MAIN_SUMMIT_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SERRA_PEAKS_ABSTIEG",
+   "name": "Üblicher Abstieg (Rinne zum Tellot Glacier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Andy Kauffman",
+    "Dave Sowles"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "4",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tellot Glacier unter Serra III",
+     "lat": 51.396,
+     "lon": -125.209,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Serra II und III",
+     "lat": 51.3926,
+     "lon": -125.2048,
+     "z": 3475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra III",
+     "lat": 51.39323,
+     "lon": -125.20693,
+     "z": 3631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Serra III und IV",
+     "lat": 51.3928,
+     "lon": -125.2087,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serra IV (höchster Serra)",
+     "lat": 51.39215,
+     "lon": -125.21037,
+     "z": 3650,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen durch die Rinne zum Tellot Glacier",
+     "von_z": 3240,
+     "bis_z": 3475,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112057378/south-ridge",
+     "abseilen": true,
+     "hoehe_m": 200
+    },
+    {
+     "name": "Grat auf den Serra III",
+     "von_z": 3475,
+     "bis_z": 3631,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Abstieg zur Scharte vor dem Serra IV",
+     "von_z": 3631,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    },
+    {
+     "name": "Bänder, Rinne um den Gratturm und Gipfelturm",
+     "von_z": 3520,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf",
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Waddington Range Serra IV first ascent 1955 OR 1956 OR 1957 Serra III Serra II first ascent climbers",
+    "\"Serra IV\" first ascent Waddington Range climbers year; Serra II South Ridge; Beckey-Patterson route Serra",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1955.pdf (CAJ 1955)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/serra-peaks-east-west-traverse-and-various-new-routes/ (Serra 2023)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)"
+   ],
+   "offen": "Belegt ist das Abseilen durch die Rinnen zwischen den Gipfeln hinunter zum Tellot Glacier; genaue Zahl und Länge der Abseilstellen geschätzt. Zwischendurch geht es kurz runter."
+  }
+ ]
+}
