@@ -390,3 +390,10 @@ R('MEDITERRANEO','Mediterraneo',1982,'José Luis, Miguel Angel, Carlos und Javie
   [AAJ+'12198417102'],
   'Belegt durch das Jahrbuch: unten zwischen Magic Mushroom und Salathé, oben zwischen Muir Wall und Nose. Wo genau dazwischen und wo die Querung liegt, ist geschätzt.',
   ['AAJ 1984 El Capitan False Shield Bermuda Dunes Cole Schneider new route Southwest face'],stufe='C')
+
+R('TEMPEST','Tempest',1993,'Hornibrook, Lloyd, Jarrett','VI 5.8 A4+, 20 Seillängen',"A3+",
+  [('Einstieg zwischen Mescalito und Pacific Ocean Wall',216,'F'),('Untere glatte Wand',224,1545)]+von('NEPTUNE',ab='Länge 9',bis='Länge 9')+[('Mittlere Wand zwischen den Nachbarrouten',232,1850),('Obere Wand, hinüber über die Pacific Ocean Wall',262,1995)]+von('NEPTUNE',ab='Ausstieg'),
+  [S('Glatte überhängende untere Wand',1650,'Steile Wand',8,95,5,2),S('Mittlere Wand',1850,'Steile Wand',8,95,5,2),S('Obere Wand und Querung',1995,'Quergang',8,92,5,2),S('Letzte drei Längen, auch von Neptune genutzt','T','Riss',8,90,4,2)],
+  ['https://planetmountain.com/en/news/alpinism/el-cap-tempest-repeated.html',MP+'120817875/neptune'],
+  'Belegt: zwischen Pacific Ocean Wall und Mescalito, 20 Längen an der rund 95 Grad steilen glatten Wand, Neptune nutzt Gelände um Länge 9 und die letzten Längen. Der Verlauf dazwischen ist geschätzt.',
+  ['AAJ 1993 El Capitan Tempest Hornibrook Lloyd Jarrett new route Pacific Ocean Wall Mescalito','Seite geöffnet: '+MP+'120817875/neptune (Neptune)'],stufe='C')

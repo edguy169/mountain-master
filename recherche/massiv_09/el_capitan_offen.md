@@ -27,7 +27,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
 | 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
 | 62 | Block Party | 5.9 A4 | D. Turner, 06/2005 | |
-| 63 | Tempest | 5.8 A4+ | Hornibrook, Lloyd, Jarrett, 06/1993 | |
 | 64 | Every Man for Himself | 5.9 A4 | Bowling, Stowe, Gerberding, 05/1999 | |
 | 67 | Ring of Fire | 5.10 A5 | M. Smith, R. Jensen, 08/1996 | |
 | 69 | Nightmare on California Street | 5.10 A5 | Gardner, Hollinger, 07/1998 | climbing-history.org/climb/6700 |
@@ -74,3 +73,5 @@ Atlantic Ocean Wall (Jahrbuch 1985): Beginn neben der Felsnarbe beim Footstool, 
 AAJ 13201214977 (Ephemeron) noch ganz lesen: Schluss über Camp V prüfen.
 Bermuda Dunes: vor dem Ear der Salathé (Länge 18) Quergang nach links dorthin (AAJ 13201214748), climbing-history 6548: einige Längen nutzt Freerider.
 Nightmare on California Street: climbing-history 6700 nennt nur ein Topo, kein Verlauf. Plastic Surgery Disaster, Get Whacked, Pressure Cooker: eine Suche ohne Verlauf.
+New Jersey Turnpike: die oberen 8 Längen sind wie bei der Atlantic Ocean Wall (Jahrbuch 1985 und Heavy Metal), der untere Teil ist noch nicht beschrieben.
+Kaos: rockclimbing.com nennt Südostwand, 16 Längen, dünnes Nageln, keinen Verlauf.
