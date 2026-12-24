@@ -374,8 +374,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "WS (dewiki, für den Westgrat)",
    "grad_uiaa": "II",
    "wert_fels": 3,
@@ -574,9 +574,11 @@
    "stufe": "B",
    "quellen": [
     "https://dewiki.de/Lexikon/Nesthorn",
-    "https://www.summitpost.org/nesthorn/610817"
+    "https://www.summitpost.org/nesthorn/610817",
+    "https://www.sac-cas.ch/de/die-alpen/nesthorn-5206/",
+    "https://www.gipfelbuch.ch/punkte/3941-nesthorn-3821m"
    ],
-   "offen": "Belegt ist nur der Zugang, den dewiki nennt (von der Baltschiederklause, 2783 m, über die Baltschiederlicka, 3219 m, und den Gredetschgletscher zum Gredetschjoch, WS); der Grat darüber ist derselbe Westgrat wie beim Normalweg von der Oberaletschhütte (SummitPost nennt für die Baltschiederhütte keine eigene Linie). Jahr und Begeher dieser Zustiegsvariante stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json („West Ridge“, 1915, „Thomas Wright“, „gewürfelt“, Jahr „geschätzt“) ist nicht belegt; die erste Begehung des Westgrats ist die Erstbesteigung von 1865 (siehe Normalweg), für die Variante über die Baltschiederlicka ist kein Jahr belegt, deshalb bleibt es leer. Die Lage der Baltschiederlicka ist geschätzt (das Raster zeigt bei 46,4133 / 7,8957 eine Scharte von rund 3190 m, dewiki nennt 3219 m, ob es dieselbe ist, ist nicht gesichert). Die Hütte liegt nur nach dem Raster (Raster 2770 m gegen 2783 m). Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia, Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3791 m gegen 3820 m). Der Gipfel liegt nach SummitPost bei 46,41230 / 7,92526 mit 3822 m, die Koordinate der Massivliste weicht davon rund 120 m ab.",
+   "offen": "Belegt ist nur der Zugang, den dewiki nennt (von der Baltschiederklause, 2783 m, über die Baltschiederlicka, 3219 m, und den Gredetschgletscher zum Gredetschjoch, WS); der Grat darüber ist derselbe Westgrat wie beim Normalweg von der Oberaletschhütte (SummitPost nennt für die Baltschiederhütte keine eigene Linie). Jahr und Begeher dieser Zustiegsvariante stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json („West Ridge“, 1915, „Thomas Wright“, „gewürfelt“, Jahr „geschätzt“) ist nicht belegt; die erste Begehung des Westgrats ist die Erstbesteigung von 1865 (siehe Normalweg), für die Variante über die Baltschiederlicka ist kein Jahr belegt, deshalb bleibt es leer. Die Lage der Baltschiederlicka ist geschätzt (das Raster zeigt bei 46,4133 / 7,8957 eine Scharte von rund 3190 m, dewiki nennt 3219 m, ob es dieselbe ist, ist nicht gesichert). Die Hütte liegt nur nach dem Raster (Raster 2770 m gegen 2783 m). Neigungen, Fels- und Eisanteile und der Grad II sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia, Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3791 m gegen 3820 m). Der Gipfel liegt nach SummitPost bei 46,41230 / 7,92526 mit 3822 m, die Koordinate der Massivliste weicht davon rund 120 m ab. Nachtrag 1963. Vor 1963 begangen: 1937 stieg eine Partie über den Westgrat zur Baltschiederklause ab (Die Alpen 1938). Der Westgrat selbst ist der Weg der Erstbesteiger von 1865.",
    "gesucht": [
     "Nesthorn 3820 Normalweg Südwestgrat Erstbesteigung 1865 Route Schwierigkeit",
     "Nesthorn Nordwand Welzenbach 1933 Drexel Schulze Route Wandhöhe Schwierigkeit Eis",
@@ -585,9 +587,10 @@
     "Nesthorn Westgrat Gredetschjoch Oberaletschhütte Tour Beschreibung WS Nesthorn Besteigung Hikr",
     "Nesthorn Nordwand 1933 Welzenbach Drexel Schulze erste Begehung Routen Nesthorn north face history",
     "Abruf https://dewiki.de/Lexikon/Nesthorn",
-    "Abruf https://www.summitpost.org/nesthorn/610817"
+    "Abruf https://www.summitpost.org/nesthorn/610817",
+    "Nesthorn Baltschiederklause Baltschiederlicka Gredetschgletscher Westgrat Aufstieg 1920er 1950er Bericht"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
