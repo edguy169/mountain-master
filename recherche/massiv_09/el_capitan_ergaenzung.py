@@ -437,4 +437,4 @@ R('DARK_STAR','Dark Star',1999,'Jim Bridwell, Giovanni Groaz','VI 5.10 A5, 10 Se
   [S('Erste Länge, die Schlüsselstelle',1560,'Steile Wand',8,88,5,2,markant=True),S('Weitere Längen rechts an der Wand','T','Riss',8,85,4,2)],
   ['https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/'],
   'Belegt: zehn Längen zwischen Chinese Water Torture und East Buttress, die erste Länge ist die schwerste. Wo genau dazwischen die Linie liegt, ist geschätzt.',
-  ['Dark Star El Capitan Bridwell Groaz 1999','Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (Dark Star)'],stufe='C')
+  ['Allied Forces El Capitan Wiik 1999 new route','Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (Dark Star)'],stufe='C')
