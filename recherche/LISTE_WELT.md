@@ -144,7 +144,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 162.1 Wadi Rum (1 Ziele, 14 Einträge)
 
-- [ ] Jebel Rum (1754 m), 14, `recherche/massiv_128/OBJ_MIDDLE_EAST_WADI_RUM_JEBEL_RUM.json`
+- [x] Jebel Rum (1754 m), 14, `recherche/massiv_128/OBJ_MIDDLE_EAST_WADI_RUM_JEBEL_RUM.json`
 
 ### Stück 97.1 Mount Kenya (4 Ziele, 17 Einträge)
 

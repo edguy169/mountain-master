@@ -1,0 +1,3017 @@
+{
+ "ziel": "OBJ_MIDDLE_EAST_WADI_RUM_JEBEL_RUM",
+ "name": "Jebel Rum",
+ "hoehe": 1754,
+ "lat": 29.57506,
+ "lon": 35.39551,
+ "gestein": [
+  {
+   "was": "ganzes Massiv",
+   "gestein": "Sandstein",
+   "fest": "normal",
+   "quelle": "https://rockaroundtheworld.co.uk/2026/01/07/wadi-rum-and-black-magic/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Jebel Rum",
+   "lat": 29.57506,
+   "lon": 35.39551,
+   "z": 1754,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+  },
+  {
+   "art": "ort",
+   "name": "Dorf Wadi Rum",
+   "lat": 29.576,
+   "lon": 35.42,
+   "z": 956,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.desert-guides.com/gift-selection-of-20-routes-and-climbs-in-wadi-rum/"
+  },
+  {
+   "art": "markant",
+   "name": "Großer Siq",
+   "lat": 29.5778,
+   "lon": 35.3992,
+   "z": 1572,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.wadirumtrail.org/jebel-rum"
+  },
+  {
+   "art": "gipfel",
+   "name": "East Dome",
+   "lat": 29.57778,
+   "lon": 35.40278,
+   "z": 1545,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+  },
+  {
+   "art": "ort",
+   "name": "Wadi Shellali und Quelle Ein Shellali",
+   "lat": 29.5722,
+   "lon": 35.412,
+   "z": 1070,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+  }
+ ],
+ "bemerkung_orte": "Lagen und Höhen aus dem Höhenraster geschätzt. Keine Hütten am Berg.",
+ "bemerkung_fehlend": "Von den vielen kurzen und mittleren Routen an der Ostwand und den Routen am Nordplateau sind die meisten nicht erfasst. Alle Ostwandrouten außer den Beduinenwegen sind nach 1963 entstanden. Eine gesicherte Skizze der Verläufe liegt nicht frei vor, die Lage der Linien zueinander ist geschätzt.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_JEBEL_RUM_THAMUDIC_WAY_NABATAEAN_WAY_WESTERN_SAFARI",
+   "name": "Thamudic Way (Nabataean Way, Western Safari)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehgelände mit Stellen 3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Westfuß an der Schlucht",
+     "lat": 29.5752,
+     "lon": 35.3752,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felsen mit Inschriften",
+     "lat": 29.5752,
+     "lon": 35.3812,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schlucht",
+     "lat": 29.5752,
+     "lon": 35.3888,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlucht und Geröll",
+     "von_z": 1060,
+     "bis_z": 1210,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Ausgesetzte Kraxelei mit Stellen im dritten Grad",
+     "von_z": 1210,
+     "bis_z": 1530,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Kuppen und Rinnen zum Gipfel",
+     "von_z": 1530,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.wadirumtrail.org/classic-bedouin-climbs",
+    "https://www.wadirumtrail.org/jebel-rum"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Alter Beduinenweg mit thamudischen Inschriften am unteren Fels. Alter und erster Begeher unbekannt, dass er vor 1963 begangen wurde, folgt aus daten/routen.json und dem Namen als Beduinenweg.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_SHEIKH_HAMDANS_ROUTE",
+   "name": "Sheikh Hamdan's Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": [
+    "Sheikh Hamdan Amad",
+    "Sylvia Branford",
+    "Charmian Longstaff"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Stellen 2+ und 3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hinteres Ende des Großen Siq",
+     "lat": 29.5785,
+     "lon": 35.379,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang der Rampe mit alten Wacholdern",
+     "lat": 29.579,
+     "lon": 35.3905,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandplateau in den Kuppen",
+     "lat": 29.5772,
+     "lon": 35.3948,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Nordgrat",
+     "lat": 29.5758,
+     "lon": 35.3955,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzack und langes Band an der Südwand des Siq, kurzer Kamin",
+     "von_z": 1300,
+     "bis_z": 1560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Kuppen, ein heikler Abstieg und Platten",
+     "von_z": 1560,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Anstieg zur Scharte",
+     "von_z": 1650,
+     "bis_z": 1720,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1720,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbingrum.com/sheikh-hamdan-route/",
+    "https://en.wikipedia.org/?title=Wadi_Rum",
+    "https://www.nomadstravel.co.uk/files/5815/3159/2804/Adv_Tourism_Jordan3.pdf"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Erste aufgezeichnete Begehung von Ausländern im November 1952 mit Sheikh Hamdan, Sylvia Branford und Charmian Longstaff. Die Beduinen kannten den Weg länger, 1949 führte Hamdan schon Vermesser hinauf.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_HAMMADS_WAY",
+   "name": "Hammad's Way",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 (UKC: bis 4c)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über Wadi Shellali",
+     "lat": 29.5732,
+     "lon": 35.411,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Großen Siq",
+     "lat": 29.5752,
+     "lon": 35.404,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Siq",
+     "lat": 29.5778,
+     "lon": 35.3992,
+     "z": 1572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfeld mit Büschen",
+     "lat": 29.5765,
+     "lon": 35.397,
+     "z": 1630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Seillängen auf den Grat, die zweite ein Riss",
+     "von_z": 1150,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Linke Wand des Siq mit Quergang",
+     "von_z": 1500,
+     "bis_z": 1572,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Plattenkuppen mit Wegsuche",
+     "von_z": 1572,
+     "bis_z": 1630,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Letzte Platten von rechts hinten",
+     "von_z": 1630,
+     "bis_z": 1754,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/hammad-route/475462",
+    "https://www.mountainproject.com/route/200364088/hammads-route",
+    "https://www.ukclimbing.com/logbook/crags/wadi_rum-2776/hammads_route-45238",
+    "https://www.wadirumtrail.org/classic-climbs"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Alter Beduinenaufstieg, benannt nach Hammad Hamdan, Sohn von Sheikh Hamdan. 1984 von britischen Kletterern wiederholt. Grad 5.9 (UIAA VI) laut Mountain Project und SummitPost, UKClimbing nennt nur 4c. Direkte Rissvariante schwerer.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_EL_THALAMIYYA",
+   "name": "El Thalamiyya",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ADSup, bis 5-",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Thalamiyya-Schlucht",
+     "lat": 29.583,
+     "lon": 35.4125,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Fels über der Schlucht",
+     "lat": 29.5818,
+     "lon": 35.407,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrassen und Kuppen",
+     "lat": 29.5795,
+     "lon": 35.401,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Beide Seiten der tiefen Schlucht",
+     "von_z": 1100,
+     "bis_z": 1350,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Terrassen und Platten",
+     "von_z": 1350,
+     "bis_z": 1600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Kuppen zum Gipfel",
+     "von_z": 1600,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.wadirumtrail.org/classic-bedouin-climbs",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Beduinenweg, erste aufgezeichnete Begehung 23. Oktober 1984 (D. Taylor, A. Howard, M. Shaw, A. Baker). Rund 500 m Kletterei bis Grad 5. Abstieg oft über Hammad.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_RIJM_ASSAF",
+   "name": "Rijm Assaf",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, bis 5-",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Eingang zum Wadi Shellali",
+     "lat": 29.5722,
+     "lon": 35.4118,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang am alten Steinhaufen",
+     "lat": 29.5728,
+     "lon": 35.4098,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Grat von Hammad",
+     "lat": 29.575,
+     "lon": 35.4045,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil mit dem Überhang als Schlüsselstelle",
+     "von_z": 1100,
+     "bis_z": 1220,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Grat und Platten",
+     "von_z": 1220,
+     "bis_z": 1500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    },
+    {
+     "name": "Weiter wie Hammad zum Gipfel",
+     "von_z": 1500,
+     "bis_z": 1754,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.wadirumtrail.org/classic-bedouin-climbs"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Beduinenweg, 1985 von britischen Kletterern wiederholt. Rund 250 m Kletterei im dritten und vierten Grad, eine Stelle 5 am Überhang.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_EYE_OF_RUM_HISTORICAL_FOREIGN_NAME_EYE_OF_ALLAH",
+   "name": "Eye of Rum (früher Eye of Allah)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ADSup, 5-",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schräges Band an der rechten Wand",
+     "lat": 29.5735,
+     "lon": 35.4105,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante von Hammads Grat",
+     "lat": 29.5745,
+     "lon": 35.4085,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle (Auge)",
+     "lat": 29.5772,
+     "lon": 35.407,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Dome",
+     "lat": 29.57778,
+     "lon": 35.40278,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Querung auf den Grat",
+     "von_z": 1180,
+     "bis_z": 1280,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "Risse und Pfeiler zur Höhle",
+     "von_z": 1280,
+     "bis_z": 1430,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    },
+    {
+     "name": "Sandige Gänge und steile Platte zum East Dome",
+     "von_z": 1430,
+     "bis_z": 1545,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/eye-of-allah/477822"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/eye-of-allah/477822",
+    "https://www.wadirumtrail.org/classic-bedouin-climbs",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Endet auf dem East Dome, nicht auf dem Hauptgipfel. Alter Beduinenweg, erste aufgezeichnete Begehung 9. Oktober 1984 (M. Shaw, A. Baker, A. Howard, D. Taylor).",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_GOLDFINGER",
+   "name": "Goldfinger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Wilfried Colonna",
+    "G. Claye"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5+ bis 6a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Goldfinger",
+     "lat": 29.5777,
+     "lon": 35.4114,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Goldfinger",
+     "lat": 29.5777,
+     "lon": 35.4108,
+     "z": 1175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Goldfinger",
+     "lat": 29.5776,
+     "lon": 35.41,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Goldfinger",
+     "lat": 29.5775,
+     "lon": 35.409,
+     "z": 1240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge zum weißen Felsband",
+     "von_z": 1150,
+     "bis_z": 1175,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "Risssystem Teil 1",
+     "von_z": 1175,
+     "bis_z": 1210,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "Ausstiegslänge",
+     "von_z": 1210,
+     "bis_z": 1240,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599",
+    "https://www.desert-guides.com/more-affordable-climbs-in-wadi-rum-jebel-rum-main-east-face/",
+    "https://www.wadirumtrail.org/classic-climbs"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 90 bis 100 m, vier Seillängen (3, 4, 5+, 5), Abstieg durch Abseilen.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_INFERNO",
+   "name": "Inferno",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Wilfried Colonna",
+    "Tony Howard",
+    "Di Taylor"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Inferno",
+     "lat": 29.578,
+     "lon": 35.4114,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Inferno",
+     "lat": 29.578,
+     "lon": 35.4108,
+     "z": 1185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Inferno",
+     "lat": 29.5779,
+     "lon": 35.41,
+     "z": 1230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Inferno",
+     "lat": 29.5778,
+     "lon": 35.409,
+     "z": 1275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 1150,
+     "bis_z": 1185,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "Schwere Risslänge",
+     "von_z": 1185,
+     "bis_z": 1230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    },
+    {
+     "name": "Zwei Längen zum Band",
+     "von_z": 1230,
+     "bis_z": 1275,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563599",
+    "https://www.desert-guides.com/more-affordable-climbs-in-wadi-rum-jebel-rum-main-east-face/",
+    "https://www.wadirumtrail.org/classic-climbs"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. Rund 120 bis 130 m, vier Seillängen (5+, 6b, 5, 6a). Abseilen an Ringen.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_PILLAR_OF_WISDOM",
+   "name": "Pillar of Wisdom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Wilfried Colonna",
+    "Tony Howard",
+    "Di Taylor"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b, meist 5",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers über Ein Shellali",
+     "lat": 29.5728,
+     "lon": 35.4115,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Pfeilerseite",
+     "lat": 29.573,
+     "lon": 35.41,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe nach links",
+     "lat": 29.5733,
+     "lon": 35.4085,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kuppe auf dem Pfeiler",
+     "lat": 29.5735,
+     "lon": 35.407,
+     "z": 1450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Seite des Pfeilers",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110054122/pillar-of-wisdom"
+    },
+    {
+     "name": "Rampe hinaus nach links",
+     "von_z": 1250,
+     "bis_z": 1370,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110054122/pillar-of-wisdom"
+    },
+    {
+     "name": "Ausstiegswand mit der Schlüsselstelle",
+     "von_z": 1370,
+     "bis_z": 1450,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110054122/pillar-of-wisdom"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/110054122/pillar-of-wisdom",
+    "https://www.wadirumtrail.org/classic-climbs",
+    "https://www.desert-guides.com/gift-selection-of-20-routes-and-climbs-in-wadi-rum/"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 333 bis 400 m, 15 bis 17 Seillängen, meist 5, Ausstieg 6b. Datum 3. oder 26. Oktober 1986 je nach Quelle. Abstieg zu Fuß zu Hammad.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_INSHALLAH_FACTOR",
+   "name": "Inshallah Factor",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Wilfried Colonna",
+    "M. Shaw",
+    "Tony Howard"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c, ED-",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Inshallah",
+     "lat": 29.5788,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Inshallah",
+     "lat": 29.5788,
+     "lon": 35.4108,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Inshallah",
+     "lat": 29.5787,
+     "lon": 35.41,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Inshallah",
+     "lat": 29.5786,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier Längen bis 6a mit Einstieg 6b",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Schwerste Länge und Mittelteil",
+     "von_z": 1250,
+     "bis_z": 1400,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Leichtere Ausstiegslängen",
+     "von_z": 1400,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 15 Seillängen (6b, 4+, 6a, 6a, 6c, 6a, 5, 5, 6a, 2, 3, 3+, 2, 5a, 5). Erste freie Begehung 1989 durch Colonna und B. Domenech.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_RAID_MIT_THE_CAMEL",
+   "name": "Raid mit the Camel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": [
+    "Claus Obrist",
+    "Christoph Hainz",
+    "H. Gargitter"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a, ED+",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Raid",
+     "lat": 29.57886,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Raid",
+     "lat": 29.57886,
+     "lon": 35.4108,
+     "z": 1230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Raid",
+     "lat": 29.57876,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Raid",
+     "lat": 29.57866,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier schwere Längen mit Bohrhaken",
+     "von_z": 1100,
+     "bis_z": 1230,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006893"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1230,
+     "bis_z": 1390,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006893"
+    },
+    {
+     "name": "Ausstieg mit Kamin und Platten",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006893"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006893",
+    "https://www.desert-guides.com/gift-selection-of-20-routes-and-climbs-in-wadi-rum/",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 14 Seillängen (VI+, VIII, VIII, VIII-, VI, VI, VI, IV, VI+, VII, VII+, VII, 4, 4). Weiches Gestein in Teilen.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_AQUARIUS",
+   "name": "Aquarius",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Wilfried Colonna",
+    "Tony Howard"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b, TD sup",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Aquarius",
+     "lat": 29.57895,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Aquarius",
+     "lat": 29.57895,
+     "lon": 35.4108,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Aquarius",
+     "lat": 29.57885,
+     "lon": 35.41,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Aquarius",
+     "lat": 29.57875,
+     "lon": 35.409,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere vier Längen",
+     "von_z": 1100,
+     "bis_z": 1220,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittlere Längen",
+     "von_z": 1220,
+     "bis_z": 1380,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 1380,
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.desert-guides.com/more-affordable-climbs-in-wadi-rum-jebel-rum-main-east-face/",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 300 bis 450 m, 12 bis 16 Seillängen (6a, 6b, 5+, 6a, 4+, 5, 5, 5+, 5, 5+, 5a, 3).",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_ATALLA",
+   "name": "Atalla",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": [
+    "C. Remy",
+    "Y. Remy"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a-b A1",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Atalla",
+     "lat": 29.57905,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Atalla",
+     "lat": 29.57905,
+     "lon": 35.4108,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Atalla",
+     "lat": 29.57895,
+     "lon": 35.41,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Atalla",
+     "lat": 29.57885,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil mit technischer Stelle",
+     "von_z": 1100,
+     "bis_z": 1260,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil zur Rainbow Wall",
+     "von_z": 1260,
+     "bis_z": 1400,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1400,
+     "bis_z": 1545,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 9 Seillängen (5 A1, 6a-b, 4, 4a, ?, 5 A1, 5+ A1, 4, 4). A1 heißt Hochziehen an Haken.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JEBEL_RUM_THE_RED_SEA",
+   "name": "The Red Sea",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": [
+    "M. A. Gallego",
+    "J. Gallego"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b A2, ED",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Red Sea",
+     "lat": 29.57915,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Red Sea",
+     "lat": 29.57915,
+     "lon": 35.4108,
+     "z": 1240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Red Sea",
+     "lat": 29.57905,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Red Sea",
+     "lat": 29.57895,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil mit Hakenkletterei A2",
+     "von_z": 1100,
+     "bis_z": 1240,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1240,
+     "bis_z": 1390,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 14 Seillängen mit 6b, A1 und A2, Erstbegehung 26. bis 29. April 1987.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_TOWERING_INFERNO",
+   "name": "Towering Inferno",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Tony Howard",
+    "Wilfried Colonna"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b A2",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Towering",
+     "lat": 29.57798,
+     "lon": 35.4114,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Towering",
+     "lat": 29.57798,
+     "lon": 35.4108,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Towering",
+     "lat": 29.57788,
+     "lon": 35.41,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Towering",
+     "lat": 29.57778,
+     "lon": 35.409,
+     "z": 1500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Inferno bis zum Band",
+     "von_z": 1150,
+     "bis_z": 1280,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 89,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Fortsetzung mit Hakenkletterei",
+     "von_z": 1280,
+     "bis_z": 1400,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 93,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Zum hohen Balkon am Inshallah Factor",
+     "von_z": 1400,
+     "bis_z": 1500,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897",
+    "https://www.wadirumtrail.org/classic-climbs"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 300 m, 14 Seillängen, erste freie Begehung 2007 (Anna und John Arran). Der freie Grad ist nicht belegt.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_IBM",
+   "name": "I.B.M. (Inshallah, Bokra, Mumkin)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "erstbegeher": [
+    "C. Remy",
+    "Y. Remy"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b, TD",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg IBM",
+     "lat": 29.5787,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel IBM",
+     "lat": 29.5787,
+     "lon": 35.4108,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel IBM",
+     "lat": 29.5786,
+     "lon": 35.41,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg IBM",
+     "lat": 29.578500000000002,
+     "lon": 35.409,
+     "z": 1490,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss der ersten vier Längen",
+     "von_z": 1100,
+     "bis_z": 1220,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Schlüsselstelle 6b",
+     "von_z": 1220,
+     "bis_z": 1370,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 1370,
+     "bis_z": 1490,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 400 m, 15 Seillängen, 6. Mai 1986.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_BLACK_MAGIC",
+   "name": "Black Magic",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": [
+    "D. Taylor",
+    "A. Baker",
+    "M. Shaw"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5+ bis 6a+, D+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Dark Tower",
+     "lat": 29.5854,
+     "lon": 35.414,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Dark Tower",
+     "lat": 29.585,
+     "lon": 35.4122,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel des Dark Tower",
+     "lat": 29.5845,
+     "lon": 35.4105,
+     "z": 1400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Schuppen",
+     "von_z": 1100,
+     "bis_z": 1300,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    },
+    {
+     "name": "Risse zum Turmkopf",
+     "von_z": 1300,
+     "bis_z": 1400,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/14341351",
+    "https://www.mountainproject.com/route/116212923/black-magic",
+    "https://rockaroundtheworld.co.uk/2026/01/07/wadi-rum-and-black-magic/"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 227 bis 300 m, 7 bis 10 Seillängen. Grad je nach Quelle 5+ bis 6a+.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_ROCK_EMPIRE",
+   "name": "Rock Empire",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": [
+    "O. Benes",
+    "M. Rosecky",
+    "T. Sobotka"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+/8a",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Rock Empire",
+     "lat": 29.57875,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Rock Empire",
+     "lat": 29.57875,
+     "lon": 35.4108,
+     "z": 1240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Rock Empire",
+     "lat": 29.57865,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Rock Empire",
+     "lat": 29.57855,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwere untere Längen",
+     "von_z": 1100,
+     "bis_z": 1240,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006821"
+    },
+    {
+     "name": "Mittelteil bis zum Raid",
+     "von_z": 1240,
+     "bis_z": 1390,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006821"
+    },
+    {
+     "name": "Ausstieg zum East Dome",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006821"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/route/3109006821",
+    "https://www.mountainproject.com/route/116541872/rock-empire",
+    "https://www.desert-guides.com/top-hardest-climbs-wadi-rum-june-2016/"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. November 2005, 8 eigene Längen bis zum Anschluss an Raid mit the Camel.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_REVIENTA_O_BURILA",
+   "name": "Revienta o Burila",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": [
+    "A. D. Asaho",
+    "M. A. Hernandez",
+    "J. M. Jimeno"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a A1",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Revienta",
+     "lat": 29.57865,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Revienta",
+     "lat": 29.57865,
+     "lon": 35.4108,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Revienta",
+     "lat": 29.57855,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Revienta",
+     "lat": 29.57845,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1250,
+     "bis_z": 1390,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 300 m, 12 Seillängen. Aufteilung geschätzt.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_RAMADAN_CONNECTION",
+   "name": "Ramadan Connection",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "erstbegeher": [
+    "M. Richter",
+    "J. Richter"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ramadan",
+     "lat": 29.5786,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Ramadan",
+     "lat": 29.5786,
+     "lon": 35.4108,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Ramadan",
+     "lat": 29.578500000000002,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Ramadan",
+     "lat": 29.578400000000002,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1250,
+     "bis_z": 1390,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 450 m, 12 Seillängen. Aufteilung geschätzt.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_QUEEN_OF_THE_DESERT",
+   "name": "Queen of the Desert",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": [
+    "C. Stiller",
+    "J. Stiller",
+    "T. Wolf"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Queen",
+     "lat": 29.57855,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Queen",
+     "lat": 29.57855,
+     "lon": 35.4108,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Queen",
+     "lat": 29.57845,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Queen",
+     "lat": 29.57835,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1250,
+     "bis_z": 1390,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 470 m, 12 Seillängen, Februar 2020.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_THE_HEART_ROUTE",
+   "name": "The Heart Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": [
+    "Arnaud Petit"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Heart",
+     "lat": 29.5785,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Heart",
+     "lat": 29.5785,
+     "lon": 35.4108,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Heart",
+     "lat": 29.5784,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Heart",
+     "lat": 29.5783,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1250,
+     "bis_z": 1390,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 430 m, Februar 2020, Team um Arnaud Petit. Weitere Namen nicht erfasst.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_SULTAN_UL_MUJAHIDIN",
+   "name": "Sultan ul-Mujahidin",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2017,
+   "erstbegeher": [
+    "J. Srb",
+    "M. Svotjka"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8b+",
+   "grad_uiaa": "XI-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sultan",
+     "lat": 29.57845,
+     "lon": 35.4114,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Sultan",
+     "lat": 29.57845,
+     "lon": 35.4108,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Drittel Sultan",
+     "lat": 29.57835,
+     "lon": 35.41,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Sultan",
+     "lat": 29.57825,
+     "lon": 35.409,
+     "z": 1545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1100,
+     "bis_z": 1250,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1250,
+     "bis_z": 1390,
+     "baustein": "Platte",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1390,
+     "bis_z": 1545,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/jordan/wadi-rum/area/12563575",
+    "https://www.summitpost.org/the-north-plateau-east-dome/476897"
+   ],
+   "offen": "Verlauf und Höhen geschätzt. 500 m, 14 Seillängen, Februar 2017.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_LEICHTESTER_WEG",
+   "name": "Sheikh Hamdan's Route als leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": [
+    "Sheikh Hamdan Amad",
+    "Sylvia Branford",
+    "Charmian Longstaff"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Stellen 2+ und 3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hinteres Ende des Großen Siq",
+     "lat": 29.5785,
+     "lon": 35.379,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang der Rampe mit alten Wacholdern",
+     "lat": 29.579,
+     "lon": 35.3905,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandplateau in den Kuppen",
+     "lat": 29.5772,
+     "lon": 35.3948,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Nordgrat",
+     "lat": 29.5758,
+     "lon": 35.3955,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzack und langes Band an der Südwand des Siq, kurzer Kamin",
+     "von_z": 1300,
+     "bis_z": 1560,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Kuppen, ein heikler Abstieg und Platten",
+     "von_z": 1560,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Anstieg zur Scharte",
+     "von_z": 1650,
+     "bis_z": 1720,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 1720,
+     "bis_z": 1754,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingrum.com/sheikh-hamdan-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbingrum.com/sheikh-hamdan-route/",
+    "https://en.wikipedia.org/?title=Wadi_Rum",
+    "https://www.nomadstravel.co.uk/files/5815/3159/2804/Adv_Tourism_Jordan3.pdf"
+   ],
+   "offen": "Mit Stellen bis 3 einer der leichtesten belegten Wege zum Gipfel.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_JEBEL_RUM_SHEIKH_HAMDANS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_JEBEL_RUM_ABSTIEG",
+   "name": "Abstieg über Hammad's Way mit Abseilen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen, Kraxeln und Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über Wadi Shellali",
+     "lat": 29.5732,
+     "lon": 35.411,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Großen Siq",
+     "lat": 29.5752,
+     "lon": 35.404,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Siq",
+     "lat": 29.5778,
+     "lon": 35.3992,
+     "z": 1572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfeld mit Büschen",
+     "lat": 29.5765,
+     "lon": 35.397,
+     "z": 1630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jebel Rum",
+     "lat": 29.57506,
+     "lon": 35.39551,
+     "z": 1754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Abseilstellen am unteren Grat",
+     "von_z": 1150,
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462",
+     "abseilen": true,
+     "hoehe_m": 45
+    },
+    {
+     "name": "Abseilen aus dem Großen Siq, rund 35 m",
+     "von_z": 1500,
+     "bis_z": 1572,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462",
+     "abseilen": true,
+     "hoehe_m": 35
+    },
+    {
+     "name": "Plattenkuppen mit kurzem Abseiler",
+     "von_z": 1572,
+     "bis_z": 1630,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    },
+    {
+     "name": "Vom Gipfel über Platten",
+     "von_z": 1630,
+     "bis_z": 1754,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hammad-route/475462"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/hammad-route/475462",
+    "https://www.wadirumtrail.org/jebel-rum",
+    "https://www.mountainproject.com/route/200364088/hammads-route"
+   ],
+   "offen": "In Aufstiegsrichtung notiert. Abseillängen bis 45 m, unten teils frei hängend. Belegt sind rund 20 m und 35 m in den Siq, Zahl und Höhe der weiteren Stellen sind offen.",
+   "gesucht": [
+    "Jebel Rum east face routes Pillar of Wisdom Inferno Goldfinger Inshallah Factor first ascent 1984 1986 Howard Taylor grade length",
+    "Jebel Rum Sheikh Hamdan's route 1952 first ascent Thamudic Way Hammad's route Rijm Assaf descent abseils",
+    "Raid mit the Camel Jebel Rum 1995 first ascent grade pitches; Aquarius Atalla Jebel Rum 1986; The Red Sea Jebel Rum 1987 route",
+    "mountainproject Hammad's Route Jebel Rum 5.9 description pitches Eye of Allah Rijm Assaf El Thalamiyya",
+    "Black Magic Jebel Rum 1985 route grade pitches Howard; Rock Empire Jebel Rum first ascent Benes 2005 8a pitches"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
