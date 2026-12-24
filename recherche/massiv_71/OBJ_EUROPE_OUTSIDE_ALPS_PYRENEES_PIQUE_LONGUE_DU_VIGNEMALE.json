@@ -1,0 +1,1546 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIQUE_LONGUE_DU_VIGNEMALE",
+ "name": "Pique Longue du Vignemale",
+ "hoehe": 3298,
+ "lat": 42.77389,
+ "lon": -0.14722,
+ "gestein": [
+  {
+   "was": "Nordwände",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.camptocamp.org/waypoints/343420/fr/massif-du-vignemale"
+  },
+  {
+   "was": "Ausstieg der Nordwand",
+   "gestein": "Schiefer",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge des Oulettes de Gaube",
+   "lat": 42.789,
+   "lon": -0.144,
+   "z": 2151,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/vignemale-massif/151265"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Baysselance",
+   "lat": 42.7783,
+   "lon": -0.127,
+   "z": 2651,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/vignemale-massif/151265"
+  },
+  {
+   "art": "lager",
+   "name": "Grottes Bellevue",
+   "lat": 42.7746,
+   "lon": -0.122,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/Glacier_d'Ossoue"
+  },
+  {
+   "art": "scharte",
+   "name": "Col des Oulettes",
+   "lat": 42.7823,
+   "lon": -0.1522,
+   "z": 2606,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://skitour.fr/topos/4582"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pique Longue",
+   "lat": 42.77389,
+   "lon": -0.14722,
+   "z": 3298,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/Vignemale"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_VOIE_NORMALE_VIA_GLACIER_DOSSOUE",
+   "name": "Voie Normale über den Glacier d’Ossoue",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1837,
+   "erstbegeher": "Henri Cazaux und Bernard Guillembet, 8. Oktober 1837",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F+, Gipfelfels II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Grottes Bellevue",
+     "lat": 42.7746,
+     "lon": -0.122,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Glacier d’Ossoue",
+     "lat": 42.776,
+     "lon": -0.13,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter der Pique Longue",
+     "lat": 42.7738,
+     "lon": -0.143,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 42.7736,
+     "lon": -0.1466,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pique Longue",
+     "lat": 42.77389,
+     "lon": -0.14722,
+     "z": 3298,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Moräne von den Grotten zum Gletscher",
+     "von_z": 2400,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Glacier_d'Ossoue"
+    },
+    {
+     "name": "Glacier d’Ossoue mit Spalten, erst Richtung Montferrat, dann zur Pique Longue",
+     "von_z": 2760,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://randopyrenees.blogspot.com/2017/06/vignemale-3298m-depuis-ossoue.html"
+    },
+    {
+     "name": "Gipfelfelsen über lose Platten zum Grenzgrat und wenige Meter zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3298,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-vignemale/387710"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Vignemale voie normale glacier d'Ossoue grottes Bellevue Baysellance rimaye cheminée sommet altitude topo",
+    "Vignemale voie normale fin ascension glacier rimaye escalade rocheuse 80 m couloir jusqu'au sommet Pique Longue",
+    "Seite geöffnet: https://fr.wikipedia.org/wiki/Vignemale (Normalroute, F+)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Besteigung 1837 über den Glacier d’Ossoue)"
+   ],
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Vignemale",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/grand-vignemale/387710",
+    "https://www.rando-marche.fr/_38165_182_randonnees-vignemale-pique-longue",
+    "http://randopyrenees.blogspot.com/2017/06/vignemale-3298m-depuis-ossoue.html",
+    "https://fr.wikipedia.org/wiki/Glacier_d'Ossoue"
+   ],
+   "offen": "Die Liste nennt 1889 und Rodolfo Pereyra, dafür fand sich keine Quelle. pyrenees-passion nennt Cazaux und Guillembet am 8.10.1837 über diesen Gletscher als erste bekannte Besteigung, vorher sollen Hirten im Dienst Junkers oben ein Signal errichtet haben. Manche steigen über den Südgrat des Clot de la Hount mit Stellen III aus. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_COULOIR_DE_GAUBE",
+   "name": "Couloir de Gaube",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1889,
+   "erstbegeher": "Henri Brulle, Jean Bazillac, Roger de Monts mit Célestin Passet und François Bernat-Salles, 7. August 1889",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, IV/4+, M4, 70 bis 85 Grad, 600 m",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": "M4",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg an der Randkluft",
+     "lat": 42.779,
+     "lon": -0.1462,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung zum Couloir du Y",
+     "lat": 42.7773,
+     "lon": -0.1463,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereister Klemmblock",
+     "lat": 42.7755,
+     "lon": -0.1464,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne",
+     "lat": 42.7747,
+     "lon": -0.1466,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pique Longue",
+     "lat": 42.77389,
+     "lon": -0.14722,
+     "z": 3298,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Glacier des Oulettes zur Randkluft",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Randkluft und untere Rinne, nach oben steiler",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Dauerhaft gefrorenes Eis oberhalb der Gabelung",
+     "von_z": 2850,
+     "bis_z": 3075,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Eingeklemmter vereister Block, 5 bis 6 m",
+     "von_z": 3075,
+     "bis_z": 3100,
+     "baustein": "Dach und Überhang",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Ausstieg aus der Rinne",
+     "von_z": 3100,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    },
+    {
+     "name": "Steile, gut gangbare Flanke zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3298,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Couloir_de_Gaube"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "camptocamp Vignemale couloir de Gaube description rimaye chockstone 600 m Brulle 1889",
+    "Seite geöffnet: https://fr.wikipedia.org/wiki/Couloir_de_Gaube (Couloir de Gaube)",
+    "Seite geöffnet: https://www.summitpost.org/vignemale-massif/151265 (Couloir de Gaube, TD 600 m)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Couloir de Gaube)"
+   ],
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Couloir_de_Gaube",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.camptocamp.org/waypoints/343420/fr/massif-du-vignemale",
+    "https://fr.wikipedia.org/wiki/Vignemale"
+   ],
+   "offen": "Ein Bericht (respyrations) nennt den 6. August 1889. Zweite Begehung erst 1933. Stark vom Eis abhängig. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_NORTH_FACE_ARTE_DE_GAUBE",
+   "name": "Arête de Gaube",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1908,
+   "erstbegeher": "d’Ussel mit den Führern Castagné, Courtade und Bernat-Salles, August 1908",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 4c, 500 m",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Oulettes",
+     "lat": 42.7823,
+     "lon": -0.1522,
+     "z": 2606,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher unterer Grat",
+     "lat": 42.7785,
+     "lon": -0.1505,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter der Arête de Gaube",
+     "lat": 42.7757,
+     "lon": -0.149,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufschwungs",
+     "lat": 42.7748,
+     "lon": -0.1483,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pique Longue",
+     "lat": 42.77389,
+     "lon": -0.14722,
+     "z": 3298,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte zum Col des Oulettes",
+     "von_z": 2151,
+     "bis_z": 2606,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.experience-outdoor.com/ascension-arete-de-gaube/"
+    },
+    {
+     "name": "Unterer Grat, flach, ohne Seil, brüchig",
+     "von_z": 2606,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.experience-outdoor.com/ascension-arete-de-gaube/"
+    },
+    {
+     "name": "Von der Schulter zum Gipfelaufschwung",
+     "von_z": 3100,
+     "bis_z": 3180,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.experience-outdoor.com/ascension-arete-de-gaube/"
+    },
+    {
+     "name": "Verschneidungen und Platten, etwa 120 m, bis IV+",
+     "von_z": 3180,
+     "bis_z": 3280,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.experience-outdoor.com/ascension-arete-de-gaube/"
+    },
+    {
+     "name": "Querung nach rechts über eine Platte in das Gipfelcouloir",
+     "von_z": 3280,
+     "bis_z": 3298,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.experience-outdoor.com/ascension-arete-de-gaube/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Vignemale face nord voie classique Barrio Bellocq arête de Gaube topo description longueurs camptocamp",
+    "Vignemale arête de Gaube AD 4c description glacier des Oulettes col des Mulets ressaut sommet topo",
+    "Seite geöffnet: https://www.experience-outdoor.com/ascension-arete-de-gaube/ (Arête de Gaube)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Arête de Gaube 1908)",
+    "Seite geöffnet: https://www.summitpost.org/vignemale-massif/151265 (Gaube Ridge, AD 400 m)"
+   ],
+   "quellen": [
+    "https://www.experience-outdoor.com/ascension-arete-de-gaube/",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "http://michelbourdet.blogspot.com/2014/12/l-arete-de-gaube-et-leperon-nord-du.html",
+    "https://www.camptocamp.org/waypoints/343420/fr/massif-du-vignemale"
+   ],
+   "offen": "Die Liste nennt diesen Eintrag North Face / Arête de Gaube, 1889, Frank Fraser. Dafür fand sich keine Quelle. Hier steht der Grat, die Nordwand hat einen eigenen Eintrag. Brulle und Passet scheiterten 1884 etwa 100 m unter dem Gipfel. Laut Michel Bourdet half bei der ersten Begehung ein vom Gipfel geworfenes Seil. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIQUE_LONGUE_DU_VIGNEMALE_FACE_NORD_CLASSIQUE",
+   "name": "Face Nord Classique (Barrio Bellocq)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "erstbegeher": "Henri Barrio und Robert Bellocq, 8. August 1933",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 5b, 800 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüner Erzgang unter der Randkluft",
+     "lat": 42.7789,
+     "lon": -0.147,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform über dem Einstieg",
+     "lat": 42.7785,
+     "lon": -0.1472,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der Arête Intermédiaire",
+     "lat": 42.777,
+     "lon": -0.1476,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am ersten Turm",
+     "lat": 42.7766,
+     "lon": -0.1478,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Arête Intermédiaire",
+     "lat": 42.7756,
+     "lon": -0.1479,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Arête de Gaube",
+     "lat": 42.775,
+     "lon": -0.1484,
+     "z": 3210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pique Longue",
+     "lat": 42.77389,
+     "lon": -0.14722,
+     "z": 3298,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Glacier des Oulettes",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Einstieg entlang des grünen Gangs, Kamin und Rippe",
+     "von_z": 2600,
+     "bis_z": 2660,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Querung nach links zum Doleritgang und zwei Längen",
+     "von_z": 2660,
+     "bis_z": 2780,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Flachere Wand, etwa 100 m",
+     "von_z": 2780,
+     "bis_z": 2880,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Kurzer Absatz, Mulde und grüner Gang zur Scharte",
+     "von_z": 2880,
+     "bis_z": 2950,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Ockerfarbener Kamin und Überhang am Turm",
+     "von_z": 2950,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Graugrüner Riss mit leichtem Überhang",
+     "von_z": 3000,
+     "bis_z": 3060,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Grat der Arête Intermédiaire bis zur kleinen Verschneidung",
+     "von_z": 3060,
+     "bis_z": 3130,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Sporn in roten Schiefern und 30 m Steilwand",
+     "von_z": 3130,
+     "bis_z": 3180,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Schräge Querung nach rechts zur Arête de Gaube",
+     "von_z": 3180,
+     "bis_z": 3210,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    },
+    {
+     "name": "Rinnen und Bänder zum Gipfel",
+     "von_z": 3210,
+     "bis_z": 3298,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.corpet.net/Denis/Vignemale.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Vignemale face nord voie classique Barrio Bellocq arête de Gaube topo description longueurs camptocamp",
+    "Seite geöffnet: https://www.corpet.net/Denis/Vignemale.html (Face Nord voie classique)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Face Nord 1933)"
+   ],
+   "quellen": [
+    "https://www.corpet.net/Denis/Vignemale.html",
+    "http://charles-noirot.blogspot.com/2014/07/face-nord-classique-du-vignemale.html?m=1",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://fr.wikipedia.org/wiki/Vignemale"
+   ],
+   "offen": "Neu gegenüber der Liste. 1967 kam ein direkter Ausstieg dazu, hier steht der alte. Höhen der Stände sind aus der Reihenfolge im Topo geschätzt. Weitere Nordwandlinien (Éperon Nord 1965 bis 1967, Ilusiones, Betiko Argia, Pourquoi) sind nicht eingetragen, weil kein Verlauf beschrieben gefunden wurde. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_DIEDRE_JAUNE",
+   "name": "Dièdre Jaune",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Bernard Grenier, Jean und Pierre Ravier, 19. und 20. Juli 1964",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, A2, 6b, 550 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Dièdre Jaune",
+     "lat": 42.7786,
+     "lon": -0.149,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse unter dem Aufschwung",
+     "lat": 42.7774,
+     "lon": -0.1489,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Schuppe (Biwak 1964)",
+     "lat": 42.7767,
+     "lon": -0.14885,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Luftiger Überhang",
+     "lat": 42.7762,
+     "lon": -0.1488,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte in der Arête de Gaube",
+     "lat": 42.7757,
+     "lon": -0.149,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Einstieg",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/"
+    },
+    {
+     "name": "Untere Längen",
+     "von_z": 2600,
+     "bis_z": 2820,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/"
+    },
+    {
+     "name": "Ende der schweren Verschneidung links umgangen",
+     "von_z": 2820,
+     "bis_z": 2930,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/"
+    },
+    {
+     "name": "Längen über der Schuppe bis zum Überhang",
+     "von_z": 2930,
+     "bis_z": 3040,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/"
+    },
+    {
+     "name": "Riss und Verschneidung in schlechtem Fels",
+     "von_z": 3040,
+     "bis_z": 3070,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/"
+    },
+    {
+     "name": "Leichtere Längen zur Scharte im Grat",
+     "von_z": 3070,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Vignemale face nord voies Dièdre Jaune 1964 Despiau Luquet 1969 Délinquants de l'inutile camptocamp longueurs",
+    "Seite geöffnet: https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/ (Dièdre Jaune, Bericht der Erstbegeher)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Dièdre Jaune)",
+    "Seite geöffnet: https://www.summitpost.org/vignemale-massif/151265 (Yellow Angle, ED A2 6b)"
+   ],
+   "quellen": [
+    "https://respyrations.wordpress.com/en-ce-moment/face-nord-du-vignemale/juillet-1964-vignemale-diedre-jaune/",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "https://www.camptocamp.org/waypoints/343420/fr/massif-du-vignemale"
+   ],
+   "offen": "Der Bericht nennt keine Grade je Länge und keine Höhen, die Werte der Abschnitte sind geschätzt. 1961 und Oktober 1962 gab es schon Versuche in der Linie. Die Erstbegeher stiegen an der Scharte in der Arête de Gaube aus der Wand. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_VOIE_DESPIAULUQUET",
+   "name": "Voie Despiau Luquet",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "Raymond Despiau und Jean Claude Luquet, 20. bis 23. Juli 1969",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, A3, 6b, 500 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Despiau Luquet",
+     "lat": 42.7787,
+     "lon": -0.1476,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand nach 40 m",
+     "lat": 42.7784,
+     "lon": -0.14765,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der steilsten Zone",
+     "lat": 42.777,
+     "lon": -0.148,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Mauer",
+     "lat": 42.7762,
+     "lon": -0.1482,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf die Arête de Gaube",
+     "lat": 42.7755,
+     "lon": -0.1488,
+     "z": 3110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Einstieg",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://romain-wagner.blogspot.com/2012/10/face-nord-du-vignemale-voie-despiau_6.html"
+    },
+    {
+     "name": "Erste schwere Länge, ausgesetzt, 6b, 40 m",
+     "von_z": 2600,
+     "bis_z": 2640,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://romain-wagner.blogspot.com/2012/10/face-nord-du-vignemale-voie-despiau_6.html"
+    },
+    {
+     "name": "Steilste Zone der Nordwand, lange Techniklängen an losen Schuppen",
+     "von_z": 2640,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://romain-wagner.blogspot.com/2012/10/face-nord-du-vignemale-voie-despiau_6.html"
+    },
+    {
+     "name": "Überhängende gelbe Mauer mit zwei Längen in sehr schlechtem Fels",
+     "von_z": 3000,
+     "bis_z": 3080,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://romain-wagner.blogspot.com/2012/10/face-nord-du-vignemale-voie-despiau_6.html"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3080,
+     "bis_z": 3110,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Vignemale face nord voies Dièdre Jaune 1964 Despiau Luquet 1969 Délinquants de l'inutile camptocamp longueurs",
+    "http://romain-wagner.blogspot.com/2012/10/face-nord-du-vignemale-voie-despiau_6.html",
+    "Seite geöffnet: https://respyrations.wordpress.com/2012/10/08/un-fleuron-du-pyreneisme-la-voie-despiau-luquet-500-m-6ba3-en-face-nord-du-vignemale-par-remi-thivel-romain-wagner/ (Despiau Luquet)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Despiau-Luquet)",
+    "Seite geöffnet: https://www.summitpost.org/vignemale-massif/151265 (Despiau-Lucquet, ED+ A3 6b+)"
+   ],
+   "quellen": [
+    "https://respyrations.wordpress.com/2012/10/08/un-fleuron-du-pyreneisme-la-voie-despiau-luquet-500-m-6ba3-en-face-nord-du-vignemale-par-remi-thivel-romain-wagner/",
+    "http://romain-wagner.blogspot.com/2012/10/face-nord-du-vignemale-voie-despiau_6.html",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "http://poulettou.free.fr/Donnees/Formidables/Raymond_DESPIAU_PUJO.pdf"
+   ],
+   "offen": "SummitPost nennt 6b+. Wo genau die Route läuft und aussteigt, beschreibt keine gelesene Quelle, die Linie ist geschätzt. Vier Biwaks bei der Erstbegehung. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_LES_DELINQUANTS_DE_L_INUTILE",
+   "name": "Les Délinquants de l'Inutile",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Benoît Dandonneau, Christian Ravier und Rémi Thivel, 24. März 1994",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, VI/6-, A3, 90 Grad, 750 bis 800 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge des Oulettes de Gaube",
+     "lat": 42.789,
+     "lon": -0.144,
+     "z": 2151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg 100 m rechts der klassischen Nordwand",
+     "lat": 42.7788,
+     "lon": -0.1483,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang im ersten Drittel",
+     "lat": 42.7779,
+     "lon": -0.148,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfaden rechts der Arête Intermédiaire",
+     "lat": 42.7768,
+     "lon": -0.148,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter der Arête de Gaube",
+     "lat": 42.7757,
+     "lon": -0.149,
+     "z": 3100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Einstieg",
+     "von_z": 2151,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/9846-vignemale-pique-longue-les-delinquants-de-l-inutile"
+    },
+    {
+     "name": "Steile Eisauflagen, etwa 120 m",
+     "von_z": 2600,
+     "bis_z": 2735,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://oncledav.blogspot.com/2013/01/face-nord-du-vignemale-les-delinquants.html"
+    },
+    {
+     "name": "Überhang, 25 m, technisch A3",
+     "von_z": 2735,
+     "bis_z": 2760,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://oncledav.blogspot.com/2013/01/face-nord-du-vignemale-les-delinquants.html"
+    },
+    {
+     "name": "Eisfaden rechts der Arête Intermédiaire",
+     "von_z": 2760,
+     "bis_z": 2930,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/9846-vignemale-pique-longue-les-delinquants-de-l-inutile"
+    },
+    {
+     "name": "Cheminée des Autrichiens",
+     "von_z": 2930,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/9846-vignemale-pique-longue-les-delinquants-de-l-inutile"
+    },
+    {
+     "name": "Rote Schiefer des Ausstiegs zur Schulter",
+     "von_z": 3000,
+     "bis_z": 3100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/9846-vignemale-pique-longue-les-delinquants-de-l-inutile"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "\"Délinquants de l'inutile\" Vignemale 1994 Ravier Thivel récit ligne cascade surplombs longueurs",
+    "Vignemale face nord voies Dièdre Jaune 1964 Despiau Luquet 1969 Délinquants de l'inutile camptocamp longueurs",
+    "Seite geöffnet: https://whympr.com/fr/route/9846-vignemale-pique-longue-les-delinquants-de-l-inutile (Les Délinquants de l'Inutile)",
+    "Seite geöffnet: https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/ (Les Délinquants de l'Inutile)",
+    "Seite geöffnet: https://www.summitpost.org/vignemale-massif/151265 (ED VI/6- A3 800 m)"
+   ],
+   "quellen": [
+    "https://whympr.com/fr/route/9846-vignemale-pique-longue-les-delinquants-de-l-inutile",
+    "http://oncledav.blogspot.com/2013/01/face-nord-du-vignemale-les-delinquants.html",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/vignemale-massif/151265",
+    "https://www.camptocamp.org/waypoints/343420/fr/massif-du-vignemale"
+   ],
+   "offen": "A3 ohne bekannten freien Grad, deshalb Feldwert 8. Höhen der Schlüsselstellen und Werte je Abschnitt sind geschätzt. whympr nennt 2600 bis 3100 m. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIQUE_LONGUE_DU_VIGNEMALE_LEICHTESTER_WEG",
+   "name": "Voie Normale (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1837,
+   "erstbegeher": "Henri Cazaux und Bernard Guillembet, 8. Oktober 1837",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F+, Gipfelfels II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Grottes Bellevue",
+     "lat": 42.7746,
+     "lon": -0.122,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Glacier d’Ossoue",
+     "lat": 42.776,
+     "lon": -0.13,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter der Pique Longue",
+     "lat": 42.7738,
+     "lon": -0.143,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 42.7736,
+     "lon": -0.1466,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pique Longue",
+     "lat": 42.77389,
+     "lon": -0.14722,
+     "z": 3298,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Moräne von den Grotten zum Gletscher",
+     "von_z": 2400,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Glacier_d'Ossoue"
+    },
+    {
+     "name": "Glacier d’Ossoue mit Spalten, erst Richtung Montferrat, dann zur Pique Longue",
+     "von_z": 2760,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://randopyrenees.blogspot.com/2017/06/vignemale-3298m-depuis-ossoue.html"
+    },
+    {
+     "name": "Gipfelfelsen über lose Platten zum Grenzgrat und wenige Meter zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3298,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-vignemale/387710"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Vignemale voie normale glacier d'Ossoue grottes Bellevue Baysellance rimaye cheminée sommet altitude topo",
+    "Seite geöffnet: https://fr.wikipedia.org/wiki/Vignemale (Normalroute)"
+   ],
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Vignemale",
+    "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/",
+    "https://www.summitpost.org/grand-vignemale/387710",
+    "http://randopyrenees.blogspot.com/2017/06/vignemale-3298m-depuis-ossoue.html",
+    "https://fr.wikipedia.org/wiki/Glacier_d'Ossoue"
+   ],
+   "offen": "Gleiche Linie wie die Voie Normale. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_VOIE_NORMALE_VIA_GLACIER_DOSSOUE"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIQUE_LONGUE_DU_VIGNEMALE_ABSTIEG",
+   "name": "Abstieg über den Glacier d’Ossoue",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "F+, Gipfelfels II abklettern",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Grottes Bellevue",
+     "lat": 42.7746,
+     "lon": -0.122,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Glacier d’Ossoue",
+     "lat": 42.776,
+     "lon": -0.13,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter der Pique Longue",
+     "lat": 42.7738,
+     "lon": -0.143,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelfelsens",
+     "lat": 42.7736,
+     "lon": -0.1466,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pique Longue",
+     "lat": 42.77389,
+     "lon": -0.14722,
+     "z": 3298,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Moräne von den Grotten zum Gletscher",
+     "von_z": 2400,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Glacier_d'Ossoue"
+    },
+    {
+     "name": "Glacier d’Ossoue mit Spalten, erst Richtung Montferrat, dann zur Pique Longue",
+     "von_z": 2760,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://randopyrenees.blogspot.com/2017/06/vignemale-3298m-depuis-ossoue.html"
+    },
+    {
+     "name": "Gipfelfelsen über lose Platten zum Grenzgrat und wenige Meter zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3298,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-vignemale/387710"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet: https://www.corpet.net/Denis/Vignemale.html (Abstieg)",
+    "Seite geöffnet: https://www.experience-outdoor.com/ascension-arete-de-gaube/ (Abstieg)"
+   ],
+   "quellen": [
+    "https://www.corpet.net/Denis/Vignemale.html",
+    "https://www.experience-outdoor.com/ascension-arete-de-gaube/"
+   ],
+   "offen": "Gleiche Linie wie die Voie Normale, oben einige Meter abklettern. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_VOIE_NORMALE_VIA_GLACIER_DOSSOUE"
+  }
+ ]
+}
