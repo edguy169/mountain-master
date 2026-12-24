@@ -8,6 +8,38 @@ Der Spieler ist nicht mehr allein am Berg. Alle Teams klettern nach denselben Re
 
 Der eine Gesamtlauf hatte 470 Prüfungen, 468 in Ordnung und 2 rot (knapp 9 Minuten, unter Linux). Bei einer fehlte ein Text von mir, der ist nachgetragen. Die andere kam von einem Text der Szenen und ist mit dem neuesten Stand grün. Danach kamen volle Hütten, alte Lager und Besuche dazu, dafür liefen nur noch die betroffenen Prüfungen, alle grün. Unter Windows ist nichts gelaufen.
 
+## Nachtrag S4.6b, Ausreden und Tempo
+
+Stand 24.12.2026, abends. Beide Punkte sind fertig.
+
+**1. Steine losgetreten.** Klettert jemand über anderen, kommen doppelt so viele Steine herunter. Das Spiel weiß jetzt bei jedem zusätzlichen Stein, wer ihn losgetreten hat.
+
+| Wer | Was er tut | Folge für die Beziehung |
+|---|---|---|
+| Verantwortungslose | reden sich heraus | Wer die Ausrede durchschaut, verliert 5 Vertrauen |
+| Stolze | reden sich heraus, außer bei engen Freunden (Sympathie ab 68, P297) | wie oben, bei Freunden wie unten |
+| Alle anderen | geben es zu | Zählt als Entschuldigung, 2 Vertrauen und 8 Sympathie dazu, wenn der andere ihm mit mindestens 40 vertraut |
+
+- Eine Ausrede durchschaut, wer die Gefahr erkennt oder ihm ohnehin nicht traut (P130). Alle anderen glauben ihm, und es ändert sich nichts.
+- Wer nur danebenstand, reagiert mit 55 %, wie überall.
+- Beide Ereignisse werden gemeldet, auch wenn der Spieler selbst der Schuldige ist. Für seine eigenen Ausreden gab es noch keine Sätze, drei englische sind dazugekommen.
+- Mit Hobbyleuten entsteht keine Beziehung, es gibt sie nur für diese eine Tour.
+
+**2. Umwege schneller suchen.** Ein Tag am Eiger mit 100 Leuten dauert jetzt im Schnitt 1,7 statt 3,7 Sekunden, gemessen an sieben Tagen, der langsamste 2,1. Der allererste Tag nach dem Start braucht einmalig länger, 6,0 statt 7,2 Sekunden.
+
+- Die Karte eines Kletterers wird nur noch gelesen, wenn er seit dem letzten Mal etwas Neues weiß.
+- Das Einlesen selbst ist schneller, weil Zufallszahlen für unbekannte Felder übersprungen statt ausgerechnet werden.
+- **Das Ergebnis ist gleich geblieben.** 400 Teams an acht Tagen, vorher und nachher gerechnet, jede Tour gleich bis auf die letzte Stelle.
+- Dafür habe ich außer `kern/Linien` auch zwei kleine Stellen in `kern/Zufall.cs` und `kern/Welt/EigeneKarte.cs` geändert. Dort steckte mehr als die Hälfte der Zeit.
+
+**Geprüft** mit `--filter SteineUndTempoTests` (vier neue Prüfungen) und den betroffenen Prüfungen, alle grün. Rot ist nur `In_der_Oberflaeche_steht_kein_Text`. Die Prüfung hält in `seiten_tour.js` die Zeile „berglinie offen“ für einen Text. Das gehört zu S6, ich habe es nicht angefasst. Einen Gesamtlauf gab es für den Nachtrag nicht, unter Windows ist nichts gelaufen.
+
+| Nr. | Frage | Vorschlag, so ist es eingebaut |
+|---|---|---|
+| 9 | Wie viel kostet eine Ausrede? Das Konzept sagt nur, dass es schlechter wird | So viel wie etwas Verschwiegenes, das herauskommt, also 5 Vertrauen und keine Sympathie |
+
+**Noch offen, aus dem Bericht von S4e.** Schwere Tage, an denen Leute zusammenwachsen oder streiten, zählen bei den anderen Teams noch nicht. Das stand nicht im Nachtrag, deshalb ist es nicht eingebaut.
+
 ## Was jetzt geht
 
 - **Hobbygruppen** kommen jeden Tag nach Berg, Jahr, Monat und Wetter, klettern eine bekannte Route und verschwinden wieder. Wer am Berg bleibt, behält seinen Namen. An beliebten Wegen liegt im Sommer eine Spur.
@@ -26,7 +58,7 @@ Der eine Gesamtlauf hatte 470 Prüfungen, 468 in Ordnung und 2 rot (knapp 9 Minu
 
 ## Gemessen
 
-**Ein Tag am Eiger mit 100 Leuten** dauert 3,6 bis 4,8 Sekunden, mit 20 Leuten 0,7 bis 0,9. Die Grenze ist 5, auf einem langsameren Rechner kann es knapp werden. Vier Fünftel davon ist die Suche nach einem Umweg (siehe „Für andere Chats“).
+**Ein Tag am Eiger mit 100 Leuten** dauerte zuerst 3,6 bis 4,8 Sekunden, mit dem Nachtrag S4.6b im Schnitt noch 1,7. Die Grenze ist 5.
 
 **Weit weg gegen genau gerechnet**, je 200 Touren zu zweit mit denselben Würfeln.
 
@@ -63,7 +95,7 @@ Der eine Gesamtlauf hatte 470 Prüfungen, 468 in Ordnung und 2 rot (knapp 9 Minu
 | 3 | Was ist eine Engstelle? | Jede Kletterstelle, an der zwei Gruppen dieselben Felder brauchen |
 | 4 | Wann passt eine Route zu Hobbyleuten? | Der Erste ist der schwersten Stelle gewachsen, die anderen höchstens einen Punkt darunter |
 | 5 | Wann gehen zwei Gruppen an ein Seil? | Lose sofort, wenn beide wollen. Ans gemeinsame Seil erst an einer Kletterstelle, wenn es dort für einen sicherer wird |
-| 6 | Wer gibt zu, dass er Steine losgetreten hat, und wer redet sich heraus? Das Konzept sagt nur, was es mit der Beziehung macht | **Noch nicht eingebaut.** Verantwortungslose und Stolze reden sich heraus, alle anderen geben es zu |
+| 6 | Wer gibt zu, dass er Steine losgetreten hat, und wer redet sich heraus? Das Konzept sagt nur, was es mit der Beziehung macht | Verantwortungslose und Stolze reden sich heraus, alle anderen geben es zu. Eingebaut mit S4.6b |
 | 7 | In Yosemite gibt es nie Hobbygruppen, weil in den Daten an allen Zielen dieser Karte „nie jemand“ steht. Soll das so sein? | Beim Eichen ansehen (T9) |
 | 8 | Eine geschaffte Route kennt nach einem halben Jahr jeder (K160). Wo gehört das hin? | Ins Leben zuhause, am Berg vergeht nie so viel Zeit |
 
@@ -81,11 +113,10 @@ Der eine Gesamtlauf hatte 470 Prüfungen, 468 in Ordnung und 2 rot (knapp 9 Minu
 
 ## Für andere Chats
 
-- **S4b, schneller suchen.** `Linienplaner.Umwege` liest die ganze Karte des Kletterers für jede Stelle neu, obwohl `Markiere` sie eben gelesen hat. Ich habe es zum Messen einmal weggelassen, die Suche wurde rund 40 % schneller. Geändert habe ich dort nichts.
 - **S6, Tagesablauf.** Mit `BeginneMitAnderen` fängt es an, dann `SchrittAmBerg` statt des Schritts der eigenen Tour. Fragen der anderen stehen in `Gemeinschaft.Frage`, die Antwort geht an `Gemeinschaft.Antworte`. An Tagen einer Expedition ohne eigene Tour einmal am Tag `NeuerTagAmBerg` aufrufen. Zum Schluss `BeendeMitAnderen`.
 - **S6, Teams anlegen (P328).** `LegeTeamAn` für eine Route oder Linie, `LegeTeamAnDerWandAn` für eine Wand, `LegeExpeditionAn` für eine Expedition. Wollen mehrere am selben Tag auf dieselbe Route, sagt `Gemeinschaft.WerZuerst`, wer wann geht.
 - **Kleine Änderungen in `kern/Entscheiden`.** Ein neuer Gruppenstand für Leute, die gerade bei einem anderen Team mitgehen, dazu ein Fehler behoben. Teilte sich eine Gruppe und gab es für sie gemeinsam kein Weiter, brach das Spiel ab.
 
 ## Zum Nachsehen
 
-`--filter AndrangTests`, `--filter MehrereTeamsTests`, `--filter TeamsMiteinanderTests`, `--filter KurzeRoutenAndererTests`, `--filter EverestTeamsTests`. Zusammen gut zwei Minuten. Die Everest-Prüfungen brauchen das Kartenprojekt daneben. Alle neuen Zahlen stehen in `daten/andere_teams.json`.
+`--filter AndrangTests`, `--filter MehrereTeamsTests`, `--filter TeamsMiteinanderTests`, `--filter KurzeRoutenAndererTests`, `--filter EverestTeamsTests`, `--filter SteineUndTempoTests`. Zusammen gut zwei Minuten. Die Everest-Prüfungen brauchen das Kartenprojekt daneben. Alle neuen Zahlen stehen in `daten/andere_teams.json`.
