@@ -1,0 +1,276 @@
+using System.Text.Json;
+
+namespace MountainMaster.Kern.Welt;
+
+public enum Phase : byte { Gut, Schlecht, Sturm }
+
+/// <summary>Windstufen in der Reihenfolge von daten/wetter.json.</summary>
+public enum Windstufe : byte { Windstill, Leicht, Kraeftig, Sturm, Orkan }
+
+/// <summary>Das Wetter von acht Stunden an einem Ort und in einer Höhe. Schritt 0 geht bis 8 Uhr, 1 bis 16 Uhr, 2 bis Mitternacht.</summary>
+public readonly record struct Wetterschritt(double Grad, int WindKmh, Windstufe Wind, double Gefuehlt, int RegenMm, int SchneeCm, bool Gewitter, bool Nebel, Phase Phase)
+{
+    /// <summary>Nebel, Regen, Schneefall oder Sturm nehmen die Sicht (P104, P303).</summary>
+    public bool SchlechteSicht => Nebel || SchneeCm > 0 || RegenMm > 0 || Wind >= Windstufe.Sturm;
+}
+
+/// <summary>Eine gute oder schlechte Phase einer Großwetterlage. Beginn und Ende in Tagen seit dem Start der Welt.</summary>
+public readonly record struct Wetterphase(double Von, double Bis, Phase Art, double Staerke, double Grad);
+
+/// <summary>Eine Wetterzone aus daten/wetter.json.</summary>
+public sealed record Wetterzone(string Id, string Lage, double Breite, double[] FensterTage, double[] Niederschlag, double[] Sturm, double[] Wind);
+
+/// <summary>
+/// Das Wetter der Welt (S1.3, P302). Es hängt nur an der Welt (Saat) und am Datum, wird also nie gespeichert und kommt beim Neuladen wieder genauso heraus.
+/// Gegenstück zu verfahren/spiel/wetter.py. Die Phasen einer Großwetterlage werden einmal erzeugt und bei Bedarf verlängert, danach wird nur nachgeschlagen,
+/// ein Tag im Jahr 2020 kostet deshalb so viel wie einer im Jahr 1963.
+/// </summary>
+public sealed class Wetter
+{
+    /// <summary>Der erste Tag der Welt. Von hier an zählen die Tage, egal in welchem Jahr eine Tour spielt.</summary>
+    public static readonly DateOnly Weltbeginn = new(1963, 1, 1);
+
+    public long Saat { get; }
+    private readonly Dictionary<string, Wetterzone> _zonen = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, string> _zoneAmBerg = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, Lage> _lagen = new(StringComparer.Ordinal);
+    private readonly Dictionary<(double Breite, int Tag), (double, double)?> _hell = new();
+
+    // Zahlen aus daten/wetter.json
+    private readonly double _pGrund, _pNiederschlag, _pSturm, _sturmMal;
+    private readonly (double Breite, double Mittel, double Hub)[] _auf5500;
+    private readonly double _je1000, _guteGrad, _schlechteGrad, _zufallPhase, _tagNachtTief, _tagNachtHoch, _tagNachtMal;
+    private readonly (double Von, double Bis)[] _windMal;
+    private readonly double _windZufall;
+    private readonly double[] _windAb;
+    private readonly double _nassSturm, _nassGrund, _nassMal, _schneeUnter;
+    private readonly (double Von, double Bis) _cmNormal, _cmSturm;
+    private readonly double _nullGrad, _blitzGut, _blitzSchlecht, _nebel, _dunkelGrad;
+
+    public Wetter(JsonElement daten, long saat)
+    {
+        Saat = saat;
+        static (double, double) Paar(JsonElement e) => (e[0].GetDouble(), e[1].GetDouble());
+        var ph = daten.GetProperty("phasen");
+        var an = ph.GetProperty("anteil_schlecht");
+        _pGrund = an.GetProperty("grund").GetDouble(); _pNiederschlag = an.GetProperty("niederschlag").GetDouble(); _pSturm = an.GetProperty("sturm").GetDouble();
+        _sturmMal = ph.GetProperty("sturmphase_anteil_mal").GetDouble();
+        var t = daten.GetProperty("temperatur");
+        _auf5500 = t.GetProperty("auf_5500_m").EnumerateArray().Select(e => (e[0].GetDouble(), e[1].GetDouble(), e[2].GetDouble())).ToArray();
+        _je1000 = t.GetProperty("je_1000_m").GetDouble(); _guteGrad = t.GetProperty("gute_phase").GetDouble(); _schlechteGrad = t.GetProperty("schlechte_phase").GetDouble();
+        _zufallPhase = t.GetProperty("zufall_je_phase").GetDouble();
+        var tn = t.GetProperty("tag_nacht");
+        _tagNachtTief = tn.GetProperty("bis_2000_m").GetDouble(); _tagNachtHoch = tn.GetProperty("ab_4000_m").GetDouble(); _tagNachtMal = tn.GetProperty("bei_schlechtem_wetter_mal").GetDouble();
+        var w = daten.GetProperty("wind_kmh");
+        _windMal = new[] { Paar(w.GetProperty("gut")), Paar(w.GetProperty("schlecht")), Paar(w.GetProperty("sturm")) };
+        _windZufall = w.GetProperty("zufall_je_schritt").GetDouble();
+        _windAb = daten.GetProperty("windstufen_kmh").EnumerateObject().Select(p => p.Value.GetDouble()).ToArray();
+        var n = daten.GetProperty("niederschlag");
+        _nassSturm = n.GetProperty("in_der_sturmphase").GetDouble(); _schneeUnter = n.GetProperty("schnee_unter_grad").GetDouble();
+        _nassGrund = n.GetProperty("chance_je_schritt").GetProperty("grund").GetDouble(); _nassMal = n.GetProperty("chance_je_schritt").GetProperty("niederschlag").GetDouble();
+        _cmNormal = Paar(n.GetProperty("cm_schnee").GetProperty("normal")); _cmSturm = Paar(n.GetProperty("cm_schnee").GetProperty("sturm"));
+        var g = daten.GetProperty("gewitter");
+        _nullGrad = g.GetProperty("null_grad_grenze_mindestens_m").GetDouble(); _blitzGut = g.GetProperty("gut").GetDouble(); _blitzSchlecht = g.GetProperty("schlecht").GetDouble();
+        _nebel = daten.GetProperty("nebel_chance_bei_schlechtem_wetter_ohne_niederschlag").GetDouble();
+        _dunkelGrad = daten.GetProperty("licht").GetProperty("dunkel_wenn_sonne_unter_horizont_grad").GetDouble();
+
+        foreach (var p in daten.GetProperty("zonen").EnumerateObject())
+        {
+            double[] Monate(string name) => p.Value.GetProperty(name).EnumerateArray().Select(e => e.GetDouble()).ToArray();
+            var z = new Wetterzone(p.Name, p.Value.GetProperty("grosswetterlage").GetString()!, p.Value.GetProperty("breite").GetDouble(), Monate("fenster_tage"), Monate("niederschlag"), Monate("sturm"), Monate("wind"));
+            _zonen.Add(z.Id, z);
+            if (!_lagen.TryGetValue(z.Lage, out var l)) _lagen.Add(z.Lage, l = new Lage(this, z.Lage));
+            l.Zonen.Add(z);
+        }
+        foreach (var l in _lagen.Values) l.Mitteln();
+        foreach (var p in daten.GetProperty("berge").EnumerateObject()) _zoneAmBerg[p.Name] = p.Value.GetString()!;
+    }
+
+    public Wetterzone Zone(string id) => _zonen[id];
+    public IReadOnlyCollection<string> Zonen => _zonen.Keys;
+    /// <summary>Wetterzone eines Bergs (Kennung OBJ_...), null wenn er keine hat.</summary>
+    public string? ZoneAmBerg(string ziel) => _zoneAmBerg.GetValueOrDefault(ziel);
+
+    /// <summary>Die Zone einer Gegend: die, zu der die meisten ihrer Berge mit Routen gehören.</summary>
+    public string? ZoneVon(Gelaende g) =>
+        g.Routen.Select(r => ZoneAmBerg(r.Ziel)).Where(z => z is not null).GroupBy(z => z, StringComparer.Ordinal).OrderByDescending(x => x.Count()).ThenBy(x => x.Key, StringComparer.Ordinal).FirstOrDefault()?.Key;
+
+    public static int TagNr(DateOnly tag) => tag.DayNumber - Weltbeginn.DayNumber;
+
+    // ---- Phasen je Großwetterlage --------------------------------------------------------------------------------------------------
+
+    private sealed class Lage(Wetter wetter, string name)
+    {
+        public readonly List<Wetterzone> Zonen = new();
+        private readonly double[] _fenster = new double[12], _schlecht = new double[12], _sturm = new double[12];
+        private readonly List<Wetterphase> _phasen = new();
+        private Zufall? _r;
+        private double _t;
+        private bool _gut = true;
+
+        public void Mitteln()
+        {
+            for (int m = 0; m < 12; m++)
+            {
+                _fenster[m] = Mittel(z => z.FensterTage[m]);
+                _sturm[m] = Mittel(z => z.Sturm[m]);
+                _schlecht[m] = wetter._pGrund + wetter._pNiederschlag * Mittel(z => z.Niederschlag[m]) + wetter._pSturm * _sturm[m];
+            }
+        }
+
+        // sum() rechnet in Python ab 3.12 mit Fehlerausgleich (Neumaier). Hier genauso, damit auch das letzte Bit stimmt.
+        private double Mittel(Func<Wetterzone, double> f)
+        {
+            double s = 0, c = 0;
+            foreach (var z in Zonen)
+            {
+                double x = f(z), t = s + x;
+                c += Math.Abs(s) >= Math.Abs(x) ? s - t + x : x - t + s;
+                s = t;
+            }
+            return (s + c) / Zonen.Count;
+        }
+
+        /// <summary>Die Phase, die zu diesem Zeitpunkt läuft (Tage seit Weltbeginn).</summary>
+        public Wetterphase An(double zeit)
+        {
+            lock (_phasen)
+            {
+                while (_phasen.Count == 0 || _phasen[^1].Bis <= zeit) Weiter();
+                int lo = 0, hi = _phasen.Count - 1;         // die erste, die später endet
+                while (lo < hi)
+                {
+                    int m = (lo + hi) / 2;
+                    if (_phasen[m].Bis <= zeit) lo = m + 1; else hi = m;
+                }
+                return _phasen[lo];
+            }
+        }
+
+        private void Weiter()
+        {
+            if (_r is null) { _r = new Zufall($"{wetter.Saat}|{name}"); _t = -_r.Random() * 5; }
+            var r = _r;
+            int m = Weltbeginn.AddDays(GanzeTage(Math.Max(0, _t))).Month - 1;
+            double g = _fenster[m], p = _schlecht[m];
+            double l = (_gut ? g : g * p / (1 - p)) * r.Uniform(.3, 1.7);
+            var art = _gut ? Phase.Gut : r.Random() < wetter._sturmMal * _sturm[m] ? Phase.Sturm : Phase.Schlecht;
+            double staerke = r.Random();
+            _phasen.Add(new Wetterphase(_t, _t + l, art, staerke, (_gut ? wetter._guteGrad : wetter._schlechteGrad) + r.Uniform(-1, 1) * wetter._zufallPhase));
+            _t += l;
+            _gut = !_gut;
+        }
+
+        // Python rundet eine Zeitspanne auf Millionstel Sekunden, bevor es die ganzen Tage nimmt
+        private static int GanzeTage(double t)
+        {
+            double ganz = Math.Floor(t);
+            return (int)ganz + (Math.Round((t - ganz) * 86400e6, MidpointRounding.ToEven) >= 86400e6 ? 1 : 0);
+        }
+    }
+
+    /// <summary>Die Phase in der Zone am Anfang dieses Schritts.</summary>
+    public Wetterphase PhaseAn(string zone, DateOnly tag, int schritt) => _lagen[_zonen[zone].Lage].An(TagNr(tag) + schritt / 3.0);
+
+    /// <summary>Wie viele Stunden es bis zum nächsten Umschwung dauert und was danach kommt. So weit vorher man es am Himmel merkt, sagt <see cref="Vorhersage.MerktUmschwungStunden"/>.</summary>
+    public (double Stunden, Phase Danach) Umschwung(string zone, DateOnly tag, double stunde)
+    {
+        var l = _lagen[_zonen[zone].Lage];
+        double jetzt = TagNr(tag) + stunde / 24;
+        var p = l.An(jetzt);
+        return ((p.Bis - jetzt) * 24, l.An(p.Bis).Art);
+    }
+
+    // ---- Das Wetter eines Schritts ----------------------------------------------------------------------------------------------------
+
+    /// <summary>Wetter von acht Stunden. schritt: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht.</summary>
+    public Wetterschritt Schritt(string zone, double hoehe, DateOnly tag, int schritt)
+    {
+        if (schritt is < 0 or > 2) throw new ArgumentOutOfRangeException(nameof(schritt));
+        var z = _zonen[zone];
+        int d = TagNr(tag);
+        if (d < 0) throw new ArgumentOutOfRangeException(nameof(tag), "vor dem Beginn der Welt");
+        var ph = _lagen[z.Lage].An(d + schritt / 3.0);
+        var r = new Zufall($"{Saat}|{zone}|{d}|{schritt}");
+        int m = tag.Month - 1;
+        double km = hoehe / 1000;
+        bool gut = ph.Art == Phase.Gut;
+        double am = _tagNachtTief + (_tagNachtHoch - _tagNachtTief) * Math.Min(1, Math.Max(0, (hoehe - 2000) / 2000));
+        am *= gut ? 1 : _tagNachtMal;
+        double t = Auf5500(z.Breite, tag) + _je1000 * (km - 5.5) + ph.Grad + (schritt == 0 ? -am : schritt == 1 ? am : 0);
+        var (lo, hi) = _windMal[(int)ph.Art];
+        double v = (8 + 8 * km) * (.15 + 1.5 * Math.Pow(z.Wind[m], 1.5)) * (lo + (hi - lo) * ph.Staerke) * (1 + r.Uniform(-1, 1) * _windZufall);
+        bool nass = !gut && r.Random() < (ph.Art == Phase.Sturm ? _nassSturm : _nassGrund + _nassMal * z.Niederschlag[m]);
+        bool warm = t + 6.5 * (km - _nullGrad / 1000) > 0;
+        bool blitz = schritt > 0 && warm && r.Random() < (gut ? _blitzGut : _blitzSchlecht) * z.Niederschlag[m];
+        nass |= blitz;
+        double a = 0;
+        if (nass)
+        {
+            var (ca, cb) = ph.Art == Phase.Sturm || blitz ? _cmSturm : _cmNormal;
+            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]);
+        }
+        bool nebel = !gut && !nass && r.Random() < _nebel;
+        int menge = (int)Math.Round(a, MidpointRounding.ToEven);
+        return new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), nass && t >= _schneeUnter ? menge : 0, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art);
+    }
+
+    /// <summary>Das Wetter zu einer Uhrzeit.</summary>
+    public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2);
+
+    /// <summary>Die drei Schritte eines Tages.</summary>
+    public Wetterschritt[] Tag(string zone, double hoehe, DateOnly tag) => new[] { Schritt(zone, hoehe, tag, 0), Schritt(zone, hoehe, tag, 1), Schritt(zone, hoehe, tag, 2) };
+
+    /// <summary>Den ganzen Tag trocken, ohne Nebel und unter 60 km/h.</summary>
+    public static bool GuterTag(IEnumerable<Wetterschritt> tag) => tag.All(x => x.SchneeCm + x.RegenMm == 0 && !x.Nebel && x.WindKmh < 60);
+
+    /// <summary>Temperatur auf 5.500 m im Mittel an diesem Tag.</summary>
+    private double Auf5500(double breite, DateOnly tag)
+    {
+        int i = 0;
+        while (!(_auf5500[i].Breite <= breite && breite <= _auf5500[i + 1].Breite)) i++;
+        var (a, b) = (_auf5500[i], _auf5500[i + 1]);
+        double f = (breite - a.Breite) / (b.Breite - a.Breite), m = a.Mittel + (b.Mittel - a.Mittel) * f, am = a.Hub + (b.Hub - a.Hub) * f;
+        return m + am * Math.Cos(2 * Math.PI * (tag.DayOfYear - (breite >= 0 ? 206 : 25)) / 365);
+    }
+
+    public static double Gefuehlt(double grad, double kmh)
+    {
+        if (kmh < 5 || grad > 10) return grad;
+        double h = Math.Pow(kmh, .16);
+        return 13.12 + .6215 * grad - 11.37 * h + .3965 * grad * h;
+    }
+
+    private Windstufe Stufe(double v)
+    {
+        int s = 0;
+        for (int i = 0; i < _windAb.Length; i++) if (v >= _windAb[i]) s = i;
+        return (Windstufe)s;
+    }
+
+    /// <summary>Rundet auf eine Stelle nach dem Komma, genau wie round(x, 1) in Python (richtig gerundet, bei Gleichstand zur geraden Ziffer).</summary>
+    public static double AufZehntel(double x)
+    {
+        double n = Math.Floor(x * 10), rest = Math.FusedMultiplyAdd(x, 10, -(n + .5));     // rest ist genau, nur sein Vorzeichen zählt
+        if (rest > 0 || (rest == 0 && n % 2 != 0)) n++;
+        return n / 10;
+    }
+
+    // ---- Tageslicht ---------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Von wann bis wann es in dieser Zone hell ist. (0, 24) heißt immer, null heißt nie.</summary>
+    public (double Von, double Bis)? Hell(string zone, DateOnly tag)
+    {
+        double b = _zonen[zone].Breite;
+        lock (_hell)
+        {
+            if (!_hell.TryGetValue((b, tag.DayOfYear), out var h)) _hell[(b, tag.DayOfYear)] = h = Tageslicht.Hell(b, tag, _dunkelGrad);
+            return h;
+        }
+    }
+
+    public bool Dunkel(string zone, DateOnly tag, double stunde) => Tageslicht.Sonne(_zonen[zone].Breite, tag, stunde) < -_dunkelGrad;
+
+    /// <summary>Kann man jetzt weit sehen? Bei Nacht, Nebel, Niederschlag und Sturm nicht (P104).</summary>
+    public bool FreieSicht(string zone, double hoehe, DateOnly tag, double stunde) => !Dunkel(zone, tag, stunde) && !Um(zone, hoehe, tag, stunde).SchlechteSicht;
+}
