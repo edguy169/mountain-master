@@ -778,7 +778,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 53.1 Arthur’s Pass (2 Ziele, 0 Einträge)
 
-- [ ] Mount Rolleston (2275 m), 0, `recherche/massiv_57/NEU_Arthur’s Pass_Mount Rolleston.json`
+- [x] Mount Rolleston (2275 m), 0, `recherche/massiv_57/NEU_Arthur’s Pass_Mount Rolleston.json`
 - [ ] Avalanche Peak (1833 m), 0, `recherche/massiv_57/NEU_Arthur’s Pass_Avalanche Peak.json`
 
 ### Stück 55.1 Vulkane der Nordinsel, Taranaki (1 Ziele, 0 Einträge)

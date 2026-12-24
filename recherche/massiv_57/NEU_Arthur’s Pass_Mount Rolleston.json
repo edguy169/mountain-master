@@ -1,0 +1,2017 @@
+{
+ "ziel": "NEU|Arthur’s Pass|Mount Rolleston",
+ "name": "Mount Rolleston",
+ "hoehe": 2275,
+ "lat": -42.91111,
+ "lon": 171.51278,
+ "gestein": [
+  {
+   "was": "Otira Face",
+   "gestein": "geschichteter, gefalteter Fels, stellenweise sehr brüchig",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Rolleston High Peak",
+   "lat": -42.91111,
+   "lon": 171.51278,
+   "z": 2275,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Rolleston"
+  },
+  {
+   "art": "gipfel",
+   "name": "Low Peak",
+   "lat": -42.9144,
+   "lon": 171.5174,
+   "z": 2212,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+  },
+  {
+   "art": "gipfel",
+   "name": "Middle Peak",
+   "lat": -42.9121,
+   "lon": 171.5153,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_ROME_RIDGE",
+   "name": "Rome Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Start Coral Track",
+     "lat": -42.9285,
+     "lon": 171.558,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldgrenze am Rome Ridge",
+     "lat": -42.925,
+     "lon": 171.548,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rome Ridge",
+     "lat": -42.921,
+     "lon": 171.537,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Gap hinter dem Sharks Tooth",
+     "lat": -42.916,
+     "lon": 171.521,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Peak",
+     "lat": -42.9144,
+     "lon": 171.5174,
+     "z": 2212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -42.9121,
+     "lon": 171.5153,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad zum Grat",
+     "von_z": 800,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge"
+    },
+    {
+     "name": "Schmaler Grat und erster Aufschwung",
+     "von_z": 1150,
+     "bis_z": 1520,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge"
+    },
+    {
+     "name": "Abklettern in die Scharte",
+     "von_z": 1520,
+     "bis_z": 1930,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge"
+    },
+    {
+     "name": "Firnrinne zum Low Peak",
+     "von_z": 1930,
+     "bis_z": 2212,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge"
+    },
+    {
+     "name": "Kurz runter und über den Middle Peak Grat",
+     "von_z": 2212,
+     "bis_z": 2200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2200,
+     "bis_z": 2275,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/rome-ridge",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk",
+    "https://southarrowmaps.co.nz/mountaineering/rome-ridge/"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen. 1923 stiegen Fraser und Caldwell erstmals aus dem Bealey Tal auf, der Weg ist nicht genannt. Ab Low Peak kurz runter.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Mount Rolleston Arthur's Pass routes Rome Ridge Otira Face",
+    "Mt Rolleston Rome Ridge first ascent climbnz Low Peak Shark's Tooth grade"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_OTIRA_SLIDE",
+   "name": "Otira Slide",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "H. Thompson, J. Gilligan",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 1",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kopf des Otira Tals",
+     "lat": -42.9045,
+     "lon": 171.519,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Otira Slide",
+     "lat": -42.9095,
+     "lon": 171.519,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goldney Ridge oberhalb der Otira Slide",
+     "lat": -42.9128,
+     "lon": 171.518,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Peak",
+     "lat": -42.9144,
+     "lon": 171.5174,
+     "z": 2212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -42.9121,
+     "lon": 171.5153,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Rinne aus Schutt oder Schnee",
+     "von_z": 1490,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass"
+    },
+    {
+     "name": "Oberes Firnfeld",
+     "von_z": 1750,
+     "bis_z": 2050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass"
+    },
+    {
+     "name": "Gratrücken zum Low Peak",
+     "von_z": 2050,
+     "bis_z": 2212,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 2212,
+     "bis_z": 2200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2200,
+     "bis_z": 2275,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/otira-slide",
+    "https://en.wikipedia.org/wiki/Mount_Rolleston"
+   ],
+   "offen": "High Peak 1912 über die verschneite Otira Slide. Heute der übliche Auf und Abstieg. Nach dem Low Peak kurz runter.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mt Rolleston first ascent 1912 route High Peak Crow Névé Goldney Ridge Otira Slide"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_GOLDNEY_RIDGE",
+   "name": "Goldney Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1891,
+   "erstbegeher": "G. E. Mannering, A. M. Ollivier, W. D. Wood",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 1",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Goldney Ridge",
+     "lat": -42.908,
+     "lon": 171.528,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Goldney Ridge",
+     "lat": -42.911,
+     "lon": 171.523,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Otira Slide",
+     "lat": -42.913,
+     "lon": 171.5195,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Peak",
+     "lat": -42.9144,
+     "lon": 171.5174,
+     "z": 2212,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zackiger Grat",
+     "von_z": 1650,
+     "bis_z": 1900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Grat zum Firnfeld",
+     "von_z": 1900,
+     "bis_z": 2070,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Zum Low Peak",
+     "von_z": 2070,
+     "bis_z": 2212,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk",
+    "https://climbnz.org.nz/nz/si/arthurs-pass"
+   ],
+   "offen": "Dezember 1891, nur bis zum Low Peak. Der ganze Grat wird selten begangen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mt Rolleston first ascent 1912 route High Peak Crow Névé Goldney Ridge Otira Slide",
+    "climbnz Mount Rolleston Arthur's Pass routes Rome Ridge Otira Face"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_CENTRAL_DIRECT",
+   "name": "Otira Face, Central Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": "Hec McDowell, John Estall",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter der Otira Face",
+     "lat": -42.9056,
+     "lon": 171.515,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler der Central Direct",
+     "lat": -42.9075,
+     "lon": 171.5142,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler in der Otira Face",
+     "lat": -42.909,
+     "lon": 171.5135,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzte 50 Meter",
+     "lat": -42.9104,
+     "lon": 171.513,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne oder Rampen zum Pfeiler",
+     "von_z": 1600,
+     "bis_z": 1850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    },
+    {
+     "name": "Ausgesetzter Pfeiler, wenig Sicherung",
+     "von_z": 1850,
+     "bis_z": 2060,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    },
+    {
+     "name": "Fester Fels oben",
+     "von_z": 2060,
+     "bis_z": 2220,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 2220,
+     "bis_z": 2275,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face",
+    "https://climbnz.org.nz/nz/si/arthurs-pass",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/central-direct"
+   ],
+   "offen": "Climbnz nennt 1934 McDowell und Estall für die Otira Face, ohne die Linie. Die Zuordnung zur Central Direct ist angenommen. Oben wahlweise über den Philistine Grat.",
+   "vor_1963": true,
+   "gesucht": [
+    "Otira Face Mt Rolleston 1934 McDowell Estall Central Direct Westweg Headstone Gully first ascent line",
+    "climbnz Mount Rolleston Arthur's Pass routes Rome Ridge Otira Face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_OTIRA_COULOIR",
+   "name": "Otira Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter der Otira Face",
+     "lat": -42.9056,
+     "lon": 171.515,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne der Otira Face",
+     "lat": -42.9085,
+     "lon": 171.5155,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen High und Middle Peak",
+     "lat": -42.9114,
+     "lon": 171.5142,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gefährliche Mittelrinne",
+     "von_z": 1600,
+     "bis_z": 1920,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1920,
+     "bis_z": 2190,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 2190,
+     "bis_z": 2275,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+   ],
+   "offen": "Als gefährlich beschrieben. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_MIDDLE_DIRECT",
+   "name": "Middle Direct (Arête links der Mittelrinne)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der linken Arête",
+     "lat": -42.906,
+     "lon": 171.5175,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nase der Felsarête",
+     "lat": -42.909,
+     "lon": 171.5168,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -42.9121,
+     "lon": 171.5153,
+     "z": 2200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsnase",
+     "von_z": 1600,
+     "bis_z": 1920,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-middle-pk/otira-face"
+    },
+    {
+     "name": "Arête zum Middle Peak",
+     "von_z": 1920,
+     "bis_z": 2200,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-middle-pk/otira-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-middle-pk/otira-face",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+   ],
+   "offen": "Endet am Middle Peak. Zuordnung des Namens zur Arête angenommen.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_HEADSTONE_GULLY",
+   "name": "Headstone Gully",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "Matt Sheat, Alan Haslip",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Geröll am Fuß der Headstone Gully",
+     "lat": -42.9058,
+     "lon": 171.5135,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Headstone Gully, unten",
+     "lat": -42.9072,
+     "lon": 171.5126,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Headstone Gully",
+     "lat": -42.9082,
+     "lon": 171.512,
+     "z": 1900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Recht fester Fels",
+     "von_z": 1650,
+     "bis_z": 1800,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/headstone-gully"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/headstone-gully"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/headstone-gully",
+    "https://www.arthurspass.com/index.php?page=279"
+   ],
+   "offen": "April 2011, 250 m, rechts vom Zustieg der Central Direct. Endet in der Wand.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_CROCODILE_ROCK",
+   "name": "Crocodile Rock",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2021,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch Fels 15",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Geröllbänder rechts der Central Direct",
+     "lat": -42.906,
+     "lon": 171.5122,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Risse in Crocodile Rock",
+     "lat": -42.9078,
+     "lon": 171.511,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Philistine Grat",
+     "lat": -42.9085,
+     "lon": 171.5105,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse",
+     "von_z": 1700,
+     "bis_z": 1900,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/crocodile-rock"
+    },
+    {
+     "name": "Risse zum Grat",
+     "von_z": 1900,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/crocodile-rock"
+    },
+    {
+     "name": "Philistine Grat zum Gipfel",
+     "von_z": 2000,
+     "bis_z": 2275,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/crocodile-rock"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face/crocodile-rock"
+   ],
+   "offen": "März 2021, 300 m. Erstbegeher nur mit Kürzeln SC und GL.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_WESTWEG",
+   "name": "Westweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch Fels 15",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Route Westweg",
+     "lat": -42.9057,
+     "lon": 171.514,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westweg, Wandmitte",
+     "lat": -42.90625,
+     "lon": 171.51385,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westweg, oberes Ende",
+     "lat": -42.9068,
+     "lon": 171.5137,
+     "z": 1760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1640,
+     "bis_z": 1700,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    },
+    {
+     "name": "Felsroute, 150 m",
+     "von_z": 1700,
+     "bis_z": 1760,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+   ],
+   "offen": "Nur Name, Grad und Länge belegt. Linie frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_PHILISTINE_RIDGE",
+   "name": "Philistine Rolleston Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mount Philistine",
+     "lat": -42.90111,
+     "lon": 171.50944,
+     "z": 1924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgesetzter Philistine Grat",
+     "lat": -42.905,
+     "lon": 171.5105,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufschwungs",
+     "lat": -42.9087,
+     "lon": 171.5115,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmaler Grat mit Wechten",
+     "von_z": 1924,
+     "bis_z": 1900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cutc.nz/philistine-rolleston-traverse/"
+    },
+    {
+     "name": "Fels und Schnee",
+     "von_z": 1900,
+     "bis_z": 2030,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cutc.nz/philistine-rolleston-traverse/"
+    },
+    {
+     "name": "Schneerinne zum High Peak",
+     "von_z": 2030,
+     "bis_z": 2275,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cutc.nz/philistine-rolleston-traverse/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://cutc.nz/philistine-rolleston-traverse/",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/otira-face"
+   ],
+   "offen": "Vom Philistine zuerst kurz runter. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_CROW_WEST_RIDGE",
+   "name": "High Peak vom Crow Glacier (West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Crow Tal",
+     "lat": -42.924,
+     "lon": 171.52,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrand des Eisfalls",
+     "lat": -42.92,
+     "lon": 171.5115,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crow Névé",
+     "lat": -42.9165,
+     "lon": 171.513,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Ridge des High Peak",
+     "lat": -42.9118,
+     "lon": 171.5107,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Neben dem Eisfall hinauf",
+     "von_z": 1400,
+     "bis_z": 1780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "Gletscher zum Névé",
+     "von_z": 1780,
+     "bis_z": 2020,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "Felsrinnen oder Arêtes",
+     "von_z": 2020,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "West Ridge zum Gipfel",
+     "von_z": 2150,
+     "bis_z": 2275,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston"
+   ],
+   "offen": "Sehr leichter Fels, wenig Sicherung. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route",
+    "Mt Rolleston first ascent 1912 route High Peak Crow Névé Goldney Ridge Otira Slide"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_CROW_DIRECT",
+   "name": "High Peak Direct vom Crow Glacier (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Crow Névé",
+     "lat": -42.9165,
+     "lon": 171.513,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter der Südwand",
+     "lat": -42.9134,
+     "lon": 171.5129,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Rinne in der Südwand",
+     "lat": -42.9122,
+     "lon": 171.513,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Großer Bergschrund",
+     "von_z": 2020,
+     "bis_z": 2130,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "Flache Diagonalrinne",
+     "von_z": 2130,
+     "bis_z": 2210,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "Ausstieg am Gipfel",
+     "von_z": 2210,
+     "bis_z": 2275,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston"
+   ],
+   "offen": "120 m, im Sommer Fels, im Winter Eis. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route",
+    "climbnz Mount Rolleston Arthur's Pass routes Rome Ridge Otira Face"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_CROW_EAST_RIDGE",
+   "name": "High Peak vom Crow Glacier (East Ridge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Crow Névé",
+     "lat": -42.9165,
+     "lon": 171.513,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte beim Middle Peak",
+     "lat": -42.9117,
+     "lon": 171.5142,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung, Südflanke",
+     "lat": -42.9115,
+     "lon": 171.5136,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von unten in die Scharte, Spalten umgehen",
+     "von_z": 2020,
+     "bis_z": 2190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/high-peak-crow-glacier"
+    },
+    {
+     "name": "Südlich um den Aufschwung",
+     "von_z": 2190,
+     "bis_z": 2230,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/high-peak-crow-glacier"
+    },
+    {
+     "name": "East Ridge zum Gipfel",
+     "von_z": 2230,
+     "bis_z": 2275,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/high-peak-crow-glacier"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston/high-peak-crow-glacier",
+    "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route",
+    "Mt Rolleston Rome Ridge first ascent climbnz Low Peak Shark's Tooth grade"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_CROW_FACE_LEFT_RIB",
+   "name": "Low Peak Crow Face, Left Rib",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "East Crow Glacier unter der Crow Face",
+     "lat": -42.9164,
+     "lon": 171.5185,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe und große Rinne",
+     "lat": -42.9156,
+     "lon": 171.5187,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Peak",
+     "lat": -42.9144,
+     "lon": 171.5174,
+     "z": 2212,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bergschrund und Rampe",
+     "von_z": 1960,
+     "bis_z": 2040,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/crow-face"
+    },
+    {
+     "name": "Felsarête zum Low Peak",
+     "von_z": 2040,
+     "bis_z": 2212,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/crow-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk/crow-face"
+   ],
+   "offen": "320 m, endet am Low Peak.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_SAMPSONS_COULOIR",
+   "name": "Sampson's Couloir (Southwest Ridge)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nördlich des Gipfels",
+     "lat": -42.905,
+     "lon": 171.508,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Rinne",
+     "lat": -42.9087,
+     "lon": 171.5095,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Southwest Ridge",
+     "lat": -42.9102,
+     "lon": 171.5105,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne zum Philistine Grat",
+     "von_z": 1800,
+     "bis_z": 2050,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "Enge steile Rinne, 120 m",
+     "von_z": 2050,
+     "bis_z": 2170,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2170,
+     "bis_z": 2275,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/mt-rolleston",
+    "https://www.whereiskylemiller.com/new-zealand/mount-rolleston-armstrong-philistine/"
+   ],
+   "offen": "Lage nur grob geschätzt. Jahr, Erstbegeher und Grad fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Otira Slide)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "H. Thompson, J. Gilligan",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kopf des Otira Tals",
+     "lat": -42.9045,
+     "lon": 171.519,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Otira Slide",
+     "lat": -42.9095,
+     "lon": 171.519,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goldney Ridge oberhalb der Otira Slide",
+     "lat": -42.9128,
+     "lon": 171.518,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Peak",
+     "lat": -42.9144,
+     "lon": 171.5174,
+     "z": 2212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -42.9121,
+     "lon": 171.5153,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Rinne aus Schutt oder Schnee",
+     "von_z": 1490,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Oberes Firnfeld",
+     "von_z": 1750,
+     "bis_z": 2050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Gratrücken zum Low Peak",
+     "von_z": 2050,
+     "bis_z": 2212,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 2212,
+     "bis_z": 2200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2200,
+     "bis_z": 2275,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+   ],
+   "offen": "Niedrigster Grad. Nach dem Low Peak kurz runter.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mt Rolleston first ascent 1912 route High Peak Crow Névé Goldney Ridge Otira Slide"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MOUNT_ROLLESTON_OTIRA_SLIDE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ROLLESTON_ABSTIEG",
+   "name": "Abstieg über die Otira Slide",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kopf des Otira Tals",
+     "lat": -42.9045,
+     "lon": 171.519,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Otira Slide",
+     "lat": -42.9095,
+     "lon": 171.519,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goldney Ridge oberhalb der Otira Slide",
+     "lat": -42.9128,
+     "lon": 171.518,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Peak",
+     "lat": -42.9144,
+     "lon": 171.5174,
+     "z": 2212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Middle Peak",
+     "lat": -42.9121,
+     "lon": 171.5153,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Rolleston",
+     "lat": -42.91111,
+     "lon": 171.51278,
+     "z": 2275,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Rinne aus Schutt oder Schnee",
+     "von_z": 1490,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Oberes Firnfeld",
+     "von_z": 1750,
+     "bis_z": 2050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Gratrücken zum Low Peak",
+     "von_z": 2050,
+     "bis_z": 2212,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Zum Middle Peak",
+     "von_z": 2212,
+     "bis_z": 2200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2200,
+     "bis_z": 2275,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/arthurs-pass/main-divide/mt-rolleston-low-pk"
+   ],
+   "offen": "Climbnz empfiehlt diesen Abstieg. Zuerst kurz runter und zum Low Peak wieder etwas hinauf.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mt Rolleston first ascent 1912 route High Peak Crow Névé Goldney Ridge Otira Slide"
+   ],
+   "gleich_wie": "MM_NEU_MOUNT_ROLLESTON_OTIRA_SLIDE"
+  }
+ ]
+}
