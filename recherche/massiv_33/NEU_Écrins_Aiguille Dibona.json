@@ -444,10 +444,45 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Boell Band",
+     "name": "Platte im Tunnel der Madier",
+     "lat": 44.96192,
+     "lon": 6.24292,
+     "z": 2837,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der großen Verschneidung",
+     "lat": 44.96206,
+     "lon": 6.24272,
+     "z": 2942,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boell Band an der Madier",
+     "lat": 44.96214,
+     "lon": 6.24264,
+     "z": 2972,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang am Madier Riss",
      "lat": 44.9622,
-     "lon": 6.2428,
-     "z": 2980,
+     "lon": 6.24256,
+     "z": 3003,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stofer Rillen",
+     "lat": 44.96229,
+     "lon": 6.24262,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschneide der Madier",
+     "lat": 44.96239,
+     "lon": 6.24272,
+     "z": 3097,
      "genau": "geschätzt"
     },
     {
@@ -673,7 +708,7 @@
    "gesucht": [
     "Aiguille Dibona voie Madier face sud topo longueurs 6a récit"
    ],
-   "offen": "1. September 1937. 412 m, bis 6a+. Die Quelle nennt nur wenige Längen in Metern, die anderen sind verteilt.",
+   "offen": "1. September 1937. 412 m, bis 6a+. Die Quelle nennt nur wenige Längen in Metern, die anderen sind verteilt. Wegpunkte nach den Seillängen der Quelle gesetzt, Koordinaten geschätzt.",
    "laenge_m": 412
   },
   {
@@ -1188,10 +1223,52 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Boell Band",
+     "name": "Stand hinter dem Tunnel",
+     "lat": 44.96196,
+     "lon": 6.243,
+     "z": 2858,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat rechts der Wand",
+     "lat": 44.96206,
+     "lon": 6.24326,
+     "z": 2922,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechtes Ende des Boell Bands",
+     "lat": 44.96214,
+     "lon": 6.2432,
+     "z": 2945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des leichten Couloirs",
      "lat": 44.9622,
-     "lon": 6.2428,
-     "z": 2980,
+     "lon": 6.2429,
+     "z": 2982,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Couloirs",
+     "lat": 44.96232,
+     "lon": 6.24288,
+     "z": 3023,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin unter dem Gipfelturm",
+     "lat": 44.96236,
+     "lon": 6.24303,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": 44.96244,
+     "lon": 6.24292,
+     "z": 3097,
      "genau": "geschätzt"
     },
     {
@@ -1384,7 +1461,7 @@
    "gesucht": [
     "Aiguille Dibona voie Berthet Boell Stofer topo longueurs AD+"
    ],
-   "offen": "Jahr unklar. Etwa 450 m, 12 bis 15 Seillängen. Höhen der Stücke geschätzt.",
+   "offen": "Jahr unklar. Etwa 450 m, 12 bis 15 Seillängen. Höhen der Stücke geschätzt. Wegpunkte nach der Beschreibung gesetzt, Koordinaten geschätzt.",
    "laenge_m": 450
   },
   {
