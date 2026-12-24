@@ -508,7 +508,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 194.1 Shawangunks (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] The Trapps, 0, `recherche/massiv_160/NEU_Shawangunks_The Trapps.json`
+- [x] The Trapps, 0, `recherche/massiv_160/NEU_Shawangunks_The Trapps.json`
 
 ### Stück 189.1 La Pedriza (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
