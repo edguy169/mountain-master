@@ -26,6 +26,7 @@ public sealed class GanzeTour : IDisposable
     {
         string t = Werte.ToJsonString(); foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "leiten.", "expedition.", "linie.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal) && !t.Contains("[" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {t[Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40)..][..Math.Min(120, t.Length - Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40))]}");
         Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
+        Ist.Wahr(Hier == Seitennamen.Frage || !t.Contains("\"gesicht\":{}", StringComparison.Ordinal), $"{Hier}: ein Gesicht fehlt");
         // Wer den Tag im Lager verbringt, liest nur, was dort geschah, nicht den Weg der anderen mit „du“
         if (_einTag >= 0 && Hier == Seitennamen.Expedition && Werte["heute"]!.GetValue<string>().Length > 0 && Kern is { Lagerszenen: { } l, Expedition: { } ex } && ex.Leute.First(m => m.Nummer == l.Erzaehler.Spieler) is { Heute: MountainMaster.Kern.Leiten.Tagwerk.Ruhen or MountainMaster.Kern.Leiten.Tagwerk.Frei } ich && l.Tagebuch[^1].Tag == ex.Heute.AddDays(-1))
         { Ruhetage++; foreach (var satz in l.Tagebuch[^1].Jetzt) Ist.Wahr(satz.Feld == ex.Lager[ich.Wo].Feld || satz.Feld == ex.Lager[_einTag].Feld || satz.Wer == ich.Nummer || satz.Wen == ich.Nummer || ex.Lager.Any(o => o.Feld == satz.Feld && !o.Steht), $"„{l.Erzaehler.Text(satz)}“ geschah woanders"); }

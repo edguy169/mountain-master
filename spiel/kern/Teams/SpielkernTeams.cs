@@ -117,7 +117,9 @@ public sealed partial class Spielkern
     private Kletterer Namenlos(bool kunde) => kunde ? Hobbyleute.Person(Anlage, Kartei, Wuerfel, Hobbyleute.Koennen(Teamregeln, Wuerfel), Welt!.Jahr.Jahr) : Teams.AusVorlage(Anlage, Kartei, Wuerfel, new Vorlage(Schwerpunkt.Hoehe, Vorlagenstufe.ImLandVorn), Welt!.Jahr.Jahr);
 
     /// <summary>Hobbyleute werden nicht gespeichert, wenn sie wieder unten sind (P91). Wer am Berg geblieben ist, behält seinen Namen.</summary>
-    private void Fort(Team t) { foreach (var l in t.Leute.ToArray()) if (l.Lebt && t.Art == Teamart.Hobby) { Kartei.Entferne(l.Wer); _koerper.Remove(l.Nummer); Welt?.Vergiss(l.Nummer); } }
+    /// <summary>Wer in der Geschichte des Spielers vorkam, bleibt bis zum Ende der Tour in der Kartei, sonst fehlen im Tagebuch und im Bericht Name und Gesicht.</summary>
+    private bool Erwaehnt(int nr) => Szenen?.Erzaehler.Leute.Contains(nr) == true;
+    private void Fort(Team t) { foreach (var l in t.Leute.ToArray()) if (l.Lebt && t.Art == Teamart.Hobby && !Erwaehnt(l.Nummer)) { Kartei.Entferne(l.Wer); _koerper.Remove(l.Nummer); Welt?.Vergiss(l.Nummer); } }
 
     // ---- Teams, die der Spieler dazu anlegt (P328) ----------------------------------------------------------------------------------------------------------
 
