@@ -50,7 +50,7 @@ Probe an einem Ausschnitt, ohne die Karte anzufassen: `ausschnitt.py KARTE p1 S�
 setzen.json   {"grund":"nach Führer und Landkarte",
                "punkte":{"Nasskamm":[47.7115,15.6643], "KENNUNG|Einstieg":[47.70,15.68,1500]},      ein Punkt für alle Routen oder für eine
                "orte":{"Waxriegelhaus":[47.69,15.71]},
-               "routen":{"KENNUNG":{"punkte":[["Einstieg",47.70,15.68],["Gipfel",47.69,15.69]],"enden":[1]}}}      ganze Linie neu, enden: Nummer des Punkts am Ende jedes Abschnitts
+               "routen":{"KENNUNG":{"punkte":[["Einstieg",47.70,15.68],["Gipfel",47.69,15.69]],"enden":[1]}}}      ganze Linie neu, enden: Nummer des Punkts am Ende jedes Abschnitts, der erste Punkt hat die Nummer 0
 Konfig        "abschnitt_korrektur":[{"route":"KENNUNG","abschnitt":"Name des Abschnitts","setze":{"gefahr_stufe":1},"grund":"..."}]      setze auch: fels, eis, baustein, name, fest
               "folgt_route":{"KENNUNG":null}      Verweis aufheben, die Route behält ihre eigene Linie. Mit einer Kennung statt null folgt sie dieser
               "grenze_punkte":[{"name":"Preiner Gscheid","lat":47.676,"lon":15.724,"art":"pass"}, ...]      Grenze von Hand, rundherum, art pass oder tal

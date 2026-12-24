@@ -6,11 +6,15 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 |---|---|---|---|---|---|---|
 | 109.1 Chimborazo | 199 km² | 23.798 | 11, 4 | 6,9 | ja, ja | 5 Routen grob falsch (alle 11 neu gesetzt), 2 Lager |
 | 111.1 Antisana | 117 km² | 13.930 | 16, 2 | 4,8 | ja, ja | 15 von 16 Routen neu gesetzt, 3 Orte, Gipfel in der Kartenliste 383 m daneben |
+| 112.1 Cayambe | 131 km² | 20.198 | 4, 2 | 6,5 | ja, ja | 1 Route auf der falschen Seite (Arista Santa Barbara), 3 Punkte |
+| 113.1 El Altar | 71 km² | 19.263 | 2, 2 | 5,4 | ja, ja | Gipfel in der Kartenliste 2,6 km daneben, alle Linien neu gesetzt |
 
 ## Annahmen je Karte
 
 - **109.1 Chimborazo.** Gletscher 8,5 km² nach dem heutigen Satellitenbild, im Archiv sind es 21,0. El Corredor hat Steinschlag Stufe 3. Zwei Routen ohne beschriebenen Verlauf haben keine Linie (Arista del Sol, Überschreitung des Carihuairazo).
 - **111.1 Antisana.** Gletscher 13,4 km². Südgipfel gemessen 5.433 m, die Berichte nennen bis 5.580 m. Das Gelände bleibt bei der Messung, die Wände dort sind deshalb rund 350 m hoch statt 650. Lage des Ostgipfels geschätzt. Die Lageprüfung meldet den Normalweg, weil der Steig die letzten Meter von Süden kommt. Angesehen, richtig.
+- **112.1 Cayambe.** Gletscher 9,5 km². Zwei Touren ohne beschriebenen Verlauf sind nicht gebaut. Verlauf der Arista Santa Barbara und der Westwand geschätzt.
+- **113.1 El Altar.** Gletscher 8,9 km², deckt sich mit dem Satellitenbild. Der Gipfel des Obispo fehlt in den freien Höhen um 133 m und ist gehoben, er wirkt deshalb runder als in Wirklichkeit. Vier Nebengipfel bleiben 20 bis 100 m zu niedrig.
 
 ## Hängt
 
@@ -21,3 +25,4 @@ Bisher nichts.
 Der Vorschlag ist jeweils schon gebaut.
 
 - **Antisana, Südgipfel.** Höhe aus den Berichten oder gemessen? Vorschlag: gemessen, zwei freie Quellen stimmen überein.
+- **El Altar, Form des Obispo.** Die freien Höhen kennen die zackige Spitze nicht. Vorschlag: so lassen und später mit dem Schalter für Türme nachformen.
