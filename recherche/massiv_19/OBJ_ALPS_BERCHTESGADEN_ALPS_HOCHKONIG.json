@@ -1,0 +1,1990 @@
+{
+ "ziel": "OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKONIG",
+ "name": "Hochkönig",
+ "hoehe": 2941,
+ "lat": 47.42081,
+ "lon": 13.06317,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Dachsteinkalk",
+   "fest": "normal",
+   "quelle": "https://www.outdooractive.com/de/poi/hochkoenig/geosite-30-hochkoenig-/13796240/"
+  },
+  {
+   "was": "Sockel",
+   "gestein": "Ramsaudolomit",
+   "fest": "brüchig",
+   "quelle": "https://www.outdooractive.com/de/poi/hochkoenig/geosite-30-hochkoenig-/13796240/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hochkönig",
+   "lat": 47.42081,
+   "lon": 13.06237,
+   "z": 2941,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+  },
+  {
+   "art": "huette",
+   "name": "Matrashaus",
+   "lat": 47.4208,
+   "lon": 13.0632,
+   "z": 2941,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+  },
+  {
+   "art": "huette",
+   "name": "Arthurhaus",
+   "lat": 47.4055,
+   "lon": 13.126,
+   "z": 1502,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+  },
+  {
+   "art": "markant",
+   "name": "Torsäule",
+   "lat": 47.43058,
+   "lon": 13.09938,
+   "z": 2588,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Tors%C3%A4ule"
+  },
+  {
+   "art": "scharte",
+   "name": "Birgkarscharte",
+   "lat": 47.4215,
+   "lon": 13.0548,
+   "z": 2847,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.roberge.de/tour.php?id=492"
+  }
+ ],
+ "bemerkung_orte": "Wandpunkte geschätzt, das Höhenraster löst die Südwand nicht auf.",
+ "bemerkung_fehlend": "Royal Slabs (kein Jahr, kein Erstbegeher gefunden) und viele weitere Precht-Routen fehlen. Die Torsäule zählt als eigener Turm und ist nicht enthalten.",
+ "routen": [
+  {
+   "id": "ROUTE_HOCHK_NIG_OCHSENKAR_BERGOSSENE_ALM_NORMAL_ROUTE",
+   "name": "Normalweg vom Arthurhaus durch das Ochsenkar",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1826,
+   "erstbegeher": "Peter Karl Thurwieser mit Begleitern (5. September 1826, erste belegte Besteigung)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit kurzen Seilsicherungen",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Arthurhaus",
+     "lat": 47.4055,
+     "lon": 13.126,
+     "z": 1502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitterfeldalm",
+     "lat": 47.4128,
+     "lon": 13.1125,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig unter der Torsäule",
+     "lat": 47.427,
+     "lon": 13.1045,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsenkar",
+     "lat": 47.4295,
+     "lon": 13.092,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld der Übergossenen Alm",
+     "lat": 47.4265,
+     "lon": 13.075,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Alm",
+     "von_z": 1502,
+     "bis_z": 1670,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Steig unter die Torsäule",
+     "von_z": 1670,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Ochsenkar",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Firnfeld",
+     "von_z": 2600,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Gipfelaufbau mit Seilsicherung",
+     "von_z": 2760,
+     "bis_z": 2941,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochk%C3%B6nig",
+    "https://wiki.sn.at/wiki/Hochk%c3%b6nig",
+    "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch das Ochsenkar",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1826,
+   "erstbegeher": "Peter Karl Thurwieser mit Begleitern",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit kurzen Seilsicherungen",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Arthurhaus",
+     "lat": 47.4055,
+     "lon": 13.126,
+     "z": 1502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitterfeldalm",
+     "lat": 47.4128,
+     "lon": 13.1125,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig unter der Torsäule",
+     "lat": 47.427,
+     "lon": 13.1045,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsenkar",
+     "lat": 47.4295,
+     "lon": 13.092,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld der Übergossenen Alm",
+     "lat": 47.4265,
+     "lon": 13.075,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Alm",
+     "von_z": 1502,
+     "bis_z": 1670,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Steig unter die Torsäule",
+     "von_z": 1670,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Ochsenkar",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Firnfeld",
+     "von_z": 2600,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Gipfelaufbau mit Seilsicherung",
+     "von_z": 2760,
+     "bis_z": 2941,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochk%C3%B6nig",
+    "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HOCHK_NIG_OCHSENKAR_BERGOSSENE_ALM_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_ABSTIEG",
+   "name": "Üblicher Abstieg durch das Ochsenkar zum Arthurhaus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit kurzen Seilsicherungen",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Arthurhaus",
+     "lat": 47.4055,
+     "lon": 13.126,
+     "z": 1502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitterfeldalm",
+     "lat": 47.4128,
+     "lon": 13.1125,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steig unter der Torsäule",
+     "lat": 47.427,
+     "lon": 13.1045,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ochsenkar",
+     "lat": 47.4295,
+     "lon": 13.092,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld der Übergossenen Alm",
+     "lat": 47.4265,
+     "lon": 13.075,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Alm",
+     "von_z": 1502,
+     "bis_z": 1670,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Steig unter die Torsäule",
+     "von_z": 1670,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Ochsenkar",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Firnfeld",
+     "von_z": 2600,
+     "bis_z": 2760,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    },
+    {
+     "name": "Gipfelaufbau mit Seilsicherung",
+     "von_z": 2760,
+     "bis_z": 2941,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochk%C3%B6nig"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochk%C3%B6nig",
+    "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_HOCHK_NIG_OCHSENKAR_BERGOSSENE_ALM_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_HOCHK_NIG_BIRGKAR_ROUTE",
+   "name": "Südanstieg durch das Birgkar",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Hermann von Barth (1868 über das Birgkar)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "UIAA I bis II, Steig A/B",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Stegmoosalm",
+     "lat": 47.3995,
+     "lon": 13.045,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Birgkar",
+     "lat": 47.409,
+     "lon": 13.052,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Birgkar",
+     "lat": 47.418,
+     "lon": 13.0532,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Birgkarscharte",
+     "lat": 47.4215,
+     "lon": 13.0548,
+     "z": 2847,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kar unten",
+     "von_z": 1550,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.sn.at/wiki/Hochk%c3%b6nig"
+    },
+    {
+     "name": "Steiles Kar mit Schrofen",
+     "von_z": 2100,
+     "bis_z": 2650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wiki.sn.at/wiki/Hochk%c3%b6nig"
+    },
+    {
+     "name": "Ausstieg zur Scharte",
+     "von_z": 2650,
+     "bis_z": 2847,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wiki.sn.at/wiki/Hochk%c3%b6nig"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2847,
+     "bis_z": 2941,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.sn.at/wiki/Hochk%c3%b6nig"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wiki.sn.at/wiki/Hochk%c3%b6nig",
+    "https://klettersteig.de/klettersteig/birgkarsteig/224",
+    "https://www.roberge.de/tour.php?id=492"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOCHK_NIG_BERTGENH_TTE_TEUFELSL_CHER_ROUTE",
+   "name": "Bertgenhütte und Teufelslöcher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Alpiner Steig, Stellen II",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bertgenhütte",
+     "lat": 47.4275,
+     "lon": 13.018,
+     "z": 1846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Teufelslöcher",
+     "lat": 47.423,
+     "lon": 13.033,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Gipfelhang",
+     "lat": 47.4225,
+     "lon": 13.048,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig zu den Teufelslöchern",
+     "von_z": 1846,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+    },
+    {
+     "name": "Teufelslöcher",
+     "von_z": 2250,
+     "bis_z": 2780,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+    },
+    {
+     "name": "Langer Westrücken",
+     "von_z": 2780,
+     "bis_z": 2941,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetoutdoor.de/touren/wandern/wandern-berchtesgadener-land-matrashaus-und-hochkoenig",
+    "https://www.roberge.de/tour.php?id=492"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_SUEDWESTWAND_1931",
+   "name": "Südwestwand (Dumböck, Primas, Schlager)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Karl Dumböck, Franz Primas und Erwin Schlager",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "Schwierigkeit nicht gefunden, hier V angenommen",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am linken Rand der Südwand",
+     "lat": 47.4165,
+     "lon": 13.0595,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestliche Wandmitte",
+     "lat": 47.418,
+     "lon": 13.06,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwestwand",
+     "lat": 47.4197,
+     "lon": 13.061,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau",
+     "von_z": 2150,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Wandrisse",
+     "von_z": 2420,
+     "bis_z": 2730,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Ausstiegskamine",
+     "von_z": 2730,
+     "bis_z": 2941,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/5848528785",
+    "https://pizbube.ch/wp-content/uploads/attachments/a_021/6E8B325FDE86B467A45583A1C47FC83C.pdf"
+   ],
+   "offen": "Grad und Verlauf geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_DIREKTE_SUEDWAND",
+   "name": "Direkte Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Richard Franzl, Sepp Seidl und Willi Prax",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+ A2, rund 550 m",
+   "grad_uiaa": "VI+ A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direkte Südwand",
+     "lat": 47.4163,
+     "lon": 13.0622,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Direkte Südwand",
+     "lat": 47.4181,
+     "lon": 13.0623,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Direkte Südwand",
+     "lat": 47.4194,
+     "lon": 13.0623,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Direkte Südwand",
+     "lat": 47.4203,
+     "lon": 13.0623,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattensockel",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Überhänge",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Gipfelrisse",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/5848528785",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/Hochk_nig_2022_Leseprobe.pdf"
+   ],
+   "offen": "Zuordnung der Erstbegeher nach der Liste bei thecrag. Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_DIENTNER_WEG",
+   "name": "Dientner Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Richard Franzl und S. Portenkirchner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, 560 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dientner Weg",
+     "lat": 47.4163,
+     "lon": 13.0634,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Dientner Weg",
+     "lat": 47.4181,
+     "lon": 13.0635,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Dientner Weg",
+     "lat": 47.4194,
+     "lon": 13.0635,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Dientner Weg",
+     "lat": 47.4203,
+     "lon": 13.0635,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wasserrillenplatten",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dientnerweg-hochkoenig/"
+    },
+    {
+     "name": "Wandstellen in der Mitte",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dientnerweg-hochkoenig/"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dientnerweg-hochkoenig/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/dientnerweg-hochkoenig/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/dientnerweg-hochkoenig/",
+    "https://www.thecrag.com/de/klettern/austria/area/5848528785",
+    "https://bergstille.de/2011/hochkoenig-dientner-weg/"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOCHKOENIG_SOUTH_FACE_GLORIA_PATRI_1983",
+   "name": "Gloria Patri",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Albert Precht (Seilpartner in den gelesenen Stellen nicht genannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, 600 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gloria Patri",
+     "lat": 47.4163,
+     "lon": 13.0642,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Gloria Patri",
+     "lat": 47.4181,
+     "lon": 13.0643,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Gloria Patri",
+     "lat": 47.4194,
+     "lon": 13.0643,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Gloria Patri",
+     "lat": 47.4203,
+     "lon": 13.0643,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/albert-precht-1947-2015/"
+    },
+    {
+     "name": "Wasserrillen",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/albert-precht-1947-2015/"
+    },
+    {
+     "name": "Steilwand",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/albert-precht-1947-2015/"
+    },
+    {
+     "name": "Ausstiegsverschneidung",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/albert-precht-1947-2015/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/news/neuigkeiten/albert-precht-1947-2015/",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/Hochk_nig_2022_Leseprobe.pdf"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOCHKOENIG_SOUTH_FACE_DON_JUAN_1983",
+   "name": "Don Juan",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Albert Precht und W. Aschauer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII-, 575 m",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Don Juan",
+     "lat": 47.4163,
+     "lon": 13.0654,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Don Juan",
+     "lat": 47.4181,
+     "lon": 13.0655,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Don Juan",
+     "lat": 47.4194,
+     "lon": 13.0655,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Don Juan",
+     "lat": 47.4203,
+     "lon": 13.0655,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe und Grasflanke",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/1157_Topo_4150b7b2-7692-4df9-a012-faee571acdd1_DonJuan.pdf"
+    },
+    {
+     "name": "Glatter Kamin",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/1157_Topo_4150b7b2-7692-4df9-a012-faee571acdd1_DonJuan.pdf"
+    },
+    {
+     "name": "Platten",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/1157_Topo_4150b7b2-7692-4df9-a012-faee571acdd1_DonJuan.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/1157_Topo_4150b7b2-7692-4df9-a012-faee571acdd1_DonJuan.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://2022.bergsteigen.com/fileadmin/userdaten/import/topos/1157_Topo_4150b7b2-7692-4df9-a012-faee571acdd1_DonJuan.pdf",
+    "https://www.bergsteigen.com/touren/klettern/don-juan/",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/Hochk_nig_2022_Leseprobe.pdf"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_VIA_REGIA",
+   "name": "Via Regia",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Rudi Kühberger und Gefährten (Jahr nicht gefunden)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII+, 500 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Via Regia",
+     "lat": 47.4163,
+     "lon": 13.061,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Via Regia",
+     "lat": 47.4181,
+     "lon": 13.0611,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Via Regia",
+     "lat": 47.4194,
+     "lon": 13.0611,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Via Regia",
+     "lat": 47.4203,
+     "lon": 13.0611,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Platten",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Steile Mitte",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Flachere Zone",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/5848528785",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/Hochk_nig_2022_Leseprobe.pdf",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-bog1.pdf"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_NOT_ON_THE_TOP",
+   "name": "Not on the Top",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": "Hans Wallinger und Manfred Schwaiger (2003 und 2004)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IX- A0, die letzten Seillängen über die Via Regia",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Not on the Top",
+     "lat": 47.4163,
+     "lon": 13.0602,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Not on the Top",
+     "lat": 47.4181,
+     "lon": 13.0603,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Not on the Top",
+     "lat": 47.4194,
+     "lon": 13.0603,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Not on the Top",
+     "lat": 47.4203,
+     "lon": 13.0603,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gelbe Überhänge",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/not-on-the-top/"
+    },
+    {
+     "name": "Überhängende Wand",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/not-on-the-top/"
+    },
+    {
+     "name": "Platten darüber",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/not-on-the-top/"
+    },
+    {
+     "name": "Ausstieg über Via Regia",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/not-on-the-top/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/not-on-the-top/",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/Hochk_nig_2022_Leseprobe.pdf"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_SCHLARAFFENLAND",
+   "name": "Schlaraffenland",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "Albert Precht und Robert Jölli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII A0",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schlaraffenland",
+     "lat": 47.4163,
+     "lon": 13.0665,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Schlaraffenland",
+     "lat": 47.4181,
+     "lon": 13.0666,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Schlaraffenland",
+     "lat": 47.4194,
+     "lon": 13.0666,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegszone Schlaraffenland",
+     "lat": 47.4203,
+     "lon": 13.0666,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkönig",
+     "lat": 47.42081,
+     "lon": 13.06317,
+     "z": 2941,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Vorbau",
+     "von_z": 2230,
+     "bis_z": 2500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/5848528785"
+    },
+    {
+     "name": "Steile Platten",
+     "von_z": 2500,
+     "bis_z": 2720,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/5848528785"
+    },
+    {
+     "name": "Wandflucht",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/5848528785"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 2870,
+     "bis_z": 2941,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/austria/area/5848528785"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/austria/area/5848528785"
+   ],
+   "offen": "Nur eine Quelle. Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKONIG_FRANZLWEG",
+   "name": "Franzlweg (Jubiläumsweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Richard Franzl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+, rund 1000 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim Birgkarsteig",
+     "lat": 47.4135,
+     "lon": 13.0565,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Platten",
+     "lat": 47.416,
+     "lon": 13.057,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelteil",
+     "lat": 47.4185,
+     "lon": 13.0577,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Westgipfel",
+     "lat": 47.4202,
+     "lon": 13.0587,
+     "z": 2890,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten unten",
+     "von_z": 1950,
+     "bis_z": 2250,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/franzlweg-jubilaeumsweg-hochkoenig/"
+    },
+    {
+     "name": "Schrofen und Stufen",
+     "von_z": 2250,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/franzlweg-jubilaeumsweg-hochkoenig/"
+    },
+    {
+     "name": "Ausstieg zum Westgipfel",
+     "von_z": 2600,
+     "bis_z": 2890,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/franzlweg-jubilaeumsweg-hochkoenig/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/franzlweg-jubilaeumsweg-hochkoenig/",
+    "https://www.thecrag.com/de/klettern/austria/area/5848528785"
+   ],
+   "offen": "Endet am Westgipfel. Punkte geschätzt",
+   "gesucht": [
+    "Hochkönig Normalweg Arthurhaus Birgkar Südwand Gloria Patri Don Juan 1983 Erstbegeher Torsäule Kletterrouten Erstbesteigung",
+    "Hochkönig Südwand Kletterrouten Freunde Freiraum Wunderbar Albert Precht Erstbegehung Wandfuß Gipfel Route Jahr",
+    "Hochkönig Erstbesteigung 1826 Thurwieser Birgkar Erstbegehung Südwand 1900er Erstdurchsteigung Hochkönig Südwand erstmals",
+    "Hochkönig Südwand Precht Route 1989 \"Via Regia\" OR \"Direkte Südwand\" Erstbegehung Hauptgipfel Kletterei Seillängen",
+    "Hochkönig Birgkar Anstieg Matrashaus Barth Purtscheller Erstbegehung Südwand Hochkönig 1919 1928 Klassiker Kletterroute",
+    "Franzlweg Jubiläumsweg Hochkönig Südwand Erstbegeher Richard Franzl Schwierigkeit Seillängen Westgipfel",
+    "Hochkönig Südwand \"Dientner Weg\" OR \"Direkte Südwand\" 1931 Dumböck Primas Schlager Erstdurchsteigung Hochkönig"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}

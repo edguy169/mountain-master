@@ -73,7 +73,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 16.1 Berchtesgadener Alpen (3 Ziele, 15 Einträge)
 
 - [x] Watzmann (2713 m), 6, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_WATZMANN.json`
-- [ ] Hochkönig (2941 m), 5, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKONIG.json`
+- [x] Hochkönig (2941 m), 5, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKONIG.json`
 - [ ] Hochkalter (2607 m), 4, `recherche/massiv_19/OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKALTER.json`
 
 ## Stück 18.1 Stubaier Alpen, Wildspitze (7 Ziele, 9 Einträge)
