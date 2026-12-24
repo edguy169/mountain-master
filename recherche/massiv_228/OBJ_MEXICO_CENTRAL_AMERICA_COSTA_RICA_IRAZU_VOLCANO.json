@@ -1,0 +1,411 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_COSTA_RICA_IRAZU_VOLCANO",
+ "name": "Irazú",
+ "hoehe": 3432,
+ "lat": 9.97639,
+ "lon": -83.85444,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Basalt, lose Asche",
+   "fest": "sehr brüchig",
+   "quelle": "https://Www.wikipedia.org/wiki/Irazu"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 9.97639,
+   "lon": -83.85444,
+   "z": 3432,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Www.wikipedia.org/wiki/Irazu"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz Sektor Krater",
+   "lat": 9.97944,
+   "lon": -83.84778,
+   "z": 3335,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/volc-n-irazu/152658"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_IRAZU_VOLCANO_CRATER_SUMMIT_ROUTE",
+   "name": "Vom Kraterparkplatz zum höchsten Punkt",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Spaziergang",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Sektor Krater",
+     "lat": 9.97944,
+     "lon": -83.84778,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Aussichtshang",
+     "lat": 9.97694,
+     "lon": -83.8525,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt bei den Sendemasten",
+     "lat": 9.97639,
+     "lon": -83.85444,
+     "z": 3432,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger Weg am Kraterfeld",
+     "von_z": 3335,
+     "bis_z": 3380,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/volc-n-irazu/152658"
+    },
+    {
+     "name": "Fahrweg und Pfad zum höchsten Punkt",
+     "von_z": 3380,
+     "bis_z": 3432,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/volc-n-irazu/152658"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/volc-n-irazu/152658",
+    "https://Www.wikipedia.org/wiki/Irazu",
+    "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf"
+   ],
+   "offen": "Eine Straße führt bis nahe an den Gipfel. Erstbesteigung unbekannt (die alte Liste nannte 1930 ohne Beleg). Wegführung der letzten Meter geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/volc-n-irazu/152658 (summit)",
+    "Volcán Irazú ruta senderismo cumbre Prusia sector cráter punto más alto 3432 caminata desde Cartago historia ascenso",
+    "Irazú primer ascenso documentado al cráter siglo XVIII XIX exploradores subida desde Cartago por Potrero Cerrado historia"
+   ]
+  },
+  {
+   "id": "ROUTE_IRAZU_VOLCANO_PRUSIA_SOUTHERN_APPROACH",
+   "name": "Südwestlicher Zustieg durch den Sektor Prusia",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Waldwanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sektor Prusia",
+     "lat": 9.965,
+     "lon": -83.89,
+     "z": 2885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufgeforsteter Hang",
+     "lat": 9.96778,
+     "lon": -83.87444,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Kraterfeld",
+     "lat": 9.97417,
+     "lon": -83.86139,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt bei den Sendemasten",
+     "lat": 9.97639,
+     "lon": -83.85444,
+     "z": 3432,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldwege im Sektor Prusia",
+     "von_z": 2885,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf"
+    },
+    {
+     "name": "Weiter bergauf nach Osten",
+     "von_z": 3100,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitcostarica.com/blog/volcanic-peak-costa-rica"
+    },
+    {
+     "name": "Letzter Hang zum höchsten Punkt",
+     "von_z": 3300,
+     "bis_z": 3432,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitcostarica.com/blog/volcanic-peak-costa-rica"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf",
+    "https://www.visitcostarica.com/blog/volcanic-peak-costa-rica",
+    "https://ticotimes.net/?p=127939"
+   ],
+   "offen": "Belegt ist nur, dass der Sektor Prusia mit Wanderwegen unterhalb liegt. Ein Weg von dort zum Gipfel ist geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf (Prusia)",
+    "Seite geöffnet: https://www.visitcostarica.com/blog/volcanic-peak-costa-rica (Prusia section)",
+    "Sector Prusia Volcán Irazú senderos recorrido altitud mirador cráteres desde Prusia",
+    "Irazú volcano national park Prusia sector hiking trails summit",
+    "caminata Potrero Cerrado Prusia cima Volcán Irazú ruta a pie",
+    "Irazú volcano first ascent history Oersted 1847 climb route from Cartago 19th century summit; Sendero Prusia Irazú cumbre caminata"
+   ]
+  },
+  {
+   "id": "MM_NEU_IRAZU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: vom Parkplatz",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Spaziergang",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Sektor Krater",
+     "lat": 9.97944,
+     "lon": -83.84778,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Aussichtshang",
+     "lat": 9.97694,
+     "lon": -83.8525,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt bei den Sendemasten",
+     "lat": 9.97639,
+     "lon": -83.85444,
+     "z": 3432,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger Weg am Kraterfeld",
+     "von_z": 3335,
+     "bis_z": 3380,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/volc-n-irazu/152658"
+    },
+    {
+     "name": "Fahrweg und Pfad zum höchsten Punkt",
+     "von_z": 3380,
+     "bis_z": 3432,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/volc-n-irazu/152658"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/volc-n-irazu/152658",
+    "https://Www.wikipedia.org/wiki/Irazu",
+    "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf"
+   ],
+   "offen": "Kürzester Weg von der Straße, gleiche Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/volc-n-irazu/152658 (trail)",
+    "Seite geöffnet: https://www.komoot.com/highlight/7328070 (crater)"
+   ],
+   "gleich_wie": "ROUTE_IRAZU_VOLCANO_CRATER_SUMMIT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_IRAZU_ABSTIEG",
+   "name": "Abstieg zum Parkplatz",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Spaziergang",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Sektor Krater",
+     "lat": 9.97944,
+     "lon": -83.84778,
+     "z": 3335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Aussichtshang",
+     "lat": 9.97694,
+     "lon": -83.8525,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt bei den Sendemasten",
+     "lat": 9.97639,
+     "lon": -83.85444,
+     "z": 3432,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger Weg am Kraterfeld",
+     "von_z": 3335,
+     "bis_z": 3380,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/volc-n-irazu/152658"
+    },
+    {
+     "name": "Fahrweg und Pfad zum höchsten Punkt",
+     "von_z": 3380,
+     "bis_z": 3432,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/volc-n-irazu/152658"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/volc-n-irazu/152658",
+    "https://Www.wikipedia.org/wiki/Irazu",
+    "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf"
+   ],
+   "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/volc-n-irazu/152658 (parking)",
+    "Seite geöffnet: https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN Volcán Irazu.pdf (parking)"
+   ],
+   "gleich_wie": "ROUTE_IRAZU_VOLCANO_CRATER_SUMMIT_ROUTE"
+  }
+ ]
+}

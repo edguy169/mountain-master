@@ -1367,11 +1367,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 283.1 Guatemalan Highlands (1 Ziele, 2 Einträge)
 
-- [ ] Volcán Tajumulco (4203 m), 2, `recherche/massiv_230/OBJ_MEXICO_CENTRAL_AMERICA_GUATEMALAN_HIGHLANDS_VOLCAN_TAJUMULCO.json`
+- [x] Volcán Tajumulco (4203 m), 2, `recherche/massiv_230/OBJ_MEXICO_CENTRAL_AMERICA_GUATEMALAN_HIGHLANDS_VOLCAN_TAJUMULCO.json`
 
 ### Stück 280.1 Costa Rica (1 Ziele, 2 Einträge)
 
-- [ ] Irazú Volcano (3432 m), 2, `recherche/massiv_228/OBJ_MEXICO_CENTRAL_AMERICA_COSTA_RICA_IRAZU_VOLCANO.json`
+- [x] Irazú Volcano (3432 m), 2, `recherche/massiv_228/OBJ_MEXICO_CENTRAL_AMERICA_COSTA_RICA_IRAZU_VOLCANO.json`
 
 ### Stück 270.1 Ellesmere Island, Barbeau Peak (1 Ziele, 2 Einträge)
 

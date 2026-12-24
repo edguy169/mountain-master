@@ -1,0 +1,732 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_GUATEMALAN_HIGHLANDS_VOLCAN_TAJUMULCO",
+ "name": "Volcán Tajumulco",
+ "hoehe": 4203,
+ "lat": 15.04333,
+ "lon": -91.90361,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Dazit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfelkrater",
+   "lat": 15.04333,
+   "lon": -91.90361,
+   "z": 4203,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco"
+  },
+  {
+   "art": "ort",
+   "name": "Tuichán / Llano de la Guardia",
+   "lat": 15.0739,
+   "lon": -91.87012,
+   "z": 3030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+  },
+  {
+   "art": "lager",
+   "name": "Lagerplätze am Sattel",
+   "lat": 15.04583,
+   "lon": -91.90083,
+   "z": 3970,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.summitpost.org/tajumulco/150286"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_VOLCAN_TAJUMULCO_TUICHAN_STANDARD_ROUTE",
+   "name": "Normalweg von Tuichán (Llano de la Guardia)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiler Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Llano de la Guardia bei Tuichán",
+     "lat": 15.0739,
+     "lon": -91.87012,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat hinter La Guardia",
+     "lat": 15.06694,
+     "lon": -91.87639,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Kiefernwalds",
+     "lat": 15.06194,
+     "lon": -91.88389,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung der Pfade am Nordostrücken",
+     "lat": 15.04833,
+     "lon": -91.89361,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplätze am Sattel unter dem Cerro Concepción",
+     "lat": 15.04583,
+     "lon": -91.90083,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Kraterrand",
+     "lat": 15.04333,
+     "lon": -91.90361,
+     "z": 4203,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Feldwege über den Rücken nach Westen",
+     "von_z": 3030,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Viehpfade zum Waldrand",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Wald und Nordostrücken",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Steiler Pfad zum Sattel",
+     "von_z": 3800,
+     "bis_z": 3970,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/international/guatemala/volcan-tajumulco/"
+    },
+    {
+     "name": "Steiniger Gipfelkegel an den Kreuzen vorbei",
+     "von_z": 3970,
+     "bis_z": 4203,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.loc.wiki/hiking-trails/ascenso-volcan-tajumulco-142881483"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/llano-de-la-guardia/162656",
+    "https://www.summitpost.org/tajumulco/150286",
+    "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco"
+   ],
+   "offen": "Erstbesteigung unbekannt, der Berg wird seit langem von den Menschen der Umgebung begangen (die alte Liste nannte 1950 ohne Beleg). Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/llano-de-la-guardia/162656 (Llano de la Guardia)",
+    "Seite geöffnet: https://www.summitpost.org/tajumulco/150286 (campsite)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco (Tuichán)",
+    "Volcán Tajumulco ruta Tuichán arista sur ascenso San Marcos historia primera ascensión"
+   ]
+  },
+  {
+   "id": "ROUTE_VOLCAN_TAJUMULCO_SOUTH_RIDGE",
+   "name": "Südweg von Canoa de Piedra",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichter Pfad",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Piste bei Canoa de Piedra und Chiaguachin",
+     "lat": 15.02917,
+     "lon": -91.90528,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Entwaldeter Kiefernhang",
+     "lat": 15.03472,
+     "lon": -91.90417,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldlager links des Hauptpfads",
+     "lat": 15.04028,
+     "lon": -91.90667,
+     "z": 3990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Kraterrand",
+     "lat": 15.04333,
+     "lon": -91.90361,
+     "z": 4203,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad nach oben links durch gerodeten Wald",
+     "von_z": 3400,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/guatemalan-shortcut-south-route-tajumulco/554888"
+    },
+    {
+     "name": "Zum Waldlager",
+     "von_z": 3700,
+     "bis_z": 3990,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/guatemalan-shortcut-south-route-tajumulco/554888"
+    },
+    {
+     "name": "Letzte halbe Stunde über Geröll",
+     "von_z": 3990,
+     "bis_z": 4203,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/guatemalan-shortcut-south-route-tajumulco/554888"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/guatemalan-shortcut-south-route-tajumulco/554888",
+    "https://www.summitpost.org/tajumulco/150286"
+   ],
+   "offen": "Die alte Liste nannte ihn Südgrat. Starthöhe und Linie geschätzt. Auf diesem Weg gab es laut SummitPost Überfälle.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/guatemalan-shortcut-south-route-tajumulco/554888 (south route)",
+    "Tajumulco climbing route summitpost Tuichan trailhead elevation Cerro Concepción route",
+    "Seite geöffnet: https://www.summitpost.org/tajumulco/150286 (South)"
+   ]
+  },
+  {
+   "id": "MM_NEU_TAJUMULCO_NORDWEG_PISTE",
+   "name": "Kurzer Weg von der steilen Zufahrtspiste",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiler Pfad",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ende der steilen Piste über San Sebastián",
+     "lat": 15.05389,
+     "lon": -91.90417,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Nordostrücken",
+     "lat": 15.04667,
+     "lon": -91.89667,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplätze am Sattel unter dem Cerro Concepción",
+     "lat": 15.04583,
+     "lon": -91.90083,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Kraterrand",
+     "lat": 15.04333,
+     "lon": -91.90361,
+     "z": 4203,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad mit etwas Buschwerk",
+     "von_z": 3520,
+     "bis_z": 3840,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/international/guatemala/volcan-tajumulco/"
+    },
+    {
+     "name": "Auf dem Normalweg zum Sattel",
+     "von_z": 3840,
+     "bis_z": 3970,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/international/guatemala/volcan-tajumulco/"
+    },
+    {
+     "name": "Gipfelkegel",
+     "von_z": 3970,
+     "bis_z": 4203,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/international/guatemala/volcan-tajumulco/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stevensong.com/international/guatemala/volcan-tajumulco/",
+    "https://www.komoot.com/smarttour/36884395"
+   ],
+   "offen": "Start und Zwischenhöhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stevensong.com/international/guatemala/volcan-tajumulco/ (alternative route)"
+   ]
+  },
+  {
+   "id": "MM_NEU_TAJUMULCO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: von Tuichán",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiler Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Llano de la Guardia bei Tuichán",
+     "lat": 15.0739,
+     "lon": -91.87012,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat hinter La Guardia",
+     "lat": 15.06694,
+     "lon": -91.87639,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Kiefernwalds",
+     "lat": 15.06194,
+     "lon": -91.88389,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung der Pfade am Nordostrücken",
+     "lat": 15.04833,
+     "lon": -91.89361,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplätze am Sattel unter dem Cerro Concepción",
+     "lat": 15.04583,
+     "lon": -91.90083,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Kraterrand",
+     "lat": 15.04333,
+     "lon": -91.90361,
+     "z": 4203,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Feldwege über den Rücken nach Westen",
+     "von_z": 3030,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Viehpfade zum Waldrand",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Wald und Nordostrücken",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Steiler Pfad zum Sattel",
+     "von_z": 3800,
+     "bis_z": 3970,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/international/guatemala/volcan-tajumulco/"
+    },
+    {
+     "name": "Steiniger Gipfelkegel an den Kreuzen vorbei",
+     "von_z": 3970,
+     "bis_z": 4203,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.loc.wiki/hiking-trails/ascenso-volcan-tajumulco-142881483"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/llano-de-la-guardia/162656",
+    "https://www.summitpost.org/tajumulco/150286",
+    "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco"
+   ],
+   "offen": "Hauptweg, gleiche Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/llano-de-la-guardia/162656 (route)",
+    "Seite geöffnet: https://www.summitpost.org/tajumulco/150286 (Routes Overview)"
+   ],
+   "gleich_wie": "ROUTE_VOLCAN_TAJUMULCO_TUICHAN_STANDARD_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TAJUMULCO_ABSTIEG",
+   "name": "Abstieg nach Tuichán",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiler Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Llano de la Guardia bei Tuichán",
+     "lat": 15.0739,
+     "lon": -91.87012,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat hinter La Guardia",
+     "lat": 15.06694,
+     "lon": -91.87639,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Kiefernwalds",
+     "lat": 15.06194,
+     "lon": -91.88389,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung der Pfade am Nordostrücken",
+     "lat": 15.04833,
+     "lon": -91.89361,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplätze am Sattel unter dem Cerro Concepción",
+     "lat": 15.04583,
+     "lon": -91.90083,
+     "z": 3970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Kraterrand",
+     "lat": 15.04333,
+     "lon": -91.90361,
+     "z": 4203,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Feldwege über den Rücken nach Westen",
+     "von_z": 3030,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Viehpfade zum Waldrand",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Wald und Nordostrücken",
+     "von_z": 3300,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/llano-de-la-guardia/162656"
+    },
+    {
+     "name": "Steiler Pfad zum Sattel",
+     "von_z": 3800,
+     "bis_z": 3970,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/international/guatemala/volcan-tajumulco/"
+    },
+    {
+     "name": "Steiniger Gipfelkegel an den Kreuzen vorbei",
+     "von_z": 3970,
+     "bis_z": 4203,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.loc.wiki/hiking-trails/ascenso-volcan-tajumulco-142881483"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/llano-de-la-guardia/162656",
+    "https://www.summitpost.org/tajumulco/150286",
+    "https://en.wikipedia.org/wiki/Volc%C3%A1n_Tajumulco"
+   ],
+   "offen": "Üblicher Abstieg auf dem Hauptweg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/tajumulco/150286 (descent)",
+    "Seite geöffnet: https://www.loc.wiki/hiking-trails/ascenso-volcan-tajumulco-142881483 (Tuichán)"
+   ],
+   "gleich_wie": "ROUTE_VOLCAN_TAJUMULCO_TUICHAN_STANDARD_ROUTE"
+  }
+ ]
+}
