@@ -1,0 +1,738 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL",
+ "name": "Kangchenjunga Central",
+ "hoehe": 8473,
+ "lat": 27.6965,
+ "lon": 88.1509,
+ "gestein": [
+  {
+   "was": "Gipfelbereich Südwestseite",
+   "gestein": "Granit, erster Fels an der Sichel, Schlussriss",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager am Yalung-Gletscher bei Paches Grab",
+   "lat": 27.64889,
+   "lon": 88.1,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 über der Engstelle",
+   "lat": 27.65944,
+   "lon": 88.11472,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "markant",
+   "name": "The Hump",
+   "lat": 27.66278,
+   "lon": 88.12333,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201989_2.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf dem Plateau über dem unteren Eisbruch",
+   "lat": 27.67444,
+   "lon": 88.13472,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 unter dem oberen Eisbruch",
+   "lat": 27.68528,
+   "lon": 88.13056,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 unter der Großen Terrasse",
+   "lat": 27.68944,
+   "lon": 88.13694,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 unter Sichel und Rampe (Gangway)",
+   "lat": 27.69583,
+   "lon": 88.14222,
+   "z": 7700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 6 in der Rampe (Gangway)",
+   "lat": 27.70167,
+   "lon": 88.14222,
+   "z": 8200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/1955_British_Kangchenjunga_expedition"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kangchendzönga Mittelgipfel",
+   "lat": 27.6965,
+   "lon": 88.1509,
+   "z": 8473,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/kangchenjungas-challenging-confusing-subpeaks/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 (1978) auf dem Hump",
+   "lat": 27.6625,
+   "lon": 88.12361,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 (1978) unter der Großen Terrasse",
+   "lat": 27.68778,
+   "lon": 88.1375,
+   "z": 7150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Fuß der Rinne zur Scharte",
+   "lat": 27.69333,
+   "lon": 88.14333,
+   "z": 7550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+  },
+  {
+   "art": "markant",
+   "name": "Große Rinne unter der Scharte",
+   "lat": 27.69694,
+   "lon": 88.14667,
+   "z": 8000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen Mittel- und Hauptgipfel",
+   "lat": 27.69722,
+   "lon": 88.14917,
+   "z": 8250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KANGCHENJUNGA_CENTRAL_YALUNG_SIDE_CENTRAL_SUMMIT_ROUTE_FIRST_ASCENT_1978",
+   "name": "Rinne zur Scharte und Nordgrat des Mittelgipfels (Polen 1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Wojciech Brański, Zygmunt Andrzej Heinrich und Kazimierz Olech am 22. Mai 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III an der Felswand",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Yalung-Gletscher bei Paches Grab",
+     "lat": 27.64889,
+     "lon": 88.1,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1978) auf dem Hump",
+     "lat": 27.6625,
+     "lon": 88.12361,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Plateau über dem unteren Eisbruch",
+     "lat": 27.67444,
+     "lon": 88.13472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1978) unter der Großen Terrasse",
+     "lat": 27.68778,
+     "lon": 88.1375,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß der Rinne zur Scharte",
+     "lat": 27.69333,
+     "lon": 88.14333,
+     "z": 7550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Rinne unter der Scharte",
+     "lat": 27.69694,
+     "lon": 88.14667,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Mittel- und Hauptgipfel",
+     "lat": 27.69722,
+     "lon": 88.14917,
+     "z": 8250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kangchendzönga Mittelgipfel",
+     "lat": 27.6965,
+     "lon": 88.1509,
+     "z": 8473,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yalung-Gletscher auf den Hump, Fixseile",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Mulde und oberer Eisbruch",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Oberer Eisbruch zur Großen Terrasse",
+     "von_z": 6600,
+     "bis_z": 7150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Große Terrasse",
+     "von_z": 7150,
+     "bis_z": 7550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Große Rinne zur Scharte",
+     "von_z": 7550,
+     "bis_z": 8250,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Grat mit Felswand III nahe dem Gipfel",
+     "von_z": 8250,
+     "bis_z": 8473,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/",
+    "https://himalayan-database.climbing-history.org/expedition/KANC78102/1978",
+    "https://explorersweb.com/kangchenjungas-challenging-confusing-subpeaks/"
+   ],
+   "offen": "Die Russen stiegen 1989 auf im Wesentlichen derselben Seite auf (SW-Seite und Nordgrat), darum keine zweite Route.",
+   "gesucht": [
+    "Yalung Kang first ascent 1973 Kyoto Ageta Matsuda route camps; Kangchenjunga South Central 1978 Polish first ascent Wroz Chrobak route",
+    "Kangchenjunga climbing routes history new routes north face northeast spur 1977 Indian 1979 1980 1989 Soviet traverse 1991 south ridge",
+    "Kangchenjunga 1989 Soviet expedition new routes all four summits traverse south face Bukreev, Yalung Kang couloir, AAJ",
+    "Abruf https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KANGCHENJUNGA_CENTRAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Polenroute von 1978",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Wojciech Brański, Zygmunt Andrzej Heinrich und Kazimierz Olech am 22. Mai 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III an der Felswand",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Yalung-Gletscher bei Paches Grab",
+     "lat": 27.64889,
+     "lon": 88.1,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1978) auf dem Hump",
+     "lat": 27.6625,
+     "lon": 88.12361,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Plateau über dem unteren Eisbruch",
+     "lat": 27.67444,
+     "lon": 88.13472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1978) unter der Großen Terrasse",
+     "lat": 27.68778,
+     "lon": 88.1375,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß der Rinne zur Scharte",
+     "lat": 27.69333,
+     "lon": 88.14333,
+     "z": 7550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Rinne unter der Scharte",
+     "lat": 27.69694,
+     "lon": 88.14667,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Mittel- und Hauptgipfel",
+     "lat": 27.69722,
+     "lon": 88.14917,
+     "z": 8250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kangchendzönga Mittelgipfel",
+     "lat": 27.6965,
+     "lon": 88.1509,
+     "z": 8473,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yalung-Gletscher auf den Hump, Fixseile",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Mulde und oberer Eisbruch",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Oberer Eisbruch zur Großen Terrasse",
+     "von_z": 6600,
+     "bis_z": 7150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Große Terrasse",
+     "von_z": 7150,
+     "bis_z": 7550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Große Rinne zur Scharte",
+     "von_z": 7550,
+     "bis_z": 8250,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Grat mit Felswand III nahe dem Gipfel",
+     "von_z": 8250,
+     "bis_z": 8473,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/",
+    "https://himalayan-database.climbing-history.org/expedition/KANC78102/1978",
+    "https://explorersweb.com/kangchenjungas-challenging-confusing-subpeaks/"
+   ],
+   "offen": "Einzige belegte Linie, damit auch der leichteste Weg.",
+   "gesucht": [
+    "Yalung Kang first ascent 1973 Kyoto Ageta Matsuda route camps; Kangchenjunga South Central 1978 Polish first ascent Wroz Chrobak route",
+    "Kangchenjunga climbing routes history new routes north face northeast spur 1977 Indian 1979 1980 1989 Soviet traverse 1991 south ridge",
+    "Kangchenjunga 1989 Soviet expedition new routes all four summits traverse south face Bukreev, Yalung Kang couloir, AAJ",
+    "Abruf https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KANGCHENJUNGA_CENTRAL_YALUNG_SIDE_CENTRAL_SUMMIT_ROUTE_FIRST_ASCENT_1978"
+  },
+  {
+   "id": "MM_NEU_KANGCHENJUNGA_CENTRAL_ABSTIEG",
+   "name": "Abstieg: Polenroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Wojciech Brański, Zygmunt Andrzej Heinrich und Kazimierz Olech am 22. Mai 1978",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III an der Felswand",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Yalung-Gletscher bei Paches Grab",
+     "lat": 27.64889,
+     "lon": 88.1,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (1978) auf dem Hump",
+     "lat": 27.6625,
+     "lon": 88.12361,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Plateau über dem unteren Eisbruch",
+     "lat": 27.67444,
+     "lon": 88.13472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (1978) unter der Großen Terrasse",
+     "lat": 27.68778,
+     "lon": 88.1375,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß der Rinne zur Scharte",
+     "lat": 27.69333,
+     "lon": 88.14333,
+     "z": 7550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Rinne unter der Scharte",
+     "lat": 27.69694,
+     "lon": 88.14667,
+     "z": 8000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Mittel- und Hauptgipfel",
+     "lat": 27.69722,
+     "lon": 88.14917,
+     "z": 8250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kangchendzönga Mittelgipfel",
+     "lat": 27.6965,
+     "lon": 88.1509,
+     "z": 8473,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Yalung-Gletscher auf den Hump, Fixseile",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Mulde und oberer Eisbruch",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Oberer Eisbruch zur Großen Terrasse",
+     "von_z": 6600,
+     "bis_z": 7150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Große Terrasse",
+     "von_z": 7150,
+     "bis_z": 7550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Große Rinne zur Scharte",
+     "von_z": 7550,
+     "bis_z": 8250,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    },
+    {
+     "name": "Grat mit Felswand III nahe dem Gipfel",
+     "von_z": 8250,
+     "bis_z": 8473,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/",
+    "https://himalayan-database.climbing-history.org/expedition/KANC78102/1978",
+    "https://explorersweb.com/kangchenjungas-challenging-confusing-subpeaks/"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg. Eine feste Abseilstelle ist nicht belegt.",
+   "gesucht": [
+    "Yalung Kang first ascent 1973 Kyoto Ageta Matsuda route camps; Kangchenjunga South Central 1978 Polish first ascent Wroz Chrobak route",
+    "Kangchenjunga climbing routes history new routes north face northeast spur 1977 Indian 1979 1980 1989 Soviet traverse 1991 south ridge",
+    "Kangchenjunga 1989 Soviet expedition new routes all four summits traverse south face Bukreev, Yalung Kang couloir, AAJ",
+    "Abruf https://www.himalayanclub.org/hj/36/3/kangchenjunga-south-and-central/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KANGCHENJUNGA_CENTRAL_YALUNG_SIDE_CENTRAL_SUMMIT_ROUTE_FIRST_ASCENT_1978"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Expeditionsberichten. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Zahlengrade für die meisten Abschnitte, sie sind aus den Beschreibungen geschätzt."
+}

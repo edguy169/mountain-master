@@ -22,12 +22,12 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 108.1 Kangchenjunga und Janak (12 Ziele, 36 Einträge)
 
 - [x] Jannu (7710 m), 11, `recherche/massiv_95/OBJ_HIMALAYA_KANCHENJUNGA_HIMAL_JANNU.json`
-- [ ] Kangchenjunga (8586 m), 7, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA.json`
-- [ ] Yalung Kang (8505 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG.json`
+- [x] Kangchenjunga (8586 m), 7, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA.json`
+- [x] Yalung Kang (8505 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG.json`
 - [ ] Kabru South (7318 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU_SOUTH.json`
 - [ ] Siniolchu (6888 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU.json`
-- [ ] Kangchenjunga South (8476 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_SOUTH.json`
-- [ ] Kangchenjunga Central (8473 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL.json`
+- [x] Kangchenjunga South (8476 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_SOUTH.json`
+- [x] Kangchenjunga Central (8473 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL.json`
 - [ ] Kabru (7412 m), 3, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU.json`
 - [ ] Jongsang (7462 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG.json`
 - [ ] Domo (7447 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO.json`, dazu die 3 Einträge von Dome Kang, das hier als Teil von Domo zählt
