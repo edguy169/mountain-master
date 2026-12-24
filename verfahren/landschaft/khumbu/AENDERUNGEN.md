@@ -59,5 +59,9 @@ Aufruf jetzt `sh verfahren/landschaft/khumbu/bau.sh NN`, der Everest ist die 1. 
 | stueck.py, alle | Einheiten, die das System wegen Speicher beendet, werden bis zu sechsmal wiederholt | mehrere Arbeiten auf einem Rechner | allgemein |
 | grenze.py | Randlinie immer geschlossen, auch wenn das Stück den Rand des groben Ausschnitts berührt | Nanga Parbat | allgemein, Fehler |
 | hochladen.sh (neu) | beide Projekte hochladen, Prüfungen aus dem Protokoll von bau.sh | | allgemein |
+| formtest.py (neu) | findet in einer Minute je Einheit die Felder, die `pruefen.py` zu schmal findet | sonst weiß man erst nach dem Zusammensetzen, was fehlt | allgemein |
+| zipfel_abgeben.py, nur_geaendert.py (neu) | Zipfel von einem Punkt Breite zwischen den Feldern eines fertigen Nachbarn gehen an den Nachbarn, veröffentlicht werden dort nur die Dateien mit neuem Inhalt | zwischen K2 und Broad Peak blieben 17 Punkte, die kein gültiges Feld ergeben | allgemein |
+| bau.py, wert_nachtragen.py (neu) | `abschnitte_berichtigt` in der Konfig, für fertige Einheiten auch ohne Neubau | Sollwert des Konzepts am Abruzzi-Sporn | allgemein |
+| naht.py (neu) | misst die gespeicherten Höhen zweier Karten an ihrer Grenze | P312 | allgemein |
 
 Ablauf für eine neue Karte: `anlegen.py`, `laden.py NN z eis`, `grenzbild.py` (Grenze ansehen, `grenze_dazu` und `grenze_aussen` aus `gipfelliste.py`), dann `laden.py`, `hoehen_putzen.py`, `gipfellage.py` (Gipfel gegen OpenStreetMap), `lage.py NN bild` (Wegpunkte ansehen, mit `k.py` setzen), `hoehen_putzen.py NN nurform`, `bau.sh NN gefahren`, `seiten.py`, `routenbericht.py`, `lage.py NN bild still fertig`, `bilder.py`, `offen.py`, `veroeffentlichen.py`, `stand.py`. Nach geänderten Wegpunkten genügt `stueck.py NN routen` und `bau.sh NN zusammen`, das Rechnen der Routen dauert nur Sekunden.

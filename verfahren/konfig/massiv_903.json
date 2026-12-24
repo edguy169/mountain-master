@@ -189,7 +189,12 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Gasherbrum I, Südwand": 4,
+  "e01a266": 4,
+  "e02a100": 5,
+  "e03a208": 4
+ },
  "grob_rand": [
   0.12,
   0.14,
@@ -454,6 +459,31 @@
    35.61352,
    76.58835,
    6991
+  ],
+  "Camp 1 2014 auf dem Süd-Gasherbrum-Gletscher (Höhe geschätzt, 5500 m)": [
+   35.72149,
+   76.64499,
+   5800
+  ],
+  "Mittelpunkt (geschätzt, 5950 m)": [
+   35.72942,
+   76.63796,
+   5950
+  ],
+  "Höchster Punkt Nordostwand 2014 (6400 m)": [
+   35.72895,
+   76.63331,
+   6400
+  ],
+  "Ausgangspunkt auf der chinesischen Seite (Höhe geschätzt, keine Quelle)": [
+   35.84997,
+   76.60999,
+   5116
+  ],
+  "Biwak knapp unter 8000 m": [
+   35.81953,
+   76.56665,
+   7947
   ]
  },
  "orte_zusatz": [],
@@ -476,7 +506,9 @@
  "lawine_faktor_grund": "Annahme: im Karakorum wird im Sommer gestiegen, der Schnee fällt dort zum größten Teil im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
  "luecke_glatt": [],
  "wege_bis_z": 5200,
- "namen_umschrift": {},
+ "namen_umschrift": {
+  "布洛阿特峰 بروڈ پیک": "Broad Peak Vorgipfel"
+ },
  "eisbruch_ab_grad": 11,
  "eisbruch_wert": 3,
  "gipfel_dazu": [
@@ -501,5 +533,23 @@
    "z": 7772,
    "suche_m": 100
   }
+ ],
+ "leichteste_frei_grund": {
+  "Gasherbrum I, Südwand": "Die Route „Südwestwand (Westwand) Kukuczka und Kurtyka: Wand im Alpinstil zur Rippe, dann Südwestgrat zum Gipfel“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a266": "Die Route „Westwand links, dann Westgrat: Babanov und Afanasiev im Alpinstil“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a100": "Die Route „Nordwestgrat-Überschreitung: Nordgipfel, Mittelgipfel und Hauptgipfel im Alpinstil“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a208": "Die Route „Zentralsporn der Westwand (Koreanische Route 1997): Belagerungsstil mit Fixseilen“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a040": 4,
+  "e01a266": 4,
+  "e02a100": 5,
+  "e03a208": 4
+ },
+ "offen_text": [
+  "**Mitre Peak** steht jetzt beim Stück 2.2, dort liegt er.",
+  "**Vorgipfel und Hauptgipfel des Broad Peak.** OpenStreetMap setzt den Hauptgipfel dorthin, wo die Höhen genau zum Vorgipfel passen (8.021 statt 8.028 m). Der Hauptgipfel steht deshalb nach der Kartenliste 440 m weiter südöstlich, dort misst die NASA nicht und er wurde um 81 m angehoben.",
+  "**Seiten geprüft.** Vier Routen lagen falsch und sind versetzt (Versuch an der Nordostwand des Gasherbrum V, Ostseite des mittleren Broad Peak, Südostgrat des Gasherbrum II und Westcouloir am Broad Peak). Am Gasherbrum VI ist die Nordwestwand nicht belegt, ihre Linie ist geraten.",
+  "**Zipfel.** 17 Punkte an der Grenze gehören jetzt zu K2, sie waren für ein eigenes Feld zu schmal."
  ]
 }

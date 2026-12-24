@@ -67,6 +67,14 @@ def recherche(K):
                 q=W.get(r['id']+'|'+p['name'])
                 if q:p['lat'],p['lon'],p['z']=q[:3];p['_neu']=True
             if any(p.get('_neu') for p in r['wegpunkte']):r['offen']=(r.get('offen') or '')+' %d Wegpunkte lagen in der Recherche neben ihrem Platz und sind am gemessenen Gelände neu gesetzt.'%sum(1 for p in r['wegpunkte'] if p.get('_neu'))
+        for r in D.get('routen',[]):      # Werte, die im Konzept anders stehen als in der Recherche (abschnitte_berichtigt: Ziel, Textstück im Namen, Höhen, Werte, Grund)
+            for q in K.get('abschnitte_berichtigt',[]):
+                if q['ziel']!=D['ziel']:continue
+                for ab_ in r['abschnitte']:
+                    if ab_['von_z']==q['von_z'] and ab_['bis_z']==q['bis_z'] and q['name'] in ab_['name']:
+                        for w_ in ('fels','eis','griffe'):
+                            if w_ in q:ab_[w_]=q[w_]
+                        r['wert_fels']=max(int(r.get('wert_fels') or 0),int(ab_.get('fels') or 0));r['wert_eis']=max(int(r.get('wert_eis') or 0),int(ab_.get('eis') or 0));r['offen']=((r.get('offen') or '')+' '+q['grund']).strip()
         for r in D.get('routen',[]):
             for q in K.get('zwischenpunkte',[]):      # Punkte zwischen zwei Wegpunkten, wo die gerade Linie durch falsches Gelände liefe
                 n=[p['name'] for p in r['wegpunkte']]
