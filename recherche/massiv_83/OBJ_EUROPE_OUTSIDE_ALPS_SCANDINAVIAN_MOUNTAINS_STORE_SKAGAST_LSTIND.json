@@ -1,0 +1,1578 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STORE_SKAGAST_LSTIND",
+ "name": "Store Skagastølstind",
+ "hoehe": 2405,
+ "lat": 61.46121,
+ "lon": 7.87197,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Gabbro",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/store-skagastolstind/additions-corrections/150344"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Hytte på Bandet (Skagastølsbu)",
+   "lat": 61.45578,
+   "lon": 7.8597,
+   "z": 1758,
+   "genau": "belegt",
+   "baujahr": 1890,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+  },
+  {
+   "art": "scharte",
+   "name": "Bandet",
+   "lat": 61.45526,
+   "lon": 7.85725,
+   "z": 1727,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Mohns skar",
+   "lat": 61.46367,
+   "lon": 7.87321,
+   "z": 2220,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Hjørnet",
+   "lat": 61.4603,
+   "lon": 7.8712,
+   "z": 2300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/store-skagastolstind/150344"
+  },
+  {
+   "art": "markant",
+   "name": "Halls hammer",
+   "lat": 61.46542,
+   "lon": 7.87273,
+   "z": 2270,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Vetle Skagastølstind",
+   "lat": 61.46447,
+   "lon": 7.87422,
+   "z": 2340,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_STORE_SKAGASTLSTIND_HEFTYES_RENNE",
+   "name": "Heftyes renne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Johannes Heftye, Jens Klingenberg, Peder Melheim",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "NOR 4- (Schlüsselstelle bis V)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hytte på Bandet",
+     "lat": 61.45578,
+     "lon": 7.8597,
+     "z": 1758,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hjørnet",
+     "lat": 61.4603,
+     "lon": 7.8712,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Rinne",
+     "lat": 61.46085,
+     "lon": 7.8718,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südflanke mit Steinmännern bis zum Hjørnet",
+     "von_z": 1758,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+    },
+    {
+     "name": "Band und Platten über dem Slingsbybreen",
+     "von_z": 2300,
+     "bis_z": 2340,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm"
+    },
+    {
+     "name": "Schlüsselstelle in den Kamin, rund 4 m",
+     "von_z": 2340,
+     "bis_z": 2348,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm"
+    },
+    {
+     "name": "Heftyes Rinne",
+     "von_z": 2348,
+     "bis_z": 2385,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm"
+    },
+    {
+     "name": "Platte zum Gipfel",
+     "von_z": 2385,
+     "bis_z": 2405,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm",
+    "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm",
+    "https://snl.no/Store_Skagast%C3%B8lstind",
+    "https://summitpost.org/store-skagastolstind/150344"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm (Heftyes renne)",
+    "Seite geöffnet: https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm (Heftyes renne)",
+    "Seite geöffnet: https://snl.no/Store_Skagast%C3%B8lstind (Heftyes rute)",
+    "Store Skagastølstind summitpost routes Heftyes Andrews renne"
+   ],
+   "offen": "Beliebteste Route. Erstbegangen am 14. Juli 1880. Höhen am Fels geschätzt."
+  },
+  {
+   "id": "ROUTE_STORE_SKAGASTLSTIND_ANDREWS_RENNE",
+   "name": "Andrews renne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1899,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. W. Andrews, Ole Berge, O. K. Williamson",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "NOR 3/3+",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hytte på Bandet",
+     "lat": 61.45578,
+     "lon": 7.8597,
+     "z": 1758,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rinne in der Südwestwand",
+     "lat": 61.46075,
+     "lon": 7.87075,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Süd- und Hauptgipfel",
+     "lat": 61.4611,
+     "lon": 7.8715,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südflanke bis unter die Rinne",
+     "von_z": 1758,
+     "bis_z": 2290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+    },
+    {
+     "name": "Andrews Rinne, rund 110 m in 2 bis 3 Längen",
+     "von_z": 2290,
+     "bis_z": 2385,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+    },
+    {
+     "name": "Kurze Querung zum Gipfel",
+     "von_z": 2385,
+     "bis_z": 2405,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124",
+    "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm",
+    "https://snl.no/Store_Skagast%C3%B8lstind"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124 (Andrews renne)",
+    "Seite geöffnet: https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm (Andrews renne)",
+    "Seite geöffnet: https://snl.no/Store_Skagast%C3%B8lstind (Andrews renne)",
+    "Store Skagastølstind summitpost routes Heftyes Andrews renne"
+   ],
+   "offen": "Erstbegangen am 28. August 1899, erste Winterbesteigung Ostern 1923. Höhen am Fels geschätzt."
+  },
+  {
+   "id": "ROUTE_STORE_SKAGASTLSTIND_SKAGASTLSRYGGEN",
+   "name": "Skagastølsryggen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1902,
+   "jahr_genau": "belegt",
+   "erstbegeher": "George Wegner Paus, Harold Raeburn, Kristian Lous, Kristian Tandberg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "NOR 4-",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Pass zwischen Kolnosi und Nordre Skagastølstind",
+     "lat": 61.4765,
+     "lon": 7.865,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordre Skagastølstind",
+     "lat": 61.47316,
+     "lon": 7.86583,
+     "z": 2167,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nebbskar",
+     "lat": 61.47147,
+     "lon": 7.86583,
+     "z": 2100,
+     "genau": "belegt"
+    },
+    {
+     "name": "Skagastølsnebbet",
+     "lat": 61.4694,
+     "lon": 7.86791,
+     "z": 2222,
+     "genau": "belegt"
+    },
+    {
+     "name": "V-skaret",
+     "lat": 61.4688,
+     "lon": 7.869,
+     "z": 2185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Midtre Skagastølstind",
+     "lat": 61.4681,
+     "lon": 7.86899,
+     "z": 2284,
+     "genau": "belegt"
+    },
+    {
+     "name": "Halls hammer",
+     "lat": 61.46542,
+     "lon": 7.87273,
+     "z": 2270,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vetle Skagastølstind",
+     "lat": 61.46447,
+     "lon": 7.87422,
+     "z": 2340,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mohns skar",
+     "lat": 61.46367,
+     "lon": 7.87321,
+     "z": 2220,
+     "genau": "belegt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockgelände auf den Nordre",
+     "von_z": 1600,
+     "bis_z": 2167,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Steiler Abstieg ins Nebbskar",
+     "von_z": 2167,
+     "bis_z": 2100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Aufstieg aufs Nebbet",
+     "von_z": 2100,
+     "bis_z": 2222,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Abstieg ins V-skaret, rund 35 m",
+     "von_z": 2222,
+     "bis_z": 2185,
+     "baustein": "Leichter Fels",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm",
+     "abseilen": true,
+     "hoehe_m": 35
+    },
+    {
+     "name": "Aus dem V-skaret, 20 m IV und 20 m III",
+     "von_z": 2185,
+     "bis_z": 2225,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Platten und Berges stol auf den Midtre",
+     "von_z": 2225,
+     "bis_z": 2284,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Schmaler, fast ebener Grat",
+     "von_z": 2284,
+     "bis_z": 2270,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Umgehung am Halls hammer über Patchells sva",
+     "von_z": 2270,
+     "bis_z": 2290,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Grat auf den Vetle",
+     "von_z": 2290,
+     "bis_z": 2340,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Südgrat nach Mohns skar, zweimal 25 m abseilen",
+     "von_z": 2340,
+     "bis_z": 2220,
+     "baustein": "Felsgrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm",
+     "abseilen": true,
+     "hoehe_m": 50
+    },
+    {
+     "name": "Nordostgrat zum Gipfel",
+     "von_z": 2220,
+     "bis_z": 2405,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm",
+    "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730",
+    "https://27crags.com/crags/store-skagastoltind/routes/skagastolsryggen"
+   ],
+   "gesucht": [
+    "Skagastølsryggen traverse Storen Halls hammer rute beskrivelse 1902",
+    "Seite geöffnet: https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm (Skagastølsryggen)",
+    "Seite geöffnet: https://summitpost.org/styggedals-and-skagast-ls-ridge/172730 (Skagastølsryggen)"
+   ],
+   "offen": "Lange Gratüberschreitung von Nord nach Süd, etwa ein Tag, mit Stücken bergab (runter ins Nebbskar, V-skaret und Mohns skar). Halls hammer direkt ist Grad VII und wird meist umgangen."
+  },
+  {
+   "id": "ROUTE_STORE_SKAGASTLSTIND_STYGGEDALSRYGGEN",
+   "name": "Styggedalsryggen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III (NOR 3 bis Mohns skar)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Gjertvassbreen unter dem Grat",
+     "lat": 61.469,
+     "lon": 7.915,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gjertvasstind",
+     "lat": 61.46482,
+     "lon": 7.91118,
+     "z": 2351,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte vor dem Styggedalstind",
+     "lat": 61.46475,
+     "lon": 7.9065,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Styggedalstind Ostgipfel",
+     "lat": 61.4646,
+     "lon": 7.90191,
+     "z": 2387,
+     "genau": "belegt"
+    },
+    {
+     "name": "Styggedalstind Westgipfel",
+     "lat": 61.465,
+     "lon": 7.89646,
+     "z": 2383,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte vor dem Sentraltind",
+     "lat": 61.4642,
+     "lon": 7.889,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sentraltind",
+     "lat": 61.4636,
+     "lon": 7.88266,
+     "z": 2348,
+     "genau": "belegt"
+    },
+    {
+     "name": "Vetle Skagastølstind",
+     "lat": 61.46447,
+     "lon": 7.87422,
+     "z": 2340,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mohns skar",
+     "lat": 61.46367,
+     "lon": 7.87321,
+     "z": 2220,
+     "genau": "belegt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher bis auf den Gjertvasstind",
+     "von_z": 1900,
+     "bis_z": 2351,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Steiler Firn hinunter in die Scharte",
+     "von_z": 2351,
+     "bis_z": 2250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Grat auf den Ostgipfel",
+     "von_z": 2250,
+     "bis_z": 2387,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Zackiger Grat zum Westgipfel",
+     "von_z": 2387,
+     "bis_z": 2383,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Verschneiter, ausgesetzter Grat hinunter",
+     "von_z": 2383,
+     "bis_z": 2250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Steilstufe auf den Sentraltind",
+     "von_z": 2250,
+     "bis_z": 2348,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Grat über den Vetle",
+     "von_z": 2348,
+     "bis_z": 2340,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    },
+    {
+     "name": "Abstieg nach Mohns skar",
+     "von_z": 2340,
+     "bis_z": 2220,
+     "baustein": "Felsgrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730",
+     "abseilen": true,
+     "hoehe_m": 50
+    },
+    {
+     "name": "Nordostgrat zum Gipfel",
+     "von_z": 2220,
+     "bis_z": 2405,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/styggedals-and-skagast-ls-ridge/172730",
+    "https://www.summitpost.org/store-skagastolstind/additions-corrections/150344"
+   ],
+   "gesucht": [
+    "Styggedalsryggen traverse Gjertvasstind Styggedalstind Sentraltind Storen route description",
+    "Seite geöffnet: https://summitpost.org/styggedals-and-skagast-ls-ridge/172730 (Styggedalsryggen)",
+    "Styggedalsryggen Maradalsryggen førstebestigning år Hurrungane først traversert"
+   ],
+   "offen": "Zwei Tage. Jahr und Erstbegeher nicht gefunden. Stücke gehen bergab (runter in die Scharten). Höhen der Scharten geschätzt."
+  },
+  {
+   "id": "ROUTE_STORE_SKAGASTLSTIND_MARADALSRYGGEN",
+   "name": "Maradalsryggen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Hytte på Bandet",
+     "lat": 61.45578,
+     "lon": 7.8597,
+     "z": 1758,
+     "genau": "belegt"
+    },
+    {
+     "name": "Slingsbybreen unter dem Grat",
+     "lat": 61.4565,
+     "lon": 7.878,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nørdre Maradalstind",
+     "lat": 61.45949,
+     "lon": 7.88774,
+     "z": 2160,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sentraltind",
+     "lat": 61.4636,
+     "lon": 7.88266,
+     "z": 2348,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mohns skar",
+     "lat": 61.46367,
+     "lon": 7.87321,
+     "z": 2220,
+     "genau": "belegt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Berges chaussée zum Slingsbybreen",
+     "von_z": 1758,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.breogfjell.no/tur/maradalsryggen"
+    },
+    {
+     "name": "Gletscher, Schnee und Platten auf den Grat",
+     "von_z": 1800,
+     "bis_z": 2160,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.breogfjell.no/tur/maradalsryggen"
+    },
+    {
+     "name": "Zackiger Grat mit Abseilstellen zum Sentraltind",
+     "von_z": 2160,
+     "bis_z": 2348,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.breogfjell.no/tur/maradalsryggen"
+    },
+    {
+     "name": "Abseilen und ausgesetzter Quergang nach Mohns skar",
+     "von_z": 2348,
+     "bis_z": 2220,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.breogfjell.no/tur/maradalsryggen",
+     "abseilen": true,
+     "hoehe_m": 50
+    },
+    {
+     "name": "Nordostgrat zum Gipfel",
+     "von_z": 2220,
+     "bis_z": 2405,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.breogfjell.no/tur/maradalsryggen"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.breogfjell.no/tur/maradalsryggen",
+    "https://www.summitpost.org/store-skagastolstind/additions-corrections/150344"
+   ],
+   "gesucht": [
+    "Maradalsryggen Store Skagastølstind klatrerute førstebestigning",
+    "\"Maradalsryggen\" Storen klatring rute ryggen fra Maradalen",
+    "Seite geöffnet: https://www.breogfjell.no/tur/maradalsryggen (Maradalsryggen)"
+   ],
+   "offen": "Lange, sehr anspruchsvolle Grattour. Grad, Jahr und Erstbegeher nicht gefunden. Stücke gehen bergab (runter nach Mohns skar). Klettergrade der Abschnitte und Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_STORE_SKAGASTOLSTIND_WEST_WALL_VESTVEGGEN",
+   "name": "Vestveggen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hans Petter Fernander, Ulf Geir Hansen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NOR 7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Hytte på Bandet",
+     "lat": 61.45578,
+     "lon": 7.8597,
+     "z": 1758,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg mit Riss",
+     "lat": 61.46125,
+     "lon": 7.87035,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand",
+     "lat": 61.46122,
+     "lon": 7.8711,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Einstieg",
+     "von_z": 1758,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    },
+    {
+     "name": "Zwei leichte Längen in der Rinne",
+     "von_z": 2150,
+     "bis_z": 2200,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    },
+    {
+     "name": "Steile, feste Wandlängen",
+     "von_z": 2200,
+     "bis_z": 2330,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    },
+    {
+     "name": "Schlüsselstelle in einer Verschneidung",
+     "von_z": 2330,
+     "bis_z": 2370,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snl.no/Store_Skagast%C3%B8lstind"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2370,
+     "bis_z": 2405,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/store-skagastolstind/150344",
+    "https://snl.no/Store_Skagast%C3%B8lstind"
+   ],
+   "gesucht": [
+    "Storen Vestveggen klatring taulengder førstebestigning Store Skagastølstind vestvegg 1976",
+    "Seite geöffnet: https://snl.no/Store_Skagast%C3%B8lstind (Vestveggen)",
+    "Seite geöffnet: https://summitpost.org/store-skagastolstind/150344 (Vestveggen)"
+   ],
+   "offen": "Rund 250 m, 10 Längen. 1976 bis auf eine technische Stelle frei, 1979 ganz frei durch Hans Christian Doseth und Dag Kolsrud. Höhen und Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_STORE_SKAGASTLSTIND_SYDVEGGEN",
+   "name": "Sydveggen vom Slingsbybreen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Boye Schlytter, Ola H. Furuseth, Asbjørn Gunneng",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "NOR 5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß über dem Slingsbybreen",
+     "lat": 61.46055,
+     "lon": 7.8732,
+     "z": 2055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": 61.46095,
+     "lon": 7.8726,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwand",
+     "von_z": 2055,
+     "bis_z": 2230,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    },
+    {
+     "name": "Obere Südwand, schwerste Längen",
+     "von_z": 2230,
+     "bis_z": 2405,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/store-skagastolstind/150344",
+    "https://snl.no/Store_Skagast%C3%B8lstind"
+   ],
+   "gesucht": [
+    "Storen Sydveggen fra Slingsbybreen 1927 Furuseth Gunneng taulengder rute",
+    "Seite geöffnet: https://snl.no/Store_Skagast%C3%B8lstind (Sydveggen)"
+   ],
+   "offen": "Rund 350 m, 17 Längen. War lange eine der schwersten Routen Norwegens. Nur die Wandseite ist belegt, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_STORE_SKAGASTLSTIND_NORDVESTVEGGEN",
+   "name": "Nordvestveggen vom Skagastølsbreen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NOR 6-",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Wandfuß am Skagastølsbreen",
+     "lat": 61.4638,
+     "lon": 7.865,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwestwand",
+     "lat": 61.4625,
+     "lon": 7.8685,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1600,
+     "bis_z": 2050,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2050,
+     "bis_z": 2405,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/store-skagastolstind/150344"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/store-skagastolstind/150344"
+   ],
+   "gesucht": [
+    "Storen Nordvestveggen fra Skagastølsbreen førstebestigning klatrerute 900 m"
+   ],
+   "offen": "Rund 900 m. Jahr und Erstbegeher nicht gefunden. Nur die Wandseite ist belegt, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_STORE_SKAGASTLSTIND_LEICHTESTER_WEG",
+   "name": "Slingsbys rute über Mohns skar (leichtester Fels)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "William Cecil Slingsby",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "NOR 2 (eine Länge III)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hytte på Bandet",
+     "lat": 61.45578,
+     "lon": 7.8597,
+     "z": 1758,
+     "genau": "belegt"
+    },
+    {
+     "name": "Slingsbybreen, mittlerer Teil",
+     "lat": 61.459,
+     "lon": 7.877,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mohns skar",
+     "lat": 61.46367,
+     "lon": 7.87321,
+     "z": 2220,
+     "genau": "belegt"
+    },
+    {
+     "name": "Slingsbys fortopp",
+     "lat": 61.46194,
+     "lon": 7.87164,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Berges chaussée zum Gletscher",
+     "von_z": 1758,
+     "bis_z": 1900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Slingsbybreen und steiler Firn in die Scharte",
+     "von_z": 1900,
+     "bis_z": 2220,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Nordostgrat mit einer Länge III",
+     "von_z": 2220,
+     "bis_z": 2385,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    },
+    {
+     "name": "Luftiger Grat zum Gipfel",
+     "von_z": 2385,
+     "bis_z": 2405,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm",
+    "https://summitpost.org/store-skagastolstind/150344",
+    "https://snl.no/Store_Skagast%C3%B8lstind"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/alternative.htm (Slingsbys rute)",
+    "Seite geöffnet: https://snl.no/Store_Skagast%C3%B8lstind (Slingsbys rute)"
+   ],
+   "offen": "Route der Erstbesteigung am 21. Juli 1876, heute selten wegen der Gletscherspalten."
+  },
+  {
+   "id": "MM_NEU_STORE_SKAGASTLSTIND_ABSTIEG",
+   "name": "Abseilen zum Hjørnet und Abstieg nach Bandet",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Hytte på Bandet (Ziel)",
+     "lat": 61.45578,
+     "lon": 7.8597,
+     "z": 1758,
+     "genau": "belegt"
+    },
+    {
+     "name": "Absatz am Hjørnet",
+     "lat": 61.46028,
+     "lon": 7.8713,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle unter dem Gipfel",
+     "lat": 61.46105,
+     "lon": 7.87195,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storen",
+     "lat": 61.46121,
+     "lon": 7.87197,
+     "z": 2405,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zu Fuß durch die Südflanke",
+     "von_z": 1758,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+    },
+    {
+     "name": "45 Grad Platten, abseilen",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm",
+     "abseilen": true,
+     "hoehe_m": 55
+    },
+    {
+     "name": "Abstieg vom Gipfel zur Abseilstelle",
+     "von_z": 2350,
+     "bis_z": 2405,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.scandinavianmountains.com/areas/01-hurrungane/mountains/01.01-store-skagast%C3%B8lstind/index.htm",
+    "https://www.summitpost.org/andrews-renne-andrew-s-couloir/161124"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg mit 55 m Abseilstelle. Höhen geschätzt."
+  }
+ ]
+}
