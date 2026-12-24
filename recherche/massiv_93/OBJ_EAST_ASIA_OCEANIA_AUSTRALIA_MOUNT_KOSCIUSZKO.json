@@ -1,0 +1,622 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_KOSCIUSZKO",
+ "name": "Mount Kosciuszko",
+ "hoehe": 2228,
+ "lat": -36.4558,
+ "lon": 148.2634,
+ "gestein": [
+  {
+   "was": "Kuppen und Blöcke",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Seaman’s Hut",
+   "lat": -36.45,
+   "lon": 148.287,
+   "z": 1986,
+   "genau": "geschätzt",
+   "baujahr": 1929,
+   "lager": null,
+   "quelle": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/brochures/kosciuszko-national-park/thredbo-perisher-area-walking-tracks-brochure.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Kosciuszko",
+   "lat": -36.4558,
+   "lon": 148.2634,
+   "z": 2228,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_KOSCIUSZKO_CHARLOTTE_PASS_SUMMIT_WALK",
+   "name": "Charlotte Pass / Summit Walk",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Charlotte Pass",
+     "lat": -36.4318,
+     "lon": 148.329,
+     "z": 1838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Übergang über den Snowy River",
+     "lat": -36.442,
+     "lon": 148.298,
+     "z": 1854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seaman’s Hut",
+     "lat": -36.45,
+     "lon": 148.287,
+     "z": 1986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rawson Pass",
+     "lat": -36.461,
+     "lon": 148.271,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kosciuszko",
+     "lat": -36.4558,
+     "lon": 148.2634,
+     "z": 2228,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alte Straße zum Snowy River",
+     "von_z": 1838,
+     "bis_z": 1854,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/brochures/kosciuszko-national-park/thredbo-perisher-area-walking-tracks-brochure.pdf"
+    },
+    {
+     "name": "Alte Straße über Seaman’s Hut",
+     "von_z": 1854,
+     "bis_z": 2136,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/brochures/kosciuszko-national-park/thredbo-perisher-area-walking-tracks-brochure.pdf"
+    },
+    {
+     "name": "Fußweg vom Rawson Pass zum Gipfel",
+     "von_z": 2136,
+     "bis_z": 2228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/brochures/kosciuszko-national-park/thredbo-perisher-area-walking-tracks-brochure.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/brochures/kosciuszko-national-park/thredbo-perisher-area-walking-tracks-brochure.pdf",
+    "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/",
+    "https://weareexplorers.co/mount-kosciuszko-hike/"
+   ],
+   "offen": "9,3 km einfach. Wann der Weg angelegt wurde, ist nicht belegt, die alte Liste nennt 1840 (das ist die Zeit der Benennung des Berges). Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/ (Summit Walk von Charlotte Pass)",
+    "Seite geöffnet: https://weareexplorers.co/mount-kosciuszko-hike/ (Summit Walk von Charlotte Pass)",
+    "Kosciuszko summit walk Charlotte Pass Thredbo Hannels Spur track notes distance"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_KOSCIUSZKO_HANNEL_S_SPUR",
+   "name": "Hannel's Spur",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1840,
+   "erstbegeher": "Paul Edmund de Strzelecki",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Geehi Flat",
+     "lat": -36.387,
+     "lon": 148.183,
+     "z": 425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moiras Flat",
+     "lat": -36.423,
+     "lon": 148.208,
+     "z": 782,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Sporn nahe der Baumgrenze",
+     "lat": -36.437,
+     "lon": 148.228,
+     "z": 1814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wilkinsons Creek",
+     "lat": -36.448,
+     "lon": 148.245,
+     "z": 1910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kosciuszko",
+     "lat": -36.4558,
+     "lon": 148.2634,
+     "z": 2228,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal bis Moiras Flat",
+     "von_z": 425,
+     "bis_z": 782,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+    },
+    {
+     "name": "Langer steiler Waldsporn, oft zugewachsen",
+     "von_z": 782,
+     "bis_z": 1814,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+    },
+    {
+     "name": "Hochfläche über Wilkinsons Creek zum Gipfel",
+     "von_z": 1814,
+     "bis_z": 2228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/",
+    "https://weareexplorers.co/mount-kosciuszko-hike/"
+   ],
+   "offen": "Ein Wanderbericht nennt diesen Sporn als ursprünglichen Weg Strzeleckis von 1840. 15,5 km, etwa 1800 m Anstieg. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/ (Hannels Spur)",
+    "Seite geöffnet: https://weareexplorers.co/mount-kosciuszko-hike/ (Hannels Spur)",
+    "Kosciuszko summit walk Charlotte Pass Thredbo Hannels Spur track notes distance"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_KOSCIUSZKO_THREDBO_KOSCIUSZKO_WALK",
+   "name": "Thredbo / Kosciuszko Walk",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation des Kosciuszko Express",
+     "lat": -36.494,
+     "lon": 148.288,
+     "z": 1923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kosciuszko Lookout",
+     "lat": -36.481,
+     "lon": 148.278,
+     "z": 2058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberhalb Lake Cootapatamba",
+     "lat": -36.468,
+     "lon": 148.268,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rawson Pass",
+     "lat": -36.461,
+     "lon": 148.271,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kosciuszko",
+     "lat": -36.4558,
+     "lon": 148.2634,
+     "z": 2228,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angelegter Steg vom Lift zum Aussichtspunkt",
+     "von_z": 1923,
+     "bis_z": 2058,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 9,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+    },
+    {
+     "name": "Höhenweg zum Rawson Pass",
+     "von_z": 2058,
+     "bis_z": 2136,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+    },
+    {
+     "name": "Schlussbogen zum Gipfel",
+     "von_z": 2136,
+     "bis_z": 2228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/",
+    "https://weareexplorers.co/mount-kosciuszko-hike/",
+    "https://www.nationalparks.nsw.gov.au/-/media/visitor/files/pdf/brochures/kosciuszko-national-park/thredbo-perisher-area-walking-tracks-brochure.pdf"
+   ],
+   "offen": "6,5 km einfach ab Bergstation. Baujahr nicht belegt, die alte Liste nennt 1957. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/ (Kosciuszko Walk ab Thredbo)",
+    "Seite geöffnet: https://weareexplorers.co/mount-kosciuszko-hike/ (Kosciuszko Walk ab Thredbo)",
+    "Kosciuszko summit walk Charlotte Pass Thredbo Hannels Spur track notes distance"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KOSCIUSZKO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (ab Thredbo mit Lift)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation des Kosciuszko Express",
+     "lat": -36.494,
+     "lon": 148.288,
+     "z": 1923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kosciuszko Lookout",
+     "lat": -36.481,
+     "lon": 148.278,
+     "z": 2058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberhalb Lake Cootapatamba",
+     "lat": -36.468,
+     "lon": 148.268,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rawson Pass",
+     "lat": -36.461,
+     "lon": 148.271,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kosciuszko",
+     "lat": -36.4558,
+     "lon": 148.2634,
+     "z": 2228,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angelegter Steg vom Lift zum Aussichtspunkt",
+     "von_z": 1923,
+     "bis_z": 2058,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 9,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+    },
+    {
+     "name": "Höhenweg zum Rawson Pass",
+     "von_z": 2058,
+     "bis_z": 2136,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+    },
+    {
+     "name": "Schlussbogen zum Gipfel",
+     "von_z": 2136,
+     "bis_z": 2228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/",
+    "https://weareexplorers.co/mount-kosciuszko-hike/"
+   ],
+   "offen": "Kürzester Weg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/ (kürzester Weg)"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_KOSCIUSZKO_THREDBO_KOSCIUSZKO_WALK"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KOSCIUSZKO_ABSTIEG",
+   "name": "Abstieg nach Thredbo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bergstation des Kosciuszko Express",
+     "lat": -36.494,
+     "lon": 148.288,
+     "z": 1923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kosciuszko Lookout",
+     "lat": -36.481,
+     "lon": 148.278,
+     "z": 2058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberhalb Lake Cootapatamba",
+     "lat": -36.468,
+     "lon": 148.268,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rawson Pass",
+     "lat": -36.461,
+     "lon": 148.271,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kosciuszko",
+     "lat": -36.4558,
+     "lon": 148.2634,
+     "z": 2228,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angelegter Steg vom Lift zum Aussichtspunkt",
+     "von_z": 1923,
+     "bis_z": 2058,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 9,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+    },
+    {
+     "name": "Höhenweg zum Rawson Pass",
+     "von_z": 2058,
+     "bis_z": 2136,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+    },
+    {
+     "name": "Schlussbogen zum Gipfel",
+     "von_z": 2136,
+     "bis_z": 2228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://weareexplorers.co/mount-kosciuszko-hike/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://weareexplorers.co/mount-kosciuszko-hike/",
+    "https://www.theuiaa.org/mountain-medicine/mount-kosciuszko/"
+   ],
+   "offen": "Rückweg auf dem Aufstiegsweg zum Lift.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://weareexplorers.co/mount-kosciuszko-hike/ (Rückweg zum Lift)"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_KOSCIUSZKO_THREDBO_KOSCIUSZKO_WALK"
+  }
+ ]
+}

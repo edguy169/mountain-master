@@ -739,7 +739,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 104.1 Snowy Mountains (1 Ziele, 3 Einträge)
 
-- [ ] Mount Kosciuszko (2228 m), 3, `recherche/massiv_93/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_KOSCIUSZKO.json`
+- [x] Mount Kosciuszko (2228 m), 3, `recherche/massiv_93/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_KOSCIUSZKO.json`
 
 ### Stück 155.1 Warrumbungles (2 Ziele, 3 Einträge)
 
