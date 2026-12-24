@@ -1,0 +1,1170 @@
+{
+ "ziel": "OBJ_NORTH_AFRICA_HIGH_ATLAS_OUANOUKRIM",
+ "name": "Ouanoukrim",
+ "hoehe": 4089,
+ "lat": 31.0365,
+ "lon": -7.9471,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Vulkangestein (Andesit, Rhyolith)",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Toubkal"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Timesguida",
+   "lat": 31.0365,
+   "lon": -7.9471,
+   "z": 4089,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ouanoukrim/151041"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ras n'Ouanoukrim",
+   "lat": 31.0415,
+   "lon": -7.9458,
+   "z": 4083,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ouanoukrim/151041"
+  },
+  {
+   "art": "gipfel",
+   "name": "Akioud",
+   "lat": 31.0465,
+   "lon": -7.9497,
+   "z": 4035,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/?p=139439"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Toubkal",
+   "lat": 31.0644,
+   "lon": -7.9378,
+   "z": 3207,
+   "genau": "geschätzt",
+   "baujahr": 1938,
+   "lager": null,
+   "quelle": "https://summitpost.org/ouanoukrim/151041"
+  },
+  {
+   "art": "scharte",
+   "name": "Tizi n'Ougane",
+   "lat": 31.0417,
+   "lon": -7.9372,
+   "z": 3750,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Ras–Timesguida",
+   "lat": 31.0393,
+   "lon": -7.9462,
+   "z": 3968,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/ouanoukrim/151041"
+  },
+  {
+   "art": "scharte",
+   "name": "Tizi n'Tadat",
+   "lat": 31.0689,
+   "lon": -7.9479,
+   "z": 3750,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_OUANOUKRIM_TIZI_N_OUANOUMS_TIMZGUIDA_NORMAL_ROUTE",
+   "name": "Normalweg über das Tizi n'Ougane zum Timesguida",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Jacques de Lépiney",
+    "André Stofer"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Stellen II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talboden unter dem Pass",
+     "lat": 31.05,
+     "lon": -7.9405,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Ougane",
+     "lat": 31.0417,
+     "lon": -7.9372,
+     "z": 3750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig auf dem Ostgrat",
+     "lat": 31.0412,
+     "lon": -7.943,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ras und Timesguida",
+     "lat": 31.0393,
+     "lon": -7.9462,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinter der Hütte zum Tizi n'Ougane, oben 20 Grad steil",
+     "von_z": 3207,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Ostgrat des Ras mit ausgesetzten Stellen, Gendarmen rechts umgehen",
+     "von_z": 3750,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/45661/Ouanoukrim"
+    },
+    {
+     "name": "Querung über den weiten Geröll- oder Schneehang zum Sattel",
+     "von_z": 3900,
+     "bis_z": 3968,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    },
+    {
+     "name": "Breiter Rücken auf den Timesguida",
+     "von_z": 3968,
+     "bis_z": 4089,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m",
+    "https://summitpost.org/tizi-ougane-normal/156598",
+    "https://fatmap.com/routeid/45661/Ouanoukrim",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m (Normalweg Timzguida)",
+    "Seite geöffnet https://summitpost.org/tizi-ougane-normal/156598 (Tizi Ougane Normal)",
+    "Seite geöffnet https://fatmap.com/routeid/45661/Ouanoukrim (Ostgrat)"
+   ],
+   "offen": "Der Name in der Liste nennt das Tizi n'Ouanoums, alle gelesenen Beschreibungen gehen über das Tizi n'Ougane. Jahr nur wahrscheinlich: Lépiney und Stofer erreichten den Südgipfel am 15.9.1927 über Schutt und Schnee, die genaue Linie ist nicht beschrieben.",
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_OUANOUKRIM_RASTIMZGUIDA_OUANOUKRIM_TRAVERSE",
+   "name": "Überschreitung Ras – Timesguida",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Jacques de Lépiney",
+    "André Stofer"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tizi n'Ougane",
+     "lat": 31.0417,
+     "lon": -7.9372,
+     "z": 3750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gendarmen am Ostgrat",
+     "lat": 31.0412,
+     "lon": -7.9425,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ras n'Ouanoukrim",
+     "lat": 31.0415,
+     "lon": -7.9458,
+     "z": 4083,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Ras und Timesguida",
+     "lat": 31.0393,
+     "lon": -7.9462,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinter der Hütte zum Tizi n'Ougane, oben 20 Grad steil",
+     "von_z": 3207,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Ostgrat des Ras bis in den oberen Teil",
+     "von_z": 3750,
+     "bis_z": 3920,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=139439"
+    },
+    {
+     "name": "Geröllhang zum Ras",
+     "von_z": 3920,
+     "bis_z": 4083,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    },
+    {
+     "name": "Vom Ras hinunter in den Sattel, Hände nötig",
+     "von_z": 4083,
+     "bis_z": 3968,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Rücken zum Timesguida",
+     "von_z": 3968,
+     "bis_z": 4089,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m",
+    "https://summitpost.org/tizi-ougane-normal/156598",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+   ],
+   "gesucht": [
+    "Ouanoukrim Timesguida première ascension 1936 arête couloir course Haut Atlas",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf (Ouenkrim ridge traverse)",
+    "Seite geöffnet https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m (Überschreitung Ras Timzguida)"
+   ],
+   "offen": "Vom Ras geht es erst runter in den Sattel. Jahr nur wahrscheinlich: Lépiney und Stofer waren am 14. und 15.9.1927 auf beiden Gipfeln.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_OUANOUKRIM_NO_COULOIR",
+   "name": "Nordostcouloir zum Ras",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, 35 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Couloirs",
+     "lat": 31.0455,
+     "lon": -7.942,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Couloirs",
+     "lat": 31.0435,
+     "lon": -7.944,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter dem Gipfel",
+     "lat": 31.042,
+     "lon": -7.9453,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ras n'Ouanoukrim",
+     "lat": 31.0415,
+     "lon": -7.9458,
+     "z": 4083,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Ras und Timesguida",
+     "lat": 31.0393,
+     "lon": -7.9462,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg im Tal und über Schutt an den Wandfuß",
+     "von_z": 3207,
+     "bis_z": 3700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=139439"
+    },
+    {
+     "name": "Nordostcouloir, 35 Grad",
+     "von_z": 3700,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=139439"
+    },
+    {
+     "name": "Ausstieg zum Ras",
+     "von_z": 4050,
+     "bis_z": 4083,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ouanoukrim/climbers-log/151041"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 4083,
+     "bis_z": 3968,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Rücken zum Timesguida",
+     "von_z": 3968,
+     "bis_z": 4089,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=139439",
+    "https://summitpost.org/ouanoukrim/climbers-log/151041",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12049"
+   ],
+   "gesucht": [
+    "Ras Ouanoukrim Timesguida climbing routes north face couloir Tizi n'Ouagane Tizi n'Ouanoums",
+    "Ras Ouanoukrim couloir ouest ski Timesguida couloir W descente Toubkal ski de couloir",
+    "Seite geöffnet https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m (Ras, Nordseite)"
+   ],
+   "offen": "Neigung und Grad belegt, Fußpunkt geschätzt. Erstbegeher und Jahr nicht gefunden. Vom Ras zum Timesguida geht es kurz runter.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_OUANOUKRIM_W_COULOIR",
+   "name": "Westcouloir des Timesguida",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Couloir 45 Grad, 3.3 E1 (Ski)",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tizi n'Ougane",
+     "lat": 31.0417,
+     "lon": -7.9372,
+     "z": 3750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südseite unter dem Pass",
+     "lat": 31.036,
+     "lon": -7.9385,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgehung im Süden",
+     "lat": 31.03,
+     "lon": -7.948,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westcouloirs",
+     "lat": 31.0362,
+     "lon": -7.9535,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinter der Hütte zum Tizi n'Ougane, oben 20 Grad steil",
+     "von_z": 3207,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=362147"
+    },
+    {
+     "name": "Abstieg auf der Südseite des Passes",
+     "von_z": 3750,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=362147"
+    },
+    {
+     "name": "Querung im Süden unter die Westseite",
+     "von_z": 3600,
+     "bis_z": 3830,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=362147"
+    },
+    {
+     "name": "Westcouloir, 45 Grad",
+     "von_z": 3830,
+     "bis_z": 4089,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=362147"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/?p=362147",
+    "https://www.gulliver.it/?p=362708"
+   ],
+   "gesucht": [
+    "Ras Ouanoukrim couloir ouest ski Timesguida couloir W descente Toubkal ski de couloir",
+    "Seite geöffnet https://www.gulliver.it/?p=362708 (Couloirs NE und W)",
+    "Ouanoukrim Timesguida première ascension 1936 arête couloir course Haut Atlas"
+   ],
+   "offen": "Nur Neigung und Zustieg über das Tizi n'Ougane belegt, die Linie ist geschätzt. Nach dem Pass geht es runter. Erstbegeher und Jahr nicht gefunden.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_OUANOUKRIM_NORDGRAT_TADAT_AKIOUD",
+   "name": "Nordgrat über Tadat und Akioud",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Jacques de Lépiney",
+    "André Stofer"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Kamin und heikle Querung am Gratturm, mit Biwak",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tizi n'Tadat",
+     "lat": 31.0689,
+     "lon": -7.9479,
+     "z": 3750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat unter dem Afella",
+     "lat": 31.055,
+     "lon": -7.9515,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akioud",
+     "lat": 31.0465,
+     "lon": -7.9497,
+     "z": 4035,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte vor dem Ras",
+     "lat": 31.044,
+     "lon": -7.9478,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ras n'Ouanoukrim",
+     "lat": 31.0415,
+     "lon": -7.9458,
+     "z": 4083,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Ras und Timesguida",
+     "lat": 31.0393,
+     "lon": -7.9462,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat vom Tizi n'Tadat nach Süden mit Türmen",
+     "von_z": 3750,
+     "bis_z": 3930,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Gratkamm zum Akioud",
+     "von_z": 3930,
+     "bis_z": 4035,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 4035,
+     "bis_z": 3940,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Kamin an der Ostseite des Gratturms und heikle Querung",
+     "von_z": 3940,
+     "bis_z": 4083,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+    },
+    {
+     "name": "Vom Ras in den Sattel",
+     "von_z": 4083,
+     "bis_z": 3968,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Rücken zum Timesguida",
+     "von_z": 3968,
+     "bis_z": 4089,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12049"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf (N. peak via Tadat and arete)",
+    "Ouanoukrim first ascent 1920s Ras Timzguida Clochetons Dresch Lépiney history",
+    "camptocamp Akioud arête nord Ouanoukrim traversée"
+   ],
+   "offen": "Begehung 1927 belegt (14.9. mit Biwak), die Lage der einzelnen Stellen ist geschätzt. Zwischen den Gipfeln geht es mehrmals runter.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_OUANOUKRIM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg über das Tizi n'Ougane)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Jacques de Lépiney",
+    "André Stofer"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Stellen II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talboden unter dem Pass",
+     "lat": 31.05,
+     "lon": -7.9405,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Ougane",
+     "lat": 31.0417,
+     "lon": -7.9372,
+     "z": 3750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig auf dem Ostgrat",
+     "lat": 31.0412,
+     "lon": -7.943,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ras und Timesguida",
+     "lat": 31.0393,
+     "lon": -7.9462,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinter der Hütte zum Tizi n'Ougane, oben 20 Grad steil",
+     "von_z": 3207,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Ostgrat des Ras mit ausgesetzten Stellen, Gendarmen rechts umgehen",
+     "von_z": 3750,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/45661/Ouanoukrim"
+    },
+    {
+     "name": "Querung über den weiten Geröll- oder Schneehang zum Sattel",
+     "von_z": 3900,
+     "bis_z": 3968,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    },
+    {
+     "name": "Breiter Rücken auf den Timesguida",
+     "von_z": 3968,
+     "bis_z": 4089,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m",
+    "https://summitpost.org/tizi-ougane-normal/156598",
+    "https://fatmap.com/routeid/45661/Ouanoukrim",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m (Normalweg Timzguida)",
+    "Seite geöffnet https://summitpost.org/tizi-ougane-normal/156598 (Tizi Ougane Normal)",
+    "Seite geöffnet https://fatmap.com/routeid/45661/Ouanoukrim (Ostgrat)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_OUANOUKRIM_TIZI_N_OUANOUMS_TIMZGUIDA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OUANOUKRIM_ABSTIEG",
+   "name": "Üblicher Abstieg (über den Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Jacques de Lépiney",
+    "André Stofer"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Stellen II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refuge du Toubkal",
+     "lat": 31.0644,
+     "lon": -7.9378,
+     "z": 3207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Talboden unter dem Pass",
+     "lat": 31.05,
+     "lon": -7.9405,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Ougane",
+     "lat": 31.0417,
+     "lon": -7.9372,
+     "z": 3750,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig auf dem Ostgrat",
+     "lat": 31.0412,
+     "lon": -7.943,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ras und Timesguida",
+     "lat": 31.0393,
+     "lon": -7.9462,
+     "z": 3968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Timesguida",
+     "lat": 31.0365,
+     "lon": -7.9471,
+     "z": 4089,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinter der Hütte zum Tizi n'Ougane, oben 20 Grad steil",
+     "von_z": 3207,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m"
+    },
+    {
+     "name": "Ostgrat des Ras mit ausgesetzten Stellen, Gendarmen rechts umgehen",
+     "von_z": 3750,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fatmap.com/routeid/45661/Ouanoukrim"
+    },
+    {
+     "name": "Querung über den weiten Geröll- oder Schneehang zum Sattel",
+     "von_z": 3900,
+     "bis_z": 3968,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    },
+    {
+     "name": "Breiter Rücken auf den Timesguida",
+     "von_z": 3968,
+     "bis_z": 4089,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tizi-ougane-normal/156598"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m",
+    "https://summitpost.org/tizi-ougane-normal/156598",
+    "https://fatmap.com/routeid/45661/Ouanoukrim",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1928_files/AJ%201928%20Vol%2040%20221-234%20De%20Lepiney%20Morocco.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m (Normalweg Timzguida)",
+    "Seite geöffnet https://summitpost.org/tizi-ougane-normal/156598 (Tizi Ougane Normal)",
+    "Seite geöffnet https://fatmap.com/routeid/45661/Ouanoukrim (Ostgrat)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, abwärts.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_OUANOUKRIM_TIZI_N_OUANOUMS_TIMZGUIDA_NORMAL_ROUTE"
+  }
+ ]
+}

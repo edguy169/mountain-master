@@ -2,8 +2,8 @@
  "ziel": "OBJ_NORTH_AFRICA_HIGH_ATLAS_JEBEL_TOUBKAL",
  "name": "Jebel Toubkal",
  "hoehe": 4167,
- "lat": 31.0596,
- "lon": -7.9151,
+ "lat": 31.0598,
+ "lon": -7.9149,
  "gestein": [
   {
    "was": "ganzes Massiv",
@@ -22,8 +22,8 @@
   {
    "art": "gipfel",
    "name": "Gipfel Toubkal",
-   "lat": 31.0596,
-   "lon": -7.9151,
+   "lat": 31.0598,
+   "lon": -7.9149,
    "z": 4167,
    "genau": "belegt",
    "baujahr": null,
@@ -88,8 +88,8 @@
   {
    "art": "scharte",
    "name": "Tizi n'Toubkal",
-   "lat": 31.0569,
-   "lon": -7.9189,
+   "lat": 31.056,
+   "lon": -7.9186,
    "z": 3940,
    "genau": "geschätzt",
    "baujahr": null,
@@ -99,10 +99,10 @@
   {
    "art": "scharte",
    "name": "Tizi n'Ouanoums",
-   "lat": 31.0405,
-   "lon": -7.9378,
-   "z": 3660,
-   "genau": "geschätzt",
+   "lat": 31.0504,
+   "lon": -7.9319,
+   "z": 3680,
+   "genau": "belegt",
    "baujahr": null,
    "lager": null,
    "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
@@ -110,8 +110,8 @@
   {
    "art": "gipfel",
    "name": "Toubkal West",
-   "lat": 31.0556,
-   "lon": -7.9255,
+   "lat": 31.0559,
+   "lon": -7.9246,
    "z": 4030,
    "genau": "geschätzt",
    "baujahr": null,
@@ -180,8 +180,8 @@
     },
     {
      "name": "Tizi n'Toubkal",
-     "lat": 31.0569,
-     "lon": -7.9189,
+     "lat": 31.056,
+     "lon": -7.9186,
      "z": 3940,
      "genau": "geschätzt"
     },
@@ -194,8 +194,8 @@
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
@@ -368,8 +368,8 @@
     },
     {
      "name": "Tizi n'Toubkal",
-     "lat": 31.0569,
-     "lon": -7.9189,
+     "lat": 31.056,
+     "lon": -7.9186,
      "z": 3940,
      "genau": "geschätzt"
     },
@@ -382,8 +382,8 @@
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
@@ -533,8 +533,8 @@
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
@@ -677,52 +677,52 @@
     },
     {
      "name": "Tizi n'Ouanoums",
-     "lat": 31.0405,
-     "lon": -7.9378,
-     "z": 3660,
-     "genau": "geschätzt"
+     "lat": 31.0504,
+     "lon": -7.9319,
+     "z": 3680,
+     "genau": "belegt"
     },
     {
      "name": "Erster Turm",
-     "lat": 31.044,
-     "lon": -7.9358,
-     "z": 3720,
+     "lat": 31.0515,
+     "lon": -7.9303,
+     "z": 3770,
      "genau": "geschätzt"
     },
     {
      "name": "Zweiter Turm",
-     "lat": 31.0468,
-     "lon": -7.9336,
-     "z": 3790,
+     "lat": 31.0525,
+     "lon": -7.9285,
+     "z": 3830,
      "genau": "geschätzt"
     },
     {
      "name": "Dritter Turm",
-     "lat": 31.0495,
-     "lon": -7.9318,
-     "z": 3860,
+     "lat": 31.0536,
+     "lon": -7.927,
+     "z": 3910,
      "genau": "geschätzt"
     },
     {
      "name": "Schlusswand",
-     "lat": 31.0528,
-     "lon": -7.9288,
-     "z": 3930,
+     "lat": 31.0548,
+     "lon": -7.9256,
+     "z": 3970,
      "genau": "geschätzt"
     },
     {
      "name": "Toubkal West",
-     "lat": 31.0556,
-     "lon": -7.9255,
+     "lat": 31.0559,
+     "lon": -7.9246,
      "z": 4030,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
      "name": "Weg zum Tizi n'Ouanoums",
      "von_z": 3207,
-     "bis_z": 3660,
+     "bis_z": 3680,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -737,7 +737,7 @@
     },
     {
      "name": "Turm 1, drei Seillängen (20 m, 40 m, 25 m), zerrissener Grat",
-     "von_z": 3660,
+     "von_z": 3680,
      "bis_z": 3770,
      "baustein": "Felsgrat",
      "fels": 4,
@@ -802,7 +802,7 @@
      "quelle": "https://summitpost.org/toubkal-west-south-west-ridge-ouanoums/582648"
     },
     {
-     "name": "Gipfelwand 25 m und Schrofen zur Schulter",
+     "name": "Schlusswand 25 m und Schrofen zur Schulter",
      "von_z": 3910,
      "bis_z": 4030,
      "baustein": "Leichter Fels",
@@ -888,8 +888,8 @@
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
@@ -995,36 +995,36 @@
    "wegpunkte": [
     {
      "name": "Tizi n'Ouanoums",
-     "lat": 31.0405,
-     "lon": -7.9378,
-     "z": 3660,
-     "genau": "geschätzt"
+     "lat": 31.0504,
+     "lon": -7.9319,
+     "z": 3680,
+     "genau": "belegt"
     },
     {
      "name": "Querung der Südhänge",
-     "lat": 31.044,
-     "lon": -7.925,
+     "lat": 31.0505,
+     "lon": -7.92,
      "z": 3600,
      "genau": "geschätzt"
     },
     {
      "name": "Einstieg in den Südostgrat",
-     "lat": 31.05,
-     "lon": -7.914,
+     "lat": 31.0545,
+     "lon": -7.9095,
      "z": 3750,
      "genau": "geschätzt"
     },
     {
      "name": "Kamine und Platten",
-     "lat": 31.0545,
-     "lon": -7.9135,
+     "lat": 31.058,
+     "lon": -7.912,
      "z": 3950,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
@@ -1033,7 +1033,7 @@
     {
      "name": "Abstieg und Querung der Südhänge",
      "von_z": 3600,
-     "bis_z": 3660,
+     "bis_z": 3680,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -1048,7 +1048,7 @@
     },
     {
      "name": "Aufstieg aus den Südhängen zum Grat",
-     "von_z": 3660,
+     "von_z": 3680,
      "bis_z": 3800,
      "baustein": "Leichter Fels",
      "fels": 2,
@@ -1148,8 +1148,8 @@
     },
     {
      "name": "Gratausstieg beim Toubkal West",
-     "lat": 31.0556,
-     "lon": -7.9255,
+     "lat": 31.0559,
+     "lon": -7.9246,
      "z": 4030,
      "genau": "geschätzt"
     }
@@ -1294,8 +1294,8 @@
     },
     {
      "name": "Tizi n'Toubkal",
-     "lat": 31.0569,
-     "lon": -7.9189,
+     "lat": 31.056,
+     "lon": -7.9186,
      "z": 3940,
      "genau": "geschätzt"
     },
@@ -1308,8 +1308,8 @@
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
@@ -1504,8 +1504,8 @@
     },
     {
      "name": "Tizi n'Toubkal",
-     "lat": 31.0569,
-     "lon": -7.9189,
+     "lat": 31.056,
+     "lon": -7.9186,
      "z": 3940,
      "genau": "geschätzt"
     },
@@ -1518,8 +1518,8 @@
     },
     {
      "name": "Gipfel Toubkal",
-     "lat": 31.0596,
-     "lon": -7.9151,
+     "lat": 31.0598,
+     "lon": -7.9149,
      "z": 4167,
      "genau": "belegt"
     }
