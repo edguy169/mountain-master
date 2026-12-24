@@ -1,0 +1,1064 @@
+{
+ "ziel": "OBJ_ALPS_BERCHTESGADEN_ALPS_HOCHKALTER",
+ "name": "Hochkalter",
+ "hoehe": 2607,
+ "lat": 47.56917,
+ "lon": 12.86556,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Dachsteinkalk",
+   "fest": "brüchig",
+   "quelle": "https://www.stefanmitterer.de/hochkalter-ueberschreitung-2012.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hochkalter",
+   "lat": 47.56917,
+   "lon": 12.86556,
+   "z": 2607,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+  },
+  {
+   "art": "huette",
+   "name": "Blaueishütte",
+   "lat": 47.5838,
+   "lon": 12.8668,
+   "z": 1680,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.roberge.de/tour.php?id=141"
+  },
+  {
+   "art": "markant",
+   "name": "Kleinkalter",
+   "lat": 47.57136,
+   "lon": 12.86307,
+   "z": 2513,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.roberge.de/tour.php?id=141"
+  },
+  {
+   "art": "scharte",
+   "name": "Blaueisscharte",
+   "lat": 47.5712,
+   "lon": 12.869,
+   "z": 2390,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+  },
+  {
+   "art": "markant",
+   "name": "Schöner Fleck",
+   "lat": 47.58,
+   "lon": 12.864,
+   "z": 2029,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+  }
+ ],
+ "bemerkung_orte": "Das Höhenraster zeigt den Gipfel rund 100 m zu niedrig. Alle Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Weitere Grate und Wände der Nebengipfel fehlen.",
+ "routen": [
+  {
+   "id": "ROUTE_HOCHKALTER_SCHONER_FLECK_ROTPALFEN_KLEINKALTER_NORMAL_ROUTE",
+   "name": "Normalweg über den Schönen Fleck",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1833,
+   "erstbegeher": "Peter Karl Thurwieser mit dem Führer Wein",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Blaueishütte",
+     "lat": 47.5838,
+     "lon": 12.8668,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schöner Fleck",
+     "lat": 47.58,
+     "lon": 12.864,
+     "z": 2029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rotpalfen",
+     "lat": 47.5752,
+     "lon": 12.8615,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleinkalter",
+     "lat": 47.5728,
+     "lon": 12.8612,
+     "z": 2513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch Latschen und Fels",
+     "von_z": 1680,
+     "bis_z": 2029,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    },
+    {
+     "name": "Platten am Rotpalfen",
+     "von_z": 2029,
+     "bis_z": 2367,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    },
+    {
+     "name": "Kamm zum Kleinkalter",
+     "von_z": 2367,
+     "bis_z": 2513,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 2513,
+     "bis_z": 2607,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de-academic.com/dic.nsf/dewiki/619666",
+    "https://en.wikipedia.org/wiki/Hochkalter",
+    "https://www.summitpost.org/hochkalter/151044"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKALTER_ABSTIEG",
+   "name": "Üblicher Abstieg über den Schönen Fleck zur Blaueishütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Blaueishütte",
+     "lat": 47.5838,
+     "lon": 12.8668,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schöner Fleck",
+     "lat": 47.58,
+     "lon": 12.864,
+     "z": 2029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rotpalfen",
+     "lat": 47.5752,
+     "lon": 12.8615,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleinkalter",
+     "lat": 47.5728,
+     "lon": 12.8612,
+     "z": 2513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch Latschen und Fels",
+     "von_z": 1680,
+     "bis_z": 2029,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    },
+    {
+     "name": "Platten am Rotpalfen",
+     "von_z": 2029,
+     "bis_z": 2367,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    },
+    {
+     "name": "Kamm zum Kleinkalter",
+     "von_z": 2367,
+     "bis_z": 2513,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 2513,
+     "bis_z": 2607,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/hochkalter/151044",
+    "https://www.roberge.de/tour.php?id=141"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_HOCHKALTER_SCHONER_FLECK_ROTPALFEN_KLEINKALTER_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_HOCHKALTER_OFENTAL_ROUTE",
+   "name": "Durch das Ofental",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg aus dem Klausbachtal",
+     "lat": 47.572,
+     "lon": 12.835,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ofental",
+     "lat": 47.5708,
+     "lon": 12.849,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ofental",
+     "lat": 47.5693,
+     "lon": 12.8595,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig ins Tal",
+     "von_z": 1360,
+     "bis_z": 1930,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Hochkalter"
+    },
+    {
+     "name": "Langes Geröll im Ofental",
+     "von_z": 1930,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Hochkalter"
+    },
+    {
+     "name": "Schrofen zum Gipfelgrat",
+     "von_z": 2300,
+     "bis_z": 2607,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Hochkalter"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Hochkalter",
+    "https://de-academic.com/dic.nsf/dewiki/619666"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHKALTER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch das Ofental",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg aus dem Klausbachtal",
+     "lat": 47.572,
+     "lon": 12.835,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ofental",
+     "lat": 47.5708,
+     "lon": 12.849,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ofental",
+     "lat": 47.5693,
+     "lon": 12.8595,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig ins Tal",
+     "von_z": 1360,
+     "bis_z": 1930,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Hochkalter"
+    },
+    {
+     "name": "Langes Geröll im Ofental",
+     "von_z": 1930,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Hochkalter"
+    },
+    {
+     "name": "Schrofen zum Gipfelgrat",
+     "von_z": 2300,
+     "bis_z": 2607,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Hochkalter"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Hochkalter",
+    "https://de-academic.com/dic.nsf/dewiki/619666"
+   ],
+   "offen": "Gleiche Linie wie die Ofentalroute. Punkte geschätzt",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_HOCHKALTER_OFENTAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_HOCHKALTER_WEST_FLANK_VIA_KALTERGRABEN_FIRST_ASCENT_ROUTE",
+   "name": "Westflanke durch den Kaltergraben (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1830,
+   "erstbegeher": "Fürstbischof Schwarzenberg mit Gemminger, Tatz und Wein",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Schwierigkeit nicht gefunden, hier II angenommen",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Unterer Kaltergraben",
+     "lat": 47.5655,
+     "lon": 12.842,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Kaltergraben",
+     "lat": 47.5662,
+     "lon": 12.8515,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke oben",
+     "lat": 47.5678,
+     "lon": 12.8605,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Graben",
+     "von_z": 1900,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    },
+    {
+     "name": "Steile Stufen",
+     "von_z": 2150,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    },
+    {
+     "name": "Flanke zum Gipfel",
+     "von_z": 2420,
+     "bis_z": 2607,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hochkalter/151044"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/hochkalter/151044",
+    "https://www.stefanmitterer.de/hochkalter-ueberschreitung-2012.html"
+   ],
+   "offen": "Linie und Grad geschätzt, heute kaum begangen",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOCHKALTER_BLAUEIS_AND_EAST_RIDGE",
+   "name": "Über das Blaueis und den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "Johann Grill (Kederbacher) mit E. Richter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II, Eis bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Blaueishütte",
+     "lat": 47.5838,
+     "lon": 12.8668,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Blaueis",
+     "lat": 47.576,
+     "lon": 12.8672,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Blaueis",
+     "lat": 47.5728,
+     "lon": 12.8682,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blaueisscharte",
+     "lat": 47.5712,
+     "lon": 12.869,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch das Kar",
+     "von_z": 1680,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    },
+    {
+     "name": "Blaueisgletscher",
+     "von_z": 2000,
+     "bis_z": 2230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    },
+    {
+     "name": "Steilstück und Randkluft",
+     "von_z": 2230,
+     "bis_z": 2390,
+     "baustein": "Randkluft",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 2390,
+     "bis_z": 2607,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de-academic.com/dic.nsf/dewiki/619666"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de-academic.com/dic.nsf/dewiki/619666",
+    "https://sebastian-steude.de/topos_hochkalter.html",
+    "https://www.stefanmitterer.de/hochkalter-ueberschreitung-2012.html"
+   ],
+   "offen": "Die Gletscherlage hat sich stark verändert. Punkte geschätzt",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKALTER_NORDWAND",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "P. Holl",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "III, 320 m",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Blaueis",
+     "lat": 47.5722,
+     "lon": 12.8665,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": 47.5711,
+     "lon": 12.8661,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 47.5702,
+     "lon": 12.8658,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatten",
+     "von_z": 2290,
+     "bis_z": 2390,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos_hochkalter.html"
+    },
+    {
+     "name": "Wandrisse",
+     "von_z": 2390,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos_hochkalter.html"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2500,
+     "bis_z": 2607,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos_hochkalter.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sebastian-steude.de/topos_hochkalter.html"
+   ],
+   "offen": "Nur eine Quelle. Punkte geschätzt",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHKALTER_BLAUEISUMRAHMUNG",
+   "name": "Blaueisumrahmung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "erstbegeher": "L. Bley, K. v. Kraus, H. Rüsch und E. v. Siemens",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "IV+, rund 4,2 km",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Blaueishütte",
+     "lat": 47.5838,
+     "lon": 12.8668,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schärtenspitze",
+     "lat": 47.5828,
+     "lon": 12.8757,
+     "z": 2153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbodenscharte",
+     "lat": 47.5775,
+     "lon": 12.8745,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blaueisspitze",
+     "lat": 47.5718,
+     "lon": 12.8712,
+     "z": 2481,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blaueisscharte",
+     "lat": 47.5712,
+     "lon": 12.869,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochkalter",
+     "lat": 47.56917,
+     "lon": 12.86556,
+     "z": 2607,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zur Schärtenspitze",
+     "von_z": 1680,
+     "bis_z": 2153,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos/hochkalter-blaueisumrahmung.html"
+    },
+    {
+     "name": "Abstieg zur Eisbodenscharte",
+     "von_z": 2153,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos/hochkalter-blaueisumrahmung.html"
+    },
+    {
+     "name": "Nordgrat der Blaueisspitze",
+     "von_z": 2050,
+     "bis_z": 2481,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos/hochkalter-blaueisumrahmung.html"
+    },
+    {
+     "name": "Gehgelände zur Scharte",
+     "von_z": 2481,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos/hochkalter-blaueisumrahmung.html"
+    },
+    {
+     "name": "Ostgrat zum höchsten Punkt",
+     "von_z": 2390,
+     "bis_z": 2607,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sebastian-steude.de/topos/hochkalter-blaueisumrahmung.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sebastian-steude.de/topos/hochkalter-blaueisumrahmung.html",
+    "https://www.stadler-markus.de/alpinklettern/berchtesgaden/kletterroute/blaueisumrahmung.html",
+    "https://www.krxln.de/2025/08/blaueisumrahmung-iv-t6.html"
+   ],
+   "offen": "Zwischen den Gipfeln geht es mehrmals runter. Punkte geschätzt",
+   "gesucht": [
+    "Hochkalter Blaueisumrahmung Ostgrat Ofentalschneid Blaueisspitze Erstbegehung Normalweg Schöner Fleck Erstbesteigung Jahr",
+    "Hochkalter Westwand Nordwand Klettertour Erstbegeher Blaueisspitze Schärtenspitze Kleinkalter Blaueiseisrinne Ofental Route Hochkalter Aufstieg",
+    "Hochkalter Erstbesteigung 1830 Kaltergraben Ofental Route Westflanke Hochkalter Nordwand Holl 1959 Ostgrat Kederbacher 1874 Kletterrouten Ofentalhörnl Südgrat"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
