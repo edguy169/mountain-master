@@ -176,7 +176,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Nordwand (Lage nur nach dem Raster, von der Finsteraarhornhütte) (`ROUTE_GROSS_WANNENHORN_NORTH_FACE`)
 - [x] Nesthorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_NESTHORN.json`
   - Westgrat von der Baltschiederklause (über die Baltschiederlicka und den Gredetschgletscher) (`ROUTE_NESTHORN_WEST_RIDGE`)
-- [ ] Trugberg, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_TRUGBERG.json`
+- [x] Trugberg, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_TRUGBERG.json`
   - Nordwestgrat vom Obers Mönchsjoch (von der Mönchsjochhütte) (`ROUTE_TRUGBERG_NORTH_RIDGE`)
   - Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte) (`MM_NEU_TRUGBERG_NORTHEAST_FACE`)
 - [ ] Gletscherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN.json`

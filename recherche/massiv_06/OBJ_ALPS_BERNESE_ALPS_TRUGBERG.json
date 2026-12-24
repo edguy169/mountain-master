@@ -304,8 +304,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS III (SAC Routenportal, Archiv, Jungfrau Region 2010); Fels bis III im Wechsel mit Firn (SummitPost, Nord-Süd-Überschreitung)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -475,9 +475,11 @@
    "quellen": [
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
     "https://Summitpost.org/trugberg/268842",
-    "https://www.mountain-forecast.com/peaks/Trugberg"
+    "https://www.mountain-forecast.com/peaks/Trugberg",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/trugberg-2039/hochtouren/",
+    "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1907-8943/"
    ],
-   "offen": "Belegt sind der Name und der Grad. Das SAC-Archiv führt den „Nordwestgrat“ mit ZS III (Jungfrau Region, 2010) und die „Überschreitung Nordwestgrat und Ostflanke“ mit ZS (Berner Alpen Auswahlführer 2013) und beschreibt den Grat als interessante Kletterstellen in gutem Fels im Wechsel mit schönen Firnstücken; SummitPost nennt eine Nord-Süd-Überschreitung über den Nordnordwestgrat mit Schnee, Eis und Fels (II bis III) von der Mönchsjochhütte, ohne Zeit. Jahr und Begeher der ersten Begehung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json („North Ridge“, 1905, „Jean-Pierre Gérard“, „gewürfelt“, Jahr „geschätzt“, erste Begehung 1930) ist nicht belegt; SummitPost nennt „Trugberg north ridge“ nur in einer Bildunterschrift, ich ordne ihn dem Nordwestgrat zu. Der Weg geht zwischendurch runter (Hütte zum Joch). Die Linie ist nach dem Raster geschätzt (Grat vom Obers Mönchsjoch zum Gipfel nach Südsüdost); Neigungen, Fels- und Eisanteile sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "offen": "Belegt sind der Name und der Grad. Das SAC-Archiv führt den „Nordwestgrat“ mit ZS III (Jungfrau Region, 2010) und die „Überschreitung Nordwestgrat und Ostflanke“ mit ZS (Berner Alpen Auswahlführer 2013) und beschreibt den Grat als interessante Kletterstellen in gutem Fels im Wechsel mit schönen Firnstücken; SummitPost nennt eine Nord-Süd-Überschreitung über den Nordnordwestgrat mit Schnee, Eis und Fels (II bis III) von der Mönchsjochhütte, ohne Zeit. Jahr und Begeher der ersten Begehung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json („North Ridge“, 1905, „Jean-Pierre Gérard“, „gewürfelt“, Jahr „geschätzt“, erste Begehung 1930) ist nicht belegt; SummitPost nennt „Trugberg north ridge“ nur in einer Bildunterschrift, ich ordne ihn dem Nordwestgrat zu. Der Weg geht zwischendurch runter (Hütte zum Joch). Die Linie ist nach dem Raster geschätzt (Grat vom Obers Mönchsjoch zum Gipfel nach Südsüdost); Neigungen, Fels- und Eisanteile sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen. Nachtrag 1963. Vor 1963: das Routenportal des SAC führt den Nordwestgrat als Normalroute, und Die Alpen berichten um 1907 von einer Begehung vom Ober Mönchsjoch über den Nordnordwestgrat.",
    "gesucht": [
     "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
     "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
@@ -487,9 +489,11 @@
     "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
     "Abruf https://Summitpost.org/trugberg/268842",
-    "Treffer https://www.mountain-forecast.com/peaks/Trugberg"
+    "Treffer https://www.mountain-forecast.com/peaks/Trugberg",
+    "Trugberg Erstbesteigung Route Nordwestgrat Mönchsjoch 1871",
+    "Trugberg Nordwestgrat vom Obern Mönchsjoch erste Begehung Die Alpen"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -892,9 +896,10 @@
    "stufe": "B",
    "quellen": [
     "https://www.hikr.org/tour/post41461.html",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/trugberg-2039/hochtouren/"
    ],
-   "offen": "Belegt ist der Verlauf nach einem hikr-Bericht (Jahr nicht genannt, Ende September, etwa eine Woche nach Schneefall): von der Hütte zum Obers Mönchsjoch, auf das Ewigschneefeld hinunter, bei etwa 3450 m rechts zur Nordostwand, Randkluft auf etwa 3500 m, dann Eis mit gleichmäßig etwa 50 bis 55 Grad (in der Quelle als Prozent geschrieben, ich lese Grad), 7 bis 8 Seillängen zu 60 m, die wahre Nordwand sei nur etwa 100 m lang, das Ganze eine viel längere Tour als die Mönch-Nordostwand (D). Abstieg laut hikr meist I bis II im losen Fels, dann eine steile Stelle III oder IV von 10 bis 15 m im Abseilen; hütte zu hütte rund 10 Stunden. Erstbegehung, Jahr und Grad stehen in keiner gelesenen Quelle; ob die Wand vor 1963 begangen wurde, ist offen. Der Weg geht zwischendurch runter (Hütte zum Joch, dann über das Ewigschneefeld hinunter). Die Lage der Linie ist nach dem Raster geschätzt; der Grad IV und die Anteile sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen.",
+   "offen": "Belegt ist der Verlauf nach einem hikr-Bericht (Jahr nicht genannt, Ende September, etwa eine Woche nach Schneefall): von der Hütte zum Obers Mönchsjoch, auf das Ewigschneefeld hinunter, bei etwa 3450 m rechts zur Nordostwand, Randkluft auf etwa 3500 m, dann Eis mit gleichmäßig etwa 50 bis 55 Grad (in der Quelle als Prozent geschrieben, ich lese Grad), 7 bis 8 Seillängen zu 60 m, die wahre Nordwand sei nur etwa 100 m lang, das Ganze eine viel längere Tour als die Mönch-Nordostwand (D). Abstieg laut hikr meist I bis II im losen Fels, dann eine steile Stelle III oder IV von 10 bis 15 m im Abseilen; hütte zu hütte rund 10 Stunden. Erstbegehung, Jahr und Grad stehen in keiner gelesenen Quelle; ob die Wand vor 1963 begangen wurde, ist offen. Der Weg geht zwischendurch runter (Hütte zum Joch, dann über das Ewigschneefeld hinunter). Die Lage der Linie ist nach dem Raster geschätzt; der Grad IV und die Anteile sind geschätzt. Die Punkte nahe dem Gipfel weichen bis zu 50 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfelgrat 100 bis 125 m zu niedrig (Raster 3808 bis 3833 m gegen 3932 m am Gipfelpunkt, höchste Zelle 3871 m), weil der Grat schmal ist. Die Quellen nennen den Gipfel mit 46,54722 / 8,01556 (Wikipedia) und 46,54635 / 8,01435 (SummitPost), die Koordinate der Massivliste liegt dazwischen. Nachtrag 1963. Zwei weitere Suchen zur Wand brachten nichts aus der Zeit vor 1963, auch das Routenportal des SAC führt sie nicht.",
    "gesucht": [
     "Trugberg 3932 Erstbesteigung Route Normalweg Nordgrat Schwierigkeit Jungfraujoch Mönchsjochhütte",
     "Trugberg Südwand Nordwand Ostgrat Westgrat Erstbegehung Trugberg Gletscherbruch Walliser Fiescherfirn",
@@ -903,7 +908,9 @@
     "Trugberg Westwandrippe Nordostwand Trugberg Erstbegehung Eis",
     "Trugberg Wikipedia deutsch Berg Berner Alpen Erstbesteigung 1871 Burckhardt Normalweg",
     "Abruf https://www.hikr.org/tour/post41461.html",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
+    "Trugberg Erstbesteigung Route Nordwestgrat Mönchsjoch 1871 Trugberg Nordostwand Erstbegehung",
+    "Trugberg Nordostwand Ewigschneefeld Erstbegehung Jahr"
    ],
    "vor_1963": null,
    "jahr_genau": "wahrscheinlich"
