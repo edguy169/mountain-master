@@ -743,7 +743,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 155.1 Warrumbungles (2 Ziele, 3 Einträge)
 
-- [ ] Crater Bluff (1090 m), 2, `recherche/massiv_122/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_CRATER_BLUFF.json`
+- [x] Crater Bluff (1090 m), 2, `recherche/massiv_122/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_CRATER_BLUFF.json`
 - [x] Belougery Spire (1200 m), 1, `recherche/massiv_122/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_BELOUGERY_SPIRE.json`
 
 ### Stück 50.1 Fiordland (3 Ziele, 4 Einträge)

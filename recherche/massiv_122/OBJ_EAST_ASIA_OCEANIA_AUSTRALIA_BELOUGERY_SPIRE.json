@@ -140,9 +140,9 @@
    "name": "Vertigo",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
+   "jahr": 1961,
+   "erstbegeher": "Roger McDonald, Alex Hromas",
+   "rang_bis_1962": 3,
    "frei_bis_1962": null,
    "grad_original": "Australisch 10, rund 100 m, 4 Seillängen",
    "grad_uiaa": "IV-",
@@ -233,13 +233,15 @@
    "stufe": "B",
    "quellen": [
     "http://sydneyclimbing.com/Belougery+Spire.html",
-    "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents"
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents",
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles"
    ],
-   "offen": "Jahr und Erstbegeher nicht gefunden, ob vor 1963 begangen ist offen. Lage und Höhen geschätzt.",
-   "vor_1963": false,
+   "offen": "Lage und Höhen geschätzt.",
+   "vor_1963": true,
    "gesucht": [
     "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_BELOUGERY_SPIRE_CAUCASUS_CORNER",
