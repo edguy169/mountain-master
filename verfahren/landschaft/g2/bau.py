@@ -433,6 +433,8 @@ class Massiv:
                 # leichte Abschnitte (Gletscher, Hang, Weg, hoechstens 2) suchen sich den leichtesten Weg ueber die Felder, eine gerade Linie liefe quer ueber jede Stufe
                 j0,j1=int(np.searchsorted(ende,i0+1e-6)),int(np.searchsorted(ende,i1-1e-6));q_=ab[min(j0,len(ab)-1):min(j1,len(ab)-1)+1]
                 leicht=gel or (suchen and max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_)<=2)
+                eng=leicht and not gel and math.hypot(x1-x0,y1-y0)<=190.      # die Punkte liegen schon dicht auf einem Weg, der dem Gelände folgt (wegpunkte.py): gerade verbinden, sonst sucht sich jedes Stück einen Umweg um ein Wandnetz
+                leicht&=not eng
                 m=max(2,int(math.sqrt((x1-x0)**2+(y1-y0)**2+(z1-z0)**2)/6));lauf=[]
                 for q in range(m+1):
                     x,y,z=x0+(x1-x0)*q/m,y0+(y1-y0)*q/m,z0+(z1-z0)*q/m
@@ -453,7 +455,7 @@ class Massiv:
                             t_=ta+(tb-ta)*n_/max(len(st_)-1,1);S['ket'].append(f);S['tk'].append(t_);S['lin'].append((float(F['x'][f]),float(F['y'][f]),float(F['z'][f])));S['tl'].append(t_);S['net'].append(None)
                     else:
                         for q,x,y,z in L_:
-                            f,o,nu_=punkt(x,y,z,False)
+                            f,o,nu_=punkt(x,y,z,eng)
                             if f<0:continue
                             if not S['ket']:S['ket'].append(f);S['tk'].append(tt(q))
                             elif S['ket'][-1]!=f:
@@ -1261,6 +1263,7 @@ class Massiv:
             for q in s.K.get('abschnitt_korrektur',[]):      # Abschnitte, die nicht zum Gelände passen (Konfig, mit Grund)
                 for D in s._rech:
                     for r in D['routen']:
+                        if r['id']==q['route']:r.update(q.get('route_setze',{}))
                         for a in r['abschnitte']:
                             if r['id']==q['route'] and a['name'].startswith(q['abschnitt']):a.update(q['setze'])
             f_=os.path.join(H,'wegpunkte_%02d.json'%int(s.K.get('konfig_nr',s.K['nr'])%9000))

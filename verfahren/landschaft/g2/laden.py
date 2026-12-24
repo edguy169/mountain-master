@@ -1,8 +1,14 @@
 """Schritt 1: Rohdaten eines Massivs laden und als Raster in ~/mm_arbeit/NN/ ablegen."""
 import sys,os,json,math,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
+def konfigdatei(nr):
+    f=os.path.join(H,'..','..','konfig','massiv_%02d.json'%int(nr))
+    if not os.environ.get('MM_PROBE'):return f
+    p=os.path.join(H,'..','..','konfig','massiv_%d.json'%(9000+int(nr)))      # Probe: eigene Kopie, damit die Wandwerte der Probe nicht in die echte Konfig kommen (wird nicht hochgeladen)
+    if not os.path.exists(p) or os.path.getmtime(p)<os.path.getmtime(f):open(p,'w',encoding='utf8').write(open(f,encoding='utf8').read())
+    return p
 def konfig(nr):
-    K=json.load(open(os.path.join(H,'..','..','konfig','massiv_%02d.json'%int(nr)),encoding='utf8'))
+    K=json.load(open(konfigdatei(nr),encoding='utf8'))
     if os.environ.get('MM_PROBE'):K['ordner']='probe_'+os.environ['MM_PROBE'];K['nr']=9000+int(nr)      # kleiner Ausschnitt zum Ausprobieren (ausschnitt.py), eigener Arbeits- und Ausgabeordner
     return K
 def arbeit(nr):

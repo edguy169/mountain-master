@@ -5,7 +5,7 @@ damit Steinschlag, Wandnetze und Kanten an der Grenze stimmen. Lawinen, Eisschla
 import sys,os,json,glob,pickle,math,numpy as np
 from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
-from laden import konfig,arbeit
+from laden import konfig,arbeit,konfigdatei
 def einheiten(nr,prom=250,klein=30.,gross=110.):
     import grenze
     from skimage.segmentation import watershed
@@ -135,7 +135,7 @@ def wandwerte(nr):
     von unten bis oben durch eine Wand und ist leichter als der nach der Steilheit geschätzte Vergleichswert, ist sie nach REGELN Abschnitt 8 Punkt 10 der Vergleichswert.
     Er kommt mit Grund in die Konfig (leichteste_frei, dafür ist sie da). Rückgabe: Einheiten, deren Sperren danach neu gerechnet werden müssen"""
     import re
-    A=arbeit(nr);kf=os.path.join(H,'..','..','konfig','massiv_%02d.json'%int(nr));K=json.load(open(kf,encoding='utf8'));fr=K.setdefault('leichteste_frei',{});gr=K.setdefault('leichteste_frei_grund',{});netz=K.get('leichteste_frei_netz',{});alt=json.dumps(netz,sort_keys=True)
+    A=arbeit(nr);kf=konfigdatei(nr);K=json.load(open(kf,encoding='utf8'));fr=K.setdefault('leichteste_frei',{});gr=K.setdefault('leichteste_frei_grund',{});netz=K.get('leichteste_frei_netz',{});alt=json.dumps(netz,sort_keys=True)
     neu={};namen={};offen=[]
     for e in range(1,len(json.load(open(A+'einheiten.json')))+1):
         E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));F=E['F'];Wg=np.maximum(F['fels'],F['eis']);namen_e={}
@@ -376,7 +376,7 @@ def zusammen(nr,nur=None):
     gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=sn in geb_,felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
     print('Randfelder',len(rf),'je Nachbarstueck',np.bincount(wer,minlength=len(nb)+1).tolist(),flush=True)
     # 4. Nebengipfel (P215)
-    z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
+    z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')];hp=[q for q in ((*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']) if 0<=q[0]<nx*res and 0<=q[1]<ny*res]
     NGL=NG.finden(z,res,drin&(G>=0),nam,hp);ng_out=[]
     for r in NGL:
         f=int(G[r['i'],r['j']]);la_,lo_=welt(r['x'],r['y']);orte.append(dict(art='gipfel',name=r['name'],x=round(r['x'],1),y=round(r['y'],1),z=round(r['z']),feld=f,hoehe_echt=round(r['z']),hoehe_modell=round(float(F['zmax'][f])),baujahr=None,lager=None,quelle='Höhengitter, Name OpenStreetMap' if r['benannt'] else 'Höhengitter',herkunft='belegt',nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],hoehe_karte=r['hoehe_karte']))

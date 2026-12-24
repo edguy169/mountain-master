@@ -48,7 +48,7 @@ def finde(G,L,name,la,lo,z):
         i,j=G.ij(a,o)
         if not(5<i<G.z.shape[0]-5 and 5<j<G.z.shape[1]-5):continue
         i0,j0=G.ij(la,lo);d=math.hypot(i-i0,j-j0)*G.r;dz=abs(float(G.z[i-2:i+3,j-2:j+3].max() if art=='gipfel' else G.z[i,j])-z)
-        if d>2500 or dz>60:continue
+        if d>(6000 if typ==('huette',) and q==w else 2500) or dz>60:continue      # eine Hütte mit genau diesem Namen gilt auch, wenn die Lage in der Recherche weit daneben liegt
         k=d+dz*8-len(q)*200
         if best is None or k<best[0]:best=(k,a,o,n,d,dz)
     return best

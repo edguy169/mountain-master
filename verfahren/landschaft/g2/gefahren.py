@@ -52,7 +52,7 @@ def rechnen(nr):
         h,w=a.shape[0]//k*k,a.shape[1]//k*k;return f(np.asarray(a[:h,:w]).reshape(h//k,k,w//k,k),axis=(1,3))
     # ---------- 25 m ----------
     k=int(round(25./res));C=float(k*res);z=grob(z5,k).astype('f4');eis=(grob(e5,k)>.5) if e5 is not None else np.zeros(z.shape,bool);h,w=z.shape;gy,gx=np.gradient(z,C);s=np.degrees(np.arctan(np.hypot(gx,gy)));asp=np.degrees(np.arctan2(-gx,gy))%360
-    schnee=(z>K.get('baumgrenze',2000)-300)|eis;yy,xx=np.indices(z.shape);n=int(SEITE/C);m=(s>=30)&(s<=55)&schnee&~wald(A,z5.shape,k,z.shape)
+    schnee=(z>K.get('baumgrenze',2000)-300)|eis;yy,xx=np.indices(z.shape);n=int(SEITE/C);m=(s>=30)&(s<=55)&schnee&~(wald(A,z5.shape,k,z.shape)&(z<K.get('baumgrenze',9999)+100))
     zs,zc,ks=zonen(np.where(m,((yy//n)*100000+(xx//n))*10+((asp+45)//90%4).astype(np.int64),-1),24)      # ab 1,5 ha
     nz=len(zs)-1;zid=np.zeros(z.size,np.uint32);zid[zc]=np.repeat(np.arange(1,nz+1),np.diff(zs)).astype(np.uint32);zri=(ks%10).astype(int);zbit=(1<<(zri*2)).astype('u1')      # Nord, Ost, Süd, West als Bit 0, 2, 4, 6
     N=np.zeros((4,h,w),np.uint16);RI=np.zeros((h,w),'u1');wand=((s>=60)&~eis).astype('u1');zwand=np.zeros(nz,'u1')

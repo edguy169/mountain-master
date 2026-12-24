@@ -234,10 +234,11 @@
   },
   {
    "name": "Schwarzhorn (Corno Nero)",
-   "lat": 45.9155,
-   "lon": 7.869,
+   "lat": 45.914971,
+   "lon": 7.8619768,
    "z": 4321,
-   "id": "NEU|Walliser Alpen|Schwarzhorn (Corno Nero)"
+   "id": "NEU|Walliser Alpen|Schwarzhorn (Corno Nero)",
+   "grund": "Lage und Höhe nach OpenStreetMap, die Massivliste lag daneben"
   },
   {
    "name": "Lenzspitze",
@@ -332,10 +333,11 @@
   },
   {
    "name": "Östliches Breithorn",
-   "lat": 45.939,
-   "lon": 7.764,
-   "z": 4138,
-   "id": "NEU|Walliser Alpen|Östliches Breithorn"
+   "lat": 45.9374994,
+   "lon": 7.76711,
+   "z": 4139,
+   "id": "NEU|Walliser Alpen|Östliches Breithorn",
+   "grund": "Lage und Höhe nach OpenStreetMap, die Massivliste lag daneben"
   },
   {
    "name": "Breithorn, Gendarm",
@@ -346,10 +348,11 @@
   },
   {
    "name": "Pollux",
-   "lat": 45.93333,
-   "lon": 7.78333,
-   "z": 4089,
-   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX"
+   "lat": 45.9278079,
+   "lon": 7.7853104,
+   "z": 4092,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX",
+   "grund": "Lage und Höhe nach OpenStreetMap, die Massivliste lag daneben"
   },
   {
    "name": "Breithorn, Roccia Nera",
@@ -416,10 +419,11 @@
   },
   {
    "name": "L'Évêque",
-   "lat": 45.96444,
-   "lon": 7.50278,
-   "z": 3738,
-   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE"
+   "lat": 45.9644075,
+   "lon": 7.5027502,
+   "z": 3716,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE",
+   "grund": "Lage und Höhe nach OpenStreetMap, die Massivliste lag daneben"
   },
   {
    "name": "Aiguille de la Tsa",
@@ -681,6 +685,28 @@
    "lat": 46.063,
    "lon": 7.33,
    "art": "pass"
+  }
+ ],
+ "wegpunkte_korrektur": [
+  {
+   "name": "Frühstücksplatz",
+   "z": 3916,
+   "lat": 46.09975,
+   "lon": 7.729,
+   "grund": "Liegt auf dem Ostgrat des Weisshorns, die Recherche hatte ihn auf der geraden Linie zur Hütte in der Südostflanke"
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+   "abschnitt": "Mittlere Wand",
+   "setze": {
+    "eis": 6
+   },
+   "route_setze": {
+    "wert_eis": 6
+   },
+   "grund": "Konzept, Vergleich mit echten Routen: Matterhorn-Nordwand V und bis WI4+, also Fels 5 und Eis 6. WI4 und um 80 Grad ist nach der Umrechnung Eis 6"
   }
  ]
 }
