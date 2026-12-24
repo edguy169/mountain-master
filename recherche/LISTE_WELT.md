@@ -192,7 +192,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 140.1 Himachal Himalaya, Hanuman Tibba (1 Ziele, 2 Einträge)
 
-- [ ] Hanuman Tibba (5982 m), 2, `recherche/massiv_109/OBJ_HIMALAYA_HIMACHAL_HIMALAYA_HANUMAN_TIBBA.json`
+- [x] Hanuman Tibba (5982 m), 2, `recherche/massiv_109/OBJ_HIMALAYA_HIMACHAL_HIMALAYA_HANUMAN_TIBBA.json`
 
 ## Block M5 Asien 2 (Phase 2: 7 Stücke, 29 Ziele, 63 Einträge)
 

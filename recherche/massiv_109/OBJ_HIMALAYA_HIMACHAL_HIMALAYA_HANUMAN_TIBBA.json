@@ -1,0 +1,975 @@
+{
+ "ziel": "OBJ_HIMALAYA_HIMACHAL_HIMALAYA_HANUMAN_TIBBA",
+ "name": "Hanuman Tibba",
+ "hoehe": 5982,
+ "lat": 32.34152,
+ "lon": 77.04027,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hanuman Tibba",
+   "lat": 32.34152,
+   "lon": 77.04027,
+   "z": 5982,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Hanuman_Tibba"
+  },
+  {
+   "art": "scharte",
+   "name": "Solang-Pass (Bruce-Pass)",
+   "lat": 32.35451,
+   "lon": 77.04724,
+   "z": 4970,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+  },
+  {
+   "art": "scharte",
+   "name": "Tentu-Pass",
+   "lat": 32.3359,
+   "lon": 77.07141,
+   "z": 4725,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Beas Kund",
+   "lat": 32.36007,
+   "lon": 77.09002,
+   "z": 3555,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HANUMAN_TIBBA_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Südgrat über den Solang-Pass (1912)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Heinrich Fuhrer und ein Gurkha-Soldat, 23. Juni 1912",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Schnee, Eis und leichter Fels",
+   "grad_uiaa": "Eis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Beas Kund",
+     "lat": 32.36007,
+     "lon": 77.09002,
+     "z": 3555,
+     "genau": "ca"
+    },
+    {
+     "name": "Solang-Pass (Bruce-Pass)",
+     "lat": 32.35451,
+     "lon": 77.04724,
+     "z": 4970,
+     "genau": "ca"
+    },
+    {
+     "name": "Querung der Westseite",
+     "lat": 32.336,
+     "lon": 77.033,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 32.33757,
+     "lon": 77.04197,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hanuman Tibba",
+     "lat": 32.34152,
+     "lon": 77.04027,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Solang-Tal zum Pass",
+     "von_z": 3555,
+     "bis_z": 4970,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+    },
+    {
+     "name": "Querung nach Süden",
+     "von_z": 4970,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Flanke zum Südgrat",
+     "von_z": 5100,
+     "bis_z": 5510,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Südgrat zum Gipfel",
+     "von_z": 5510,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196740400/Asia-India-Punjab-Hanuman-Tibba-or-Bruces-Solang-Weisshorn",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%20303-305%20Expeditions.pdf",
+    "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+   ],
+   "offen": "Im alten Stand Südwestgrat 1955. Die Quellen sagen Südgrat oder Südwand, über die Westseite herum. Amerikaner gingen 1971 ähnlich von Westen.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-himachal-pradesh-hanuman-tibba/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HANUMAN_TIBBA_NORTH_FACE",
+   "name": "Nordwand (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis 60 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 32.34979,
+     "lon": 77.04391,
+     "z": 5215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Mitte",
+     "lat": 32.3459,
+     "lon": 77.04169,
+     "z": 5470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 32.34368,
+     "lon": 77.04113,
+     "z": 5750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 5215,
+     "bis_z": 5470,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5470,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
+    "https://publications.americanalpineclub.org/articles/12196740400/Asia-India-Punjab-Hanuman-Tibba-or-Bruces-Solang-Weisshorn"
+   ],
+   "offen": "Im alten Stand 1965. Keine Quelle gefunden. Laut AAJ war 1966 erst die zweite Besteigung, 1965 ist also nicht möglich.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
+    "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-himachal-pradesh-hanuman-tibba/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_HANUMAN_TIBBA_SUEDOSTGRAT",
+   "name": "Südostgrat über den Tentu-Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Rinne 50 Grad, Gipfelhang 45 Grad",
+   "grad_uiaa": "Eis 50 Grad",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Beas Kund",
+     "lat": 32.36007,
+     "lon": 77.09002,
+     "z": 3555,
+     "genau": "ca"
+    },
+    {
+     "name": "Tentu-Pass",
+     "lat": 32.3359,
+     "lon": 77.07141,
+     "z": 4725,
+     "genau": "ca"
+    },
+    {
+     "name": "Hochlager am Wandfuß",
+     "lat": 32.33396,
+     "lon": 77.04697,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 32.33757,
+     "lon": 77.04669,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hanuman Tibba",
+     "lat": 32.34152,
+     "lon": 77.04027,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne zum Pass",
+     "von_z": 3555,
+     "bis_z": 4725,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4725,
+     "bis_z": 5120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Südostgrat unten",
+     "von_z": 5120,
+     "bis_z": 5420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Südostgrat und Gipfelhang",
+     "von_z": 5420,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+   ],
+   "offen": "Heute oft begangener Weg laut Reisebericht. Jahr der Erstbegehung nicht gefunden.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba",
+    "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_HANUMAN_TIBBA_SUEDWAND_OSTGRAT",
+   "name": "Südwand und Ostgrat (1966)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "R. G. Pettigrew, Pasang Lakpha, Rinzing, Ang Nima, 3. Juni 1966",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Eisbrüche und drei Felsaufschwünge",
+   "grad_uiaa": "Fels III, Eis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Manalsu-Tal",
+     "lat": 32.31,
+     "lon": 77.075,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über den Moränen",
+     "lat": 32.32,
+     "lon": 77.065,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter dem Eisbruch",
+     "lat": 32.32812,
+     "lon": 77.05113,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstufen der Südwand",
+     "lat": 32.33396,
+     "lon": 77.04697,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Ostgrat",
+     "lat": 32.34035,
+     "lon": 77.04641,
+     "z": 5575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Felsaufschwünge",
+     "lat": 32.34118,
+     "lon": 77.04224,
+     "z": 5765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hanuman Tibba",
+     "lat": 32.34152,
+     "lon": 77.04027,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen",
+     "von_z": 3505,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Rinne und Firnfelder",
+     "von_z": 4450,
+     "bis_z": 4880,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Unterer Eisbruch",
+     "von_z": 4880,
+     "bis_z": 5120,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Eisstufen und Querung zum Grat",
+     "von_z": 5120,
+     "bis_z": 5575,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Ostgrat mit Schrund",
+     "von_z": 5575,
+     "bis_z": 5765,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    },
+    {
+     "name": "Felsaufschwünge und Gipfelwechte",
+     "von_z": 5765,
+     "bis_z": 5982,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
+    "https://publications.americanalpineclub.org/articles/12196740400/Asia-India-Punjab-Hanuman-Tibba-or-Bruces-Solang-Weisshorn",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%20303-305%20Expeditions.pdf"
+   ],
+   "offen": "Zweite Besteigung des Berges. Ein Schneebrett riss die Seilschaft mit, danach Ausweichen auf den Ostgrat.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-himachal-pradesh-hanuman-tibba/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HANUMAN_TIBBA_NORDGRAT",
+   "name": "Nordgrat (Italiener 1970)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Rabbi, Re, China, Campiglia, Wangyal, 20. Oktober 1970",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV im Mixed-Gelände, darüber steile Eisgrate",
+   "grad_uiaa": "Fels IV, Eis 55 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Beas Kund",
+     "lat": 32.36007,
+     "lon": 77.09002,
+     "z": 3555,
+     "genau": "ca"
+    },
+    {
+     "name": "Solang-Pass (Bruce-Pass)",
+     "lat": 32.35451,
+     "lon": 77.04724,
+     "z": 4970,
+     "genau": "ca"
+    },
+    {
+     "name": "Biwakhöhle unter der Wechte",
+     "lat": 32.34368,
+     "lon": 77.04113,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hanuman Tibba",
+     "lat": 32.34152,
+     "lon": 77.04027,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Solang-Tal zum Pass",
+     "von_z": 3555,
+     "bis_z": 4970,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+    },
+    {
+     "name": "Felsiger Gratteil",
+     "von_z": 4970,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+    },
+    {
+     "name": "Langer dünner Eisgrat",
+     "von_z": 5750,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/31/25/punjab-1970/"
+   ],
+   "offen": "Biwak im Schneeloch bei 5750 m.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HANUMAN_TIBBA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Rinne 50 Grad, Gipfelhang 45 Grad",
+   "grad_uiaa": "Eis 50 Grad",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Beas Kund",
+     "lat": 32.36007,
+     "lon": 77.09002,
+     "z": 3555,
+     "genau": "ca"
+    },
+    {
+     "name": "Tentu-Pass",
+     "lat": 32.3359,
+     "lon": 77.07141,
+     "z": 4725,
+     "genau": "ca"
+    },
+    {
+     "name": "Hochlager am Wandfuß",
+     "lat": 32.33396,
+     "lon": 77.04697,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 32.33757,
+     "lon": 77.04669,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hanuman Tibba",
+     "lat": 32.34152,
+     "lon": 77.04027,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne zum Pass",
+     "von_z": 3555,
+     "bis_z": 4725,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4725,
+     "bis_z": 5120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Südostgrat unten",
+     "von_z": 5120,
+     "bis_z": 5420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Südostgrat und Gipfelhang",
+     "von_z": 5420,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+   ],
+   "offen": "Üblicher heutiger Weg.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba",
+    "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "gleich_wie": "MM_NEU_HANUMAN_TIBBA_SUEDOSTGRAT"
+  },
+  {
+   "id": "MM_NEU_HANUMAN_TIBBA_ABSTIEG",
+   "name": "Üblicher Abstieg: Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; Rinne 50 Grad, Gipfelhang 45 Grad",
+   "grad_uiaa": "Eis 50 Grad",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Beas Kund",
+     "lat": 32.36007,
+     "lon": 77.09002,
+     "z": 3555,
+     "genau": "ca"
+    },
+    {
+     "name": "Tentu-Pass",
+     "lat": 32.3359,
+     "lon": 77.07141,
+     "z": 4725,
+     "genau": "ca"
+    },
+    {
+     "name": "Hochlager am Wandfuß",
+     "lat": 32.33396,
+     "lon": 77.04697,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 32.33757,
+     "lon": 77.04669,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hanuman Tibba",
+     "lat": 32.34152,
+     "lon": 77.04027,
+     "z": 5982,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne zum Pass",
+     "von_z": 3555,
+     "bis_z": 4725,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4725,
+     "bis_z": 5120,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Südostgrat unten",
+     "von_z": 5120,
+     "bis_z": 5420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    },
+    {
+     "name": "Südostgrat und Gipfelhang",
+     "von_z": 5420,
+     "bis_z": 5982,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba"
+   ],
+   "offen": "Die Italiener stiegen 1970 über die Südostseite ab. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
+    "Hanuman Tibba north face expedition Himalayan Journal new route",
+    "Hanuman Tibba first winter ascent OR north face 1965 Japanese OR British ascent",
+    "Abruf https://www.outlooktraveller.com/experiences/adventure/himachal-pradesh-climbing-hanuman-tibba",
+    "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
+    "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "gleich_wie": "MM_NEU_HANUMAN_TIBBA_SUEDOSTGRAT"
+  }
+ ]
+}
