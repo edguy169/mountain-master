@@ -92,7 +92,7 @@ Was in der Konfig steht, geht vor. Zwei zugleich: `"landschaft": ["grob","vulkan
 
 | Bereich | Schalter |
 |---|---|
-| Höhenquellen | `hoehen`: Name oder Liste, die beste zuerst, jede weitere füllt Lücken. Vorhanden: Dateien in `quellen/`. `hoehen_schieben` (Quellen, die um Meter daneben liegen), `hoehen_name`, `hma_kacheln` |
+| Höhenquellen | `hoehen`: Name oder Liste, die beste zuerst, jede weitere füllt Lücken. Vorhanden: Dateien in `quellen/`. `hoehen_schieben` (Quellen, die um Meter daneben liegen), `quelle_ohne` (`{"arktis":[[Süd,West,Nord,Ost]]}`, dort ist die Quelle kaputt und die nächste füllt), `hoehen_name`, `hma_kacheln` |
 | Höhen putzen | `ausreisser_m`, `ausreisser_klein_m`, `luecke_glatt`, `ersatz` (ASTER, Schlüssel nötig), `loecher`, `usgs_vorrang` |
 | Höhen nachformen | `wandform` (senkrechte Wände aus 30 m, mit `nur`: `"routen"` oder Liste [Breite, Länge, m], `schonen`), `tuerme` und `turm_muster` (Nadeln mit `profil`), `grat_nachformen` (mit `rau`), `gipfel_heben`, `gipfel_dazu`, `gipfel_anheben`, `spitzen_kappe`, `formen` (Krater, Vulkanwände) |
 | Grenze | ohne Angabe selbst gerechnet. `grenze_prom`, `selbstaendig_ab`, `selbstaendig_aussen`, `ziel_nah_m`, `hulle_spiel_m`, `rest_km2`, `grob_rand`, `kasten_rand_m`, `grenze_dazu`, `grenze_aussen` (Punkte), `grenze_linien` (Schnitte), `grenze_linie` (rundherum), `grenze_punkte`, `grenze_ring`, `grenze` (`umriss`, `kasten`, `prom`, `dazu`, `weg`, `vorland_z`, `glatt_m`), `grenzen` ohne `kachel_km` = genau dieser Kasten |

@@ -72,7 +72,14 @@ def hoehen(K,A,B,ziel,form,res,dom=None):
                 g=max(1,int(round(40/res)));k=fehlt[::g,::g];k=ndi.binary_dilation(k,iterations=10);bereich=np.kron(k,np.ones((g,g),bool))[:form[0],:form[1]]
                 if da is not None:bereich&=da
             p=inspect.signature(M.hoehen).parameters;zu={k:v for k,v in (('K',K),('A',A)) if k in p};a=M.hoehen(B,K['epsg'],ziel,form,res,bereich,**zu);np.save(f+'.teil.npy',a.astype('f4'));os.replace(f+'.teil.npy',f);del a
-        a=np.load(f,mmap_mode='r');deckt=float(np.isfinite(a)[da].mean() if da is not None else np.isfinite(a).mean());st={}
+        a=np.load(f,mmap_mode='r')
+        if (K.get('quelle_ohne') or {}).get(name):      # Kästen [Süd, West, Nord, Ost], in denen diese Quelle falsch ist (kaputte Flicken im ArcticDEM oder im Alaska-Radar). Dort füllt die nächste, die Naht wird angeglichen
+            from pyproj import Transformer
+            T=Transformer.from_crs(4326,K['epsg'],always_xy=True);a=np.array(a)
+            for s_,w_,n_,e_ in K['quelle_ohne'][name]:
+                E=[T.transform(lo,la) for la in (s_,n_) for lo in (w_,e_)];j0,j1=[int((v-ziel.c)/res) for v in (min(e[0] for e in E),max(e[0] for e in E))];i0,i1=[int((ziel.f-v)/res) for v in (max(e[1] for e in E),min(e[1] for e in E))];a[max(i0,0):max(i1,0),max(j0,0):max(j1,0)]=np.nan
+            print('Höhen aus',name,'in',len(K['quelle_ohne'][name]),'Kästen ausgelassen',flush=True)
+        deckt=float(np.isfinite(a)[da].mean() if da is not None else np.isfinite(a).mean());st={}
         if z is None:z=np.array(a);q[np.isfinite(z)]=n
         else:
             if name in K.get('hoehen_schieben',[]):a=schieben(np.array(a),*verschiebung(z,np.array(a),name,res),res)      # ältere Laserdaten liegen manchmal um Meter daneben
