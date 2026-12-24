@@ -1,0 +1,1707 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_DEVI",
+ "name": "Nanda Devi",
+ "hoehe": 7816,
+ "lat": 30.3739,
+ "lon": 79.9708,
+ "gestein": [
+  {
+   "was": "Unterer Südgrat (Coxcomb)",
+   "gestein": "bröckelnder gelber Fels, Schiefer",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+  },
+  {
+   "was": "Oberer Südgrat",
+   "gestein": "harter Quarzit",
+   "fest": "fest",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+  },
+  {
+   "was": "Nordpfeiler unter Lager 4",
+   "gestein": "Quarzit, fast senkrecht",
+   "fest": "fest",
+   "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nanda Devi",
+   "lat": 30.3759,
+   "lon": 79.9702,
+   "z": 7816,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151914"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nanda Devi East",
+   "lat": 30.3648,
+   "lon": 79.9964,
+   "z": 7434,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sunanda_Devi"
+  },
+  {
+   "art": "scharte",
+   "name": "Longstaff Col",
+   "lat": 30.3388,
+   "lon": 79.9979,
+   "z": 5910,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Sarson Patal",
+   "lat": 30.418,
+   "lon": 79.92,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1936",
+   "lat": 30.348,
+   "lon": 79.97,
+   "z": 5180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 Nordwestseite",
+   "lat": 30.39,
+   "lon": 79.962,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+  },
+  {
+   "art": "lager",
+   "name": "Schneeschulter Südostgrat Ostgipfel",
+   "lat": 30.353,
+   "lon": 79.998,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NANDA_DEVI_SOUTH_RIDGE_ORIGINAL_ROUTE",
+   "name": "Südgrat (Coxcomb), Erstbesteigung 1936",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Bill Tilman und Noel Odell (britisch-amerikanische Expedition), 29. August 1936",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "technischer Fels, Schnee und Eis; kein Grad im Bericht; Schneegrat 40 bis 45 Grad",
+   "grad_uiaa": "Fels III, Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Südostgletscher",
+     "lat": 30.348,
+     "lon": 79.97,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am oberen Coxcomb-Grat",
+     "lat": 30.3549,
+     "lon": 79.9685,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (Gîte) auf schmaler Felsplatte",
+     "lat": 30.3591,
+     "lon": 79.9655,
+     "z": 6220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Fuß des Schneesattels",
+     "lat": 30.3626,
+     "lon": 79.965,
+     "z": 6460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak",
+     "lat": 30.3695,
+     "lon": 79.9668,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband mit Zelten",
+     "lat": 30.371,
+     "lon": 79.9683,
+     "z": 7315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Coxcomb-Grat mit bröckelndem gelbem Fels, dann steilerer Fels und Schnee",
+     "von_z": 5180,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Loser, morscher Fels, dann Schnee mit Wechten",
+     "von_z": 5850,
+     "bis_z": 6220,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Schmaler steiler Schneegrat, 40 bis 45 Grad",
+     "von_z": 6220,
+     "bis_z": 6460,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Grat und Schneesattel, Felskamin und kurze steile Rinne",
+     "von_z": 6460,
+     "bis_z": 7315,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Gratstück aus hartem Quarzit zur Schneekuppe und breiten Schneeterrasse",
+     "von_z": 7315,
+     "bis_z": 7650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Gipfelwand aus Schnee und Fels, Schneerinne die unter den Kletterern abging",
+     "von_z": 7650,
+     "bis_z": 7816,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=151914",
+    "https://en.wikipedia.org/wiki/Sunanda_Devi",
+    "https://en.wikipedia.com/wiki/British-American_Himalayan_Expedition"
+   ],
+   "offen": "Die Quellen nennen die Linie Südgrat, Südostgrat oder Südwestgrat; gemeint ist dieselbe Route. Lagerhöhen aus Tilmans Vortrag (Fuß umgerechnet). Höhe von Lager 4 nicht genannt. Koordinaten am Höhenraster geschätzt. Grad geschätzt. Rang 2: Expedition mit Trägern und Lagern, ohne feste Seile im Bericht (Einordnung geschätzt). SummitPost führt für 1977 eine britisch-amerikanische Begehung unter Südwand; ein eigener Verlauf dazu wurde nicht gefunden.",
+   "gesucht": [
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Nanda Devi East northeast ridge OR south ridge 1939 Polish first ascent Longstaff Col route 1975 French 1981 Indian army south face",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NANDA_DEVI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Bill Tilman und Noel Odell (britisch-amerikanische Expedition), 29. August 1936",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "technischer Fels, Schnee und Eis; kein Grad im Bericht; Schneegrat 40 bis 45 Grad",
+   "grad_uiaa": "Fels III, Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Südostgletscher",
+     "lat": 30.348,
+     "lon": 79.97,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am oberen Coxcomb-Grat",
+     "lat": 30.3549,
+     "lon": 79.9685,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (Gîte) auf schmaler Felsplatte",
+     "lat": 30.3591,
+     "lon": 79.9655,
+     "z": 6220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Fuß des Schneesattels",
+     "lat": 30.3626,
+     "lon": 79.965,
+     "z": 6460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak",
+     "lat": 30.3695,
+     "lon": 79.9668,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband mit Zelten",
+     "lat": 30.371,
+     "lon": 79.9683,
+     "z": 7315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Coxcomb-Grat mit bröckelndem gelbem Fels, dann steilerer Fels und Schnee",
+     "von_z": 5180,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Loser, morscher Fels, dann Schnee mit Wechten",
+     "von_z": 5850,
+     "bis_z": 6220,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Schmaler steiler Schneegrat, 40 bis 45 Grad",
+     "von_z": 6220,
+     "bis_z": 6460,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Grat und Schneesattel, Felskamin und kurze steile Rinne",
+     "von_z": 6460,
+     "bis_z": 7315,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Gratstück aus hartem Quarzit zur Schneekuppe und breiten Schneeterrasse",
+     "von_z": 7315,
+     "bis_z": 7650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Gipfelwand aus Schnee und Fels, Schneerinne die unter den Kletterern abging",
+     "von_z": 7650,
+     "bis_z": 7816,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=151914",
+    "https://en.wikipedia.org/wiki/Sunanda_Devi",
+    "https://en.wikipedia.com/wiki/British-American_Himalayan_Expedition"
+   ],
+   "offen": "Wikipedia nennt den Südgrat den leichtesten Weg. Gleiche Linie wie die Erstbesteigung.",
+   "gesucht": [
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Nanda Devi East northeast ridge OR south ridge 1939 Polish first ascent Longstaff Col route 1975 French 1981 Indian army south face",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NANDA_DEVI_SOUTH_RIDGE_ORIGINAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_NANDA_DEVI_ABSTIEG",
+   "name": "Üblicher Abstieg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Bill Tilman und Noel Odell (britisch-amerikanische Expedition), 29. August 1936",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "technischer Fels, Schnee und Eis; kein Grad im Bericht; Schneegrat 40 bis 45 Grad",
+   "grad_uiaa": "Fels III, Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager über dem Südostgletscher",
+     "lat": 30.348,
+     "lon": 79.97,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am oberen Coxcomb-Grat",
+     "lat": 30.3549,
+     "lon": 79.9685,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (Gîte) auf schmaler Felsplatte",
+     "lat": 30.3591,
+     "lon": 79.9655,
+     "z": 6220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Fuß des Schneesattels",
+     "lat": 30.3626,
+     "lon": 79.965,
+     "z": 6460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak",
+     "lat": 30.3695,
+     "lon": 79.9668,
+     "z": 7160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband mit Zelten",
+     "lat": 30.371,
+     "lon": 79.9683,
+     "z": 7315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Coxcomb-Grat mit bröckelndem gelbem Fels, dann steilerer Fels und Schnee",
+     "von_z": 5180,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Loser, morscher Fels, dann Schnee mit Wechten",
+     "von_z": 5850,
+     "bis_z": 6220,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Schmaler steiler Schneegrat, 40 bis 45 Grad",
+     "von_z": 6220,
+     "bis_z": 6460,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Grat und Schneesattel, Felskamin und kurze steile Rinne",
+     "von_z": 6460,
+     "bis_z": 7315,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Gratstück aus hartem Quarzit zur Schneekuppe und breiten Schneeterrasse",
+     "von_z": 7315,
+     "bis_z": 7650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Gipfelwand aus Schnee und Fels, Schneerinne die unter den Kletterern abging",
+     "von_z": 7650,
+     "bis_z": 7816,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=151914",
+    "https://en.wikipedia.org/wiki/Sunanda_Devi",
+    "https://en.wikipedia.com/wiki/British-American_Himalayan_Expedition"
+   ],
+   "offen": "Abstieg über die Aufstiegslinie. Die Wegpunkte stehen in Aufstiegsrichtung. Gleiche Linie.",
+   "gesucht": [
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Nanda Devi East northeast ridge OR south ridge 1939 Polish first ascent Longstaff Col route 1975 French 1981 Indian army south face",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%2013-26%20Tilman%20Nanda%20Devi.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NANDA_DEVI_SOUTH_RIDGE_ORIGINAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_NANDA_DEVI_NORTHWEST_FACE_TO_NORTH_BUTTRESS",
+   "name": "Nordwestwand und Nordpfeiler zum Nordgrat (1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "John Roskelley, Jim States, Louis Reichardt (indisch-amerikanische Expedition), 1. September 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wand im Mittel 50 Grad; Pfeiler UIAA VI, A2 (Angabe im Himalayan Journal, Schreibweise dort verstümmelt); 70 Grad Eis",
+   "grad_uiaa": "UIAA VI, A2, Eis bis 70 Grad",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Sarson Patal",
+     "lat": 30.418,
+     "lon": 79.92,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager über den Felsabbrüchen",
+     "lat": 30.404,
+     "lon": 79.936,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 30.3985,
+     "lon": 79.94,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 in der Nordwestwand",
+     "lat": 30.3985,
+     "lon": 79.9485,
+     "z": 6065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 30.395,
+     "lon": 79.953,
+     "z": 6280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 unter dem Nordpfeiler",
+     "lat": 30.39,
+     "lon": 79.962,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 über dem Pfeiler",
+     "lat": 30.3805,
+     "lon": 79.9676,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Klippen aus morschem Fels mit Lawinenrinnen",
+     "von_z": 4400,
+     "bis_z": 5400,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    },
+    {
+     "name": "Flaches Geröll nordwärts, Lawinenbahn des Hängegletschers gequert",
+     "von_z": 5400,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    },
+    {
+     "name": "Nordwestwand, gleichmäßig um 50 Grad, lockerer Schnee auf Eis, Fixseile am linken Rand unter Felsen",
+     "von_z": 5600,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    },
+    {
+     "name": "Unterer Pfeiler, fast senkrechter Quarzit, rund 200 m",
+     "von_z": 6900,
+     "bis_z": 7100,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    },
+    {
+     "name": "Steiles Schneefeld, Eisrinne mit 100 Höhenmetern und 70 Grad Eis mit Fels zum Pfeilerkopf",
+     "von_z": 7100,
+     "bis_z": 7300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    },
+    {
+     "name": "Scharfer steiler Schneegrat mit kurzer Felsstelle und grundlosem Schnee zum Gipfel",
+     "von_z": 7300,
+     "bis_z": 7816,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197700100",
+    "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/",
+    "https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "offen": "Camps: AAJ nennt in Fuß 14000, 17700, 17800, 19900, 20600, 22900, 24100; Himalayan Journal 4400, 5700, 6850, 7300 m. Lager 1 und 2 dort ohne Höhe. Höhen in der Wand zwischen beiden Angaben gemittelt. Koordinaten geschätzt.",
+   "gesucht": [
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Nanda Devi 1976 American expedition north ridge buttress camps Reichardt States Roskelley \"Nanda Devi from the North\" American Alpine Journal",
+    "Abruf https://publications.americanalpineclub.org/articles/12197700100",
+    "Abruf https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NANDA_DEVI_WEST_RIDGE",
+   "name": "Westgrat (nur als Name im alten Stand, keine Begehung gefunden)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westgrats über dem Sanktuarium",
+     "lat": 30.372,
+     "lon": 79.948,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Mitte",
+     "lat": 30.3745,
+     "lon": 79.96,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 30.3744,
+     "lon": 79.9669,
+     "z": 7550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westseite, Verlauf unbekannt",
+     "von_z": 5500,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    },
+    {
+     "name": "Oberer Westgrat, Verlauf unbekannt",
+     "von_z": 6800,
+     "bis_z": 7816,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/",
+    "https://publications.americanalpineclub.org/articles/12197700100"
+   ],
+   "offen": "Nur der Name ist belegt. Weder das Himalayan Journal noch das AAJ zu 1976 noch die Liste bei SummitPost nennen eine Begehung eines Westgrats. Deshalb hier als Versuch geführt, ohne Jahr. Linie und Werte sind reine Schätzung.",
+   "gesucht": [
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Nanda Devi 1976 American expedition north ridge buttress camps Reichardt States Roskelley \"Nanda Devi from the North\" American Alpine Journal",
+    "Abruf https://www.himalayanclub.org/hj/35/19/nanda-devi-from-the-north-1976/",
+    "Abruf https://publications.americanalpineclub.org/articles/12197700100",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "ROUTE_NANDA_DEVI_EAST_SUMMIT_NORTHEAST_RIDGE",
+   "name": "Ostgipfel Nordostgrat (unbestiegen, Versuch Moran und Thomas 2015 bis 6865 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Martin Moran und Mark Thomas (Versuch 2015)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Versuch; Firngrat über 55 Grad, Eis WI4, 65-Grad-Flanken am Messergrat",
+   "grad_uiaa": "Eis WI4 (kein Gipfelerfolg)",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bhital Gwar",
+     "lat": 30.345,
+     "lon": 80.055,
+     "z": 4275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Grats",
+     "lat": 30.384,
+     "lon": 80.04,
+     "z": 5331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager in der Randkluft",
+     "lat": 30.377,
+     "lon": 80.027,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Eiswulst",
+     "lat": 30.37,
+     "lon": 80.015,
+     "z": 6640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 2015",
+     "lat": 30.3668,
+     "lon": 80.006,
+     "z": 6865,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lawan-Tal zum Sattel",
+     "von_z": 4275,
+     "bis_z": 5331,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nanda-devi-east-northeast-ridge-attempt/"
+    },
+    {
+     "name": "Östlicher Seitengrat, Firngrat über 55 Grad und Eiswulst rechts umgangen (WI4)",
+     "von_z": 5331,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nanda-devi-east-northeast-ridge-attempt/"
+    },
+    {
+     "name": "Labyrinth aus Eiswänden und Spalten",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nanda-devi-east-northeast-ridge-attempt/"
+    },
+    {
+     "name": "Messergrat mit 65-Grad-Rillen und überhängenden Schneepilzen",
+     "von_z": 6700,
+     "bis_z": 6865,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nanda-devi-east-northeast-ridge-attempt/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nanda-devi-east-northeast-ridge-attempt/",
+    "https://www.himalayanclub.org/hj/70/9/nanda-devi-east-75-years-on-a-journey-through-the-past/"
+   ],
+   "offen": "Kein Erfolg: der Gipfel ist über diesen Grat nicht erreicht. Koordinaten geschätzt.",
+   "gesucht": [
+    "Nanda Devi East northeast ridge OR south ridge 1939 Polish first ascent Longstaff Col route 1975 French 1981 Indian army south face",
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Abruf https://americanalpineclub.org/publications/aaj/nanda-devi-east-northeast-ridge-attempt/"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NANDA_DEVI_EAST_SUEDGRAT",
+   "name": "Ostgipfel über Longstaff Col und Südostgrat (Polen 1939)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": "Jakub Bujak und Janusz Klarner (polnische Expedition unter Adam Karpiński), 2. Juli 1939",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "TD; Fels bis Grad IV",
+   "grad_uiaa": "Fels IV, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Lawan-Tal (Bhital Gwar)",
+     "lat": 30.345,
+     "lon": 80.055,
+     "z": 4275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne zum Longstaff Col",
+     "lat": 30.339,
+     "lon": 80.01,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longstaff Col (Nanda Devi Khal)",
+     "lat": 30.3388,
+     "lon": 79.9979,
+     "z": 5910,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 3 hinter den Gratzacken",
+     "lat": 30.3495,
+     "lon": 79.9973,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter, bester Lagerplatz",
+     "lat": 30.353,
+     "lon": 79.998,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstück mit Wechtenbrüchen",
+     "lat": 30.358,
+     "lon": 79.9991,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanda Devi East",
+     "lat": 30.3648,
+     "lon": 79.9964,
+     "z": 7434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher im Lawan-Tal",
+     "von_z": 4275,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/70/9/nanda-devi-east-75-years-on-a-journey-through-the-past/"
+    },
+    {
+     "name": "Durchgehende Rinne, rund 1000 Höhenmeter zum Longstaff Col",
+     "von_z": 4900,
+     "bis_z": 5910,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Gezackter, sehr ausgesetzter Grat mit Felsstufen bis IV, Fixseile über drei Zacken",
+     "von_z": 5910,
+     "bis_z": 6300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Flacherer Gratabschnitt zur Schneeschulter",
+     "von_z": 6300,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Schmaler steiler Gipfelgrat, gemischt mit Felsstufen bis IV, Wechten",
+     "von_z": 6500,
+     "bis_z": 7434,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf",
+    "https://www.himalayanclub.org/hj/70/9/nanda-devi-east-75-years-on-a-journey-through-the-past/",
+    "https://en.wikipedia.org/wiki/Sunanda_Devi"
+   ],
+   "offen": "Grat wird Südgrat oder Südostgrat genannt. Endet am Ostgipfel 7434 m, nicht am Hauptgipfel. Lagerhöhen nur teilweise belegt (Col 5910, Schulter rund 6500). Rang 2 geschätzt.",
+   "gesucht": [
+    "Nanda Devi East northeast ridge OR south ridge 1939 Polish first ascent Longstaff Col route 1975 French 1981 Indian army south face",
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_NANDA_DEVI_UEBERSCHREITUNG_OST_HAUPT",
+   "name": "Gratüberschreitung vom Ostgipfel zum Hauptgipfel (1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Yoshinori Hasegawa und Kazushige Takami (indisch-japanische Expedition), Überschreitung im Juni 1976",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad veröffentlicht; rund 3 km langer Grat nahe 7000 m",
+   "grad_uiaa": "Fels III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Lawan-Tal (Bhital Gwar)",
+     "lat": 30.345,
+     "lon": 80.055,
+     "z": 4275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne zum Longstaff Col",
+     "lat": 30.339,
+     "lon": 80.01,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longstaff Col (Nanda Devi Khal)",
+     "lat": 30.3388,
+     "lon": 79.9979,
+     "z": 5910,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 3 hinter den Gratzacken",
+     "lat": 30.3495,
+     "lon": 79.9973,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter, bester Lagerplatz",
+     "lat": 30.353,
+     "lon": 79.998,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstück mit Wechtenbrüchen",
+     "lat": 30.358,
+     "lon": 79.9991,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanda Devi East",
+     "lat": 30.3648,
+     "lon": 79.9964,
+     "z": 7434,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefster Grat zwischen den Gipfeln",
+     "lat": 30.3696,
+     "lon": 79.985,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung zum Hauptgipfel",
+     "lat": 30.3737,
+     "lon": 79.9754,
+     "z": 7500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher im Lawan-Tal",
+     "von_z": 4275,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/70/9/nanda-devi-east-75-years-on-a-journey-through-the-past/"
+    },
+    {
+     "name": "Durchgehende Rinne, rund 1000 Höhenmeter zum Longstaff Col",
+     "von_z": 4900,
+     "bis_z": 5910,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Gezackter, sehr ausgesetzter Grat mit Felsstufen bis IV, Fixseile über drei Zacken",
+     "von_z": 5910,
+     "bis_z": 6300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Flacherer Gratabschnitt zur Schneeschulter",
+     "von_z": 6300,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Schmaler steiler Gipfelgrat, gemischt mit Felsstufen bis IV, Wechten",
+     "von_z": 6500,
+     "bis_z": 7434,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Lange Gratquerung vom Ostgipfel hinab zur tiefsten Stelle (runter), dann wieder hinauf",
+     "von_z": 7434,
+     "bis_z": 7500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Gipfelgrat zum Hauptgipfel",
+     "von_z": 7500,
+     "bis_z": 7816,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
+    "https://www.summitpost.org/view_object.php?object_id=151914",
+    "https://publications.americanalpineclub.org/articles/12197700100"
+   ],
+   "offen": "Die Linie geht zwischendurch runter: vom Ostgipfel auf rund 6900 m und wieder hinauf. Überschreitung 13. bis 15. Juni 1976 (das Himalayan Journal druckt 1978, ein Druckfehler), Ostgipfel 3. Juni, Hauptgipfel 15. Juni. Höhen am Grat und Lage geschätzt.",
+   "gesucht": [
+    "Nanda Devi traverse 1976 Japanese Indian Nanda Devi East to main summit ridge camps Hasegawa Takami Kato Teramoto",
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Abruf https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NANDA_DEVI_NORDOSTPFEILER",
+   "name": "Nordwand über den Nordostpfeiler (Tschechoslowaken 1981)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Tschechoslowakische Expedition unter Vlastimil Šmída; Horka, Paleček, Karafa, Srovnal und Kadlčík am 18. September, Rakoncaj und Sulovský am 19. September 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad; technische Felsstellen, schlechtes Eis am Grat, rund 4 km Fixseil",
+   "grad_uiaa": "Fels V, A1, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager rechts am Uttari-Nanda-Devi-Gletscher",
+     "lat": 30.405,
+     "lon": 79.98,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 30.39,
+     "lon": 79.9835,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler unteres Drittel",
+     "lat": 30.385,
+     "lon": 79.978,
+     "z": 6430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler oberes Drittel",
+     "lat": 30.381,
+     "lon": 79.9745,
+     "z": 6877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 30.379,
+     "lon": 79.972,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nanda Devi",
+     "lat": 30.3759,
+     "lon": 79.9702,
+     "z": 7816,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeilerfuß",
+     "von_z": 4900,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/25/expeditions-and-notes-38/"
+    },
+    {
+     "name": "Unterer Nordostpfeiler, Fels und Eis",
+     "von_z": 5450,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/25/expeditions-and-notes-38/"
+    },
+    {
+     "name": "Oberer Pfeiler mit technischen Felsstellen und schlechtem Eis",
+     "von_z": 6900,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/25/expeditions-and-notes-38/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 7200,
+     "bis_z": 7816,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/25/expeditions-and-notes-38/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/38/25/expeditions-and-notes-38/",
+    "https://www.summitpost.org/view_object.php?object_id=151914",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20135-138%20Kekus%20Kalanka.pdf"
+   ],
+   "offen": "Verlauf aus der Notiz im Himalayan Journal 38; kein Grad, Zwischenhöhen und Werte geschätzt. SummitPost nennt 1978 einen britischen Versuch auf derselben Linie. Die Daten im Bericht widersprechen sich leicht.",
+   "gesucht": [
+    "Nanda Devi 1981 Czechoslovak expedition north face northeast pillar camps Šmída American Alpine Journal",
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Abruf https://www.himalayanclub.org/hj/38/25/expeditions-and-notes-38/",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NANDA_DEVI_EAST_SUEDWESTGRAT",
+   "name": "Ostgipfel Südwestsporn (Variante, 1981)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Expedition der indischen Armee (laut SummitPost Ram, Tsering, Kami; drei Todesfälle)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Belagerung; Seitensporn mündet auf 6700 m in den Südostgrat",
+   "grad_uiaa": "Fels IV, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Becken des Nanda-Devi-Gletschers",
+     "lat": 30.348,
+     "lon": 79.975,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestsporns",
+     "lat": 30.354,
+     "lon": 79.986,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Südostgrat",
+     "lat": 30.3557,
+     "lon": 79.999,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstück mit Wechtenbrüchen",
+     "lat": 30.358,
+     "lon": 79.9991,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nanda Devi East",
+     "lat": 30.3648,
+     "lon": 79.9964,
+     "z": 7434,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Spornfuß",
+     "von_z": 5150,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Südwestsporn bis zum Südostgrat",
+     "von_z": 5600,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    },
+    {
+     "name": "Schmaler steiler Gipfelgrat des Südostgrats",
+     "von_z": 6700,
+     "bis_z": 7434,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "offen": "Erste Begehung 1978 nur bis 250 m unter den Gipfel (britisch, Alpinstil), vollendet 1981. Endet am Ostgipfel. Verlauf und Werte geschätzt.",
+   "gesucht": [
+    "Nanda Devi East northeast ridge OR south ridge 1939 Polish first ascent Longstaff Col route 1975 French 1981 Indian army south face",
+    "Nanda Devi climbing history routes 1936 south ridge 1976 northwest face Roskelley Japanese traverse East peak",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-15-20.pdf",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=151914"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
