@@ -1,0 +1,1022 @@
+{
+ "ziel": "OBJ_ALPS_RATIKON_KIRCHLISPITZEN",
+ "name": "Kirchlispitzen",
+ "hoehe": 2551,
+ "lat": 47.03861,
+ "lon": 9.76861,
+ "gestein": [
+  {
+   "was": "Südwände der Kirchlispitzen",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Kirchlispitzen",
+   "lat": 47.03861,
+   "lon": 9.76861,
+   "z": 2551,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kirchlispitzen"
+  },
+  {
+   "art": "gipfel",
+   "name": "7. Kirchlispitze",
+   "lat": 47.0394,
+   "lon": 9.7765,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.outdoor-magazin.com/klettern/die-geschichte-der-unendlichen-geschichte-8b-im-raetikon/"
+  },
+  {
+   "art": "gipfel",
+   "name": "4. Kirchlispitze",
+   "lat": 47.0382,
+   "lon": 9.765,
+   "z": 2494,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699"
+  },
+  {
+   "art": "scharte",
+   "name": "Schweizertor",
+   "lat": 47.039,
+   "lon": 9.783,
+   "z": 2139,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=553688"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KIRCHLISPITZEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Nordseite (geschätzt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht belegt, geschätzt II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Verajöchl",
+     "lat": 47.0395,
+     "lon": 9.7627,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke unter dem Gipfel",
+     "lat": 47.0398,
+     "lon": 9.768,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kirchlispitzen",
+     "lat": 47.03861,
+     "lon": 9.76861,
+     "z": 2551,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Schrofen",
+     "von_z": 2330,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kirchlispitzen"
+    },
+    {
+     "name": "Felsstufen zum höchsten Punkt",
+     "von_z": 2430,
+     "bis_z": 2551,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kirchlispitzen"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kirchlispitzen"
+   ],
+   "offen": "In keiner gelesenen Quelle beschrieben, ganz geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KIRCHLISPITZEN_ABSTIEG",
+   "name": "Abstieg über die Bänder nach Nordosten zum Schweizertor",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehgelände und Schrofen, geschätzt II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Schweizertor",
+     "lat": 47.039,
+     "lon": 9.783,
+     "z": 2139,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder nach Nordosten",
+     "lat": 47.0402,
+     "lon": 9.779,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt vom Schweizertor",
+     "von_z": 2139,
+     "bis_z": 2260,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    },
+    {
+     "name": "Bänder unter dem Gipfel",
+     "von_z": 2260,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+   ],
+   "offen": "Hier in Aufstiegsrichtung eingetragen. Abseilen laut Führer nur im Notfall. Punkte geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KIRCHLISPITZEN_SOUTH_FACE_NIEDERMANNHIEBELER",
+   "name": "Südwand Niedermann-Hiebeler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "Max Niedermann, Toni Hiebeler, 31. Mai 1957",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV, stellenweise V, eine Stelle V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Südwand",
+     "lat": 47.0376,
+     "lon": 9.769,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.0382,
+     "lon": 9.769,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat erreicht",
+     "lat": 47.03889,
+     "lon": 9.76889,
+     "z": 2551,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil in gutem Fels",
+     "von_z": 2250,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1957-9667/"
+    },
+    {
+     "name": "Oberer Wandteil mit der V+ Stelle",
+     "von_z": 2390,
+     "bis_z": 2551,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1957-9667/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-1957-9667/",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+   ],
+   "offen": "Welche der sieben Spitzen, sagt der Bericht nicht. Linie und Zwischenpunkte geschätzt, Wand etwa 300 m, 5 Stunden.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_KIRCHLISPITZEN_AMARCORD",
+   "name": "Amarcord",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Martin Scheel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "IX-",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß 7. Kirchlispitze links",
+     "lat": 47.0374,
+     "lon": 9.7757,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand links",
+     "lat": 47.0381,
+     "lon": 9.7757,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2070,
+     "bis_z": 2200,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=51475"
+   ],
+   "offen": "320 m. Erster IX- der Alpen laut DAV. Verlauf in der Wand nicht beschrieben, Punkte geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KIRCHLISPITZEN_HANNIBALS_ALPTRAUM",
+   "name": "Hannibals Alptraum",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Martin Scheel, Robert Bösch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "IX-, Wiederholer 2015: 7b+ bis 8a",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter der 4. Kirchlispitze",
+     "lat": 47.037,
+     "lon": 9.7648,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in Wandmitte, 4. Spitze links",
+     "lat": 47.0376,
+     "lon": 9.7648,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg 4. Kirchlispitze",
+     "lat": 47.0382,
+     "lon": 9.765,
+     "z": 2494,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2290,
+     "bis_z": 2390,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2390,
+     "bis_z": 2494,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/der-siebte-grad-und-by-fair-means-1970er-bis-1980er-jahre_a7f886f0-ca83-4bd0-97e2-bf747a648299",
+    "https://www.planetmountain.com/en/photos/31425",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699"
+   ],
+   "offen": "220 m, weite Hakenabstände. Punkte geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KIRCHLISPITZEN_UNENDLICHE_GESCHICHTE",
+   "name": "Unendliche Geschichte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "Beat Kammerlander, Heli Scheichl, Peter Mathis (frei 1991 Kammerlander)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "8b+ (X+); 7+, 8-, 9-, 9+, 10, 10+, 7, 8+, 7, 9-, 8",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß 7. Kirchlispitze Mitte",
+     "lat": 47.0374,
+     "lon": 9.7765,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand Mitte",
+     "lat": 47.0381,
+     "lon": 9.7765,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Längen 1 bis 4, VII+ bis IX+",
+     "von_z": 2070,
+     "bis_z": 2180,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/"
+    },
+    {
+     "name": "Längen 5 und 6, X und X+",
+     "von_z": 2180,
+     "bis_z": 2240,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/"
+    },
+    {
+     "name": "Längen 7 bis 11, VII bis IX-",
+     "von_z": 2240,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/produkte/unendliche-geschichte-1/",
+    "https://www.beatkammerlander.com/highlights/1991-unendliche-geschichte/"
+   ],
+   "offen": "320 m, 11 Seillängen. Die härtesten Längen liegen in der unteren Wandhälfte bis Mitte.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KIRCHLISPITZEN_SILBERGEIER",
+   "name": "Silbergeier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Beat Kammerlander (Anfang durch Martin Scheel versucht), frei 1994",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "8b+ (X+), 6 Seillängen",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter der 4. Kirchlispitze",
+     "lat": 47.037,
+     "lon": 9.7652,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in Wandmitte, 4. Spitze rechts",
+     "lat": 47.0376,
+     "lon": 9.7652,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg 4. Kirchlispitze",
+     "lat": 47.0382,
+     "lon": 9.765,
+     "z": 2494,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2290,
+     "bis_z": 2390,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.beatkammerlander.com/highlights/1994-silbergeier/"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2390,
+     "bis_z": 2494,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.beatkammerlander.com/highlights/1994-silbergeier/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.beatkammerlander.com/highlights/1994-silbergeier/",
+    "https://www.lacrux.com/?p=16260",
+    "https://www.planetmountain.com/en/photos/31425"
+   ],
+   "offen": "Etwa 200 m, sehr guter Fels. Punkte geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KIRCHLISPITZEN_WOGU",
+   "name": "WoGü",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Beat Kammerlander (erste freie Begehung Adam Ondra um 2008)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "8c (XI-)",
+   "grad_uiaa": "XI-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß 7. Kirchlispitze rechts",
+     "lat": 47.0374,
+     "lon": 9.7773,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand rechts",
+     "lat": 47.0381,
+     "lon": 9.7773,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2070,
+     "bis_z": 2200,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.de/newstyp/featured/edu-marin-gelingt-wiederholung-von-wogue-8c-51637.html"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.de/newstyp/featured/edu-marin-gelingt-wiederholung-von-wogue-8c-51637.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.de/newstyp/featured/edu-marin-gelingt-wiederholung-von-wogue-8c-51637.html",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=36699"
+   ],
+   "offen": "250 m, 7 Seillängen, glatte Platten mit winzigen Griffen, Stürze bis 20 m.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KIRCHLISPITZEN_DOHLE_JONATHAN",
+   "name": "Dohle Jonathan",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Martin Scheel, C. Truninger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "9- (IX-), oft 8 und 8+",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß 7. Kirchlispitze ganz links",
+     "lat": 47.0374,
+     "lon": 9.7749,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand ganz links",
+     "lat": 47.0381,
+     "lon": 9.7749,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2070,
+     "bis_z": 2200,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+   ],
+   "offen": "Wand 330 m, Kletterlänge 370 m, Rückzug oben schwierig. Verlauf geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KIRCHLISPITZEN_SABRA",
+   "name": "Sabra",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "C. Morel, R. Tischhauser, M. Wyser",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "8 (VIII), vier Längen 8- und 8",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß 7. Kirchlispitze links außen",
+     "lat": 47.0374,
+     "lon": 9.7753,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand links außen",
+     "lat": 47.0381,
+     "lon": 9.7753,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2070,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+   ],
+   "offen": "Wand 350 m, Kletterlänge 370 m. Verlauf geschätzt.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KIRCHLISPITZEN_APFELSCHUSS",
+   "name": "Apfelschuss",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "C. Truninger, Martin Scheel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "7+ (VII+), sonst 6 bis 7",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß 7. Kirchlispitze ganz rechts",
+     "lat": 47.0374,
+     "lon": 9.7781,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Wand ganz rechts",
+     "lat": 47.0381,
+     "lon": 9.7781,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel 7. Kirchlispitze",
+     "lat": 47.0394,
+     "lon": 9.7765,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2070,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    },
+    {
+     "name": "Schlüssellängen",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-raetikon-sued.pdf"
+   ],
+   "offen": "Wand 250 m, Kletterlänge 300 m, die ersten vier Längen oft nass. Ausstieg über Tagträumer empfohlen.",
+   "gesucht": [
+    "Kirchlispitzen Südwand Klettern Routen Amarcord Hannibals Alptraum Erstbegeher Grad Seillängen",
+    "Kirchlispitzen Normalweg Gipfel Abstieg Schweizertor Verajoch leichtester Anstieg Rätikon",
+    "Silbergeier WoGü Unendliche Geschichte Kirchlispitze Seillängen Grade Fels Platten"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Nur dem Namen nach bekannt und nicht eingetragen: Neuseeländerweg, Füdlirasplä, Atlantis, Komet, Via Andres, Sonnentanz, Chlini händ nüt z lachä, Achtibahn, Déjà, Tagträumer, Désù, Little Joe, Mathis-Route, Intifada."
+}

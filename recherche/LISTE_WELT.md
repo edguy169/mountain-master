@@ -73,7 +73,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 35.1 Rätikon (2 Ziele, 11 Einträge)
 
-- [ ] Kirchlispitzen (2551 m), 6, `recherche/massiv_40/OBJ_ALPS_RATIKON_KIRCHLISPITZEN.json`
+- [x] Kirchlispitzen (2551 m), 6, `recherche/massiv_40/OBJ_ALPS_RATIKON_KIRCHLISPITZEN.json`
 - [ ] Drusenfluh (2827 m), 5, `recherche/massiv_40/OBJ_ALPS_RATIKON_DRUSENFLUH.json`
 
 ### Stück 17.1 Allgäuer und Lechtaler Alpen (6 Ziele, 3 Einträge)
