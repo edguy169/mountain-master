@@ -6,7 +6,7 @@ namespace MountainMaster.Kern;
 /// <summary>
 /// Der Rechenkern (P313): hält den Würfel, die geladenen Daten und die Brücke zur Oberfläche. Alle Regeln kommen später hierher, die Oberfläche rechnet nichts.
 /// </summary>
-public sealed class Spielkern : IDisposable
+public sealed partial class Spielkern : IDisposable
 {
     /// <summary>Name und Stand, den der Kern der Oberfläche meldet.</summary>
     public const string Name = "MountainMaster.Kern.S0";
@@ -56,9 +56,19 @@ public sealed class Spielkern : IDisposable
     }
 
     /// <summary>Spielstand aus dem Kern: Würfel und, was die späteren Pakete dazulegen.</summary>
-    public Spielstand Speicherstand() => Spielstand.Von(Wuerfel);
+    public Spielstand Speicherstand()
+    {
+        var stand = new System.Text.Json.Nodes.JsonObject();
+        SpeichereKletterer(stand);
+        return Spielstand.Von(Wuerfel, stand);
+    }
 
-    public void Uebernehme(Spielstand s) => Wuerfel = s.WuerfelWiederherstellen();
+    public void Uebernehme(Spielstand s)
+    {
+        var wuerfel = s.WuerfelWiederherstellen();
+        LadeKletterer(s.Stand);
+        Wuerfel = wuerfel;
+    }
 
     public void Dispose()
     {

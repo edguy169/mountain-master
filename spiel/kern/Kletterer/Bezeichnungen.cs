@@ -1,0 +1,60 @@
+namespace MountainMaster.Kern;
+
+/// <summary>
+/// Unter welchem Schlüssel in spiel/texte/ die Namen der Fähigkeiten, Talente und Eigenschaften stehen. Die Oberfläche
+/// bekommt die Schlüssel vom Kern, im Code steht kein Text.
+/// </summary>
+public static class Bezeichnungen
+{
+    /// <summary>Nach Kennung: Fähigkeiten, Talentstufen und Eigenschaften.</summary>
+    public static readonly IReadOnlyDictionary<string, string> Nach = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["COLD_RESISTANT"] = "kletterer.eig_cold_resistant", ["COLD_SENSITIVE"] = "kletterer.eig_cold_sensitive", ["HEAT_TOLERANT"] = "kletterer.eig_heat_tolerant",
+        ["HEAT_SENSITIVE"] = "kletterer.eig_heat_sensitive", ["DEEP_RESERVES"] = "kletterer.eig_deep_reserves", ["SHALLOW_RESERVES"] = "kletterer.eig_shallow_reserves",
+        ["FAST_RECOVERY"] = "kletterer.eig_fast_recovery", ["SLOW_RECOVERY"] = "kletterer.eig_slow_recovery", ["INJURY_RESISTANT"] = "kletterer.eig_injury_resistant",
+        ["FRAGILE"] = "kletterer.eig_fragile", ["STRONG_STOMACH"] = "kletterer.eig_strong_stomach", ["WEAK_STOMACH"] = "kletterer.eig_weak_stomach",
+        ["ALTITUDE_APPETITE"] = "kletterer.eig_altitude_appetite", ["LOW_APPETITE_AT_ALTITUDE"] = "kletterer.eig_low_appetite_at_altitude", ["LIGHT_SLEEPER"] = "kletterer.eig_light_sleeper",
+        ["HEAVY_SLEEPER"] = "kletterer.eig_heavy_sleeper", ["RECKLESS"] = "kletterer.eig_reckless", ["CAUTIOUS"] = "kletterer.eig_cautious",
+        ["FEARLESS"] = "kletterer.eig_fearless", ["NERVOUS"] = "kletterer.eig_nervous", ["STUBBORN"] = "kletterer.eig_stubborn",
+        ["PATIENT"] = "kletterer.eig_patient", ["IMPATIENT"] = "kletterer.eig_impatient", ["COMPETITIVE"] = "kletterer.eig_competitive",
+        ["INDEPENDENT"] = "kletterer.eig_independent", ["TEAM_PLAYER"] = "kletterer.eig_team_player", ["SELFISH"] = "kletterer.eig_selfish",
+        ["COLD_BLOODED"] = "kletterer.eig_cold_blooded", ["NATURAL_LEADER"] = "kletterer.eig_natural_leader", ["CONFLICT_AVERSE"] = "kletterer.eig_conflict_averse",
+        ["CONFRONTATIONAL"] = "kletterer.eig_confrontational", ["LOYAL"] = "kletterer.eig_loyal", ["CALM_UNDER_PRESSURE"] = "kletterer.eig_calm_under_pressure",
+        ["PANIC_PRONE"] = "kletterer.eig_panic_prone", ["OPTIMISTIC"] = "kletterer.eig_optimistic", ["PESSIMISTIC"] = "kletterer.eig_pessimistic",
+        ["CONFIDENT"] = "kletterer.eig_confident", ["INSECURE"] = "kletterer.eig_insecure", ["DISCIPLINED"] = "kletterer.eig_disciplined",
+        ["UNDISCIPLINED"] = "kletterer.eig_undisciplined", ["ADAPTABLE"] = "kletterer.eig_adaptable", ["RIGID"] = "kletterer.eig_rigid",
+        ["EMPATHETIC"] = "kletterer.eig_empathetic", ["CALLOUS"] = "kletterer.eig_callous", ["RESPONSIBLE"] = "kletterer.eig_responsible",
+        ["IRRESPONSIBLE"] = "kletterer.eig_irresponsible", ["AMBITIOUS"] = "kletterer.eig_ambitious", ["UNAMBITIOUS"] = "kletterer.eig_unambitious",
+        ["PROUD"] = "kletterer.eig_proud", ["HUMBLE"] = "kletterer.eig_humble", ["DECISIVE"] = "kletterer.eig_decisive",
+        ["INDECISIVE"] = "kletterer.eig_indecisive", ["CONTROLLING"] = "kletterer.eig_controlling", ["EASYGOING"] = "kletterer.eig_easygoing",
+        ["SOCIABLE"] = "kletterer.eig_sociable", ["RESERVED"] = "kletterer.eig_reserved", ["TRUSTING"] = "kletterer.eig_trusting",
+        ["SUSPICIOUS"] = "kletterer.eig_suspicious", ["SELF_SACRIFICING"] = "kletterer.eig_self_sacrificing", ["RESILIENT"] = "kletterer.eig_resilient",
+        ["DEMORALIZED_EASILY"] = "kletterer.eig_demoralized_easily", ["ADVENTUROUS"] = "kletterer.eig_adventurous", ["VISIONARY"] = "kletterer.eig_visionary",
+        ["FEMINIST"] = "kletterer.eig_feminist", ["ROCK_CLIMBER"] = "kletterer.eig_rock_climber", ["ROCK_PURIST"] = "kletterer.eig_rock_purist",
+        ["NEW_ROUTES"] = "kletterer.eig_new_routes", ["FIRST_ASCENTS"] = "kletterer.eig_first_ascents", ["ALPINE_STYLE"] = "kletterer.eig_alpine_style",
+        ["SIEGE_STYLE"] = "kletterer.eig_siege_style", ["WINTER"] = "kletterer.eig_winter", ["BIG_WALL"] = "kletterer.eig_big_wall",
+        ["HIGH_ALTITUDE"] = "kletterer.eig_high_altitude", ["HIGH_PRESTIGE"] = "kletterer.eig_high_prestige", ["HIGH_FAME"] = "kletterer.eig_high_fame",
+        ["SOLO"] = "kletterer.eig_solo", ["FREE_SOLO"] = "kletterer.eig_free_solo", ["SPEED"] = "kletterer.eig_speed",
+        ["NO_WINTER"] = "kletterer.eig_no_winter", ["NO_BIG_WALL"] = "kletterer.eig_no_big_wall", ["NO_SOLO"] = "kletterer.eig_no_solo",
+        ["NO_FREE_SOLO"] = "kletterer.eig_no_free_solo", ["ALPS"] = "kletterer.eig_alps", ["PATAGONIA"] = "kletterer.eig_patagonia",
+        ["HIMALAYA"] = "kletterer.eig_himalaya", ["WEST_COAST_USA"] = "kletterer.eig_west_coast_usa", ["NO_CLIMBING"] = "kletterer.eig_no_climbing",
+        ["rock_climbing"] = "kletterer.rock_climbing", ["ice_climbing"] = "kletterer.ice_climbing", ["endurance"] = "kletterer.endurance",
+        ["strength"] = "kletterer.strength", ["altitude"] = "kletterer.altitude", ["survival"] = "kletterer.survival",
+        ["navigation"] = "kletterer.navigation", ["risk_assessment"] = "kletterer.risk_assessment", ["mental"] = "kletterer.mental",
+        ["leadership"] = "kletterer.leadership", ["LOW"] = "kletterer.talent_low", ["NORMAL"] = "kletterer.talent_normal",
+        ["GOOD"] = "kletterer.talent_good", ["ELITE"] = "kletterer.talent_elite", ["EXCEPTIONAL"] = "kletterer.talent_exceptional"
+    };
+
+    /// <summary>Nach Kennung des Schwerpunkts (eigene Liste, weil HIGH_ALTITUDE auch eine Vorliebe ist).</summary>
+    public static readonly IReadOnlyDictionary<string, string> Schwerpunkte = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["ALPINE_ALL_ROUNDER"] = "kletterer.feld_alpine_all_rounder", ["ROCK_BIG_WALL"] = "kletterer.feld_rock_big_wall", ["ICE_MIXED"] = "kletterer.feld_ice_mixed",
+        ["HIGH_ALTITUDE"] = "kletterer.feld_high_altitude", ["ENDURANCE_SPEED"] = "kletterer.feld_endurance_speed", ["SURVIVAL_EXPLORER"] = "kletterer.feld_survival_explorer",
+        ["EXPEDITION_LEADER"] = "kletterer.feld_expedition_leader"
+    };
+
+    public static string Schluessel(Faehigkeit f) => Nach[f.Code()];
+    public static string Schluessel(Talentstufe t) => Nach[t.Code()];
+    public static string Schluessel(Schwerpunkt s) => Schwerpunkte[s.Code()];
+    public static string Schluessel(Eigenschaft e) => Nach[e.Code];
+}

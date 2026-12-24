@@ -29,7 +29,7 @@ public sealed record ProbenErgebnis(string Name, bool Gleich, bool PythonVerglic
 /// <summary>Lässt eine Probe in Python und in C# laufen und vergleicht Ergebnis und Zeit (S0.6, P313, P324).</summary>
 public static class Probenvergleich
 {
-    public static readonly IReadOnlyList<IProbe> Proben = new IProbe[] { new ZufallProbe() };
+    public static readonly IReadOnlyList<IProbe> Proben = new IProbe[] { new ZufallProbe(), new EigenschaftenProbe() };
 
     public static List<ProbenErgebnis> Alle(string wurzel, string? python, TextWriter aus, Tempo tempo)
     {
