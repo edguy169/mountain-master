@@ -1,0 +1,1363 @@
+{
+ "ziel": "OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK",
+ "name": "Pillar Rock",
+ "hoehe": 780,
+ "lat": 54.4996,
+ "lon": -3.2808,
+ "gestein": [
+  {
+   "was": "Pillar Rock",
+   "gestein": "Rhyolith",
+   "fest": "fest",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=519"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "High Man",
+   "lat": 54.4996,
+   "lon": -3.2808,
+   "z": 780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Pillar_(Lake_District)"
+  },
+  {
+   "art": "scharte",
+   "name": "Jordan Gap",
+   "lat": 54.4995,
+   "lon": -3.28095,
+   "z": 762,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Green Ledge",
+   "lat": 54.50053,
+   "lon": -3.28085,
+   "z": 670,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Robinson's Cairn",
+   "lat": 54.4977,
+   "lon": -3.27,
+   "z": 624,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Black Sail Pass",
+   "lat": 54.4928,
+   "lon": -3.248,
+   "z": 526,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PILLAR_ROCK_OLD_WEST_ROUTE",
+   "name": "Old West Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1826,
+   "erstbegeher": "J. Atkinson, 9. Juli 1826",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Moderate",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg zum Band an der Westseite",
+     "lat": 54.49958,
+     "lon": -3.2816,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wo High Man auf Low Man aufsitzt",
+     "lat": 54.49978,
+     "lon": -3.281,
+     "z": 752,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breites Band hinauf zum Low Man",
+     "von_z": 690,
+     "bis_z": 752,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Bänder, Ecken, kurze Kamine und Gipfelgrat",
+     "von_z": 752,
+     "bis_z": 780,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock Ennerdale Old West Route, Slab and Notch, New West Climb first ascent 1826 1901 description",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (Old West Route)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (Old West Route)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.grough.co.uk/magazine/2009/08/16/high-level-thrills-lead-to-the-top-of-pillar",
+    "https://www.wildennerdale.co.uk/activities/"
+   ],
+   "offen": "Erste verzeichnete Besteigung des Felsens. Heute meist nur noch als Kraxelei gewertet. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_NEW_WEST_CLIMB",
+   "name": "New West Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "G. D. Abraham, A. P. Abraham, C. W. Barton und J. H. Wigner, 26. Mai 1901",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Very Difficult",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg New West am grossen Block",
+     "lat": 54.49962,
+     "lon": -3.28134,
+     "z": 706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Verschneidung",
+     "lat": 54.49964,
+     "lon": -3.28118,
+     "z": 728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blöcke nach dem Quergang",
+     "lat": 54.49958,
+     "lon": -3.28103,
+     "z": 752,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Kamin, Rippe und Doppelriss",
+     "von_z": 706,
+     "bis_z": 728,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/new_west_climb-6374"
+    },
+    {
+     "name": "Verschneidung und breiter Kamin",
+     "von_z": 728,
+     "bis_z": 752,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/new_west_climb-6374"
+    },
+    {
+     "name": "Platte und Schlusskamin zum High Man",
+     "von_z": 752,
+     "bis_z": 780,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock Ennerdale Old West Route, Slab and Notch, New West Climb first ascent 1826 1901 description",
+    "Rib and Slab Climb and New West Climb Pillar Rock description H.M. Kelly first ascent",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (New West Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://thelakedistrictwalker.co.uk/new-west-pillar.html",
+    "https://www.ukclimbing.com/logbook/crags/pillar-519/new_west_climb-6374"
+   ],
+   "offen": "Rund 87 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_NORTH_CLIMB",
+   "name": "North Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "W. P. Haskett Smith, G. Hastings und W. C. Slingsby, 1891",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "S 4a",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Ostende des Green Ledge",
+     "lat": 54.50058,
+     "lon": -3.28042,
+     "z": 665,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in Savage Gully",
+     "lat": 54.50035,
+     "lon": -3.28048,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Nose",
+     "lat": 54.5001,
+     "lon": -3.2807,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf dem Low Man",
+     "lat": 54.49996,
+     "lon": -3.28085,
+     "z": 753,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine und Rinnen zur Savage Gully",
+     "von_z": 665,
+     "bis_z": 700,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Quergänge und Kamine durch die Nordwand",
+     "von_z": 700,
+     "bis_z": 740,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "The Nose, die letzte Länge",
+     "von_z": 740,
+     "bis_z": 753,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "UKC Pillar Rock North Climb and North West Climb Rockfax description pitches Hand Traverse Stomach Traverse",
+    "UKC Pillar Rock North-East Climb, Nook and Wall, North Climb, South-West Climb grade logbook",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (North Climb)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (North Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=519"
+   ],
+   "offen": "Rund 107 m. Der alte Führer nennt den 27. Juli 1891, die Namen dort sind schlecht lesbar. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_RIB_AND_SLAB_CLIMB",
+   "name": "Rib and Slab Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1919,
+   "erstbegeher": "C. F. Holland, H. M. Kelly und C. G. Crawford, 29. Juli 1919",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "HS",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links vom New West",
+     "lat": 54.49974,
+     "lon": -3.28135,
+     "z": 706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der Rippe",
+     "lat": 54.49972,
+     "lon": -3.28117,
+     "z": 735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der oberen Platte",
+     "lat": 54.49967,
+     "lon": -3.281,
+     "z": 756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe mit kleiner Grasecke",
+     "von_z": 706,
+     "bis_z": 735,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Platten",
+     "von_z": 735,
+     "bis_z": 756,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Langer Ausstieg",
+     "von_z": 756,
+     "bis_z": 780,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Rib and Slab Climb and New West Climb Pillar Rock description H.M. Kelly first ascent",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (Rib and Slab Climb)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (Rib and Slab Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.wildennerdale.co.uk/activities/",
+    "https://www.ukclimbing.com/logbook/crag.php?id=519"
+   ],
+   "offen": "Rund 90 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_NORTH_EAST_CLIMB",
+   "name": "North-East Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Very Difficult",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Band in Savage Gully über der dritten Länge",
+     "lat": 54.50033,
+     "lon": -3.28046,
+     "z": 701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostseite",
+     "lat": 54.50018,
+     "lon": -3.28042,
+     "z": 728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg North-East Climb",
+     "lat": 54.49998,
+     "lon": -3.28055,
+     "z": 756,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergänge nach links in die Wand",
+     "von_z": 701,
+     "bis_z": 728,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Wand und Rippen zum Low Man",
+     "von_z": 728,
+     "bis_z": 756,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock North-East Climb, South-West Climb, Nook and Wall climb first ascent description",
+    "Pillar Rock first ascents list South West Climb 1911, North East Climb 1912, Nook and Wall, Appian Way 1923 Kelly",
+    "UKC Pillar Rock North-East Climb, Nook and Wall, North Climb, South-West Climb grade logbook",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (North-East Climb)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (North-East Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+   ],
+   "offen": "Rund 95 m. Jahr und Erstbegeher nicht belegt. Der alte Führer spricht von einem Erfolg der Brüder Abraham 1912 auf dieser Seite, ohne die Route zu nennen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_NORTH_WEST_CLIMB",
+   "name": "North-West Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "erstbegeher": "F. W. Botterill, L. Oppenheimer, A. Botterill und H. Taylor, Juni 1906",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "MVS 4b",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Westende des Green Ledge",
+     "lat": 54.50049,
+     "lon": -3.28124,
+     "z": 672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse nach dem breiten Kamin",
+     "lat": 54.50032,
+     "lon": -3.28112,
+     "z": 708,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter Oppenheimer's Chimney",
+     "lat": 54.50015,
+     "lon": -3.28102,
+     "z": 736,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg North-West Climb",
+     "lat": 54.49997,
+     "lon": -3.28092,
+     "z": 754,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe und breiter Kamin",
+     "von_z": 672,
+     "bis_z": 708,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+    },
+    {
+     "name": "Glatte Platte, V Rinne und Lamb’s Chimney",
+     "von_z": 708,
+     "bis_z": 736,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+    },
+    {
+     "name": "Oppenheimer's Chimney",
+     "von_z": 736,
+     "bis_z": 754,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "UKC Pillar Rock North Climb and North West Climb Rockfax description pitches Hand Traverse Stomach Traverse",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf (North-West Climb)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (North-West Climb)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (North-West Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf",
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://www.ukclimbing.com/logbook/crags/pillar-519/north-west_climb-6357"
+   ],
+   "offen": "Rund 130 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_SOUTH_WEST_CLIMB",
+   "name": "South-West Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1919,
+   "erstbegeher": "H. R. Pope und W. B. Brunskill 1911, vollendet von C. F. Holland, H. M. Kelly, C. G. Crawford und N. E. Odell, Juli 1919",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "MVS 4b",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links der West Jordan Gully",
+     "lat": 54.49945,
+     "lon": -3.2813,
+     "z": 712,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quadratisches Band",
+     "lat": 54.49948,
+     "lon": -3.28112,
+     "z": 741,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Stand unter dem Block",
+     "lat": 54.49954,
+     "lon": -3.28098,
+     "z": 762,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rille, Platte mit tiefem Griff und Rippe",
+     "von_z": 712,
+     "bis_z": 741,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+    },
+    {
+     "name": "Querung auf die Platte",
+     "von_z": 741,
+     "bis_z": 762,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+    },
+    {
+     "name": "Rippe und kurzer Riss zum High Man",
+     "von_z": 762,
+     "bis_z": 780,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock North-East Climb, South-West Climb, Nook and Wall climb first ascent description",
+    "Pillar Rock first ascents list South West Climb 1911, North East Climb 1912, Nook and Wall, Appian Way 1923 Kelly",
+    "UKC Pillar Rock North-East Climb, Nook and Wall, North Climb, South-West Climb grade logbook",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf (South-West Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2017/06/Arcteryx-Revival-NW-and-SW-Climbs-Pillar-rock-Ennerdale.pdf",
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=519"
+   ],
+   "offen": "Rund 75 m. Eine Liste führt die Route unter 1911, damals war erst die erste Länge geklettert. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_NOOK_AND_WALL",
+   "name": "Nook and Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1920,
+   "erstbegeher": "H. M. Kelly, C. F. Holland und R. E. W. Pritchard, 11. September 1920",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Very Difficult",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links vom Wasserfall",
+     "lat": 54.50027,
+     "lon": -3.2815,
+     "z": 670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische First Nook",
+     "lat": 54.5002,
+     "lon": -3.28132,
+     "z": 706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Nook and Wall",
+     "lat": 54.50008,
+     "lon": -3.2811,
+     "z": 748,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasige Nische, Kamin und Rippe",
+     "von_z": 670,
+     "bis_z": 706,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Die Wand, eine ausgesetzte Länge",
+     "von_z": 706,
+     "bis_z": 748,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock North-East Climb, South-West Climb, Nook and Wall climb first ascent description",
+    "Pillar Rock first ascents list South West Climb 1911, North East Climb 1912, Nook and Wall, Appian Way 1923 Kelly",
+    "UKC Pillar Rock North-East Climb, Nook and Wall, North Climb, South-West Climb grade logbook",
+    "Nook and Wall Climb Pillar Rock 1920 Kelly Holland Pritchard",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (Nook and Wall Climb)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+   ],
+   "offen": "Rund 90 m. Sehr schwierig, mit einer Länge im Grad Severe. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_APPIAN_WAY",
+   "name": "Appian Way",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "erstbegeher": "H. M. Kelly und R. E. W. Pritchard, 16. Juli 1923",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "HS 4b",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Grasterrasse mit grossem Block",
+     "lat": 54.50012,
+     "lon": -3.28152,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand in der Wandmitte",
+     "lat": 54.50006,
+     "lon": -3.28134,
+     "z": 718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Appian Way",
+     "lat": 54.49997,
+     "lon": -3.28112,
+     "z": 752,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 690,
+     "bis_z": 718,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    },
+    {
+     "name": "Ausgesetzte Wand zum Low Man",
+     "von_z": 718,
+     "bis_z": 752,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Appian Way Pillar Rock climb 1923 and Spiral Girdle Pillar Rock description",
+    "Pillar Rock first ascents list South West Climb 1911, North East Climb 1912, Nook and Wall, Appian Way 1923 Kelly",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf (Appian Way)",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (Appian Way)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/03/II-Pillar-Rock-1923.pdf",
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://rockfax.digital/guides/crag.php?id=1378"
+   ],
+   "offen": "Rund 64 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PILLAR_ROCK_SPIRAL_GIRDLE",
+   "name": "Spiral Girdle",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VS",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostseite (frei geschätzt)",
+     "lat": 54.5003,
+     "lon": -3.28022,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Nordwand (frei geschätzt)",
+     "lat": 54.50046,
+     "lon": -3.2808,
+     "z": 706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand des Low Man (frei geschätzt)",
+     "lat": 54.50018,
+     "lon": -3.28138,
+     "z": 722,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand des High Man (frei geschätzt)",
+     "lat": 54.49968,
+     "lon": -3.28126,
+     "z": 746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang über die Nordseite",
+     "von_z": 690,
+     "bis_z": 722,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://footlesscrow.blogspot.com/2011/"
+    },
+    {
+     "name": "Quergang über die Westwände",
+     "von_z": 722,
+     "bis_z": 746,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://footlesscrow.blogspot.com/2011/"
+    },
+    {
+     "name": "Ausstieg zum High Man",
+     "von_z": 746,
+     "bis_z": 780,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://footlesscrow.blogspot.com/2011/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Appian Way Pillar Rock climb 1923 and Spiral Girdle Pillar Rock description",
+    "Spiral Girdle Pillar Rock girdle traverse first ascent",
+    "Pillar Rock first Girdle Traverse Kelly Hargreaves Bridge Linnell 1931 Spiral Girdle Ennerdale",
+    "Seite geöffnet: https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf (Girdle Traverse, Spiral Girdle)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "http://footlesscrow.blogspot.com/2011/"
+   ],
+   "offen": "Unter dem Namen Spiral Girdle wurde nichts gefunden. Eingetragen ist der Girdle Traverse (Gürtelquergang, rund 1300 Fuss, Linnell, Bridge und Hargreaves 1931), ob das dieselbe Route ist, ist nicht belegt. Verlauf frei geschätzt. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK_LEICHTESTER_WEG",
+   "name": "Slab and Notch (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1863,
+   "erstbegeher": "J. W. E. Conybeare, 1863",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Grade 3 scramble",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Black Sail Pass",
+     "lat": 54.4928,
+     "lon": -3.248,
+     "z": 526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Robinson's Cairn",
+     "lat": 54.4977,
+     "lon": -3.27,
+     "z": 624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Slab and Notch Route",
+     "lat": 54.49945,
+     "lon": -3.28002,
+     "z": 730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Notch",
+     "lat": 54.49952,
+     "lon": -3.28044,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "High Level Route",
+     "von_z": 526,
+     "bis_z": 624,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Pillar_(Lake_District)"
+    },
+    {
+     "name": "Shamrock Traverse",
+     "von_z": 624,
+     "bis_z": 730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543"
+    },
+    {
+     "name": "Platte und Scharte",
+     "von_z": 730,
+     "bis_z": 760,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543"
+    },
+    {
+     "name": "Gipfelaufbau zum High Man",
+     "von_z": 760,
+     "bis_z": 780,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock Ennerdale Old West Route, Slab and Notch, New West Climb first ascent 1826 1901 description",
+    "Pillar Rock first ascents list South West Climb 1911, North East Climb 1912, Nook and Wall, Appian Way 1923 Kelly",
+    "UKC Pillar Rock North-East Climb, Nook and Wall, North Climb, South-West Climb grade logbook"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543",
+    "https://en.wikipedia.org/wiki/Pillar_(Lake_District)"
+   ],
+   "offen": "Ohne Klettern kommt man nicht hinauf, Kraxelei im Grad 3, als Klettertour Moderate. Erstbegehung 1863 durch J. W. E. Conybeare. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK_ABSTIEG",
+   "name": "Abstieg über Slab and Notch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Grade 3 scramble",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Black Sail Pass",
+     "lat": 54.4928,
+     "lon": -3.248,
+     "z": 526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Robinson's Cairn",
+     "lat": 54.4977,
+     "lon": -3.27,
+     "z": 624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Slab and Notch Route",
+     "lat": 54.49945,
+     "lon": -3.28002,
+     "z": 730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Notch",
+     "lat": 54.49952,
+     "lon": -3.28044,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel High Man",
+     "lat": 54.4996,
+     "lon": -3.2808,
+     "z": 780,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "High Level Route",
+     "von_z": 526,
+     "bis_z": 624,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Pillar_(Lake_District)"
+    },
+    {
+     "name": "Shamrock Traverse",
+     "von_z": 624,
+     "bis_z": 730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543"
+    },
+    {
+     "name": "Platte und Scharte",
+     "von_z": 730,
+     "bis_z": 760,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543"
+    },
+    {
+     "name": "Gipfelaufbau zum High Man",
+     "von_z": 760,
+     "bis_z": 780,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pillar Rock Ennerdale Old West Route, Slab and Notch, New West Climb first ascent 1826 1901 description",
+    "UKC Pillar Rock North-East Climb, Nook and Wall, North Climb, South-West Climb grade logbook"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.ukclimbing.com/logbook/crags/pillar-519/pillar_rock_by_slab_and_notch-264543",
+    "https://en.wikipedia.org/wiki/Pillar_(Lake_District)"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, hinunter. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK_LEICHTESTER_WEG"
+  }
+ ]
+}
