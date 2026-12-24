@@ -1,0 +1,1079 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO",
+ "name": "Cerro Bonete Chico",
+ "hoehe": 6759,
+ "lat": -28.01838,
+ "lon": -68.75611,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "vulkanisches Gestein mit gelbem Schwefelband",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager am kleinen Gletscher Südwest",
+   "lat": -28.05603,
+   "lon": -68.80978,
+   "z": 5314,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Westflanke",
+   "lat": -28.03775,
+   "lon": -68.7733,
+   "z": 5955,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südgipfel",
+   "lat": -28.03047,
+   "lon": -68.75585,
+   "z": 6668,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_BONETE_CHICO_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südostseite, Weg der Erstbesteiger aus dem Río del Oro",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Vicente Cicchitti, Cirilo Urriche",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne technische Schwierigkeiten",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Oberer Río del Oro an der Quelle",
+     "lat": -28.055,
+     "lon": -68.715,
+     "z": 5168,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südosthang",
+     "lat": -28.0404,
+     "lon": -68.7314,
+     "z": 5510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung zum Gipfelkamm",
+     "lat": -28.0257,
+     "lon": -68.7479,
+     "z": 6385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel",
+     "lat": -28.022,
+     "lon": -68.752,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll aus dem Quelltal",
+     "von_z": 5168,
+     "bis_z": 5510,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Historia/HIS_primera-bonetechico-larioja.htm"
+    },
+    {
+     "name": "Langer Schutthang",
+     "von_z": 5510,
+     "bis_z": 6385,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Historia/HIS_primera-bonetechico-larioja.htm"
+    },
+    {
+     "name": "Gipfelkamm mit Blöcken",
+     "von_z": 6385,
+     "bis_z": 6759,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Historia/HIS_primera-bonetechico-larioja.htm"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Bonete Chico primera ascension 1970 Cicchitti Urriche",
+    "Bonete Chico southeast first ascent route Jague Rio del Oro",
+    "Seite geöffnet https://old.culturademontania.org.ar/Historia/HIS_primera-bonetechico-larioja.htm Erstbesteigung",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-bonete-group/ Erstbesteigung"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Historia/HIS_primera-bonetechico-larioja.htm",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-bonete-group/",
+    "https://publications.americanalpineclub.org/articles/12199932602"
+   ],
+   "offen": "Jahr 14. bis 16. Januar 1970 belegt (zwei Quellen nennen verschiedene Tage). Anmarsch über Jagüé und Río del Oro belegt, die Linie am Berg und die Seite sind geschätzt. Laut AAJ ohne technische Schwierigkeiten. Walther Penck stand 1913 nach Alexander von Götz wohl auf einem anderen Gipfel (6222 m) nördlich davon."
+  },
+  {
+   "id": "ROUTE_CERRO_BONETE_CHICO_SOUTHWEST_FACE",
+   "name": "Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "max. 55 Grad, Class 3",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": "M3",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager am kleinen Gletscher Südwest",
+     "lat": -28.05603,
+     "lon": -68.80978,
+     "z": 5314,
+     "genau": "belegt"
+    },
+    {
+     "name": "Enges Tal über den Büßerschnee",
+     "lat": -28.0485,
+     "lon": -68.7992,
+     "z": 5504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllhang unter der Südwestwand",
+     "lat": -28.0334,
+     "lon": -68.7777,
+     "z": 5983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne und Mischgelände zum Grat",
+     "lat": -28.0259,
+     "lon": -68.7669,
+     "z": 6472,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche mit den drei Pyramiden",
+     "lat": -28.0221,
+     "lon": -68.7615,
+     "z": 6571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Tal und Büßerschnee",
+     "von_z": 5314,
+     "bis_z": 5983,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+    },
+    {
+     "name": "Geröll zur oberen Südwestwand",
+     "von_z": 5983,
+     "bis_z": 6200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+    },
+    {
+     "name": "Rinne und Mischgelände",
+     "von_z": 6200,
+     "bis_z": 6472,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+    },
+    {
+     "name": "Schneefeld zur Hochfläche",
+     "von_z": 6472,
+     "bis_z": 6571,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+    },
+    {
+     "name": "Gelbes Felsband der höchsten Pyramide",
+     "von_z": 6571,
+     "bis_z": 6759,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/164690/south-west-face.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/route/164690/south-west-face.html Südwestwand",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-pissis-bonete-region-various-activity/ Südwestwand",
+    "Cerro Bonete Chico primer ascenso cara sudoeste 2004",
+    "Bonete Chico southwest face couloir first ascent Corax",
+    "Bonete Chico southwest face 2004 new route"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/route/164690/south-west-face.html",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-pissis-bonete-region-various-activity/",
+    "https://www.summitpost.org/users/corax/19208"
+   ],
+   "offen": "Erstbegehung nicht gefunden, Jahr leer (die alte Angabe 2004 ließ sich nicht belegen). Janne Corax ging die Wand allein, laut AAJ vermutlich als zweite Begehung. Verlauf nach seiner Beschreibung, nur das Lager hat belegte Koordinaten. Höchstens 55 Grad, Fels Klasse 3."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_SUEDWEST_SATTEL",
+   "name": "Südwestroute über den Sattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Jaime Suárez und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine schwierigen Stellen",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fahrzeugende Südwesttal",
+     "lat": -28.07927,
+     "lon": -68.83123,
+     "z": 4913,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1 Südwestroute",
+     "lat": -28.03236,
+     "lon": -68.79086,
+     "z": 5678,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 2 auf der Hochfläche",
+     "lat": -28.01971,
+     "lon": -68.76875,
+     "z": 6458,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel unter dem Gipfel",
+     "lat": -28.0188,
+     "lon": -68.761,
+     "z": 6590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Trockenes Bachbett und Schneefelder",
+     "von_z": 4913,
+     "bis_z": 5678,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/168374/south-west-north-traverse.html"
+    },
+    {
+     "name": "Stufen aus Schneefeldern",
+     "von_z": 5678,
+     "bis_z": 6458,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/168374/south-west-north-traverse.html"
+    },
+    {
+     "name": "Hochfläche zum Sattel",
+     "von_z": 6458,
+     "bis_z": 6590,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/168374/south-west-north-traverse.html"
+    },
+    {
+     "name": "Schutt zum Gipfel",
+     "von_z": 6590,
+     "bis_z": 6759,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/168374/south-west-north-traverse.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/route/168374/south-west-north-traverse.html Südwestroute",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ Südwestroute 1996",
+    "Bonete Chico Jaime Suarez 1996 southwest normal route",
+    "Seite geöffnet https://summitpost.org/mountain/153958 Südwestroute"
+   ],
+   "quellen": [
+    "https://summitpost.org/route/168374/south-west-north-traverse.html",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/",
+    "https://summitpost.org/mountain/153958"
+   ],
+   "offen": "Die AAJ nennt Suárez 1996 mit einer neuen Route von Südwesten, die heute Normalweg sei. Dass es die auf SummitPost beschriebene Linie ist, ist eine Annahme. Die Lagerpunkte sind von SummitPost, der Sattel ist geschätzt. Keine schwierigen Stellen.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_WESTFLANKE",
+   "name": "Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Alexander von Götz und Partner",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -28.06838,
+     "lon": -68.8205,
+     "z": 5059,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager Westflanke",
+     "lat": -28.03775,
+     "lon": -68.7733,
+     "z": 5955,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mittlerer Westhang",
+     "lat": -28.03,
+     "lon": -68.7664,
+     "z": 6306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westhang unter dem Gipfelplateau",
+     "lat": -28.0223,
+     "lon": -68.7596,
+     "z": 6612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandpiste und Schutt zum Hochlager",
+     "von_z": 5059,
+     "bis_z": 5955,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    },
+    {
+     "name": "Langer Westhang",
+     "von_z": 5955,
+     "bis_z": 6612,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    },
+    {
+     "name": "Gipfelplateau und letzter Aufbau",
+     "von_z": 6612,
+     "bis_z": 6759,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ Westroute 1999",
+    "Bonete 6759 Alex von Götz 1999 western route",
+    "Bonete Chico west face climbers log high camp",
+    "Cerro Bonete Chico cara oeste ruta normal"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/",
+    "https://summitpost.org/bonete-chico/climbers-log/153958"
+   ],
+   "offen": "1999 eine Route von Westen (AAJ). Lagerpunkte aus dem SummitPost Gipfelbuch zur Westseite, die Linie darüber und die Schwierigkeit sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_WESTSUEDWEST",
+   "name": "Westsüdwestroute der Expeditionen aus Mar del Plata",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Expeditionen aus Mar del Plata",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südwestlicher Anmarsch zur Westsüdwestseite",
+     "lat": -28.05,
+     "lon": -68.8,
+     "z": 5475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestrippe unten",
+     "lat": -28.0394,
+     "lon": -68.783,
+     "z": 5842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestrippe oben",
+     "lat": -28.0288,
+     "lon": -68.766,
+     "z": 6351,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm südwestlich des Gipfels",
+     "lat": -28.0235,
+     "lon": -68.7575,
+     "z": 6602,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 5475,
+     "bis_z": 5842,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Westsüdwestrippe",
+     "von_z": 5842,
+     "bis_z": 6351,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Firn zum Gipfelkamm",
+     "von_z": 6351,
+     "bis_z": 6602,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    },
+    {
+     "name": "Gipfelkamm aus Blöcken",
+     "von_z": 6602,
+     "bis_z": 6759,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ Westsüdwestroute",
+    "Cerro Bonete expedicion Mar del Plata ruta oeste sudoeste",
+    "Bonete Mar del Plata 1998 2005 west southwest route Almaraz",
+    "Cerro Bonete Chico Guillermo Almaraz expedicion cumbre oeste",
+    "Bonete Chico west summit 6501 first ascent Mar del Plata year",
+    "Bonete Henri Barret west southwest"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
+   ],
+   "offen": "Nur belegt, dass zwischen 1998 und 2005 eine Route von Westsüdwest eröffnet wurde. Genaues Jahr, Namen und Verlauf fehlen. Linie, Gelände und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_MENDIZALE",
+   "name": "Ruta Mendizale, Südwestwand des Südgipfels",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Jabi Txikon, Arkaitz Ibarra",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Südwesten unter dem Südgipfel",
+     "lat": -28.05,
+     "lon": -68.78,
+     "z": 5679,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand des Südgipfels",
+     "lat": -28.042,
+     "lon": -68.7712,
+     "z": 5869,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwestwand",
+     "lat": -28.036,
+     "lon": -68.765,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwestwand",
+     "lat": -28.032,
+     "lon": -68.7602,
+     "z": 6519,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": -28.03047,
+     "lon": -68.75585,
+     "z": 6668,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Wandfuß",
+     "von_z": 5679,
+     "bis_z": 5869,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5869,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 6150,
+     "bis_z": 6519,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Ausstieg zum Südgipfel",
+     "von_z": 6519,
+     "bis_z": 6668,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf Ruta Mendizale",
+    "Txikon Ibarra Bonete invierno 2012 Ruta Mendizale",
+    "Jabi Txikon Bonete winter ascent Mendizale southwest face",
+    "Ruta Mendizale Bonete cara suroeste grado",
+    "Txikon Bonete 6759 primera invernal junio 2012",
+    "Bonete Chico south summit 6668 southwest face new route"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+   ],
+   "offen": "Erstmals 22. Juni 2012, versehentlich auf dem Weg zum Hauptgipfel. Zwei Tage später wiederholt und bis zum Hauptgipfel weiter (erste Winterbesteigung). Verlauf in der Wand, Neigung und Schwierigkeit geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -28.06838,
+     "lon": -68.8205,
+     "z": 5059,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager Westflanke",
+     "lat": -28.03775,
+     "lon": -68.7733,
+     "z": 5955,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mittlerer Westhang",
+     "lat": -28.03,
+     "lon": -68.7664,
+     "z": 6306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westhang unter dem Gipfelplateau",
+     "lat": -28.0223,
+     "lon": -68.7596,
+     "z": 6612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandpiste und Schutt zum Hochlager",
+     "von_z": 5059,
+     "bis_z": 5955,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    },
+    {
+     "name": "Langer Westhang",
+     "von_z": 5955,
+     "bis_z": 6612,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    },
+    {
+     "name": "Gipfelplateau und letzter Aufbau",
+     "von_z": 6612,
+     "bis_z": 6759,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "leichtester Weg Cerro Bonete Chico Westseite",
+    "Seite geöffnet https://summitpost.org/bonete-chico/climbers-log/153958 leichtester Weg",
+    "Seite geöffnet https://summitpost.org/mountain/153958 leichtester Weg",
+    "Bonete Chico easiest route west side Caldera del Inca"
+   ],
+   "quellen": [
+    "https://summitpost.org/bonete-chico/climbers-log/153958",
+    "https://summitpost.org/mountain/153958",
+    "https://summitpost.org/route/168374/south-west-north-traverse.html"
+   ],
+   "offen": "Gleiche Linie wie die Westflanke. Lagerpunkte belegt, Linie und Schwierigkeit geschätzt. SummitPost nennt für den Abstieg auch die Nordwestflanke über Schutt.",
+   "gleich_wie": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_WESTFLANKE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_ABSTIEG",
+   "name": "Abstieg über die Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -28.06838,
+     "lon": -68.8205,
+     "z": 5059,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager Westflanke",
+     "lat": -28.03775,
+     "lon": -68.7733,
+     "z": 5955,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mittlerer Westhang",
+     "lat": -28.03,
+     "lon": -68.7664,
+     "z": 6306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westhang unter dem Gipfelplateau",
+     "lat": -28.0223,
+     "lon": -68.7596,
+     "z": 6612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bonete Chico",
+     "lat": -28.01838,
+     "lon": -68.75611,
+     "z": 6759,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandpiste und Schutt zum Hochlager",
+     "von_z": 5059,
+     "bis_z": 5955,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    },
+    {
+     "name": "Langer Westhang",
+     "von_z": 5955,
+     "bis_z": 6612,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    },
+    {
+     "name": "Gipfelplateau und letzter Aufbau",
+     "von_z": 6612,
+     "bis_z": 6759,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bonete-chico/climbers-log/153958"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cerro Bonete Chico descenso ruta oeste",
+    "Seite geöffnet https://summitpost.org/route/168374/south-west-north-traverse.html Abstieg",
+    "Seite geöffnet https://summitpost.org/bonete-chico/climbers-log/153958 Abstieg",
+    "Bonete Chico descent route northwest flank scree"
+   ],
+   "quellen": [
+    "https://summitpost.org/bonete-chico/climbers-log/153958",
+    "https://summitpost.org/mountain/153958",
+    "https://summitpost.org/route/168374/south-west-north-traverse.html"
+   ],
+   "offen": "Gleiche Linie wie die Westflanke. Lagerpunkte belegt, Linie und Schwierigkeit geschätzt. SummitPost nennt für den Abstieg auch die Nordwestflanke über Schutt.",
+   "gleich_wie": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_WESTFLANKE"
+  }
+ ]
+}
