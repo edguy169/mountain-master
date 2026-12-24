@@ -625,12 +625,15 @@ def routen(s):
     for o in D['orte']:
         if o['art']=='gipfel':continue
         o=dict(o,**K.get('orte_lage',{}).get(o['name'],{}))      # berichtigte Lage aus der Konfig, die Recherche bleibt
-        x,y=s.lokal(o['lat'],o['lon']);f=int(s.feld_bei(int(round(y/s.res)),int(round(x/s.res))));s.orte.append(dict(art=o['art'],name=o['name'],x=round(float(x),1),y=round(float(y),1),z=o['z'],feld=f,hoehe_echt=o['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,quelle=o.get('quelle'),herkunft='belegt' if o.get('genau')=='belegt' else 'geschätzt'))
+        x,y=s.lokal(o['lat'],o['lon']);i_,j_=int(round(y/s.res)),int(round(x/s.res))
+        if not(0<=i_<s.aus.shape[0] and 0<=j_<s.aus.shape[1]) or s.aus[i_,j_]:print('ACHTUNG, Ort außerhalb des Gebiets, weggelassen:',o['name'],'(umkreis_m größer machen oder orte_lage setzen)');continue
+        f=int(s.feld_bei(i_,j_));s.orte.append(dict(art=o['art'],name=o['name'],x=round(float(x),1),y=round(float(y),1),z=o['z'],feld=f,hoehe_echt=o['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,quelle=o.get('quelle'),herkunft='belegt' if o.get('genau')=='belegt' else 'geschätzt'))
 # ---------- Wege zwischen den Felsen ----------
 def wege(nr):
     """Je Einheit 2 km Weg: Felder von höchstens 250 m Länge, 6 m breit, Wanderweg mit Schwierigkeit 0"""
     import bau as BA
     K=konfig(nr);A=arbeit(nr);res=float(K['res']);E_=np.load(A+'einheit.npy',mmap_mode='r');z=np.load(A+'z.npy',mmap_mode='r');inf=json.load(open(A+'einheiten.json'));W=wegpunkte_utm(K);a=json.load(open(A+'gitter.json'))['ziel'];P=[];sp=[]
+    if not W:return      # keine Wege zwischen den Felsen
     for q,l in enumerate(W):
         ks=int(K['weg_stueck_m']/2);n=max(1,round(len(l)/ks));P.append(l);sp.append(np.minimum((np.arange(len(l))*n//len(l)),n-1)+(sp[-1].max()+1 if sp else 0))
     P=np.concatenate(P);sp=np.concatenate(sp);B=cKDTree(P)

@@ -167,7 +167,7 @@ def foto(k,aus,L):
             if os.path.isdir(TR):await pg.route('**/three@0.160.0/**',lokal)
             pg.on('pageerror',lambda e:print('FEHLER',str(e)[:300]));await pg.goto('http://127.0.0.1:%d/index.html?foto=1&massiv=%s'%(port,K['nr']));await pg.wait_for_function('window.MM&&MM.S.bereit',timeout=240000)
             for l in L:
-                q=l.split('|');o=O[q[0]];ax,ay=map(float,q[1].split(','));bx,by=map(float,q[2].split(','));X,Y=o['x']+ax,o['y']-ay;await pg.evaluate('MM.zustand(%s);MM.blick(%f,%f,%f,%f,%f,%f)'%(q[5] if len(q)>5 else 0,o['x']+bx,o['z']+float(q[3]),o['y']-by,X,o['z']+float(q[4]),Y));await pg.wait_for_timeout(1500);await pg.wait_for_function('MM.S.lade===0',timeout=120000);await pg.wait_for_timeout(2500);B.append(cv2.imdecode(np.frombuffer(await pg.screenshot(),'u1'),1)[:,280:])
+                q=l.split('|');o=O[q[0]];ax,ay=map(float,q[1].split(','));bx,by=map(float,q[2].split(','));X,Y=o['x']+ax,o['y']-ay;await pg.evaluate('MM.zustand(%s);MM.blick(%f,%f,%f,%f,%f,%f)'%(q[5] if len(q)>5 else 0,o['x']+bx,o['z']+float(q[3]),o['y']-by,X,o['z']+float(q[4]),Y));await pg.wait_for_timeout(1500);await pg.evaluate('MM.bild()');await pg.wait_for_function('MM.S.lade===0',timeout=120000);await pg.wait_for_timeout(1500);await pg.evaluate('MM.bild()');B.append(cv2.imdecode(np.frombuffer(await pg.screenshot(),'u1'),1)[:,280:])
             await b.close()
     time.sleep(1)
     try:asyncio.run(los())
