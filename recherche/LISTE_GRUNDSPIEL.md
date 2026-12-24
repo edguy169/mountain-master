@@ -209,8 +209,8 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 77.1 Front Range (2 Ziele, 10 Einträge)
 
-- [ ] Longs Peak (4346 m), 7, `recherche/massiv_76/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK.json`
-- [ ] Petit Grepon (3658 m), 3, `recherche/massiv_76/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PETIT_GREPON.json`
+- [x] Longs Peak (4346 m), 7, `recherche/massiv_76/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK.json`
+- [x] Petit Grepon (3658 m), 3, `recherche/massiv_76/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PETIT_GREPON.json`
 
 ## Stück 166.1 Tahquitz (1 Ziele, 10 Einträge)
 
