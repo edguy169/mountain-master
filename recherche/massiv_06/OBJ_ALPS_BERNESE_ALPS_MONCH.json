@@ -1205,31 +1205,31 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Fuß der Nordwestwand",
-     "lat": 46.5605,
-     "lon": 7.959,
-     "z": 2900,
+     "name": "Fuß des Couloirs unter dem Nollen",
+     "lat": 46.56114,
+     "lon": 7.9879,
+     "z": 3151,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Couloirs",
-     "lat": 46.5573,
-     "lon": 7.97167,
-     "z": 3200,
+     "name": "Couloir unter der Engstelle",
+     "lat": 46.56086,
+     "lon": 7.98927,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
      "name": "Oben Engstelle",
-     "lat": 46.55718,
-     "lon": 7.98633,
-     "z": 3700,
+     "lat": 46.55992,
+     "lon": 7.99343,
+     "z": 3714,
      "genau": "geschätzt"
     },
     {
      "name": "Grat",
-     "lat": 46.55806,
-     "lon": 7.99398,
-     "z": 3950,
+     "lat": 46.55934,
+     "lon": 7.99596,
+     "z": 3922,
      "genau": "geschätzt"
     },
     {
@@ -1237,14 +1237,14 @@
      "lat": 46.55851,
      "lon": 7.99725,
      "z": 4110,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
      "name": "Zustieg und Fuß des Couloirs",
-     "von_z": 2900,
-     "bis_z": 3200,
+     "von_z": 3151,
+     "bis_z": 3250,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
@@ -1259,8 +1259,8 @@
     },
     {
      "name": "Couloir mit Engstelle",
-     "von_z": 3200,
-     "bis_z": 3700,
+     "von_z": 3250,
+     "bis_z": 3714,
      "baustein": "Rinne",
      "fels": 4,
      "eis": 6,
@@ -1275,8 +1275,8 @@
     },
     {
      "name": "Obere Eiswand zum Grat",
-     "von_z": 3700,
-     "bis_z": 3950,
+     "von_z": 3714,
+     "bis_z": 3922,
      "baustein": "Steiles und dünnes Eis",
      "fels": 0,
      "eis": 6,
@@ -1291,7 +1291,7 @@
     },
     {
      "name": "Schneegrat zum Gipfel",
-     "von_z": 3950,
+     "von_z": 3922,
      "bis_z": 4110,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1312,9 +1312,10 @@
     "https://services.thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch",
     "https://www.summitpost.org/haston-eistrup/579357",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
-    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/"
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/moench-1194/alpinism/",
+    "https://www.summitpost.org/haston-eistrup/579357/c-661677"
    ],
-   "offen": "September 1976, Haston und Eistrup (BMC). Sie folgten dem Couloir durch die Engstelle zwischen den Felsen der Nordwestwand links und dem großen Serac des Nollen (BMC 2011). Grad ED- (SummitPost-Bildtext), AS- V (Führer). Die Neigung des ursprünglichen Wegs steht nicht in den geöffneten Seiten, die Ausstiegsvariante von 2007 hat 65 und 85 Grad und danach 250 m mit 50 bis 55 Grad (BMC), ich nehme 70 Grad im Mittel und wert_eis 6. Einstieg 2900 m und Zwischenhöhen geschätzt, die Wand ist nach BMC etwa 1000 m hoch. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung.",
+   "offen": "September 1976, Haston und Eistrup (BMC). Sie folgten dem Couloir durch die Engstelle zwischen den Felsen der Nordwestwand links und dem großen Serac des Nollen (BMC 2011). Grad ED- (SummitPost-Bildtext), AS- V (Führer). Die Neigung des ursprünglichen Wegs steht nicht in den geöffneten Seiten, die Ausstiegsvariante von 2007 hat 65 und 85 Grad und danach 250 m mit 50 bis 55 Grad (BMC), ich nehme 70 Grad im Mittel und wert_eis 6. Einstieg 2900 m und Zwischenhöhen geschätzt, die Wand ist nach BMC etwa 1000 m hoch. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung. Nacharbeit 3.2 hat die Wegpunkte neu gelegt, vorher lagen sie 400 bis 800 m neben dem Gelände (der Einstieg lag auf dem Gletscher im Westen). Die Linie liegt jetzt zwischen der Nollen-Route und der Lauper-Route, weil die Bildunterschrift von SummitPost die Eiskaskaden der Haston-Eistrup links des Nollen zeigt und BMC das Couloir zwischen dem Nollen-Serac und den Felsen der Nordwestwand nennt. BMC: TD+, 70 bis 75 Grad in der Engstelle, im schlecht vereisten Zustand eine kurze M5-Länge. Genauere Punkte nennt keine Seite, die Punkte sind nach dem Höhenraster gesetzt, der Zustieg ab der Guggihütte ist nicht eingezeichnet (Start im Gletscherbecken auf etwa 3200 m).",
    "vor_1963": false
   },
   {
@@ -1335,30 +1336,30 @@
    "wegpunkte": [
     {
      "name": "Fuß der Nordwand",
-     "lat": 46.564,
-     "lon": 7.974,
-     "z": 2900,
+     "lat": 46.56301,
+     "lon": 7.99153,
+     "z": 3278,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Wand",
-     "lat": 46.56117,
-     "lon": 7.98363,
-     "z": 3200,
+     "name": "Untere Wand",
+     "lat": 46.56265,
+     "lon": 7.99193,
+     "z": 3335,
      "genau": "geschätzt"
     },
     {
      "name": "Mitte der Wand",
-     "lat": 46.55865,
-     "lon": 7.99167,
-     "z": 3700,
+     "lat": 46.56082,
+     "lon": 7.99476,
+     "z": 3709,
      "genau": "geschätzt"
     },
     {
      "name": "Grat",
-     "lat": 46.55888,
-     "lon": 7.99498,
-     "z": 3950,
+     "lat": 46.55964,
+     "lon": 7.99665,
+     "z": 3947,
      "genau": "geschätzt"
     },
     {
@@ -1366,14 +1367,14 @@
      "lat": 46.55851,
      "lon": 7.99725,
      "z": 4110,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
      "name": "Zustieg",
-     "von_z": 2900,
-     "bis_z": 3200,
+     "von_z": 3278,
+     "bis_z": 3335,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
@@ -1388,8 +1389,8 @@
     },
     {
      "name": "Nordwand",
-     "von_z": 3200,
-     "bis_z": 3700,
+     "von_z": 3335,
+     "bis_z": 3709,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 4,
@@ -1404,8 +1405,8 @@
     },
     {
      "name": "Obere Wand",
-     "von_z": 3700,
-     "bis_z": 3950,
+     "von_z": 3709,
+     "bis_z": 3947,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
      "eis": 4,
@@ -1420,7 +1421,7 @@
     },
     {
      "name": "Schneegrat zum Gipfel",
-     "von_z": 3950,
+     "von_z": 3947,
      "bis_z": 4110,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1437,9 +1438,10 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/",
+    "https://alpinist.com/?p=57780"
    ],
-   "offen": "Das SAC-Archiv führt 'Nordwand, Route Siegrist-Steck (Mönchexpress)' mit dem Grad AS (Führer 2010). Jahr, Länge, Verlauf und Höhen stehen in keiner geöffneten Seite, das Jahr 2000 der alten Liste ist nicht belegt. Siegrist und Steck waren nach lacrux.com und bergsteigen.com 2004 für die Nordwand-Trilogie unterwegs, ob das dieselbe Route ist, ist offen. Der ganze Verlauf ist hier ein Platzhalter aus dem Grad (Einstieg, Abschnitte, Lage), nichts davon ist beschrieben. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung. vor_1963 false, weil die Erstbegeher Siegrist (geboren 1972) und Steck (geboren 1976) 1963 noch nicht kletterten, das Jahr selbst bleibt offen.",
+   "offen": "Das SAC-Archiv führt \"Nordwand, Route Siegrist-Steck (Mönchexpress)\" mit dem Grad AS (Führer 2010). Nacharbeit 3.2 hat mehrere Suchen gemacht (Mönchexpress, Siegrist, Steck, Mönch Nordwand) und keine Beschreibung gefunden. Alpinist 2004 (Steck) erzählt die Überschreitung von Eiger, Mönch und Jungfrau in 25 Stunden, der Mönch wurde dabei vom Eigerjoch her erreicht, es ist keine Nordwandroute. Jahr, Länge, Verlauf und Höhen stehen in keiner geöffneten Seite. Der Verlauf ist ein Platzhalter aus dem Grad. Nacharbeit 3.2 hat die Wegpunkte so gelegt, dass sie zum Gelände passen (vorher bis 290 m daneben), sie liegen östlich der Lauper-Route, weil dort sonst nichts liegt. Alle Wegpunkt-Koordinaten außer dem Gipfel sind geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
    "vor_1963": false
   },
   {
@@ -1451,7 +1453,7 @@
    "erstbegeher": "Dick Renshaw, Dave Wilkinson",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "AS (Führer 2010, SAC-Archiv)",
+   "grad_original": "ED2 (BMC), AS (Führer 2010, SAC-Archiv)",
    "grad_uiaa": "V",
    "wert_fels": 5,
    "wert_eis": 5,
@@ -1459,31 +1461,31 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Nordwestwand",
-     "lat": 46.564,
-     "lon": 7.968,
-     "z": 2900,
+     "name": "Fuß der Wand im Gletscherbecken",
+     "lat": 46.56176,
+     "lon": 7.98911,
+     "z": 3124,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Wand",
-     "lat": 46.56135,
-     "lon": 7.97912,
-     "z": 3200,
+     "name": "Steiles Eis durch die Felsriegel",
+     "lat": 46.56145,
+     "lon": 7.99016,
+     "z": 3208,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte der Wand",
-     "lat": 46.55768,
-     "lon": 7.99113,
-     "z": 3700,
+     "name": "Gemischtes Gelände",
+     "lat": 46.56022,
+     "lon": 7.99387,
+     "z": 3722,
      "genau": "geschätzt"
     },
     {
      "name": "Grat",
-     "lat": 46.55842,
-     "lon": 7.99419,
-     "z": 3950,
+     "lat": 46.55944,
+     "lon": 7.99619,
+     "z": 3941,
      "genau": "geschätzt"
     },
     {
@@ -1491,14 +1493,14 @@
      "lat": 46.55851,
      "lon": 7.99725,
      "z": 4110,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
      "name": "Zustieg",
-     "von_z": 2900,
-     "bis_z": 3200,
+     "von_z": 3124,
+     "bis_z": 3208,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
@@ -1513,8 +1515,8 @@
     },
     {
      "name": "Nordwand im Winter",
-     "von_z": 3200,
-     "bis_z": 3700,
+     "von_z": 3208,
+     "bis_z": 3722,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 5,
@@ -1529,8 +1531,8 @@
     },
     {
      "name": "Obere Wand",
-     "von_z": 3700,
-     "bis_z": 3950,
+     "von_z": 3722,
+     "bis_z": 3941,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
      "eis": 4,
@@ -1545,7 +1547,7 @@
     },
     {
      "name": "Schneegrat zum Gipfel",
-     "von_z": 3950,
+     "von_z": 3941,
      "bis_z": 4110,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1566,8 +1568,9 @@
     "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20233-236%20Connor%20Europe.pdf",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
    ],
-   "offen": "BMC: wenige Monate nach Haston und Eistrup (September 1976) besuchten Dick Renshaw und Dave Wilkinson die Nordwestwand im Winter. Das Alpine Journal 1978 nennt Renshaw und Wilkinson im Dezember 1976 (nur Suchauszug gelesen). Ich nehme Dezember 1976. Grad AS (Führer). Der Verlauf ist nirgends beschrieben, alles ist Platzhalter. Das SMC-Journal 1977 aus der alten Liste habe ich nicht öffnen können. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung.",
-   "vor_1963": false
+   "offen": "BMC (gelesen): Renshaw und Wilkinson stiegen vom 23. bis 26. Dezember 1976, wenige Monate nach Haston und Eistrup, im Winter durch die direkteste Linie an der Nordwestwand, eine Mulde zwischen der Wand und der Lauper-Rippe, an der schon mehrere Seilschaften gescheitert waren. Unten steiles Eis durch Felsriegel (anhaltend schottisch 5), darüber leichteres Mischgelände, schlechte Standplätze, ausgezeichnete Kletterei, ED2. Das Alpine Journal 1978 nennt Dezember 1976 und eine zentrale Linie der Nordwestwand (nur Suchauszug, \"Month\" ist ein Texterkennungsfehler für Mönch). Der genaue Verlauf steht in keiner gelesenen Seite. Nacharbeit 3.2 hat die Wegpunkte neu gelegt, vorher lagen sie bis 530 m neben dem Gelände. Die Linie liegt jetzt zwischen Nollen-Route und Lauper-Route, weil BMC die Mulde neben der Lauper-Rippe nennt, die Punkte sind nach dem Höhenraster gesetzt, Neigungen sind aus schottisch 5 und ED2 geschätzt. Der Zustieg ab der Guggihütte ist nicht eingezeichnet (Start im Gletscherbecken auf etwa 3200 m). Alle Wegpunkt-Koordinaten außer dem Gipfel sind geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOENCH_NORTHWEST_FACE_HUTTON_INAEBNIT_RUBI",
@@ -1578,39 +1581,39 @@
    "erstbegeher": "Frau Hutton-Rudolf mit den Führern Adolf Rubi und Peter Inäbnit",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "AS V (Führer 2010, SAC-Archiv)",
+   "grad_original": "ED1 (BMC), AS V (Führer 2010, SAC-Archiv)",
    "grad_uiaa": "V",
    "wert_fels": 5,
-   "wert_eis": 4,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Nordwestwand",
-     "lat": 46.564,
-     "lon": 7.97,
-     "z": 2900,
+     "name": "Fuß der Wand im Westen des Nollen",
+     "lat": 46.55926,
+     "lon": 7.98426,
+     "z": 3213,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Wand",
-     "lat": 46.56126,
-     "lon": 7.97954,
-     "z": 3200,
+     "name": "Untere Wand im Kalk",
+     "lat": 46.55907,
+     "lon": 7.98662,
+     "z": 3357,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte der Wand",
-     "lat": 46.55865,
-     "lon": 7.99167,
-     "z": 3700,
+     "name": "Obere Wand im Granit",
+     "lat": 46.55903,
+     "lon": 7.9921,
+     "z": 3682,
      "genau": "geschätzt"
     },
     {
      "name": "Grat",
-     "lat": 46.55842,
-     "lon": 7.99419,
-     "z": 3950,
+     "lat": 46.55905,
+     "lon": 7.99528,
+     "z": 3942,
      "genau": "geschätzt"
     },
     {
@@ -1618,14 +1621,14 @@
      "lat": 46.55851,
      "lon": 7.99725,
      "z": 4110,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
      "name": "Zustieg",
-     "von_z": 2900,
-     "bis_z": 3200,
+     "von_z": 3213,
+     "bis_z": 3357,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
@@ -1639,12 +1642,12 @@
      "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
     },
     {
-     "name": "Nordwestwand, direkte Linie",
-     "von_z": 3200,
-     "bis_z": 3700,
+     "name": "Nordwestwand, direkte Linie im Kalk",
+     "von_z": 3357,
+     "bis_z": 3682,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
-     "eis": 4,
+     "eis": 2,
      "steil_grad": 60,
      "griffe": 2,
      "haken": 0,
@@ -1655,13 +1658,13 @@
      "quelle": "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch"
     },
     {
-     "name": "Obere Wand zum Grat",
-     "von_z": 3700,
-     "bis_z": 3950,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 4,
-     "steil_grad": 55,
+     "name": "Obere Wand im Granit",
+     "von_z": 3682,
+     "bis_z": 3942,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
@@ -1672,7 +1675,7 @@
     },
     {
      "name": "Schneegrat zum Gipfel",
-     "von_z": 3950,
+     "von_z": 3942,
      "bis_z": 4110,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1692,8 +1695,9 @@
     "https://thebmc.co.uk/possible-new-route-on-bernese-oberlands-monch",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/1194/archive/"
    ],
-   "offen": "Fehlt in daten/routen.json, ist aber echt: BMC nennt als erste Route an der Nordwestwand eine direkte Linie, August 1934, Frau Hutton-Rudolf, geführt von Adolf Rubi und Peter Inabnit, Fels schlecht und steinschlaggefährdet in trockenen Jahren. Das SAC-Archiv führt sie als 'Route Hutton-Inäbnit-Rubi', AS V. Der Verlauf ist nicht beschrieben, Platzhalter aus dem Grad. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung.",
-   "vor_1963": true
+   "offen": "BMC (gelesen): Die erste Route an der rund 1000 m hohen Nordwestwand war eine direkte Linie, August 1934, Frau Hutton-Rudolf mit den Führern Adolf Rubi und Peter Inäbnit. Unten Kalk etwa V, oben Granit etwa III, insgesamt ED1, schlechter Fels, in trockenen Jahren Steinschlag, wird kaum noch begangen und gilt nicht mehr als Sommerroute. Fehlt in daten/routen.json, ist aber echt. Der Verlauf steht in keiner gelesenen Seite. Nacharbeit 3.2 hat die Wegpunkte neu gelegt, vorher lagen sie bis 470 m neben dem Gelände. Die Linie liegt jetzt westlich des Nollen, weil BMC sie als erste Route der Nordwestwand nennt, die Punkte sind nach dem Höhenraster gesetzt. Der Zustieg ist nicht eingezeichnet (Start auf etwa 3200 m). Alle Wegpunkt-Koordinaten außer dem Gipfel sind geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOENCH_LEICHTESTER_WEG",
