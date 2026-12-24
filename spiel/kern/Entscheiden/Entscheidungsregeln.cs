@@ -1,0 +1,150 @@
+using System.Text.Json;
+
+namespace MountainMaster.Kern.Entscheiden;
+
+/// <summary>Wie wichtig einem ein Ziel ist (P170, P183). Halbrente zählt immer wie Training (P213).</summary>
+public enum Zielgewicht : byte { Training, Normal, Gross, Traum }
+
+/// <summary>Wetter, so grob wie es beim Entscheiden zählt.</summary>
+public enum Bergwetter : byte { Gut, Wind, Schnee, WindSchnee, Sturm, Nebel, Gewitter }
+
+/// <summary>Die Lage, um die es geht. Danach richtet sich, welches Können bei einer Stimme zählt.</summary>
+public enum Lagenart : byte { NeueStelle, Gescheitert, GefahrVoraus, Wetter, Koerper, Ausruestung, Verirrt, Not, Planen, Gipfel, Umkehrzeit, Abstieg }
+
+/// <summary>Wie nah man jemandem steht (P170, Helfen).</summary>
+public enum Naehe : byte { Fremder, Bekannter, Team, Freund, Eng }
+
+/// <summary>Kann man noch etwas ausrichten?</summary>
+public enum HilfeAussicht : byte { Gut, Gering, Keine }
+
+/// <summary>Alle Zahlen zum Entscheiden am Berg aus daten/entscheiden_am_berg.json, einmal gelesen (P170).</summary>
+public sealed class Entscheidungsregeln
+{
+    public double Grundgefahr { get; }
+    public double JePunktZuSchwer { get; }
+    public double JeFehlversuch { get; }
+    public double ZuSchwerAb { get; }
+    public double Nacht { get; }
+    public double VorratKnapp { get; }
+    public double WegWeit { get; }
+    public double AbstandNormal { get; }
+    public double AbstandEntschlossen { get; }
+    public double AbstandUnentschlossen { get; }
+    public double Deckel { get; }
+    public double UmstimmenJeWeitere { get; }
+    public double UmstimmenHoechstens { get; }
+    public double VerfassungNurRunter { get; }
+    public double DableibenAnteil { get; }
+    public double RueckwegUnbekanntMal { get; }
+    public double KeineRettung { get; }
+    /// <summary>Darunter reicht es für den Rückweg sicher nicht.</summary>
+    public double RueckwegSicherNicht { get; }
+    public double VermisstNachStunden { get; }
+
+    private readonly double[] _ziel, _rettung, _rettungAbzugZiel, _rettungAbzugNaehe, _rettungGering, _wetter, _verletzung, _kaelte, _hoehe, _andere, _faktorVerletzung;
+    private readonly (double Ab, double Punkte)[] _chance, _rueckweg, _faktorEnergie, _faktorVerfassung, _stimmeEnergie;
+    private readonly Dictionary<Wesen, double> _grenze, _umstimmen, _helfen, _helfenNah, _mitgehen;
+    private readonly double _spanneVon, _spanneBis;
+    private readonly (int Fels, double[] Anteil)[] _koennen;         // je Lage: Anteil Fels oder Eis und Anteile der zehn Fähigkeiten
+    public double StimmeKoennen { get; }
+    public double StimmeFuehrung { get; }
+    public double StimmeWissen { get; }
+    public double StimmeVertrauen { get; }
+    public double StimmeFuehrerExpedition { get; }
+    public double StimmeFuehrerFreunde { get; }
+    public double StimmeRolle { get; }
+    public double VertrauenJe { get; }
+    public double FuehrungJe { get; }
+    public double Auftrag { get; }
+    public double Murrt { get; }
+    public double Widerspricht { get; }
+    public double Weigert { get; }
+    private readonly double _bescheidenVorAnderen, _unsicherGescheitert;
+    private readonly double[] _verirrt, _verirrtWetter, _vermisst, _vermisstWetter;
+    private readonly double _verirrtNacht;
+
+    private static readonly string[] Wetternamen = { "gut", "wind", "schnee", "wind_schnee", "sturm", "nebel", "gewitter" };
+
+    public Entscheidungsregeln(JsonElement d)
+    {
+        static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble();
+        static double[] L(JsonElement e) => e.EnumerateArray().Select(x => x.GetDouble()).ToArray();
+        static (double, double)[] T(JsonElement e) => e.EnumerateArray().Select(x => (x[0].GetDouble(), x[1].GetDouble())).ToArray();
+        static double[] Namen(JsonElement e, params string[] n) => n.Select(x => e.GetProperty(x).GetDouble()).ToArray();
+        static Dictionary<Wesen, double> Zuege(JsonElement e) => e.EnumerateObject().Where(p => p.Value.ValueKind == JsonValueKind.Number && Wesenszuege.NachName(p.Name) != 0).ToDictionary(p => Wesenszuege.NachName(p.Name), p => p.Value.GetDouble());
+        Grundgefahr = Z(d, "grundgefahr"); JePunktZuSchwer = Z(d, "je_punkt_zu_schwer"); JeFehlversuch = Z(d, "je_fehlversuch"); ZuSchwerAb = Z(d, "zu_schwer_ab"); Nacht = Z(d, "nacht"); VorratKnapp = Z(d, "vorrat_knapp"); WegWeit = Z(d, "weg_weit");
+        _ziel = Namen(d.GetProperty("ziel"), "training", "normal", "gross", "traum");
+        string[] nah = { "fremder", "bekannter", "team", "freund", "eng" };
+        _rettung = Namen(d.GetProperty("rettung"), nah); _rettungAbzugNaehe = Namen(d.GetProperty("rettung_abzug_naehe"), nah); _rettungGering = Namen(d.GetProperty("rettung_geringe_aussicht"), nah);
+        _rettungAbzugZiel = Namen(d.GetProperty("rettung_abzug_ziel"), "training", "normal", "gross", "traum");
+        _wetter = Namen(d.GetProperty("wetter"), Wetternamen); _verletzung = L(d.GetProperty("verletzung")); _kaelte = L(d.GetProperty("kaelte")); _hoehe = L(d.GetProperty("hoehe")); _andere = L(d.GetProperty("andere")); _faktorVerletzung = L(d.GetProperty("faktor_verletzung"));
+        _chance = T(d.GetProperty("chance_stufen")); _rueckweg = T(d.GetProperty("rueckweg")); _faktorEnergie = T(d.GetProperty("faktor_energie")); _faktorVerfassung = T(d.GetProperty("faktor_verfassung")); _stimmeEnergie = T(d.GetProperty("stimme_energie"));
+        RueckwegSicherNicht = _rueckweg[^1].Ab;
+        var a = d.GetProperty("abstand"); AbstandNormal = Z(a, "normal"); AbstandEntschlossen = Z(a, "entschlossen"); AbstandUnentschlossen = Z(a, "unentschlossen");
+        Deckel = Z(d, "deckel"); _grenze = Zuege(d.GetProperty("grenze")); _umstimmen = Zuege(d.GetProperty("umstimmen")); UmstimmenJeWeitere = Z(d, "umstimmen_je_weitere"); UmstimmenHoechstens = Z(d, "umstimmen_hoechstens");
+        _helfen = Zuege(d.GetProperty("helfen")); _helfenNah = Zuege(d.GetProperty("helfen_nahe_menschen")); _spanneVon = d.GetProperty("helfen_spanne")[0].GetDouble(); _spanneBis = d.GetProperty("helfen_spanne")[1].GetDouble();
+        var s = d.GetProperty("stimme"); StimmeKoennen = Z(s, "koennen"); StimmeFuehrung = Z(s, "fuehrung"); StimmeWissen = Z(s, "wissen"); StimmeVertrauen = Z(s, "vertrauen"); StimmeFuehrerExpedition = Z(s, "fuehrer_expedition"); StimmeFuehrerFreunde = Z(s, "fuehrer_freunde"); StimmeRolle = Z(s, "rolle");
+        var m = d.GetProperty("mitgehen"); VertrauenJe = Z(m, "vertrauen_je"); FuehrungJe = Z(m, "fuehrung_je"); Auftrag = Z(m, "auftrag"); Murrt = Z(m, "murrt"); Widerspricht = Z(m, "widerspricht"); Weigert = Z(m, "weigert"); _mitgehen = Zuege(m);
+        VerfassungNurRunter = Z(d, "verfassung_unter_geht_nicht_weiter_hoch"); DableibenAnteil = Z(d, "dableiben_anteil_der_grenze"); RueckwegUnbekanntMal = Z(d, "rueckweg_unbekannt_mal"); KeineRettung = Z(d.GetProperty("keine_rettung_zuschlag"), "punkte"); VermisstNachStunden = Z(d, "vermisst_nach_stunden");
+        var g = d.GetProperty("grenze_dazu"); _bescheidenVorAnderen = Z(g, "bescheiden vor anderen (P297)"); _unsicherGescheitert = Z(g, "unsicher nach einer gescheiterten Tour (P297)");
+        var k = d.GetProperty("koennen_je_lage"); string[] lagen = { "stelle", "stelle", "gefahr", "wetter", "koerper", "ausruestung", "verirrt", "not", "planen", "rueckzug", "rueckzug", "rueckzug" };
+        _koennen = lagen.Select(n =>
+        {
+            var an = new double[Begriffe.AnzahlFaehigkeiten]; double fe = 0;
+            foreach (var p in k.GetProperty(n).EnumerateObject()) if (p.Name == "fels_oder_eis") fe = p.Value.GetDouble(); else an[(int)NachName(p.Name)] = p.Value.GetDouble();
+            return ((int)Math.Round(fe * 1000), an);
+        }).ToArray();
+        var v = d.GetProperty("suche_verirrt"); _verirrt = Namen(v, "grund", "orientierung", "bekannt", "stunde"); _verirrtWetter = Namen(v.GetProperty("wetter"), Wetternamen); _verirrtNacht = Z(v, "nacht");
+        v = d.GetProperty("suche_vermisst"); _vermisst = Namen(v, "grund", "orientierung", "ueberleben", "ort_bekannt", "stunde", "stunden_max", "chance_min", "chance_max"); _vermisstWetter = Namen(v.GetProperty("wetter"), Wetternamen);
+    }
+
+    internal static Faehigkeit NachName(string n) => n switch
+    {
+        "fels" => Faehigkeit.Fels, "eis" => Faehigkeit.Eis, "ausdauer" => Faehigkeit.Ausdauer, "kraft" => Faehigkeit.Kraft, "hoehe" => Faehigkeit.Hoehe, "ueberleben" => Faehigkeit.Ueberleben, "orientierung" => Faehigkeit.Orientierung,
+        "risiko" => Faehigkeit.Risiko, "nerven" => Faehigkeit.Nerven, "fuehrung" => Faehigkeit.Fuehrung, _ => throw new InvalidDataException("Fähigkeit " + n),
+    };
+
+    private static double Ab((double Ab, double Punkte)[] t, double x) { foreach (var (ab, p) in t) if (x >= ab) return p; return t[^1].Ab < 0 ? t[^1].Punkte : 0; }
+
+    public double Chance(double c) => Ab(_chance, c);
+    public double Rueckweg(double r) => r < RueckwegSicherNicht ? _rueckweg[^1].Punkte : Ab(_rueckweg, r);
+    public double Wetter(Bergwetter w) => _wetter[(int)w];
+    public double Verletzung(int stufe) => _verletzung[stufe];
+    public double Kaelte(int stufe) => _kaelte[stufe];
+    public double Hoehe(int stufe) => _hoehe[stufe];
+    public double Andere(int stufe) => _andere[Math.Min(3, stufe)];
+    /// <summary>Wer fertig ist, dem kommt alles schlimmer vor.</summary>
+    public double Schlimmer(double energie, double verfassung, int verletzt) => 1 + Ab(_faktorEnergie, energie) + Ab(_faktorVerfassung, verfassung) + _faktorVerletzung[verletzt];
+    public double StimmeNach(double wert) => Ab(_stimmeEnergie, wert);
+    public double Ziel(Zielgewicht z) => _ziel[(int)z];
+    public double Rettung(Naehe n) => _rettung[(int)n];
+    public double RettungAbzug(Naehe n, Zielgewicht z) => _rettungAbzugZiel[(int)z] * _rettungAbzugNaehe[(int)n];
+    public double RettungGering(Naehe n) => _rettungGering[(int)n];
+    /// <summary>Wievielmal so viel er mit dieser Eigenschaft in Kauf nimmt.</summary>
+    public double Grenze(Wesen w) => _grenze[w];
+    public double BescheidenVorAnderen => _bescheidenVorAnderen;
+    public double UnsicherGescheitert => _unsicherGescheitert;
+    /// <summary>Um so viel schwerer (oder leichter) lässt sich dieser Führer umstimmen.</summary>
+    public double Umstimmen(Wesen w) => Summe(_umstimmen, w);
+    public double Mitgehen(Wesen eines) => _mitgehen[eines];
+    public double Helfen(Wesen w, bool nah) { double m = 1; foreach (var (e, f) in nah ? _helfenNah : _helfen) if (w.Hat(e)) m *= f; return nah ? m : Math.Clamp(m, _spanneVon, _spanneBis); }
+    internal static double Summe(Dictionary<Wesen, double> t, Wesen w) { double s = 0; foreach (var (e, f) in t) if (w.Hat(e)) s += f; return s; }
+
+    /// <summary>Das Können, das in dieser Lage zählt, gewichtet, 0 bis 10.</summary>
+    public double Koennen(Lagenart lage, Func<Faehigkeit, double> koennen, bool eis)
+    {
+        var (fe, an) = _koennen[(int)lage]; double s = fe > 0 ? fe / 1000.0 * koennen(eis ? Faehigkeit.Eis : Faehigkeit.Fels) : 0;
+        for (int i = 0; i < an.Length; i++) if (an[i] > 0) s += an[i] * koennen((Faehigkeit)i);
+        return s;
+    }
+
+    /// <summary>Chance, in so vielen Stunden den Weg wiederzufinden.</summary>
+    /// <param name="bekannt">So gut kennt er die Gegend, 0 bis 8.</param>
+    public double FindetWeg(double orientierung, double bekannt, double stunden, Bergwetter w, bool nacht) =>
+        Math.Clamp(_verirrt[0] + _verirrt[1] * orientierung + _verirrt[2] * Math.Min(8, bekannt) + _verirrt[3] * stunden - _verirrtWetter[(int)w] - (nacht ? _verirrtNacht : 0), .04, .96);
+
+    /// <summary>Chance, in so vielen Stunden jemanden zu finden, wenn man alle Felder schafft, auf denen er sein kann.</summary>
+    /// <param name="ort">1, wenn man den Ort kennt, sonst weniger.</param>
+    public double FindetVermissten(double orientierung, double ueberleben, double ort, double stunden, Bergwetter w) =>
+        Math.Clamp(_vermisst[0] + _vermisst[1] * orientierung + _vermisst[2] * ueberleben + _vermisst[3] * ort + _vermisst[4] * Math.Min(_vermisst[5], stunden) - _vermisstWetter[(int)w], _vermisst[6], _vermisst[7]);
+}
