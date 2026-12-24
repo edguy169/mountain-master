@@ -1,0 +1,1148 @@
+{
+ "ziel": "NEU|Übrige Berge in Japan|Myōgi",
+ "name": "Myōgi",
+ "hoehe": 1104,
+ "lat": 36.28861,
+ "lon": 138.74444,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Tuffbrekzie mit Tuff und etwas Andesit",
+   "fest": "brüchig",
+   "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4805"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Soma",
+   "lat": 36.2994,
+   "lon": 138.7492,
+   "z": 1104,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4805"
+  },
+  {
+   "art": "ort",
+   "name": "Myogi Schrein",
+   "lat": 36.2992,
+   "lon": 138.7662,
+   "z": 432,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4805"
+  },
+  {
+   "art": "ort",
+   "name": "Nakanotake Schrein",
+   "lat": 36.2845,
+   "lon": 138.7262,
+   "z": 850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.asahi-net.or.jp/~MV2S-KTHR/myougi/schedule.htm"
+  },
+  {
+   "art": "markant",
+   "name": "Lochberg Hoshiana",
+   "lat": 36.2874,
+   "lon": 138.7282,
+   "z": 1000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MYOGI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Taruwaki Rinne, タルワキ沢)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Weg für Geübte mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Myogi Schrein",
+     "lat": 36.2992,
+     "lon": 138.7662,
+     "z": 432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelweg am Hang",
+     "lat": 36.2976,
+     "lon": 138.7615,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "zweiter Aussichtspunkt",
+     "lat": 36.2958,
+     "lon": 138.7562,
+     "z": 624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang der Taruwaki Rinne",
+     "lat": 36.2967,
+     "lon": 138.7537,
+     "z": 680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über der Taruwaki Rinne",
+     "lat": 36.2999,
+     "lon": 138.75,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2994,
+     "lon": 138.7492,
+     "z": 1104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum Mittelweg",
+     "von_z": 432,
+     "bis_z": 500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=318224"
+    },
+    {
+     "name": "Mittelweg",
+     "von_z": 500,
+     "bis_z": 624,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=318224"
+    },
+    {
+     "name": "Querung zur Rinne",
+     "von_z": 624,
+     "bis_z": 680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=318224"
+    },
+    {
+     "name": "Sehr steile Geröllrinne mit Seilen und Ketten",
+     "von_z": 680,
+     "bis_z": 1040,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=318224"
+    },
+    {
+     "name": "Schmaler steiler Grat zum Gipfel",
+     "von_z": 1040,
+     "bis_z": 1104,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=318224"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=318224",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=313231"
+   ],
+   "offen": "Alter Berg der Bergverehrung mit Schrein, ein Jahr für den Weg gibt es nicht. Dass er vor 1963 begangen wurde, ist angenommen. Lage geschätzt. Gilt unter den Gipfelwegen als der mit den wenigsten Kletterstellen, ist aber steil. Wahl als leichtester Weg ist eine Einschätzung.",
+   "gesucht": [
+    "妙義山 タルワキ沢コース 相馬岳 最短ルート 妙義神社 中間道 第二見晴 直登",
+    "妙義山 表妙義縦走 白雲山 相馬岳 中間道 タルワキ沢 コース 鎖場 標高"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MYOGI_HAKUUNZAN_GRAT",
+   "name": "Grat über den Hakuunzan (白雲山)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit langen Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hakuun Myogi Schrein",
+     "lat": 36.2992,
+     "lon": 138.7662,
+     "z": 432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hakuun großes Schriftzeichen",
+     "lat": 36.3012,
+     "lon": 138.7595,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hakuun Abzweig beim inneren Heiligtum",
+     "lat": 36.3018,
+     "lon": 138.7562,
+     "z": 870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hakuun großer Ausblick",
+     "lat": 36.3012,
+     "lon": 138.7528,
+     "z": 1010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hakuun Sattel",
+     "lat": 36.2999,
+     "lon": 138.75,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2994,
+     "lon": 138.7492,
+     "z": 1104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und erste Ketten",
+     "von_z": 432,
+     "bis_z": 630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=182670"
+    },
+    {
+     "name": "Steiler Weg mit Ketten",
+     "von_z": 630,
+     "bis_z": 870,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=182670"
+    },
+    {
+     "name": "Grat mit Querung an der Kante",
+     "von_z": 870,
+     "bis_z": 1010,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=182670"
+    },
+    {
+     "name": "Ketten auf und ab am Grat",
+     "von_z": 1010,
+     "bis_z": 1040,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=182670"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 1040,
+     "bis_z": 1104,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=182670"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=313231",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=126498",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4805"
+   ],
+   "offen": "Alter Berg der Bergverehrung mit Schrein, ein Jahr für den Weg gibt es nicht. Dass er vor 1963 begangen wurde, ist angenommen. Lage geschätzt. Lange Ketten, eine senkrechte Stelle am Schriftzeichen und eine luftige Querung. Zwischen den Grattürmen geht es immer wieder kurz runter.",
+   "gesucht": [
+    "妙義山 表妙義縦走 白雲山 相馬岳 中間道 タルワキ沢 コース 鎖場 標高"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MYOGI_OMOTE_UEBERSCHREITUNG",
+   "name": "Überschreitung des südlichen Kamms (表妙義縦走)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gestrichelter Weg, Takamodoshi 4 Längen",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Omote Nakanotake Schrein",
+     "lat": 36.2845,
+     "lon": 138.7262,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omote Nakanotake",
+     "lat": 36.2886,
+     "lon": 138.7352,
+     "z": 1046,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omote Ostgipfel des Kondo",
+     "lat": 36.289,
+     "lon": 138.7385,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omote Wand Takamodoshi",
+     "lat": 36.2912,
+     "lon": 138.7408,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omote Scharte Horikiri",
+     "lat": 36.2945,
+     "lon": 138.7438,
+     "z": 860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omote Ibara Grat",
+     "lat": 36.2977,
+     "lon": 138.7462,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2994,
+     "lon": 138.7492,
+     "z": 1104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und Ketten zum Kamm",
+     "von_z": 850,
+     "bis_z": 1046,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+    },
+    {
+     "name": "Grat über den Kondo",
+     "von_z": 1046,
+     "bis_z": 1050,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+    },
+    {
+     "name": "Lange Kettenstellen nach unten",
+     "von_z": 1050,
+     "bis_z": 940,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+    },
+    {
+     "name": "Takamodoshi im Abstieg",
+     "von_z": 940,
+     "bis_z": 860,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+    },
+    {
+     "name": "Umgehung zum Ibara Grat",
+     "von_z": 860,
+     "bis_z": 970,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+    },
+    {
+     "name": "Ibara Grat zum höchsten Punkt",
+     "von_z": 970,
+     "bis_z": 1104,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www5f.biglobe.ne.jp/~tana/myougi.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://www5f.biglobe.ne.jp/~tana/myougi.html",
+    "https://www.asahi-net.or.jp/~MV2S-KTHR/myougi/schedule.htm",
+    "https://yamap.com/activities/39508712/article"
+   ],
+   "offen": "Von Westen über den Kondozan zum höchsten Punkt, es geht mehrmals runter. Kein Weg für normale Wanderer, viele Unfälle. Jahr unbekannt, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "妙義山 表妙義縦走 白雲山 相馬岳 中間道 タルワキ沢 コース 鎖場 標高",
+    "妙義山 岩場 クライミングルート 金洞山 星穴岳 表妙義 登攀 初登攀 開拓史"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MYOGI_ABSTIEG",
+   "name": "Abstieg über Ibara Grat und Horikiri (茨尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Myogi Schrein",
+     "lat": 36.2992,
+     "lon": 138.7662,
+     "z": 432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Mittelweg",
+     "lat": 36.2976,
+     "lon": 138.7615,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Scharte Horikiri",
+     "lat": 36.2945,
+     "lon": 138.7438,
+     "z": 860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Ibara Grat",
+     "lat": 36.2977,
+     "lon": 138.7462,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2994,
+     "lon": 138.7492,
+     "z": 1104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 432,
+     "bis_z": 500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=126498"
+    },
+    {
+     "name": "Langer Mittelweg und Aufstieg zur Scharte",
+     "von_z": 500,
+     "bis_z": 860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=126498"
+    },
+    {
+     "name": "Rinnen und Hangquerungen",
+     "von_z": 860,
+     "bis_z": 970,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=126498"
+    },
+    {
+     "name": "Ibara Grat",
+     "von_z": 970,
+     "bis_z": 1104,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=126498"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=126498",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4805"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung. Verläuft laut Quelle nicht immer auf dem Grat. Lage geschätzt, Alter nicht gefunden.",
+   "gesucht": [
+    "妙義山 表妙義縦走 白雲山 相馬岳 中間道 タルワキ沢 コース 鎖場 標高"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MYOGI_SOMA_NORDGRAT",
+   "name": "Soma Nordgrat (相馬岳北稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nordgrat Soma Bach",
+     "lat": 36.307,
+     "lon": 138.7478,
+     "z": 780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Einsiedlerhöhle",
+     "lat": 36.305,
+     "lon": 138.7486,
+     "z": 860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Turm P12",
+     "lat": 36.3018,
+     "lon": 138.749,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2994,
+     "lon": 138.7492,
+     "z": 1104,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg durch den Soma Bach",
+     "von_z": 780,
+     "bis_z": 860,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/1746398"
+    },
+    {
+     "name": "Zustieg auf den Grat und Türme",
+     "von_z": 860,
+     "bis_z": 990,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/1746398"
+    },
+    {
+     "name": "Schlüsselturm und Grat zum Gipfel",
+     "von_z": 990,
+     "bis_z": 1104,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/1746398"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://yamap.com/activities/1746398"
+   ],
+   "offen": "Weglose Gratroute von der Nordseite mit Haken am Turm P12. Jahr, Erstbegeher und Grad nicht gefunden. Verlauf nur grob aus einem Bericht, Höhen, Lage und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "妙義 筆頭岩 クライミング ルート ピッチ 金鶏山 相馬岳北稜 バリエーション 登攀",
+    "妙義 相馬岳北稜 バリエーションルート 取付き ピナクル 懸垂 登攀記録 詳細"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MYOGI_HOSHIANA",
+   "name": "Lochberg Hoshiana (星穴岳)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hoshiana Nakanotake Schrein",
+     "lat": 36.2845,
+     "lon": 138.7262,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoshiana Sattel vor dem Westgipfel",
+     "lat": 36.2875,
+     "lon": 138.7318,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoshiana Westgipfel",
+     "lat": 36.2883,
+     "lon": 138.7305,
+     "z": 1030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoshiana Sattel vor dem Lochberg",
+     "lat": 36.2878,
+     "lon": 138.7292,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoshiana Gipfel des Hoshiana",
+     "lat": 36.2874,
+     "lon": 138.7282,
+     "z": 1000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zu den Felstoren und Kette",
+     "von_z": 850,
+     "bis_z": 970,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mdg-dumpling.jp/report/post-1486/"
+    },
+    {
+     "name": "Fels am Westgipfel",
+     "von_z": 970,
+     "bis_z": 1030,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mdg-dumpling.jp/report/post-1486/"
+    },
+    {
+     "name": "Abseilen und brüchige Querung",
+     "von_z": 1030,
+     "bis_z": 975,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mdg-dumpling.jp/report/post-1486/"
+    },
+    {
+     "name": "Letzte Kletterstelle zum Gipfel",
+     "von_z": 975,
+     "bis_z": 1000,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mdg-dumpling.jp/report/post-1486/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mdg-dumpling.jp/report/post-1486/",
+    "https://www.sanjc-gijutsu.com/site/log/20251123_hoshiana/",
+    "https://ameblo.jp/hidetakecl/entry-12666678627.html"
+   ],
+   "offen": "Weglose Route über Grate und Sättel mit Abseilstellen, es geht mehrmals runter. Jahr und Erstbegeher nicht gefunden. Höhen, Lage und Grad geschätzt.",
+   "gesucht": [
+    "妙義山 岩場 クライミングルート 金洞山 星穴岳 表妙義 登攀 初登攀 開拓史",
+    "星穴岳 中之岳神社 西岳 射抜き穴 結び穴 懸垂下降 クライミング ピッチ ルート図 由来",
+    "妙義山 修験 開山 岩登りの歴史 星穴岳 初登頂 昭和 上毛 登攀史 木戸壁 開拓"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MYOGI_KIDO_RECHTE_KANTE",
+   "name": "Kido Wand, Rechte Kante (木戸壁右カンテ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": [
+    "吉田俊之",
+    "石井泉",
+    "桜井博"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kido Parkplatz an der alten Herberge",
+     "lat": 36.3262,
+     "lon": 138.7128,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido Felsschlucht",
+     "lat": 36.3195,
+     "lon": 138.7135,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido Einstieg",
+     "lat": 36.3183,
+     "lon": 138.7146,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido erster Stand",
+     "lat": 36.3182,
+     "lon": 138.7148,
+     "z": 785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido zweiter Stand",
+     "lat": 36.3181,
+     "lon": 138.715,
+     "z": 810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido dritter Stand",
+     "lat": 36.318,
+     "lon": 138.7152,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido luftiger Stand",
+     "lat": 36.318,
+     "lon": 138.7154,
+     "z": 855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido schmales Band",
+     "lat": 36.3179,
+     "lon": 138.7156,
+     "z": 880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kido Ausstieg",
+     "lat": 36.3179,
+     "lon": 138.7158,
+     "z": 895,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zur Schlucht",
+     "von_z": 560,
+     "bis_z": 700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 700,
+     "bis_z": 760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "1. Länge, Hakenreihe zum Band",
+     "von_z": 760,
+     "bis_z": 785,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "2. Länge, schräg nach rechts",
+     "von_z": 785,
+     "bis_z": 810,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "3. Länge, ausgesetzt durch eine Rinne",
+     "von_z": 810,
+     "bis_z": 835,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "4. Länge, kleine Überhänge an der Kante",
+     "von_z": 835,
+     "bis_z": 855,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "5. Länge, griffige Wand",
+     "von_z": 855,
+     "bis_z": 880,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    },
+    {
+     "name": "6. Länge, Ausstieg nach links",
+     "von_z": 880,
+     "bis_z": 895,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbjapan.blogspot.com/2020/11/mt-ura-myougi-kido-wall-migi-kante-route.html",
+    "https://yamap.com/activities/46451006/article",
+    "https://yamap.com/activities/46817276/article"
+   ],
+   "offen": "Wand im nördlichen Teil (Ura Myogi). Erste Begehung 1979 durch 吉田俊之, 石井泉 und 桜井博. 6 Seillängen, rund 140 m, schwerste Stelle 5.7. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "裏妙義 木戸壁 ルート ピッチ グレード 右カンテ 初登 クライミング",
+    "妙義山 修験 開山 岩登りの歴史 星穴岳 初登頂 昭和 上毛 登攀史 木戸壁 開拓"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Nicht erfasst sind Hittoiwa (筆頭岩, Lage nicht gefunden), der Chosu Felsen (丁須の頭), weitere Linien an der Kido Wand und die Wege auf den Kinkeizan."
+}

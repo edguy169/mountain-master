@@ -438,7 +438,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 47.1 Übrige Berge in Japan, Myōgi (1 Ziele, 0 Einträge)
 
-- [ ] Myōgi (1104 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Myōgi.json`
+- [x] Myōgi (1104 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Myōgi.json`
 
 ### Stück 40.1 Hida-Gebirge, Hotaka-dake (4 Ziele, 4 Einträge)
 
