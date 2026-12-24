@@ -4,11 +4,11 @@ Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. D
 
 | Ergebnis | Zahl |
 |---|---|
-| Stimmt | 406 |
-| Kommt noch | 162 |
+| Stimmt | 428 |
+| Kommt noch | 144 |
 | Offen | 41 |
-| Vergessen | 11 |
-| Halb | 12 |
+| Vergessen | 5 |
+| Halb | 14 |
 | Falsch | 8 |
 | Fehlt | 6 |
 | Widerspruch | 1 |
@@ -45,7 +45,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | Nr. | P | Zeile | Regel und Sollwert | Ergebnis | Beleg |
 |---|---|---|---|---|---|
 | K001 | §59, P323 | 8-40 | Nach dem Start passiert nichts nur, weil es wirklich passiert ist; keine Erfolgsprozente für den Spieler, gute Kletterer schätzen nur besser | Stimmt | Kein Text und keine Seite nennt eine Chance, 932 Texte durchsucht |
-| K002 | P22 | 56 | Zwei Modi: einer speichert automatisch und der Tod ist endgültig, der andere darf jederzeit speichern und laden | Vergessen | B. Keine Wahl zwischen den zwei Modi, kein Speichern nach Entscheidung und Tag (`SpielkernSeiten`) |
+| K002 | P22 | 56 | Zwei Modi: einer speichert automatisch und der Tod ist endgültig, der andere darf jederzeit speichern und laden | Stimmt | FIX-3, S4e: `SpielkernSeiten`, gespeichert wird auch nach jedem Tag am Berg, im Basislager und auf dem Marsch, `BasislagerTests.Speichern_nach_jedem_Tag` |
 | K003 | P5 | 67 | Zehn Fähigkeiten von 1 bis 10: Fels, Eis, Ausdauer, Kraft, Höhe, Überleben, Orientierung, Risikoeinschätzung, Nerven, Führung | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K004 | P56, §7.5 | 126-135 | Talentstufen fünf (niedrig, normal, gut, Elite, außergewöhnlich). Grenze: niedrig bis gut überall 8, Elite 9, außergewöhnlich 10 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K005 | §7.5 | 136-180 | Schwerpunkte sieben. Hauptfeld und verwandte Felder je Schwerpunkt mit den Grenzen für Elite und Außergewöhnlich, alles andere bis 8 (Tabelle, 7 Zeilen) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
@@ -165,10 +165,10 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K119 | P309 | 3796 | Niemand geht am Berg allein; allein nur gesund, bei Tag und guter Sicht, bekannter Weg ohne Spalten oder mit Fixseilen bis zum Ende. Aus Zweierseilschaft Übriggebliebener bleibt oder geht als Dritter mit. Spieler darf mit Warnung | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
 | K120 | P98 | 3805-3825 | Bei Wind nur unter 6.800 m tragen, bei Sturm alle im Zelt; nach fünf Lasten ein Ruhetag, über 6.800 m zwei nach jeder; gemeinsame Ruhe 1963 2/3 Tage, 1970 1/1, 1980 nur Müde | Kommt noch | S4.2 |
 | K121 | P98 | 3827-3857 | Probe Dauer der Expeditionen (Everest 4 Kletterer 84 Tage, 8+4 55, 12+20 41, 19+37 40, K2 55, 7.000er 23, 6.500er 20) | Kommt noch | S4.2 |
-| K122 | P78 | 3860-3913 | Basislager in Tagen, drei Teile; Weiter, bis etwas passiert | Kommt noch | S4.2 |
+| K122 | P78 | 3860-3913 | Basislager in Tagen, drei Teile; Weiter, bis etwas passiert | Stimmt | S4e: `kern/Leiten/ExpeditionLager.cs`, Lage ansehen, Liste und „Weiter, bis etwas passiert“, `BasislagerTests` |
 | K123 | P119 | 3918 | Ein Ruhetag mit der Nacht im Zelt gibt rund 70 Energie, Verfassung +1,7 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K124 | P119 | 3937 | Flicken: ein Teil am Tag eine Stufe besser, kaputt bleibt kaputt | Kommt noch | S4.2 |
-| K125 | P119 | 3943-3994 | Reden, Mut machen, Aufträge im Basislager | Kommt noch | S4.2 |
+| K124 | P119 | 3937 | Flicken: ein Teil am Tag eine Stufe besser, kaputt bleibt kaputt | Stimmt | S4e: `Expedition.Flicke`, `BasislagerTests.Was_man_an_einem_Tag_tun_kann` |
+| K125 | P119 | 3943-3994 | Reden, Mut machen, Aufträge im Basislager | Stimmt | S4e: `kern/Leiten/ExpeditionLager.cs`, `BasislagerTests.Was_man_an_einem_Tag_tun_kann` |
 | K126 | P173 | 4003-4058 | Akklimatisierungsrunden: 900 m über Basislager 1 bis 2 Nächte und 3 Tage unten; 900 m über Runde 1, 2 Nächte, 4 Tage; rund 7.300 m 1 Nacht, 5 Tage; nie im letzten Lager | Kommt noch | S4.2 |
 | K127 | P173 | 4045-4056 | Beim Gipfelgang höhenkrank ab 46 (vier Lager, drei Runden, ohne Flasche): Höhe 3 60/38/20 %, 4 21/7/fast nie, 5 fast nie, 6 nie | Kommt noch | S4.2 |
 | K128 | P175 | 4063-4148 | Training, Kranke, Verschweigen, Auffallen, Reden mit Werten | Kommt noch | S4.2 |
@@ -185,12 +185,12 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K139 | P180 | 4665-4706 | Andere Expeditionen: Seile, Spur, Lager teilen | Kommt noch | S4.2 |
 | K140 | P181 | 4712-4727 | Aufhören, heimgehen (allein 2 Gehtage, Überleben ab 6 bis 4), Lager abbauen | Kommt noch | S4.2 |
 | K141 | P192 | 4754-4793 | Allein zurück ins leere Lager, Heimweg, Überleben findet Essen, Hunger ab 20 fehlenden Rationen tödlich | Halb | S4c: Dorf, Tempo, Essen finden, Hunger, Bote und ob noch jemand im Lager ist, geprüft gegen die Tabelle, `kern/Notfall/Heimweg.cs`. Den Weg ins leere Lager und heim startet S4e, bis dahin ruft es niemand auf |
-| K142 | P171 | 4851-4870 | Beobachten, erkunden (zwei Leute höchstens drei Tage), Route ändern, höchstens 14 Tage zuschauen | Kommt noch | S4.2 |
+| K142 | P171 | 4851-4870 | Beobachten, erkunden (zwei Leute höchstens drei Tage), Route ändern, höchstens 14 Tage zuschauen | Stimmt | S4e: `kern/Leiten/ExpeditionSpaehen.cs` und `SpielkernSpaehen.cs`, `SpaehenTests` |
 | K143 | P120 | 4872-4892 | Arzt behandelt wie Überleben 9; merkt mit 10 % je Punkt und Tag; pflegt 5 % schneller je Punkt; 2,2 % weniger Dauerschäden je Punkt | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K144 | P163 | 4911-4937 | Hochträger vier Stufen: 14, 21, 29, 43 M; Punkte 20/30/40 (65/30/5), 20/30/40/50 (5/60/30/5), 40/50/65/80 (15/60/24/1), 50/65/80/100 (10/65/24/1); Höhe und Kraft mindestens 3, 4, 5, 6 | Vergessen | B. Hochträger werden nirgends erzeugt, der Kern kennt nur ihre Zahl je Saison (`Weltjahr.Hochtraeger`) |
-| K145 | P163 | 4940-4970 | Leistung je Stufe: trägt auf 6.500 m 15, 19, 22, 25 kg, auf 7.500 m 13, 15, 18, 20; Fixseile flach, 40, 60, 75 Grad; angepasst sicher bis 7.900, 8.200, 8.450, 8.600 m | Vergessen | B. Hochträger werden nirgends erzeugt, der Kern kennt nur ihre Zahl je Saison (`Weltjahr.Hochtraeger`) |
-| K146 | P163 | 4958 | Hochträger gehen nie mit zum Gipfel | Kommt noch | S4.2 |
-| K147 | P165 | 4977 | Hochträger kommen aus dem Land des Zugangs, Spitzenleute im Himalaya immer Sherpas | Vergessen | B. Hochträger werden nirgends erzeugt, der Kern kennt nur ihre Zahl je Saison (`Weltjahr.Hochtraeger`) |
+| K144 | P163 | 4911-4937 | Hochträger vier Stufen: 14, 21, 29, 43 M; Punkte 20/30/40 (65/30/5), 20/30/40/50 (5/60/30/5), 40/50/65/80 (15/60/24/1), 50/65/80/100 (10/65/24/1); Höhe und Kraft mindestens 3, 4, 5, 6 | Stimmt | FIX-2 und S4e: `Spielkern.StelleHochtraeger`, `BasislagerTests.Hochtraeger_sind_Leute` |
+| K145 | P163 | 4940-4970 | Leistung je Stufe: trägt auf 6.500 m 15, 19, 22, 25 kg, auf 7.500 m 13, 15, 18, 20; Fixseile flach, 40, 60, 75 Grad; angepasst sicher bis 7.900, 8.200, 8.450, 8.600 m | Stimmt | FIX-2 und S4e: Hochträger sind Leute mit eigenem Können, Traglast und Seile legen folgen daraus, `Expedition.LegtSeile` |
+| K146 | P163 | 4958 | Hochträger gehen nie mit zum Gipfel | Stimmt | S4a, S4e: Das Gipfelteam besteht nur aus Kletterern, `Expedition.GehtEsLos` |
+| K147 | P165 | 4977 | Hochträger kommen aus dem Land des Zugangs, Spitzenleute im Himalaya immer Sherpas | Stimmt | FIX-2 und S4e: `HeureHochtraeger`, die Expedition benutzt es |
 | K148 | P164 | 4980-4994 | Zahl der sehr guten und Spitzenleute je Region und Jahr (Tabelle), China 1963 keine, Südamerika 1963 und 1970 keine | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K149 | §39 | 5004 | Überschreitung bleibt eine Tour, nichts wird zurückgesetzt; Vorgipfel zählt nicht als Hauptgipfel | Kommt noch | S4.5 |
 | K150 | P215 | 5010-5030 | Jeder Nebengipfel ist ein eigenes Ziel: benannt ab 30 m Scharte, ohne Namen ab 100 m „Punkt 5.812“ | Offen | Nicht geprüft. Wert der Karte, nicht nachgerechnet |
@@ -462,7 +462,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K416 | P139 | 9289 | Suchgerät ab 1980 15/35, ab 2000 10/20 Minuten | Stimmt | Zahlen in `daten/ausruestung.json` gegen die Tabelle im Konzept verglichen, 23 Modelle |
 | K417 | P139 | 9303-9345 | Fehlt oder angeschlagen: Tabelle 13 Teile mit Lebensdauer (Seil 7 J reißt 1 zu 100, Steigeisen 24, Pickel 30, Eisgeräte 20, Helm 8, Felssicherung 28 0,9-mal, Klemmen 18 1 zu 5.000, Nachzug 16, Leitern 18 10 % länger, Biwaksack 10, Schlafsack 12, Schlafplatz 12, Suchgerät 10 1 zu 10) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K418 | P139 | 9347 | Es zählt das Modell, nicht das Jahr; nur das Klettertempo bis 1990 hängt am Jahr | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand, mit K209 |
-| K419 | P139 | 9359 | Abnutzung je Einsatztag: Seil 1 %, Stoff und Kunststoff 0,5 %, Metall 0,25 %; nach gehaltenem Sturz Seil 10 % | Vergessen | B. Ausrüstung nutzt sich weder im Einsatz noch durch Alter ab, `HaeltJahre` liest niemand |
+| K419 | P139 | 9359 | Abnutzung je Einsatztag: Seil 1 %, Stoff und Kunststoff 0,5 %, Metall 0,25 %; nach gehaltenem Sturz Seil 10 % | Stimmt | FIX-2 und S4e: `Expedition.NutzeAb` ruft `Abnutzung`, `BasislagerTests.Ausruestung_nutzt_sich_ab` |
 | K420 | P139 | 9362 | Nach der Lebensdauer angeschlagen und nicht mehr flickbar | Vergessen | B. Ausrüstung nutzt sich weder im Einsatz noch durch Alter ab, `HaeltJahre` liest niemand |
 | K421 | P139 | 9368 | Im Team zählt das beste Modell bei Seil, Felssicherung, Nachzugsystem, Trittleitern, Schlafplatz; sonst braucht jeder eigenes, Partner gibt Ersatz | Offen | Nur gelesen, dabei kein Fehler gesehen |
 | K422 | P140 | 9378-9415 | Packliste aus den Feldern: Regeln für 14 Teile (Seil je Zweierseilschaft, Steigeisen ab 35 Grad, Pickel Schnee ab 25 Grad, Eisgeräte ab Eis 5, Helm Steinschlag oder Fels ab 3, Trittleitern bei frei 50 % oder weniger und Schalter aus, Suchgerät ab 1980 bei Lawinenhängen usw.) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Lager, `spiel/kern/Lager`, mit K425 |
@@ -495,15 +495,15 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K449 | P122 | 10391-10416 | Gleichheitstest: genau und kurz höchstens 5 % Unterschied | Kommt noch | S4.6 |
 | K450 | P117 | 10419-10432 | Spielwoche höchstens 2 Sekunden, alte Jahre kosten nichts, ein Wurf je Etappe | Kommt noch | Karriere, nicht im Prototyp |
 | K451 | P167 | 10433-10441 | Etappen: neu an Platz, Wechsel Gehen und Klettern, zwei Punkte schwerer oder leichter, Rand einer Gefahrenzone, spätestens vier Stunden; unter halber Stunde zur Nachbaretappe; Nose 12 Etappen | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
-| K452 | P94 | 10520-10593 | Schwere Tage: zusammenwachsen oder Streit | Kommt noch | S4.1 |
+| K452 | P94 | 10520-10593 | Schwere Tage: zusammenwachsen oder Streit | Stimmt | S4e: `Expedition.SchwererTag`, `daten/beziehungen.json`. Auf Touren ohne Expedition noch nicht |
 | K453 | P93, P80 | 10602-10636 | Hobbygruppen nach Andrang: Berner Alpen 19 bis 42, Sierra 6 bis 17, Himalaya 0; Gewicht Bergwert mal Schwere mal Zustieg; Wetter 1,2, 0,55, 0,2, 0; über 6.000 m nie | Kommt noch | S4.6 |
 | K454 | P199 | 10640-10647 | Anteil Frauen 5, 5, 10, 15, 15, 15, 20 % je Jahrzehnt; Spieler wählt frei | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K455 | P274 | 10648-10700 | Wer Frauen mitnimmt (Karriere) | Kommt noch | Karriere, nicht im Prototyp |
-| K456 | P130 | 10802-10817 | Beziehung aus Vertrauen und Sympathie 0 bis 100, Beginn 50, Vertrauen höchstens 30 über Sympathie | Kommt noch | S4.1 |
-| K457 | P130 | 10879-10957 | Was wie viel ändert (Tabellen, z. B. gerettet +28/+27, zurückgelassen -20/-24), nur Beteiligte 55 %, vom Hören 30 % | Kommt noch | S4.1 |
+| K456 | P130 | 10802-10817 | Beziehung aus Vertrauen und Sympathie 0 bis 100, Beginn 50, Vertrauen höchstens 30 über Sympathie | Stimmt | S4e: `kern/Leiten/Beziehungen.cs` |
+| K457 | P130 | 10879-10957 | Was wie viel ändert (Tabellen, z. B. gerettet +28/+27, zurückgelassen -20/-24), nur Beteiligte 55 %, vom Hören 30 % | Stimmt | S4e: `Beziehungen.Trage`, alles aus Expedition und Marsch. Gerettet und zurückgelassen trägt S4c ein, `BergtourNotfall.Dankt` |
 | K458 | P305 | 10826-10876 | Können anderer schätzt man in Spannen 3, 1, genau nach 0, 1 bis 2, ab 3 gemeinsamen Touren | Kommt noch | S4.1 |
 | K459 | P204 | 11424-11449 | Partner, Truppe und Bekannte zum Start (Karriere; im Prototyp nur Vertrauen im gewürfelten Team) | Kommt noch | S4.1 |
-| K460 | P130 | 12418-12430 | Was jemand glaubt: erkennt die Wahrheit nach Risikoeinschätzung, sonst nach Vertrauen ab 50 | Kommt noch | S4.1 |
+| K460 | P130 | 12418-12430 | Was jemand glaubt: erkennt die Wahrheit nach Risikoeinschätzung, sonst nach Vertrauen ab 50 | Stimmt | S4e: `Expedition.SchlechtGefuehrt`, wer es erkennt oder dem Leiter ohnehin misstraut, trägt es ihm nach |
 | K461 | P216 | 13337-13366 | Wie groß ein Ziel ist: Schritte (Stufe, 1.000 m, erstes Mal, noch niemand, unmöglich) und Zuordnung locker, normal, großes Projekt, Lebenstraum | Kommt noch | S4.5 |
 | K462 | P243 | 13808 | In steilem Fels und Eis dauert es zu dritt an einem Seil 1,3-mal so lang wie zu zweit | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K463 | P243 | 13808 | Auf Gletscher und in tiefem Schnee sind drei oder vier besser (Spaltensturz, Spuren) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung`, mit K394 |
@@ -666,7 +666,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K620 | P325 | 20867 | Packliste eine Spalte je Person, Gewicht oben | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
 | K621 | P325 | 20870 | Neuer Kletterer im Prototyp in vier Schritten: Heimat, Aussehen, Talent mit Können (P186), Charakter; Beruf und Geld fallen weg | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
 | K622 | P325 | 20874-20882 | 7 Aussehen mal 2 mal 30 Gesichter; Miene einmal beim Entstehen; Köpfe in löschbarer Datei | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
-| K623 | P325 | 20883 | Mit endgültigem Tod nach jeder Entscheidung, jedem Tag und beim Beenden speichern; Würfelstand gespeichert | Vergessen | B. Keine Wahl zwischen den zwei Modi, kein Speichern nach Entscheidung und Tag (`SpielkernSeiten`) |
+| K623 | P325 | 20883 | Mit endgültigem Tod nach jeder Entscheidung, jedem Tag und beim Beenden speichern; Würfelstand gespeichert | Stimmt | FIX-3, S4e: `BasislagerTests.Speichern_nach_jedem_Tag`, `MarschTests.Fragen_und_speichern` |
 | K624 | P325 | 20886 | Ein eigener Würfel gleich in Python und C# | Stimmt | Probe Würfel, Python und C# gleich |
 | K625 | P325 | 20888 | Klick auf Feld zeigt Gelände, frei, mit Haken, Gefahren in Worten, Steilheit, Schlafplatz | Kommt noch | S6.3 |
 | K626 | P325 | 20895-20900 | 1600 mal 900 im Verhältnis 16 zu 9; drei Einstellungen Sprache, Einheiten, Anzeige | Widerspruch | C. P325 will nur drei Einstellungen, P211 dazu einen Schalter für echte Routennamen |

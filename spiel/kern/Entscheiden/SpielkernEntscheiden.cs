@@ -72,7 +72,7 @@ public sealed partial class Spielkern
     private void LadeTour(System.Text.Json.Nodes.JsonObject stand, Zufall wuerfel)
     {
         Bergtour = null; if (stand[BergtourImStand] is not System.Text.Json.Nodes.JsonObject o) return;
-        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung()); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
+        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }
