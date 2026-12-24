@@ -327,7 +327,7 @@ public sealed class Leiterregeln
     public (int Traeger, int Wartetage, int Gehtage) Rueckmarsch(double gehtage, double restKg, int getragen = 0, int geht = 0, double tageBisBestellt = 0, bool funk = false)
     {
         int tr = (int)(Math.Ceiling(restKg / _rmKg) + _rmTraeger * getragen); double bote = (funk ? 0 : gehtage / 2) + gehtage * _rmLeer, warten = tr > 0 ? Math.Max(_rmPacken, Math.Min(tageBisBestellt, bote)) : _rmPacken;
-        return (tr, (int)Math.Ceiling(warten), (int)Math.Ceiling(gehtage * _rmTempo * (getragen > 0 ? _rmGetragen : geht > 0 ? _rmGeht : 1)));
+        return (tr, (int)Math.Ceiling(warten), (int)Math.Ceiling(gehtage * (_rmTempo * (getragen > 0 ? _rmGetragen : geht > 0 ? _rmGeht : 1))));
     }
 
     // ---- Gruppen ohne Chef (P182) ----------------------------------------------------------------------------------------------------------------------
