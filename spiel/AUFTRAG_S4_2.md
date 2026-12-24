@@ -60,3 +60,27 @@ Konzept P39, P303, P325 und Kapitel 4. Texte liegen in `spiel/texte/berg.en.json
 ## Nachtrag S4d vom 24.12.2026, kurze Routen für andere Teams
 
 In `SpielkernTeams.cs` fehlen beim Anlegen der Touren an zwei Stellen (Losgehen und Laden) `InDerWand = InDerWand, Eintragen = TrageLinieEin`. Ohne das seilen andere Teams am Ende einer kurzen Route nicht ab. Kurze Routen kommen aus `KurzeRoutenFuer(wer, wand, nurEinTag)`, siehe `spiel/BERICHT_S4b.md`, Abschnitt „Was S4d aufruft“. Dazu eine Prüfung, in der ein anderes Team eine kurze Route klettert, speichert, lädt und wieder unten ankommt.
+
+## Abnahme S4c vom 24.12.2026
+
+Der Notfall ist angenommen, alle Prüfungen dazu sind grün. Die fünf Fragen gelten wie vorgeschlagen. Beim Eichen wird N1 geprüft (Rettung aus großen Wänden gelingt in den frühen Jahren wohl zu oft).
+
+## Nachtrag S4.4b, Ereignisse am Berg (Chat von S4c)
+
+1. **Fehlende Ereignisse auslösen.** Die Tabellen „Ereignisse aus S5T“ in `spiel/BERICHT_S5a.md` nennen, was noch niemand auslöst. Übernimm die Zeilen S4c Notfall, Bewegung am Berg und Körper und Lager, dazu aus der zweiten Tabelle dieselben drei. Wo es die Regel im Konzept gibt und nur die Meldung fehlt, melden. Wo die Regel im Code fehlt, nach dem Konzept bauen. Wo das Konzept keine hat, nichts erfinden und im Bericht nennen.
+2. **Leichter Schlaf.** Lawine oder Zeltschaden in der Nacht: normal wacht man in 50 % der Fälle rechtzeitig auf, bei leichtem Schlaf in 60 %, bei tiefem in 39 %.
+3. **Für tot gehalten und zurück.** Feste 300 statt Berg mal 2, wie im Konzept. S4b ist fertig, die Stelle in `kern/Wert` darfst du selbst ändern.
+4. **Zurück zum Ausgangspunkt (P323).** Eine Tour endet erst, wenn alle wieder dort sind, wo sie losgingen. Der Weg vom Fuß des Abstiegs dorthin kostet Zeit und Kraft und wird als ein Ereignis gemeldet. Wer im Ort oder im Basislager startet, geht dorthin.
+5. **Fernglas** hilft in jeder Suchrunde, nicht nur in der ersten.
+6. Danach 1.000 Touren je Route neu rechnen und mit der Tabelle in `BERICHT_S4c.md` vergleichen.
+
+## Nachtrag S4e vom 24.12.2026, Notfall anschließen
+
+Aus `BERICHT_S4c.md`, „Was noch fehlt“:
+
+1. In den Lagern `RechneTagMitNotfall` statt `RechneTag` aufrufen.
+2. Den Weg ins leere Lager und allein heim starten (`GehtAlleinHeim`).
+3. Den Gruppen Funk und Medizin aus dem Lager mitgeben.
+4. Auch grob gerechnete Gruppen ohne den Spieler werden überfällig und gesucht.
+5. Die Ereignisse der Zeile S4e Expedition aus beiden Tabellen in `BERICHT_S5a.md` auslösen, soweit das Konzept die Regel hat.
+6. `berg.erkundung_zurueck` in `daten/szenen.json` eintragen, falls S5a es noch nicht getan hat.
