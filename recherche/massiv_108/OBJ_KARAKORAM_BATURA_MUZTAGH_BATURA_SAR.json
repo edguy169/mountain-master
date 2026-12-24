@@ -88,10 +88,10 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Basislager am östlichen Baltar-Gletscher",
+     "name": "Basislager am östlichen Arm des Baltar-Gletschers",
      "lat": 36.49,
      "lon": 74.45194,
-     "z": 4100,
+     "z": 4230,
      "genau": "geschätzt"
     },
     {
@@ -139,9 +139,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Östlicher Baltar-Gletscher auf den Sattelgipfel",
-     "von_z": 4100,
-     "bis_z": 6050,
+     "name": "Östlicher Baltar-Gletscher an Seracs eines Hängegletschers vorbei zum Lager 1 (5180 m) und in den Sattel südlich des Batokshi (Lager 2, 5830 m)",
+     "von_z": 4230,
+     "bis_z": 5830,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
@@ -152,13 +152,29 @@
      "markant": false,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Batura_Sar"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Kurz hinab in den Pass",
+     "name": "Über den Batokshi (6050 m)",
+     "von_z": 5830,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
+    },
+    {
+     "name": "Hinunter in den Batura-Pass (5900 m)",
      "von_z": 6050,
      "bis_z": 5900,
-     "baustein": "Firngrat",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
      "steil_grad": 30,
@@ -166,14 +182,14 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Schräg nach rechts durch die Südwand",
+     "name": "Schräg durch die verfirnte Südwand, Lager bei 6300 und 6790 m",
      "von_z": 5900,
-     "bis_z": 6500,
+     "bis_z": 6790,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -184,55 +200,39 @@
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Obere Südwand",
-     "von_z": 6500,
-     "bis_z": 7100,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Batura_Sar"
-    },
-    {
-     "name": "Ausstieg zum Ostgrat",
-     "von_z": 7100,
-     "bis_z": 7500,
+     "name": "Obere Südwand zum Lager 5 (7160 m) auf der Schulter",
+     "von_z": 6790,
+     "bis_z": 7160,
      "baustein": "Firnhang",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
      "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
+    },
+    {
+     "name": "Letzte 40 bis 45 Grad steile Schneehänge zum Gipfel",
+     "von_z": 7160,
+     "bis_z": 7795,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm"
-    },
-    {
-     "name": "Ostgrat zum Gipfel",
-     "von_z": 7500,
-     "bis_z": 7795,
-     "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm"
+     "quelle": "https://publications.americanalpineclub.org/articles/12200336200/Asia-Pakistan-Batura-II-Attempt-at-Its-First-Ascent"
     }
    ],
    "stufe": "A",
@@ -240,13 +240,14 @@
     "https://en.wikipedia.org/wiki/Batura_Sar",
     "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm",
     "https://www.summitpost.org/batura-i/624694",
-    "https://mountainfieldguide.com/batura-sar/"
+    "https://mountainfieldguide.com/batura-sar/",
+    "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
    ],
-   "offen": "Erstbesteigung mit fünf Lagern. Vom Batokshi geht es rund 150 m runter in den Pass. Der alte Bestand nennt Süd-Südostgrat, die Quellen nennen die Südwand.",
+   "offen": "Lagerhöhen nach himalaya-info. Vom Batokshi geht es runter in den Pass.",
    "gesucht": [
+    "Batura Sar 1976 Erstbesteigung Bleicher Oberhofer Batokshi Südwand Ostgrat Lager Göppingen",
     "Batura Sar 7795 routes first ascent 1976 German south ridge camps, winter ascent, new routes Batura I",
-    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura",
-    "Batura wall traverse ridge attempt Batura I Batura II new route 2002 2008 expedition south face"
+    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura"
    ]
   },
   {
@@ -311,52 +312,52 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Wandfuß",
+     "name": "Gletscher und Spaltengewirr eines Hängegletschers zum Lager 1 (5000 m)",
      "von_z": 4000,
      "bis_z": 5200,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Untere Südwand",
+     "name": "Südflanke zum Batura-Pass (Lager 2, 5900 m), hier trifft der Weg auf die Route von 1976",
      "von_z": 5200,
      "bis_z": 6300,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
+    },
+    {
+     "name": "Südwand zum Lager 3 (6700 m) und weiter",
+     "von_z": 6300,
+     "bis_z": 7100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
-    },
-    {
-     "name": "Plateau und Querung der Gipfelwand",
-     "von_z": 6300,
-     "bis_z": 7100,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
      "name": "Ausstieg zum Ostgrat",
@@ -366,41 +367,40 @@
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Gipfelgrat",
+     "name": "Ostgrat zum Gipfel",
      "von_z": 7500,
      "bis_z": 7795,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://www.summitpost.org/batura-i/624694",
-    "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm"
+    "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm",
+    "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
    ],
-   "offen": "Eigene Linie in der unteren Wand, oben auf der deutschen Route. Zweite Besteigung des Berges.",
+   "offen": "Lager nach himalaya-info (Koblmüller 1983). Oberhalb von 6700 m nennt die Quelle keine Abschnitte.",
    "gesucht": [
-    "Batura Sar 7795 routes first ascent 1976 German south ridge camps, winter ascent, new routes Batura I",
-    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura",
-    "Batura wall traverse ridge attempt Batura I Batura II new route 2002 2008 expedition south face"
+    "Batura Sar south face Muchuhar glacier 1983 Austrian 1988 Berbeka route camps description"
    ]
   },
   {
@@ -494,13 +494,12 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.summitpost.org/batura-i/624694"
+    "https://www.summitpost.org/batura-i/624694",
+    "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
    ],
-   "offen": "Versuch. Belegt sind Jahr, Seite und das Unglück. Verlauf und erreichte Höhe geschätzt.",
+   "offen": "Nach himalaya-info lag der Versuch 1959 auf der Westflanke am Batura-Eisfall (Lager 4000, 4900, 5500 m), nicht sicher auf der Nordseite. Fünf Tote.",
    "gesucht": [
-    "Batura Sar 7795 routes first ascent 1976 German south ridge camps, winter ascent, new routes Batura I",
-    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura",
-    "Batura wall traverse ridge attempt Batura I Batura II new route 2002 2008 expedition south face"
+    "Batura Sar 1976 Erstbesteigung Bleicher Oberhofer Batokshi Südwand Ostgrat Lager Göppingen"
    ]
   },
   {
@@ -628,11 +627,11 @@
     "https://publications.americanalpineclub.org/articles/13201215723",
     "https://en.wikipedia.org/wiki/Batura_Sar"
    ],
-   "offen": "Nur der Name ist belegt. Die ganze Gratmauer (rund 11 bis 14 km über 7000 m) wurde nie überschritten. Linie frei geschätzt.",
+   "offen": "Die ganze Überschreitung ist nie gelungen, keine Quelle beschreibt eine durchgehende Linie.",
    "gesucht": [
+    "James Price solo attempt Batura Wall traverse Passu Sar route",
     "Batura Sar 7795 routes first ascent 1976 German south ridge camps, winter ascent, new routes Batura I",
-    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura",
-    "Batura wall traverse ridge attempt Batura I Batura II new route 2002 2008 expedition south face"
+    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura"
    ],
    "endet_unter_gipfel": false
   },
@@ -698,52 +697,52 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Wandfuß",
+     "name": "Gletscher und Spaltengewirr eines Hängegletschers zum Lager 1 (5000 m)",
      "von_z": 4000,
      "bis_z": 5200,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Untere Südwand",
+     "name": "Südflanke zum Batura-Pass (Lager 2, 5900 m), hier trifft der Weg auf die Route von 1976",
      "von_z": 5200,
      "bis_z": 6300,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
+    },
+    {
+     "name": "Südwand zum Lager 3 (6700 m) und weiter",
+     "von_z": 6300,
+     "bis_z": 7100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
-    },
-    {
-     "name": "Plateau und Querung der Gipfelwand",
-     "von_z": 6300,
-     "bis_z": 7100,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
      "name": "Ausstieg zum Ostgrat",
@@ -753,41 +752,40 @@
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     },
     {
-     "name": "Gipfelgrat",
+     "name": "Ostgrat zum Gipfel",
      "von_z": 7500,
      "bis_z": 7795,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/batura-i/624694"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/batura-i/624694",
-    "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm"
+    "http://blankonthemap.free.fr/3_geographie/33_karakoram/331_batura/batura_range.htm",
+    "https://www.himalaya-info.org/PDF-Dateien/Batura%20I.pdf"
    ],
    "offen": "Die meisten späteren Begehungen gingen von Muchuhar aus.",
    "gesucht": [
-    "Batura Sar 7795 routes first ascent 1976 German south ridge camps, winter ascent, new routes Batura I",
-    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura",
-    "Batura wall traverse ridge attempt Batura I Batura II new route 2002 2008 expedition south face"
+    "Batura Sar south face Muchuhar glacier 1983 Austrian 1988 Berbeka route camps description"
    ],
    "gleich_wie": "MM_NEU_BATURA_SAR_SUEDWAND_MUCHUHAR"
   },
@@ -926,9 +924,9 @@
    ],
    "offen": "Abseilhöhe geschätzt.",
    "gesucht": [
+    "Batura Sar 1976 Erstbesteigung Bleicher Oberhofer Batokshi Südwand Ostgrat Lager Göppingen",
     "Batura Sar 7795 routes first ascent 1976 German south ridge camps, winter ascent, new routes Batura I",
-    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura",
-    "Batura wall traverse ridge attempt Batura I Batura II new route 2002 2008 expedition south face"
+    "Batura I 1976 Göppingen Schlee south face Baltar glacier camps Batokshi pass AAJ; 1983 Austrian new route Muchuhar Batura"
    ]
   }
  ]
