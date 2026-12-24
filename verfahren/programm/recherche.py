@@ -13,12 +13,20 @@ LEICHT=('Leichtester Weg','Üblicher Abstieg','Leichteste Route','Abstieg')
 def ist_leicht(r):return str(r['name']).startswith(LEICHT) or str(r['id']).endswith(('LEICHTESTER_WEG','ABSTIEG'))
 def ordner(K):
     q=K.get('recherche',K.get('recherche_nr',K['nr']));L=(q if isinstance(q,list) else [q])+list(K.get('recherche_auch',[]));return [os.path.join(P,'recherche',n if isinstance(n,str) and not n.isdigit() else 'massiv_%02d'%int(n)) for n in L]
+WORT=dict(griffe={'henkel':1,'groß':1,'gut':2,'mittel':3,'klein':4,'glatt':5},haken={'keine':0,'wenige':0})
+def zahlen(D):
+    """In einem Teil der Recherche stehen Griffe und Haken als Wort. „wenige“ Haken heißt ohne Angabe, dann schätzt das Programm nach den Griffen"""
+    for r in D['routen']:
+        for a in r.get('abschnitte') or []:
+            for k,W in WORT.items():
+                v=a.get(k)
+                if isinstance(v,str):a[k]=int(v) if v.strip().isdigit() else W.get(v.strip().lower(),0)
 def dateien(K):
     zi={q['id'] for q in K.get('gipfel',[]) if q.get('id')}|set(ziele(K) if K.get('stueck') else [])|set(K.get('recherche_dazu',[]));o=[]
     for d in ordner(K):
         for f in sorted(glob.glob(os.path.join(d,'*.json'))):
             D=json.load(open(f,encoding='utf8'))
-            if isinstance(D,dict) and D.get('routen') is not None and (D.get('ziel') in zi or not zi):o.append((f,D))
+            if isinstance(D,dict) and D.get('routen') is not None and (D.get('ziel') in zi or not zi):zahlen(D);o.append((f,D))
     return o,zi
 class Boden:
     """Höhe des gebauten Geländes an einer Stelle"""
