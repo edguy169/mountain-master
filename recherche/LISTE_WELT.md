@@ -91,7 +91,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 22.1 Hochschwab (1 Ziele, 0 Einträge)
 
-- [ ] Hochschwab (2277 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Hochschwab.json`
+- [x] Hochschwab (2277 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Hochschwab.json`
 
 ### Stück 37.1 Totes Gebirge (2 Ziele, 9 Einträge)
 

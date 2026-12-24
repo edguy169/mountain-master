@@ -1,0 +1,1470 @@
+{
+ "ziel": "NEU|Gesäuse und Hochschwab|Hochschwab",
+ "name": "Hochschwab",
+ "hoehe": 2277,
+ "lat": 47.61973,
+ "lon": 15.14557,
+ "gestein": [
+  {
+   "was": "Südwand",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://www.bergsteigen.com/touren/klettern/baumgartnerweg-hochschwab/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hochschwab",
+   "lat": 47.61973,
+   "lon": 15.14557,
+   "z": 2277,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/151652"
+  },
+  {
+   "art": "huette",
+   "name": "Schiestlhaus",
+   "lat": 47.6215,
+   "lon": 15.15,
+   "z": 2153,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/151652"
+  },
+  {
+   "art": "biwak",
+   "name": "Fleischer Biwak",
+   "lat": 47.617,
+   "lon": 15.137,
+   "z": 2153,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+  },
+  {
+   "art": "wandfuss",
+   "name": "Südwand",
+   "lat": 47.6155,
+   "lon": 15.1432,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/baumgartnerweg-hochschwab/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_HOCHSCHWAB_LEICHTESTER_WEG",
+   "name": "Vom Bodenbauer durch das G'hackte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "leichter Klettersteig",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bodenbauer",
+     "lat": 47.588,
+     "lon": 15.1091,
+     "z": 884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "G'hacktbrunn",
+     "lat": 47.608,
+     "lon": 15.134,
+     "z": 1785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fleischer Biwak",
+     "lat": 47.617,
+     "lon": 15.137,
+     "z": 2153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Trawiestal",
+     "von_z": 884,
+     "bis_z": 1785,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+    },
+    {
+     "name": "Versichertes G'hacktes",
+     "von_z": 1785,
+     "bis_z": 2153,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 2153,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hoehenrausch.de/berge/hochschwab",
+    "https://summitpost.org/mountain/151652"
+   ],
+   "offen": "Etwa 4 bis 4,5 Stunden. Punkte geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_ABSTIEG",
+   "name": "Abstieg durch das G'hackte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "leichter Klettersteig",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bodenbauer",
+     "lat": 47.588,
+     "lon": 15.1091,
+     "z": 884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "G'hacktbrunn",
+     "lat": 47.608,
+     "lon": 15.134,
+     "z": 1785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fleischer Biwak",
+     "lat": 47.617,
+     "lon": 15.137,
+     "z": 2153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Trawiestal",
+     "von_z": 884,
+     "bis_z": 1785,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+    },
+    {
+     "name": "Versichertes G'hacktes",
+     "von_z": 1785,
+     "bis_z": 2153,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 2153,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/hochschwab"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hoehenrausch.de/berge/hochschwab",
+    "https://summitpost.org/mountain/151652"
+   ],
+   "offen": "Gleich dem leichtesten Weg.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_HOCHSCHWAB_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_DOMENIGGWEG",
+   "name": "Domeniggweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "erstbegeher": "K. Domenigg",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "3-",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Domeniggweg",
+     "lat": 47.6155,
+     "lon": 15.1448,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Domeniggweg",
+     "lat": 47.6169,
+     "lon": 15.144400000000001,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Domeniggweg",
+     "lat": 47.618,
+     "lon": 15.1449,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/domeniggweg-hochschwab/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/domeniggweg-hochschwab/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/domeniggweg-hochschwab/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/domeniggweg-hochschwab/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "Leichtester Durchstieg der Südwand, um 1890. 450 m. Punkte geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_BAUMGARTNERWEG",
+   "name": "Baumgartnerweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1920,
+   "erstbegeher": "Z. Baumgartner, L. Obersteiner",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Baumgartnerweg",
+     "lat": 47.6155,
+     "lon": 15.1432,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Baumgartnerweg",
+     "lat": 47.6169,
+     "lon": 15.1436,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Baumgartnerweg",
+     "lat": 47.618,
+     "lon": 15.1441,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/baumgartnerweg-hochschwab/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/baumgartnerweg-hochschwab/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/baumgartnerweg-hochschwab/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/baumgartnerweg-hochschwab/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "330 m. Punkte geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_GUENTHERWEG",
+   "name": "Güntherweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Güntherweg",
+     "lat": 47.6155,
+     "lon": 15.1452,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Güntherweg",
+     "lat": 47.6169,
+     "lon": 15.1446,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Güntherweg",
+     "lat": 47.618,
+     "lon": 15.1451,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/guentherweg-hochschwab/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/guentherweg-hochschwab/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/guentherweg-hochschwab/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/guentherweg-hochschwab/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "330 m. Jahr und Erstbegeher nicht gefunden, Alter deshalb offen.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_ST_ILGNERWEG",
+   "name": "St. Ilgnerweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg St. Ilgnerweg",
+     "lat": 47.6155,
+     "lon": 15.1455,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte St. Ilgnerweg",
+     "lat": 47.6169,
+     "lon": 15.14475,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg St. Ilgnerweg",
+     "lat": 47.618,
+     "lon": 15.14525,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/st-ilgnerweg-hochschwab/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/st-ilgnerweg-hochschwab/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/st-ilgnerweg-hochschwab/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/st-ilgnerweg-hochschwab/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "330 m. Jahr nicht gefunden.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_HIMMELSLEITER",
+   "name": "Himmelsleiter",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "R. und H. Lindner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Himmelsleiter",
+     "lat": 47.6155,
+     "lon": 15.1445,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Himmelsleiter",
+     "lat": 47.6169,
+     "lon": 15.14425,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Himmelsleiter",
+     "lat": 47.618,
+     "lon": 15.14475,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/himmelsleiter-hochschwab-suedwand/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/himmelsleiter-hochschwab-suedwand/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/himmelsleiter-hochschwab-suedwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/himmelsleiter-hochschwab-suedwand/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "300 m, 7 Seillängen.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_MIXNITZERWEG",
+   "name": "Mixnitzerweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": "R. Baumgartner, G. Derndorfer, S. Lang",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mixnitzerweg",
+     "lat": 47.6155,
+     "lon": 15.1425,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mixnitzerweg",
+     "lat": 47.6169,
+     "lon": 15.14325,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Mixnitzerweg",
+     "lat": 47.618,
+     "lon": 15.14375,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/mixnitzerweg-hochschwab/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/mixnitzerweg-hochschwab/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/mixnitzerweg-hochschwab/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/mixnitzerweg-hochschwab/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "Verlauf geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_ZAUBERLEHRLING",
+   "name": "Zauberlehrling",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Zauberlehrling",
+     "lat": 47.6155,
+     "lon": 15.1417,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Zauberlehrling",
+     "lat": 47.6169,
+     "lon": 15.14285,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Zauberlehrling",
+     "lat": 47.618,
+     "lon": 15.14335,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/",
+    "https://summitpost.org/mountain/151652"
+   ],
+   "offen": "385 m. Jahr und Erstbegeher nicht gefunden. Verlauf geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_HEXENMEISTER",
+   "name": "Hexenmeister",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6-",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hexenmeister",
+     "lat": 47.6155,
+     "lon": 15.1419,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Hexenmeister",
+     "lat": 47.6169,
+     "lon": 15.142949999999999,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Hexenmeister",
+     "lat": 47.618,
+     "lon": 15.14345,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hexenmeister-hochschwab-suedwand/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hexenmeister-hochschwab-suedwand/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hexenmeister-hochschwab-suedwand/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/hexenmeister-hochschwab-suedwand/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gelesen. Verlauf geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_LUFTHAMMER",
+   "name": "Lufthammer",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2000,
+   "erstbegeher": "Erhard Mitsche, Axel Jentzsch-Rabl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6-",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lufthammer",
+     "lat": 47.6155,
+     "lon": 15.1438,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Lufthammer",
+     "lat": 47.6169,
+     "lon": 15.1439,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Lufthammer",
+     "lat": 47.618,
+     "lon": 15.144400000000001,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/lufthammer-hochschwab-suedwand/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/lufthammer-hochschwab-suedwand/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/lufthammer-hochschwab-suedwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/lufthammer-hochschwab-suedwand/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "290 m. Verlauf geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_TRAUMFENSTER",
+   "name": "Traumfenster",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2018,
+   "erstbegeher": "Thomas Richter, Jürgen Maier",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6-/6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Traumfenster",
+     "lat": 47.6155,
+     "lon": 15.1412,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Traumfenster",
+     "lat": 47.6169,
+     "lon": 15.1426,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Traumfenster",
+     "lat": 47.618,
+     "lon": 15.1431,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/traumfenster-hochschwab-suedwand/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/traumfenster-hochschwab-suedwand/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/traumfenster-hochschwab-suedwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/traumfenster-hochschwab-suedwand/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "385 m. Verlauf geschätzt.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_HOCHSCHWAB_TROMPETENKAEFERWEG",
+   "name": "Trompetenkäferweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Thomas Richter, Jürgen Mayer, Stefan Gansinger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6/6+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Trompetenkäferweg",
+     "lat": 47.6155,
+     "lon": 15.141,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Trompetenkäferweg",
+     "lat": 47.6169,
+     "lon": 15.1425,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Trompetenkäferweg",
+     "lat": 47.618,
+     "lon": 15.143,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochschwab",
+     "lat": 47.61973,
+     "lon": 15.14557,
+     "z": 2277,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2000,
+     "bis_z": 2140,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/trompetenkaeferweg-hochschwab-suedwand/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2140,
+     "bis_z": 2240,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/trompetenkaeferweg-hochschwab-suedwand/"
+    },
+    {
+     "name": "Grasige Kuppe zum Gipfel",
+     "von_z": 2240,
+     "bis_z": 2277,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/trompetenkaeferweg-hochschwab-suedwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/trompetenkaeferweg-hochschwab-suedwand/",
+    "https://www.bergsteigen.com/news/neuigkeiten/klettern-am-hochschwab/"
+   ],
+   "offen": "345 m, ganz links in der Wand.",
+   "gesucht": [
+    "Hochschwab Südwand Kletterrouten Erstbegehung Hauptgipfel Baumgartner Weg Südostwand",
+    "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
+    "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
+   ],
+   "vor_1963": false
+  }
+ ],
+ "bemerkung_orte": "Schiestlhaus seit September 2005 im Neubau wieder offen.",
+ "bemerkung_fehlend": "Reif für die Insel und viele weitere neue Südwandrouten nur dem Namen nach."
+}
