@@ -18,8 +18,8 @@ Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht
 | J West- und Südalpen | 24.1, 25.1, 26.1, 27.1, 28.1, 29.1, 30.1, 32.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
 | K USA | 5.2, 33.1, 34.1, 77.1, 166.1, 183.1, 187.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
 | Muster | 39.1 Fränkische Schweiz, 110.1 Cotopaxi, 162.1 Wadi Rum und das Abenteuer Südpol | freigegeben 24.12.2026 |
-| L | die 21 Abenteuer (P331), Liste `recherche/LISTE_ABENTEUER.md` | wie M1 bis M27, über `recherche/VERGABE.md` |
-| M1 bis M27 | Rest der Welt aus `recherche/LISTE_WELT.md` | jeder Chat holt sich seinen Block aus `recherche/VERGABE.md`, freigegeben, sobald der Auftraggeber so einen Chat startet |
+| L | die 21 Abenteuer (P331), Liste `recherche/LISTE_ABENTEUER.md` | Stand in `recherche/VERGABE.md` |
+| M1 bis M27 | Rest der Welt aus `recherche/LISTE_WELT.md` | Stand je Block in `recherche/VERGABE.md` |
 
 Weil mehrere Chats gleichzeitig arbeiten, ändern sie dieselben Dateien, die eigene Liste und `STAND.md`. In `STAND.md` schreibt jeder Chat nur einen Satz je fertigem Stück unter die Zeile R, mit seinem Block vorne. Vor jedem Hochladen den neuen Stand holen (`git pull --rebase`). Gibt es einen Konflikt, den neuen Stand nehmen und nur die eigenen Häkchen und die eigene Zeile wieder eintragen.
 
