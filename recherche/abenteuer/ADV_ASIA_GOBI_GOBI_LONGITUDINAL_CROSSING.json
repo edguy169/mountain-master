@@ -1,0 +1,170 @@
+{
+ "ziel": "ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING",
+ "name": "Gobi Longitudinal Crossing",
+ "start": {
+  "name": "Sainshand",
+  "lat": 44.89,
+  "lon": 110.14
+ },
+ "ende": {
+  "name": "Bulgan im Westen",
+  "lat": 46.1,
+  "lon": 91.55
+ },
+ "laenge_km": 2000.0,
+ "wegpunkte": [
+  {
+   "name": "Sainshand",
+   "lat": 44.89,
+   "lon": 110.14,
+   "z": 900,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Mandach",
+   "lat": 44.4,
+   "lon": 108.2,
+   "z": 1200,
+   "km": 200.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Dalandsadgad",
+   "lat": 43.57,
+   "lon": 104.43,
+   "z": 1470,
+   "km": 580.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Gurwantes",
+   "lat": 43.23,
+   "lon": 101.05,
+   "z": 1700,
+   "km": 900.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Echiin Gol",
+   "lat": 43.25,
+   "lon": 99.02,
+   "z": 950,
+   "km": 1080.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Schinedschinst",
+   "lat": 44.55,
+   "lon": 99.3,
+   "z": 2200,
+   "km": 1280.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Stadt Altai",
+   "lat": 46.37,
+   "lon": 96.26,
+   "z": 2180,
+   "km": 1600.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Bulgan im Westen",
+   "lat": 46.1,
+   "lon": 91.55,
+   "z": 1200,
+   "km": 2000.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Ostgobi",
+   "von_km": 0.0,
+   "bis_km": 580.0,
+   "boden": "Geröll",
+   "hoehe_von": 900,
+   "hoehe_bis": 1470,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Staubsturm"
+   ]
+  },
+  {
+   "name": "Südgobi mit Dünen und Bergen",
+   "von_km": 580.0,
+   "bis_km": 900.0,
+   "boden": "Geröll",
+   "hoehe_von": 1470,
+   "hoehe_bis": 1700,
+   "gefahren": [
+    "Wassermangel",
+    "Staubsturm",
+    "Kälte nachts"
+   ]
+  },
+  {
+   "name": "Steinwüste nach Westen",
+   "von_km": 900.0,
+   "bis_km": 1280.0,
+   "boden": "Geröll",
+   "hoehe_von": 1700,
+   "hoehe_bis": 2200,
+   "gefahren": [
+    "kein Wasser",
+    "Hitze",
+    "Verirren"
+   ]
+  },
+  {
+   "name": "Am Altai entlang",
+   "von_km": 1280.0,
+   "bis_km": 2000.0,
+   "boden": "Fels",
+   "hoehe_von": 2200,
+   "hoehe_bis": 1200,
+   "gefahren": [
+    "Wetterstürze",
+    "Flussquerungen",
+    "Kälte"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Mai bis Juni oder September",
+  "temperatur": "geschätzt, tags bis 40 Grad, nachts unter 0 Grad, im Winter bis minus 40 Grad",
+  "wind": "starke Staubstürme im Frühjahr, West und Nordwestwind (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 2004,
+   "wer": "Reinhold Messner, Längsquerung der mongolischen Gobi zu Fuß und teils per Anhalter, rund 2.000 km, allein",
+   "quelle": "https://de.wikipedia.org/wiki/Reinhold_Messner"
+  },
+  {
+   "art": "allein",
+   "jahr": 2004,
+   "wer": "Reinhold Messner, nur gelegentlich von Hirten unterstützt",
+   "quelle": "http://www.fischerverlage.de/buch/reinhold-messner-gobi-9783104909264"
+  }
+ ],
+ "stand_1963": "Nie zu Fuß der Länge nach gemacht. In den 1920er Jahren erforschte Roy Chapman Andrews die Gobi mit Autos (Allgemeinwissen).",
+ "anreise": {
+  "wie": "Zug der Transmongolischen Bahn nach Sainshand (fertig in den 1950er Jahren, geschätzt), Rückflug aus dem Westen",
+  "ab_jahr": null,
+  "erlaubnis": "Visum für die Mongolei, 1963 für Westler kaum zu bekommen, Grenzzonen zu China gesperrt (geschätzt)"
+ },
+ "stationen": [],
+ "varianten": "Die übrige Strecke nach Ulan Bator (Messners Ende).",
+ "quellen": [
+  "https://de.wikipedia.org/wiki/Reinhold_Messner",
+  "https://en.wikipedia.org/wiki/Reinhold_Messner",
+  "https://achievement.org/achiever/reinhold-messner/",
+  "http://www.fischerverlage.de/buch/reinhold-messner-gobi-9783104909264",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Messners genaue Linie nicht bekannt, die Strecke ist angenommen. Koordinaten, Höhen, Klima geschätzt. Messner ging von Ost nach West. Kein Rekord für Winter oder schnellster. Keine Stationen mit Baujahr gefunden."
+}
