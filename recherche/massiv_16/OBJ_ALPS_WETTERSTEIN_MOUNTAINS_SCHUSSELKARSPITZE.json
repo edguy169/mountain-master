@@ -247,11 +247,11 @@
     "https://www.alpinwiki.at/portal/navigation/gipfel/gipfeldetail.php?gipfel=15845",
     "https://www.summitpost.org/view_object.php?object_id=523031"
    ],
-   "offen": "Grad nach der Beschreibung geschätzt. Lage der Punkte geschätzt. Höhe im alten Bericht 2538 m, heute 2551 m",
+   "offen": "Grad nach der Beschreibung geschätzt. Lage der Punkte geschätzt. Höhe im alten Bericht 2538 m, heute 2551 m. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "Schüsselkarspitze Nordflanke 1894 Moser Schuster Erstbesteigung Route Beschreibung",
     "Schüsselkarspitze Ostwand Schober Kleisl 1938 Westgrat Erstbesteigung 1894 Normalweg",
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm",
-    "Schüsselkarspitze Südwand Routen Erstbegeher Fiechtl Herzog 1913 Aschenbrenner Geschichte"
+    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -267,7 +267,7 @@
    "frei_bis_1962": true,
    "grad_original": "UIAA III+ (SummitPost)",
    "grad_uiaa": "III+",
-   "wert_fels": 3,
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
@@ -294,16 +294,30 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgratturm, Scharte dahinter",
+     "name": "Kopf des Westgratturms",
      "lat": 47.397,
-     "lon": 11.117,
-     "z": 2450,
+     "lon": 11.1166,
+     "z": 2420,
      "genau": "geschätzt"
     },
     {
-     "name": "Steilabbruch am Westgrat",
+     "name": "Grund hinter dem Westgratturm",
+     "lat": 47.397,
+     "lon": 11.117,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bohrhaken hinter dem Spindlerturm",
      "lat": 47.3971,
-     "lon": 11.1185,
+     "lon": 11.118,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Abbruchs von 7 m",
+     "lat": 47.3971,
+     "lon": 11.1188,
      "z": 2500,
      "genau": "geschätzt"
     },
@@ -312,18 +326,18 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Pfadspur vom Joch durch Gras und Schutt",
+     "name": "Pfad vom Joch durch Gras und Schutt",
      "von_z": 2048,
      "bis_z": 2250,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -339,35 +353,19 @@
      "baustein": "Rinne",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.summitpost.org/view_object.php?object_id=523031"
     },
     {
-     "name": "Umgehung des Westgratturms auf der Nordseite",
+     "name": "Von der Wangscharte auf den Westgratturm",
      "von_z": 2351,
-     "bis_z": 2450,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/view_object.php?object_id=523031"
-    },
-    {
-     "name": "Ausgesetzte Gratstrecke mit Steilstufe",
-     "von_z": 2450,
-     "bis_z": 2500,
+     "bis_z": 2420,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -375,38 +373,87 @@
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/"
+    },
+    {
+     "name": "Riss vom Westgratturm hinunter, laut bergsteigen 4 minus und etwa 20 m",
+     "von_z": 2420,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/view_object.php?object_id=523031"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
+     "laenge_m": 20
     },
     {
-     "name": "Letzter Grat zum Biwak und Gipfel",
-     "von_z": 2500,
-     "bis_z": 2551,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "name": "Spindlerturm auf der Nordseite, Stufe von etwa 30 m, bergab wird abgeseilt",
+     "von_z": 2400,
+     "bis_z": 2460,
+     "baustein": "Leichter Fels",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
+     "steil_grad": 60,
+     "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/view_object.php?object_id=523031"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
+     "laenge_m": 30
+    },
+    {
+     "name": "Knapp unter dem Grat auf der Nordseite zum Abbruch von 7 m",
+     "von_z": 2460,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/"
+    },
+    {
+     "name": "Abbruch, glatte Platte und Grat zur Biwakschachtel und zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2551,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
     "https://www.summitpost.org/view_object.php?object_id=523031",
     "https://www.bergsteigen.com/touren/klettern/steiler-zahn-schuesselkarspitze/"
    ],
-   "offen": "Vornamen aus allgemeinem Wissen. Lage der Punkte geschätzt",
+   "offen": "Vornamen aus allgemeinem Wissen. Lage der Punkte geschätzt. Verlauf nach der Abstiegsbeschreibung von bergsteigen, für den Aufstieg umgedreht. SummitPost nennt III+, bergsteigen am Riss 4 minus. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Schüsselkarspitze Ostwand Schober Kleisl 1938 Westgrat Erstbesteigung 1894 Normalweg",
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm",
-    "Wettersteinhütte Wangalm Erinnerungshütte Schüsselkar Biwakschachtel Gipfel Schüsselkarspitze errichtet Baujahr"
+    "Schüsselkarspitze Westgrat Abstieg Wangscharte Spindlerturm Westgratturm Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -420,9 +467,9 @@
    "erstbegeher": "Wie der Westgrat",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "III mit Abseilen",
-   "grad_uiaa": "III",
-   "wert_fels": 3,
+   "grad_original": "III, eine Stelle 4 minus, mit Abseilen (bergsteigen.com)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
@@ -442,16 +489,30 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgratturm, Scharte dahinter",
+     "name": "Kopf des Westgratturms",
      "lat": 47.397,
-     "lon": 11.117,
-     "z": 2450,
+     "lon": 11.1166,
+     "z": 2420,
      "genau": "geschätzt"
     },
     {
-     "name": "Steilabbruch am Westgrat",
+     "name": "Grund hinter dem Westgratturm",
+     "lat": 47.397,
+     "lon": 11.117,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bohrhaken hinter dem Spindlerturm",
      "lat": 47.3971,
-     "lon": 11.1185,
+     "lon": 11.118,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Abbruchs von 7 m",
+     "lat": 47.3971,
+     "lon": 11.1188,
      "z": 2500,
      "genau": "geschätzt"
     },
@@ -460,88 +521,122 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Abseilpiste unter der Wangscharte, vier kurze oder zwei lange Längen",
+     "name": "Abseilpiste von der Wangscharte, 4 mal 15 bis 20 m oder 2 mal 50 m",
      "von_z": 2280,
      "bis_z": 2351,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 80,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/siemenswolf-schuesselkarspitze/",
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
+     "laenge_m": 70,
      "abseilen": true,
      "hoehe_m": 70
     },
     {
-     "name": "Abklettern hinter dem Westgratturm",
+     "name": "Von der Wangscharte auf den Westgratturm",
      "von_z": 2351,
-     "bis_z": 2450,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/siemenswolf-schuesselkarspitze/"
-    },
-    {
-     "name": "Steilabbruch mit drei Abseilstellen zu 20 Metern",
-     "von_z": 2450,
-     "bis_z": 2500,
+     "bis_z": 2420,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 60,
      "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/siemenswolf-schuesselkarspitze/"
-    },
-    {
-     "name": "Grat vom Gipfel abwärts",
-     "von_z": 2500,
-     "bis_z": 2551,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/siemenswolf-schuesselkarspitze/"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/"
+    },
+    {
+     "name": "Riss vom Westgratturm hinunter, laut bergsteigen 4 minus und etwa 20 m",
+     "von_z": 2420,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
+     "laenge_m": 20
+    },
+    {
+     "name": "Spindlerturm auf der Nordseite, Stufe von etwa 30 m, bergab wird abgeseilt",
+     "von_z": 2400,
+     "bis_z": 2460,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
+     "laenge_m": 30
+    },
+    {
+     "name": "Knapp unter dem Grat auf der Nordseite zum Abbruch von 7 m",
+     "von_z": 2460,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/"
+    },
+    {
+     "name": "Abbruch, glatte Platte und Grat zur Biwakschachtel und zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2551,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
     "https://www.bergsteigen.com/touren/klettern/siemenswolf-schuesselkarspitze/",
     "https://www.bergsteigen.com/touren/klettern/wolke-7-schuesselkarspitze/",
     "https://www.summitpost.org/view_object.php?object_id=523031"
    ],
-   "offen": "Ausrichtung wie ein Aufstieg beschrieben. Lage geschätzt",
+   "offen": "Wie ein Aufstieg von unten nach oben eingetragen, gegangen wird er abwärts. Die Schnellvariante durch eine Rinne nördlich des Westgratturms ist nicht eingetragen. Lage geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm",
-    "Wettersteinhütte Wangalm Erinnerungshütte Schüsselkar Biwakschachtel Gipfel Schüsselkarspitze errichtet Baujahr",
-    "Schüsselkarspitze Ostwand Schober Kleisl 1938 Westgrat Erstbesteigung 1894 Normalweg"
+    "Schüsselkarspitze Westgrat Abstieg Wangscharte Spindlerturm Westgratturm Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -563,38 +658,66 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Kleiner Felsturm mit Steinmann am Einstieg",
+     "name": "Kleiner Felsturm mit Steinmann",
      "lat": 47.3969,
      "lon": 11.1221,
      "z": 2150,
      "genau": "geschätzt"
     },
     {
-     "name": "Grasige graue Platten",
+     "name": "Platte unter der gelben Überhangwand",
      "lat": 47.397,
-     "lon": 11.1216,
-     "z": 2260,
+     "lon": 11.1217,
+     "z": 2230,
      "genau": "geschätzt"
     },
     {
-     "name": "Gelber überhängender Riss",
+     "name": "Absatz über dem ersten Überhang",
+     "lat": 47.397,
+     "lon": 11.1214,
+     "z": 2285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter zwei losen Blöcken",
      "lat": 47.3971,
      "lon": 11.1211,
-     "z": 2350,
+     "z": 2335,
      "genau": "geschätzt"
     },
     {
-     "name": "Kamin im Inneren des Bergs",
+     "name": "Kanzel über dem seichten Riss",
+     "lat": 47.3971,
+     "lon": 11.121,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach dem Riss über dem 40 m Kamin",
+     "lat": 47.3972,
+     "lon": 11.1207,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang des Kamins im Berg",
      "lat": 47.3972,
      "lon": 11.1205,
-     "z": 2450,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über zwei Überhängen",
+     "lat": 47.3972,
+     "lon": 11.1203,
+     "z": 2510,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg am Grat",
      "lat": 47.3972,
      "lon": 11.12,
-     "z": 2520,
+     "z": 2535,
      "genau": "geschätzt"
     },
     {
@@ -602,14 +725,14 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Grasige graue Platten und Risse schräg rechts",
+     "name": "Grasdurchsetzte graue Platten und Risse schräg nach rechts",
      "von_z": 2150,
-     "bis_z": 2260,
+     "bis_z": 2230,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
@@ -618,18 +741,18 @@
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011"
     },
     {
-     "name": "Überhänge und gelber Riss mit Haken und Seilzug",
-     "von_z": 2260,
-     "bis_z": 2350,
+     "name": "Quergang 15 m auf einer Platte, Riss und Überhang zum Absatz",
+     "von_z": 2230,
+     "bis_z": 2285,
      "baustein": "Dach und Überhang",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 95,
+     "steil_grad": 85,
      "griffe": 3,
      "haken": 1,
      "fest": "normal",
@@ -639,9 +762,59 @@
      "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011"
     },
     {
-     "name": "Kaminreihe mit dreißig Metern im Berginneren",
-     "von_z": 2350,
-     "bis_z": 2450,
+     "name": "Gelber überhängender Riss schräg links, mit Seilzug erstbegangen",
+     "von_z": 2285,
+     "bis_z": 2335,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011"
+    },
+    {
+     "name": "Seichter Riss, teils überhängend, zur Kanzel",
+     "von_z": 2335,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011",
+     "laenge_m": 25
+    },
+    {
+     "name": "Überhängender Riss, Platte, 40 m Kamin und 35 m Riss",
+     "von_z": 2365,
+     "bis_z": 2440,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011",
+     "laenge_m": 75
+    },
+    {
+     "name": "Grasband, großes Felsloch und 30 m Kamin im Inneren des Berges",
+     "von_z": 2440,
+     "bis_z": 2475,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -652,18 +825,35 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011",
+     "laenge_m": 35
     },
     {
-     "name": "Letzter überhängender Kamin",
-     "von_z": 2450,
-     "bis_z": 2520,
-     "baustein": "Kamin",
+     "name": "Überhängender Kamin von 15 m und zwei Überhänge",
+     "von_z": 2475,
+     "bis_z": 2510,
+     "baustein": "Dach und Überhang",
      "fels": 6,
      "eis": 0,
      "steil_grad": 90,
      "griffe": 3,
      "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011"
+    },
+    {
+     "name": "Graue Platten und Risse nach links zum Grat",
+     "von_z": 2510,
+     "bis_z": 2535,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -672,12 +862,12 @@
     },
     {
      "name": "Grat zum Gipfel",
-     "von_z": 2520,
+     "von_z": 2535,
      "bis_z": 2551,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -692,11 +882,11 @@
     "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16011",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf"
    ],
-   "offen": "Höhen der Zwischenpunkte geschätzt, Wandhöhe laut Quelle etwa 500 m",
+   "offen": "Verlauf nach der Beschreibung der Erstbegeher. Höhen der Zwischenpunkte geschätzt, Wandhöhe laut Quelle etwa 500 m. Grad je Stelle nach der Beschreibung geschätzt",
    "gesucht": [
+    "alpinwiki Schüsselkarspitze Ostwand \"Schober\" \"Kleißl\" 1938 Erstbegehung Routendetails",
     "Schüsselkarspitze Ostwand Schober Kleisl 1938 Westgrat Erstbesteigung 1894 Normalweg",
-    "Schüsselkarspitze Südwand Routen Erstbegeher Fiechtl Herzog 1913 Aschenbrenner Geschichte",
-    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr"
+    "Schüsselkarspitze Südwand Routen Erstbegeher Fiechtl Herzog 1913 Aschenbrenner Geschichte"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -725,38 +915,66 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Dach mit guten Griffen und oft nasser Riss",
+     "name": "Stand über dem Überhang der zweiten Länge",
      "lat": 47.3966,
      "lon": 11.1212,
-     "z": 2270,
+     "z": 2255,
      "genau": "geschätzt"
     },
     {
-     "name": "Gebogene Liebackverschneidung",
+     "name": "Stand über dem breiten nassen Riss",
+     "lat": 47.3966,
+     "lon": 11.1211,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über dem glatten breiten Riss",
+     "lat": 47.3967,
+     "lon": 11.1211,
+     "z": 2305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand links der gebogenen Verschneidung",
      "lat": 47.3968,
      "lon": 11.121,
-     "z": 2350,
+     "z": 2340,
      "genau": "geschätzt"
     },
     {
-     "name": "Langes Querband",
+     "name": "Oberes Ende der langen steilen Verschneidung",
+     "lat": 47.3969,
+     "lon": 11.1209,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach den drei Querungen",
      "lat": 47.3969,
      "lon": 11.1206,
-     "z": 2420,
+     "z": 2435,
      "genau": "geschätzt"
     },
     {
-     "name": "Stand unter dem dunklen Kamin",
+     "name": "Stand unter dem Kamin",
      "lat": 47.397,
      "lon": 11.1204,
-     "z": 2460,
+     "z": 2465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über dem Handriss",
+     "lat": 47.397,
+     "lon": 11.1203,
+     "z": 2495,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg am Westgrat",
      "lat": 47.3972,
      "lon": 11.1196,
-     "z": 2530,
+     "z": 2540,
      "genau": "geschätzt"
     },
     {
@@ -764,133 +982,190 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Riss, Dach und Handklemmen neben dem nassen Riss",
+     "name": "Längen 1 und 2, erst 4, dann 6 plus am Überhang mit Wandstelle und Riss",
      "von_z": 2200,
-     "bis_z": 2270,
+     "bis_z": 2255,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 75
+    },
+    {
+     "name": "Länge 3, breiter nasser Riss mit Fingerklemmer im Winkel, 7 minus",
+     "von_z": 2255,
+     "bis_z": 2280,
      "baustein": "Riss",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 30
     },
     {
-     "name": "Breiter Riss, Liebacken und lange Stemmverschneidung",
-     "von_z": 2270,
-     "bis_z": 2350,
-     "baustein": "Verschneidung",
+     "name": "Länge 4, breiter Riss, Handriss und abgeschmierter Körperriss, 7 minus",
+     "von_z": 2280,
+     "bis_z": 2305,
+     "baustein": "Riss",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 30
+    },
+    {
+     "name": "Länge 5, gebogene überhängende Verschneidung, dann nach links, 7 minus",
+     "von_z": 2305,
+     "bis_z": 2340,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 40
+    },
+    {
+     "name": "Längen 6 und 7, Riss und lange steile Verschneidung, 6",
+     "von_z": 2340,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 70
     },
     {
-     "name": "Querung nach rechts und Band nach links",
-     "von_z": 2350,
-     "bis_z": 2420,
+     "name": "Längen 8 bis 10, Querungen nach rechts und links um die Ecke, 3 bis 4 plus",
+     "von_z": 2400,
+     "bis_z": 2435,
      "baustein": "Quergang",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 110
     },
     {
-     "name": "Eckquerung und Überhang",
-     "von_z": 2420,
-     "bis_z": 2460,
-     "baustein": "Quergang",
+     "name": "Länge 11, Überhang bis unter den Kamin, 5",
+     "von_z": 2435,
+     "bis_z": 2465,
+     "baustein": "Dach und Überhang",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
+     "steil_grad": 90,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 45
     },
     {
-     "name": "Kamin und Handriss zur flacheren Wand",
-     "von_z": 2460,
+     "name": "Länge 12, Kamin, oben links in einen Handriss, 6",
+     "von_z": 2465,
      "bis_z": 2495,
      "baustein": "Kamin",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 85,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 30
     },
     {
-     "name": "Oft ungesicherte Schrofen über der Schutthalde",
+     "name": "Etwa 150 m im zweiten Grad über einer Schuttmulde",
      "von_z": 2495,
-     "bis_z": 2530,
+     "bis_z": 2540,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 150
     },
     {
-     "name": "Kurzes Gratstück zurück zum Gipfel",
-     "von_z": 2530,
+     "name": "Kurzes Stück Westgrat zum Gipfel",
+     "von_z": 2540,
      "bis_z": 2551,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558"
+     "quelle": "https://summitpost.org/southeast-face-peters-haringer/523558",
+     "laenge_m": 10
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://summitpost.org/southeast-face-peters-haringer/523558",
+    "https://www.bergsteigen.com/touren/klettern/peters-haringer-schuesselkar/",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf"
    ],
-   "offen": "Freie Erstbegehung nicht bekannt. Lage der Punkte geschätzt",
+   "offen": "Freie Erstbegehung nicht bekannt. Lage der Punkte geschätzt. Längen je Seillänge nach SummitPost, bergsteigen nennt 550 m Kletterlänge",
    "gesucht": [
-    "Schüsselkarspitze Südwand Routen Erstbegeher Fiechtl Herzog 1913 Aschenbrenner Geschichte",
-    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm"
+    "Peters Haringer Schüsselkarspitze Südostwand Seillängen Topo Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -926,10 +1201,45 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Kopf über der überhängenden Verschneidung",
+     "lat": 47.3966,
+     "lon": 11.1195,
+     "z": 2315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterhalb der Felssäule nach dem Abstieg links",
+     "lat": 47.3966,
+     "lon": 11.1193,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der brüchigen roten Stelle",
+     "lat": 47.3967,
+     "lon": 11.1193,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem glatten überhängenden Riss",
+     "lat": 47.3967,
+     "lon": 11.1194,
+     "z": 2375,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Biwakstelle auf dem Rasenfleck",
      "lat": 47.3968,
      "lon": 11.1198,
-     "z": 2390,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende der Kaminreihe",
+     "lat": 47.3968,
+     "lon": 11.1199,
+     "z": 2355,
      "genau": "geschätzt"
     },
     {
@@ -951,19 +1261,118 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Pfeiler von etwa 80 m Höhe",
+     "name": "Riss zur Kante, Band abwärts nach rechts, enger Riss und Verschneidung am Pfeiler",
      "von_z": 2200,
      "bis_z": 2280,
      "baustein": "Verschneidung",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 85,
      "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990",
+     "laenge_m": 80
+    },
+    {
+     "name": "Plattenrinne, Querung um eine Kante und etwa 20 m überhängende Verschneidung mit zwei Überhängen",
+     "von_z": 2280,
+     "bis_z": 2315,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
+    },
+    {
+     "name": "25 m abwärts nach links über Wandstellen und ein Band",
+     "von_z": 2315,
+     "bis_z": 2295,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990",
+     "laenge_m": 25
+    },
+    {
+     "name": "Enger überhängender Riss, brüchige rote Stelle mit Seilhilfe und Plattenverschneidung",
+     "von_z": 2295,
+     "bis_z": 2340,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
+    },
+    {
+     "name": "Großer Überhang mit glattem Riss, erstbegangen mit Seilhilfe",
+     "von_z": 2340,
+     "bis_z": 2375,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
+    },
+    {
+     "name": "Pendelabstieg etwa 15 m schräg nach links zum Rasenfleck",
+     "von_z": 2375,
+     "bis_z": 2365,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990",
+     "laenge_m": 15
+    },
+    {
+     "name": "Fast senkrechte Platte um eine Kante, Abstieg, Abseilstelle und Querung",
+     "von_z": 2365,
+     "bis_z": 2355,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -972,24 +1381,8 @@
      "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
     },
     {
-     "name": "Risse, Platten und Quergänge bis zum Rasenfleck",
-     "von_z": 2280,
-     "bis_z": 2390,
-     "baustein": "Quergang",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 80,
-     "griffe": 4,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
-    },
-    {
      "name": "Kaminreihe von etwa 120 m",
-     "von_z": 2390,
+     "von_z": 2355,
      "bis_z": 2480,
      "baustein": "Kamin",
      "fels": 5,
@@ -1001,16 +1394,17 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990",
+     "laenge_m": 120
     },
     {
-     "name": "Leichte Schlucht zum Grat",
+     "name": "Band in eine Schlucht",
      "von_z": 2480,
      "bis_z": 2520,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -1020,13 +1414,13 @@
      "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15990"
     },
     {
-     "name": "Grat von der Schlucht zum höchsten Punkt",
+     "name": "Leichte Schlucht und Grat zum höchsten Punkt",
      "von_z": 2520,
      "bis_z": 2551,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -1042,11 +1436,11 @@
     "https://www.summitpost.org/view_object.php?object_id=523031",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf"
    ],
-   "offen": "Die Quellen nennen 320 m und 450 m Wandhöhe. Freie Begehung vor 1963 nicht belegt",
+   "offen": "Verlauf nach der alten Beschreibung. Die Quellen nennen 320 m und 450 m Wandhöhe. Freie Begehung vor 1963 nicht belegt. Höhen geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
+    "Schüsselkarspitze Südwand Fiechtl Herzog Tourenbericht Pendelquergang Kamine Seillängen heute",
     "Schüsselkarspitze Südwand Routen Erstbegeher Fiechtl Herzog 1913 Aschenbrenner Geschichte",
-    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr",
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm"
+    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1068,7 +1462,7 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Pfeiler rechts des flachen Plattenschusses",
+     "name": "Fuß des Pfeilers rechts der flacheren Platten",
      "lat": 47.3964,
      "lon": 11.1188,
      "z": 2200,
@@ -1082,24 +1476,52 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Zwei Felsdächer mit Ringhaken",
+     "name": "Ende der Abseilstelle links",
+     "lat": 47.3966,
+     "lon": 11.1188,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Felsdach mit Ringhaken",
+     "lat": 47.3967,
+     "lon": 11.1189,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Felsdach",
      "lat": 47.3968,
      "lon": 11.119,
-     "z": 2390,
+     "z": 2385,
      "genau": "geschätzt"
     },
     {
-     "name": "Nische über dem Schrägquergang",
+     "name": "Stand über dem überhängenden Riss",
+     "lat": 47.3968,
+     "lon": 11.119,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische mit schlechtem Stand",
      "lat": 47.3969,
      "lon": 11.1191,
-     "z": 2450,
+     "z": 2435,
      "genau": "geschätzt"
     },
     {
-     "name": "Felskante unter dem Gipfel",
+     "name": "Grasiges Band unter dem Dach",
+     "lat": 47.397,
+     "lon": 11.1192,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante am Ende des Bandes",
      "lat": 47.3971,
      "lon": 11.1194,
-     "z": 2510,
+     "z": 2482,
      "genau": "geschätzt"
     },
     {
@@ -1107,82 +1529,120 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Linke Pfeilerflanke und Verschneidung",
+     "name": "Riss, Band und Verschneidung am 120 m Pfeiler, oben etwa 20 m überhängende Plattenverschneidung",
      "von_z": 2200,
      "bis_z": 2320,
      "baustein": "Verschneidung",
-     "fels": 5,
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 90,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996",
+     "laenge_m": 120
     },
     {
-     "name": "Brüchige rote Rissfortsetzung zu den Dächern",
+     "name": "25 m abseilen nach links",
      "von_z": 2320,
-     "bis_z": 2390,
+     "bis_z": 2295,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996",
+     "laenge_m": 25,
+     "abseilen": true,
+     "hoehe_m": 25
+    },
+    {
+     "name": "Gelbe Überhänge, enger Riss an einer Felssäule und brüchige rote Fortsetzung",
+     "von_z": 2295,
+     "bis_z": 2365,
      "baustein": "Dach und Überhang",
      "fels": 6,
      "eis": 0,
      "steil_grad": 95,
      "griffe": 4,
-     "haken": 1,
-     "fest": "brüchig",
+     "haken": 2,
+     "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
     },
     {
-     "name": "Überhängender Riss von etwa 15 m",
-     "von_z": 2390,
-     "bis_z": 2410,
-     "baustein": "Riss",
+     "name": "Etwa 5 m auf eine kleine Kanzel und Quergang, Schlüsselstelle mit Rainer-Riss unter dem Dach",
+     "von_z": 2365,
+     "bis_z": 2385,
+     "baustein": "Quergang",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 100,
+     "steil_grad": 90,
      "griffe": 4,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
+     "quelle": "https://forum.rocksports.de/showthread.php?tid=918"
     },
     {
-     "name": "Schrägquerung nach links zur Nische",
-     "von_z": 2410,
-     "bis_z": 2450,
+     "name": "Rauer überhängender Riss von etwa 15 m",
+     "von_z": 2385,
+     "bis_z": 2405,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996",
+     "laenge_m": 15
+    },
+    {
+     "name": "Etwa 35 m schräg nach links an überhängender Wand zur Nische",
+     "von_z": 2405,
+     "bis_z": 2435,
      "baustein": "Quergang",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 90,
      "griffe": 4,
      "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996",
+     "laenge_m": 35
     },
     {
-     "name": "Platte, Überhang und grasiges Band",
-     "von_z": 2450,
-     "bis_z": 2510,
+     "name": "Verschneidung und Plattenhang unter einem Dach",
+     "von_z": 2435,
+     "bis_z": 2475,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 65,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
@@ -1192,8 +1652,24 @@
      "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
     },
     {
-     "name": "Leichte Kletterei über der Felskante",
-     "von_z": 2510,
+     "name": "Grasiges Band nach rechts bis zu einer Kante",
+     "von_z": 2475,
+     "bis_z": 2482,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
+    },
+    {
+     "name": "Etwa 70 m leichte Kletterei zum Gipfel",
+     "von_z": 2482,
      "bis_z": 2551,
      "baustein": "Leichter Fels",
      "fels": 2,
@@ -1205,20 +1681,22 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996",
+     "laenge_m": 70
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=15996",
+    "https://forum.rocksports.de/showthread.php?tid=918",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf",
     "https://www.summitpost.org/view_object.php?object_id=523031"
    ],
-   "offen": "Abseil von 25 m am Pfeilerkopf nicht als eigener Abschnitt. Höhen geschätzt",
+   "offen": "Verlauf nach der Beschreibung von 1939, Schlüsselstelle auch nach einem Bericht bei rocksports (7 oder 6 mit A0). Höhen geschätzt. Heute steigt man meist über die Pfeilerrisse ein. Unterwegs geht es kurz runter",
    "gesucht": [
+    "Schüsselkarspitze Direkte Südwand Aschenbrenner Rainer 1939 Seillängen Rainer-Riss",
     "Schüsselkarspitze Südwand Routen Erstbegeher Fiechtl Herzog 1913 Aschenbrenner Geschichte",
-    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr",
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm"
+    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1247,31 +1725,59 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Stand am markanten Zapfen",
+     "name": "Stand nach der ersten Verschneidung",
+     "lat": 47.3965,
+     "lon": 11.1198,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand hinter der Schuppe",
      "lat": 47.3965,
      "lon": 11.1199,
-     "z": 2250,
+     "z": 2270,
      "genau": "geschätzt"
     },
     {
-     "name": "Kleine Höhle über dem schwarzen Überhang",
+     "name": "Stand über der kleinen Höhle",
+     "lat": 47.3966,
+     "lon": 11.1199,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rast an zwei Keilen",
      "lat": 47.3967,
      "lon": 11.12,
-     "z": 2320,
+     "z": 2312,
      "genau": "geschätzt"
     },
     {
-     "name": "Schwarze Platten",
+     "name": "Kleiner Rasenplatz über den schwarzen Platten",
      "lat": 47.3968,
      "lon": 11.1201,
-     "z": 2380,
+     "z": 2355,
      "genau": "geschätzt"
     },
     {
-     "name": "Übergang zur Südostwandführe",
+     "name": "Stand der Südsüdostwandführe",
+     "lat": 47.3968,
+     "lon": 11.1203,
+     "z": 2352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rasenplatz links der glatten Wand",
+     "lat": 47.3969,
+     "lon": 11.1204,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante nach dem Gleichgewichtsquergang",
      "lat": 47.397,
      "lon": 11.1206,
-     "z": 2450,
+     "z": 2398,
      "genau": "geschätzt"
     },
     {
@@ -1279,82 +1785,154 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Riss und Verschneidung zum Zapfen",
+     "name": "Länge 1, Riss und kurze Verschneidung nach links, 6",
      "von_z": 2200,
-     "bis_z": 2250,
+     "bis_z": 2240,
      "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 45
+    },
+    {
+     "name": "Länge 2, schräg links über Platten und Rechtsquergang",
+     "von_z": 2240,
+     "bis_z": 2270,
+     "baustein": "Platte",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 65,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 40
     },
     {
-     "name": "Steile Verschneidung und schwarzer, oft nasser Überhang",
-     "von_z": 2250,
-     "bis_z": 2320,
+     "name": "Länge 3, Rampe, Querung links, oft nasser schwarzer Überhang und Riss, 5 bis 6 plus",
+     "von_z": 2270,
+     "bis_z": 2295,
      "baustein": "Dach und Überhang",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 90,
+     "steil_grad": 95,
      "griffe": 3,
-     "haken": 0,
+     "haken": 2,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 25
     },
     {
-     "name": "Risse und schwarze Platten mit der Schlüsselstelle",
-     "von_z": 2320,
-     "bis_z": 2380,
-     "baustein": "Platte",
+     "name": "Länge 4, Rissspur gerade hinauf, eine Stelle 7 minus",
+     "von_z": 2295,
+     "bis_z": 2312,
+     "baustein": "Riss",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 4,
-     "haken": 0,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 20
+    },
+    {
+     "name": "Länge 5, kompakte Platte 7 minus und schwarze Platten schräg rechts",
+     "von_z": 2312,
+     "bis_z": 2355,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 50
+    },
+    {
+     "name": "Länge 6, kurz absteigen und um die Kante queren, 6",
+     "von_z": 2355,
+     "bis_z": 2352,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 15
     },
     {
-     "name": "Kantenquerung und Gleichgewichtsquergang",
-     "von_z": 2380,
-     "bis_z": 2450,
-     "baustein": "Quergang",
+     "name": "Länge 7, Riss gerade hinauf, bis 6",
+     "von_z": 2352,
+     "bis_z": 2390,
+     "baustein": "Riss",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 40
+    },
+    {
+     "name": "Länge 8, heikler Gleichgewichtsquergang an die Kante, 5",
+     "von_z": 2390,
+     "bis_z": 2398,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
      "griffe": 4,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000"
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=16000",
+     "laenge_m": 20
     },
     {
-     "name": "Ausstieg über die Südostwandführe",
-     "von_z": 2450,
+     "name": "Südostwandführe zum Gipfel",
+     "von_z": 2398,
      "bis_z": 2551,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -1370,11 +1948,11 @@
     "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf"
    ],
-   "offen": "Höhen geschätzt",
+   "offen": "Verlauf nach der Beschreibung des Erstbegehers. Höhen geschätzt. Der Autor einer neueren Liste hält die Schlüsselstelle für schwerer, 7 plus bis 8 minus. Unterwegs geht es kurz runter",
    "gesucht": [
+    "Schüsselkarspitze \"Hexentanz\" Südwand 1980 Seillängen Route Beschreibung",
     "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr",
-    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
+    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1403,45 +1981,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Rissreihe der dritten Seillänge",
+     "name": "Beginn der fünften Länge",
      "lat": 47.3967,
      "lon": 11.1205,
-     "z": 2370,
+     "z": 2390,
      "genau": "geschätzt"
     },
     {
-     "name": "Piazschuppe",
-     "lat": 47.3969,
+     "name": "Ende des Piazrisses",
+     "lat": 47.3968,
      "lon": 11.1204,
-     "z": 2430,
+     "z": 2425,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg in die Südostwandführe",
-     "lat": 47.3971,
+     "lat": 47.397,
      "lon": 11.1203,
      "z": 2500,
      "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Schüsselkarspitze",
-     "lat": 47.39722,
-     "lon": 11.11972,
-     "z": 2551,
-     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung neben dem Dreiecksdach und erste Risse",
+     "name": "Längen 1 bis 4 ab der Verschneidung, darin ein Quergang",
      "von_z": 2300,
-     "bis_z": 2370,
+     "bis_z": 2390,
      "baustein": "Verschneidung",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -1449,15 +2020,15 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/bayrischer-traum-schuesselkarspitze/"
     },
     {
-     "name": "Piazriss zum selbst Absichern in der fünften Länge",
-     "von_z": 2370,
-     "bis_z": 2430,
+     "name": "Länge 5, Piazriss, selbst abzusichern",
+     "von_z": 2390,
+     "bis_z": 2425,
      "baustein": "Riss",
      "fels": 8,
      "eis": 0,
      "steil_grad": 90,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
@@ -1465,31 +2036,15 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/bayrischer-traum-schuesselkarspitze/"
     },
     {
-     "name": "Obere Plattenlängen mit Bohrhaken",
-     "von_z": 2430,
+     "name": "Obere Längen bis zum Anschluss an die Südostwand",
+     "von_z": 2425,
      "bis_z": 2500,
      "baustein": "Platte",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 75,
      "griffe": 4,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/bayrischer-traum-schuesselkarspitze/"
-    },
-    {
-     "name": "Gelände der Südostwand bis zum Gipfel",
-     "von_z": 2500,
-     "bis_z": 2551,
-     "baustein": "Leichter Fels",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -1503,14 +2058,15 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=14763"
    ],
-   "offen": "Verlauf nur grob beschrieben, Abschnittsgrenzen geschätzt. Freikletterei erstmals Kurt Albert 1980",
+   "offen": "Keine Quelle nennt den Verlauf Länge für Länge, belegt sind Einstieg, Piazriss in der fünften Länge und 280 m Kletterlänge. Endet unter dem Gipfel am Westgratturm",
    "gesucht": [
+    "Bayrischer Traum Schüsselkarspitze 1980 Gilgenrainer Heinl Seillängen Piazriss Tourenbericht",
     "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr",
-    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
+    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "ROUTE_SCHUSSELKARSPITZE_SOUTH_FACE_LOCKER_VOM_HOCKER",
@@ -1532,128 +2088,250 @@
      "name": "Einstieg Locker vom Hocker",
      "lat": 47.3964,
      "lon": 11.1178,
-     "z": 2150,
+     "z": 2100,
      "genau": "geschätzt"
     },
     {
      "name": "Ende der welligen Platte",
      "lat": 47.3965,
      "lon": 11.1178,
-     "z": 2210,
+     "z": 2140,
      "genau": "geschätzt"
     },
     {
-     "name": "Schlüsselriss und Leiste",
+     "name": "Stand nach der splittrigen Länge",
+     "lat": 47.3965,
+     "lon": 11.1178,
+     "z": 2175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach dem Quergang",
+     "lat": 47.3966,
+     "lon": 11.1178,
+     "z": 2205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über Schlüsselriss und Platte",
      "lat": 47.3967,
      "lon": 11.1179,
-     "z": 2300,
+     "z": 2245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf der Leiste",
+     "lat": 47.3967,
+     "lon": 11.1179,
+     "z": 2275,
      "genau": "geschätzt"
     },
     {
      "name": "Stand mit drei Schlaghaken",
-     "lat": 47.3969,
+     "lat": 47.3968,
      "lon": 11.118,
-     "z": 2370,
+     "z": 2305,
      "genau": "geschätzt"
     },
     {
-     "name": "Schlussüberhang zum Grat",
+     "name": "Stand mit zwei Bohrhaken über der Verschneidung",
+     "lat": 47.3968,
+     "lon": 11.118,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des brüchigen Risses",
+     "lat": 47.3969,
+     "lon": 11.118,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Hand und Fingerrisses",
+     "lat": 47.3969,
+     "lon": 11.1181,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenstand mit drei Haken",
+     "lat": 47.397,
+     "lon": 11.1181,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Locker vom Hocker am Westgrat",
      "lat": 47.397,
      "lon": 11.1181,
      "z": 2450,
      "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Schüsselkarspitze",
-     "lat": 47.39722,
-     "lon": 11.11972,
-     "z": 2551,
-     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Wellige Auftaktplatte",
-     "von_z": 2150,
-     "bis_z": 2210,
+     "name": "Glatte wellige Platte, kraftraubend",
+     "von_z": 2100,
+     "bis_z": 2140,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 4,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     },
     {
-     "name": "Splittrige Länge und Quergang",
-     "von_z": 2210,
-     "bis_z": 2270,
+     "name": "Splittrige, oft nasse Länge",
+     "von_z": 2140,
+     "bis_z": 2175,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 2175,
+     "bis_z": 2205,
      "baustein": "Quergang",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 75,
      "griffe": 4,
-     "haken": 0,
-     "fest": "brüchig",
+     "haken": 1,
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     },
     {
-     "name": "Schlüsselriss mit Ausstieg in die Platte",
-     "von_z": 2270,
-     "bis_z": 2300,
+     "name": "Schlüssellänge, Riss in die Platte, rechts auf eine Leiste und Platte mit flachen Löchern",
+     "von_z": 2205,
+     "bis_z": 2245,
      "baustein": "Riss",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
-     "haken": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     },
     {
-     "name": "Bändel, Kante, Wand und Verschneidung",
-     "von_z": 2300,
-     "bis_z": 2370,
-     "baustein": "Verschneidung",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 80,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
-    },
-    {
-     "name": "Brüchiger Riss und Handriss",
-     "von_z": 2370,
-     "bis_z": 2420,
+     "name": "Kürzere Risslänge auf eine Leiste",
+     "von_z": 2245,
+     "bis_z": 2275,
      "baustein": "Riss",
      "fels": 7,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
+     "haken": 1,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     },
     {
-     "name": "Überhang in die Verschneidung zum Grat",
+     "name": "Wand zum Stand mit drei Haken",
+     "von_z": 2275,
+     "bis_z": 2305,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Verschneidung",
+     "von_z": 2305,
+     "bis_z": 2335,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Brüchiger Riss",
+     "von_z": 2335,
+     "bis_z": 2365,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Steiler Hand und Fingerriss",
+     "von_z": 2365,
+     "bis_z": 2390,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Platte zum Stand mit drei Haken",
+     "von_z": 2390,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Überhang in eine Verschneidung und zum Grat",
      "von_z": 2420,
      "bis_z": 2450,
      "baustein": "Dach und Überhang",
@@ -1661,44 +2339,29 @@
      "eis": 0,
      "steil_grad": 95,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
-    },
-    {
-     "name": "Gratstrecke ostwärts zum Gipfel",
-     "von_z": 2450,
-     "bis_z": 2551,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/",
     "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf",
+    "https://www.bergsteigen.com/touren/klettern/locker-vom-hocker-schuesselkarspitze/",
     "https://www.summitpost.org/view_object.php?object_id=523031"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Reihenfolge der Längen nach einem Begehungsbericht, Grad je Länge geschätzt, Längen nicht in Metern genannt. 300 m Kletterlänge laut bergsteigen. Endet am Westgrat unter dem Gipfel",
    "gesucht": [
+    "Locker vom Hocker Schüsselkarspitze Seillängen Schlüsselriss Tourenbericht",
     "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr",
-    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
+    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "ROUTE_SCHUSSELKARSPITZE_SOUTH_FACE_KRIMINALTANGO",
@@ -1801,11 +2464,11 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=14763"
    ],
-   "offen": "Verlauf nicht beschrieben, Abschnitte geschätzt",
+   "offen": "Verlauf nicht beschrieben, Abschnitte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "\"Kriminaltango\" Schüsselkarspitze 8+ Güllich Albert Erstbegehung Seillängen",
     "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkar \"Piranhas\" \"Kriminaltango\" Arktischer Sommer Heinl Topo Seillängen Riss Platte Beschreibung"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1912,9 +2575,9 @@
    ],
    "offen": "Verlauf nicht beschrieben, Abschnitte geschätzt",
    "gesucht": [
+    "\"Piranhas\" Schüsselkar Südwand 7+ Route Seillängen",
     "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkar \"Piranhas\" \"Kriminaltango\" Arktischer Sommer Heinl Topo Seillängen Riss Platte Beschreibung"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2020,11 +2683,11 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3410"
    ],
-   "offen": "Verlauf nicht beschrieben. Die Personenseiten nennen als Erstbegeher auch Bernhard Hangl",
+   "offen": "Verlauf nicht beschrieben. Die Personenseiten nennen als Erstbegeher auch Bernhard Hangl. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "\"Folies Bergères\" Schüsselkarspitze Heinz Zak Arktischer Sommer 9- Route Topo",
     "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Schüsselkar \"Piranhas\" \"Kriminaltango\" Arktischer Sommer Heinl Topo Seillängen Riss Platte Beschreibung"
+    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2125,9 +2788,9 @@
    ],
    "offen": "Jahr in den Quellen 1991 oder 1994. Baustein je Länge geschätzt, Grade je Länge belegt",
    "gesucht": [
+    "\"Time Out\" Schüsselkarspitze Südwand 9- Route Seillängen",
     "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkar \"Piranhas\" \"Kriminaltango\" Arktischer Sommer Heinl Topo Seillängen Riss Platte Beschreibung"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -2245,9 +2908,9 @@
    ],
    "offen": "Erstbegeher und Jahr widersprechen sich. Baustein geschätzt, Grade je Länge belegt",
    "gesucht": [
+    "\"Wolfsfährte\" Schüsselkar 9- Route Seillängen",
     "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkar \"Piranhas\" \"Kriminaltango\" Arktischer Sommer Heinl Topo Seillängen Riss Platte Beschreibung"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich",
@@ -2277,17 +2940,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Glatte Schlüsselplatte",
-     "lat": 47.3966,
+     "name": "Stand unter der glatten Platte",
+     "lat": 47.3965,
      "lon": 11.1203,
-     "z": 2350,
+     "z": 2330,
      "genau": "geschätzt"
     },
     {
-     "name": "Große Schuppe",
+     "name": "Stand über der Reibungsplatte",
+     "lat": 47.3966,
+     "lon": 11.1203,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand an der großen Schuppe",
+     "lat": 47.3967,
+     "lon": 11.1202,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach der vierten Länge",
      "lat": 47.3968,
      "lon": 11.1202,
-     "z": 2410,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach der fünften Länge",
+     "lat": 47.3968,
+     "lon": 11.1203,
+     "z": 2460,
      "genau": "geschätzt"
     },
     {
@@ -2300,47 +2984,47 @@
    ],
    "abschnitte": [
     {
-     "name": "Erste Länge 6+",
+     "name": "Länge 1, 6 plus",
      "von_z": 2300,
-     "bis_z": 2340,
+     "bis_z": 2330,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/friedenspfeife-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     },
     {
-     "name": "Reibungsplatte als Schlüssel",
-     "von_z": 2340,
-     "bis_z": 2380,
+     "name": "Länge 2, sehr glatte Reibungsplatte, Schlüssel",
+     "von_z": 2330,
+     "bis_z": 2365,
      "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 75,
      "griffe": 5,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/friedenspfeife-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     },
     {
-     "name": "Überhänge an der Schuppe",
-     "von_z": 2380,
-     "bis_z": 2420,
+     "name": "Länge 3 an der großen Schuppe, 7 plus",
+     "von_z": 2365,
+     "bis_z": 2400,
      "baustein": "Dach und Überhang",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 90,
+     "steil_grad": 95,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -2348,20 +3032,52 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/friedenspfeife-schuesselkarspitze/"
     },
     {
-     "name": "Obere Wandlängen bis zum Treffpunkt",
-     "von_z": 2420,
+     "name": "Länge 4, steile Wand",
+     "von_z": 2400,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
+    },
+    {
+     "name": "Länge 5, 7 minus",
+     "von_z": 2430,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/friedenspfeife-schuesselkarspitze/"
+    },
+    {
+     "name": "Längen 6 und 7 mit offenen Schuppen am Ende",
+     "von_z": 2460,
      "bis_z": 2500,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 85,
+     "steil_grad": 90,
      "griffe": 4,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/friedenspfeife-schuesselkarspitze/"
+     "quelle": "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf"
     }
    ],
    "stufe": "A",
@@ -2370,11 +3086,11 @@
     "https://storage.e.jimdo.com/file/ef4953c8-7af2-4151-8a11-9fc57a2bd9f6/Best%20of%20Sch%C3%BCsselkar.pdf",
     "https://www.alpenvereinaktiv.com/de/tour/friedenspfeife-schwgr-9-220m-schuesselkar-suedwand-wettersteingebirge/44828349/"
    ],
-   "offen": "Höhen geschätzt",
+   "offen": "Höhen geschätzt, Längen nicht in Metern genannt. 220 m laut bergsteigen. Endet an der Peters-Haringer unter dem Gipfel",
    "gesucht": [
+    "Friedenspfeife Schüsselkar Seillängen Reibungsplatte Schuppe Tourenbericht",
     "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -2515,9 +3231,9 @@
    ],
    "offen": "Baustein je Länge geschätzt, Grade je Länge belegt",
    "gesucht": [
+    "\"Supernova\" Schüsselkarspitze Südwand 9+ Route Seillängen",
     "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkar \"Piranhas\" \"Kriminaltango\" Arktischer Sommer Heinl Topo Seillängen Riss Platte Beschreibung"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -2554,17 +3270,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Boulderstelle",
-     "lat": 47.3968,
+     "name": "Ende der langen 7c Länge",
+     "lat": 47.3966,
      "lon": 11.1191,
-     "z": 2350,
+     "z": 2260,
      "genau": "geschätzt"
     },
     {
-     "name": "Ende des steilsten Wandteils",
+     "name": "Ende der drei schweren Längen",
+     "lat": 47.3968,
+     "lon": 11.1191,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Querung",
+     "lat": 47.3969,
+     "lon": 11.1191,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der schrägen Schlüssellänge",
      "lat": 47.397,
-     "lon": 11.1192,
-     "z": 2470,
+     "lon": 11.1193,
+     "z": 2415,
      "genau": "geschätzt"
     },
     {
@@ -2572,83 +3302,100 @@
      "lat": 47.39722,
      "lon": 11.11972,
      "z": 2551,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Untere technische Wandlängen",
+     "name": "Untere Längen bis 8a französisch",
      "von_z": 2100,
      "bis_z": 2220,
      "baustein": "Platte",
-     "fels": 7,
+     "fels": 8,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 4,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/vogelfrei-schuesselkarspitze/"
+     "quelle": "https://www.planetmountain.com/en/news/climbing/hansjorg-auer-free-as-a-bird-on-vogelfrei-8b8b-schusselkarspitze.html"
     },
     {
-     "name": "Steiler zentraler Wandteil in kleingriffigem Kalk",
+     "name": "Lange schöne Länge 7c französisch",
      "von_z": 2220,
-     "bis_z": 2330,
+     "bis_z": 2260,
      "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
      "steil_grad": 90,
      "griffe": 5,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/vogelfrei-schuesselkarspitze/"
+     "quelle": "https://www.planetmountain.com/en/news/climbing/hansjorg-auer-free-as-a-bird-on-vogelfrei-8b8b-schusselkarspitze.html"
     },
     {
-     "name": "Boulderstelle im zehnten Grad",
-     "von_z": 2330,
-     "bis_z": 2350,
+     "name": "Drei kurze schwere Längen 8a, 7a plus und 8a französisch",
+     "von_z": 2260,
+     "bis_z": 2355,
      "baustein": "Dach und Überhang",
      "fels": 8,
      "eis": 0,
      "steil_grad": 100,
      "griffe": 5,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/vogelfrei-schuesselkarspitze/"
+     "quelle": "https://www.planetmountain.com/en/news/climbing/hansjorg-auer-free-as-a-bird-on-vogelfrei-8b8b-schusselkarspitze.html"
     },
     {
-     "name": "Längen im Grad 8a in Falllinie",
-     "von_z": 2350,
-     "bis_z": 2470,
-     "baustein": "Steile Wand",
-     "fels": 8,
+     "name": "Querung",
+     "von_z": 2355,
+     "bis_z": 2385,
+     "baustein": "Quergang",
+     "fels": 7,
      "eis": 0,
-     "steil_grad": 90,
+     "steil_grad": 85,
      "griffe": 4,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/vogelfrei-schuesselkarspitze/"
+     "quelle": "https://www.planetmountain.com/en/news/climbing/hansjorg-auer-free-as-a-bird-on-vogelfrei-8b8b-schusselkarspitze.html"
     },
     {
-     "name": "Auslaufende Wand zum Gipfel",
-     "von_z": 2470,
+     "name": "Schlüssellänge, etwa 30 m fast ganz schräg nach rechts",
+     "von_z": 2385,
+     "bis_z": 2415,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/hansjorg-auer-free-as-a-bird-on-vogelfrei-8b8b-schusselkarspitze.html",
+     "laenge_m": 30
+    },
+    {
+     "name": "Letzte drei Längen im Grad 3 bis 4 zum Gipfel",
+     "von_z": 2415,
      "bis_z": 2551,
      "baustein": "Leichter Fels",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
+     "steil_grad": 45,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
@@ -2660,13 +3407,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.bergsteigen.com/touren/klettern/vogelfrei-schuesselkarspitze/",
+    "https://www.planetmountain.com/en/news/climbing/hansjorg-auer-free-as-a-bird-on-vogelfrei-8b8b-schusselkarspitze.html",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/leseprobe-alpintopo-alpinklettern-wetterstein-sued.pdf"
    ],
-   "offen": "Als 8 eingetragen, weil 9 und 10 gesperrt sind. Abschnittsgrenzen geschätzt",
+   "offen": "Als 8 eingetragen, weil 9 und 10 gesperrt sind. Insgesamt 14 Längen und 400 m, die unteren Längen beschreibt keine Quelle einzeln. Höhen geschätzt",
    "gesucht": [
+    "Vogelfrei Schüsselkarspitze Wärthl Dauer Semmel Seillängen 8a Quergang",
     "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkarspitze Bayerischer Traum Locker vom Hocker Kriminaltango Hexentanz der Nerven Erstbegehung Jahr"
+    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -2766,11 +3514,9 @@
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3410",
     "https://www.bergzeit.de/magazin/klettern-schuesselkarspitze/"
    ],
-   "offen": "Jahr 2002 oder 2004. Die Grade je Länge sind über die Namen der Erstbegeher zugeordnet",
+   "offen": "Jahr 2002 oder 2004. Die Grade je Länge sind über die Namen der Erstbegeher zugeordnet. Keine Quelle beschreibt den Verlauf, belegt sind nur Grade, fünfte Länge als schwerste und der Ausstieg am Westgrat beim Westgratturm. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "Schüsselkar Piranhas Time Out Wolfsfährte Friedenspfeife Supernova Vogelfrei Erstbegeher Kletterroute Südwand",
-    "Heinz Zak Schüsselkar Erstbegehungen Friedenspfeife Supernova Wolfsfährte Time Out Piranhas Kriminaltango Folies Bergères",
-    "Schüsselkarspitze Westgrat Ampferer Hörtnagl 1898 Normalweg Abstieg Abseilstellen Wangscharte Westgratturm"
+    "\"Steiler Zahn\" Schüsselkarspitze Südwand Seillängen Zak Hangl Nagler"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich",
