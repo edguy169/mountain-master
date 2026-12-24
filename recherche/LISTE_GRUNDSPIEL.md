@@ -118,7 +118,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 24.1 Ortler, Adamello und Brenta (8 Ziele, 48 Einträge)
 
 - [x] Campanile Basso (2883 m), 14, `recherche/massiv_28/OBJ_ALPS_BRENTA_DOLOMITES_CAMPANILE_BASSO.json`
-- [ ] Ortler (3905 m), 11, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_ORTLER.json`
+- [x] Ortler (3905 m), 11, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_ORTLER.json`
 - [x] Crozzon di Brenta (3135 m), 8, `recherche/massiv_28/OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA.json`
 - [ ] Königspitze (3851 m), 5, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE.json`
 - [ ] Monte Zebrù (3735 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU.json`
