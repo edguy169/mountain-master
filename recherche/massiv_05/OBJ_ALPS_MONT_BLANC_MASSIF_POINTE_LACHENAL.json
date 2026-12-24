@@ -1,0 +1,515 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_POINTE_LACHENAL",
+ "name": "Pointe Lachenal",
+ "hoehe": 3613,
+ "lat": 45.86528,
+ "lon": 6.895,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/pointe-lachenal/153066"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pointe Lachenal",
+   "lat": 45.86524,
+   "lon": 6.8944,
+   "z": 3613,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Midi",
+   "lat": 45.86653,
+   "lon": 6.89181,
+   "z": 3532,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=137082"
+  },
+  {
+   "art": "markant",
+   "name": "Östliche Schneekuppe der Pointes Lachenal",
+   "lat": 45.86514,
+   "lon": 6.89597,
+   "z": 3626,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/pointe-lachenal/153066"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.613 m aus daten/massivliste.json, nach SummitPost das Höhenfeld der Seite. Die Koordinate der Massivliste (45,86528 N, 6,895 E) liegt im 30-m-Höhengitter bei 3.567 m, der höchste Gitterpunkt der Gegend (3.602 m bei 45,86524 N, 6,8944 E) liegt daneben, dort steht der Gipfel. Die Gipfelhöhen der Überschreitung (3.626, 3.633 und 3.671 m) stammen von SummitPost und liegen im Gitter nicht vor (Höchstwert dort 3.610 m), die Lagen sind deshalb nur grob. Der Col du Midi (3.532 m, UKC) steht auf einem Gitterpunkt von 3.524 m. Die Cosmiques-Hütte (3.613 m) ist nicht benutzt.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Jahr und Erstbegeher der Überschreitung und des Normalwegs, ein zweiter Bericht (nur SummitPost, die Seite von Planet Mountain war nicht lesbar und stützt nur den Grad), die genaue Lage der drei Gipfel, die Unstimmigkeit der Höhen (3.613 m der Liste gegen 3.626 bis 3.671 m im Text), Länge in Metern. Nicht aufgenommen: die Südostwand mit der Contamine-Route (250 m, UIAA VII+ frei, V und V+ mit Haken, unter 300 m), die Cosmiques-Arête an der Aiguille du Midi (gehört zu einem anderen Berg). Das Jahr 1915 aus daten/routen.json ist ohne Quelle.",
+ "routen": [
+  {
+   "id": "ROUTE_POINTE_LACHENAL_POINTE_LACHENAL_TRAVERSE",
+   "name": "Überschreitung der Pointes Lachenal (Normalweg über drei Gipfel)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 4a (SummitPost), II AD 4a (Planet Mountain)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi (Höhe nach UKC, Lage aus dem Gitter)",
+     "lat": 45.86653,
+     "lon": 6.89181,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken (Lage geschätzt)",
+     "lat": 45.86612,
+     "lon": 6.89305,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östliche Schneekuppe (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.86514,
+     "lon": 6.89597,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Gipfel (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.86516,
+     "lon": 6.89573,
+     "z": 3633,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Gipfel, höchster Punkt der Pointes (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.86524,
+     "lon": 6.8944,
+     "z": 3671,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col du Midi in das Gletscherbecken zwischen Gros Rognon und Pointe Lachenal, rund eine Stunde ab der Aiguille du Midi (Teilhöhen geschätzt)",
+     "von_z": 3532,
+     "bis_z": 3580,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pointe-lachenal/153066"
+    },
+    {
+     "name": "Schneehang von etwa 45 Grad zur östlichen Schneekuppe, Seracgefahr beim Abstieg",
+     "von_z": 3580,
+     "bis_z": 3626,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810"
+    },
+    {
+     "name": "Grat zum zweiten Gipfel, leichter Fels II auf rund 20 m",
+     "von_z": 3626,
+     "bis_z": 3633,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pointe-lachenal/153066"
+    },
+    {
+     "name": "Abseil von etwa 10 m an der Südseite in die verschneite Scharte (Stand vorhanden)",
+     "von_z": 3633,
+     "bis_z": 3623,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810",
+     "abseilen": true,
+     "hoehe_m": 10
+    },
+    {
+     "name": "Kamin von 45 m, 4a, loses Gestein, zum dritten Gipfel, dem höchsten Punkt",
+     "von_z": 3623,
+     "bis_z": 3671,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/traverse/835810",
+    "https://summitpost.org/pointe-lachenal/153066",
+    "https://www.mountainproject.com/area/110843236/pointes-lachenal?print=1",
+    "https://www.planetmountain.com/it/itinerari/pointes-lachenal-traverse-aguille-du-midi.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Pointe Lachenal Cosmiques arête traverse Aiguille du Midi Pointe Lachenal 3613 first ascent route grade Abri Simond",
+    "Abruf https://summitpost.org/traverse/835810",
+    "Abruf https://summitpost.org/pointe-lachenal/153066"
+   ],
+   "offen": "SummitPost nennt die Überschreitung AD, 5.6 (Felsstelle 4a), eine halbe Tagestour: Schneehang von etwa 45 Grad zum östlichen Gipfel, Grat zum zweiten Gipfel, Abseil von etwa 10 m in eine Scharte, Kamin von 45 m (loser Fels, 4a) zum dritten Gipfel, Rückkehr zum Col du Midi, Seracgefahr beim Abstieg. Planet Mountain nennt II, AD, 4a. Die Höhen der Gipfel nach SummitPost sind 3.626 m (östliche Schneekuppe), 3.633 m (östlicher Zahn) und 3.671 m (westlicher Zahn, der höchste), die Höhe 3.613 m der Liste ist nach SummitPost das Höhenfeld der Seite. Darum liegt der Endpunkt 58 m über der Listenhöhe. Die Zeiten und Teilhöhen des Zustiegs sind geschätzt. Weder das Jahr der ersten Überschreitung noch die Erstbegeher stehen in einer gelesenen Quelle, das Jahr 1915 und 1963 in daten/routen.json sind ohne Quelle und stehen nicht als Jahr. Die Route ist kurz (rund 150 Höhenmeter über dem Col), keine Wand von 300 m."
+  },
+  {
+   "id": "MM_NEU_POINTE_LACHENAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 4a (SummitPost), II AD 4a (Planet Mountain)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi (Höhe nach UKC, Lage aus dem Gitter)",
+     "lat": 45.86653,
+     "lon": 6.89181,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken (Lage geschätzt)",
+     "lat": 45.86612,
+     "lon": 6.89305,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östliche Schneekuppe (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.86514,
+     "lon": 6.89597,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Gipfel (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.86516,
+     "lon": 6.89573,
+     "z": 3633,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Gipfel, höchster Punkt der Pointes (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.86524,
+     "lon": 6.8944,
+     "z": 3671,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col du Midi in das Gletscherbecken zwischen Gros Rognon und Pointe Lachenal, rund eine Stunde ab der Aiguille du Midi (Teilhöhen geschätzt)",
+     "von_z": 3532,
+     "bis_z": 3580,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pointe-lachenal/153066"
+    },
+    {
+     "name": "Schneehang von etwa 45 Grad zur östlichen Schneekuppe, Seracgefahr beim Abstieg",
+     "von_z": 3580,
+     "bis_z": 3626,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810"
+    },
+    {
+     "name": "Grat zum zweiten Gipfel, leichter Fels II auf rund 20 m",
+     "von_z": 3626,
+     "bis_z": 3633,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pointe-lachenal/153066"
+    },
+    {
+     "name": "Abseil von etwa 10 m an der Südseite in die verschneite Scharte (Stand vorhanden)",
+     "von_z": 3633,
+     "bis_z": 3623,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810",
+     "abseilen": true,
+     "hoehe_m": 10
+    },
+    {
+     "name": "Kamin von 45 m, 4a, loses Gestein, zum dritten Gipfel, dem höchsten Punkt",
+     "von_z": 3623,
+     "bis_z": 3671,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/traverse/835810",
+    "https://summitpost.org/pointe-lachenal/153066",
+    "https://www.mountainproject.com/area/110843236/pointes-lachenal?print=1",
+    "https://www.planetmountain.com/it/itinerari/pointes-lachenal-traverse-aguille-du-midi.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Pointe Lachenal Cosmiques arête traverse Aiguille du Midi Pointe Lachenal 3613 first ascent route grade Abri Simond",
+    "Abruf https://summitpost.org/traverse/835810",
+    "Abruf https://summitpost.org/pointe-lachenal/153066"
+   ],
+   "offen": "SummitPost nennt die Überschreitung AD, 5.6 (Felsstelle 4a), eine halbe Tagestour: Schneehang von etwa 45 Grad zum östlichen Gipfel, Grat zum zweiten Gipfel, Abseil von etwa 10 m in eine Scharte, Kamin von 45 m (loser Fels, 4a) zum dritten Gipfel, Rückkehr zum Col du Midi, Seracgefahr beim Abstieg. Planet Mountain nennt II, AD, 4a. Die Höhen der Gipfel nach SummitPost sind 3.626 m (östliche Schneekuppe), 3.633 m (östlicher Zahn) und 3.671 m (westlicher Zahn, der höchste), die Höhe 3.613 m der Liste ist nach SummitPost das Höhenfeld der Seite. Darum liegt der Endpunkt 58 m über der Listenhöhe. Die Zeiten und Teilhöhen des Zustiegs sind geschätzt. Weder das Jahr der ersten Überschreitung noch die Erstbegeher stehen in einer gelesenen Quelle, das Jahr 1915 und 1963 in daten/routen.json sind ohne Quelle und stehen nicht als Jahr. Die Route ist kurz (rund 150 Höhenmeter über dem Col), keine Wand von 300 m.",
+   "gleich_wie": "ROUTE_POINTE_LACHENAL_POINTE_LACHENAL_TRAVERSE"
+  },
+  {
+   "id": "MM_NEU_POINTE_LACHENAL_ABSTIEG",
+   "name": "Üblicher Abstieg, zurück zum Col du Midi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 4a (SummitPost), II AD 4a (Planet Mountain)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi (Höhe nach UKC, Lage aus dem Gitter)",
+     "lat": 45.86653,
+     "lon": 6.89181,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken (Lage geschätzt)",
+     "lat": 45.86612,
+     "lon": 6.89305,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östliche Schneekuppe (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.86514,
+     "lon": 6.89597,
+     "z": 3626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Gipfel (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.86516,
+     "lon": 6.89573,
+     "z": 3633,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Gipfel, höchster Punkt der Pointes (Höhe nach SummitPost, Lage geschätzt)",
+     "lat": 45.86524,
+     "lon": 6.8944,
+     "z": 3671,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col du Midi in das Gletscherbecken zwischen Gros Rognon und Pointe Lachenal, rund eine Stunde ab der Aiguille du Midi (Teilhöhen geschätzt)",
+     "von_z": 3532,
+     "bis_z": 3580,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pointe-lachenal/153066"
+    },
+    {
+     "name": "Schneehang von etwa 45 Grad zur östlichen Schneekuppe, Seracgefahr beim Abstieg",
+     "von_z": 3580,
+     "bis_z": 3626,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810"
+    },
+    {
+     "name": "Grat zum zweiten Gipfel, leichter Fels II auf rund 20 m",
+     "von_z": 3626,
+     "bis_z": 3633,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pointe-lachenal/153066"
+    },
+    {
+     "name": "Abseil von etwa 10 m an der Südseite in die verschneite Scharte (Stand vorhanden)",
+     "von_z": 3633,
+     "bis_z": 3623,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810",
+     "abseilen": true,
+     "hoehe_m": 10
+    },
+    {
+     "name": "Kamin von 45 m, 4a, loses Gestein, zum dritten Gipfel, dem höchsten Punkt",
+     "von_z": 3623,
+     "bis_z": 3671,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/traverse/835810"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/traverse/835810",
+    "https://summitpost.org/pointe-lachenal/153066",
+    "https://www.mountainproject.com/area/110843236/pointes-lachenal?print=1",
+    "https://www.planetmountain.com/it/itinerari/pointes-lachenal-traverse-aguille-du-midi.html",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Pointe Lachenal Cosmiques arête traverse Aiguille du Midi Pointe Lachenal 3613 first ascent route grade Abri Simond",
+    "Abruf https://summitpost.org/traverse/835810",
+    "Abruf https://summitpost.org/pointe-lachenal/153066"
+   ],
+   "offen": "Der Abstieg geht nach SummitPost vom dritten Gipfel zur Scharte und über das Gletscherbecken zurück zum Col du Midi, Seracgefahr, die Linie wiederholt den Aufstieg. SummitPost nennt die Überschreitung AD, 5.6 (Felsstelle 4a), eine halbe Tagestour: Schneehang von etwa 45 Grad zum östlichen Gipfel, Grat zum zweiten Gipfel, Abseil von etwa 10 m in eine Scharte, Kamin von 45 m (loser Fels, 4a) zum dritten Gipfel, Rückkehr zum Col du Midi, Seracgefahr beim Abstieg. Planet Mountain nennt II, AD, 4a. Die Höhen der Gipfel nach SummitPost sind 3.626 m (östliche Schneekuppe), 3.633 m (östlicher Zahn) und 3.671 m (westlicher Zahn, der höchste), die Höhe 3.613 m der Liste ist nach SummitPost das Höhenfeld der Seite. Darum liegt der Endpunkt 58 m über der Listenhöhe. Die Zeiten und Teilhöhen des Zustiegs sind geschätzt. Weder das Jahr der ersten Überschreitung noch die Erstbegeher stehen in einer gelesenen Quelle, das Jahr 1915 und 1963 in daten/routen.json sind ohne Quelle und stehen nicht als Jahr. Die Route ist kurz (rund 150 Höhenmeter über dem Col), keine Wand von 300 m.",
+   "gleich_wie": "ROUTE_POINTE_LACHENAL_POINTE_LACHENAL_TRAVERSE"
+  }
+ ]
+}
