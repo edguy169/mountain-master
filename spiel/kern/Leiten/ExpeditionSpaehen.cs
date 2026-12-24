@@ -91,6 +91,12 @@ public sealed partial class Expedition
 
     /// <summary>Im Team erzählt man dem Leiter alles, was man gesehen hat, und denen, die im selben Lager auf den Weg nach oben warten (P168). Erzählt ist eine Stufe unsicherer als selbst gesehen.</summary>
     private void Erzaehle(Expeditionsteilnehmer t) { foreach (var o in Da) if (o != t && (o.Nummer == Leiter || o.M.Spieler && o.Wo == t.Wo && t.Erkundet is null || o.Wo == t.Wo && t.Erkundet is null && o.Rolle == Bergaufgabe.WegVorbereiten && !o.Hochtraeger)) Erzaehlt_(t, o); }
+    /// <summary>Kann er ihm vom Berg etwas erzählen, was der andere noch nicht wusste?</summary>
+    private static bool WeissMehr(Expeditionsteilnehmer wer, Expeditionsteilnehmer wem)
+    {
+        if (wer.M.Karte is not { } k || wem.M.Karte is not { } z || ReferenceEquals(k, z) || !ReferenceEquals(k.Berg, z.Berg)) return false;
+        for (int f = 0; f < k.Berg.N; f++) { byte a = k.Roh(f), b = z.Roh(f); if (Welt.Wissen.Schwer(a) - 1 > Welt.Wissen.Schwer(b) || Welt.Wissen.Gefahr(a) - 1 > Welt.Wissen.Gefahr(b)) return true; } return false;
+    }
     private static void Erzaehlt_(Expeditionsteilnehmer wer, Expeditionsteilnehmer wem) { if (wer.M.Karte is { } k && wem.M.Karte is { } z && !ReferenceEquals(k, z) && ReferenceEquals(k.Berg, z.Berg)) z.ErzaehltVon(k); }
 
     private void SpaehenMorgen()

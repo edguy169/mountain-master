@@ -188,7 +188,7 @@ public sealed partial class Expedition
         switch (a.Was)
         {
             case Tagwerk.Flicken: if (Flicke(t)) Melde("berg.ausruestung_geflickt", 12, t.Wo, dazu: new[] { t.Nummer }); return true;
-            case Tagwerk.Fernglas: if (Berg.Fernglas(t.M, t.Wo, Heute) > 0) _geschaut.Add(Lager[t.Wo].Feld); Erzaehle(t); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }); Warnt(t); return true;
+            case Tagwerk.Fernglas: bool sieht = Berg.Fernglas(t.M, t.Wo, Heute) > 0; if (sieht) _geschaut.Add(Lager[t.Wo].Feld); Erzaehle(t); Melde("berg.fernglas", 11, t.Wo, dazu: new[] { t.Nummer }); if (sieht) Warnt(t); return true;
             case Tagwerk.Zuschauen: Berg.Zuschauen(t.M, t.Wo, Heute); Erzaehle(t); return true;
             case Tagwerk.Erkunden: Erkunde(t); return true;
             case Tagwerk.KrankeVersorgen: if (Da.Where(x => x.Wo == t.Wo && x != t && IstKrank(x)).MaxBy(x => x.M.Koerper.Hoehenkrankheit) is { } kr) { Melde("berg.versorgt", 12, t.Wo, new[] { t.Nummer, kr.Nummer }); Hilft(t, kr); } return true;
@@ -198,7 +198,7 @@ public sealed partial class Expedition
             case Tagwerk.KleineTour: { var (h, hoch, last, _) = Basislager.KleineTour; double u = Lager[0].Hoehe; var s = new Stueck { Kletterer = t.Nummer, Tag = Heute, Uhr = 9, Stunden = h / 2, FeldVon = Lager[0].Feld, FeldBis = Lager[0].Feld, HoeheVon = u, HoeheBis = u + hoch, Art = Stueckart.Gehen, LastAnteil = last }; K.Bewege(t.M.Koerper, s, Berg.Luft(u + hoch / 2, Heute, 11), _w, Meldungen); if (t.M.Lebt) K.Bewege(t.M.Koerper, s with { HoeheVon = u + hoch, HoeheBis = u, Uhr = 9 + h / 2 }, Berg.Luft(u + hoch / 2, Heute, 13), _w, Meldungen); return true; }
             case Tagwerk.Reden: case Tagwerk.MutMachen: case Tagwerk.StreitKlaeren:
                 if (a.Mit <= 0 || KannHeute(t.Nummer, a.Was, a.Mit) != Lagergrund.Geht) return true; var o = Von(a.Mit); _geredet[Gespraechspaar(a.Was, t.Nummer, o.Nummer)] = TagNr;
-                if (a.Was == Tagwerk.Reden) { Folge(t.Nummer, o.Nummer, Folgeart.Geredet); Erzaehlt_(t, o); Erzaehlt_(o, t); if ((t.M.Spieler || o.M.Spieler) && t.M.Karte is not null && o.M.Karte is not null) Melde("berg.erzaehlt_vom_berg", 18, t.Wo, new[] { (t.M.Spieler ? o : t).Nummer }); } else if (a.Was == Tagwerk.MutMachen) { o.M.Koerper.Verfassung += Basislager.MutMachen(t.M.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde("berg.mut_gemacht", 18, t.Wo, new[] { t.Nummer, o.Nummer }); } else Vertrage(t, o); return true;
+                if (a.Was == Tagwerk.Reden) { Folge(t.Nummer, o.Nummer, Folgeart.Geredet); if (t.M.Spieler && WeissMehr(o, t) || o.M.Spieler && WeissMehr(t, o)) Melde("berg.erzaehlt_vom_berg", 18, t.Wo, new[] { (t.M.Spieler ? o : t).Nummer }); Erzaehlt_(t, o); Erzaehlt_(o, t); } else if (a.Was == Tagwerk.MutMachen) { o.M.Koerper.Verfassung += Basislager.MutMachen(t.M.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde("berg.mut_gemacht", 18, t.Wo, new[] { t.Nummer, o.Nummer }); } else Vertrage(t, o); return true;
         }
         return false;
     }
@@ -225,6 +225,7 @@ public sealed partial class Expedition
     private void Melden(IReadOnlyDictionary<int, int> morgens)
     {
         void Lagerstand(int i) { var l = Lager[i]; l.Gemeldet = (TagNr, l.Rationen, Da.Count(x => x.Wo == i), l.Steht); } Lagerstand(0); double p = 1 - Math.Pow(1 - FunkKommtDurch, L.Funkversuche);
+        if (Funk && Da.Any() && Da.All(x => x.Wo > 0) && morgens.Values.Any(w => w == 0)) Melde("berg.posten_frei", 19, 0);          // am Funk im Basislager sitzt keiner mehr (P243)
         bool gemeldet = false; for (int i = 1; i <= Letztes; i++) { bool jemand = Da.Any(x => x.Wo == i), sagt = Funk && jemand && _w.Random() < p; if (!sagt && Da.Any(x => x.Wo < i && morgens.GetValueOrDefault(x.Nummer) >= i && x.Wo == 0)) sagt = true; if (Funk && jemand && !sagt && TagNr - Lager[i].Gemeldet.Tag == 2) Melde("berg.funk_nichts_von_ihnen", 20, 0); if (sagt && jemand && !gemeldet) { gemeldet = true; Melde("berg.funk_meldung", 19, i); } if (sagt) Lagerstand(i); if (sagt && jemand) foreach (var x in Da) if (x.Wo == i) (x.GemeldetWo, x.GemeldetAm) = (i, TagNr); }
         foreach (var x in Leute) if (x.Wo == 0) (x.GemeldetWo, x.GemeldetAm) = (0, TagNr);
     }

@@ -18,6 +18,72 @@ Alles aus dem Auftrag ist gebaut, unter Linux geprüft und hochgeladen. Der eine
 | Alle zwei Wochen nachrechnen (P342) | fertig | Vier allein am Everest, Spieler als Leiter, kleineres Ziel am Mönch |
 | Everest mit der echten Karte | gerechnet | Je 30 Expeditionen mit sieben Teams |
 
+## Nachtrag, Notfall angeschlossen (24.12.2026)
+
+Alle acht Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind bearbeitet. In `kern/Notfall`, `kern/Bewegung` und `kern/Gefahren` ist nichts geändert.
+
+| Nr. | Punkt | Stand |
+|---|---|---|
+| 1 | Notfall in den Lagern | Läuft an jedem Tag mit, auch bei „Weiter, bis etwas passiert“. Gespeichert wird weiter genau einmal je Tag |
+| 2 | Allein ins leere Lager und heim | Gebaut. Wer für tot gehalten wurde und doch herunterkommt, trifft die anderen noch, solange sie da sind oder packen (2 Tage). Dann ist die Trauer vorbei. Danach ist das Lager leer, und er geht allein ins erste Dorf |
+| 3 | Funk und Medizin | Die Gruppe des Spielers hat Funk, wenn die Expedition welchen hat, und eine Einheit Medizin je Kopf. Was übrig ist, kommt zurück |
+| 4 | Überfällige Gruppen ohne den Spieler | Gebaut. Kann in einer Gruppe keiner mehr gehen, weiß es unten niemand. Mit Funk fällt es nach einem Tag auf, ohne nach zwei. Dann suchen Leute aus den Lagern, nie einer allein |
+| 5 | Ereignisse der Expedition | 29 von 32 aus beiden Tabellen sind angeschlossen, die drei anderen stehen unten |
+| 6 | `berg.erkundung_zurueck` in der Liste der Szenen | Eingetragen |
+| 7 | Gut zusammengearbeitet | Zählt einmal je Woche, am dritten gemeinsamen Tag im selben Trupp, mit +4 Vertrauen und +5 Sympathie |
+| 8 | Schwere Tage | Zählen auf jeder Tour des Spielers. Anlässe sind drei Sturmtage, knappes Essen, Schwerverletzte oder Tote und Streit ums Umkehren |
+
+**Dazu gekommen**
+
+- **Zelte haben in den Lagern jetzt einen Zustand** (P118). Sie leiden im Sturm, werden geflickt, flachgelegt und vom Schnee befreit. Vorher war das ein einfacher Wurf.
+- **Gebrochene Versprechen** (P234). Wem ein Platz im Gipfelteam versprochen war und wer trotzdem unten bleibt, trägt es dem Leiter nach. Mit gutem Grund zählt es halb oder gar nicht.
+- **Ein Fehler von mir ist behoben.** Nach dem Laden konnte dieselbe Frage nach einem Platz im Gipfelteam eine andere Antwort bekommen.
+
+**Ereignisse, die noch niemand auslöst**
+
+| Ereignis | Warum |
+|---|---|
+| `luege_gemerkt`, `anders_als_abgemacht` | Gehören zu den unfairen Tricks (P239, P240). Die stehen im Plan der Karriere (WM4.5) |
+| `last_abgenommen` | Im Konzept steht nur, was es zwischen den beiden bewirkt, aber nicht, wann es jemand tut. Siehe Frage 5 |
+
+Ausgelöst, aber in meinen Läufen nie von selbst vorgekommen sind Partner fällt aus, Depot nicht zu finden, Fixseile weg, einem Freund hinterhersteigen und das Nein des Leiters über Funk. Dafür braucht es seltene Umstände.
+
+**Was dabei herauskam**
+
+| Probe | Ergebnis |
+|---|---|
+| 40 Expeditionen, 15 mal so gefährlich wie sonst | 14 Gruppen überfällig, 17 Suchen, 6 Gruppenmitglieder lebend und 7 tot gefunden |
+| 4 Verletzte in einem Lager an der Jungfrau, Tage übersprungen | Alle vier hinuntergebracht |
+| 6 mal einer für tot gehalten | 3 trafen die anderen noch, 2 kamen allein ins Dorf, 1 mit gebrochenem Bein kam nicht mehr ins Lager |
+| 12 Touren zu viert auf die Jungfrau, zusammen 22 Tage | Auf 3 wuchs jemand zusammen, kein Streit. Das passt zum Konzept, auf kurzen Touren passiert meistens nichts |
+| Everest mit 32 Leuten, 54 Tage | 45 mal gut zusammengearbeitet bei 496 Paaren, Vertrauen danach im Schnitt 61 |
+
+Everest auf der echten Karte noch einmal, je 30 Expeditionen, alles mitgerechnet:
+
+| Team | Können | Mit Gipfel | Vorher | Tote je 100 Leute | Erster Gipfel |
+|---|---|---|---|---|---|
+| 19 Kletterer und 37 Hochträger | 8 | 97 % | 90 % | 0,9 | Tag 59 |
+| 12 Kletterer und 20 Hochträger | 8 | 10 % | 20 % | 0,9 | Tag 66 |
+| Dasselbe | 6 und 4 | 0 % | 0 % | 0,7 und 1,3 | |
+| 8 Kletterer und 4 Hochträger | 8 und 6 | 0 % | 0 % | 1,7 und 0,8 | |
+| 4 Kletterer allein | 8 | 0 % | 0 % | 0 | |
+
+Bei 30 Läufen sind Unterschiede von 10 Prozentpunkten Zufall. Der Nachtrag ändert am Everest also nichts Wesentliches, T3 in der Eichliste bleibt offen.
+
+**Neue Annahmen**
+
+- Gesucht wird auf dem Weg zwischen den Lagern, also wie bei bekanntem Plan.
+- Nach dem Ende der Expedition hat jemand, der noch draußen liegt, höchstens 30 Tage, um ins Lager zu kommen. Der Weg zum Dorf fällt um 300 m je Gehtag.
+- Im Lager bleibt liegen, was die anderen auf dem Heimweg nicht selbst essen.
+- Weitergehen oder umkehren zählt auf normalen Touren nur als schwerer Tag, wenn sie sich darüber nicht einig sind.
+- Der Beobachter warnt über Funk ab 0,3 % Gefahr durch Eis, Steine oder Lawine auf der Strecke, die jemand heute geht.
+- Räumen mehrere den Schnee weg, arbeiten immer zwei an einem Zelt.
+
+**Für andere Chats**
+
+- S4d: Die Touren anderer Teams kennen schwere Tage noch nicht. Anschließen kann man `Bergtour.SchwererTag` und `Bergtour.TagZusammen`, so wie in `Spielkern.NeueTour`.
+- S6: `Spielkern.AlleinHeim` sagt, wer allein heimging und ob er ankam. Eine Seite dafür fehlt noch.
+
 ## Was jetzt geht
 
 ### Anmarsch und Rückmarsch
@@ -115,6 +181,8 @@ Beim Rechnen wird keine Datei gelesen oder geschrieben. Geschrieben wird nur bei
 
 ## Fragen mit Vorschlag
 
+Die Fragen 1 bis 4 sind entschieden, sie gelten wie vorgeschlagen. Neu ist Frage 5.
+
 Das Spiel läuft mit der dritten Spalte.
 
 | Nr. | Worum es im Spiel geht | Jetzt gebaut | Vorschlag |
@@ -123,6 +191,7 @@ Das Spiel läuft mit der dritten Spalte.
 | 2 | **Gut zusammengearbeitet** bringt +4 und +5, im Konzept steht aber nicht, wie oft das vorkommt | Es zählt noch nicht | Einmal je Woche für alle, die an mindestens drei Tagen im selben Trupp waren |
 | 3 | **Wie viel Medizin liegt im Basislager?** | Eine Einheit je Person | So lassen, bis der Einkauf dazukommt. Dann zählt, was gekauft wurde |
 | 4 | **Höhere Nachbarberge als kleineres Ziel.** Dafür braucht man eine eigene Genehmigung | Nur Berge bis 6.000 m | So lassen. Das Leben zuhause meldet später, ob es eine zweite Genehmigung gibt, der Anschluss ist da |
+| 5 | **Wann nimmt einer dem anderen Last ab?** Im Konzept steht nur, dass es wie geholfen zählt | Kommt nicht vor | Wer erschöpft ist und die Gruppe aufhält, dem nimmt der Stärkste die halbe Last ab, wenn er ihn mag oder die Gruppe führt |
 
 ## Annahmen
 
@@ -140,7 +209,7 @@ Das Spiel läuft mit der dritten Spalte.
 - Wer sich vor der Arbeit drückt, wird eine Woche lang nicht mehr gefragt.
 - Von 20 Hochträgern sind 2 Spitzenleute und 6 sehr gut. Der Rest ist halb solide, halb einfach.
 - Geplant wird für den Langsamsten. Gibt es für ihn keinen Weg mit Schlafplätzen, zählt der Nächstschnellere, und er selbst trägt nur, so weit er kommt.
-- Zelte und Seile in den Lagern zählen nur als Gewicht. Einen eigenen Zustand haben nur Sachen, die jemand bei sich trägt.
+- Zelte in den Lagern haben seit dem Nachtrag einen eigenen Zustand. Seile, die noch im Lager liegen, zählen nur als Gewicht.
 
 **Beobachten und Nachrechnen**
 
@@ -155,7 +224,7 @@ Alle neuen Zahlen stehen in `daten/expedition.json` und `daten/beziehungen.json`
 
 - **Oberfläche.** Marsch, Basislager, Beobachten und die Frage nach zwei Wochen brauchen Seiten (S6).
 - **Andere Teams besuchen und Notrufe von außen.** Der Anschluss ist da, die Teams liefert S4d.
-- **Schwere Tage** (zusammenwachsen oder Streit) zählen bisher nur auf Expeditionen, nicht auf normalen Touren.
+- **Schwere Tage** auf den Touren anderer Teams, siehe Nachtrag.
 - **Trainieren und Schreiben** werden gezählt. Was sie bringen, rechnet das Leben zuhause.
 
 ## Zum Nachsehen

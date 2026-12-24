@@ -133,7 +133,7 @@ public sealed partial class Expedition
         if (team.Count == 0) { if (TageUebrig <= rest + 4 || kl.Count < 2) Schluss(Expeditionsstand.KeinerMehrFuerDenGipfel); return; }
         var leute = team.Select(i => fertig[i].Nummer).ToArray(); var hilf = Da.Where(x => !leute.Contains(x.Nummer) && KannArbeiten(x)).OrderBy(x => x.Rolle == Bergaufgabe.Helfer ? 0 : x.Hochtraeger ? 1 : 2).ThenByDescending(x => x.M.Koerper.Koennen(Faehigkeit.Hoehe)).Take(helfer).Select(x => x.Nummer).ToArray();
         Melde("berg.gutes_wetter_kommt", 7, 0, new[] { Leiter }); foreach (int i in leute) { Melde("berg.gipfelteam", 7, 0, new[] { i }); Folge(i, Leiter, Folgeart.AufgabeZugetraut); } SchwererTag(Tourlage.Gipfelteam, Da.Where(x => !x.Hochtraeger)); foreach (var x in fertig.Where(x => !leute.Contains(x.Nummer) && x.M.Ziel >= Zielgewicht.Gross)) { x.Enttaeuscht = true; Melde("berg.nicht_im_gipfelteam", 7, 0, new[] { x.Nummer }); }
-        if (fertig.Any(x => x.Versprochen && !leute.Contains(x.Nummer))) Melde("berg.versprechen_gebrochen", 7, 0, new[] { Leiter });
+        foreach (var x in fertig) if (x.Versprochen && !leute.Contains(x.Nummer)) BrichtVersprechen(x, b);
         if (Gipfelwahl.Unfair(team, reihe, anw, leitet, b.Eis)) foreach (var x in fertig.Where(x => !leute.Contains(x.Nummer))) Unfair(x, leute, b);
         Los(leute, hilf);
     }
@@ -147,7 +147,17 @@ public sealed partial class Expedition
     {
         if (leute.Count == 0 || NaechstesLager <= Letztes || leute.Concat(helfer ?? Array.Empty<int>()).Any(n => Leute.All(l => l.Nummer != n || !l.Da))) return false; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); Los(leute.ToArray(), helfer?.ToArray() ?? Array.Empty<int>()); foreach (int i in leute) { Melde("berg.gipfelteam", 7, 0, new[] { i }); Folge(i, Leiter, Folgeart.AufgabeZugetraut); } SchwererTag(Tourlage.Gipfelteam, Da.Where(x => !x.Hochtraeger));
         var wollen = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.Nummer != Leiter && P.Gipfel.KommtInFrage(Als(x, b))).ToArray(); double schlechtester = wollen.Where(x => leute.Contains(x.Nummer) && !x.Versprochen).Select(x => Gipfelwahl.Wert(Als(x, b), b.Eis)).DefaultIfEmpty(100).Min(); foreach (var x in wollen) if (!leute.Contains(x.Nummer) && Gipfelwahl.Wert(Als(x, b), b.Eis) > schlechtester + 1e-9) Unfair(x, leute, b);
-        return true;
+        foreach (var x in Da) if (x.Versprochen && !x.WarOben && x.Nummer != Leiter && !leute.Contains(x.Nummer)) BrichtVersprechen(x, b); return true;
+    }
+    private readonly HashSet<int> _gebrochen = new();
+    /// <summary>
+    /// Ihm war ein Platz im Gipfelteam versprochen, und er ist nicht dabei (P234). Ohne guten Grund ist das ein gebrochenes Wort. Ist er verletzt oder zu schwach, sieht er es ein oder nicht, dann zählt es halb.
+    /// </summary>
+    private void BrichtVersprechen(Expeditionsteilnehmer x, Etappenblick b)
+    {
+        if (_gebrochen.Contains(x.Nummer)) return; var k = x.M.Koerper; var s = Koerperregeln.Schlimmste(k); if (s >= Stufe.Schwer || k.Gehen.Kann != Kann.Selbst) return; bool eigen = x.M.Wesen.Hat(Wesen.Stur | Wesen.Stolz | Wesen.Egoistisch), traum = x.M.Ziel == Zielgewicht.Traum;
+        bool grund = s != Stufe.Keine || !P.Gipfel.KommtInFrage(Als(x, b)); if (grund && (s == Stufe.Mittel ? !(eigen && traum) : !eigen && !traum && Jetzt(x).Vertrauen(Jetzt(Chef)) >= 50)) return;
+        _gebrochen.Add(x.Nummer); Melde("berg.versprechen_gebrochen", 7, 0, new[] { Leiter }); Folge(Leiter, x.Nummer, Folgeart.AbspracheGebrochen, grund ? .5 : 1);
     }
     /// <summary>Er kam unfair nicht ins Gipfelteam. Das trägt er dem Leiter nach und denen, die schlechter sind und trotzdem gehen (P130).</summary>
     private void Unfair(Expeditionsteilnehmer x, IReadOnlyList<int> team, Etappenblick b) { Folge(x.Nummer, Leiter, Folgeart.UnfaireAuswahl); double w = Gipfelwahl.Wert(Als(x, b), b.Eis); foreach (int n in team) if (n != x.Nummer && Gipfelwahl.Wert(Als(Von(n), b), b.Eis) < w) Folge(x.Nummer, n, Folgeart.PlatzBekommen); }

@@ -105,7 +105,7 @@ public sealed partial class Expedition
     /// <summary>Wer von unten hinaufschaut, warnt über Funk, wenn eine Gruppe heute durch eine Rinne oder unter einen Serac geht (P243). ANNAHME: Gewarnt wird, wo es so gefährlich ist, dass man auch selbst darüber reden würde, also ab 0,3 %.</summary>
     private void Warnt(Expeditionsteilnehmer t)
     {
-        if (!Funk) return; foreach (var x in Da) if (x.Wo != t.Wo && x.Heute is Tagwerk.LastenTragen or Tagwerk.ZumLager or Tagwerk.WegVorbereiten or Tagwerk.Runde && x.Wo < Lager.Count && Berg.Etappe(x.Wo, Heute, false) is { Chance: >= WarntAb, Ursache: Unfallursache.Eisschlag or Unfallursache.Steinschlag or Unfallursache.Lawine }) { Melde("berg.warnung_funk", 11, x.Wo, new[] { t.Nummer }); return; }
+        if (!Funk) return; foreach (var x in Da) if (x != t && x.Heute is Tagwerk.LastenTragen or Tagwerk.ZumLager or Tagwerk.WegVorbereiten or Tagwerk.Runde && x.Wo < Lager.Count && Berg.Etappe(x.Wo, Heute, false) is { Chance: >= WarntAb, Ursache: Unfallursache.Eisschlag or Unfallursache.Steinschlag or Unfallursache.Lawine }) { Melde("berg.warnung_funk", 11, x.Wo, new[] { t.Nummer }); return; }
     }
     private const double WarntAb = .003;
 
@@ -119,10 +119,10 @@ public sealed partial class Expedition
         if (!a.Frei && a.Was is not (Tagwerk.Ruhen or Tagwerk.Frei) && (!_gestern.TryGetValue(ich.Nummer, out var g) || g != (a.Was, a.Nach))) Melde("berg.auftrag", 7, ich.Wo, new[] { Leiter, ich.Nummer }, new[] { Ort(a.Nach) }); _gestern[ich.Nummer] = (a.Was, a.Nach);
     }
 
-    private JsonNode SpeichereNot() => new JsonObject { ["vermisst"] = new JsonArray(Leute.Where(x => x.Vermisst is not null).Select(x => (JsonNode?)new JsonArray(x.Nummer, x.Vermisst!.Von, x.Vermisst.Seit, x.Vermisst.Aufgegeben ? 1 : 0)).ToArray()), ["stumm"] = new JsonArray(_stumm.Order().Select(x => (JsonNode?)x).ToArray()), ["zurueck"] = new JsonArray(ZurueckVomTod.Select(x => (JsonNode?)x).ToArray()), ["gestern"] = new JsonArray(_gestern.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key, (int)x.Value.Was, x.Value.Nach)).ToArray()) };
+    private JsonNode SpeichereNot() => new JsonObject { ["vermisst"] = new JsonArray(Leute.Where(x => x.Vermisst is not null).Select(x => (JsonNode?)new JsonArray(x.Nummer, x.Vermisst!.Von, x.Vermisst.Seit, x.Vermisst.Aufgegeben ? 1 : 0)).ToArray()), ["stumm"] = new JsonArray(_stumm.Order().Select(x => (JsonNode?)x).ToArray()), ["zurueck"] = new JsonArray(ZurueckVomTod.Select(x => (JsonNode?)x).ToArray()), ["gebrochen"] = new JsonArray(_gebrochen.Order().Select(x => (JsonNode?)x).ToArray()), ["gestern"] = new JsonArray(_gestern.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key, (int)x.Value.Was, x.Value.Nach)).ToArray()) };
     private void LadeNot(JsonObject? o)
     {
         if (o is null) return; static int[] Z(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); foreach (var v in o["vermisst"]!.AsArray()) { var z = Z(v); Von(z[0]).Vermisst = new(z[1], z[2], z[3] == 1); }
-        foreach (int n in Z(o["stumm"])) _stumm.Add(n); ZurueckVomTod.AddRange(Z(o["zurueck"])); foreach (var v in o["gestern"]!.AsArray()) { var z = Z(v); _gestern[z[0]] = ((Tagwerk)z[1], z[2]); }
+        foreach (int n in Z(o["stumm"])) _stumm.Add(n); ZurueckVomTod.AddRange(Z(o["zurueck"])); _gebrochen.UnionWith(Z(o["gebrochen"])); foreach (var v in o["gestern"]!.AsArray()) { var z = Z(v); _gestern[z[0]] = ((Tagwerk)z[1], z[2]); }
     }
 }

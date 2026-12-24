@@ -134,4 +134,19 @@ public static class ExpeditionNotTests
         }
         Console.WriteLine($"       {touren} Touren, zusammen {tage} Tage: auf {mit} änderte sich etwas zwischen den Leuten, {streit} mal Streit, auf {zusammen} nur zum Guten"); Ist.Wahr(mit > 0, "es kommt vor");
     }
+
+    /// <summary>Was selten vorkommt, einzeln herbeigeführt: Der Arzt fällt aus, der Beobachter warnt über Funk, ein Versprechen zählt nicht mehr, und das Lager liegt unter Schnee (P118, P234, P243).</summary>
+    [Pruefung("test")]
+    public static void Seltenes_wird_auch_gemeldet()
+    {
+        var e = ExpeditionTests.Neu(3, 12, 20, gefahr: 4); while (e.TagNr < 6) e.Tag(); var arzt = e.Da.First(x => x.Nummer != e.Leiter); e.ArztNummer = arzt.Nummer; typeof(Expeditionsteilnehmer).GetProperty(nameof(Expeditionsteilnehmer.Heim))!.SetValue(arzt, true); e.Tag(); Ist.Gleich(1, Wie(e, "posten_frei"), "der Posten ist frei"); Ist.Wahr(e.ArztNummer is null, "und niemand hat ihn");
+        var v = ExpeditionTests.Neu(5, 12, 20, spieler: 1); while (v.NaechstesLager <= v.Letztes && v.Stand == Expeditionsstand.Laeuft) v.Tag(); var opfer = v.Da.Where(x => x.Nummer != v.Leiter && !x.Hochtraeger && !x.WarOben && Koerperregeln.Schlimmste(x.M.Koerper) == Stufe.Keine).MaxBy(x => x.M.Koerper.Obergrenze)!; typeof(Koerper).GetProperty("Obergrenze")!.SetValue(opfer.M.Koerper, 100.0); typeof(Expeditionsteilnehmer).GetProperty(nameof(Expeditionsteilnehmer.Versprochen))!.SetValue(opfer, true); double vor = v.Beziehungen!.Vertrauen(opfer.Nummer, v.Leiter); var team = v.Da.Where(x => !x.Hochtraeger && x != opfer).Take(2).Select(x => x.Nummer).ToArray();
+        Ist.Wahr(v.SchickeZumGipfel(team), "das Team geht"); Ist.Gleich(1, Wie(v, "versprechen_gebrochen"), "ein Versprechen ist gebrochen"); Ist.Wahr(v.Beziehungen.Vertrauen(opfer.Nummer, v.Leiter) < vor, "das trägt er dem Leiter nach"); v.SchickeZumGipfel(team); Ist.Gleich(1, Wie(v, "versprechen_gebrochen"), "aber nur einmal");
+        using var k = Neu(2, 12, out var x, 3); x.Funk = true; int gewarnt = 0, verschneit = 0, tage = 0; for (int i = 0; i < 30 && x.Stand == Expeditionsstand.Laeuft; i++)
+        {
+            foreach (var l in k.Lagerbuch.Alle) if (l.Besitzer == Expeditionskarte.Besitzer && x.Da.All(m => x.Lager[m.Wo].Feld != l.Feld)) typeof(Kern.Lager).GetProperty("SchneeCm")!.SetValue(l, 90.0);
+            k.RechneTag(x.Vorschlag().Select(a => x.Von(a.Wer).M.Spieler && a.Von == 0 ? new Tagesauftrag(a.Wer, Tagwerk.Fernglas, 0, 0, Frei: true) : a).ToArray()); tage++;
+        }
+        gewarnt = Wie(x, "warnung_funk"); verschneit = Wie(x, "lager_verschneit"); Console.WriteLine($"       in {tage} Tagen {gewarnt} mal über Funk gewarnt, {verschneit} mal ein Lager unter Schnee, Depot gefunden {Wie(x, "depot_gefunden")}, zu erzählen gab es {Wie(x, "erzaehlt_vom_berg")} mal etwas"); Ist.Wahr(verschneit > 0, "Lager unter Schnee");
+    }
 }
