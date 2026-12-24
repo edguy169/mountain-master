@@ -102,7 +102,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] L'Évêque, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE.json`
   - Nordseite und Nordostgrat von der Cabane des Vignettes (Normalweg) (`ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES`)
   - Südwestgrat vom Col de l'Évêque (`ROUTE_L_V_QUE_SOUTHWEST_RIDGE`)
-- [ ] Zumsteinspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`
+- [x] Zumsteinspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`
   - Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti (`MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_HUETTE_GRENZGLETSCHER`)
 - [ ] Parrotspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
   - Nordostgrat vom Seserjoch (`MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH`)

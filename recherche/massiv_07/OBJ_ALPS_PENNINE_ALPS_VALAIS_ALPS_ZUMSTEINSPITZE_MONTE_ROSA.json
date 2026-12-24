@@ -219,8 +219,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD, I (SAC)",
    "grad_uiaa": "I",
    "wert_fels": 1,
@@ -427,15 +427,19 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive",
     "https://summitpost.org/mountain/150359",
-    "https://www.refuges.info/point/2432/refuge-garde/monte-Rosa-Htte-Cabane-Betemps/en/geo:45.95698,7.81459"
+    "https://www.refuges.info/point/2432/refuge-garde/monte-Rosa-Htte-Cabane-Betemps/en/geo:45.95698,7.81459",
+    "https://www.rifugimonterosa.it/salite/"
    ],
-   "offen": "Normalweg von der Monte-Rosa-Hütte (SAC: PD, I, 8 bis 9 h, 1680 m Aufstieg; Moränenweg rechts hinauf, vom Ober Plattje (3109 m) auf den Grenzgletscher, südlich eines Felssporns (3468 m), zwischen der Felsinsel P. 3699 (Topali Rocks) und einer Serakzone auf das erste Plateau, die Spaltenzone bei 3800 bis 3900 m am Nordostrand und über eine breite Gletscherrinne zu einem Plateau bei etwa 4000 m umgehen, große Spalten bei etwa 4050 m meiden, unter dem Steilhang nördlich der Zumsteinspitze Richtung Parrotspitze, unter dem Seserjoch (4296 m) hindurch zum Colle Gnifetti (4455 m), Lawinen- und Eisschlaggefahr von der Liskamm-Nordwand; vom Colle Gnifetti 1/2 h über einen Firngrat und eine kurze Felsstufe; die Seite nennt etwa 6,5 h bis zum Colle Gnifetti, der alte Weg östlich an P. 3699 vorbei sei wegen des Gletscherrückgangs nicht mehr möglich). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr, Begeher und Rang leer. Die Lagen entlang der Linie zwischen Hütte und Colle Gnifetti sind geschätzt, die Höhen 4000 m (Plateau, SAC) und 3468 m, 3699 m (SAC) sind belegt, die Höhe 4200 m und die Einteilung der Abschnitte nicht. Die SAC-Seite führt die Route weiter zur Capanna Margherita, hier endet sie auf der Zumsteinspitze (der Rückweg zum Colle Gnifetti und zur Signalkuppe ist nicht aufgenommen). Hütte 2883 m, Lage 45.95698 / 7.81459 (refuges.info, von Karte abgelesen).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Normalweg von der Monte-Rosa-Hütte (SAC: PD, I, 8 bis 9 h, 1680 m Aufstieg; Moränenweg rechts hinauf, vom Ober Plattje (3109 m) auf den Grenzgletscher, südlich eines Felssporns (3468 m), zwischen der Felsinsel P. 3699 (Topali Rocks) und einer Serakzone auf das erste Plateau, die Spaltenzone bei 3800 bis 3900 m am Nordostrand und über eine breite Gletscherrinne zu einem Plateau bei etwa 4000 m umgehen, große Spalten bei etwa 4050 m meiden, unter dem Steilhang nördlich der Zumsteinspitze Richtung Parrotspitze, unter dem Seserjoch (4296 m) hindurch zum Colle Gnifetti (4455 m), Lawinen- und Eisschlaggefahr von der Liskamm-Nordwand; vom Colle Gnifetti 1/2 h über einen Firngrat und eine kurze Felsstufe; die Seite nennt etwa 6,5 h bis zum Colle Gnifetti, der alte Weg östlich an P. 3699 vorbei sei wegen des Gletscherrückgangs nicht mehr möglich). Die Lagen entlang der Linie zwischen Hütte und Colle Gnifetti sind geschätzt, die Höhen 4000 m (Plateau, SAC) und 3468 m, 3699 m (SAC) sind belegt, die Höhe 4200 m und die Einteilung der Abschnitte nicht. Die SAC-Seite führt die Route weiter zur Capanna Margherita, hier endet sie auf der Zumsteinspitze (der Rückweg zum Colle Gnifetti und zur Signalkuppe ist nicht aufgenommen). Hütte 2883 m, Lage 45.95698 / 7.81459 (refuges.info, von Karte abgelesen).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil dies der übliche Weg von Schweizer Seite ist. Wer ihn zuerst ging, bleibt offen. Die Erstbesteigung 1820 kam von der italienischen Seite.",
    "gesucht": [
     "Zumsteinspitze 4563 Südostgrat Normalweg Capanna Margherita Erstbesteigung 1820 Zumstein",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/zumsteinspitze-7736/alpinism/from-the-monte-rosa-hut-to-the-zumsteinspitze-and-on-to-signalkuppe-cap-margherita-584",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/7736/archive",
+    "Zumsteinspitze Erstbesteigung 1820 Zumstein Route Grenzgletscher Colle Gnifetti Normalweg von der Monte-Rosa-Hütte erstmals",
+    "Grenzgletscher first ascent Signalkuppe from Zermatt side Colle Gnifetti first crossing Zumsteinspitze history",
+    "Colle Gnifetti prima traversata da Zermatt ad Alagna ghiacciaio del Grenz storia salita dal versante svizzero"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_LEICHTESTER_WEG",
