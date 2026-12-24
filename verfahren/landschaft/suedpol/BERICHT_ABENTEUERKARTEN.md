@@ -2,7 +2,7 @@
 
 **Alle 20 Karten sind fertig**, jede meldet `FERTIG: ja`, und die Prüfung findet auf jeder Karte alle absichtlich eingebauten Fehler. Sie liegen in `mountain-master-maps/abenteuer_KURZ/` und sind zusammen 30 MB groß. Kein Ziel hatte ein Hindernis.
 
-Alle auf einem Blatt: `beispielbilder/abenteuer/Alle_Abenteuerkarten_v1.jpg`. Je Karte ein Bild: `beispielbilder/muster_KURZ/Uebersicht_v1.jpg`.
+Alle auf einem Blatt: `beispielbilder/abenteuer/Alle_Abenteuerkarten_v2.jpg`. Je Karte ein Bild: `beispielbilder/muster_KURZ/Uebersicht_v1.jpg` (beim Südlichen Eisfeld quer `Uebersicht_v2.jpg`).
 
 | Abenteuer | Kurzname | Länge | Ein Punkt je | MB | Wegpunkte berichtigt | Der Erste |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Alle auf einem Blatt: `beispielbilder/abenteuer/Alle_Abenteuerkarten_v1.jpg`. Je
 | Quer durch Grönland | groenland_quer | 560 km | 500 m | 0,7 | 6 von 8 | 1888, Fridtjof Nansen mit fünf Begleitern |
 | Längs durch Grönland | groenland_laengs | 2450 km | 500 m | 2,3 | 5 von 8 | 1978, Naomi Uemura |
 | Durch die Antarktis von Küste zu Küste | antarktis_quer | 3473 km | 500 m | 2,3 | 4 von 6 | 1990, Reinhold Messner und Arved Fuchs |
-| Über das Südliche Eisfeld in Patagonien | patagonien_sued | 400 km | 500 m | 0,5 | 10 von 11 | 1999, Pablo Besser |
+| Über das Südliche Eisfeld in Patagonien (neu gebaut) | patagonien_sued | 48 km | 100 m | 0,6 | 6 von 10 | 1956, H. W. Tilman und Jorge Quinteros |
 | Längs über das Südliche Eisfeld in Patagonien | patagonien_sued_laengs | 400 km | 500 m | 0,5 | 10 von 11 | 1999, Pablo Besser |
 | Über das Nördliche Eisfeld in Patagonien | patagonien_nord | 140 km | 100 m | 1,2 | 7 von 7 | 1973, drei Mitglieder der britischen Joint Services Expedition |
 | Über den Jostedalsbreen | jostedalsbreen | 65 km | 100 m | 0,7 | 7 von 7 | 1798, Ola Sjurson Sva auf Ski |
@@ -27,11 +27,23 @@ Alle auf einem Blatt: `beispielbilder/abenteuer/Alle_Abenteuerkarten_v1.jpg`. Je
 | Zu Fuß am Amazonas entlang | amazonas_fuss | 6200 km | 500 m | 3,0 | 2 von 8 | 2010, Ed Stafford |
 | Den Amazonas hinunter von der Quelle bis zum Meer | amazonas_fluss | 6400 km | 500 m | 3,6 | 5 von 9 | 1986, Piotr Chmielinski |
 
-## Fragen mit Vorschlag
+## Nachtrag, Südliches Eisfeld quer (24.12.2026)
 
-1. **Südliches Eisfeld in Patagonien, zweimal dieselbe Strecke.** „Über das Südliche Eisfeld“ und „Längs über das Südliche Eisfeld“ haben nach der Recherche genau dieselbe Linie. Gebaut sind beide, die Karten sind bis auf den Namen gleich. Vorschlag: Das erste wird eine Querung vom Pazifik zum Lago Argentino, wie Tilman sie 1955/56 ging. Dafür braucht es eine kleine Recherche. Oder es fällt weg, dann sind es 20 Abenteuer.
-2. **Quer oder längs in Patagonien?** Nach der Regel „egal auf welcher Linie“ wäre der Erste dort jemand, der das Eisfeld nur quer überschritten hat (im Süden 1955/56 oder früher, im Norden Shipton 1963/64). Eingetragen sind 1999 und 1973, also die Ersten, die es der Länge nach schafften. Vorschlag: So lassen, denn quer ist es ein viel kürzerer Weg.
-3. **Amazonas auf dem Wasser.** Fünf der sechs Abschnitte sind Bootsfahrt, dazu das letzte Stück in Grönland. Das Tempo im Konzept (P96) gilt für Gehen. Vorschlag: Ein festes Tempo für das Boot je Stunde, stromab auf ruhigem Fluss schneller als in Schluchten. Zahlen dafür müssten recherchiert werden.
+Die Karte ist mit der neuen Recherche neu gebaut, vom Fiordo Calvo zum Lago Argentino, 48 km, ein Punkt je 100 m, `FERTIG: ja`.
+
+- **Calvo-Pass.** Er lag 1,4 km östlich der Wasserscheide, die dort 2270 m hoch ist. Diese Stelle ist sehr wahrscheinlich der Bismarck-Sattel, an dem Tilman umkehrte (er nennt 7500 Fuß, also 2286 m). Der Pass liegt jetzt 5,2 km weiter südlich auf der tiefsten Stelle der Wasserscheide über dem Calvo-Gletscher, einem breiten flachen Sattel auf 1993 m.
+- **Wasserscheide.** Sie ist aus dem Gelände berechnet, westlich fließt alles zum Fjord, östlich zum See. Die Linie quert sie genau einmal, am Pass, und das ist auch ihr höchster Punkt. Danach geht sie um einen Felsrücken herum statt darüber.
+- **Weitere Wegpunkte.** Strand und Seeufer liegen jetzt am Ufer (vorher im Hang und im Wasser), Lager 11 auf Fels, Lager 2 und das Depotlager sind um höchstens ein paar hundert Meter verschoben. Das letzte Stück läuft auf Moräne und im Wald neben dem Gletscher, wie bei Tilman.
+- **Unsicher.** Tilman nennt für den Pass keine Höhe, nur dass er leicht ist. Seine Lage ist deshalb erschlossen. Spalten sind auf dieser Karte nur zu 28 Prozent gemessen, der Rest ist geschätzt.
+- **Längsroute.** Linie und Gelände sind unverändert, nur der Hinweis auf die doppelte Strecke ist ersetzt.
+
+**Frage.** In `daten/routen.json` steht bei diesem Ziel noch die alte Längsquerung von 1999. Vorschlag: Der Betreuer ersetzt sie durch die Querung (erste 1956). Bis dahin verweist die Karte auf keine Route.
+
+## Fragen, alle entschieden (24.12.2026)
+
+1. **Südliches Eisfeld doppelt.** Das erste Abenteuer ist jetzt die Querung, siehe Nachtrag.
+2. **Quer oder längs in Patagonien.** Längs bleiben 1999 (Süden) und 1973 (Norden) die Ersten.
+3. **Tempo im Boot.** Ein festes Tempo kommt mit den Regeln für Abenteuer ins Konzept.
 
 ## Was an der Recherche berichtigt wurde
 

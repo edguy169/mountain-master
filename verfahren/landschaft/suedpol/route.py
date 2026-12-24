@@ -24,15 +24,15 @@ def wegpunkte(M):
         q=dict(p);q['art']='start' if i==0 else 'ziel' if i==len(M.R['wegpunkte'])-1 else 'punkt';k=M.K.get('wegpunkte',{}).get(p['name'],{});q['z_alt']=p.get('z');q.update({a:b for a,b in k.items() if a!='grund'});q['berichtigt']=k.get('grund');W.append(q)
     einpassen(M,W)
     x,y=M.HIN.transform([q['lon'] for q in W],[q['lat'] for q in W]);S=[[] for _ in W]
-    for s in M.K.get('spur',{}).get('punkte',[]):
+    for s in M.K.get('spur',{}).get('punkte',[])+[dict(e,in_linie=True) for e in M.K.get('stuetzpunkte',[])]:
         if not s.get('in_linie'):continue
         a=np.array(M.HIN.transform(s['lon'],s['lat']));best=None                      # in das Stück, dessen Umweg am kleinsten ist
         for i in range(len(W)-1):
             p,q=np.array([x[i],y[i]]),np.array([x[i+1],y[i+1]]);u=np.linalg.norm(a-p)+np.linalg.norm(a-q)-np.linalg.norm(p-q)
             if best is None or u<best[0]:best=(u,i,np.dot(a-p,q-p)/max(1,np.dot(q-p,q-p)))
-        S[best[1]].append((best[2],a))
-    return W,np.c_[x,y],[[a for _,a in sorted(s,key=lambda v:v[0])] for s in S]
-def kosten(M,z,b,sp,a=None):
+        S[best[1]].append((best[2],a,s.get('danach')))
+    return W,np.c_[x,y],[[v[1:] for v in sorted(s,key=lambda v:v[0])] for s in S]
+def kosten(M,z,b,sp,a=None,danach=None):
     """wie viel mühsamer ein Meter ist als in der Ebene, nur damit die Linie Spalten, Fels und Steilem ausweicht"""
     from scipy.ndimage import gaussian_filter,maximum_filter
     gy,gx=np.gradient(z,M.RES);st=np.degrees(np.arctan(np.hypot(gx,gy)));c=1+np.array([0,.6,4,12])[sp]+(np.clip(st-3,0,30)*.25 if M.RES>=250 else np.clip(st-8,0,60)*.12+np.clip(st-28,0,60)*.4);B=M.BO;nass=a is not None and a['boden']=='Wasser';folge=M.K.get('folge',{}).get(a['name']) if a else None
@@ -41,6 +41,7 @@ def kosten(M,z,b,sp,a=None):
     elif folge=='ufer':f=fluss(M)*M.RES/1000;c=c+np.clip(f-3,0,40)*.12;c[b==B['Wasser']]+=6
     elif folge=='weg':c=np.where(wege(M)<.8,.15,c+3)
     else:c[(b==B['Wasser'])]+=8;c[(b==B['Fels'])]+=3 if M.RES>=250 or (a and a['boden'] in('Gletscher','Inlandeis','Schnee')) else .3
+    if danach=='land':c[(b==B['Schnee'])|(b==B['Blankeis'])]+=6      # neben dem Gletscher bleiben
     return c.astype('f4')
 def fluss(M):
     """Abstand in Zellen zu den großen Flüssen (Natural Earth 1:10 Mio, frei)"""
@@ -104,7 +105,10 @@ def route(M):
         L=[tuple(P[i])];km_=(W[i]['km']+W[i+1]['km'])/2;ab_=next(a for a in R['abschnitte'] if a['von_km']<=km_<=a['bis_km'])
         k_=(ab_['boden']=='Wasser',M.K.get('folge',{}).get(ab_['name']))
         if k_ not in cs:cs={k_:kosten(M,z,b,sp,ab_)}
-        for q in S[i]+[P[i+1]]:L+=weg(M,cs[k_],z,L[-1],tuple(q))[1:]
+        c_=cs[k_]
+        for q,danach in S[i]+[(P[i+1],None)]:
+            L+=weg(M,c_,z,L[-1],tuple(q))[1:]
+            if danach:c_=kosten(M,z,b,sp,ab_,danach)
         l=[0.]
         for u,v in zip(L,L[1:]):l.append(l[-1]+erd([u,v]))
         LE.append((np.array(L),np.array(l)))
@@ -213,7 +217,7 @@ def ausgabe(M):
     for o in ort:
         i,d,sx,sy=nah(o['lat'],o['lon']);o.update(x=round(sx,1),y=round(sy,1),z=round(g.punkt(sx,sy,M.RES)[0],1),km=round(km[i],1),abstand_km=round(d/1000,1))
     spu=[dict(tag=s['tag'],lat=s['lat'],lon=s['lon'],in_linie=s['in_linie'],abstand_km=round(nah(s['lat'],s['lon'])[1]/1000,1)) for s in K.get('spur',{}).get('punkte',[])]
-    u,d=[sum(a[k] for a in ab) for k in('aufstieg_m','abstieg_m')] if any(a['boden']=='Wasser' for a in ab) else auf_ab(hz);rt=dict(kennung=K.get('route') or next((e['id'] for e in json.load(open(M.W+'/daten/routen.json')).get(K['ziel'],[]) if e.get('entry_type')=='ROUTE'),None),ziel=K['ziel'],name=R['name'],start=wp[0]['name'],ende=wp[-1]['name'],laenge_km=R['laenge_km'],aufstieg_m=u,abstieg_m=d,erste=K.get('erste'),**({'erste_vermerk':K['erste_vermerk']} if 'erste_vermerk' in K else {}),
+    u,d=[sum(a[k] for a in ab) for k in('aufstieg_m','abstieg_m')] if any(a['boden']=='Wasser' for a in ab) else auf_ab(hz);rt=dict(kennung=K['route'] if 'route' in K else next((e['id'] for e in json.load(open(M.W+'/daten/routen.json')).get(K['ziel'],[]) if e.get('entry_type')=='ROUTE'),None),ziel=K['ziel'],name=R['name'],start=wp[0]['name'],ende=wp[-1]['name'],laenge_km=R['laenge_km'],aufstieg_m=u,abstieg_m=d,erste=K.get('erste'),**({'erste_vermerk':K['erste_vermerk']} if 'erste_vermerk' in K else {}),
       punkte=dict(n=len(x),x=runden(x,1),y=runden(y,1),z=runden(hz,1),km=runden(km,3),lat=runden(la,5),lon=runden(lo,5),spalten=[p[2] for p in P],spalten_quelle=[p[3] for p in P]),
       wegpunkte=wp,abschnitte=ab,stellen=st,stationen=sta,orte=ort,rekorde=R['rekorde'],jahreszeit=R['jahreszeit'],stand_1963=R['stand_1963'],anreise=R['anreise'],varianten=R.get('varianten',''),quellen=list(dict.fromkeys(R['quellen']+[s['quelle'] for s in st]+([K['spur']['quelle']] if 'spur' in K else []))))
     json.dump(rt,open(Zi+'/route.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))

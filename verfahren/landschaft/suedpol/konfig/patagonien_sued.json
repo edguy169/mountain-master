@@ -1,65 +1,72 @@
 {
  "nr": 253,
  "welle": 4,
+ "version": 2,
  "kurz": "patagonien_sued",
  "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING",
  "name": "Über das Südliche Eisfeld in Patagonien",
- "res": 500,
- "breite_km": 50,
+ "res": 100,
+ "breite_km": 20,
  "gletscher_region": 17,
  "erste": {
-  "jahr": 1999,
-  "wer": "Pablo Besser, Rodrigo Fica, José Montt und Mauricio Rojas"
- },
- "km_nach_linie": true,
- "einrasten": {
-  "Südplateau": {
-   "umkreis_km": 8,
-   "boden": "Schnee"
-  },
-  "Unterer Glaciar Balmaceda": {},
-  "Ufer Seno de la Última Esperanza": {
-   "boden": "Wasser"
-  },
-  "Nordrand Falla Reichert": {
-   "boden": "Schnee"
-  },
-  "Südrand Falla Reichert, Kartenlage unsicher": {
-   "boden": "Schnee"
-  },
-  "Depotbereich südlich der Falla": {
-   "boden": "Schnee"
-  }
- },
- "hoehe_nach_gelaende": [
-  "Aufstieg auf den Nordteil",
-  "Unterer Nordteil",
-  "Ende der Spaltenzone",
-  "Zentralplateau"
- ],
- "wegpunkte": {
-  "Ende der Spaltenzone": {
-   "lat": -49.22,
-   "lon": -73.23,
-   "grund": "Die alte Lage war auf einem Gipfelkamm, jetzt auf dem Eisfeld westlich des Paso Marconi"
-  },
-  "Nordrand Falla Reichert": {
-   "lat": -50.32,
-   "lon": -73.47,
-   "grund": "Die Falla Reichert liegt nach OpenStreetMap bei 50,35 Grad Süd und nicht bei 49,6. Der Geologische Dienst der USA nennt 50,4 Grad"
-  },
-  "Südrand Falla Reichert, Kartenlage unsicher": {
-   "lat": -50.4,
-   "lon": -73.45,
-   "grund": "Die Falla Reichert liegt nach OpenStreetMap bei 50,35 Grad Süd und nicht bei 49,6. Der Geologische Dienst der USA nennt 50,4 Grad"
-  },
-  "Depotbereich südlich der Falla": {
-   "lat": -50.47,
-   "lon": -73.38,
-   "grund": "Die Falla Reichert liegt nach OpenStreetMap bei 50,35 Grad Süd und nicht bei 49,6. Der Geologische Dienst der USA nennt 50,4 Grad"
-  }
+  "jahr": 1956,
+  "wer": "H. W. Tilman und Jorge Quinteros"
  },
  "offen": [
-  "Zwei Abenteuer haben nach der Recherche dieselbe Linie, diese Karte gibt es deshalb zweimal (siehe Bericht, Fragen)."
- ]
+  "Die Lage des Calvo-Passes ist aus dem Gelände erschlossen. Tilman nennt keine Höhe, nur dass er leicht ist und höher oben über einen anderen Arm des Bismarck-Gletschers führt.",
+  "In `daten/routen.json` steht bei diesem Ziel noch die alte Längsquerung von 1999. Diese Karte verweist deshalb auf keine Route dort."
+ ],
+ "km_nach_linie": true,
+ "einrasten": {
+  "Lager 2 am unteren Calvo-Gletscher": {},
+  "Depotlager auf 2400 Fuß, frei von Eistürmen": {
+   "boden": "Schnee"
+  }
+ },
+ "wegpunkte": {
+  "Strand im Fiordo Calvo, Lager 1": {
+   "lat": -50.6281,
+   "lon": -73.5548,
+   "grund": "Die alte Lage war 29 m hoch im Hang, jetzt direkt am Ufer"
+  },
+  "Calvo-Pass bei Lager 10, Wasserscheide und Grenze Chile/Argentinien": {
+   "lat": -50.6319,
+   "lon": -73.2693,
+   "grund": "Die alte Lage war 1,4 km östlich der Wasserscheide, die dort 2270 m hoch ist. Das ist der Bismarck-Sattel, an dem Tilman umkehrte (7500 Fuß, 2286 m). Jetzt auf der tiefsten Stelle der Wasserscheide über dem Calvo-Gletscher, ein breiter flacher Sattel auf 1993 m. Er passt zu Tilmans leichtem Pass, der höher oben über einen anderen Arm des Bismarck-Gletschers führt"
+  },
+  "Lager 11 auf Fels am Gletscherrand": {
+   "lat": -50.5635,
+   "lon": -73.1735,
+   "grund": "Die alte Lage war auf Schnee. Tilman lagerte auf Fels, jetzt auf dem Fels am Gletscherrand"
+  },
+  "Ufer Brazo Rico an der Gletscherfront": {
+   "lat": -50.4904,
+   "lon": -73.0511,
+   "grund": "Die alte Lage war im See, jetzt am Ufer neben der Gletscherfront"
+  }
+ },
+ "landmarken": [
+  {
+   "name": "Bismarck-Sattel",
+   "lat": -50.5843,
+   "lon": -73.2934,
+   "art": "landschaft",
+   "hoehe_echt": 2286,
+   "quelle": "Tilman, Alpine Journal 1956 (7500 Fuß), Lage nach dem Gelände"
+  }
+ ],
+ "stuetzpunkte": [
+  {
+   "lat": -50.6211,
+   "lon": -73.2043,
+   "grund": "Um den Felsrücken herum statt darüber, damit der Pass der höchste Punkt bleibt"
+  },
+  {
+   "danach": "land",
+   "grund": "Hier geht es vom Eis auf Moräne und in den Wald, wie Tilman es beschreibt",
+   "lat": -50.5076,
+   "lon": -73.0975
+  }
+ ],
+ "route": null
 }

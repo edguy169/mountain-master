@@ -47,6 +47,8 @@ Eine Datei `konfig/KURZ.json` anlegen. Pflicht sind `nr`, `welle`, `kurz`, `ziel
 | `hoehe_nach_gelaende` | Wegpunkte, deren Lage stimmt, die geschätzte Höhe aber nicht |
 | `km_nach_linie`, `abschnitt_grenzen` | Kilometer neu verteilen, wenn Wegpunkte falsch lagen, oder einzelne Grenzen verschieben |
 | `folge`, `fluesse`, `osm_wege` | Abschnitte, die einem Fluss (`ufer`) oder einem Weg (`weg`) folgen, und welche das sind |
+| `stuetzpunkte` | Punkte, durch die die Linie muss, mit Grund. `danach`: `land` heißt, ab hier neben dem Gletscher bleiben |
+| `version` | Zählt hoch, wenn eine Karte neu gebaut wird, das Bild heißt dann genauso |
 | `suchbreite_km`, `streifen_km`, `spur_im_rahmen` | Sehr lange Wege: breit suchen, schmal speichern, Umwege in den Rahmen nehmen |
 | `steil_grenzen`, `ohne_namen` | Ab wie viel Grad ohne Messung Spalten gelten, Namen, die nicht auf die Karte sollen |
 | `offen`, `bild_raum` | Text für `offen.md`, Ausschnitt für das räumliche Bild |

@@ -67,7 +67,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Gewürfelte Teams (24.12.2026, Vorschlag aus 4d, vom Betreuer übernommen, L5).** Das Können liegt höchstens 1 unter der schwersten Stelle der Route. Gebaut mit S4a (24.12.2026).
 
-**Südliches Eisfeld quer (24.12.2026, vom Auftraggeber).** `patagonien_sued` und `patagonien_sued_laengs` hatten dieselbe Strecke. Die Querung ist neu recherchiert (Fiordo Calvo bis Lago Argentino, Tilman 1955/56, rund 48 km geschätzt) und muss noch neu gebaut werden, längs bleibt 1999. In Nordpatagonien bleibt es bei der Längsroute von 1973.
+**Südliches Eisfeld quer fertig (24.12.2026, vom Auftraggeber).** `patagonien_sued` ist neu gebaut, Fiordo Calvo bis Lago Argentino, 48 km, erste 1956 Tilman und Quinteros, `FERTIG: ja`. Der Calvo-Pass liegt jetzt auf der Wasserscheide (1993 m). Längs bleibt 1999, in Nordpatagonien 1973. Offen für den Betreuer: In `daten/routen.json` steht bei diesem Ziel noch die Längsquerung von 1999.
 
 **Zweite Runde RED (24.12.2026, vom Auftraggeber).** Sind S4 und S5.1 fertig, gibt es wieder zwei Prüfungen, eine für Fehler im Code, eine Konzept gegen Code.
 
@@ -77,9 +77,9 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 
-**Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht mit drei Fragen in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v1.jpg`. Offen bleibt, dass Spiel und Ansicht Abenteuerkarten noch nicht laden können.
+**Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v2.jpg`. Offen bleibt, dass Spiel und Ansicht Abenteuerkarten noch nicht laden können.
 
-**Musterkarte Südpol fertig, geprüft und angenommen (24.12.2026).** Grobe Reliefkarte mit Route, 1.130 km, 1,5 MB, liegt in `mountain-master-maps/abenteuer_suedpol/`. Eigene Prüfung für Abenteuer meldet `FERTIG: ja`, Format in `FORMAT.md` (Abschnitt Abenteuer), Programm für alle 21 Abenteuer und Bericht mit drei Fragen in `verfahren/landschaft/suedpol/`. Offen: Spiel und Ansicht können Abenteuerkarten noch nicht laden und müssen Einträge mit der Art „Abenteuer“ in `index.json` bis dahin überspringen.
+**Musterkarte Südpol fertig, geprüft und angenommen (24.12.2026).** Grobe Reliefkarte mit Route, 1.130 km, 1,5 MB, liegt in `mountain-master-maps/abenteuer_suedpol/`. Eigene Prüfung für Abenteuer meldet `FERTIG: ja`, Format in `FORMAT.md` (Abschnitt Abenteuer), Programm für alle 21 Abenteuer und Bericht in `verfahren/landschaft/suedpol/`. Offen: Spiel und Ansicht können Abenteuerkarten noch nicht laden und müssen Einträge mit der Art „Abenteuer“ in `index.json` bis dahin überspringen.
 
 **G6 Sierra Nevada (24.12.2026).** Mount Whitney (34.1) und Temple Crag (33.1) sind fertig, beide Prüfungen ja, beide liegen im Kartenprojekt. Tuolumne mit Incredible Hulk (5.2) ist in Arbeit. Bericht `verfahren/berichte/g6.md`, Bauprogramm `verfahren/landschaft/g6/`.
 

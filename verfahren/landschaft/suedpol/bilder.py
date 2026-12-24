@@ -32,13 +32,13 @@ def uebersicht():
         for w in R['wegpunkte']:
             x,y=w['x']/1000,w['y']/1000
             if im(x,y,-1):
-                a.plot(x,y,'o' if w['art']!='depot' else 's',ms=7,mfc='white',mec='#111',mew=1.6,zorder=8);t_=f"{w['name'].split(' (')[0].replace(' bei ',chr(10)+'bei ')}\nkm {w['km']:.0f}, {w['z']:.0f} m";m_=quer/256*4.7/br_;h_=9*m_*(t_.count(chr(10))+1);w_=max(len(z_) for z_ in t_.split(chr(10)))*3.6*m_+8*m_;best=None
+                a.plot(x,y,'o' if w['art']!='depot' else 's',ms=7,mfc='white',mec='#111',mew=1.6,zorder=8);t_=f"{w['name'].split(' (')[0].split(', ')[0].replace(' bei ',chr(10)+'bei ')}\nkm {w['km']:.0f}, {w['z']:.0f} m";m_=quer/256*4.7/br_;h_=9*m_*(t_.count(chr(10))+1);w_=max(len(z_) for z_ in t_.split(chr(10)))*3.6*m_+8*m_;best=None
                 for li in(0,1):
-                    for ob in(0,1):
-                        kx=x-w_ if li else x-3*m_;ky=y-h_ if ob else y-4*m_;aus_=max(0,kx+w_-(nx*km if hoch else v))+max(0,(0 if hoch else u)-kx)+max(0,ky+h_-(v if hoch else ny*km))*2+max(0,(u if hoch else 0)-ky)*2
-                        ub=sum(max(0,min(kx+w_,c[2])-max(kx,c[0]))*max(0,min(ky+h_,c[3])-max(ky,c[1])) for c in belegt);k_=(ub/m_/m_+aus_/m_*60+li*2+ob,li,ob,kx,ky)
+                    for ob,ab_ in((0,0),(1,0),(0,30),(1,30),(0,62),(1,62),(0,94),(1,94)):      # notfalls weiter weg, dann mit Strich zum Punkt
+                        kx=x-w_ if li else x-3*m_;ky=y-h_-ab_*m_ if ob else y-4*m_+ab_*m_;aus_=max(0,kx+w_-(nx*km if hoch else v))+max(0,(0 if hoch else u)-kx)+max(0,ky+h_-(v if hoch else ny*km))*2+max(0,(u if hoch else 0)-ky)*2
+                        ub=sum(max(0,min(kx+w_,c[2])-max(kx,c[0]))*max(0,min(ky+h_,c[3])-max(ky,c[1])) for c in belegt)+sum(80*m_*m_ for e in R['wegpunkte'] if kx-6*m_<e['x']/1000<kx+w_+4*m_ and ky-4*m_<e['y']/1000<ky+h_+4*m_ and e is not w)+4*m_*m_*np.count_nonzero((P['x'][::3]/1000>kx)&(P['x'][::3]/1000<kx+w_)&(P['y'][::3]/1000>ky)&(P['y'][::3]/1000<ky+h_));k_=(ub/m_/m_+aus_/m_*60+li*2+ob+ab_*2,li,ob,ab_,kx,ky)
                         if best is None or k_<best:best=k_
-                _,li,ob,kx,ky=best;a.annotate(t_,(x,y),(-11 if li else 11,4 if ob else -2),textcoords='offset points',fontsize=8,fontweight='bold',ha='right' if li else 'left',va='bottom' if ob else 'top',path_effects=halo,zorder=9);frei(kx,ky,w_,h_,True)
+                _,li,ob,ab_,kx,ky=best;a.annotate(t_,(x,y),(-11 if li else 11,4+ab_ if ob else -2-ab_),arrowprops=dict(arrowstyle='-',color='#333',lw=.8,shrinkB=4,relpos=(1 if li else 0,0 if ob else 1)) if ab_ else None,textcoords='offset points',fontsize=8,fontweight='bold',ha='right' if li else 'left',va='bottom' if ob else 'top',path_effects=halo,zorder=9);frei(kx,ky,w_,h_,True)
         for w in R['stationen']:
             x,y=w['x']/1000,w['y']/1000
             if im(x,y) and not w['an_der_route']:a.plot(x,y,'^',ms=8,mfc='#d9342b',mec='white',zorder=8);a.annotate(f"{w['name']}\n{w['baujahr']}"+(f" bis {w['abriss']}" if w['abriss'] else ''),(x,y),(-8,-4),textcoords='offset points',ha='right',fontsize=7.6,color='#8f1d17',path_effects=halo,zorder=9);q_=quer/256*4.7/br_;frei(x-65*q_,y-9*q_,69*q_,18*q_,True)
@@ -50,7 +50,7 @@ def uebersicht():
         x0,y0=(.03*quer,v-.03*quer) if hoch else (u+.03*quer,ny*km-.03*quer);l_=next(v for v in(1000,500,200,100,50,20,10,5) if v<=min(quer,t)*.3);a.plot([x0,x0+l_],[y0,y0],color='#111',lw=3,zorder=9);a.text(x0+l_/2,y0-.012*min(quer,t),f'{l_} km',ha='center',va='bottom',fontsize=8,path_effects=halo,zorder=9)
     g=[Line2D([],[],color=FA[i%10],lw=3,label=f"{i+1} {e['name']}") for i,e in enumerate(R['abschnitte'])]+[Patch(color=c,label=l) for v,c,l in((1,(.95,.65,.1,.7),'wenige Spalten'),(2,(.9,.3,.05,.8),'viele Spalten'),(3,(.65,0,.05,.95),'sehr viele Spalten')) if (s==v).any()]
     fig.legend(handles=g,loc='lower center',ncol=3 if bb_>9 else 2,fontsize=8.5,frameon=False);fig.suptitle(f"{K['name']}, {K['laenge_km']:.0f} km",fontsize=min(16,bb_*1.55),fontweight='bold',y=1-.12/hf_);fig.text(.5,1-.55/hf_,'Norden ist oben, '+('die Karte ist in Stücke geteilt, ' if n>1 else '')+f'ein Punkt je {res:.0f} m',ha='center',fontsize=9.5,color='#445')
-    fig.subplots_adjust(left=.01,right=.99,top=1-.68/hf_,bottom=(1.02 if bb_>9 else 1.3)/hf_,wspace=.02,hspace=.04);fig.savefig(ZI+'Uebersicht_v1.jpg',dpi=125,pil_kwargs=dict(quality=88));plt.close(fig)
+    fig.subplots_adjust(left=.01,right=.99,top=1-.68/hf_,bottom=(1.02 if bb_>9 else 1.3)/hf_,wspace=.02,hspace=.04);fig.savefig(ZI+f"Uebersicht_v{K.get('version',1)}.jpg",dpi=125,pil_kwargs=dict(quality=88));plt.close(fig)
 def raum():
     """Blick schräg von oben auf den Ausschnitt aus der Konfig (bild_raum: lat/lon der Mitte als km der Route, Größe, Blickrichtung, Überhöhung)"""
     B={**dict(km=K['laenge_km']/2,groesse_km=120,blick=0,ueberhoehung=8,quer_km=0,laengs_km=0),**KON.get('bild_raum',{})};i=int(np.argmin(abs(P['km']-B['km'])));cx,cy=P['x'][i]+B['quer_km']*1000,P['y'][i]+B['laengs_km']*1000;g=B['groesse_km']*1000;N=620;w=math.radians(B['blick']);u=np.linspace(-.5,.5,N)*g
