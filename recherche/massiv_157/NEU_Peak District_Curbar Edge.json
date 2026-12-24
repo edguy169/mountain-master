@@ -1,0 +1,1000 @@
+{
+ "ziel": "NEU_Peak District_Curbar Edge",
+ "name": "Curbar Edge",
+ "hoehe": 338,
+ "lat": 53.27506,
+ "lon": -1.61732,
+ "gestein": [
+  {
+   "was": "ganze Kante",
+   "gestein": "Gritstone (grober Sandstein)",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Curbar_Edge"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Curbar Edge Oberkante",
+   "lat": 53.276,
+   "lon": -1.6189,
+   "z": 338,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "Höhenmodell",
+   "bemerkung": "Höhe aus dem Höhenmodell."
+  },
+  {
+   "art": "markant",
+   "name": "Curbar Gap",
+   "lat": 53.2718,
+   "lon": -1.613,
+   "z": 300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütte, kurze Wände.",
+ "bemerkung_fehlend": "Erfasst sind 10 Routen. Nicht erfasst sind zum Beispiel Left Eliminate, Profit of Doom, Linden, Don't Slip Now und Maupassant.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_CURBAR_AVALANCHE_WALL",
+   "name": "Avalanche Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Avalanche Wall",
+     "lat": 53.277,
+     "lon": -1.62012,
+     "z": 313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Avalanche Wall",
+     "lat": 53.277,
+     "lon": -1.62006,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Avalanche Wall",
+     "lat": 53.277,
+     "lon": -1.62,
+     "z": 327,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gut gesicherter Riss an der gesprengten Wand",
+     "von_z": 313,
+     "bis_z": 321,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    },
+    {
+     "name": "Weite Nische, heikel",
+     "von_z": 321,
+     "bis_z": 327,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=11967"
+   ],
+   "offen": "Länge nicht belegt. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 Avalanche Wall"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_ELDER_CRACK",
+   "name": "Elder Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5b",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Elder Crack",
+     "lat": 53.2766,
+     "lon": -1.61972,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Elder Crack",
+     "lat": 53.2766,
+     "lon": -1.61966,
+     "z": 319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Elder Crack",
+     "lat": 53.2766,
+     "lon": -1.6196,
+     "z": 328,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Blöcke zum Riss",
+     "von_z": 310,
+     "bis_z": 314,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack"
+    },
+    {
+     "name": "Breiter Riss mit Nische, schwerste Stelle beim Wechsel nach rechts",
+     "von_z": 314,
+     "bis_z": 322,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack"
+    },
+    {
+     "name": "Anstrengendes Hangeln an der rechten Seite",
+     "von_z": 322,
+     "bis_z": 328,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack",
+    "https://www.ukclimbing.com/articles/page.php?id=11967"
+   ],
+   "offen": "Länge 18 m laut Quelle. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack Elder Crack",
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 Elder Crack",
+    "Curbar Edge classic routes Peapod Right Eliminate Elder Crack first ascent Joe Brown"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_RIGHT_ELIMINATE",
+   "name": "Right Eliminate (The Great Crack)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "E3 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Right Eliminate (The Great Crack)",
+     "lat": 53.2762,
+     "lon": -1.61932,
+     "z": 313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Right Eliminate (The Great Crack)",
+     "lat": 53.2762,
+     "lon": -1.61926,
+     "z": 321,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Right Eliminate (The Great Crack)",
+     "lat": 53.2762,
+     "lon": -1.6192,
+     "z": 330,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Reiner Breitriss bis zum Klemmblock",
+     "von_z": 313,
+     "bis_z": 324,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1332"
+    },
+    {
+     "name": "Am Klemmblock vorbei zum Ausstieg",
+     "von_z": 324,
+     "bis_z": 330,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/1332"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/1332",
+    "https://www.ukclimbing.com/articles/page.php?id=11967"
+   ],
+   "offen": "Länge 17 m laut Wikipedia. Teilt die Eliminates Wall. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/climb/1332 Right Eliminate",
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 Right Eliminate",
+    "Curbar Edge classic routes Peapod Right Eliminate Elder Crack first ascent Joe Brown"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_PEAPOD",
+   "name": "The Peapod",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5b",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß The Peapod",
+     "lat": 53.2758,
+     "lon": -1.61902,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte The Peapod",
+     "lat": 53.2758,
+     "lon": -1.61896,
+     "z": 319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg The Peapod",
+     "lat": 53.2758,
+     "lon": -1.6189,
+     "z": 328,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgestellte Spalte, schwer zu sichern",
+     "von_z": 310,
+     "bis_z": 323,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    },
+    {
+     "name": "Heikler Ausstieg",
+     "von_z": 323,
+     "bis_z": 328,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=11967",
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Länge 18 m laut Wikipedia. Liegt an der Eliminates Wall. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 The Peapod",
+    "Curbar Edge classic routes Peapod Right Eliminate Elder Crack first ascent Joe Brown"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_LHORLA",
+   "name": "L'Horla",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "E1 5b",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß L'Horla",
+     "lat": 53.2751,
+     "lon": -1.61802,
+     "z": 307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte L'Horla",
+     "lat": 53.2751,
+     "lon": -1.61796,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg L'Horla",
+     "lat": 53.2751,
+     "lon": -1.6179,
+     "z": 317,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung mit unsicheren Griffen, gespreizt",
+     "von_z": 307,
+     "bis_z": 314,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    },
+    {
+     "name": "Weiter Zug an den großen Henkel",
+     "von_z": 314,
+     "bis_z": 317,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=11967",
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Länge 10 m laut Wikipedia. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 L'Horla",
+    "Curbar Edge classic routes Peapod Right Eliminate Elder Crack first ascent Joe Brown"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_SOYUZ",
+   "name": "Soyuz",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": [
+    "John Allen"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Soyuz",
+     "lat": 53.2748,
+     "lon": -1.61752,
+     "z": 313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Soyuz",
+     "lat": 53.2748,
+     "lon": -1.61746,
+     "z": 317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Soyuz",
+     "lat": 53.2748,
+     "lon": -1.6174,
+     "z": 322,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler schräger Schuppenriss",
+     "von_z": 313,
+     "bis_z": 320,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    },
+    {
+     "name": "Schräge Rampe zum Ausstieg",
+     "von_z": 320,
+     "bis_z": 322,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=11967"
+   ],
+   "offen": "Länge nicht belegt. Nordseite von Apollo Buttress. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 Soyuz"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_MOON_WALK",
+   "name": "Moon Walk",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": [
+    "John Allen"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E4 6a",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Moon Walk",
+     "lat": 53.2745,
+     "lon": -1.61712,
+     "z": 313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Moon Walk",
+     "lat": 53.2745,
+     "lon": -1.61706,
+     "z": 319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Moon Walk",
+     "lat": 53.2745,
+     "lon": -1.617,
+     "z": 325,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuppen",
+     "von_z": 313,
+     "bis_z": 319,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    },
+    {
+     "name": "Luftige Kante und gewagter Ausstieg",
+     "von_z": 319,
+     "bis_z": 325,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=11967"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=11967",
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Länge 12 m laut Wikipedia. Liegt am Moon Buttress. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/articles/page.php?id=11967 Moon Walk"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_BEECH_GULLY",
+   "name": "Beech Gully",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Beech Gully",
+     "lat": 53.274,
+     "lon": -1.61702,
+     "z": 307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Beech Gully",
+     "lat": 53.274,
+     "lon": -1.61696,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Beech Gully",
+     "lat": 53.274,
+     "lon": -1.6169,
+     "z": 318,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne, teils bewachsen",
+     "von_z": 307,
+     "bis_z": 318,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Curbar_Edge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Laut Wikipedia die leichteste Kletterroute. Verlauf nur aus dem Namen geschätzt, Jahr und Erstbegeher nicht belegt. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Curbar_Edge Beech Gully"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CURBAR_CAMPION_GROOVE",
+   "name": "Campion Groove",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S 4a",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Campion Groove",
+     "lat": 53.2735,
+     "lon": -1.61682,
+     "z": 296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Campion Groove",
+     "lat": 53.2735,
+     "lon": -1.61676,
+     "z": 304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Campion Groove",
+     "lat": 53.2735,
+     "lon": -1.6167,
+     "z": 312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung, Verlauf nur aus dem Namen",
+     "von_z": 296,
+     "bis_z": 312,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Curbar_Edge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Curbar_Edge Campion Groove"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CURBAR_PMC1",
+   "name": "PMC/1",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Chapman",
+    "Thomsett"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS",
+   "grad_uiaa": "VI-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß PMC/1",
+     "lat": 53.2756,
+     "lon": -1.61882,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte PMC/1",
+     "lat": 53.2756,
+     "lon": -1.61876,
+     "z": 317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg PMC/1",
+     "lat": 53.2756,
+     "lon": -1.6187,
+     "z": 325,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Wand, Verlauf nicht belegt",
+     "von_z": 310,
+     "bis_z": 325,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Curbar_Edge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Verlauf, Grad und Länge nicht sicher belegt, Grad angenommen. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Curbar_Edge PMC/1"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CURBAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß von Curbar Gap)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Curbar Gap, Parkplatz",
+     "lat": 53.2718,
+     "lon": -1.613,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfad oberhalb der Kante",
+     "lat": 53.2733,
+     "lon": -1.6155,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 53.2751,
+     "lon": -1.617,
+     "z": 325,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad vom Parkplatz auf die Kante",
+     "von_z": 300,
+     "bis_z": 325,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack",
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Verlauf geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CURBAR_ABSTIEG",
+   "name": "Abstieg zu Fuß nach Curbar Gap",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Curbar Gap, Parkplatz",
+     "lat": 53.2718,
+     "lon": -1.613,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfad oberhalb der Kante",
+     "lat": 53.2733,
+     "lon": -1.6155,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 53.2751,
+     "lon": -1.617,
+     "z": 325,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad vom Parkplatz auf die Kante",
+     "von_z": 300,
+     "bis_z": 325,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.adventureswithdicken.co.uk/climbing-in-the-footsteps-of-a-legend-elder-crack",
+    "https://en.wikipedia.org/wiki/Curbar_Edge"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_CURBAR_LEICHTESTER_WEG"
+  }
+ ]
+}
