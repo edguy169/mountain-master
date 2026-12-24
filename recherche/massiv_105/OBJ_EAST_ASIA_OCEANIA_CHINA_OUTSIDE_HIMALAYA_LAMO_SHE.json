@@ -187,13 +187,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg aus dem Basislager",
+     "name": "Zum ersten Hochlager",
      "von_z": 3800,
      "bis_z": 4500,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -203,30 +203,30 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Weiter bis an die Gletscherzunge",
+     "name": "Zum Depot nahe der Gletscherzunge",
      "von_z": 4500,
      "bis_z": 4800,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Mäßig steile Rinne mit Eis und Schnee",
+     "name": "Erster Tag: mäßig steile Rinne mit Eis und Schnee bis unter den Sattel",
      "von_z": 4800,
      "bis_z": 5000,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -235,39 +235,39 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Querung durch eine steile Schneemulde zur Felsschulter",
+     "name": "Zweiter Tag: steiles Schneebecken queren zur Felsschulter über der Südwestwand",
      "von_z": 5000,
      "bis_z": 5500,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 50,
-     "griffe": 1,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Steileres Eis auf einer Zunge zwischen senkrechtem Eisabbruch und Nordwand",
+     "name": "Zurück nach links, Eiszunge zwischen senkrechtem Eisabbruch rechts und Nordwandbruch links, Biwak darüber",
      "von_z": 5500,
      "bis_z": 5700,
      "baustein": "Steiles und dünnes Eis",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 60,
+     "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Tiefer Schnee",
+     "name": "Dritter Tag: tiefer Schnee",
      "von_z": 5700,
      "bis_z": 5820,
      "baustein": "Firnhang",
@@ -278,12 +278,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Eisstufe zur zweiten Schulter",
+     "name": "Eislänge zur zweiten Schulter",
      "von_z": 5820,
      "bis_z": 5850,
      "baustein": "Eiswand",
@@ -299,13 +299,13 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/lamo-she/"
     },
     {
-     "name": "Gipfelpunkt mit Wechte",
+     "name": "Flacherer Grat zum Wechtengipfel",
      "von_z": 5850,
      "bis_z": 6070,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -322,12 +322,11 @@
     "https://c.m.163.com/news/a/FUP40AT80524CQFF.html"
    ],
    "gesucht": [
-    "Lamo-she 6070m first ascent 1993 Daxue Shan climbing route second ascent",
-    "田海子山 攀登路线 C1 C2 冰壁 混海子大本营 顶峰 营地海拔",
-    "田海子雪山 6070米 登顶纪实 大本营 冲顶 冰坡 路绳",
-    "Tian Haizi Shan Lamo She climb new route north ridge southwest face Kangding expedition high camp"
+    "Lamo-she 1993 Turk Thompson northwest face col couloir summit expedition Tian Haizi",
+    "田海子山 6070米 攀登路线 BC C1 C2 垭口 雪槽 岩石段 冰坡 山脊 冲顶 坡度 路绳",
+    "田海子 登顶记录 C2垭口 岩石路段 亮冰 冰壁 西南山脊 冲顶 向导 报告"
    ],
-   "offen": "Belegt: Basislager 3800 m, Mitte September, drei Hochlager, Rinne bis unter einen Sattel bei 5000 m, Schneemulde, Felsschulter, Biwak 5500 m, Eiszunge, Wechtengipfel. Ein Grad und der Gipfeltag sind nicht genannt. Von welcher Talseite genau, ist aus der Angabe Nordwestgletscher geschätzt",
+   "offen": "Belegt: Basislager 3800 m, Mitte September, drei Hochlager, Rinne bis unter einen Sattel bei 5000 m, Schneebecken, Felsschulter, Eiszunge, Biwak darüber bei 5500 m, Eislänge zur zweiten Schulter, Wechtengipfel. Keine Quelle nennt Grad, Neigungen, Längen oder den Gipfeltag. Höhen ab 5500 m und alle Lagen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -541,15 +540,17 @@
     "https://bbs.mountainfree.cn/thread-28-1-1.html",
     "https://new.qq.com/omn/20200714/20200714A0NEIV00.html",
     "http://www.8264.com/viewnews-9718-page-1.html",
-    "https://www.alpineinstitute.com/catalog/lamoshe-skills-expedition-sichuan,-china"
+    "https://www.alpineinstitute.com/catalog/lamoshe-skills-expedition-sichuan,-china",
+    "https://www.wingontravel.com/discovery/scenic-tianhaizi-mountain-20952351",
+    "https://www.alpineinstitute.com/?p=108316",
+    "https://sichuanmountainguide.com/?p=1672"
    ],
    "gesucht": [
-    "Lamo-she 6070m first ascent 1993 Daxue Shan climbing route second ascent",
-    "田海子山 攀登路线 C1 C2 冰壁 混海子大本营 顶峰 营地海拔",
-    "田海子雪山 6070米 登顶纪实 大本营 冲顶 冰坡 路绳",
-    "Tian Haizi Shan Lamo She climb new route north ridge southwest face Kangding expedition high camp"
+    "田海子山 6070米 攀登路线 BC C1 C2 垭口 雪槽 岩石段 冰坡 山脊 冲顶 坡度 路绳",
+    "田海子 登顶记录 C2垭口 岩石路段 亮冰 冰壁 西南山脊 冲顶 向导 报告",
+    "Lamo-she Tianhaizi 6070 normal route southwest ridge col camps fixed rope guided expedition"
    ],
-   "offen": "Die Berichte nennen die Linie Südwestgrat, der Führungsanbieter Nordgrat. Es ist derselbe Weg über den Sattel. Auch die Jahre 1994 (USA) und 1999 oder 2000 (Japan) werden genannt. Belegt: Basislager 4100 bis 4200 m, Lager 1 bei 4800 m, Lager 2 bei 5300 m, etwa 1700 m Fixseil. Lagen geschätzt",
+   "offen": "Die Berichte nennen die Linie Südwestgrat, der Führungsanbieter Nordgrat. Es ist derselbe Weg über den Sattel. Auch die Jahre 1994 (USA) und 1999 oder 2000 (Japan) werden genannt. Belegt: Basislager 4100 bis 4200 m, Lager 1 bei 4800 m, Lager 2 bei 5300 m, etwa 1700 m Fixseil. Lagen geschätzt. Eine Reiseseite nennt ab 40 Grad immer steiler werdende Hänge und eine lange steile Blankeiszone. Keine lesbare Quelle nennt die Seillängen. Der Führungsanbieter AAI nennt für seinen Grat vom Sattel durchgehend 35 bis 40 Grad in Schnee und Eis, zwei Tage für den Gipfelgang, Hochlager um 5180 m",
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -713,15 +714,15 @@
    "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/lamo-she-southeast-face-and-northeast-ridge/",
-    "https://www.planetmountain.com/en/news/interviews/tomas-franchini-his-solo-ascent-lamo-she-china.html"
+    "https://www.planetmountain.com/en/news/interviews/tomas-franchini-his-solo-ascent-lamo-she-china.html",
+    "https://www.planetmountain.com/en/photos/page/2533"
    ],
    "gesucht": [
-    "Lamo-she 6070m first ascent 1993 Daxue Shan climbing route second ascent",
-    "田海子山 攀登路线 C1 C2 冰壁 混海子大本营 顶峰 营地海拔",
-    "田海子雪山 6070米 登顶纪实 大本营 冲顶 冰坡 路绳",
-    "Tian Haizi Shan Lamo She climb new route north ridge southwest face Kangding expedition high camp"
+    "Franchini Lamo She Wild Blood parete sud-est cresta nord-est via nuova 2019 in solitaria",
+    "Lamo-she southeast face Wild Blood Franchini pitches rock barrier ice ramps altitude",
+    "Franchini Lamo She Wild Blood WI5 M5+ 1500 m solo 2019"
    ],
-   "offen": "Belegt: Basislager 3400 m, Depot 4400 m, 1500 m Wandhöhe, Gipfel am 14. Mai 2019 gegen 19 Uhr, ohne Seil, Abstieg auf derselben Linie. Verlauf in der Wand und Zwischenhöhen geschätzt",
+   "offen": "Belegt: Basislager 3400 m, Depot 4400 m, 1500 m Wandhöhe, steile Rampen, eine Felssperre und steile Eislängen in der Wand, dann ein langer Schlussgrat, Start kurz nach Mittag, Gipfel am 14. Mai 2019 gegen 19 Uhr, ohne Seil, Abstieg auf derselben Linie. Keine Quelle nennt Höhen in der Wand, sie sind geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -932,7 +933,13 @@
    "quellen": [
     "https://c.m.163.com/news/a/FUP40AT80524CQFF.html",
     "https://m.8264.com/thread-5623094-1-40711733.html",
-    "https://bbs.mountainfree.cn/thread-28-1-1.html"
+    "https://bbs.mountainfree.cn/thread-28-1-1.html",
+    "https://new.qq.com/omn/20200714/20200714A0NEIV00.html",
+    "http://www.8264.com/viewnews-9718-page-1.html",
+    "https://www.alpineinstitute.com/catalog/lamoshe-skills-expedition-sichuan,-china",
+    "https://www.wingontravel.com/discovery/scenic-tianhaizi-mountain-20952351",
+    "https://www.alpineinstitute.com/?p=108316",
+    "https://sichuanmountainguide.com/?p=1672"
    ],
    "gesucht": [
     "Lamo-she 6070m first ascent 1993 Daxue Shan climbing route second ascent",
@@ -1153,7 +1160,13 @@
    "quellen": [
     "https://c.m.163.com/news/a/FUP40AT80524CQFF.html",
     "https://m.8264.com/thread-5623094-1-40711733.html",
-    "https://bbs.mountainfree.cn/thread-28-1-1.html"
+    "https://bbs.mountainfree.cn/thread-28-1-1.html",
+    "https://new.qq.com/omn/20200714/20200714A0NEIV00.html",
+    "http://www.8264.com/viewnews-9718-page-1.html",
+    "https://www.alpineinstitute.com/catalog/lamoshe-skills-expedition-sichuan,-china",
+    "https://www.wingontravel.com/discovery/scenic-tianhaizi-mountain-20952351",
+    "https://www.alpineinstitute.com/?p=108316",
+    "https://sichuanmountainguide.com/?p=1672"
    ],
    "gesucht": [
     "Lamo-she 6070m first ascent 1993 Daxue Shan climbing route second ascent",
