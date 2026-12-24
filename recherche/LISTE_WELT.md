@@ -321,7 +321,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 167.1 Orkney (2 Ziele, 9 Einträge)
 
-- [ ] St John's Head (346 m), 6, `recherche/massiv_133/OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_ST_JOHNS_HEAD.json`
+- [x] St John's Head (346 m), 6, `recherche/massiv_133/OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_ST_JOHNS_HEAD.json`
 - [ ] Old Man of Hoy (137 m), 3, `recherche/massiv_133/OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_OLD_MAN_OF_HOY.json`
 
 ### Stück 68.1 Katalonische Berge, Montserrat (1 Ziele, 0 Einträge)

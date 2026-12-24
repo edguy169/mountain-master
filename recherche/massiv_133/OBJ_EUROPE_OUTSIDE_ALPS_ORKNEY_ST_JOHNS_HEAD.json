@@ -1,0 +1,1313 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_ST_JOHNS_HEAD",
+ "name": "St John's Head",
+ "hoehe": 346,
+ "lat": 58.9069,
+ "lon": -3.4155,
+ "gestein": [
+  {
+   "was": "ganze Klippe, mit Gras, Sand und brütenden Seevögeln",
+   "gestein": "Devonsandstein",
+   "fest": "brüchig",
+   "quelle": "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "St John's Head",
+   "lat": 58.9069,
+   "lon": -3.4155,
+   "z": 346,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.orkney.com/things/leisure/walking/cuilags-old-man-of-hoy-rackwick"
+  },
+  {
+   "art": "markant",
+   "name": "Old Man of Hoy",
+   "lat": 58.88652,
+   "lon": -3.43083,
+   "z": 137,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "ort",
+   "name": "Rackwick",
+   "lat": 58.87654,
+   "lon": -3.3932,
+   "z": 15,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ST_JOHNS_HEAD_ST_JOHNS_HEAD_ORIGINAL_ROUTE",
+   "name": "St John's Head Original Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ed Drummond, Al Evans, Jack Street, Leo Dickinson, Ben Campbell-Kelly",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E3 6a (britisch), mit Hakenhilfe erstbegangen",
+   "grad_uiaa": "VII",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/climb/5025",
+    "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands",
+    "https://www.ukclimbing.com/news/item.php?id=45203"
+   ],
+   "gesucht": [
+    "St John's Head Hoy original route 1969 Ed Ward-Drummond Oliver Hill first ascent",
+    "Drummond St John's Head Original Route E3 6a description gully start traverse pitches Mountain 1969",
+    "\"St John's Head\" Hoy 1969 Drummond Evans Campbell-Kelly Dickinson film climb which face of the headland"
+   ],
+   "offen": "Nur Name, Grad, Jahr, Namen und Länge (15 Seillängen, rund 400 m) sind belegt. Auf welcher Seite der Klippe die Route verläuft, war nicht zu finden, deshalb keine Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_ORIGINAL_AID_LINE",
+   "name": "Longhope Route / Original Aid Line",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ed Drummond, Oliver Hill",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A2 (Hakenklettern), heute frei E10 7a (britisch)",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Strand unter der Hauptwand",
+     "lat": 58.9074,
+     "lon": -3.4188,
+     "z": 3,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasbänder auf Höhe des 4b Kamins",
+     "lat": 58.9074,
+     "lon": -3.418,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Wandteil, Mitte",
+     "lat": 58.90738,
+     "lon": -3.41715,
+     "z": 170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": 58.90736,
+     "lon": -3.4164,
+     "z": 260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss in der überhängenden Gipfelwand",
+     "lat": 58.90732,
+     "lon": -3.416,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger, grasiger Sockel",
+     "von_z": 3,
+     "bis_z": 80,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://davemacleod.blogspot.com/2009/08/"
+    },
+    {
+     "name": "Kamin (4b) und steile Sandsteinbänder",
+     "von_z": 80,
+     "bis_z": 170,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Steiler Mittelteil mit losen Absätzen",
+     "von_z": 170,
+     "bis_z": 260,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064"
+    },
+    {
+     "name": "Dünner unterbrochener Riss in der überhängenden Gipfelwand (Schlüsselstelle)",
+     "von_z": 260,
+     "bis_z": 310,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/dave-macleod-frees-the-long-hope-route-on-hoy.html"
+    },
+    {
+     "name": "Ausstieg am Bug der Klippe",
+     "von_z": 310,
+     "bis_z": 346,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=45203"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/7963",
+    "https://www.planetmountain.com/en/news/climbing/dave-macleod-frees-the-long-hope-route-on-hoy.html",
+    "https://davemacleod.blogspot.com/2009/08/",
+    "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064"
+   ],
+   "gesucht": [
+    "Longhope Route St John's Head 1970 pitches description Dave MacLeod E11 original aid line",
+    "MacLeod Longhope Direct 9 pitches description \"Vile Crack\" OR \"Guillotine\" lower grassy ledge headwall St John's Head pitch by pitch",
+    "St John's Head Hoy original route 1969 Ed Ward-Drummond Oliver Hill first ascent"
+   ],
+   "offen": "Erstbegehung im Juli 1970 in sieben Tagen. Verlauf nur grob beschrieben, Linie und Höhen geschätzt. Die Werte geben die freie Schwierigkeit an."
+  },
+  {
+   "id": "ROUTE_ST_JOHNS_HEAD_BIG_JOHN",
+   "name": "Big John",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Mick Fowler, Jon Lincoln",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E5 6a (britisch), bei der Erstbegehung eine Hakenhilfe",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg links am Grashang",
+     "lat": 58.9082,
+     "lon": -3.4188,
+     "z": 3,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasbänder",
+     "lat": 58.90815,
+     "lon": -3.418,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuppenriss",
+     "lat": 58.90808,
+     "lon": -3.4173,
+     "z": 165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Kante der Nordwand",
+     "lat": 58.90798,
+     "lon": -3.41665,
+     "z": 239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Störung unter dem Ausstieg",
+     "lat": 58.90785,
+     "lon": -3.4161,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Klippenkante",
+     "lat": 58.90775,
+     "lon": -3.4159,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillänge zu einem Standplatz",
+     "von_z": 3,
+     "bis_z": 40,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Plattige Wand nach rechts und zurück auf Grasbänder",
+     "von_z": 40,
+     "bis_z": 80,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Quergang nach links unter den Schuppenriss",
+     "von_z": 80,
+     "bis_z": 120,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Zum Beginn des Schuppenrisses",
+     "von_z": 120,
+     "bis_z": 141,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Überhängender Schuppenriss zum Piazen",
+     "von_z": 141,
+     "bis_z": 165,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Ecke zum Absatz an der Kante",
+     "von_z": 165,
+     "bis_z": 179,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Um den Überhang und entlang einer Störung",
+     "von_z": 179,
+     "bis_z": 205,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Über die Kante und einen Überhang",
+     "von_z": 205,
+     "bis_z": 239,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Riss rechts der Kante (Schlüsselstelle)",
+     "von_z": 239,
+     "bis_z": 265,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Überhang und brüchige Schuppen",
+     "von_z": 265,
+     "bis_z": 294,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Feine Wand, flache Rinne und kurzer Kamin",
+     "von_z": 294,
+     "bis_z": 322,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Überhang in der Störung und leichter zum Gipfel",
+     "von_z": 322,
+     "bis_z": 346,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbing-history.org/climb/3120/a",
+    "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands",
+    "https://www.ukclimbing.com/news/item.php?id=45203"
+   ],
+   "gesucht": [
+    "Big John St John's Head 1988 first ascent E5 arete Mick Fowler OR Jon Lincoln",
+    "MacLeod Longhope Direct 9 pitches description \"Vile Crack\" OR \"Guillotine\" lower grassy ledge headwall St John's Head pitch by pitch",
+    "Testament to the Insane St John's Head 2004 Iain Miller first ascent aid pitches description 470m"
+   ],
+   "offen": "435 m in 14 Seillängen. Abschnitte nach der Beschreibung, Höhen und Lage geschätzt."
+  },
+  {
+   "id": "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_FREE_VARIATION",
+   "name": "Longhope Route, freie Variante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Arran, Dave Turnbull",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E7 6c (britisch)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Strand unter der Hauptwand",
+     "lat": 58.9074,
+     "lon": -3.4188,
+     "z": 3,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasbänder auf Höhe des 4b Kamins",
+     "lat": 58.9074,
+     "lon": -3.418,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Wandteil, Mitte",
+     "lat": 58.90738,
+     "lon": -3.41715,
+     "z": 170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": 58.90736,
+     "lon": -3.4164,
+     "z": 260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweichstück links der Gipfelrisse",
+     "lat": 58.90752,
+     "lon": -3.4161,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger, grasiger Sockel",
+     "von_z": 3,
+     "bis_z": 80,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://davemacleod.blogspot.com/2009/08/"
+    },
+    {
+     "name": "Kamin (4b) und steile Sandsteinbänder",
+     "von_z": 80,
+     "bis_z": 170,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Steiler Mittelteil mit losen Absätzen",
+     "von_z": 170,
+     "bis_z": 260,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064"
+    },
+    {
+     "name": "Vier Seillängen Umgehung der Gipfelrisse",
+     "von_z": 260,
+     "bis_z": 310,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://davemacleod.blogspot.com/2009/08/"
+    },
+    {
+     "name": "Fingerriss am Ausstieg in sehr ausgesetzter Lage",
+     "von_z": 310,
+     "bis_z": 346,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=6748"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/2212",
+    "https://davemacleod.blogspot.com/2009/08/",
+    "https://www.planetmountain.com/en/news/climbing/dave-macleod-frees-the-long-hope-route-on-hoy.html"
+   ],
+   "gesucht": [
+    "Arran Turnbull 1997 St John's Head free Longhope escaping left abseil top deviation four pitches account",
+    "Longhope Route St John's Head 1970 pitches description Dave MacLeod E11 original aid line",
+    "MacLeod Longhope Direct 9 pitches description \"Vile Crack\" OR \"Guillotine\" lower grassy ledge headwall St John's Head pitch by pitch"
+   ],
+   "offen": "23 Seillängen. Die Gipfelrisse werden über vier Seillängen umgangen, Seite und Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_DIRECT_FREE",
+   "name": "Longhope Route Direct, frei",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dave MacLeod, Andy Turner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E10 7a (britisch), schwerste Länge 8b (französisch)",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Strand unter der Hauptwand",
+     "lat": 58.9074,
+     "lon": -3.4188,
+     "z": 3,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasbänder auf Höhe des 4b Kamins",
+     "lat": 58.9074,
+     "lon": -3.418,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Wandteil, Mitte",
+     "lat": 58.90738,
+     "lon": -3.41715,
+     "z": 170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Guillotinenband",
+     "lat": 58.90734,
+     "lon": -3.41655,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss in der überhängenden Gipfelwand",
+     "lat": 58.90732,
+     "lon": -3.416,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sandiger, grasiger Sockel",
+     "von_z": 3,
+     "bis_z": 80,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://davemacleod.blogspot.com/2009/08/"
+    },
+    {
+     "name": "Kamin (4b) und steile Sandsteinbänder",
+     "von_z": 80,
+     "bis_z": 170,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/3120/a"
+    },
+    {
+     "name": "Steiler Mittelteil bis zum wackligen Guillotinenband",
+     "von_z": 170,
+     "bis_z": 245,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064"
+    },
+    {
+     "name": "Schlüssellänge, rund 65 m, dünner Riss in der überhängenden Gipfelwand (8b)",
+     "von_z": 245,
+     "bis_z": 310,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064"
+    },
+    {
+     "name": "Ausstieg am Bug der Klippe",
+     "von_z": 310,
+     "bis_z": 346,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=45203"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/dave-macleod-frees-the-long-hope-route-on-hoy.html",
+    "https://UKClimbing.com/news/2022/05/longhope_direct_e10_7a_for_robbie_phillips_and_alex_moore-73064",
+    "https://davemacleod.blogspot.com/2009/08/"
+   ],
+   "gesucht": [
+    "MacLeod Longhope Direct 9 pitches description \"Vile Crack\" OR \"Guillotine\" lower grassy ledge headwall St John's Head pitch by pitch",
+    "Longhope Route St John's Head 1970 pitches description Dave MacLeod E11 original aid line",
+    "Arran Turnbull 1997 St John's Head free Longhope escaping left abseil top deviation four pitches account"
+   ],
+   "offen": "Neun Seillängen, oben dieselben Risse wie die alte Hakenroute. Linie und Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_ST_JOHNS_HEAD_TESTAMENT_TO_THE_INSANE",
+   "name": "Testament to the Insane",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Derren Fox, Ross Jones, Iain Miller, Les Gorham",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "XS 5b (britisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg links vom Blockstrand",
+     "lat": 58.90575,
+     "lon": -3.4192,
+     "z": 3,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der getreppten Südkante",
+     "lat": 58.9058,
+     "lon": -3.4185,
+     "z": 77,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites Band",
+     "lat": 58.90583,
+     "lon": -3.418,
+     "z": 118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakblock",
+     "lat": 58.9059,
+     "lon": -3.4172,
+     "z": 219,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": 58.90595,
+     "lon": -3.4167,
+     "z": 252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze Wand zum Meer und Kraxeln zu einem Block",
+     "von_z": 3,
+     "bis_z": 22,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Leichtes Gras zu einem Felsband",
+     "von_z": 22,
+     "bis_z": 48,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Steiler werdendes Gras zum Fuß der Kante",
+     "von_z": 48,
+     "bis_z": 77,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Kamin, Dach und Ecken auf ein breites Band (5a)",
+     "von_z": 77,
+     "bis_z": 118,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Plattige Verschneidung (4a)",
+     "von_z": 118,
+     "bis_z": 147,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Steile Rampe und sehr loser Grashang (4b)",
+     "von_z": 147,
+     "bis_z": 177,
+     "baustein": "Weg und Geröll",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Quergang um die Kante und Verschneidung (5b)",
+     "von_z": 177,
+     "bis_z": 210,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Weiter Riss mit Gras (4a)",
+     "von_z": 210,
+     "bis_z": 219,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Verschneidung durch ein kleines Dach (5a)",
+     "von_z": 219,
+     "bis_z": 252,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Durch dichtes Grün zum Fuß der Gipfelwand",
+     "von_z": 252,
+     "bis_z": 288,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Verschneidung und Höhle mit Dachnische (4b)",
+     "von_z": 288,
+     "bis_z": 306,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Handriss und steile Risse (5a)",
+     "von_z": 306,
+     "bis_z": 321,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    },
+    {
+     "name": "Kamin zum Gipfel (5a)",
+     "von_z": 321,
+     "bis_z": 346,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://uniqueascent.ie/article/climbing-st-john-s-head-on-orkney-islands",
+    "https://www.ukclimbing.com/news/item.php?id=45203",
+    "https://www.ukclimbing.com/news/item.php?id=11452"
+   ],
+   "gesucht": [
+    "Testament to the Insane St John's Head 2004 Iain Miller first ascent aid pitches description 470m",
+    "St John's Head Hoy original route 1969 Ed Ward-Drummond Oliver Hill first ascent",
+    "Big John St John's Head 1988 first ascent E5 arete Mick Fowler OR Jon Lincoln"
+   ],
+   "offen": "Rund 470 m. Abschnitte nach der Beschreibung der Erstbegeher, Höhen und Lage geschätzt."
+  },
+  {
+   "id": "MM_NEU_ST_JOHNS_HEAD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß von Rackwick)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rackwick",
+     "lat": 58.87654,
+     "lon": -3.3932,
+     "z": 15,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aussichtspunkt beim Old Man of Hoy",
+     "lat": 58.88615,
+     "lon": -3.42552,
+     "z": 110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Küstenpfad",
+     "lat": 58.89564,
+     "lon": -3.41985,
+     "z": 190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anstieg am Klippenrand",
+     "lat": 58.90354,
+     "lon": -3.41469,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Rackwick zum Old Man of Hoy",
+     "von_z": 15,
+     "bis_z": 110,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkingbritain.co.uk/walk-3650-description"
+    },
+    {
+     "name": "Küstenpfad nach Norden, stetig bergauf zum Gipfel an der Klippenkante",
+     "von_z": 110,
+     "bis_z": 346,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkingbritain.co.uk/walk-3650-description"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.walkingbritain.co.uk/walk-3650-description",
+    "https://www.orkney.com/things/leisure/walking/cuilags-old-man-of-hoy-rackwick",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "St John's Head walk Rackwick Bay path past Old Man of Hoy to summit 338m route"
+   ],
+   "offen": "Gelände, keine Kletterei. Höhen am Weg geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_ST_JOHNS_HEAD_ABSTIEG",
+   "name": "Üblicher Abstieg (Küstenpfad nach Rackwick)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rackwick",
+     "lat": 58.87654,
+     "lon": -3.3932,
+     "z": 15,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aussichtspunkt beim Old Man of Hoy",
+     "lat": 58.88615,
+     "lon": -3.42552,
+     "z": 110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Küstenpfad",
+     "lat": 58.89564,
+     "lon": -3.41985,
+     "z": 190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anstieg am Klippenrand",
+     "lat": 58.90354,
+     "lon": -3.41469,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel St John's Head",
+     "lat": 58.9069,
+     "lon": -3.4155,
+     "z": 346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Rackwick zum Old Man of Hoy",
+     "von_z": 15,
+     "bis_z": 110,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkingbritain.co.uk/walk-3650-description"
+    },
+    {
+     "name": "Küstenpfad nach Norden, stetig bergauf zum Gipfel an der Klippenkante",
+     "von_z": 110,
+     "bis_z": 346,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkingbritain.co.uk/walk-3650-description"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.walkingbritain.co.uk/walk-3650-description",
+    "https://www.orkney.com/things/leisure/walking/cuilags-old-man-of-hoy-rackwick",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "St John's Head walk Rackwick Bay path past Old Man of Hoy to summit 338m route"
+   ],
+   "offen": "Gelände, keine Kletterei. Höhen am Weg geschätzt.",
+   "verlauf": "gelaende"
+  }
+ ]
+}
