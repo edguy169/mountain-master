@@ -1,0 +1,775 @@
+{
+ "nr": 98,
+ "name": "Principal Cordillera, Cerro Tupungato",
+ "ordner": "massiv_98_principal_cordillera_cerro_tupungato",
+ "stueck": "121.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  98
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 4750,
+ "hauptwind_grad": 281,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Cerro Tupungato",
+   "lat": -33.35856,
+   "lon": -69.77042,
+   "z": 6570,
+   "id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_TUPUNGATO",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3700,
+ "orte_korrektur": {
+  "Portezuelo del Tupungato": {
+   "lat": -33.30722,
+   "lon": -69.79135,
+   "z": 4709
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_CERRO_TUPUNGATO_NORTHWEST_ARGENTINA_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Kartenrand im Tal nördlich des Portezuelo",
+     -33.2845,
+     -69.752,
+     3743
+    ],
+    [
+     "Punkt auf 4011 m",
+     -33.2885,
+     -69.759,
+     4011
+    ],
+    [
+     "Talboden unter dem Portezuelo",
+     -33.2925,
+     -69.766,
+     4155
+    ],
+    [
+     "Punkt auf 4257 m",
+     -33.2965,
+     -69.772,
+     4257
+    ],
+    [
+     "Punkt auf 4235 m",
+     -33.3,
+     -69.778,
+     4235
+    ],
+    [
+     "Punkt auf 4464 m",
+     -33.3045,
+     -69.786,
+     4464
+    ],
+    [
+     "Portezuelo del Tupungato",
+     -33.30722,
+     -69.79135,
+     4709
+    ],
+    [
+     "Punkt auf 4752 m",
+     -33.309,
+     -69.79038,
+     4752
+    ],
+    [
+     "Punkt auf 4818 m",
+     -33.31245,
+     -69.78917,
+     4818
+    ],
+    [
+     "Punkt auf 4876 m",
+     -33.31505,
+     -69.78834,
+     4876
+    ],
+    [
+     "Punkt auf 5037 m",
+     -33.31867,
+     -69.78585,
+     5037
+    ],
+    [
+     "Punkt auf 5124 m",
+     -33.32032,
+     -69.78483,
+     5124
+    ],
+    [
+     "Punkt auf 5172 m",
+     -33.32259,
+     -69.78284,
+     5172
+    ],
+    [
+     "Punkt auf 5238 m",
+     -33.32305,
+     -69.78104,
+     5238
+    ],
+    [
+     "Punkt auf 5316 m",
+     -33.32523,
+     -69.77927,
+     5316
+    ],
+    [
+     "Punkt auf 5423 m",
+     -33.32787,
+     -69.77812,
+     5423
+    ],
+    [
+     "Piedra del Guanaco",
+     -33.33064,
+     -69.77762,
+     5519
+    ],
+    [
+     "Punkt auf 5596 m",
+     -33.33274,
+     -69.77616,
+     5596
+    ],
+    [
+     "Punkt auf 5695 m",
+     -33.33573,
+     -69.7751,
+     5695
+    ],
+    [
+     "Lager Argentinos",
+     -33.33856,
+     -69.77513,
+     5768
+    ],
+    [
+     "Punkt auf 5890 m",
+     -33.34224,
+     -69.77225,
+     5890
+    ],
+    [
+     "Punkt auf 6017 m",
+     -33.34426,
+     -69.77003,
+     6017
+    ],
+    [
+     "Punkt auf 6186 m",
+     -33.347,
+     -69.7705,
+     6186
+    ],
+    [
+     "Punkt auf 6390 m",
+     -33.35,
+     -69.7712,
+     6390
+    ],
+    [
+     "Punkt auf 6486 m",
+     -33.3525,
+     -69.771,
+     6486
+    ],
+    [
+     "Cumbre Norte",
+     -33.35443,
+     -69.77074,
+     6546
+    ],
+    [
+     "Punkt auf 6518 m",
+     -33.3565,
+     -69.7708,
+     6518
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    4155,
+    4709,
+    5768,
+    6546
+   ]
+  },
+  "MM_NEU_TUPUNGATO_GLACIAR_SUR_1963": {
+   "punkte": [
+    [
+     "Basis unter dem Südgletscher",
+     -33.3872,
+     -69.74,
+     4690
+    ],
+    [
+     "Punkt auf 4886 m",
+     -33.389,
+     -69.744,
+     4886
+    ],
+    [
+     "Punkt auf 5130 m",
+     -33.39,
+     -69.75,
+     5130
+    ],
+    [
+     "Punkt auf 5196 m",
+     -33.3895,
+     -69.756,
+     5196
+    ],
+    [
+     "Punkt auf 5249 m",
+     -33.388,
+     -69.762,
+     5249
+    ],
+    [
+     "Südgletscher Mitte",
+     -33.383,
+     -69.768,
+     5396
+    ],
+    [
+     "Punkt auf 5526 m",
+     -33.378,
+     -69.7692,
+     5526
+    ],
+    [
+     "Punkt auf 5708 m",
+     -33.373,
+     -69.7694,
+     5708
+    ],
+    [
+     "Punkt auf 5979 m",
+     -33.368,
+     -69.7696,
+     5979
+    ],
+    [
+     "Südgletscher oben",
+     -33.364,
+     -69.77,
+     6189
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    5396,
+    6189
+   ]
+  },
+  "MM_NEU_TUPUNGATO_GLACIAR_ESTE_1975": {
+   "punkte": [
+    [
+     "Basis östlich der Abra del Fraile",
+     -33.338,
+     -69.669,
+     4430
+    ],
+    [
+     "Punkt auf 4606 m",
+     -33.3395,
+     -69.672,
+     4606
+    ],
+    [
+     "Punkt auf 4705 m",
+     -33.3415,
+     -69.6765,
+     4705
+    ],
+    [
+     "Abra del Fraile",
+     -33.3424,
+     -69.6803,
+     4708
+    ],
+    [
+     "Punkt auf 4255 m",
+     -33.344,
+     -69.69,
+     4255
+    ],
+    [
+     "Punkt auf 4190 m",
+     -33.348,
+     -69.705,
+     4190
+    ],
+    [
+     "Punkt auf 4420 m",
+     -33.354,
+     -69.72,
+     4420
+    ],
+    [
+     "Tupungatogletscher",
+     -33.3585,
+     -69.732,
+     4597
+    ],
+    [
+     "Punkt auf 4826 m",
+     -33.3615,
+     -69.74,
+     4826
+    ],
+    [
+     "Punkt auf 5004 m",
+     -33.3655,
+     -69.7445,
+     5004
+    ],
+    [
+     "Lager 5180 auf der Rippe",
+     -33.367,
+     -69.7485,
+     5192
+    ],
+    [
+     "Punkt auf 5393 m",
+     -33.3672,
+     -69.752,
+     5393
+    ],
+    [
+     "Punkt auf 5539 m",
+     -33.3668,
+     -69.755,
+     5539
+    ],
+    [
+     "Punkt auf 5704 m",
+     -33.3655,
+     -69.758,
+     5704
+    ],
+    [
+     "Punkt auf 5986 m",
+     -33.3638,
+     -69.761,
+     5986
+    ],
+    [
+     "Biwak um 6265",
+     -33.362,
+     -69.7635,
+     6256
+    ],
+    [
+     "Punkt auf 6481 m",
+     -33.36,
+     -69.7655,
+     6481
+    ],
+    [
+     "Punkt auf 6518 m",
+     -33.359,
+     -69.7675,
+     6518
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    4708,
+    5192,
+    6256
+   ]
+  },
+  "MM_NEU_TUPUNGATO_GLACIAR_SURESTE_1977": {
+   "punkte": [
+    [
+     "Basis unter dem Südostgletscher",
+     -33.3872,
+     -69.74,
+     4690
+    ],
+    [
+     "Punkt auf 4886 m",
+     -33.389,
+     -69.744,
+     4886
+    ],
+    [
+     "Punkt auf 5130 m",
+     -33.39,
+     -69.75,
+     5130
+    ],
+    [
+     "Punkt auf 5196 m",
+     -33.3895,
+     -69.756,
+     5196
+    ],
+    [
+     "Punkt auf 5343 m",
+     -33.3835,
+     -69.7575,
+     5343
+    ],
+    [
+     "Punkt auf 5291 m",
+     -33.379,
+     -69.7585,
+     5291
+    ],
+    [
+     "Punkt auf 5427 m",
+     -33.3745,
+     -69.76,
+     5427
+    ],
+    [
+     "Südostgletscher Mitte",
+     -33.37,
+     -69.761,
+     5603
+    ],
+    [
+     "Punkt auf 5905 m",
+     -33.366,
+     -69.7625,
+     5905
+    ],
+    [
+     "Südostgletscher oben",
+     -33.363,
+     -69.7655,
+     6270
+    ],
+    [
+     "Punkt auf 6443 m",
+     -33.3605,
+     -69.768,
+     6443
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    5603,
+    6270
+   ]
+  },
+  "MM_NEU_TUPUNGATO_ARISTA_SURESTE_1980": {
+   "punkte": [
+    [
+     "Basis am Südostgrat",
+     -33.3872,
+     -69.74,
+     4690
+    ],
+    [
+     "Punkt auf 4762 m",
+     -33.382,
+     -69.742,
+     4762
+    ],
+    [
+     "Punkt auf 4717 m",
+     -33.376,
+     -69.745,
+     4717
+    ],
+    [
+     "Punkt auf 4938 m",
+     -33.3715,
+     -69.748,
+     4938
+    ],
+    [
+     "Punkt auf 5175 m",
+     -33.369,
+     -69.7505,
+     5175
+    ],
+    [
+     "Punkt auf 5393 m",
+     -33.3672,
+     -69.752,
+     5393
+    ],
+    [
+     "Südostgrat Mitte",
+     -33.3668,
+     -69.755,
+     5539
+    ],
+    [
+     "Punkt auf 5704 m",
+     -33.3655,
+     -69.758,
+     5704
+    ],
+    [
+     "Punkt auf 5986 m",
+     -33.3638,
+     -69.761,
+     5986
+    ],
+    [
+     "Südostgrat oben",
+     -33.362,
+     -69.7635,
+     6256
+    ],
+    [
+     "Punkt auf 6481 m",
+     -33.36,
+     -69.7655,
+     6481
+    ],
+    [
+     "Punkt auf 6518 m",
+     -33.359,
+     -69.7675,
+     6518
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    5539,
+    6256
+   ]
+  },
+  "MM_NEU_TUPUNGATO_PARED_ESTE_1985": {
+   "punkte": [
+    [
+     "Fuß der Ostwand",
+     -33.3585,
+     -69.7395,
+     4738
+    ],
+    [
+     "Punkt auf 4858 m",
+     -33.3605,
+     -69.747,
+     4858
+    ],
+    [
+     "Punkt auf 5164 m",
+     -33.3618,
+     -69.752,
+     5164
+    ],
+    [
+     "Einstieg der Rinne",
+     -33.3618,
+     -69.7555,
+     5437
+    ],
+    [
+     "Punkt auf 5724 m",
+     -33.3612,
+     -69.759,
+     5724
+    ],
+    [
+     "Rucksackfund um 6100",
+     -33.3604,
+     -69.762,
+     6168
+    ],
+    [
+     "Punkt auf 6474 m",
+     -33.3596,
+     -69.7648,
+     6474
+    ],
+    [
+     "Punkt auf 6518 m",
+     -33.359,
+     -69.7675,
+     6518
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    5437,
+    6168
+   ]
+  },
+  "ROUTE_CERRO_TUPUNGATO_SOUTH_RIDGE": {
+   "punkte": [
+    [
+     "Fuß des Südgrats",
+     -33.385,
+     -69.7729,
+     5315
+    ],
+    [
+     "Punkt auf 5408 m",
+     -33.382,
+     -69.7728,
+     5408
+    ],
+    [
+     "Punkt auf 5538 m",
+     -33.377,
+     -69.7725,
+     5538
+    ],
+    [
+     "Südgrat Mitte",
+     -33.372,
+     -69.7722,
+     5745
+    ],
+    [
+     "Punkt auf 6010 m",
+     -33.367,
+     -69.772,
+     6010
+    ],
+    [
+     "Südgrat oben",
+     -33.363,
+     -69.7715,
+     6270
+    ],
+    [
+     "Gipfel Tupungato",
+     -33.35839,
+     -69.77037,
+     6568
+    ]
+   ],
+   "enden": [
+    5745,
+    6270
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lagen nach OpenStreetMap, Gelände und Satellitenbild gesetzt, Linien an den Flanken geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_TUPUNGATO_ARISTA_SURESTE_1980",
+   "abschnitt": "Südostgrat",
+   "setze": {
+    "baustein": "Firnhang"
+   },
+   "grund": "Die Linie sprang sonst im Zickzack auf Gratfelder neben der Rippe."
+  },
+  {
+   "route": "MM_NEU_TUPUNGATO_ARISTA_SURESTE_1980",
+   "abschnitt": "Gipfelgrat",
+   "setze": {
+    "baustein": "Firnhang"
+   },
+   "grund": "Die Linie sprang sonst im Zickzack auf Gratfelder neben der Rippe."
+  }
+ ],
+ "offen_punkte": [
+  "Gestein Andesit und Dazit, brüchig. Das ist aus der Recherche und dem Vulkanbau übernommen, eine geologische Karte wurde nicht benutzt.",
+  "Schneegrenze 4750 m ist der Vorschlag des Programms und nicht nachgeschlagen. Im Sommerbild liegt blankes Eis erst ab rund 5000 m.",
+  "Baumgrenze 2200 m und Gras bis 3700 m sind geschätzt. Im ganzen Stück wächst kein Wald, nur an den Vegas im Westen etwas Gras.",
+  "Satellitenbild aus dem Südsommer (Januar bis März), der Vorschlag des Programms waren Wintermonate mit geschlossener Schneedecke.",
+  "Gletscher. Gezeigt ist nur das helle Eis des Sommerbilds (43 km²). Das Gletscherarchiv nennt 126 km², der Rest sind schuttbedeckte Zungen und Blockgletscher, vor allem der große Tupungatogletscher im Osten. Sie sind in der Karte Geröll und Moräne.",
+  "Beide Normalwege. Portezuelo, El Hito, Piedra del Guanaco und Lager Argentinos stimmen mit der Landkarte überein. Der Grat bis 6000 m folgt dem Weg der Landkarte, darüber ist die Linie nach dem Gelände gelegt.",
+  "Argentinischer Normalweg. Punta de Vacas und das Lager im Tupungatotal liegen weit nördlich außerhalb. Der Weg beginnt am Kartenrand im Tal nordöstlich des Portezuelo, die Linie im Tal ist geschätzt.",
+  "Chilenischer Weg. Er folgt den Wegen der Landkarte über El Hito auf den Nordgrat. Vega Perdices und Basis Penitentes liegen auf diesem Weg in der Höhe der Recherche, ihre genaue Lage ist geschätzt.",
+  "Portezuelo del Tupungato. Die Höhendaten zeigen 4709 m, Landkarte und Recherche nennen 4764 m.",
+  "Cumbre Norte ist in den 30 m Höhen 6546 m statt 6565 m, nicht angehoben.",
+  "Ostgletscher und Rippe 1975. Der Sattel ist die Abra del Fraile der Landkarte (4707 m). Das Basislager liegt geschätzt östlich davon, die Recherche hatte es westlich des Sattels. Die Rippe ist der Felssporn, der vom Gipfel nach Südosten und dann nach Osten zieht und die Ostwand vom Südostgletscher trennt. Lager 5180 und Biwak 6265 liegen dort in passender Höhe. Die Recherche hatte die Route auf dem Ostnordostgrat nördlich der Ostwand.",
+  "Ostwand 1985. Nur der Name Südostrinne ist belegt. Die Linie liegt geschätzt im südlichen Teil der Ostwand, der Einstieg im Kessel unter der Wand.",
+  "Südostgletscher 1977. Gelegt über die Zunge des Südgletschers, die nach Südosten abfließt, und über die Firnrampe in der Südostflanke. Verlauf geschätzt.",
+  "Südostgrat. Gelegt auf denselben Felssporn wie die Route von 1975, Zustieg von Süden. Ob der Südostgrat der Quellen dieser Sporn ist, ist nicht belegt.",
+  "Südgletscher 1963. Zustieg über die Zunge von Südosten, dann über die Hochfläche und die Firnrinne in der Südflanke. Verlauf geschätzt.",
+  "Südgrat. Keine Begehung belegt, einen ausgeprägten Südgrat gibt es im Gelände nicht. Die Linie liegt auf der Felsrippe westlich der Firnrinne in der Südflanke.",
+  "Die drei Routen von Süden und Südosten beginnen am selben geschätzten Basisplatz auf 4690 m an der Gletscherzunge.",
+  "Die Grenze ist ein Ring um alle Routen und Lager (182 km² statt 113 km² der Liste), mit Armen zum Refugio im Westen und zur Abra del Fraile im Osten."
+ ]
+}
