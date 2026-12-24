@@ -593,7 +593,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 43.2 Ogawayama, Yaneiwa (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Yaneiwa, 0, `recherche/massiv_156/NEU_Ogawayama_Yaneiwa.json`
+- [x] Yaneiwa, 0, `recherche/massiv_156/NEU_Ogawayama_Yaneiwa.json`
 
 ### Stück 163.1 Tasman Peninsula (1 Ziele, 5 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
