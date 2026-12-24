@@ -1,0 +1,199 @@
+{
+ "ziel": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
+ "name": "Shackleton Endurance Escape Recreation",
+ "start": {
+  "name": "Peggotty Bluff, King Haakon Bay",
+  "lat": -54.16,
+  "lon": -37.28
+ },
+ "ende": {
+  "name": "Walfangstation Stromness",
+  "lat": -54.16,
+  "lon": -36.71
+ },
+ "laenge_km": 36.0,
+ "wegpunkte": [
+  {
+   "name": "Peggotty Bluff, King Haakon Bay",
+   "lat": -54.16,
+   "lon": -37.28,
+   "z": 0,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Shackleton Gap und Aufstieg",
+   "lat": -54.13,
+   "lon": -37.23,
+   "z": 300,
+   "km": 5.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Trident-Grat",
+   "lat": -54.15,
+   "lon": -37.0,
+   "z": 750,
+   "km": 14.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Crean-Gletscher",
+   "lat": -54.14,
+   "lon": -36.9,
+   "z": 550,
+   "km": 21.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Fortuna-Gletscher",
+   "lat": -54.13,
+   "lon": -36.82,
+   "z": 500,
+   "km": 27.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Fortuna Bay",
+   "lat": -54.14,
+   "lon": -36.78,
+   "z": 0,
+   "km": 30.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Walfangstation Stromness",
+   "lat": -54.16,
+   "lon": -36.71,
+   "z": 0,
+   "km": 36.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "King Haakon Bay zum Gap",
+   "von_km": 0.0,
+   "bis_km": 5.0,
+   "boden": "Schnee",
+   "hoehe_von": 0,
+   "hoehe_bis": 300,
+   "gefahren": [
+    "Spalten",
+    "Fallwinde"
+   ]
+  },
+  {
+   "name": "Aufstieg zum Trident-Grat",
+   "von_km": 5.0,
+   "bis_km": 14.0,
+   "boden": "Gletscher",
+   "hoehe_von": 300,
+   "hoehe_bis": 750,
+   "gefahren": [
+    "Spalten",
+    "Whiteout",
+    "Sturm"
+   ]
+  },
+  {
+   "name": "Abstieg auf den Crean-Gletscher",
+   "von_km": 14.0,
+   "bis_km": 21.0,
+   "boden": "Gletscher",
+   "hoehe_von": 750,
+   "hoehe_bis": 550,
+   "gefahren": [
+    "Steilabstieg",
+    "Lawinen",
+    "Spalten"
+   ]
+  },
+  {
+   "name": "Crean- und Fortuna-Gletscher",
+   "von_km": 21.0,
+   "bis_km": 27.0,
+   "boden": "Gletscher",
+   "hoehe_von": 550,
+   "hoehe_bis": 500,
+   "gefahren": [
+    "Spalten",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Abstieg zur Fortuna Bay",
+   "von_km": 27.0,
+   "bis_km": 30.0,
+   "boden": "Geröll",
+   "hoehe_von": 500,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "steiler Abstieg",
+    "Nässe"
+   ]
+  },
+  {
+   "name": "Übergang nach Stromness",
+   "von_km": 30.0,
+   "bis_km": 36.0,
+   "boden": "Geröll",
+   "hoehe_von": 0,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Wasserfall",
+    "steile Hänge",
+    "Robben"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Original im Mai 1916, heute Oktober bis November und März (geschätzt)",
+  "temperatur": "geschätzt, minus 10 bis plus 5 Grad",
+  "wind": "plötzliche Stürme und Fallwinde, Böen über 120 km/h (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1916,
+   "wer": "Ernest Shackleton, Frank Worsley, Tom Crean, in rund 36 Stunden ohne Lager",
+   "quelle": "https://www.aurora-expeditions.com/blog/shackletons-crossing-following-in-the-footsteps-of-polar-history-with-tarn-pilkington"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 1916,
+   "wer": "Shackleton, Worsley, Crean, rund 36 Stunden, keine schnellere Zeit belegt",
+   "quelle": "https://www.aurora-expeditions.com/blog/shackletons-crossing-following-in-the-footsteps-of-polar-history-with-tarn-pilkington"
+  }
+ ],
+ "stand_1963": "Einmal gegangen, 1916. Duncan Carse vermaß die Insel in den 1950er Jahren und fotografierte die Gletscher (Oktober 1956). Eine volle Wiederholung der Linie vor 1963 ist nicht belegt.",
+ "anreise": {
+  "wie": "Anreise nur mit dem Schiff, 1963 über die Falklandinseln nach Grytviken (dort bis in die 1960er Jahre Walfang, geschätzt), Landung in King Haakon Bay. Das Original kam im Rettungsboot James Caird von Elephant Island.",
+  "ab_jahr": null,
+  "erlaubnis": "Heute Genehmigung der Regierung von Südgeorgien, 1963 Verwaltung durch die britischen Falkland Dependencies (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "Walfangstation Stromness (heute verfallen)",
+   "baujahr": 1912,
+   "lat": -54.16,
+   "lon": -36.71
+  },
+  {
+   "name": "Grytviken (Station und Hafen)",
+   "baujahr": 1904,
+   "lat": -54.28,
+   "lon": -36.51
+  }
+ ],
+ "varianten": "Zusammen mit der Bootsfahrt ab Elephant Island (laut P331 nur Anreise). Kurzer Schlussteil Fortuna Bay bis Stromness, rund 6 km, als Ausflug.",
+ "quellen": [
+  "https://www.aurora-expeditions.com/blog/shackletons-crossing-following-in-the-footsteps-of-polar-history-with-tarn-pilkington",
+  "https://exumguides.com/repeating-shackletons-route-across-south-georgia/",
+  "https://gov.gs/wp-content/uploads/2022/11/2016-Shackleton-Legacy-Report.pdf",
+  "https://www.travelphotographyguru.com/travel-blogs/photographing-south-georgia-island",
+  "https://www.secretatlas.com/handbook/south-georgia/shackletons-hike",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Koordinaten, Höhen und Abschnittslängen geschätzt. Länge 36 km, Quellen nennen 35 bis 50 km. Baujahre der Stationen aus Allgemeinwissen. Kein Winter- oder Alleinrekord. Erste geführte Wiederholung laut Anbieter im November 2000, frühere private Wiederholungen nicht geprüft."
+}
