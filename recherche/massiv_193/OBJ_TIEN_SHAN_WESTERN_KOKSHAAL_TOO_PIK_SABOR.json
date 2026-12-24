@@ -1,0 +1,1596 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_WESTERN_KOKSHAAL_TOO_PIK_SABOR",
+ "name": "Pik Sabor (Verniy)",
+ "hoehe": 5250,
+ "lat": 41.04083,
+ "lon": 77.35556,
+ "gestein": [
+  {
+   "was": "Nordwestwand",
+   "gestein": "Kompakter Granit",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 2022 auf dem östlichen Kyzyl-Asker-Gletscher",
+   "lat": 41.056,
+   "lon": 77.3505,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 2022",
+   "lat": 41.101,
+   "lon": 77.336,
+   "z": 3800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Unbekannten Soldaten",
+   "lat": 41.0392,
+   "lon": 77.359,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel",
+   "lat": 41.04278,
+   "lon": 77.35528,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-5250m-north-summit-cztery-pory-roku/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Verniy (Pik Sabor)",
+   "lat": 41.04083,
+   "lon": 77.35556,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_PIK_SABOR_WSW_RIB_FIRST_ASCENT_ROUTE",
+   "name": "West-Südwest-Rippe (1985 gemeldet)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Mannschaft Kasbek Walijew (nach American Alpine Journal 2005)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Big-Wall-Route, Grad unbekannt",
+   "grad_uiaa": "VI (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kleiner Gletscher westlich unter der Rippe",
+     "lat": 41.03944,
+     "lon": 77.35028,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippe",
+     "lat": 41.03917,
+     "lon": 77.35139,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rippe",
+     "lat": 41.03944,
+     "lon": 77.35306,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Rippenfuß",
+     "von_z": 4550,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    },
+    {
+     "name": "West-Südwest-Rippe als Wandklettern",
+     "von_z": 4700,
+     "bis_z": 5250,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/",
+    "https://summitx.info/en/articles/64778534"
+   ],
+   "offen": "Nur die Seite ist belegt. Linie, Höhen und Schwierigkeit geschätzt. Widerspruch: Eine sowjetische Akte und das BMC nennen die Route von 1988 als erste Besteigung.",
+   "gesucht": [
+    "Pik Sabor 4850 Western Kokshaal-Too WSW rib first ascent 1985 north ridge",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/ (Rippe 1985)",
+    "Пик Верный 4850 Западный Кокшаал-Тоо стена маршрут категория первопрохождение"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_NORDWESTPFEILER_SUEDGRAT_1988",
+   "name": "Nordwestpfeiler und Südgrat (1988)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Wladimir Tugalew, Wiktor Sapjaty, Jewgeni Karpow, Alexei Iwanow, 28. bis 30. Juli 1988",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 5A bis 5B (vorgeschlagen), 916 m Höhe, 1028 m Länge",
+   "grad_uiaa": "VI+, A1 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher unter der Nordwestwand",
+     "lat": 41.04444,
+     "lon": 77.35139,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Pfeiler",
+     "lat": 41.04167,
+     "lon": 77.35167,
+     "z": 4530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Pfeilerzone",
+     "lat": 41.03944,
+     "lon": 77.35222,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": 41.03833,
+     "lon": 77.35667,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4430,
+     "bis_z": 4530,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778534"
+    },
+    {
+     "name": "Steiler Pfeilerteil, Abschnitt 6 mit 83 Grad",
+     "von_z": 4530,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 83,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778534"
+    },
+    {
+     "name": "Ausstieg zum Sattel, 5er und 6er Gelände, mittlere Neigung 71 Grad",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 71,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778534"
+    },
+    {
+     "name": "Südgrat zum Gipfel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64778534",
+    "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+   ],
+   "offen": "Zahlen zu Länge, Neigung und Haken aus der Akte, Lage am Berg geschätzt. Die Akte nennt für den Berg 4850 m (alte Karte); spätere Messungen etwa 5250 m.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64778534 (Pfeiler 1988)",
+    "Seite geöffnet https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too (Nordwestwand und Südgrat 1988)",
+    "Пик Верный 4850 Западный Кокшаал-Тоо стена маршрут категория первопрохождение"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_PIK_SABOR_NORTH_RIDGE_REPEAT_LINE",
+   "name": "Nordgrat (Schotten 2002, 2004 wiederholt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Neal Crampton, Blair Fyffe, 10. und 11. August 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, schottisch 6, 600 bis 800 m",
+   "grad_uiaa": "V+, Mixed M5",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Nordgrat",
+     "lat": 41.04972,
+     "lon": 77.35722,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 41.04944,
+     "lon": 77.36028,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grataufschwung",
+     "lat": 41.04694,
+     "lon": 77.35889,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Gratstufe",
+     "lat": 41.04472,
+     "lon": 77.3575,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 41.04278,
+     "lon": 77.35528,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.de/news/scottish-kyzyl-asker-exp-report-40358.html"
+    },
+    {
+     "name": "Unterer Grat, kombiniertes Gelände",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    },
+    {
+     "name": "Grataufschwung bis schottisch 6",
+     "von_z": 4750,
+     "bis_z": 4900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    },
+    {
+     "name": "Oberer Grat, meist kombiniert bis M5",
+     "von_z": 4900,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    },
+    {
+     "name": "Gratstück zum Hauptgipfel",
+     "von_z": 5150,
+     "bis_z": 5250,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-5250m-north-summit-cztery-pory-roku/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/",
+    "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too",
+    "https://www.climbing.de/news/scottish-kyzyl-asker-exp-report-40358.html"
+   ],
+   "offen": "Höhen und Lage der Gratstufen geschätzt. Längen schwanken je Quelle (500 bis 800 m). Die Briten nannten den Berg Pik Sabor beziehungsweise Cathedral Peak.",
+   "gesucht": [
+    "Fyffe Crampton 2002 north ridge Pik Sabor Vernyi first ascent Scottish 6 Kyzyl Asker glacier",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/ (Nordgrat)",
+    "Seite geöffnet https://www.climbing.de/news/scottish-kyzyl-asker-exp-report-40358.html (Nordgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_PIK_SABOR_2004_NEW_ROUTE_ATTEMPT",
+   "name": "Westwand, französischer Versuch (2004)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Guillaume Baillargé, Manu Pellissier, François Savary",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F5c, A2, Umkehr etwa auf halber Höhe der 700-m-Wand",
+   "grad_uiaa": "VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand",
+     "lat": 41.04333,
+     "lon": 77.35194,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile",
+     "lat": 41.04167,
+     "lon": 77.3525,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt etwa auf halber Höhe",
+     "lat": 41.04139,
+     "lon": 77.35333,
+     "z": 4820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4290,
+     "bis_z": 4450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    },
+    {
+     "name": "Etwa 7 Seillängen fixiert (150 m), nasse oder vereiste Risse",
+     "von_z": 4450,
+     "bis_z": 4600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    },
+    {
+     "name": "Weiter mit Portaledge bis F5c und A2",
+     "von_z": 4600,
+     "bis_z": 4820,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/",
+    "https://alpinist.com/?p=57594"
+   ],
+   "offen": "Lage in der Wand geschätzt. Pellissier berichtet bei Alpinist von 7 fixierten Seillängen und 4 weiteren bis A2 und 5c.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-kyrgyzstan-tien-shan-western-kikshaal-too-pik-sabor-new-route-attempt-and-repeat-of-north-ridge/ (Versuch Westwand)",
+    "Seite geöffnet https://alpinist.com/?p=57594 (Versuch Westwand)",
+    "Pellissier Savary Baillargé 2004 Kyrghizstan face ouest Pik Sabor 4850 GMHM expédition",
+    "Manu Pellissier Kyzyl Asker 2004 tentative face ouest Sabor portaledge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_NORDWESTWAND_BANDALET_2009",
+   "name": "Nordwestwand rechts der großen Verschneidung (2009)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Nikolai Bandalet, Dmitri Golowtschenko, Alexander Malachowski, Sergei Michailow, Sergei Nilow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B (auch 6A), 700 bis 750 m, vier Tage",
+   "grad_uiaa": "VIII-, A2 (geschätzt)",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": 41.04389,
+     "lon": 77.35306,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 41.04306,
+     "lon": 77.35361,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 41.04194,
+     "lon": 77.35389,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4290,
+     "bis_z": 4520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4520,
+     "bis_z": 4700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    },
+    {
+     "name": "Steile Granitwand",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/"
+    },
+    {
+     "name": "Ausstieg und Gipfelgrat",
+     "von_z": 4950,
+     "bis_z": 5250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/",
+    "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/",
+    "https://americanalpineclub.org/publications/aaj/pik-vernyi-5250m-north-summit-cztery-pory-roku/"
+   ],
+   "offen": "Lage rechts der großen Verschneidung belegt, Höhen und Schwierigkeit je Abschnitt geschätzt.",
+   "gesucht": [
+    "Pik Vernyi northwest face 2009 Bandalet Golovchenko Malakhovsky AAJ 2010 new route 750m 6B",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/ (Route 2009)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/ (Route 2009)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_NO_SHACHLIK_2010",
+   "name": "No Shachlik, Nordwestwand links (2010)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Maria Gal, Julien Christe, Alexandre Gal, Jérôme Gottofrey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "23 Seillängen, VI 6c A3 M6, etwa 900 m",
+   "grad_uiaa": "VIII, A3, Mixed M6",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Wandfuß",
+     "lat": 41.04472,
+     "lon": 77.35389,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portaledge nach Seillänge 6",
+     "lat": 41.04472,
+     "lon": 77.35444,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager in der großen Tafoni nach Seillänge 13",
+     "lat": 41.04389,
+     "lon": 77.35444,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 41.04278,
+     "lon": 77.35528,
+     "z": 5150,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4290,
+     "bis_z": 4520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/"
+    },
+    {
+     "name": "Seillängen 1 bis 6",
+     "von_z": 4520,
+     "bis_z": 4700,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/"
+    },
+    {
+     "name": "Seillängen 7 bis 13, Seillänge 11 mit M4",
+     "von_z": 4700,
+     "bis_z": 4880,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/"
+    },
+    {
+     "name": "Seillängen 14 bis 23, Seillänge 21 mit A1 und M6",
+     "von_z": 4880,
+     "bis_z": 5150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/",
+    "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+   ],
+   "offen": "Endet laut BMC am Nordgipfel. Lage der Seillängen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/pik-vernyi-ca-5250m-northwest-face-no-shachlik/ (No Shachlik)",
+    "Seite geöffnet https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too (No Shachlik)",
+    "Pik Vernyi northwest face 2009 Bandalet Golovchenko Malakhovsky AAJ 2010 new route 750m 6B"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_CZTERY_PORY_ROKU_2011",
+   "name": "Cztery Pory Roku, Nordwand zum Nordgipfel (2011)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Michel Krol, Andrzej Sokołowski, 13. und 14. August 2011",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M8- (ein Ruhepunkt), WI5, UIAA IV+, 700 m",
+   "grad_uiaa": "Eis WI5, Mixed M8-",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "M8-",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter den Eisrinnen",
+     "lat": 41.04694,
+     "lon": 77.35528,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Eisfeld",
+     "lat": 41.04583,
+     "lon": 77.35528,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem zweiten Eisfeld",
+     "lat": 41.04444,
+     "lon": 77.3575,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 41.04417,
+     "lon": 77.35667,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 41.04278,
+     "lon": 77.35528,
+     "z": 5150,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4290,
+     "bis_z": 4480,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    },
+    {
+     "name": "Zwei Seillängen WI4+ und Eisfeld",
+     "von_z": 4480,
+     "bis_z": 4680,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    },
+    {
+     "name": "WI5 M7, M6, off-width und vier Seillängen WI4 bis WI5",
+     "von_z": 4680,
+     "bis_z": 4880,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    },
+    {
+     "name": "Leichter M4 und IV+ nach links zum Nordgrat",
+     "von_z": 4880,
+     "bis_z": 5000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    },
+    {
+     "name": "Oberer Teil der britischen Route zum Nordgipfel",
+     "von_z": 5000,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-vernyi-5250m-north-summit-cztery-pory-roku/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too",
+    "https://americanalpineclub.org/publications/aaj/pik-vernyi-5250m-north-summit-cztery-pory-roku/"
+   ],
+   "offen": "Endet am Nordgipfel, etwa eine halbe Stunde vor dem Hauptgipfel. 2009 erster Versuch mit anderem Einstieg. Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too (Polenroute, Seillängen)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/pik-vernyi-5250m-north-summit-cztery-pory-roku/ (Polenroute)",
+    "Pik Vernyi northwest face 2009 Bandalet Golovchenko Malakhovsky AAJ 2010 new route 750m 6B"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_SLOWAKENROUTE_2021",
+   "name": "Nordwestwand links der Polenroute (2021)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2021,
+   "erstbegeher": "Lukáš Bulla, Marek Radovský, Juraj Švingál",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "650 m, WI5, M7-",
+   "grad_uiaa": "Eis WI5, Mixed M7-",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M7-",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß links",
+     "lat": 41.04861,
+     "lon": 77.35639,
+     "z": 4470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 41.04694,
+     "lon": 77.35639,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des markanten Turms",
+     "lat": 41.045,
+     "lon": 77.35806,
+     "z": 4850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4290,
+     "bis_z": 4470,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216502.pdf"
+    },
+    {
+     "name": "Eis und kombiniertes Gelände",
+     "von_z": 4470,
+     "bis_z": 4700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216502.pdf"
+    },
+    {
+     "name": "Kombinierte Seillängen bis M7- zum Turm",
+     "von_z": 4700,
+     "bis_z": 4850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216502.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216502.pdf"
+   ],
+   "offen": "Nur die Seite ist belegt. Endet unter dem markantesten Turm. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216502.pdf (Slowakenroute)",
+    "Pik Vernyi 2021 Bulla Radovsky Svingal northwest face new route 650m WI5 M7",
+    "Pik Vernyi northwest face 2009 Bandalet Golovchenko Malakhovsky AAJ 2010 new route 750m 6B"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_NORDWESTWAND_KASACHEN_2022",
+   "name": "Nordwestwand, linke Wand der großen Verschneidung (2022)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2022,
+   "erstbegeher": "Maxim Ten (Leiter), Roman Schesternin, Leonid Krupa, Sakirschan Abduraimow, Stanislaw Lainopulo, Trainer Artjom Skopin und Wjatscheslaw Titow, 15. bis 21. Juli 2022",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B, 1670 m, Wand 705 m, VI A3+",
+   "grad_uiaa": "VII, A3+",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Mitte",
+     "lat": 41.04333,
+     "lon": 77.3525,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Wandlager",
+     "lat": 41.04222,
+     "lon": 77.35306,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin in Wandmitte",
+     "lat": 41.04278,
+     "lon": 77.35389,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg",
+     "lat": 41.04222,
+     "lon": 77.35417,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Randkluft, vier Seillängen Eis 40 bis 55 Grad",
+     "von_z": 4290,
+     "bis_z": 4520,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    },
+    {
+     "name": "Steile Anfangsseillängen mit VI A2 bis A2+, bis 110 Grad",
+     "von_z": 4520,
+     "bis_z": 4650,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    },
+    {
+     "name": "Überhängende Wand VI A2 bis A3, vereister Kamin",
+     "von_z": 4650,
+     "bis_z": 4850,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    },
+    {
+     "name": "Obere Wand bis A3+, dann Ausstieg",
+     "von_z": 4850,
+     "bis_z": 5050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    },
+    {
+     "name": "Schnee- und Eisgrat, etwa 700 m Länge, II bis IV",
+     "von_z": 5050,
+     "bis_z": 5250,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf",
+    "https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/"
+   ],
+   "offen": "Seillängen im Bericht maschinell übersetzt und verrutscht, daher in Blöcken zusammengefasst. Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf (Nordwestwand 2022)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/verniy-peak-northwest-face-new-route/ (Nordwestwand 2022)",
+    "Pik Vernyi northwest face 2009 Bandalet Golovchenko Malakhovsky AAJ 2010 new route 750m 6B"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_EISRINNE_VERSUCH_2024",
+   "name": "Eisrinne rechts in der Westwand, Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2024,
+   "erstbegeher": "Grigori Tschschukin, Maxim Popow, Jewgeni Murin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8 Seillängen, etwa 400 m von 800 m",
+   "grad_uiaa": "Eis WI5 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager auf dem östlichen Kyzyl-Asker-Gletscher",
+     "lat": 41.05583,
+     "lon": 77.35028,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts außen",
+     "lat": 41.04083,
+     "lon": 77.35139,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 41.04028,
+     "lon": 77.3525,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt nach acht Seillängen",
+     "lat": 41.04,
+     "lon": 77.35306,
+     "z": 4900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4290,
+     "bis_z": 4520,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217229-1756568296.pdf"
+    },
+    {
+     "name": "Untere Seillängen der Eisrinne",
+     "von_z": 4520,
+     "bis_z": 4700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217229-1756568296.pdf"
+    },
+    {
+     "name": "Steiles Wassereis, Umkehr im Spindrift",
+     "von_z": 4700,
+     "bis_z": 4900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217229-1756568296.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217229-1756568296.pdf"
+   ],
+   "offen": "Das Jahr steht nicht auf der Seite; aus dem Erscheinungsjahr 2025 geschlossen. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/articles/aaj-13201217229-1756568296.pdf (Versuch Eisrinne)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: wie 1988",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "wie 1988",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 5A",
+   "grad_uiaa": "VI+, A1 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher unter der Nordwestwand",
+     "lat": 41.04444,
+     "lon": 77.35139,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Pfeiler",
+     "lat": 41.04167,
+     "lon": 77.35167,
+     "z": 4530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Pfeilerzone",
+     "lat": 41.03944,
+     "lon": 77.35222,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": 41.03833,
+     "lon": 77.35667,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4430,
+     "bis_z": 4530,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778534"
+    },
+    {
+     "name": "Steiler Pfeilerteil, Abschnitt 6 mit 83 Grad",
+     "von_z": 4530,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 83,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778534"
+    },
+    {
+     "name": "Ausstieg zum Sattel, 5er und 6er Gelände, mittlere Neigung 71 Grad",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 71,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778534"
+    },
+    {
+     "name": "Südgrat zum Gipfel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too",
+    "https://summitx.info/en/articles/64778534"
+   ],
+   "offen": "Niedrigste bekannte Bewertung aller Routen.",
+   "gesucht": [
+    "Seite geöffnet https://services.thebmc.co.uk/poles-climb-hard-mixed-line-in-western-kokshaal-too (leichtester Weg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_PIK_SABOR_NORDWESTPFEILER_SUEDGRAT_1988"
+  },
+  {
+   "id": "MM_NEU_PIK_SABOR_ABSTIEG",
+   "name": "Abstieg nach Osten zum Gletscher unter dem Unbekannten Soldaten",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2022,
+   "erstbegeher": "Kasachische Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abstieg mit Seil",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Unbekannten Soldaten",
+     "lat": 41.04444,
+     "lon": 77.3625,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Abseilstrecke",
+     "lat": 41.04056,
+     "lon": 77.36,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Abseiler am Schneehang",
+     "lat": 41.03972,
+     "lon": 77.35778,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Verniy",
+     "lat": 41.04083,
+     "lon": 77.35556,
+     "z": 5250,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisbruch hinab zum Lager",
+     "von_z": 4780,
+     "bis_z": 4880,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    },
+    {
+     "name": "Etwa sechs Eisabseiler (300 bis 350 m Seil)",
+     "von_z": 4880,
+     "bis_z": 5050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf",
+     "abseilen": true,
+     "hoehe_m": 170
+    },
+    {
+     "name": "Rund 300 m Schnee- und Eishang nach Osten",
+     "von_z": 5050,
+     "bis_z": 5250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf"
+   ],
+   "offen": "Empfehlung der Kasachen. Höhen geschätzt. Alternative: entlang des Nordgrats mit schrägen Abseilern.",
+   "gesucht": [
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/articles/aaj-13201217230-1756569299.pdf (Abstieg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
