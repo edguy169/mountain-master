@@ -4,7 +4,7 @@ Bisher klettert man am King Swing Feld für Feld durch glatten Fels. Neu ist ein
 
 - **Wann es geht.** Fester Stand, Wand mindestens 60 Grad steil, höchstens 30 m seitlich und tiefer als der Stand liegt ein Riss, ein Band oder ein Absatz.
 - **Ablauf.** Ablassen 20 Minuten wie eine Seillänge Abseilen (P125). Dann Versuche, je 10 Minuten und Kraft wie eine Kletterstelle.
-- **Chance.** Normale Tabelle für eine Stelle (P44) mit Fels. Bis 10 m zählt das Pendel als Wert 4, bis 20 m als 5, bis 30 m als 6. Statt eines Sturzes schlägt man an und verletzt sich wie bei einem Sturz ins Seil.
+- **Chance.** Normale Tabelle für eine Stelle (P44) mit Fels. Bis 10 m zählt das Pendel als Wert 3, bis 20 m als 4, bis 30 m als 5 (geändert um 23:07 Uhr, vorher 4, 5, 6). Statt eines Sturzes schlägt man an und verletzt sich wie bei einem Sturz ins Seil.
 - **Die anderen** lassen sich danach am Seil hinüber, je 20 Minuten, ohne Versuch.
 - **Nicht frei** (P47, P126). Bohrhaken braucht es keine.
 - **Rückweg.** Nur mit hängen gelassenem Seil. Sonst drüben weiter hinauf oder abseilen.
