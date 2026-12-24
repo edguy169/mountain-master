@@ -89,7 +89,47 @@ def laden_kg(nr):
     lo,la=TI.transform(x0+(c[:,0]+.5)*res,y1-(c[:,1]+.5)*res);json.dump(dict(regel='Umgebung der fünf Felsen (rund 100 m um jeden Fels) und die Wege dazwischen. Im Klettergarten gibt es keine Grenze im Tal.',km2=round(float((dom==1).sum())*res*res/1e6,2),linie=[[round(float(a),5),round(float(b),5),int(round(float(z[int(q),int(p)])))] for a,b,(p,q) in zip(la,lo,c)]),open(A+'grenze.json','w'));print('Randlinie',len(c),'Punkte',flush=True)
     del z,dom,E_
     if not os.path.exists(A+'bild.npy'):
-        rb=K['bild_res'];zb=from_origin(x0,y1,rb,rb);info={};b=d.bild(*B,K['epsg'],zb,(int(h*res//rb),int(w*res//rb)),monate=K['bild_monate'],info=info);np.save(A+'bild.npy',b);json.dump(info,open(A+'bild.json','w'),default=str);print('Bild',b.shape,b.dtype,flush=True)
+        rb=K['bild_res'];zb=from_origin(x0,y1,rb,rb);info={};fb=(int(h*res//rb),int(w*res//rb));b=d.bild(*B,K['epsg'],zb,fb,monate=K['bild_monate'],info=info)
+        leer=b.sum(2)<=0
+        if leer.mean()>.01:      # die Karte liegt auf zwei Bahnen des Satelliten: für den leeren Teil noch einmal eigens suchen
+            import requests
+            ii,jj=np.nonzero(leer);k_=int(np.argmin(np.abs(jj-np.percentile(jj,10))+np.abs(ii-np.median(ii))));lo_,la_=TI.transform(x0+jj[k_]*rb,y1-ii[k_]*rb);q=requests.post('https://earth-search.aws.element84.com/v1/search',json=dict(collections=['sentinel-2-l2a'],intersects=dict(type='Point',coordinates=[lo_,la_]),datetime='2019-01-01T00:00:00Z/2026-10-31T00:00:00Z',limit=100,sortby=[dict(field='properties.eo:cloud_cover',direction='asc')],query={'eo:cloud_cover':{'lt':20}}),timeout=90).json()['features'];tage=[];S2=[]
+            for x in q:
+                g_=x['properties']['datetime'][:10]
+                if int(g_[5:7]) in K['bild_monate'] and g_ not in tage:tage.append(g_)
+            for g_ in tage[:4]:
+                i2={}
+                try:S2.append(d.bild(*B,K['epsg'],zb,fb,zeit=g_+'/'+g_,info=i2,wolken=30));info['aufnahmen']+=i2.get('aufnahmen',[])
+                except RuntimeError as e_:print('Bild',g_,repr(e_)[:80])
+            S2=np.stack(S2);S2[S2<=0]=np.nan;b2=np.nan_to_num(np.nanmedian(S2,0));ok=(~leer)&(b2.sum(2)>0)
+            for c_ in range(3):b2[...,c_]*=np.median(b[ok][:,c_])/np.median(b2[ok][:,c_])      # Helligkeit an die erste Bahn angleichen
+            k_=leer&(b2.sum(2)>0);b[k_]=b2[k_];leer&=~k_;print('Bild, leerer Teil danach %.3f'%leer.mean(),flush=True)
+        info['datum']='2019 bis 2026, Juni bis September';np.save(A+'bild.npy',b);json.dump(info,open(A+'bild.json','w'),default=str);print('Bild',b.shape,b.dtype,flush=True)
+    if not os.path.exists(A+'boden.json'):      # was wächst dort: Umrisse von Wald, Wiese und Fels aus OpenStreetMap. Zehn Meter je Bildpunkt sind für ein Stück von 200 m zu grob
+        import requests,xml.etree.ElementTree as ET
+        O=[]
+        for f,l in zip(K['felsen'],F):
+            r=f['umkreis_m']+30;e=[TI.transform(x,y) for x in (l[:,0].min()-r,l[:,0].max()+r) for y in (l[:,1].min()-r,l[:,1].max()+r)];X=ET.fromstring(requests.get('https://api.openstreetmap.org/api/0.6/map',params=dict(bbox='%f,%f,%f,%f'%(min(v[0] for v in e),min(v[1] for v in e),max(v[0] for v in e),max(v[1] for v in e))),headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120).content);N={q.get('id'):(float(q.get('lat')),float(q.get('lon'))) for q in X.findall('node')};WY={q.get('id'):[N[a_.get('ref')] for a_ in q.findall('nd') if a_.get('ref') in N] for q in X.findall('way')}
+            def art(t):
+                v=(t.get('landuse'),t.get('natural'));return 'Wald' if v[0]=='forest' or v[1] in('wood','scrub') else 'Wiese' if v[0] in('meadow','grass','farmland','farmyard') or v[1] in('grassland','heath') else 'Fels' if v[1] in('bare_rock','rock') else None
+            for q in X.findall('way'):
+                t={a_.get('k'):a_.get('v') for a_ in q.findall('tag')};k_=art(t)
+                if k_ and len(WY[q.get('id')])>3:O.append(dict(art=k_,linien=[WY[q.get('id')]],fels=f['kurz']))
+            for q in X.findall('relation'):
+                t={a_.get('k'):a_.get('v') for a_ in q.findall('tag')};k_=art(t)
+                if k_:O.append(dict(art=k_,relation=q.get('id'),linien=[],fels=f['kurz']))
+        for o in O:
+            if 'relation' in o:      # große Waldflächen sind Relationen, ihre Ränder einzeln holen
+                X=ET.fromstring(requests.get('https://api.openstreetmap.org/api/0.6/relation/%s/full'%o['relation'],headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120).content);N={q.get('id'):(float(q.get('lat')),float(q.get('lon'))) for q in X.findall('node')};WY={q.get('id'):[a_.get('ref') for a_ in q.findall('nd')] for q in X.findall('way')};R=[WY[m.get('ref')] for q in X.findall('relation') if q.get('id')==o['relation'] for m in q.findall('member') if m.get('type')=='way' and m.get('ref') in WY];ring=[]
+                while R:      # Stücke zu geschlossenen Ringen verbinden
+                    c_=R.pop(0)
+                    while c_[0]!=c_[-1]:
+                        k_=next((i for i,x in enumerate(R) if x[0]==c_[-1] or x[-1]==c_[-1]),None)
+                        if k_ is None:break
+                        x=R.pop(k_);c_=c_+(x[1:] if x[0]==c_[-1] else x[::-1][1:])
+                    ring.append([N[i] for i in c_ if i in N])
+                o['linien']=ring;time.sleep(.5)
+        json.dump(O,open(A+'boden.json','w'));print('Boden aus OpenStreetMap',[(o['art'],o['fels'],len(o['linien'])) for o in O],flush=True)
     if not os.path.exists(A+'osm.json'):
         O=dict(punkte=[],wege=[],wasser_flaechen=[],wasser_linien=[])
         for f,l in zip(K['felsen'],F):
@@ -162,7 +202,7 @@ def wand(s,W,wi):
     import bau as BA
     sm=np.broadcast_to(ss_[None],g.shape).astype('f4');riss=BA.rausch(sm/9.,ZZ/5.,48+wi)*.6+BA.rausch(sm/21.,ZZ/3.,57+wi)*.4      # Kalk: Löcher und waagerechte Bänder, geschätzt
     w=dict(name=W['name'],kurz=W['kurz'],W=W,nu=nu,nv=nv,ds=float(ss[1]-ss[0]),dh=DH,h0=float(hh[0]),s0=float(ss_[0]),g=g,Z=ZZ,WT=WT,B=B,nn=n,steil=st,form=tief,riss=riss,grat=np.zeros(g.shape,bool),gest=np.zeros(g.shape,'u1'),fest=np.full(g.shape,s.K['gestein']['fest'],'u1'),sm=sm,wi=wi,zu=zu,fest_form=True)
-    lage(s,w,WT);nu_=np.stack([n[:,0],-n[:,1]],1);w['nor']=nu_.astype('f4');felder_teilen(s,w);return w
+    lage(s,w,WT);nu_=np.stack([n[:,0],-n[:,1]],1);w['nor']=nu_.astype('f4');bl=W['blick'] if 'blick' in W else int(round(math.degrees(math.atan2(n[:,0].sum(),n[:,1].sum()))))%360;W['ansichten']=[dict(name=W['name'],blick_grad=bl,s=[round(float(ss_[0]),1),round(float(ss_[-1]),1)])];felder_teilen(s,w);return w
 def lage(s,w,WT):
     """Punkte im Raster der Karte (x nach Osten, y nach Süden) aus der Tiefe je Säule"""
     a=s.aff;X=w['B'][None,:,0]+w['nn'][None,:,0]*WT;Y=w['B'][None,:,1]+w['nn'][None,:,1]*WT;w['X']=(((X-a[2])/a[0]-.5)*s.res).astype('f4');w['Y']=(((Y-a[5])/a[4]-.5)*s.res).astype('f4');w['X'][~w['g']]=np.nan;w['Y'][~w['g']]=np.nan
@@ -220,7 +260,7 @@ def felder_teilen(s,w):
     start=(list(ecken),list(reihen),list(name));namen_r=[r['name'] for r in ro];fest_r={r['name'] for r in ro if r.get('reihen')}
     def preis(v,S,mehr):return 8*v.sum()+(20*(v>0).sum())*(1 if mehr else 0)+sum((lambda d_:.3*d_+.12*max(d_-3,0)**2)(abs(x['mitte']-c[namen_r.index(x['name'])])) for x in S if x['name'])+sum(.8*max(0,x['breite']-13)+1.2*max(0,x['hoehe']/x['zahl']-9.5) for x in S)-1.*len(v)
     import hashlib
-    merk=os.path.join(s.A,'streifen_%s_%s.pkl'%(w['kurz'],hashlib.md5((json.dumps({k:W[k] for k in W if not k.startswith('_')},sort_keys=True)+open(os.path.join(H,'klettergarten.py'),encoding='utf8').read().split('def felder_teilen')[1].split('def bau_rausch')[0]).encode()+np.nan_to_num(w['X']).tobytes()).hexdigest()[:10]))
+    merk=os.path.join(s.A,'streifen_%s_%s.pkl'%(w['kurz'],hashlib.md5((json.dumps({k:W[k] for k in W if not k.startswith('_') and k!='ansichten'},sort_keys=True)+open(os.path.join(H,'klettergarten.py'),encoding='utf8').read().split('def felder_teilen')[1].split('def bau_rausch')[0]).encode()+np.nan_to_num(w['X']).tobytes()).hexdigest()[:10]))
     if W.get('suche') and os.path.exists(merk):ecken,reihen,name=pickle.load(open(merk,'rb'));lab,S=bilden(ecken,reihen);v,M=not_(lab,S)
     elif W.get('suche'):      # kurze Wände: viele Zufallsschritte mit festem Startwert, möglichst viele Felder, die alle die Formregel halten
         z=np.random.default_rng(W['suche_start'] if 'suche_start' in W else 5);jetzt=(preis(v,S,True),ecken,reihen,name,lab,S,v,M);gut_=jetzt;NZ=int(W['suche'])

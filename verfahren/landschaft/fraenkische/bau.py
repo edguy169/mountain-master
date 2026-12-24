@@ -74,6 +74,13 @@ class Massiv:
             veg=exg>.03;bo[veg&(hell<np.percentile(hell[veg],60) if veg.any() else False)]=3;bo[veg&(bo==0)]=2;bo[(~veg)&(s.steil>25)&(s.steil<38)&(hell<np.percentile(hell,50))]=1
             bo[s.steil>45]=0;bo=cv2.medianBlur(bo,5);s.bild=b
         else:s.bild=None;hell=np.zeros(z.shape,'f4')
+        if os.path.exists(s.A+'boden.json'):      # Klettergarten: Wald und Wiese aus den Umrissen von OpenStreetMap, das Satellitenbild ist für 200 m zu grob
+            bo[bo==2]=3;ug=np.full(z.shape,255,'u1')
+            for art_,nr_ in (('Wiese',2),('Wald',3),('Fels',0)):
+                for q_ in json.load(open(s.A+'boden.json')):
+                    if q_['art']!=art_:continue
+                    m_=np.zeros(z.shape,'u1');cv2.fillPoly(m_,[np.array([[x_/res,y_/res] for x_,y_ in (s.lokal(la,lo) for la,lo in l_)]).round().clip(-30000,30000).astype(np.int32).reshape(-1,1,2) for l_ in q_['linien'] if len(l_)>3],1);ug[m_>0]=nr_
+            bo[ug<255]=ug[ug<255];bo[s.steil>45]=0;bo=cv2.medianBlur(bo,5)
         # Gletscher, Firn und Moraene (Gletscherumrisse aus dem Randolph Glacier Inventory, Firn ueber der Schneegrenze)
         s.eis=s.raster(np.load(s.A+'eis.npy',mmap_mode='r')).astype(bool) if os.path.exists(s.A+'eis.npy') else np.zeros(z.shape,bool);sg=K.get('schneegrenze',9999)
         if s.eis.any() or (z>sg).any():
