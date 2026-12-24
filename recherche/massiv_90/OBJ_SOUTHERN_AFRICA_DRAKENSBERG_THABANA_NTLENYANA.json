@@ -1,0 +1,624 @@
+{
+ "ziel": "OBJ_SOUTHERN_AFRICA_DRAKENSBERG_THABANA_NTLENYANA",
+ "name": "Thabana Ntlenyana",
+ "hoehe": 3482,
+ "lat": -29.46833,
+ "lon": 29.26917,
+ "gestein": [
+  {
+   "was": "Gipfelrücken",
+   "gestein": "Basalt",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Thabana Ntlenyana",
+   "lat": -29.46833,
+   "lon": 29.26917,
+   "z": 3482,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+  },
+  {
+   "art": "ort",
+   "name": "Sani Top",
+   "lat": -29.5852,
+   "lon": 29.289,
+   "z": 2874,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE",
+   "name": "Von Sani Top",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Lange Wanderung, rund 17 km je Richtung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grenzposten Sani Top",
+     "lat": -29.5852,
+     "lon": 29.289,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fluss Sani oberhalb des Passes",
+     "lat": -29.565,
+     "lon": 29.283,
+     "z": 2876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken Richtung Sehonghong",
+     "lat": -29.545,
+     "lon": 29.277,
+     "z": 3088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furt im Sehonghong-Tal",
+     "lat": -29.525,
+     "lon": 29.275,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Gipfelrücken",
+     "lat": -29.485,
+     "lon": 29.27,
+     "z": 3274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thabana Ntlenyana",
+     "lat": -29.46833,
+     "lon": 29.26917,
+     "z": 3482,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Entlang des Sani-Flusses",
+     "von_z": 2874,
+     "bis_z": 2876,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Aufstieg über den ersten Rücken",
+     "von_z": 2876,
+     "bis_z": 3088,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Abstieg ins Sehonghong-Tal",
+     "von_z": 3088,
+     "bis_z": 2987,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Langer Anstieg auf den Gipfelrücken",
+     "von_z": 2987,
+     "bis_z": 3274,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Breiter Rücken zum Gipfel",
+     "von_z": 3274,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/thaba-ntlenyana/988876",
+    "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run",
+    "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/55778-thabana-ntlenyana-from-sani-top.html?start=10",
+    "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+   ],
+   "offen": "Der Weg geht zwischendurch runter ins Tal. Das Jahr 1963 in unserer Liste ist nicht belegt. Wegpunkte nach der Beschreibung am Raster geschätzt. Erste bekannte Besteigung des Gipfels März 1951 (Desmond Watkins und Begleiter), auf welchem Weg ist nicht gefunden.",
+   "gesucht": [
+    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
+    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_THABANA_NTLENYANA_MOHLESI_VALLEY_RIDGE_APPROACH",
+   "name": "Aus dem Mohlesi-Tal über den Rücken",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mohlesi-Tal",
+     "lat": -29.455,
+     "lon": 29.235,
+     "z": 3115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Mohlesi-Rücken",
+     "lat": -29.462,
+     "lon": 29.25,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel westlich des Gipfels",
+     "lat": -29.466,
+     "lon": 29.26,
+     "z": 3337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thabana Ntlenyana",
+     "lat": -29.46833,
+     "lon": 29.26917,
+     "z": 3482,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tal auf den Rücken",
+     "von_z": 3115,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+    },
+    {
+     "name": "Rücken zum Sattel",
+     "von_z": 3200,
+     "bis_z": 3337,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 3337,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Thabana_Ntlenyana",
+    "https://www.summitpost.org/thaba-ntlenyana/988876"
+   ],
+   "offen": "Verlauf nirgends genau beschrieben, nur der Mohlesi-Rücken ist belegt. Wegpunkte geschätzt. Das Jahr 1950 in unserer Liste ist erfunden.",
+   "gesucht": [
+    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
+    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_THABANA_NTLENYANA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von Sani Top)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Lange Wanderung, rund 17 km je Richtung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grenzposten Sani Top",
+     "lat": -29.5852,
+     "lon": 29.289,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fluss Sani oberhalb des Passes",
+     "lat": -29.565,
+     "lon": 29.283,
+     "z": 2876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken Richtung Sehonghong",
+     "lat": -29.545,
+     "lon": 29.277,
+     "z": 3088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furt im Sehonghong-Tal",
+     "lat": -29.525,
+     "lon": 29.275,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Gipfelrücken",
+     "lat": -29.485,
+     "lon": 29.27,
+     "z": 3274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thabana Ntlenyana",
+     "lat": -29.46833,
+     "lon": 29.26917,
+     "z": 3482,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Entlang des Sani-Flusses",
+     "von_z": 2874,
+     "bis_z": 2876,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Aufstieg über den ersten Rücken",
+     "von_z": 2876,
+     "bis_z": 3088,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Abstieg ins Sehonghong-Tal",
+     "von_z": 3088,
+     "bis_z": 2987,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Langer Anstieg auf den Gipfelrücken",
+     "von_z": 2987,
+     "bis_z": 3274,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Breiter Rücken zum Gipfel",
+     "von_z": 3274,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/thaba-ntlenyana/988876",
+    "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run",
+    "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/55778-thabana-ntlenyana-from-sani-top.html?start=10",
+    "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+   ],
+   "offen": "Der Weg geht zwischendurch runter ins Tal. Das Jahr 1963 in unserer Liste ist nicht belegt. Wegpunkte nach der Beschreibung am Raster geschätzt. Erste bekannte Besteigung des Gipfels März 1951 (Desmond Watkins und Begleiter), auf welchem Weg ist nicht gefunden.",
+   "gesucht": [
+    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
+    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_THABANA_NTLENYANA_ABSTIEG",
+   "name": "Abstieg nach Sani Top",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Lange Wanderung, rund 17 km je Richtung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grenzposten Sani Top",
+     "lat": -29.5852,
+     "lon": 29.289,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fluss Sani oberhalb des Passes",
+     "lat": -29.565,
+     "lon": 29.283,
+     "z": 2876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken Richtung Sehonghong",
+     "lat": -29.545,
+     "lon": 29.277,
+     "z": 3088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furt im Sehonghong-Tal",
+     "lat": -29.525,
+     "lon": 29.275,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Gipfelrücken",
+     "lat": -29.485,
+     "lon": 29.27,
+     "z": 3274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Thabana Ntlenyana",
+     "lat": -29.46833,
+     "lon": 29.26917,
+     "z": 3482,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Entlang des Sani-Flusses",
+     "von_z": 2874,
+     "bis_z": 2876,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Aufstieg über den ersten Rücken",
+     "von_z": 2876,
+     "bis_z": 3088,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Abstieg ins Sehonghong-Tal",
+     "von_z": 3088,
+     "bis_z": 2987,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Langer Anstieg auf den Gipfelrücken",
+     "von_z": 2987,
+     "bis_z": 3274,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    },
+    {
+     "name": "Breiter Rücken zum Gipfel",
+     "von_z": 3274,
+     "bis_z": 3482,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thaba-ntlenyana/988876"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/thaba-ntlenyana/988876",
+    "https://drakensberghikes.com/directory/drakensberg-trail-running-routes-and-fastest-known-times/thabana-ntlenyana-peak-trail-run",
+    "https://www.vertical-endeavour.com/forum/19-lesotho-hiking/55778-thabana-ntlenyana-from-sani-top.html?start=10",
+    "https://en.wikipedia.org/wiki/Thabana_Ntlenyana"
+   ],
+   "offen": "Der Weg geht zwischendurch runter ins Tal. Rückweg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Thabana Ntlenyana hike route from Sani Top and via Mohlesi valley first ascent 1951",
+    "Thabana Ntlenyana first ascent 1951 Watkins Mohlesi ridge route Sani Pass",
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE"
+  }
+ ],
+ "bemerkung_fehlend": "Keine Kletterrouten bekannt, der Gipfel ist eine flache Kuppe."
+}

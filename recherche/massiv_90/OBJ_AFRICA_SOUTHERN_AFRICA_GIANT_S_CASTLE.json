@@ -1,0 +1,1413 @@
+{
+ "ziel": "OBJ_AFRICA_SOUTHERN_AFRICA_GIANT_S_CASTLE",
+ "name": "Giant's Castle",
+ "hoehe": 3315,
+ "lat": -29.34608,
+ "lon": 29.48364,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "Basalt",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Champagne_Castle"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Giant's Castle",
+   "lat": -29.34608,
+   "lon": 29.48364,
+   "z": 3315,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fastestknowntime.com/route/giants-castle-south-africa"
+  },
+  {
+   "art": "scharte",
+   "name": "Giant's-Castle-Pass",
+   "lat": -29.3465,
+   "lon": 29.462,
+   "z": 3102,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+  },
+  {
+   "art": "markant",
+   "name": "Giant's Nostrils (Höhlen im Grasband)",
+   "lat": -29.3448,
+   "lon": 29.4838,
+   "z": 3090,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/giants-castle/988874"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE",
+   "name": "Normalweg über den Giant's-Castle-Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Steiler Wanderweg, leichtes Kraxeln",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Höhenweg unter dem Pass",
+     "lat": -29.337,
+     "lon": 29.468,
+     "z": 2486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne im Giant's-Castle-Pass",
+     "lat": -29.342,
+     "lon": 29.465,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Giant's-Castle-Pass",
+     "lat": -29.3465,
+     "lon": 29.462,
+     "z": 3102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche östlich des Passes",
+     "lat": -29.349,
+     "lon": 29.47,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Hänge neben der Rinne",
+     "von_z": 2486,
+     "bis_z": 2765,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Blockfeld und lose Ausstiegsrinne",
+     "von_z": 2765,
+     "bis_z": 3102,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Hochfläche nach Osten",
+     "von_z": 3102,
+     "bis_z": 3158,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3158,
+     "bis_z": 3315,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass",
+    "https://fastestknowntime.com/route/giants-castle-south-africa",
+    "https://www.summitpost.org/giants-castle/988874"
+   ],
+   "offen": "Erstbesteiger und Jahr nicht gefunden, das Jahr 1938 in unserer Liste ist erfunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Pass)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Steiler Wanderweg, leichtes Kraxeln",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Höhenweg unter dem Pass",
+     "lat": -29.337,
+     "lon": 29.468,
+     "z": 2486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne im Giant's-Castle-Pass",
+     "lat": -29.342,
+     "lon": 29.465,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Giant's-Castle-Pass",
+     "lat": -29.3465,
+     "lon": 29.462,
+     "z": 3102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche östlich des Passes",
+     "lat": -29.349,
+     "lon": 29.47,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Hänge neben der Rinne",
+     "von_z": 2486,
+     "bis_z": 2765,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Blockfeld und lose Ausstiegsrinne",
+     "von_z": 2765,
+     "bis_z": 3102,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Hochfläche nach Osten",
+     "von_z": 3102,
+     "bis_z": 3158,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3158,
+     "bis_z": 3315,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass",
+    "https://fastestknowntime.com/route/giants-castle-south-africa",
+    "https://www.summitpost.org/giants-castle/988874"
+   ],
+   "offen": "Erstbesteiger und Jahr nicht gefunden, das Jahr 1938 in unserer Liste ist erfunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_ABSTIEG",
+   "name": "Abstieg über den Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Steiler Wanderweg, leichtes Kraxeln",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Höhenweg unter dem Pass",
+     "lat": -29.337,
+     "lon": 29.468,
+     "z": 2486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne im Giant's-Castle-Pass",
+     "lat": -29.342,
+     "lon": 29.465,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Giant's-Castle-Pass",
+     "lat": -29.3465,
+     "lon": 29.462,
+     "z": 3102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche östlich des Passes",
+     "lat": -29.349,
+     "lon": 29.47,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Hänge neben der Rinne",
+     "von_z": 2486,
+     "bis_z": 2765,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Blockfeld und lose Ausstiegsrinne",
+     "von_z": 2765,
+     "bis_z": 3102,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Hochfläche nach Osten",
+     "von_z": 3102,
+     "bis_z": 3158,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3158,
+     "bis_z": 3315,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drakensberghikes.com/directory/explore-by-category/passes/giants-castle-pass",
+    "https://fastestknowntime.com/route/giants-castle-south-africa",
+    "https://www.summitpost.org/giants-castle/988874"
+   ],
+   "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_SCHOLES",
+   "name": "Schole's Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": [
+    "Ted Scholes",
+    "Joan Knox",
+    "G. Burrow",
+    "Robin Forsyth"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "E3 (südafrikanisch alt), 6 Seillängen, 220 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schole's Route",
+     "lat": -29.3445,
+     "lon": 29.483,
+     "z": 3085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schole's Route Stand 1",
+     "lat": -29.34485,
+     "lon": 29.48306,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schole's Route Stand 2",
+     "lat": -29.3452,
+     "lon": 29.48312,
+     "z": 3175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schole's Route Stand 3",
+     "lat": -29.34555,
+     "lon": 29.48318,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schole's Route Stand 4",
+     "lat": -29.3459,
+     "lon": 29.48324,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillängen in der Nordwand",
+     "von_z": 3085,
+     "bis_z": 3140,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Kurze Kletterstelle und Band",
+     "von_z": 3140,
+     "bis_z": 3175,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Lange mittlere Länge",
+     "von_z": 3175,
+     "bis_z": 3225,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Obere Wandstufe",
+     "von_z": 3225,
+     "bis_z": 3295,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Gipfelgrat Schole's Route",
+     "von_z": 3295,
+     "bis_z": 3315,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323",
+    "https://www.drakensbergwilderness.co.za/2018/05/giants-castle-drakensberg.html"
+   ],
+   "offen": "1950. Einteilung nach den Seillängen von theCrag. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_COLLI_EXTENDENTICUM",
+   "name": "Colli Extendenticum",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "G1, 250 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Colli Extendenticum",
+     "lat": -29.3445,
+     "lon": 29.4826,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colli Extendenticum Stand 1",
+     "lat": -29.34485,
+     "lon": 29.48266,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colli Extendenticum Stand 2",
+     "lat": -29.3452,
+     "lon": 29.48272,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colli Extendenticum Stand 3",
+     "lat": -29.34555,
+     "lon": 29.48278,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colli Extendenticum Stand 4",
+     "lat": -29.3459,
+     "lon": 29.48284,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Beginn",
+     "von_z": 3060,
+     "bis_z": 3110,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Rechtsquerung",
+     "von_z": 3110,
+     "bis_z": 3160,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Schlüsselwand",
+     "von_z": 3160,
+     "bis_z": 3230,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 3230,
+     "bis_z": 3290,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Gipfelgrat Colli Extendenticum",
+     "von_z": 3290,
+     "bis_z": 3315,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323",
+    "https://www.drakensbergwilderness.co.za/2018/05/giants-castle-drakensberg.html"
+   ],
+   "offen": "1971, Erstbegeher nicht gefunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_LAMMERGEIER",
+   "name": "Lammergeier",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "H1",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lammergeier",
+     "lat": -29.3445,
+     "lon": 29.4834,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lammergeier Stand 1",
+     "lat": -29.34485,
+     "lon": 29.48346,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lammergeier Stand 2",
+     "lat": -29.3452,
+     "lon": 29.48352,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lammergeier Stand 3",
+     "lat": -29.34555,
+     "lon": 29.48358,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünne Schwachstelle unten",
+     "von_z": 3060,
+     "bis_z": 3130,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Glatte Wand",
+     "von_z": 3130,
+     "bis_z": 3200,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Ausgesetzte obere Wand",
+     "von_z": 3200,
+     "bis_z": 3290,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Gipfelgrat Lammergeier",
+     "von_z": 3290,
+     "bis_z": 3315,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323",
+    "https://www.drakensbergwilderness.co.za/2018/05/giants-castle-drakensberg.html"
+   ],
+   "offen": "1997, Erstbegeher nicht gefunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_SHERMANS",
+   "name": "Sherman's Route (Frontal Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": [
+    "Sherman Ripley",
+    "Lorna Pearson",
+    "Margery Bromhead"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "E3, 3 kurze Seillängen, dann rund 200 m Grat",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kleine Bucht mit Kamin im oberen Grasband",
+     "lat": -29.3452,
+     "lon": 29.4842,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Platte nach dem Kamin",
+     "lat": -29.3454,
+     "lon": 29.4844,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstand über der Piaz-Verschneidung",
+     "lat": -29.3456,
+     "lon": 29.4845,
+     "z": 3145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Gratrücken",
+     "lat": -29.3459,
+     "lon": 29.4844,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin an der Bucht",
+     "von_z": 3090,
+     "bis_z": 3120,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/giants-castle/988874"
+    },
+    {
+     "name": "Kurze Platte und Piaz-Riss",
+     "von_z": 3120,
+     "bis_z": 3145,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/giants-castle/988874"
+    },
+    {
+     "name": "Gras und Fels zum Grat",
+     "von_z": 3145,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/giants-castle/988874"
+    },
+    {
+     "name": "Breiter Grat zum Gipfel",
+     "von_z": 3200,
+     "bis_z": 3315,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/giants-castle/988874"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/giants-castle/988874",
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323",
+    "https://www.drakensbergwilderness.co.za/2018/05/giants-castle-drakensberg.html"
+   ],
+   "offen": "1955. Zustieg vom Höhenweg über Rinnen ins obere Grasband. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_SUEDOSTGRAT",
+   "name": "Südostgrat (Winter's Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -29.349,
+     "lon": 29.49,
+     "z": 3049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstufe im Südostgrat",
+     "lat": -29.3485,
+     "lon": 29.4885,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südostgrat",
+     "lat": -29.3475,
+     "lon": 29.487,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -29.3468,
+     "lon": 29.485,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Gratstufe",
+     "von_z": 3049,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Gras und Fels zur Schulter",
+     "von_z": 3100,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Steile Basaltstufe",
+     "von_z": 3150,
+     "bis_z": 3240,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    },
+    {
+     "name": "Gipfelgrat von Südosten",
+     "von_z": 3240,
+     "bis_z": 3315,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323",
+    "https://www.drakensbergwilderness.co.za/2018/05/giants-castle-drakensberg.html"
+   ],
+   "offen": "1954 laut Drakensberg-Wildnis-Seite, Erstbegeher und Verlauf im Einzelnen nicht gefunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_EASTERN_GULLY",
+   "name": "Eastern Gully",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1941,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, Eis 2 im Winter",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Kar über der Giant's-Hütte",
+     "lat": -29.342,
+     "lon": 29.486,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Ostrinne",
+     "lat": -29.3435,
+     "lon": 29.4852,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge der Ostrinne",
+     "lat": -29.3455,
+     "lon": 29.4848,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg südlich des Gipfels",
+     "lat": -29.3464,
+     "lon": 29.4842,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Giant's Castle",
+     "lat": -29.34608,
+     "lon": 29.48364,
+     "z": 3315,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in die Rinne",
+     "von_z": 2860,
+     "bis_z": 2950,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    },
+    {
+     "name": "Steile Rinne",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 3150,
+     "bis_z": 3290,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    },
+    {
+     "name": "Letzte Meter zum Gipfel",
+     "von_z": 3290,
+     "bis_z": 3315,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants",
+    "https://www.drakensbergwilderness.co.za/2018/05/giants-castle-drakensberg.html"
+   ],
+   "offen": "Um 1941 erstmals begangen, Name des Kletterers nicht genannt. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GIANTS_CASTLE_MAKAZA",
+   "name": "Makaza (Eis)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": [
+    "J. Ingman",
+    "Rob Guest",
+    "R. Pocock"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, WI 4, rund 300 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Makaza-Wand",
+     "lat": -29.356,
+     "lon": 29.469,
+     "z": 3032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Eissäule Makaza",
+     "lat": -29.3548,
+     "lon": 29.469,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Stufe Makaza",
+     "lat": -29.3536,
+     "lon": 29.469,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Makaza am Wandrand",
+     "lat": -29.3525,
+     "lon": 29.469,
+     "z": 3118,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Eisstufen",
+     "von_z": 3032,
+     "bis_z": 3060,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    },
+    {
+     "name": "Eisrinne in der Mitte",
+     "von_z": 3060,
+     "bis_z": 3090,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    },
+    {
+     "name": "Ausstiegsfall",
+     "von_z": 3090,
+     "bis_z": 3118,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://kzn.mcsa.org.za/climbing/route-guides/drak-ice/giants",
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291323"
+   ],
+   "offen": "1985. Liegt in der Südwand östlich des Passes und endet am Wandrand. Das Raster gibt die Wandhöhe nicht wieder, Höhen geschätzt.",
+   "gesucht": [
+    "Giant's Castle summit route Giant's Castle Pass first ascent history Drakensberg climb",
+    "Giant's Castle Drakensberg Schole's Route 1950 South East Ridge 1954 Frontal 1955 first ascent climbers",
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Weitere Eisrouten in der Südwand und kurze Nebenrouten sind nicht aufgenommen."
+}

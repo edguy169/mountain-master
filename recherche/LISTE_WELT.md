@@ -131,8 +131,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 99.1 Drakensberg, Giant's Castle (2 Ziele, 3 Einträge)
 
-- [ ] Giant's Castle (3315 m), 1, `recherche/massiv_90/OBJ_AFRICA_SOUTHERN_AFRICA_GIANT_S_CASTLE.json`
-- [ ] Thabana Ntlenyana (3482 m), 2, `recherche/massiv_90/OBJ_SOUTHERN_AFRICA_DRAKENSBERG_THABANA_NTLENYANA.json`
+- [x] Giant's Castle (3315 m), 1, `recherche/massiv_90/OBJ_AFRICA_SOUTHERN_AFRICA_GIANT_S_CASTLE.json`
+- [x] Thabana Ntlenyana (3482 m), 2, `recherche/massiv_90/OBJ_SOUTHERN_AFRICA_DRAKENSBERG_THABANA_NTLENYANA.json`
 
 ### Stück 100.1 Drakensberg, Champagne Castle (1 Ziele, 2 Einträge)
 
