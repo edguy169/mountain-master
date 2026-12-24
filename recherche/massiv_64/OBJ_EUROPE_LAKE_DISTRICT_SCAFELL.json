@@ -1,0 +1,1954 @@
+{
+ "ziel": "OBJ_EUROPE_LAKE_DISTRICT_SCAFELL",
+ "name": "Scafell",
+ "hoehe": 964,
+ "lat": 54.4478,
+ "lon": -3.2247,
+ "gestein": [
+  {
+   "was": "Scafell Crag und East Buttress",
+   "gestein": "Rhyolith",
+   "fest": "fest",
+   "quelle": "https://climbing-history.org/crag/681/scafell-east-buttress"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Mickledore",
+   "lat": 54.4512,
+   "lon": -3.219,
+   "z": 830,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.walklakes.co.uk/walk_163.html"
+  },
+  {
+   "art": "markant",
+   "name": "Foxes Tarn",
+   "lat": 54.4471,
+   "lon": -3.2212,
+   "z": 822,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Foxes_Tarn"
+  },
+  {
+   "art": "markant",
+   "name": "Lord's Rake",
+   "lat": 54.451,
+   "lon": -3.2225,
+   "z": 820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Scafell"
+  },
+  {
+   "art": "ort",
+   "name": "Wasdale Head",
+   "lat": 54.4678,
+   "lon": -3.2565,
+   "z": 80,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Scafell"
+  },
+  {
+   "art": "gipfel",
+   "name": "Scafell",
+   "lat": 54.4478,
+   "lon": -3.2247,
+   "z": 964,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Scafell"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SCAFELL_DEEP_GHYLL",
+   "name": "Deep Ghyll",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1886,
+   "erstbegeher": "W. C. Slingsby und G. Hastings, März 1886",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg aus Lord's Rake",
+     "lat": 54.45095,
+     "lon": -3.2224,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Klemmblock mit Höhle (erste Stufe)",
+     "lat": 54.4508,
+     "lon": -3.22235,
+     "z": 855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Wall Traverse mündet ein",
+     "lat": 54.4505,
+     "lon": -3.2223,
+     "z": 895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Deep Ghyll aufs Plateau",
+     "lat": 54.45,
+     "lon": -3.22245,
+     "z": 935,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Höhle unter dem Klemmblock",
+     "von_z": 835,
+     "bis_z": 855,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gutenberg.org/files/56043/56043-h/56043-h.htm"
+    },
+    {
+     "name": "Zweite Stufe in der Schlucht",
+     "von_z": 855,
+     "bis_z": 895,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gutenberg.org/files/56043/56043-h/56043-h.htm"
+    },
+    {
+     "name": "Obere Schlucht als leichte Kraxelei",
+     "von_z": 895,
+     "bis_z": 935,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lakelandwalkingtales.co.uk/scafell-lords-rake-west-wall-traverse/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Scafell Deep Ghyll, Moss Ghyll, Jones's Route Direct description first ascent Collie 1892 O.G. Jones",
+    "Deep Ghyll Scafell first ascent Slingsby Hastings gully pitches description",
+    "Jones's Route Direct Scafell Pinnacle and Moss Ghyll Grooves classic climbs history first ascent year"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Geoffrey_Hastings",
+    "https://www.gutenberg.org/files/56043/56043-h/56043-h.htm",
+    "https://www.lakelandwalkingtales.co.uk/scafell-lords-rake-west-wall-traverse/"
+   ],
+   "offen": "Kein belegter Sommergrad, die Schwierigkeit der Stufen ist geschätzt. 1885 an Eis gescheitert. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_MOSS_GHYLL",
+   "name": "Moss Ghyll",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "J. N. Collie, G. Hastings und J. W. Robinson, Dezember 1892",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "S 4a",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Grund der Schlucht Moss Ghyll",
+     "lat": 54.45108,
+     "lon": -3.2209,
+     "z": 805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tennis Court Ledge",
+     "lat": 54.45082,
+     "lon": -3.221,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle mit Klemmblock Attic Window",
+     "lat": 54.45072,
+     "lon": -3.2211,
+     "z": 880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Moss Ghyll",
+     "lat": 54.4504,
+     "lon": -3.2212,
+     "z": 920,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nasse Schlucht und Riss zum Tennis Court",
+     "von_z": 805,
+     "bis_z": 865,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/hills/scafell_crag-680/moss_ghyll-6994"
+    },
+    {
+     "name": "Quergang zur Höhle",
+     "von_z": 865,
+     "bis_z": 880,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/hills/scafell_crag-680/moss_ghyll-6994"
+    },
+    {
+     "name": "Collie Step und Ausstiegsplatten",
+     "von_z": 880,
+     "bis_z": 920,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/hills/scafell_crag-680/moss_ghyll-6994"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell Deep Ghyll, Moss Ghyll, Jones's Route Direct description first ascent Collie 1892 O.G. Jones",
+    "Moss Ghyll Grooves Kelly 1926 and Moss Ghyll Collie traverse line description",
+    "Jones's Route Direct Scafell Pinnacle and Moss Ghyll Grooves classic climbs history first ascent year"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Geoffrey_Hastings",
+    "https://www.ukhillwalking.com/logbook/hills/scafell_crag-680/moss_ghyll-6994"
+   ],
+   "offen": "Die ersten zwei Seillängen werden meist rechts umgangen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_JONES_S_ROUTE_DIRECT",
+   "name": "Jones's Route Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1898,
+   "erstbegeher": "O. G. Jones, 1898",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "HS 4b",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in Lord's Rake unter der Ecke",
+     "lat": 54.451,
+     "lon": -3.2215,
+     "z": 825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische First Nest",
+     "lat": 54.4509,
+     "lon": -3.2217,
+     "z": 848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band The Waiting Room",
+     "lat": 54.4508,
+     "lon": -3.2216,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Low Man",
+     "lat": 54.4507,
+     "lon": -3.2216,
+     "z": 880,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ecke und Quergang auf dem Gangway",
+     "von_z": 825,
+     "bis_z": 848,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/jones_route_direct_from_lords_rake-7004"
+    },
+    {
+     "name": "Gerade hinauf und in die Ecke",
+     "von_z": 848,
+     "bis_z": 865,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/jones_route_direct_from_lords_rake-7004"
+    },
+    {
+     "name": "Nische und Ausstiegswand",
+     "von_z": 865,
+     "bis_z": 880,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/jones_route_direct_from_lords_rake-7004"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell Deep Ghyll, Moss Ghyll, Jones's Route Direct description first ascent Collie 1892 O.G. Jones",
+    "Jones's Route Direct Scafell Pinnacle from Lord's Rake pitches first ascent O.G. Jones, via Deep Ghyll",
+    "Jones's Route Direct Scafell Pinnacle and Moss Ghyll Grooves classic climbs history first ascent year"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/jones_route_direct_from_lords_rake-7004",
+    "https://theclimbersshopjoebrownblog.co.uk/blog/60-classic-routes-in-the-lakes",
+    "https://www.thecrag.com/en/climbing/united-kingdom/scafell-wasdale-eskdale/scafell-pinnacle/route/19987627"
+   ],
+   "offen": "Endet auf dem Pfeiler, meist mit Slingsby's Chimney zum Pinnacle fortgesetzt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_BOTTERILL_S_SLAB",
+   "name": "Botterill's Slab",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1903,
+   "erstbegeher": "F. Botterill mit H. Williamson und J. E. Grant, 3. Juni 1903",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VS 4c",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg hinter der Stufe von Rake's Progress",
+     "lat": 54.4511,
+     "lon": -3.2199,
+     "z": 825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der grossen Platte",
+     "lat": 54.451,
+     "lon": -3.21992,
+     "z": 837,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gutes Band oben an der Platte",
+     "lat": 54.4508,
+     "lon": -3.22,
+     "z": 870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Botterill's Slab",
+     "lat": 54.45058,
+     "lon": -3.2201,
+     "z": 903,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorplatte und kurzer Riss",
+     "von_z": 825,
+     "bis_z": 837,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/botterills_slab-6978"
+    },
+    {
+     "name": "Linke Plattenkante und dünner Riss",
+     "von_z": 837,
+     "bis_z": 870,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/botterills_slab-6978"
+    },
+    {
+     "name": "Rippe und Ecken zum Ausstieg",
+     "von_z": 870,
+     "bis_z": 903,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/botterills_slab-6978"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell Crag climbing history first ascents Central Buttress 1914 Moss Ghyll Botterill's Slab 1903 list",
+    "Scafell Crag Botterill's Slab, Central Buttress, Moss Ghyll Grooves route description pitches line",
+    "Botterill's Slab and Central Buttress Great Flake Scafell Crag first ascent account route line",
+    "Botterill's Slab 1903 first ascent Fred Botterill"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/botterills_slab-6978",
+    "https://www.chrisensoll.com/chris-ensolls-blog/my-top-10-favourite-lakeland-crags-9-scafell",
+    "https://www.mountain-journeys.co.uk/botterills-slab/",
+    "https://www.ukclimbing.com/logbook/c.php?i=6978"
+   ],
+   "offen": "Drei Seillängen, 87 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_CENTRAL_BUTTRESS",
+   "name": "Central Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": "S. W. Herford, G. S. Sansom und C. F. Holland, April 1914",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "E1 5b",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Rippe links von Moss Ghyll",
+     "lat": 54.45105,
+     "lon": -3.2203,
+     "z": 810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasband The Oval unter der Great Flake",
+     "lat": 54.45092,
+     "lon": -3.22025,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Great Flake",
+     "lat": 54.4508,
+     "lon": -3.22012,
+     "z": 875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Central Buttress",
+     "lat": 54.45055,
+     "lon": -3.2204,
+     "z": 907,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe, Ecke und Quergang unter dem Dach",
+     "von_z": 810,
+     "bis_z": 850,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/central_buttress-6984"
+    },
+    {
+     "name": "Great Flake, der Schuppenriss",
+     "von_z": 850,
+     "bis_z": 875,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/central_buttress-6984"
+    },
+    {
+     "name": "Querungen und Ausstieg",
+     "von_z": 875,
+     "bis_z": 907,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106635253/central-buttress"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell Crag climbing history first ascents Central Buttress 1914 Moss Ghyll Botterill's Slab 1903 list",
+    "Scafell Crag Botterill's Slab, Central Buttress, Moss Ghyll Grooves route description pitches line",
+    "Botterill's Slab and Central Buttress Great Flake Scafell Crag first ascent account route line"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/3435/central-buttress",
+    "https://www.mountainproject.com/route/106635253/central-buttress",
+    "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/central_buttress-6984"
+   ],
+   "offen": "Rund 122 m. Quellen nennen den 19., 20. oder 22. April 1914. Erstbegehung mit Schulterstand, die Great Flake ist seither teils ausgebrochen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_MOSS_GHYLL_GROOVES",
+   "name": "Moss Ghyll Grooves",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1926,
+   "erstbegeher": "H. M. Kelly, 1926",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VS 4c",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der langen Verschneidung",
+     "lat": 54.45092,
+     "lon": -3.22068,
+     "z": 840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand The Lookout",
+     "lat": 54.45075,
+     "lon": -3.2207,
+     "z": 875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Moss Ghyll Grooves",
+     "lat": 54.4505,
+     "lon": -3.2208,
+     "z": 910,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung und Kante zum Lookout",
+     "von_z": 840,
+     "bis_z": 875,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/moss_ghyll_grooves-6988"
+    },
+    {
+     "name": "Platte und Ausstieg",
+     "von_z": 875,
+     "bis_z": 910,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/moss_ghyll_grooves-6988"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell Crag Botterill's Slab, Central Buttress, Moss Ghyll Grooves route description pitches line",
+    "Moss Ghyll Grooves Kelly 1926 and Moss Ghyll Collie traverse line description",
+    "Jones's Route Direct Scafell Pinnacle and Moss Ghyll Grooves classic climbs history first ascent year"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/moss_ghyll_grooves-6988",
+    "https://glorioussport.com/articles/dorothy-pilley-climbing-pinnacle-club-memoir/"
+   ],
+   "offen": "Vier Seillängen, 79 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_MICKLEDORE_GROOVES",
+   "name": "Mickledore Grooves",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "C. F. Kirkus mit I. Waller und M. Pallis, 1931",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VS 5a",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mickledore Grooves",
+     "lat": 54.45045,
+     "lon": -3.21915,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf dem Band",
+     "lat": 54.45045,
+     "lon": -3.2194,
+     "z": 820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Mickledore Grooves",
+     "lat": 54.45048,
+     "lon": -3.21975,
+     "z": 850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe und Ecken zum Band",
+     "von_z": 800,
+     "bis_z": 820,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/mickledore_grooves-7076"
+    },
+    {
+     "name": "Schmale Rampe, Eckriss und Quergang unter der Wand",
+     "von_z": 820,
+     "bis_z": 850,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/mickledore_grooves-7076"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "theCrag Scafell East Buttress routes Great Eastern Phoenix Ichabod Lord of the Rings Incubus Mickledore Grooves",
+    "Scafell East Buttress history first ascents Great Eastern Linnell, Phoenix, Ichabod, Mickledore Grooves Kirkus",
+    "Seite geöffnet: https://climbing-history.org/crag/681/scafell-east-buttress (Mickledore Grooves)"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.adventurebooks.com/blogs/blog/essays-from-the-edge-extract",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/mickledore_grooves-7076"
+   ],
+   "offen": "Zwei Seillängen, 67 m. Eine Quelle nennt 1930. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_GREAT_EASTERN",
+   "name": "Great Eastern",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "M. Linnell",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VS 4c",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am tiefsten Punkt des East Buttress",
+     "lat": 54.44985,
+     "lon": -3.2189,
+     "z": 755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter zwei Rissen",
+     "lat": 54.44998,
+     "lon": -3.21915,
+     "z": 785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasnische",
+     "lat": 54.4502,
+     "lon": -3.2193,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Great Eastern",
+     "lat": 54.45015,
+     "lon": -3.22,
+     "z": 862,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe mit Überhängen und kurze Ecke",
+     "von_z": 755,
+     "bis_z": 785,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/great_eastern_route-7058"
+    },
+    {
+     "name": "Risse, Platte und Bandsystem nach rechts",
+     "von_z": 785,
+     "bis_z": 815,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/great_eastern_route-7058"
+    },
+    {
+     "name": "Ecke zum Ausstieg",
+     "von_z": 815,
+     "bis_z": 862,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/great_eastern_route-7058"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "UKC Scafell East Buttress Phoenix, Ichabod, Great Eastern Route Rockfax description pitches first ascent",
+    "Great Eastern Route and Phoenix Scafell East Buttress first ascent year and climbers history",
+    "Scafell East Buttress history first ascents Great Eastern Linnell, Phoenix, Ichabod, Mickledore Grooves Kirkus"
+   ],
+   "quellen": [
+    "https://www.frcc.co.uk/wp-content/uploads/2022/04/V24-2.pdf",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/great_eastern_route-7058"
+   ],
+   "offen": "Jahr nicht belegt, wohl Sommer 1932 oder 1933, als Linnell dort kletterte. Der obere Teil ist in der Quelle abgeschnitten. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_PHOENIX_EAST_BUTTRESS",
+   "name": "Phoenix, East Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Fuss der Rampe",
+     "lat": 54.45005,
+     "lon": -3.21925,
+     "z": 790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rampe",
+     "lat": 54.45,
+     "lon": -3.21938,
+     "z": 801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf der oberen Rampe",
+     "lat": 54.45008,
+     "lon": -3.21955,
+     "z": 828,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Phoenix",
+     "lat": 54.45004,
+     "lon": -3.21976,
+     "z": 856,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe",
+     "von_z": 790,
+     "bis_z": 801,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/phoenix-7046"
+    },
+    {
+     "name": "Schwerer Riss, Ecke und Rille",
+     "von_z": 801,
+     "bis_z": 828,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/phoenix-7046"
+    },
+    {
+     "name": "Riss in der Kante und luftige Rippe",
+     "von_z": 828,
+     "bis_z": 856,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/phoenix-7046"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "theCrag Scafell East Buttress routes Great Eastern Phoenix Ichabod Lord of the Rings Incubus Mickledore Grooves",
+    "UKC Scafell East Buttress Phoenix, Ichabod, Great Eastern Route Rockfax description pitches first ascent",
+    "Great Eastern Route and Phoenix Scafell East Buttress first ascent year and climbers history",
+    "Scafell East Buttress history first ascents Great Eastern Linnell, Phoenix, Ichabod, Mickledore Grooves Kirkus"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/phoenix-7046",
+    "https://rockfax.digital/guides/crag.php?id=1399"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Der Verlauf folgt der Variante mit Arete Finish. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_ICHABOD_EAST_BUTTRESS",
+   "name": "Ichabod, East Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg wie Phoenix",
+     "lat": 54.45006,
+     "lon": -3.21924,
+     "z": 790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach Phoenix erster Länge",
+     "lat": 54.45001,
+     "lon": -3.21937,
+     "z": 801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der schmalen Ecke",
+     "lat": 54.45012,
+     "lon": -3.21958,
+     "z": 826,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Ichabod",
+     "lat": 54.45022,
+     "lon": -3.21975,
+     "z": 851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe wie Phoenix",
+     "von_z": 790,
+     "bis_z": 801,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/ichabod-7048"
+    },
+    {
+     "name": "Riss, Quergang und flache Rille",
+     "von_z": 801,
+     "bis_z": 826,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/ichabod-7048"
+    },
+    {
+     "name": "Schmale und grosse Verschneidung",
+     "von_z": 826,
+     "bis_z": 851,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/ichabod-7048"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "UKC Scafell East Buttress Phoenix, Ichabod, Great Eastern Route Rockfax description pitches first ascent",
+    "Scafell East Buttress history first ascents Great Eastern Linnell, Phoenix, Ichabod, Mickledore Grooves Kirkus",
+    "Incubus E5 and Lord of the Rings girdle Scafell East Buttress first ascent who climbed"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/ichabod-7048",
+    "https://www.chrisensoll.com/chris-ensolls-blog/my-top-10-favourite-lakeland-crags-9-scafell"
+   ],
+   "offen": "Quelle nennt 1960/1964, Erstbegeher nicht belegt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_THE_LORD_OF_THE_RINGS",
+   "name": "The Lord of the Rings",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "J. Adams und C. Read",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Ecke ganz links",
+     "lat": 54.44915,
+     "lon": -3.21925,
+     "z": 785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand oben an Trinity erster Länge",
+     "lat": 54.4493,
+     "lon": -3.2194,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf Phoenix",
+     "lat": 54.44975,
+     "lon": -3.21945,
+     "z": 826,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante nach dem gezackten Riss",
+     "lat": 54.45,
+     "lon": -3.2195,
+     "z": 838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg durch die Ichabod Verschneidung",
+     "lat": 54.4502,
+     "lon": -3.21982,
+     "z": 871,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ecke und Quergang nach rechts",
+     "von_z": 785,
+     "bis_z": 815,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/the_lord_of_the_rings-7030"
+    },
+    {
+     "name": "Quergang über die Mitte der Wand",
+     "von_z": 815,
+     "bis_z": 826,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/the_lord_of_the_rings-7030"
+    },
+    {
+     "name": "Gezackter Riss",
+     "von_z": 826,
+     "bis_z": 838,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/the_lord_of_the_rings-7030"
+    },
+    {
+     "name": "Abklettern und letzte Verschneidung",
+     "von_z": 838,
+     "bis_z": 871,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/the_lord_of_the_rings-7030"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Incubus and Lord of the Rings Scafell East Buttress first ascent 1975 1976 line description",
+    "Incubus E5 and Lord of the Rings girdle Scafell East Buttress first ascent who climbed",
+    "Seite geöffnet: https://climbing-history.org/crag/681/scafell-east-buttress (The Lord of the Rings)"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/4901/the-lord-of-the-rings",
+    "https://www.ukclimbing.com/articles/features/cb_centenary-6302",
+    "https://theclimbersshopjoebrownblog.co.uk/blog/60-classic-routes-in-the-lakes",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/the_lord_of_the_rings-7030"
+   ],
+   "offen": "Quergang über die ganze Wand, 14 Seillängen, rund 340 m, geht stellenweise wieder runter. Jahr nicht belegt, die zweite Begehung war im Mai 1975. Nur die wichtigsten Stellen sind eingetragen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_INCUBUS",
+   "name": "Incubus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E5 6b",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Incubus beim Ichabod Sektor",
+     "lat": 54.45011,
+     "lon": -3.21924,
+     "z": 792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand",
+     "lat": 54.45016,
+     "lon": -3.21942,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand",
+     "lat": 54.45019,
+     "lon": -3.21958,
+     "z": 834,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Incubus",
+     "lat": 54.45028,
+     "lon": -3.21975,
+     "z": 852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste und schwerste Länge",
+     "von_z": 792,
+     "bis_z": 815,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/incubus-7036"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 815,
+     "bis_z": 834,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/incubus-7036"
+    },
+    {
+     "name": "Ausstiegslänge",
+     "von_z": 834,
+     "bis_z": 852,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/incubus-7036"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "theCrag Scafell East Buttress routes Great Eastern Phoenix Ichabod Lord of the Rings Incubus Mickledore Grooves",
+    "Incubus and Lord of the Rings Scafell East Buttress first ascent 1975 1976 line description",
+    "Incubus E5 and Lord of the Rings girdle Scafell East Buttress first ascent who climbed",
+    "Incubus E5 Scafell East Buttress 1976",
+    "Seite geöffnet: https://climbing-history.org/crag/681/scafell-east-buttress (Incubus)"
+   ],
+   "quellen": [
+    "https://climbing-history.org/crag/681/scafell-east-buttress",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/incubus-7036",
+    "https://www.ukclimbing.com/photos/dbpage.php?id=426403"
+   ],
+   "offen": "Belegt sind Wand, Sektor, drei Längen mit 63 m und ihre Grade, der genaue Verlauf ist frei geschätzt. Die zweite Begehung war 1973, das Jahr der ersten ist nicht belegt. Als Erstbegeher kommen C. Read und J. Adams in Frage, die Quelle ist nicht eindeutig. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_TALBOT_HORIZON",
+   "name": "Talbot Horizon",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Dave Birkett, 27. Juli 2000",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E9 6c",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Platte",
+     "lat": 54.4503,
+     "lon": -3.21925,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lockerer Block unter dem kleinen Dach",
+     "lat": 54.45027,
+     "lon": -3.21956,
+     "z": 836,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Talbot Horizon",
+     "lat": 54.45026,
+     "lon": -3.21976,
+     "z": 856,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte und Kante zum Block",
+     "von_z": 800,
+     "bis_z": 836,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/talbot_horizon-426475"
+    },
+    {
+     "name": "Wand links vom Block und Kante",
+     "von_z": 836,
+     "bis_z": 856,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/talbot_horizon-426475"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Talbot Horizon, Welcome to the Cruel World, Death Arete, Return of the King Scafell East Buttress first ascent hard routes",
+    "Birkett Talbot Horizon 2000 and Return of the King 2006 Scafell line arete overhanging wall description",
+    "Seite geöffnet: https://climbing-history.org/crag/681/scafell-east-buttress (Talbot Horizon)"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/640/talbot-horizon",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/talbot_horizon-426475"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_WELCOME_TO_THE_CRUEL_WORLD",
+   "name": "Welcome to the Cruel World",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Dave Birkett, 19. April 2002",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E9 7a",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts von Borderline",
+     "lat": 54.44965,
+     "lon": -3.21934,
+     "z": 796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Engste Stelle für die Finger",
+     "lat": 54.44964,
+     "lon": -3.21947,
+     "z": 812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des dünnen Risses",
+     "lat": 54.44962,
+     "lon": -3.2196,
+     "z": 827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünner überhängender Riss",
+     "von_z": 796,
+     "bis_z": 827,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/welcome_to_the_cruel_world-497958"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Talbot Horizon, Welcome to the Cruel World, Death Arete, Return of the King Scafell East Buttress first ascent hard routes",
+    "Welcome to the Cruel World crack and Death Arete Great Chimney Scafell Birkett line description",
+    "Seite geöffnet: https://climbing-history.org/crag/681/scafell-east-buttress (Welcome to the Cruel World)"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/608/welcome-to-the-cruel-world",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/welcome_to_the_cruel_world-497958"
+   ],
+   "offen": "Oben über eine Nachbarroute weiter oder abseilen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_DEATH_ARETE",
+   "name": "Death Arete",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": "Dave Birkett mit R. Fielding, 26. April 2003",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E8 6c",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg 6 m links vom Great Chimney",
+     "lat": 54.451,
+     "lon": -3.21938,
+     "z": 820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Rampe links der Kante",
+     "lat": 54.45092,
+     "lon": -3.21944,
+     "z": 836,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Death Arete",
+     "lat": 54.45082,
+     "lon": -3.2195,
+     "z": 855,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Seite der grossen Kante",
+     "von_z": 820,
+     "bis_z": 836,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/death_arete-576998"
+    },
+    {
+     "name": "Gerade über die Kante hinauf",
+     "von_z": 836,
+     "bis_z": 855,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/death_arete-576998"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Talbot Horizon, Welcome to the Cruel World, Death Arete, Return of the King Scafell East Buttress first ascent hard routes",
+    "Death Arete Scafell East Buttress E9 E8 first ascent Birkett 2003 where it goes",
+    "Welcome to the Cruel World crack and Death Arete Great Chimney Scafell Birkett line description"
+   ],
+   "quellen": [
+    "https://climbing-history.org/climb/3861/death-arete",
+    "https://www.ukclimbing.com/logbook/crags/scafell_crag-680/death_arete-576998"
+   ],
+   "offen": "38 m. Wo die Kante am Scafell Crag steht, ist nicht belegt und frei geschätzt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SCAFELL_RETURN_OF_THE_KING",
+   "name": "Return of the King",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": "Dave Birkett, 3. Juni 2006",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E9 6c",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Welcome und Overhanging Grooves",
+     "lat": 54.44976,
+     "lon": -3.21932,
+     "z": 796,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der überhängenden Wand",
+     "lat": 54.44975,
+     "lon": -3.21945,
+     "z": 810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Return of the King",
+     "lat": 54.44973,
+     "lon": -3.21958,
+     "z": 823,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Wand",
+     "von_z": 796,
+     "bis_z": 823,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/2006/06/hard_new_birkett_route_on_scafell_east_buttress-25490"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Talbot Horizon, Welcome to the Cruel World, Death Arete, Return of the King Scafell East Buttress first ascent hard routes",
+    "Birkett Talbot Horizon 2000 and Return of the King 2006 Scafell line arete overhanging wall description",
+    "Seite geöffnet: https://climbing-history.org/crag/681/scafell-east-buttress (Return of the King)"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/news/2006/06/hard_new_birkett_route_on_scafell_east_buttress-25490",
+    "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/return_of_the_king-574136",
+    "https://climbing-history.org/crag/681/scafell-east-buttress"
+   ],
+   "offen": "27 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_SCAFELL_LEICHTESTER_WEG",
+   "name": "Von Wasdale über Green How (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wasdale Head",
+     "lat": 54.4678,
+     "lon": -3.2565,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brackenclose",
+     "lat": 54.4537,
+     "lon": -3.259,
+     "z": 88,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Burnmoor Track oberhalb des Tals",
+     "lat": 54.439,
+     "lon": -3.256,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Green How",
+     "lat": 54.442,
+     "lon": -3.237,
+     "z": 498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Scafell",
+     "lat": 54.4478,
+     "lon": -3.2247,
+     "z": 964,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg nach Brackenclose",
+     "von_z": 80,
+     "bis_z": 88,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 3,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    },
+    {
+     "name": "Burnmoor Track hinauf",
+     "von_z": 88,
+     "bis_z": 310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    },
+    {
+     "name": "Hänge zum Green How",
+     "von_z": 310,
+     "bis_z": 498,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    },
+    {
+     "name": "Langer Gipfelhang",
+     "von_z": 498,
+     "bis_z": 964,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell summit easiest walking route Foxes Tarn gully from Mickledore, Lord's Rake, from Wasdale Burnmoor"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Scafell"
+   ],
+   "offen": "Reiner Gehweg ohne Kletterstellen. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_SCAFELL_ABSTIEG",
+   "name": "Abstieg über Green How nach Wasdale",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wasdale Head",
+     "lat": 54.4678,
+     "lon": -3.2565,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brackenclose",
+     "lat": 54.4537,
+     "lon": -3.259,
+     "z": 88,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Burnmoor Track oberhalb des Tals",
+     "lat": 54.439,
+     "lon": -3.256,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Green How",
+     "lat": 54.442,
+     "lon": -3.237,
+     "z": 498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Scafell",
+     "lat": 54.4478,
+     "lon": -3.2247,
+     "z": 964,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg nach Brackenclose",
+     "von_z": 80,
+     "bis_z": 88,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 3,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    },
+    {
+     "name": "Burnmoor Track hinauf",
+     "von_z": 88,
+     "bis_z": 310,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    },
+    {
+     "name": "Hänge zum Green How",
+     "von_z": 310,
+     "bis_z": 498,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    },
+    {
+     "name": "Langer Gipfelhang",
+     "von_z": 498,
+     "bis_z": 964,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Scafell"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Scafell summit easiest walking route Foxes Tarn gully from Mickledore, Lord's Rake, from Wasdale Burnmoor"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Scafell"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, hinunter. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_LAKE_DISTRICT_SCAFELL_LEICHTESTER_WEG"
+  }
+ ]
+}

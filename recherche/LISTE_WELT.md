@@ -298,7 +298,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 59.1 Lake District (2 Ziele, 26 Einträge)
 
-- [ ] Scafell (964 m), 16, `recherche/massiv_64/OBJ_EUROPE_LAKE_DISTRICT_SCAFELL.json`
+- [x] Scafell (964 m), 16, `recherche/massiv_64/OBJ_EUROPE_LAKE_DISTRICT_SCAFELL.json`
 - [ ] Pillar Rock (892 m), 10, `recherche/massiv_65/OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK.json`
 
 ### Stück 56.1 Ben Nevis und Glencoe (2 Ziele, 21 Einträge)
