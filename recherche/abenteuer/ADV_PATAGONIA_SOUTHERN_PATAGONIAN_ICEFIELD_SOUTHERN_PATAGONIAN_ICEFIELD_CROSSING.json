@@ -2,274 +2,216 @@
  "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING",
  "name": "Southern Patagonian Icefield Crossing",
  "start": {
-  "name": "Front Glaciar Jorge Montt",
-  "lat": -48.28,
-  "lon": -73.5
+  "name": "Strand im Fiordo Calvo vor dem Calvo-Gletscher",
+  "lat": -50.628,
+  "lon": -73.554
  },
  "ende": {
-  "name": "Ufer Seno de la Última Esperanza",
-  "lat": -51.45,
-  "lon": -73.24
+  "name": "Ufer des Brazo Rico (Südarm des Lago Argentino) an der Front des Perito-Moreno-Gletschers",
+  "lat": -50.49,
+  "lon": -73.05
  },
- "laenge_km": 400.0,
+ "laenge_km": 48.0,
  "wegpunkte": [
   {
-   "name": "Front Glaciar Jorge Montt",
-   "lat": -48.28,
-   "lon": -73.5,
-   "z": 50,
+   "name": "Strand im Fiordo Calvo, Lager 1",
+   "lat": -50.628,
+   "lon": -73.554,
+   "z": 10,
    "km": 0.0,
    "genau": "geschätzt"
   },
   {
-   "name": "Aufstieg auf den Nordteil",
-   "lat": -48.56,
-   "lon": -73.52,
-   "z": 500,
+   "name": "Lager 2 am unteren Calvo-Gletscher",
+   "lat": -50.621,
+   "lon": -73.541,
+   "z": 300,
+   "km": 2.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Depotlager auf 2400 Fuß, frei von Eistürmen",
+   "lat": -50.604,
+   "lon": -73.495,
+   "z": 730,
+   "km": 6.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Lager 5 im Firn",
+   "lat": -50.603,
+   "lon": -73.45,
+   "z": 1030,
+   "km": 9.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Lager 6",
+   "lat": -50.604,
+   "lon": -73.395,
+   "z": 1280,
+   "km": 13.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Lager 7, ab etwa 5000 Fuß harter Schnee",
+   "lat": -50.606,
+   "lon": -73.334,
+   "z": 1520,
+   "km": 17.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Calvo-Pass bei Lager 10, Wasserscheide und Grenze Chile/Argentinien",
+   "lat": -50.585,
+   "lon": -73.267,
+   "z": 2100,
+   "km": 24.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Querung des Südarms des Bismarck-Gletschers (Perito Moreno)",
+   "lat": -50.579,
+   "lon": -73.195,
+   "z": 1200,
+   "km": 29.5,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Lager 11 auf Fels am Gletscherrand",
+   "lat": -50.562,
+   "lon": -73.166,
+   "z": 1430,
    "km": 35.0,
    "genau": "geschätzt"
   },
   {
-   "name": "Unterer Nordteil",
-   "lat": -48.95,
-   "lon": -73.55,
-   "z": 1100,
-   "km": 80.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Ende der Spaltenzone",
-   "lat": -49.28,
-   "lon": -73.45,
-   "z": 1300,
-   "km": 120.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Nordrand Falla Reichert",
-   "lat": -49.55,
-   "lon": -73.45,
-   "z": 1100,
-   "km": 155.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Südrand Falla Reichert, Kartenlage unsicher",
-   "lat": -49.65,
-   "lon": -73.45,
-   "z": 900,
-   "km": 167.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Depotbereich südlich der Falla",
-   "lat": -49.93,
-   "lon": -73.45,
-   "z": 1200,
-   "km": 202.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Zentralplateau",
-   "lat": -50.6,
-   "lon": -73.45,
-   "z": 1220,
-   "km": 280.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Südplateau",
-   "lat": -51.0,
-   "lon": -73.45,
-   "z": 900,
-   "km": 330.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Unterer Glaciar Balmaceda",
-   "lat": -51.38,
-   "lon": -73.35,
-   "z": 200,
-   "km": 375.0,
-   "genau": "geschätzt"
-  },
-  {
-   "name": "Ufer Seno de la Última Esperanza",
-   "lat": -51.45,
-   "lon": -73.24,
-   "z": 0,
-   "km": 400.0,
+   "name": "Ufer Brazo Rico an der Gletscherfront",
+   "lat": -50.49,
+   "lon": -73.05,
+   "z": 178,
+   "km": 48.0,
    "genau": "geschätzt"
   }
  ],
  "abschnitte": [
   {
-   "name": "Einstieg Glaciar Jorge Montt",
+   "name": "Eisfall des Calvo-Gletschers",
    "von_km": 0.0,
+   "bis_km": 8.0,
+   "boden": "Gletscher",
+   "hoehe_von": 10,
+   "hoehe_bis": 915,
+   "gefahren": [
+    "kalbende Gletscherfront",
+    "Treibeis im Fjord",
+    "Eisbruch",
+    "Spalten",
+    "zweimal den ganzen Gletscher queren",
+    "Lasten dreimal tragen",
+    "Regen"
+   ]
+  },
+  {
+   "name": "Firnbecken bis zum harten Schnee",
+   "von_km": 8.0,
+   "bis_km": 17.5,
+   "boden": "Schnee",
+   "hoehe_von": 915,
+   "hoehe_bis": 1520,
+   "gefahren": [
+    "verdeckte Spalten",
+    "Schneebrücken",
+    "weicher Schnee",
+    "Whiteout",
+    "Erfrierungen an den Füßen"
+   ]
+  },
+  {
+   "name": "Oberes Eisfeld bis zum Calvo-Pass",
+   "von_km": 17.5,
+   "bis_km": 24.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1520,
+   "hoehe_bis": 2100,
+   "gefahren": [
+    "Spalten",
+    "Sturm",
+    "Schneetreiben",
+    "Depots wehen zu",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Höherer Arm des Bismarck-Gletschers bis Lager 11",
+   "von_km": 24.0,
    "bis_km": 35.0,
    "boden": "Gletscher",
-   "hoehe_von": 50,
+   "hoehe_von": 2100,
+   "hoehe_bis": 1430,
+   "gefahren": [
+    "Spalten",
+    "Blizzard",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Gletscherrand am Bismarck-Gletscher",
+   "von_km": 35.0,
+   "bis_km": 44.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1430,
    "hoehe_bis": 500,
    "gefahren": [
     "Spalten",
-    "kalbende Gletscherfront",
-    "Lasten mehrfach tragen"
+    "Eisbruch"
    ]
   },
   {
-   "name": "Unterer Nordteil des Eisfelds",
-   "von_km": 35.0,
-   "bis_km": 80.0,
-   "boden": "Inlandeis",
-   "hoehe_von": 500,
-   "hoehe_bis": 1100,
-   "gefahren": [
-    "Spalten",
-    "Sturm",
-    "Whiteout"
-   ]
-  },
-  {
-   "name": "Zerrissenes Eis mit Spaltensuche",
-   "von_km": 80.0,
-   "bis_km": 120.0,
-   "boden": "Gletscher",
-   "hoehe_von": 1100,
-   "hoehe_bis": 1300,
-   "gefahren": [
-    "Spalten",
-    "Schneebrücken",
-    "Whiteout"
-   ]
-  },
-  {
-   "name": "Anmarsch zur Falla Reichert",
-   "von_km": 120.0,
-   "bis_km": 155.0,
-   "boden": "Inlandeis",
-   "hoehe_von": 1300,
-   "hoehe_bis": 1100,
-   "gefahren": [
-    "Spalten",
-    "Sturm",
-    "Whiteout"
-   ]
-  },
-  {
-   "name": "Querung der Falla Reichert",
-   "von_km": 155.0,
-   "bis_km": 167.0,
-   "boden": "Gletscher",
-   "hoehe_von": 1100,
-   "hoehe_bis": 900,
-   "gefahren": [
-    "Eisbruch",
-    "Spalten",
-    "Düseneffekt mit Sturm",
-    "Schlitten abseilen"
-   ]
-  },
-  {
-   "name": "Depot und Weg nach Süden",
-   "von_km": 167.0,
-   "bis_km": 202.0,
-   "boden": "Inlandeis",
-   "hoehe_von": 900,
-   "hoehe_bis": 1200,
-   "gefahren": [
-    "Spalten",
-    "Sturm",
-    "Nässe"
-   ]
-  },
-  {
-   "name": "Zentralplateau",
-   "von_km": 202.0,
-   "bis_km": 280.0,
-   "boden": "Inlandeis",
-   "hoehe_von": 1200,
-   "hoehe_bis": 1220,
-   "gefahren": [
-    "Whiteout",
-    "Sturm",
-    "Spalten"
-   ]
-  },
-  {
-   "name": "Südplateau",
-   "von_km": 280.0,
-   "bis_km": 330.0,
-   "boden": "Inlandeis",
-   "hoehe_von": 1220,
-   "hoehe_bis": 900,
-   "gefahren": [
-    "Sturm",
-    "Whiteout",
-    "nasser Schnee"
-   ]
-  },
-  {
-   "name": "Ausstieg über Glaciar Balmaceda",
-   "von_km": 330.0,
-   "bis_km": 375.0,
-   "boden": "Gletscher",
-   "hoehe_von": 900,
-   "hoehe_bis": 200,
-   "gefahren": [
-    "Spalten",
-    "Eisbruch",
-    "Nebel"
-   ]
-  },
-  {
-   "name": "Gletscherrand bis zum Fjord",
-   "von_km": 375.0,
-   "bis_km": 400.0,
+   "name": "Moräne und Südbuchenwald bis zum See",
+   "von_km": 44.0,
+   "bis_km": 48.0,
    "boden": "Geröll",
-   "hoehe_von": 200,
-   "hoehe_bis": 0,
+   "hoehe_von": 500,
+   "hoehe_bis": 178,
    "gefahren": [
-    "Gletscherbäche",
-    "dichtes Gebüsch",
-    "Morast"
+    "Moräne",
+    "dichter Wald",
+    "Nacht ohne Zelt",
+    "Eisabbrüche in den See mit Flutwellen"
    ]
   }
  ],
  "jahreszeit": {
-  "monate": "Lange Tour von November bis Januar (1998/99) oder August bis Oktober (2003)",
-  "temperatur": "geschätzt, auf dem Plateau im Sommer etwa minus 10 bis plus 5 Grad, im Winter bis unter minus 20 Grad",
-  "wind": "vorherrschend stürmischer Westwind, Stürme über 100 km/h, in der Falla Reichert noch stärker (geschätzt), oft tagelang Whiteout"
+  "monate": "Mitte Dezember bis Ende Januar (Südsommer 1955/56)",
+  "temperatur": "geschätzt, im Fjord etwa 5 bis 12 Grad, auf dem Eisfeld etwa minus 12 bis plus 3 Grad",
+  "wind": "stürmischer Westwind mit Regen, Hagel und Schneetreiben. 1956 hinwärts besser als erwartet mit zwei Schneestürmen, zurück 36 Stunden Blizzard und sechs Tage starker Wind mit treibendem Schnee"
  },
  "rekorde": [
   {
    "art": "erster",
-   "jahr": 1999,
-   "wer": "Pablo Besser, Rodrigo Fica, José Montt, Mauricio Rojas (Chile), 98 Tage vom 1.11.1998 bis 30.1.1999",
-   "quelle": "http://publications.americanalpineclub.org/articles/12200431801/South-America-Hielo-Continental-Patagonian-Icecap-North-to-South-Unsupported-Traverse"
-  },
-  {
-   "art": "schnellster",
-   "jahr": 2003,
-   "wer": "Børge Ousland und Thomas Ulrich, 53 Tage, Ausstieg weiter nördlich über den Tyndallgletscher, nicht ganz dieselbe Strecke",
-   "quelle": "https://pataclimb.com/knowledge/hielos_en.html"
+   "jahr": 1956,
+   "wer": "H. W. Tilman (Großbritannien) und Jorge Quinteros (Chile), See um den 18. Januar 1956 erreicht, danach zu Fuß zurück zum Fjord (28. Januar). E. H. Marriott ging auf dem Eis mit, aber nicht bis zum See",
+   "quelle": "https://pubs.usgs.gov/pp/p1386i/chile-arg/wet/fields.html"
   }
  ],
- "stand_1963": "Kein durchgehender Weg der Länge nach. 1914 erreichte Federico Reichert das Plateau, 1931 querte Alberto De Agostini das Eisfeld von Ost nach West, 1955/56 querte H. W. Tilman mit Jorge Quinteros vom Calvo Fjord zum Lago Argentino und zurück, 1960/61 ging Eric Shipton von Jorge Montt nach Süden bis zum Upsalagletscher.",
+ "stand_1963": "Diese Querung war gemacht, 1955/56 von Tilman und Quinteros hin und zurück. Eine weitere Begehung bis Ende 1962 wurde nicht gefunden. Anderswo auf dem Eisfeld: Reichert versuchte es 1914 über den Moreno-Gletscher, Kölliker 1916 durch das Túnel-Tal und 1933 über den O'Higgins, De Agostini 1931 über den Upsala, Argentinier unter Major Huerta 1952 über das Eléctrico-Tal (Tilman nennt 1954). 1960/61 ging Shiptons Gruppe längs vom Jorge Montt zum Upsala.",
  "anreise": {
-  "wie": "1963 nur mit Schiff oder Kleinflugzeug zur Gegend von Caleta Tortel, weiter mit Boot zur Gletscherfront, Abholung im Süden mit Boot nach Puerto Natales (geschätzt). Heute Straße bis Tortel.",
+  "wie": "1955 mit dem eigenen Segelkutter Mischief von England über Punta Arenas durch die Kanäle in den Peel Inlet und den Fiordo Calvo, mit Beiboot durch Treibeis an den Strand. Die Marine hinterlegte Benzin in Puerto Bueno. Auf der argentinischen Seite nur der See, nächste Estancia etwa 80 km Fußweg um den See. Mannschaft bleibt beim Schiff und holt die Gruppe wieder ab.",
   "ab_jahr": null,
-  "erlaubnis": "Nationalpark Bernardo O’Higgins (CONAF), Grenzgebiet zu Argentinien, Meldung bei den Behörden nötig (Einzelheiten nicht nachgeprüft)"
+  "erlaubnis": "1955 keine Genehmigung in den Berichten erwähnt, Hilfe der chilenischen Marine. Heute Nationalparks Bernardo O'Higgins (Chile) und Los Glaciares (Argentinien), in Chile Genehmigung der Grenzdirektion DIFROL für das Eisfeld (Einzelheiten nicht nachgeprüft)"
  },
  "stationen": [],
- "varianten": "Ausstieg über den Tyndallgletscher nach Puerto Natales (Ousland und Ulrich 2003, 53 Tage, Start in Caleta Tortel mit Paddelschlitten). 1992 spanisch geführtes Team mit Hubschrauberflug über die Falla.",
+ "varianten": "Bismarck-Sattel (etwa 2290 m, Lager 8 und 9): 1956 zuerst versucht, unterhalb zu zerrissen, umgekehrt. Rückweg 1956: den unteren Eisfall oben umgangen und 600 m durch dichten Wald nach Lager 2 abgestiegen. 1998 Carsten Birckhahn (Deutschland) mit Partnern vom Fiordo Calvo über den Perito Moreno und per Kajak weiter zum Atlantik (ein spanisches Heft nennt 1996 und einen Pass weiter südlich). Die Längsquerung aus daten/routen.json ist ein eigenes Abenteuer.",
  "quellen": [
-  "https://pataclimb.com/knowledge/hielos_en.html",
-  "http://publications.americanalpineclub.org/articles/12200431801/South-America-Hielo-Continental-Patagonian-Icecap-North-to-South-Unsupported-Traverse",
-  "https://publications.americanalpineclub.org/articles/13201216546",
-  "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap",
-  "https://fitzroyexpediciones.com.ar/southern-patagonian-ice-field/",
-  "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field",
-  "daten/routen.json"
+  "https://www.alpinejournal.org.uk/Contents/Contents_1956_files/AJ61%201956%20271-278%20Tilman%20Patagonia.pdf",
+  "https://americanalpineclub.org/publications/aaj/the-patagonia-icecap/",
+  "https://pubs.usgs.gov/pp/p1386i/chile-arg/wet/fields.html",
+  "https://www.perrosalpinos.cl/imagenes/relatosdelosperros/alazan/cuadernospatagonicos/Lago%20Argentino.pdf",
+  "https://glaciologia.cl/wp-content/uploads/2024/12/03-Jorge-Quinteros_2107_240720_2311371.pdf",
+  "https://americanalpineclub.org/publications/aaj/south-america-chilean-patagonia-traverse/",
+  "H. W. Tilman, Mischief in Patagonia, Cambridge University Press 1957 (nicht gelesen, nur Besprechung https://publications.americanalpineclub.org/articles/12195815602/Mischief-in-Patagonia)",
+  "Höhen: Copernicus DEM 30 m"
  ],
- "bemerkung_fehlend": "Abschnittslängen und Höhen stammen aus daten/routen.json und sind geschätzt. Alle Koordinaten geschätzt, besonders die Lage der Falla Reichert. Kein Rekord für Winter oder allein gefunden. Hütten: auf dem Eis vor 1963 keine gefunden, heutige Schutzhütten ohne belegtes Baujahr nicht eingetragen."
+ "bemerkung_fehlend": "Lagen aus der Karte zu Tilmans Aufsatz im Alpine Journal, an heutige Küste und Höhen angepasst, also geschätzt (etwa 1 bis 2 km genau). Länge und km aus dieser Linie geschätzt, Tilman nennt keine genaue Streckenlänge. Höhen heutig, die Gletscher standen 1955 unten höher und weiter vorn. Belegt sind von Tilman das Depotlager auf 2400 Fuß, der Bismarck-Sattel auf 7500 Fuß und etwa 6 Meilen (10 km) von Lager 11 zum See, die hier gerechnete Linie ist dort 13 km lang. Landung je nach Quelle 16., 17. oder 18. Dezember 1955. Schnellste, Winter- und Alleinquerung nicht gefunden. Buch nicht gelesen. Keine Hütte oder Station auf der Strecke."
 }
