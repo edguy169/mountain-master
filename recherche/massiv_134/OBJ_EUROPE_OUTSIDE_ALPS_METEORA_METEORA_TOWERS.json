@@ -1,0 +1,1533 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_METEORA_METEORA_TOWERS",
+ "name": "Meteora Towers",
+ "hoehe": 600,
+ "lat": 39.71726,
+ "lon": 21.62834,
+ "bemerkung": "Routen auf kleineren Türmen enden unter der Höhe des Heiligen Geistes. Klöstertürme sind gesperrt.",
+ "gestein": [
+  {
+   "was": "alle Türme",
+   "gestein": "Konglomerat (Flusskiesel in Sandstein)",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Heiliger Geist",
+   "lat": 39.71726,
+   "lon": 21.62834,
+   "z": 600,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Holy_Spirit_Rock"
+  },
+  {
+   "art": "markant",
+   "name": "Kelch",
+   "lat": 39.72202,
+   "lon": 21.61727,
+   "z": 450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/kelch-psaropetra/1076470"
+  },
+  {
+   "art": "markant",
+   "name": "Spindel (Adrachti)",
+   "lat": 39.71325,
+   "lon": 21.62626,
+   "z": 380,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/spindel-adrachti/1076591"
+  },
+  {
+   "art": "markant",
+   "name": "Pixari",
+   "lat": 39.71318,
+   "lon": 21.6222,
+   "z": 510,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/archimedes-pixari/453579"
+  },
+  {
+   "art": "ort",
+   "name": "Kastraki",
+   "lat": 39.7135,
+   "lon": 21.6285,
+   "z": 350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_METEORA_TOWERS_PILLAR_OF_DREAMS",
+   "name": "Traumpfeiler (Pillar of Dreams)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Heinz Lothar Stutte, Helmut Mägdefrau",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Traumpfeiler (Pillar of Dreams)",
+     "lat": 39.7176,
+     "lon": 21.6288,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traumpfeiler (Pillar of Dreams) Stand 1",
+     "lat": 39.71768,
+     "lon": 21.62883,
+     "z": 433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traumpfeiler (Pillar of Dreams) Stand 2",
+     "lat": 39.71776,
+     "lon": 21.62886,
+     "z": 489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traumpfeiler (Pillar of Dreams) Stand 3",
+     "lat": 39.71784,
+     "lon": 21.62889,
+     "z": 544,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71792,
+     "lon": 21.62892,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatten",
+     "von_z": 350,
+     "bis_z": 433,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    },
+    {
+     "name": "Breiter Riss",
+     "von_z": 433,
+     "bis_z": 489,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    },
+    {
+     "name": "Verschneidung",
+     "von_z": 489,
+     "bis_z": 544,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    },
+    {
+     "name": "Gipfelplatten",
+     "von_z": 544,
+     "bis_z": 600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553",
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
+   ],
+   "offen": "Belegt: Nordnordostpfeiler des Heiligen Geistes, V+, 9 Seillängen, 250 m, Platten, breite Risse und Verschneidung. Reihenfolge der Abschnitte geschätzt. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora climbing classic routes \"Traumpfeiler\" \"Pillar of Dreams\" Heiliger Geist Hasse Stutte grade length",
+    "Traumpfeiler Heiliger Geist Erstbegehung Stutte Mägdefrau 1981",
+    "Μετέωρα \"Πιλιέ των ονείρων\" αναρρίχηση διαδρομή"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 250,
+   "seillaengen": 9
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_QUOD_ERAT_DEMONSTRANDUM",
+   "name": "Quod erat demonstrandum",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. Triebel, U. Rößler",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VIII+ / A2",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Quod erat demonstrandum",
+     "lat": 39.71752,
+     "lon": 21.62815,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quod erat demonstrandum Stand 1",
+     "lat": 39.7176,
+     "lon": 21.62818,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quod erat demonstrandum Stand 2",
+     "lat": 39.71768,
+     "lon": 21.62821,
+     "z": 540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71776,
+     "lon": 21.62824,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 420,
+     "bis_z": 480,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Schlüsselteil",
+     "von_z": 480,
+     "bis_z": 540,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 540,
+     "bis_z": 600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
+   ],
+   "offen": "Belegt: Heiliger Geist, VIII+ und A2, 6 Seillängen, 170 m. Lage der Linie in der Wand unbekannt. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora \"Quod erat demonstrandum\" OR \"Athena\" climbing route Hasse 1994 1995",
+    "\"Quod erat demonstrandum\" Triebel Rößler Meteora Heiliger Geist",
+    "Quod erat demonstrandum Kletterroute Meteora VIII+ A2 Erstbegehung 1995",
+    "Meteora multipitch \"Quod erat demonstrandum\" Holy Spirit tower 170 m aid",
+    "Μετέωρα Άγιο Πνεύμα \"Quod erat demonstrandum\" διαδρομή"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 170,
+   "seillaengen": 6
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_ATHENA",
+   "name": "Athena",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Aris Theodoropoulos, Dimitris Sotirakis, V. Karoubis",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VII+ / A1",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Athena",
+     "lat": 39.71715,
+     "lon": 21.6286,
+     "z": 390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Athena Stand 1",
+     "lat": 39.71723,
+     "lon": 21.62863,
+     "z": 460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Athena Stand 2",
+     "lat": 39.71731,
+     "lon": 21.62866,
+     "z": 530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71739,
+     "lon": 21.62869,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen unten",
+     "von_z": 390,
+     "bis_z": 460,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Verschneidungen oben",
+     "von_z": 460,
+     "bis_z": 530,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Schwarze Wasserrinne",
+     "von_z": 530,
+     "bis_z": 600,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
+   ],
+   "offen": "Belegt: Heiliger Geist, VII+ und A1 (frei 7b+), 6 Seillängen, 210 m. Aufbau nach der Beschreibung der Kletterseite (Verschneidungen, dann Wasserrinne), Zuordnung nicht sicher. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Μετέωρα Άγιο Πνεύμα διαδρομή \"Αθηνά\" Θεοδωρόπουλος Σωτηράκης 1994",
+    "Athena route Holy Ghost Meteora VII+ A1 Theodoropoulos 210 m",
+    "Meteora \"Athena\" route 1994 Sotirakis Karoubis Heiliger Geist (in der Suche nach Quod erat demonstrandum OR Athena)"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 210,
+   "seillaengen": 6
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_COMMUNITY_ROUTE",
+   "name": "Community Route (Gemeinschaftsweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dietrich Hasse, Sepp Eichinger, H. Mägdefrau, Heinz Lothar Stutte",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Community Route (Gemeinschaftsweg)",
+     "lat": 39.712,
+     "lon": 21.627,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Community Route (Gemeinschaftsweg) Stand 1",
+     "lat": 39.71208,
+     "lon": 21.62703,
+     "z": 415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alyssos",
+     "lat": 39.71216,
+     "lon": 21.62706,
+     "z": 500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 330,
+     "bis_z": 415,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.kalampaka.com/en/climbing-in-meteora/history/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 415,
+     "bis_z": 500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.kalampaka.com/en/climbing-in-meteora/history/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.kalampaka.com/en/climbing-in-meteora/history/",
+    "https://explorersweb.com/?p=106638"
+   ],
+   "offen": "Belegt: Ostseite des Alyssos, 27. bis 30. März 1978. Grad und Länge unbekannt, Wert 6 geschätzt. Lage des Turms nur grob geschätzt. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora \"Gemeinschaftsweg\" Heiliger Geist OR Alyssos Hasse Eichinger 1978 Kletterroute",
+    "Meteora Alyssos east face \"Community Route\" first ascent Hasse 1978",
+    "Μετέωρα Άλυσος αναρρίχηση \"κοινή διαδρομή\" Hasse 1978"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_VIA_SCORPION",
+   "name": "Via Scorpion",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Roman Ziegler, Kaspar Ochsner",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b frei, V- A0",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Via Scorpion",
+     "lat": 39.7132,
+     "lon": 21.62626,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Via Scorpion Stand 1",
+     "lat": 39.71328,
+     "lon": 21.62629,
+     "z": 358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Spindel",
+     "lat": 39.71336,
+     "lon": 21.62632,
+     "z": 380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 335,
+     "bis_z": 358,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/spindel-adrachti/1076591"
+    },
+    {
+     "name": "Zweite Länge mit Hakenleiter",
+     "von_z": 358,
+     "bis_z": 380,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/spindel-adrachti/1076591"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/spindel-adrachti/1076591",
+    "https://www.thecrag.com/de/klettern/greece/meteora/area/749491485"
+   ],
+   "offen": "Belegt: Südseite der Spindel (Adrachti), 2 Seillängen, 30 bis 40 m, frei 6a+ und 7b, mit Hakenleiter V- A0. Turmhöhe und Lage der Linie geschätzt.",
+   "gesucht": [
+    "Meteora \"Via Scorpion\" OR \"Skorpion\" climbing route 1980",
+    "Adrachti Spindle Meteora \"Via Scorpion\" first ascent Hasse Stutte",
+    "Kletterführer Meteora Spindel Skorpionweg Erstbegehung 1980"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 40,
+   "seillaengen": 2
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_ARCHIMEDES",
+   "name": "Archimedes",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dietrich Hasse, Heinz Lothar Stutte, Helmut Mägdefrau",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Archimedes",
+     "lat": 39.71318,
+     "lon": 21.6222,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Archimedes Stand 1",
+     "lat": 39.71326,
+     "lon": 21.62223,
+     "z": 380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Archimedes Stand 2",
+     "lat": 39.71334,
+     "lon": 21.62226,
+     "z": 445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pixari",
+     "lat": 39.71342,
+     "lon": 21.62229,
+     "z": 510,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsstufen",
+     "von_z": 315,
+     "bis_z": 380,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/archimedes-pixari/453579"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 380,
+     "bis_z": 445,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/archimedes-pixari/453579"
+    },
+    {
+     "name": "Ausstiegskamin",
+     "von_z": 445,
+     "bis_z": 510,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/archimedes-pixari/453579"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/archimedes-pixari/453579",
+    "https://www.ukclimbing.com/logbook/crags/meteora-22008/archimede-657546"
+   ],
+   "offen": "Belegt: Kamin in der Nordwestwand des Pixari, V, 5 Seillängen, etwa 195 m, wenig Sicherungen, leichteste Route des Turms. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora \"Pebbles in the Sky\" OR \"Archimedes\" routes.gr climbing route 1977 1990",
+    "Meteora routes.gr Archimedes Pixari first ascent 1977 Hasse",
+    "Μετέωρα αναρρίχηση Αρχιμήδης Πιξάρι διαδρομή"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 195,
+   "seillaengen": 5
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_EIERTANZ",
+   "name": "Eiertanz",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Heinz Lothar Stutte, Otto Scheda",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI- A1",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Eiertanz",
+     "lat": 39.72205,
+     "lon": 21.61735,
+     "z": 325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiertanz Stand 1",
+     "lat": 39.72213,
+     "lon": 21.61738,
+     "z": 349,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiertanz Stand 2",
+     "lat": 39.72221,
+     "lon": 21.61741,
+     "z": 373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiertanz Stand 3",
+     "lat": 39.72229,
+     "lon": 21.61744,
+     "z": 412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiertanz Stand 4",
+     "lat": 39.72237,
+     "lon": 21.61747,
+     "z": 431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kelch",
+     "lat": 39.72245,
+     "lon": 21.6175,
+     "z": 450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 325,
+     "bis_z": 349,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/285748/eiertanz.html"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 349,
+     "bis_z": 373,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/285748/eiertanz.html"
+    },
+    {
+     "name": "Dritte Länge, Platte und Wasserrinne",
+     "von_z": 373,
+     "bis_z": 412,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/285748/eiertanz.html"
+    },
+    {
+     "name": "Gang zum Vorgipfel",
+     "von_z": 412,
+     "bis_z": 431,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/285748/eiertanz.html"
+    },
+    {
+     "name": "Spreizschritt und Gipfel",
+     "von_z": 431,
+     "bis_z": 450,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/285748/eiertanz.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/285748/eiertanz.html",
+    "https://www.thecrag.com/en/climbing/greece/meteora/kelch",
+    "https://summitpost.org/kelch-psaropetra/1076470"
+   ],
+   "offen": "Belegt: Ostseite des Kelch, 130 m, 5 Seillängen, VI- A1 (frei etwa VII), Spreizschritt über die Kluft. Letzte Länge gehört zum Nordweg. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora \"Eiertanz\" climbing route tower grade first ascent 1982",
+    "Eiertanz Kelch Meteora Stutte Scheda Kletterroute Ringe",
+    "Μετέωρα Δισκοπότηρο αναρρίχηση Eiertanz διαδρομή"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 130,
+   "seillaengen": 5
+  },
+  {
+   "id": "ROUTE_METEORA_TOWERS_PEBBLES_IN_THE_SKY",
+   "name": "Pebbles in the Sky",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbgreece.com/category/crags/thessaly/meteora",
+    "https://www.montblanclines.com/products/meteora-west-faces"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Kletterseite führt ihn beim Sektor Alpha Spur, eine Wandseite ist nicht bekannt, darum ohne Linie. Jahr 1990 steht im Bestand (Quelle dort Mont Blanc Lines, nicht geprüft) und wurde in den Suchen nicht bestätigt.",
+   "gesucht": [
+    "Meteora \"Pebbles in the Sky\" OR \"Archimedes\" routes.gr climbing route 1977 1990 (zweiter Name)",
+    "Mont Blanc Lines Meteora \"Pebbles in the Sky\" topo west faces",
+    "\"Pebbles in the Sky\" Meteora climbing route 1990 tower",
+    "Meteora Kletterroute \"Pebbles in the Sky\" Erstbegehung Kiesel",
+    "Μετέωρα αναρρίχηση \"Pebbles in the Sky\" διαδρομή 1990"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_METEORA_ACTION_DIRECTE",
+   "name": "Action Directe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christos Batalogiannis, V. Batsios",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA X (frei), VIII- A2",
+   "grad_uiaa": "IX",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Action Directe",
+     "lat": 39.7174,
+     "lon": 21.6279,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Action Directe Stand 1",
+     "lat": 39.71748,
+     "lon": 21.62793,
+     "z": 440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Action Directe Stand 2",
+     "lat": 39.71756,
+     "lon": 21.62796,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71764,
+     "lon": 21.62799,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 360,
+     "bis_z": 440,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Schwarzer Streifen",
+     "von_z": 440,
+     "bis_z": 560,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Gipfelteil",
+     "von_z": 560,
+     "bis_z": 600,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
+   ],
+   "offen": "Belegt: schwarzer Streifen in der Nordwestwand des Heiligen Geistes, 7 Seillängen, 240 m, VIII- A2, frei bis 8b (erstmals frei 2014). Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora \"Action Directe\" Heiliger Geist Batalogiannis 1995 Le Nevé"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 240,
+   "seillaengen": 7
+  },
+  {
+   "id": "MM_NEU_METEORA_WAHNSINNSVERSCHNEIDUNG",
+   "name": "Wahnsinnsverschneidung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Sepp Eichinger, Hans Weninger, Gunter Kroh",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI+ A1",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Wahnsinnsverschneidung",
+     "lat": 39.71748,
+     "lon": 21.6287,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wahnsinnsverschneidung Stand 1",
+     "lat": 39.71756,
+     "lon": 21.62873,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71764,
+     "lon": 21.62876,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Verschneidung",
+     "von_z": 420,
+     "bis_z": 510,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "von_z": 510,
+     "bis_z": 600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
+   ],
+   "offen": "Belegt: Heiliger Geist, VI+ A1 (oder VII), 6 Seillängen, 180 m, Verschneidung mit viel Gegendruckkletterei. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora \"Wahnsinnsverschneidung\" Corner of Madness Eichinger 1983"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 180,
+   "seillaengen": 6
+  },
+  {
+   "id": "MM_NEU_METEORA_NORDWEG_KELCH",
+   "name": "Nordweg am Kelch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dietrich Hasse, Sepp Eichinger",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordweg am Kelch",
+     "lat": 39.7223,
+     "lon": 21.6172,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordweg am Kelch Stand 1",
+     "lat": 39.72238,
+     "lon": 21.61723,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kelch",
+     "lat": 39.72246,
+     "lon": 21.61726,
+     "z": 450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 360,
+     "bis_z": 420,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kelch-psaropetra/1076470"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 420,
+     "bis_z": 450,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kelch-psaropetra/1076470"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/kelch-psaropetra/1076470",
+    "https://www.summitpost.org/route/285748/eiertanz.html"
+   ],
+   "offen": "Belegt: erste Besteigung des Kelch am 20.8.1975, V A1, 95 m, 3 Seillängen. Aufbau geschätzt. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Meteora Kelch Nordweg 1975 Hasse Eichinger erste Route"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 95,
+   "seillaengen": 3
+  },
+  {
+   "id": "MM_NEU_METEORA_NORDWESTWEG",
+   "name": "Nordwestweg am Heiligen Geist",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dietrich Hasse, Heinz Lothar Stutte",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+ A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordwestweg am Heiligen Geist",
+     "lat": 39.7177,
+     "lon": 21.6278,
+     "z": 370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestweg am Heiligen Geist Stand 1",
+     "lat": 39.71778,
+     "lon": 21.62783,
+     "z": 447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestweg am Heiligen Geist Stand 2",
+     "lat": 39.71786,
+     "lon": 21.62786,
+     "z": 523,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71794,
+     "lon": 21.62789,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 370,
+     "bis_z": 447,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Stelle mit Haken zum Ziehen",
+     "von_z": 447,
+     "bis_z": 523,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Gipfelteil",
+     "von_z": 523,
+     "bis_z": 600,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+   ],
+   "offen": "Belegt: 11.8.1976, V+ A1, 8 Seillängen, 240 m. Aufbau geschätzt. Verlauf und Höhen geschätzt.",
+   "gesucht": [],
+   "endet_unter_gipfel": false,
+   "laenge_m": 240,
+   "seillaengen": 8
+  },
+  {
+   "id": "MM_NEU_METEORA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Traumpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Heinz Lothar Stutte, Helmut Mägdefrau",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Traumpfeiler (Pillar of Dreams)",
+     "lat": 39.7176,
+     "lon": 21.6288,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traumpfeiler (Pillar of Dreams) Stand 1",
+     "lat": 39.71768,
+     "lon": 21.62883,
+     "z": 433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traumpfeiler (Pillar of Dreams) Stand 2",
+     "lat": 39.71776,
+     "lon": 21.62886,
+     "z": 489,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traumpfeiler (Pillar of Dreams) Stand 3",
+     "lat": 39.71784,
+     "lon": 21.62889,
+     "z": 544,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71792,
+     "lon": 21.62892,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatten",
+     "von_z": 350,
+     "bis_z": 433,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    },
+    {
+     "name": "Breiter Riss",
+     "von_z": 433,
+     "bis_z": 489,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    },
+    {
+     "name": "Verschneidung",
+     "von_z": 489,
+     "bis_z": 544,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    },
+    {
+     "name": "Gipfelplatten",
+     "von_z": 544,
+     "bis_z": 600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553",
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://www.thecrag.com/en/climbing/greece/meteora/heiliger-geist"
+   ],
+   "offen": "Gleiche Linie wie der Traumpfeiler. Er ist mit V+ frei die leichteste der 15 bei SummitPost genannten Routen auf den Heiligen Geist. Auf anderen Türmen gibt es leichtere Wege.",
+   "gesucht": [],
+   "endet_unter_gipfel": false,
+   "laenge_m": 250,
+   "seillaengen": 9,
+   "gleich_wie": "ROUTE_METEORA_TOWERS_PILLAR_OF_DREAMS"
+  },
+  {
+   "id": "MM_NEU_METEORA_ABSTIEG",
+   "name": "Abseilen über den Weg des Wassers",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kastraki, Platz",
+     "lat": 39.7135,
+     "lon": 21.6285,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südseite bei der kleinen Kirche",
+     "lat": 39.7164,
+     "lon": 21.6283,
+     "z": 505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilpiste Weg des Wassers",
+     "lat": 39.7169,
+     "lon": 21.62832,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heiliger Geist",
+     "lat": 39.71726,
+     "lon": 21.62834,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg vom Dorf",
+     "von_z": 350,
+     "bis_z": 505,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178"
+    },
+    {
+     "name": "Abseilen in drei Stücken (15, 40, 40 m)",
+     "von_z": 505,
+     "bis_z": 600,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+     "abseilen": true,
+     "hoehe_m": 95
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/holy-ghost-heiliger-geist/943178",
+    "https://Summitpost.org/traumpfeiler-pillar-of-dreams/292553"
+   ],
+   "offen": "Belegt: 3 Abseilstellen (15, 40, 40 m) entlang des Weges des Wassers auf der Süd- bis Südwestseite, dann Pfad zum Dorf. Höhen und Lage geschätzt.",
+   "gesucht": []
+  }
+ ]
+}

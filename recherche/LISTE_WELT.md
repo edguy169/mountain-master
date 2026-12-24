@@ -557,7 +557,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 168.1 Meteora (1 Ziele, 8 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Meteora Towers, 8, `recherche/massiv_134/OBJ_EUROPE_OUTSIDE_ALPS_METEORA_METEORA_TOWERS.json`
+- [x] Meteora Towers, 8, `recherche/massiv_134/OBJ_EUROPE_OUTSIDE_ALPS_METEORA_METEORA_TOWERS.json`
 
 ### Stück 192.1 Peilstein (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
