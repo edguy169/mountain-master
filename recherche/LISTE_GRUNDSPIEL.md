@@ -137,7 +137,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Crast' Agüzza (3870 m), 3, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_CRAST_AGUZZA.json`
 - [x] Piz Zupò (3996 m), 2, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_ZUPO.json`
 - [x] Piz Morteratsch (3751 m), 2, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_MORTERATSCH.json`
-- [ ] Monte Disgrazia (3678 m), 2, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_MONTE_DISGRAZIA.json`
+- [x] Monte Disgrazia (3678 m), 2, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_MONTE_DISGRAZIA.json`
 - [ ] Bellavista (3922 m), 1, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_BELLAVISTA.json`
 
 ## Stück 26.1 Alpstein (4 Ziele, 0 Einträge)

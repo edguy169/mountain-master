@@ -1,0 +1,1027 @@
+{
+ "ziel": "OBJ_ALPS_BREGAGLIA_RANGE_MONTE_DISGRAZIA",
+ "name": "Monte Disgrazia",
+ "hoehe": 3678,
+ "lat": 46.26917,
+ "lon": 9.74917,
+ "gestein": [
+  {
+   "was": "Frei stehender Berg mit fünf Graten und Gletschern, an der Oberfläche verwitterter Serpentinit",
+   "gestein": "Serpentinit",
+   "fest": "brüchig",
+   "quelle": "https://www.wikiwand.com/it/articles/Monte_Disgrazia"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Ponti",
+   "lat": 46.2525,
+   "lon": 9.729,
+   "z": 2559,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+  },
+  {
+   "art": "biwak",
+   "name": "Bivacco Oggioni",
+   "lat": 46.2755,
+   "lon": 9.7565,
+   "z": 3151,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_DISGRAZIA_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Leslie Stephen, E. S. Kennedy und Thomas Cox mit Melchior Anderegg",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Ponti",
+     "lat": 46.2525,
+     "lon": 9.729,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghiacciaio di Preda Rossa",
+     "lat": 46.2655,
+     "lon": 9.738,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella di Pioda",
+     "lat": 46.273,
+     "lon": 9.739,
+     "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen über der Hütte",
+     "von_z": 2559,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    },
+    {
+     "name": "Gletscher zur Sella di Pioda",
+     "von_z": 3000,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    },
+    {
+     "name": "Nordwestgrat, Schnee und leichte Felsstufen",
+     "von_z": 3387,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/monte-disgrazia/152527",
+    "https://de.wikipedia.org/wiki/Monte_Disgrazia",
+    "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "24. August 1862 (andere Quellen 23. August)."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Stephen und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Ponti",
+     "lat": 46.2525,
+     "lon": 9.729,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghiacciaio di Preda Rossa",
+     "lat": 46.2655,
+     "lon": 9.738,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella di Pioda",
+     "lat": 46.273,
+     "lon": 9.739,
+     "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen über der Hütte",
+     "von_z": 2559,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    },
+    {
+     "name": "Gletscher zur Sella di Pioda",
+     "von_z": 3000,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    },
+    {
+     "name": "Nordwestgrat, Schnee und leichte Felsstufen",
+     "von_z": 3387,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/monte-disgrazia/152527",
+    "https://de.wikipedia.org/wiki/Monte_Disgrazia"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "Gleiche Linie wie der Nordwestgrat.",
+   "gleich_wie": "ROUTE_MONTE_DISGRAZIA_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_ABSTIEG",
+   "name": "Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1862,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Stephen und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Ponti",
+     "lat": 46.2525,
+     "lon": 9.729,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghiacciaio di Preda Rossa",
+     "lat": 46.2655,
+     "lon": 9.738,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella di Pioda",
+     "lat": 46.273,
+     "lon": 9.739,
+     "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen über der Hütte",
+     "von_z": 2559,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    },
+    {
+     "name": "Gletscher zur Sella di Pioda",
+     "von_z": 3000,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    },
+    {
+     "name": "Nordwestgrat, Schnee und leichte Felsstufen",
+     "von_z": 3387,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/monte-disgrazia/152527",
+    "https://de.wikipedia.org/wiki/Monte_Disgrazia"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_MONTE_DISGRAZIA_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_MONTE_DISGRAZIA_NORTHEAST_RIDGE",
+   "name": "Corda Molla (Nordnordostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "jahr_genau": "belegt",
+   "erstbegeher": "B. De Ferrari mit Ignazio Dell'Andrino",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD+, III, 45°",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Oggioni",
+     "lat": 46.2755,
+     "lon": 9.7565,
+     "z": 3151,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle unter der Punta Kennedy",
+     "lat": 46.274,
+     "lon": 9.755,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe der Corda Molla",
+     "lat": 46.2715,
+     "lon": 9.752,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Biwak zum Grat",
+     "von_z": 3151,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+    },
+    {
+     "name": "Felsiger Gratteil mit Auf und Ab",
+     "von_z": 3200,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+    },
+    {
+     "name": "Schneerampe und Ausstieg",
+     "von_z": 3450,
+     "bis_z": 3678,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf",
+    "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "August 1914. Teile der Nordnordostseite wurden schon 1882 begangen."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_VIA_DEGLI_INGLESI",
+   "name": "Nordwand, Via degli Inglesi",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1910,
+   "jahr_genau": "belegt",
+   "erstbegeher": "William Norman Ling und Harold Raeburn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD bis D",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vedretta del Disgrazia",
+     "lat": 46.275,
+     "lon": 9.744,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Nordwand",
+     "lat": 46.2725,
+     "lon": 9.745,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westnordwestgrat",
+     "lat": 46.2703,
+     "lon": 9.7465,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+    },
+    {
+     "name": "Schneebahn rechts in der Wand",
+     "von_z": 3200,
+     "bis_z": 3550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+    },
+    {
+     "name": "Westnordwestgrat",
+     "von_z": 3550,
+     "bis_z": 3678,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/",
+    "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "8. August 1910. Grad geschätzt, Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_NORDWAND_SCHENATTI",
+   "name": "Nordwand, Via Schenatti",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Giacomo Schenatti mit Antonio Lucchetti Albertini",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vedretta del Disgrazia",
+     "lat": 46.275,
+     "lon": 9.744,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in Wandmitte",
+     "lat": 46.2718,
+     "lon": 9.748,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter dem Grat",
+     "lat": 46.2703,
+     "lon": 9.7486,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Bergschrund",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
+    },
+    {
+     "name": "Steile Eiswand in Wandmitte",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
+    },
+    {
+     "name": "Ausstieg zum Gipfelgrat",
+     "von_z": 3500,
+     "bis_z": 3678,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf",
+    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "Nur Jahr, Name und Lage in Wandmitte belegt. Seilpartner und Grad nicht sicher."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_SUEDWESTGRAT_BARONI",
+   "name": "Südwestgrat (Via Baroni)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Antonio Baroni mit Francesco Lurani Cernuschi",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD, III",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Ponti",
+     "lat": 46.2525,
+     "lon": 9.729,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Südwestpfeiler",
+     "lat": 46.264,
+     "lon": 9.743,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Felsrücken",
+     "lat": 46.2665,
+     "lon": 9.7465,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Preda Rossa zum Einstieg",
+     "von_z": 2559,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+    },
+    {
+     "name": "Unterer Felsrücken",
+     "von_z": 3100,
+     "bis_z": 3400,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3400,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3",
+    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "Höhen der Zwischenpunkte teils geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_CANALONE_SCHENATTI",
+   "name": "Südwestseite, Canalone Schenatti",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD-, II, 50°",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Ponti",
+     "lat": 46.2525,
+     "lon": 9.729,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Rinne",
+     "lat": 46.267,
+     "lon": 9.741,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 46.27,
+     "lon": 9.7455,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Preda Rossa zur Rinne",
+     "von_z": 2559,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 3500,
+     "bis_z": 3678,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300",
+    "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "Jahr und Erstbegeher unbekannt."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_SUEDWAND_DIRETTA",
+   "name": "Südwand, Diretta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1897,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Christian Klucker und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+ bis TD-, 85°",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Ponti",
+     "lat": 46.2525,
+     "lon": 9.729,
+     "z": 2559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südwand",
+     "lat": 46.265,
+     "lon": 9.7485,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelüberhang",
+     "lat": 46.2685,
+     "lon": 9.749,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Preda Rossa zur Wand",
+     "von_z": 2559,
+     "bis_z": 3180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/"
+    },
+    {
+     "name": "Eisrinnen in der Wand",
+     "von_z": 3180,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/"
+    },
+    {
+     "name": "Direkter Ausstieg unter dem Überhang",
+     "von_z": 3600,
+     "bis_z": 3678,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/",
+    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+   ],
+   "gesucht": [
+    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
+    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
+    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+   ],
+   "offen": "Die Quelle vermutet nur, dass dies die Linie von Klucker ist. Grad nach heutigen Eisverhältnissen."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Weitere Wege aus der Geschichte (Ventinagletscher 1874, Südwestrinne 1897, Nordostwand 1900) nur dem Jahr nach bekannt und nicht aufgenommen."
+}
