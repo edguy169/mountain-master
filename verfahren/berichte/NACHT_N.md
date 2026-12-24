@@ -1,0 +1,34 @@
+# Bericht Nacht, Liste N, Himalaya und China
+
+Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
+
+**NASA-Schlüssel:** Die Datei kam mit dem Auftrag nicht an, danach ist gefragt. Bis dahin werden die Lagen geprüft und gesetzt, sie gelten danach unverändert weiter. Alle 16 Karten liegen im Gebiet der NASA-Höhen, die Kacheln stehen schon in den Konfigs.
+
+| Karte | Höhen | Fläche | Felder | Routen, Verweise | MB | `pruefen.py`, `widerspruch.py` | Falsche Lagen, berichtigt |
+|---|---|---|---|---|---|---|---|
+
+## Gipfellagen, vor dem Bau geprüft
+
+Alle 54 Ziele an den Höhen und an der Landkarte nachgemessen. Berichtigt in `daten/massivliste.json`:
+
+| Gipfel | Karte | Befund |
+|---|---|---|
+| Kedar Dome | 105.1 | „Gipfel weit weg“: die Recherche stimmt (Landkarte 101 m daneben), die Kartenliste lag 1,8 km falsch |
+| Bhagirathi III | 105.1 | lag genau auf Bhagirathi II, richtig ist 1,2 bis 1,4 km weiter südlich |
+| Nilkantha, Shivling, Bhagirathi II | 105.1 | 1,3 km, 0,4 km und 0,2 km gerückt |
+| Siguniang San Feng, Er Feng | 136.1 | beide saßen einen Gipfel zu weit nördlich (1,4 km), Höhen und Landkarte passen jetzt. Die Routen der Recherche dort vermutlich ebenso verschoben |
+| Cogar Lakpa | 263.1 | „Gipfel weit weg“: die Recherche stimmt (Landkarte 39 m daneben), die Kartenliste lag 17,7 km falsch. Kasten in `daten/karten.json` nach Norden und Westen erweitert |
+| Jitchu Drake | 243.1 | auf den höchsten der drei Gipfel gerückt (0,7 km), er passt am besten zur Höhe 6.662 m |
+| Jomolhari | 243.1 | 0,5 km gerückt |
+
+Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.000 m zu niedrig.
+
+## Annahmen je Karte
+
+## Hängt
+
+Bisher nichts.
+
+## Fragen mit Vorschlag
+
+Der Vorschlag ist jeweils schon gebaut.

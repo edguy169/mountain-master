@@ -1,0 +1,58 @@
+{
+ "nr": 238,
+ "name": "Namcha Barwa Himal",
+ "ordner": "massiv_238_namcha_barwa_himal",
+ "stueck": "292.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  238
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32646,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3800,
+ "schneegrenze": 5300,
+ "hauptwind_grad": 271,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Namcha Barwa",
+   "lat": 29.63056,
+   "lon": 95.05528,
+   "z": 7782,
+   "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_NAMCHA_BARWA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  619
+ ],
+ "luecke_glatt": []
+}

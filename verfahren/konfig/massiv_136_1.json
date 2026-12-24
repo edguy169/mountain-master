@@ -1,0 +1,93 @@
+{
+ "nr": 106,
+ "name": "Qionglai Mountains",
+ "ordner": "massiv_106_qionglai_mountains",
+ "stueck": "136.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  106
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32648,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 3700,
+ "schneegrenze": 5100,
+ "hauptwind_grad": 272,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Siguniang Shan - Yaomei Feng",
+   "lat": 31.10635,
+   "lon": 102.90198,
+   "z": 6250,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_YAOMEI_FENG",
+   "suche_m": 150
+  },
+  {
+   "name": "Seerdengpu",
+   "lat": 31.19944,
+   "lon": 102.89389,
+   "z": 5592,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SEERDENGPU",
+   "suche_m": 150
+  },
+  {
+   "name": "Pomiu",
+   "lat": 31.11355,
+   "lon": 102.8438,
+   "z": 5413,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_POMIU",
+   "suche_m": 150
+  },
+  {
+   "name": "Siguniang Shan - San Feng",
+   "lat": 31.08083,
+   "lon": 102.90694,
+   "z": 5355,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_SAN_FENG",
+   "suche_m": 150
+  },
+  {
+   "name": "Siguniang Shan - Er Feng",
+   "lat": 31.06889,
+   "lon": 102.90861,
+   "z": 5276,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_ER_FENG",
+   "suche_m": 150
+  },
+  {
+   "name": "Siguniang Shan - Da Feng",
+   "lat": 31.05556,
+   "lon": 102.90583,
+   "z": 5025,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_DA_FENG",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  527
+ ],
+ "luecke_glatt": []
+}

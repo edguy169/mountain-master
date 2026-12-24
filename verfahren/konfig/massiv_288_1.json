@@ -1,0 +1,58 @@
+{
+ "nr": 234,
+ "name": "Labuche / Lapche Kang Group",
+ "ordner": "massiv_234_labuche_lapche_kang_group",
+ "stueck": "288.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  234
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32645,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3800,
+ "schneegrenze": 5300,
+ "hauptwind_grad": 271,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Lapche Kang I",
+   "lat": 28.3042,
+   "lon": 86.3508,
+   "z": 7367,
+   "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_LAPCHE_KANG_I",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  676
+ ],
+ "luecke_glatt": []
+}

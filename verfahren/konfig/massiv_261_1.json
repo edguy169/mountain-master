@@ -1,0 +1,58 @@
+{
+ "nr": 209,
+ "name": "Gurans Himal, Api",
+ "ordner": "massiv_209_gurans_himal_api",
+ "stueck": "261.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  209
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32644,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3800,
+ "schneegrenze": 5300,
+ "hauptwind_grad": 271,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Api",
+   "lat": 30.00528,
+   "lon": 80.92972,
+   "z": 7132,
+   "id": "OBJ_HIMALAYA_GURANS_HIMAL_API",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  605
+ ],
+ "luecke_glatt": []
+}

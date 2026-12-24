@@ -14,7 +14,7 @@ def anlegen(st,land=None,zu={}):
         if str(json.load(open(f,encoding='utf8')).get('stueck'))==str(st):raise SystemExit('Das Stück %s hat schon eine Konfig: %s'%(st,f))
     if s.get('art')=='Klettergarten':import kletter;return kletter.anlegen(st,zu)      # Umrisse der Felsen kommen danach von Hand dazu (kletter.py)
     b=json.loads(s['grenzen']) if isinstance(s['grenzen'],str) else s['grenzen'];la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;zi=laden.ziele({'stueck':st});ML=json.load(open(os.path.join(laden.P,'daten','massivliste.json'),encoding='utf8'));Z={z['id']:z for m in ML for z in (json.loads(m['ziele']) if isinstance(m['ziele'],str) else m['ziele']) if 'id' in z}
-    nr=s['massivliste'];nr=json.loads(nr) if isinstance(nr,str) else nr;hoehen=zu.pop('hoehen',None) or quellen.vorschlag(*b);hoehen=[hoehen] if isinstance(hoehen,str) else hoehen;fein=hoehen[0]!='copernicus'
+    nr=s['massivliste'];nr=json.loads(nr) if isinstance(nr,str) else nr;hoehen=zu.pop('hoehen',None) or (['nasa_hma','copernicus'] if land=='himalaya' else quellen.vorschlag(*b));hoehen=[hoehen] if isinstance(hoehen,str) else hoehen;fein=hoehen[0]!='copernicus'
     R={}
     for n_ in nr:
         for f in __import__('glob').glob(os.path.join(laden.P,'recherche','massiv_%02d'%int(n_),'*.json')):
@@ -49,6 +49,10 @@ def anlegen(st,land=None,zu={}):
         if w>3000:print('   Bei diesem Abstand stimmt vielleicht auch der Kasten des Stücks in daten/karten.json nicht')
     if hoehen[0] in('copernicus','nasa_hma'):K['gipfel_heben']=True      # Radarhöhen kappen spitze Gipfel um 20 bis 80 m
     if any(q in('copernicus','nasa_hma') for q in hoehen):K['hinweise_hoehen']=['Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm']
+    if 'nasa_hma' in hoehen:      # ohne die Nummern der Kacheln säubert hoehen_putzen.py nichts
+        from quellen.basis import d
+        K['hma_kacheln']=sorted({int(re.search(r'tile-(\d+)',u).group(1)) for u in d.hma_kachel(*b)});K['luecke_glatt']=[]
+        print('NASA-Kacheln',K['hma_kacheln'] or 'keine, es gilt Copernicus','' if os.path.exists(d.KEY) else '| ACHTUNG, der Schlüssel (~/.nasa.hdr) fehlt auf diesem Rechner')
     K['zu_pruefen']=[q for q in ('gestein','baumgrenze','schneegrenze') if q in K and q not in zu]
     for a,v in zu.items():
         if a=='gestein' and isinstance(v,str):K['gestein']['standard']=v

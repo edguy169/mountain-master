@@ -1,0 +1,144 @@
+{
+ "nr": 94,
+ "name": "Garhwal Himalaya, Meru Peak",
+ "ordner": "massiv_94_garhwal_himalaya_meru_peak",
+ "stueck": "105.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  94
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32644,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3700,
+ "schneegrenze": 5150,
+ "hauptwind_grad": 269,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Kamet",
+   "lat": 30.92,
+   "lon": 79.59333,
+   "z": 7756,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KAMET",
+   "suche_m": 150
+  },
+  {
+   "name": "Abi Gamin",
+   "lat": 30.93,
+   "lon": 79.6,
+   "z": 7355,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_ABI_GAMIN",
+   "suche_m": 150
+  },
+  {
+   "name": "Mana Peak",
+   "lat": 30.88083,
+   "lon": 79.61583,
+   "z": 7272,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_MANA_PEAK",
+   "suche_m": 150
+  },
+  {
+   "name": "Chaukhamba I",
+   "lat": 30.74972,
+   "lon": 79.29111,
+   "z": 7138,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHAUKHAMBA_I",
+   "suche_m": 150
+  },
+  {
+   "name": "Thalay Sagar",
+   "lat": 30.85806,
+   "lon": 78.99722,
+   "z": 6904,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_THALAY_SAGAR",
+   "suche_m": 150
+  },
+  {
+   "name": "Bhagirathi I",
+   "lat": 30.85275,
+   "lon": 79.14785,
+   "z": 6856,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_I",
+   "suche_m": 150
+  },
+  {
+   "name": "Kedar Dome",
+   "lat": 30.81102,
+   "lon": 79.07711,
+   "z": 6831,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KEDAR_DOME",
+   "suche_m": 150
+  },
+  {
+   "name": "Meru Peak",
+   "lat": 30.86806,
+   "lon": 79.03222,
+   "z": 6660,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_MERU_PEAK",
+   "suche_m": 150
+  },
+  {
+   "name": "Nilkantha",
+   "lat": 30.7308,
+   "lon": 79.4044,
+   "z": 6596,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NILKANTHA",
+   "suche_m": 150
+  },
+  {
+   "name": "Shivling",
+   "lat": 30.87972,
+   "lon": 79.0625,
+   "z": 6543,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_SHIVLING",
+   "suche_m": 150
+  },
+  {
+   "name": "Bhagirathi II",
+   "lat": 30.88361,
+   "lon": 79.13472,
+   "z": 6512,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_II",
+   "suche_m": 150
+  },
+  {
+   "name": "Bhagirathi III",
+   "lat": 30.87111,
+   "lon": 79.1325,
+   "z": 6454,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_III",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  537,
+  538,
+  570,
+  571
+ ],
+ "luecke_glatt": []
+}

@@ -1,0 +1,95 @@
+{
+ "nr": 192,
+ "name": "Ganesh und Sringi",
+ "ordner": "massiv_192_ganesh_und_sringi",
+ "stueck": "238.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  192,
+  240
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32645,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3800,
+ "schneegrenze": 5300,
+ "hauptwind_grad": 272,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Yangra",
+   "lat": 28.39167,
+   "lon": 85.12722,
+   "z": 7422,
+   "id": "OBJ_HIMALAYA_GANESH_HIMAL_YANGRA",
+   "suche_m": 150
+  },
+  {
+   "name": "Chamar",
+   "lat": 28.55528,
+   "lon": 84.94528,
+   "z": 7165,
+   "id": "OBJ_HIMALAYA_SRINGI_HIMAL_CHAMAR",
+   "suche_m": 150
+  },
+  {
+   "name": "Ganesh II",
+   "lat": 28.37917,
+   "lon": 85.05667,
+   "z": 7118,
+   "id": "OBJ_HIMALAYA_GANESH_HIMAL_GANESH_II",
+   "suche_m": 150
+  },
+  {
+   "name": "Pabil",
+   "lat": 28.34578,
+   "lon": 85.0801,
+   "z": 7104,
+   "id": "OBJ_HIMALAYA_GANESH_HIMAL_PABIL",
+   "suche_m": 150
+  },
+  {
+   "name": "Salasungo",
+   "lat": 28.335,
+   "lon": 85.12167,
+   "z": 7043,
+   "id": "OBJ_HIMALAYA_GANESH_HIMAL_SALASUNGO",
+   "suche_m": 150
+  },
+  {
+   "name": "Paldor",
+   "lat": 28.27677,
+   "lon": 85.18581,
+   "z": 5896,
+   "id": "OBJ_HIMALAYA_GANESH_HIMAL_PALDOR",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  642,
+  675
+ ],
+ "luecke_glatt": []
+}

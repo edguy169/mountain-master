@@ -1,0 +1,110 @@
+{
+ "nr": 94,
+ "name": "Nanda Devi und Kumaon",
+ "ordner": "massiv_94_nanda_devi_und_kumaon",
+ "stueck": "106.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  94,
+  121
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32644,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3750,
+ "schneegrenze": 5250,
+ "hauptwind_grad": 270,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Nanda Devi",
+   "lat": 30.37389,
+   "lon": 79.97083,
+   "z": 7816,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_DEVI",
+   "suche_m": 150
+  },
+  {
+   "name": "Trisul I",
+   "lat": 30.31316,
+   "lon": 79.77765,
+   "z": 7120,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_TRISUL_I",
+   "suche_m": 150
+  },
+  {
+   "name": "Dunagiri",
+   "lat": 30.51613,
+   "lon": 79.86683,
+   "z": 7066,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_DUNAGIRI",
+   "suche_m": 150
+  },
+  {
+   "name": "Kalanka",
+   "lat": 30.50298,
+   "lon": 79.94094,
+   "z": 6931,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KALANKA",
+   "suche_m": 150
+  },
+  {
+   "name": "Changabang",
+   "lat": 30.49936,
+   "lon": 79.92553,
+   "z": 6864,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHANGABANG",
+   "suche_m": 150
+  },
+  {
+   "name": "Nanda Kot",
+   "lat": 30.28167,
+   "lon": 80.06833,
+   "z": 6861,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_KOT",
+   "suche_m": 150
+  },
+  {
+   "name": "Maiktoli",
+   "lat": 30.27333,
+   "lon": 79.87167,
+   "z": 6803,
+   "id": "OBJ_HIMALAYA_KUMAON_HIMALAYA_MAIKTOLI",
+   "suche_m": 150
+  },
+  {
+   "name": "Devistan I",
+   "lat": 30.34,
+   "lon": 79.88,
+   "z": 6678,
+   "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_DEVISTAN_I",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  571
+ ],
+ "luecke_glatt": []
+}

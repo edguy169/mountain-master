@@ -1,0 +1,66 @@
+{
+ "nr": 195,
+ "name": "Bhutan Himalaya, Jomolhari",
+ "ordner": "massiv_195_bhutan_himalaya_jomolhari",
+ "stueck": "243.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  195
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32645,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 15,
+ "halbkugel": "N",
+ "baumgrenze": 3800,
+ "schneegrenze": 5300,
+ "hauptwind_grad": 271,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Jomolhari",
+   "lat": 27.82778,
+   "lon": 89.26778,
+   "z": 7326,
+   "id": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_JOMOLHARI",
+   "suche_m": 150
+  },
+  {
+   "name": "Jitchu Drake",
+   "lat": 27.84472,
+   "lon": 89.33417,
+   "z": 6662,
+   "id": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_JITCHU_DRAKE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "hma_kacheln": [
+  679
+ ],
+ "luecke_glatt": []
+}
