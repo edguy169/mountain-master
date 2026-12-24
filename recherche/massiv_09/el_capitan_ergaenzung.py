@@ -562,3 +562,40 @@ SUCHEN_NACH = {
 for _r in NEU:
     for _q in SUCHEN_NACH.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_2 = {
+ "Atlantis": [
+  "Atlantis El Capitan Dave Turner route pitches topo",
+  "Atlantis El Capitan second ascent Zabrok trip report",
+  "Atlantis route El Capitan A4 solo 2005 location right of Sea of Dreams",
+  "gripped Atlantis Yosemite A4 repeated pitches description"
+ ],
+ "Eagle's Way": [
+  "Eagle's Way El Capitan pitches trip report",
+  "Eagle's Way El Capitan Chapman Graham Orey 1976 route",
+  "Eagle's Way aid route topo Zodiac east ledges hooking pitches",
+  "Eagle's Way El Capitan Supertopo description solo"
+ ],
+ "Ready to Go": [
+  "Ready to Go El Capitan Bellagio topo Lurking Fear Lost World",
+  "Controlled Burn Ready to Go El Capitan new route Schneider pitches",
+  "American Alpine Journal Ready to Go El Capitan 2018 new route southwest face"
+ ],
+ "Mediterraneo": [
+  "Mediterraneo El Capitan Gallego brothers 1982 route",
+  "Hermanos Gallego El Capitan 1982 vía Mediterráneo Yosemite",
+  "Mediterraneo route El Capitan between Muir Wall and Nose pitches"
+ ],
+ "Every Man for Himself": [
+  "Every Man for Himself El Capitan route pitches",
+  "\"Every Man for Himself\" El Capitan 1999 first ascent aid route",
+  "American Alpine Journal 2000 Every Man for Himself Yosemite El Capitan"
+ ],
+ "Allied Forces": [
+  "Allied Forces El Capitan route pitches description",
+  "\"Allied Forces\" El Capitan 1999 new route aid first ascent",
+  "Allied Forces Yosemite El Cap trip report A4"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_2.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
