@@ -4973,7 +4973,558 @@
    ],
    "aus": "P82",
    "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_POPRAD",
+   "name": "Poprad",
+   "land": "Slowakei",
+   "lage": [
+    49.059,
+    20.298
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LJUBLJANA",
+   "name": "Ljubljana",
+   "land": "Slowenien",
+   "lage": [
+    46.056,
+    14.506
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_ALMA_ATA",
+   "name": "Alma-Ata",
+   "land": "Kasachstan",
+   "lage": [
+    43.238,
+    76.889
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_TIFLIS",
+   "name": "Tiflis",
+   "land": "Georgien",
+   "lage": [
+    41.716,
+    44.827
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_FRUNSE",
+   "name": "Frunse",
+   "land": "Kirgisistan",
+   "lage": [
+    42.874,
+    74.57
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_PEKING",
+   "name": "Peking",
+   "land": "China",
+   "lage": [
+    39.904,
+    116.407
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_CHENGDU",
+   "name": "Chengdu",
+   "land": "China",
+   "lage": [
+    30.573,
+    104.067
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SEOUL",
+   "name": "Seoul",
+   "land": "Südkorea",
+   "lage": [
+    37.567,
+    126.978
+   ],
+   "aus": "P82 P152",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_DAEGU",
+   "name": "Daegu",
+   "land": "Südkorea",
+   "lage": [
+    35.871,
+    128.601
+   ],
+   "aus": "P82 P152",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_DELHI",
+   "name": "Delhi",
+   "land": "Indien",
+   "lage": [
+    28.614,
+    77.209
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_DARJEELING",
+   "name": "Darjeeling",
+   "land": "Indien",
+   "lage": [
+    27.041,
+    88.266
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LAHORE",
+   "name": "Lahore",
+   "land": "Pakistan",
+   "lage": [
+    31.55,
+    74.344
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_RAWALPINDI",
+   "name": "Rawalpindi",
+   "land": "Pakistan",
+   "lage": [
+    33.598,
+    73.044
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BUENOS_AIRES",
+   "name": "Buenos Aires",
+   "land": "Argentinien",
+   "lage": [
+    -34.604,
+    -58.382
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_MENDOZA",
+   "name": "Mendoza",
+   "land": "Argentinien",
+   "lage": [
+    -32.889,
+    -68.844
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SANTIAGO",
+   "name": "Santiago",
+   "land": "Chile",
+   "lage": [
+    -33.449,
+    -70.669
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LIMA",
+   "name": "Lima",
+   "land": "Peru",
+   "lage": [
+    -12.046,
+    -77.043
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_HUARAZ",
+   "name": "Huaraz",
+   "land": "Peru",
+   "lage": [
+    -9.527,
+    -77.528
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_LA_PAZ",
+   "name": "La Paz",
+   "land": "Bolivien",
+   "lage": [
+    -16.5,
+    -68.15
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_QUITO",
+   "name": "Quito",
+   "land": "Ecuador",
+   "lage": [
+    -0.18,
+    -78.468
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BOGOTA",
+   "name": "Bogotá",
+   "land": "Kolumbien",
+   "lage": [
+    4.711,
+    -74.072
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_SYDNEY",
+   "name": "Sydney",
+   "land": "Australien",
+   "lage": [
+    -33.869,
+    151.209
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_MELBOURNE",
+   "name": "Melbourne",
+   "land": "Australien",
+   "lage": [
+    -37.814,
+    144.963
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_CHRISTCHURCH",
+   "name": "Christchurch",
+   "land": "Neuseeland",
+   "lage": [
+    -43.532,
+    172.636
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_WELLINGTON",
+   "name": "Wellington",
+   "land": "Neuseeland",
+   "lage": [
+    -41.287,
+    174.776
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_NAIROBI",
+   "name": "Nairobi",
+   "land": "Kenia",
+   "lage": [
+    -1.292,
+    36.822
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_KAPSTADT",
+   "name": "Kapstadt",
+   "land": "Südafrika",
+   "lage": [
+    -33.925,
+    18.424
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_JOHANNESBURG",
+   "name": "Johannesburg",
+   "land": "Südafrika",
+   "lage": [
+    -26.204,
+    28.047
+   ],
+   "aus": "P82",
+   "herkunft": "geschätzt"
   }
  ],
- "bergregionen": []
+ "bergregionen": [
+  {
+   "gegend": "SUB_NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA",
+   "name": "High Sierra",
+   "massiv": 38,
+   "ort": "Bishop",
+   "lage": [
+    37.3918,
+    -118.8568
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_VALLEY",
+   "name": "Yosemite Valley",
+   "massiv": 9,
+   "ort": "Fresno",
+   "lage": [
+    37.746,
+    -119.5941
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__SIERRA_NEVADA__YOSEMITE_TUOLUMNE",
+   "name": "Yosemite / Tuolumne",
+   "massiv": 39,
+   "ort": "Sonora",
+   "lage": [
+    37.8477,
+    -119.405
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__FRONT_RANGE",
+   "name": "Front Range",
+   "massiv": 76,
+   "ort": "Boulder",
+   "lage": [
+    40.2677,
+    -105.6439
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__NORTH_CASCADES",
+   "name": "North Cascades",
+   "massiv": 75,
+   "ort": "Seattle",
+   "lage": [
+    48.6434,
+    -121.167
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__CENTRAL_WASHINGTON_CASCADES",
+   "name": "Central Washington Cascades",
+   "massiv": 103,
+   "ort": "Wenatchee",
+   "lage": [
+    47.6912,
+    -121.3497
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__OREGON_CASCADES",
+   "name": "Oregon Cascades",
+   "massiv": 111,
+   "ort": "Portland",
+   "lage": [
+    45.0239,
+    -121.7477
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__SOUTHERN_WASHINGTON_CASCADES",
+   "name": "Southern Washington Cascades",
+   "massiv": 100,
+   "ort": "Tacoma",
+   "lage": [
+    46.5277,
+    -121.6257
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__CASCADE_RANGE__CALIFORNIA_CASCADES",
+   "name": "California Cascades",
+   "massiv": 208,
+   "ort": "Redding",
+   "lage": [
+    41.4092,
+    -122.1949
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__TETON_RANGE",
+   "name": "Teton Range",
+   "massiv": 77,
+   "ort": "Jackson",
+   "lage": [
+    43.7743,
+    -110.7921
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__WIND_RIVER_RANGE",
+   "name": "Wind River Range",
+   "massiv": 188,
+   "ort": "Lander",
+   "lage": [
+    42.8702,
+    -109.319
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ROCKY_MOUNTAINS__SAWATCH_RANGE",
+   "name": "Sawatch Range",
+   "massiv": 224,
+   "ort": "Leadville",
+   "lage": [
+    39.4667,
+    -106.4819
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__OLYMPIC_MOUNTAINS__OLYMPIC_MOUNTAINS",
+   "name": "Olympic Mountains",
+   "massiv": 222,
+   "ort": "Port Angeles",
+   "lage": [
+    47.8012,
+    -123.7109
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__BLACK_HILLS__NORTHWESTERN_BLACK_HILLS",
+   "name": "Northwestern Black Hills",
+   "massiv": 127,
+   "ort": "Gillette",
+   "lage": [
+    44.5903,
+    -104.7153
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__ALASKA_RANGE__ALASKA_RANGE",
+   "name": "Alaska Range",
+   "massiv": 14,
+   "ort": "Anchorage",
+   "lage": [
+    63.0691,
+    -150.676
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__SAINT_ELIAS_MOUNTAINS__SAINT_ELIAS_MOUNTAINS",
+   "name": "Saint Elias Mountains",
+   "massiv": 166,
+   "ort": "Whitehorse",
+   "lage": [
+    60.5678,
+    -140.4057
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__WRANGELL_MOUNTAINS__WRANGELL_MOUNTAINS",
+   "name": "Wrangell Mountains",
+   "massiv": 216,
+   "ort": "Anchorage",
+   "lage": [
+    62.1099,
+    -144.0742
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__GRAND_CANYON",
+   "name": "Grand Canyon",
+   "massiv": 258,
+   "ort": "Flagstaff",
+   "lage": [
+    36.053,
+    -112.084
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_NORTH_AMERICA__COLORADO_PLATEAU__NAVAJO_VOLCANIC_FIELD",
+   "name": "Navajo Volcanic Field",
+   "massiv": 138,
+   "ort": "Farmington",
+   "lage": [
+    36.6876,
+    -108.8363
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__ANDES__PRINCIPAL_CORDILLERA",
+   "name": "Principal Cordillera",
+   "massiv": 98,
+   "ort": "Mendoza",
+   "lage": [
+    -32.65306,
+    -70.01167
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__ANDES__CENTRAL_VOLCANIC_ZONE",
+   "name": "Central Volcanic Zone",
+   "massiv": 181,
+   "ort": "Copiapó",
+   "lage": [
+    -27.10972,
+    -68.54139
+   ],
+   "herkunft": "abgeleitet"
+  },
+  {
+   "gegend": "SUB_SOUTH_AMERICA__PATAGONIAN_ANDES__CHALTEN_MASSIF",
+   "name": "Chaltén Massif",
+   "massiv": 10,
+   "ort": "El Calafate",
+   "lage": [
+    -49.2769,
+    -73.0484
+   ],
+   "herkunft": "abgeleitet"
+  }
+ ]
 }
