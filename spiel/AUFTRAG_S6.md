@@ -94,3 +94,5 @@ Reihenfolge nach dem, was in den Paketen schon fertig ist. Fehlt etwas aus S4c, 
 ## Nachtrag aus FIX-5b (24.12.2026), nach S6.4
 
 Zwei Seiten fehlen noch: Rollen im Team vergeben (`Expedition.Rollen`, `GibRolle`) und die Frage im Sturm, wer hinausgeht und die Zelte sichert (`Sturmfrage`, `AntworteSturm`). Texte auf Deutsch und Englisch sind da (`Leitentexte.Schluessel(Teamrolle)`, `Leitentexte.Sturm`).
+
+**Aus FIX-5c:** In `kern/Seiten/Spiel/SpielwerteExpedition.cs` fällt die Zeile weg, die vor `Lagerszenen.Tag()` mit `RemoveAll` und `Bekommtmit` alles streicht. Sonst kommen keine Nachrichten über andere an.
