@@ -1,0 +1,2026 @@
+{
+ "ziel": "OBJ_HIMALAYA_JUGAL_HIMAL_SHISHAPANGMA",
+ "name": "Shishapangma",
+ "hoehe": 8027,
+ "lat": 28.35222,
+ "lon": 85.77972,
+ "gestein": [
+  {
+   "was": "Fels im oberen Teil der Südwestwand",
+   "gestein": "Fels, Stellen 4 bis 5",
+   "fest": "normal",
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Shishapangma",
+   "lat": 28.35222,
+   "lon": 85.77972,
+   "z": 8027,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Shishapangma"
+  },
+  {
+   "art": "markant",
+   "name": "Mittelgipfel",
+   "lat": 28.35556,
+   "lon": 85.77778,
+   "z": 8008,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Westgipfel",
+   "lat": 28.35583,
+   "lon": 85.7775,
+   "z": 7966,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Norden",
+   "lat": 28.455,
+   "lon": 85.8,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager am Nordgletscher",
+   "lat": 28.41944,
+   "lon": 85.7725,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/shisha-pangma/150807"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 im Norden",
+   "lat": 28.39778,
+   "lon": 85.7725,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/shisha-pangma/150807"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 im Norden",
+   "lat": 28.37833,
+   "lon": 85.77361,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/shisha-pangma/150807"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 im Norden",
+   "lat": 28.36139,
+   "lon": 85.77722,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/shisha-pangma/150807"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 6 von 1964 am Nordgrat",
+   "lat": 28.35806,
+   "lon": 85.77472,
+   "z": 7700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Punkt am Ostgrat",
+   "lat": 28.35139,
+   "lon": 85.7825,
+   "z": 7900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+  },
+  {
+   "art": "markant",
+   "name": "Westgrat beim Yebokangal Ri",
+   "lat": 28.37306,
+   "lon": 85.73167,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwandrinne",
+   "lat": 28.36528,
+   "lon": 85.7675,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter dem Nyanang Ri",
+   "lat": 28.29028,
+   "lon": 85.75944,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Castle Camp der Briten",
+   "lat": 28.32028,
+   "lon": 85.76306,
+   "z": 5790,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südwestwand",
+   "lat": 28.33306,
+   "lon": 85.77333,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak in der Schneerinne der Briten",
+   "lat": 28.34694,
+   "lon": 85.77778,
+   "z": 7010,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Zweites Biwak der Briten",
+   "lat": 28.35167,
+   "lon": 85.77889,
+   "z": 7620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak 1 der Slowenen",
+   "lat": 28.34417,
+   "lon": 85.78222,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak 2 der Slowenen",
+   "lat": 28.34944,
+   "lon": 85.78194,
+   "z": 7700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am See auf der Südseite",
+   "lat": 28.29667,
+   "lon": 85.75444,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak von Kurtyka in der Rinne",
+   "lat": 28.35333,
+   "lon": 85.77833,
+   "z": 7800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/"
+  },
+  {
+   "art": "markant",
+   "name": "Abzweig in die rechte Rinne",
+   "lat": 28.34278,
+   "lon": 85.78056,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Ausstieg am Südostgrat",
+   "lat": 28.35,
+   "lon": 85.7825,
+   "z": 7850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Mittlerer Wandteil der Koreaner",
+   "lat": 28.34806,
+   "lon": 85.77611,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Mittlerer Wandteil der Spanier",
+   "lat": 28.35139,
+   "lon": 85.76694,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SHISHAPANGMA_NORTH_FACE_NORTH_RIDGE_NORMAL_ROUTE",
+   "name": "Nordseite und Nordgrat (Normalweg, 1964)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Chinesische Expedition unter Hsu Jing, Gipfel am 2. Mai 1964 mit zehn Bergsteigern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Norden",
+     "lat": 28.455,
+     "lon": 85.8,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Nordgletscher",
+     "lat": 28.41944,
+     "lon": 85.7725,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Norden",
+     "lat": 28.39778,
+     "lon": 85.7725,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Norden",
+     "lat": 28.37833,
+     "lon": 85.77361,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 von 1964 am Nordgrat",
+     "lat": 28.35806,
+     "lon": 85.77472,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    },
+    {
+     "name": "Gletscher am Westrand des Yebokangal-Gletschers",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Gang zwischen Yebokangal Ri und Westgrat",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 7000,
+     "bis_z": 7700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Querung durch die steile Nordwand zum Grat und Gipfel",
+     "von_z": 7700,
+     "bis_z": 8027,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf",
+    "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/",
+    "https://www.summitpost.org/shisha-pangma/150807"
+   ],
+   "offen": "Lager 1 bis 3 nach heutigen Angaben. Grade geschätzt.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf",
+    "Abruf https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHISHAPANGMA_SOUTH_FACE_BRITISH_ROUTE",
+   "name": "Südwestwand, Britische Route (1982)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Doug Scott, Alex MacIntyre und Roger Baxter-Jones am 28. Mai 1982",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis 50 Grad, Stellen 5",
+   "grad_uiaa": "V, Eis bis 50 Grad",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Nyanang Ri",
+     "lat": 28.29028,
+     "lon": 85.75944,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Castle Camp der Briten",
+     "lat": 28.32028,
+     "lon": 85.76306,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.33306,
+     "lon": 85.77333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak in der Schneerinne der Briten",
+     "lat": 28.34694,
+     "lon": 85.77778,
+     "z": 7010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak der Briten",
+     "lat": 28.35167,
+     "lon": 85.77889,
+     "z": 7620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Castle Camp",
+     "von_z": 5300,
+     "bis_z": 5790,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+    },
+    {
+     "name": "Gletscher unter Seracs zum Wandfuß",
+     "von_z": 5790,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+    },
+    {
+     "name": "Eisflanke bis 50 Grad mit Felsrippe",
+     "von_z": 5900,
+     "bis_z": 7010,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+    },
+    {
+     "name": "Schneerinne mit Mixed, Stellen 5",
+     "von_z": 7010,
+     "bis_z": 7620,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+    },
+    {
+     "name": "Ausstieg auf den Südostgrat und Gipfelgrat",
+     "von_z": 7620,
+     "bis_z": 8027,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/",
+    "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/",
+    "https://www.himalayanclub.org/hj/40/5/the-british-xixabangma-shishapangma-expedition-1982/"
+   ],
+   "offen": "Abstieg über den Südostgrat. Ein Bericht nennt den 27. Mai.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://americanalpineclub.org/publications/aaj/shishapangmas-southwest-face/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHISHAPANGMA_SOUTH_FACE_SLOVENE_ROUTE",
+   "name": "Südwestwand, Slowenische Route (1989)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Andrej Štremfelj und Pavle Kozjek am 19. Oktober 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV bis V im Fels",
+   "grad_uiaa": "V, Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Nyanang Ri",
+     "lat": 28.29028,
+     "lon": 85.75944,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.33306,
+     "lon": 85.77333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1 der Slowenen",
+     "lat": 28.34417,
+     "lon": 85.78222,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2 der Slowenen",
+     "lat": 28.34944,
+     "lon": 85.78194,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zerrissener Gletscher zum Wandfuß",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199030700"
+    },
+    {
+     "name": "Steiles Eisfeld, dann nach links in den Fels",
+     "von_z": 5900,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+    },
+    {
+     "name": "Querung nach rechts zur breiten Schneerinne",
+     "von_z": 7200,
+     "bis_z": 7700,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+    },
+    {
+     "name": "Breite Schneerinne",
+     "von_z": 7700,
+     "bis_z": 7977,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+    },
+    {
+     "name": "Steiler Fels unter dem Grat, letzte 50 Höhenmeter",
+     "von_z": 7977,
+     "bis_z": 8027,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf",
+    "https://publications.americanalpineclub.org/articles/12199030700",
+    "https://www.wikipedia.com/wiki/Talk:Xixabangma"
+   ],
+   "offen": "Abstieg über den Südostgrat mit Biwak bei 6.750 m.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201989.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHISHAPANGMA_SOUTH_FACE_CENTRAL_COULOIR_KURTYKA_LORETAN_TROILLET",
+   "name": "Südwand, Mittelrinne (Kurtyka, Loretan, Troillet 1990)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "Erhard Loretan, Jean Troillet und Wojciech Kurtyka am 3. Oktober 1990",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "meist 45, selten über 50 Grad",
+   "grad_uiaa": "Eis bis 50 Grad",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am See auf der Südseite",
+     "lat": 28.29667,
+     "lon": 85.75444,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.33306,
+     "lon": 85.77333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak von Kurtyka in der Rinne",
+     "lat": 28.35333,
+     "lon": 85.77833,
+     "z": 7800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 28.35556,
+     "lon": 85.77778,
+     "z": 8008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/"
+    },
+    {
+     "name": "Mittelrinne, meist 45 Grad, selten über 50",
+     "von_z": 5900,
+     "bis_z": 7800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199101400"
+    },
+    {
+     "name": "Oberer Teil der Rinne zum Mittelgipfel",
+     "von_z": 7800,
+     "bis_z": 8008,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/",
+    "https://publications.americanalpineclub.org/articles/12199101400"
+   ],
+   "offen": "Die Route endet auf dem Mittelgipfel (8.008 m), nicht auf dem Hauptgipfel.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SHISHAPANGMA_SOUTH_FACE_WIELICKI_ROUTE",
+   "name": "Südwestwand, Wielicki-Route (1993)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Krzysztof Wielicki allein am 7. Oktober 1993",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "IV, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Nyanang Ri",
+     "lat": 28.29028,
+     "lon": 85.75944,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.33306,
+     "lon": 85.77333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig in die rechte Rinne",
+     "lat": 28.34278,
+     "lon": 85.78056,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Südostgrat",
+     "lat": 28.35,
+     "lon": 85.7825,
+     "z": 7850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter der Wand",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+    },
+    {
+     "name": "Unterer Teil wie die Britische Route",
+     "von_z": 5900,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+    },
+    {
+     "name": "Rechte Rinne",
+     "von_z": 6900,
+     "bis_z": 7850,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+    },
+    {
+     "name": "Felsausstieg auf den Südostgrat",
+     "von_z": 7850,
+     "bis_z": 7900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+    },
+    {
+     "name": "Südostgrat zum Hauptgipfel",
+     "von_z": 7900,
+     "bis_z": 8027,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf",
+    "https://publications.americanalpineclub.org/articles/12199427702/asia-tibet-cho-oyu-and-shisha-pangma-new-routes",
+    "https://www.himalayanclub.org/hj/48/6/new-routes-on-cho-oyu-and-shishapangma/"
+   ],
+   "offen": "Die Quellen geben nur den Linienverlauf, Grade sind geschätzt.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201993.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_OSTGRAT_1980",
+   "name": "Nordostwand und Ostgrat (Österreicher 1980)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Ewald Putz und Egon Obojes am 13. Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Norden",
+     "lat": 28.455,
+     "lon": 85.8,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Nordgletscher",
+     "lat": 28.41944,
+     "lon": 85.7725,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Norden",
+     "lat": 28.39778,
+     "lon": 85.7725,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Norden",
+     "lat": 28.37833,
+     "lon": 85.77361,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im Norden",
+     "lat": 28.36139,
+     "lon": 85.77722,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt am Ostgrat",
+     "lat": 28.35139,
+     "lon": 85.7825,
+     "z": 7900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    },
+    {
+     "name": "Gletscher am Westrand des Yebokangal-Gletschers",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Gang zwischen Yebokangal Ri und Westgrat",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Aufstieg am Nordgrat",
+     "von_z": 7000,
+     "bis_z": 7400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    },
+    {
+     "name": "Schräg durch die Nordostwand zum Ostgrat",
+     "von_z": 7400,
+     "bis_z": 7900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 7900,
+     "bis_z": 8027,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/",
+    "https://www.wikipedia.com/wiki/Talk:Xixabangma"
+   ],
+   "offen": "Variante des Normalwegs. Der genaue Übergang zum Ostgrat ist geschätzt.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_WESTGRAT_1987",
+   "name": "Westgrat (Kukuczka, Hajzer 1987)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Jerzy Kukuczka und Artur Hajzer am 18. September 1987",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mittelschwere bis schwere Kletterei",
+   "grad_uiaa": "III, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager am Nordgletscher",
+     "lat": 28.41944,
+     "lon": 85.7725,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat beim Yebokangal Ri",
+     "lat": 28.37306,
+     "lon": 85.73167,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 28.35583,
+     "lon": 85.7775,
+     "z": 7966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 28.35556,
+     "lon": 85.77778,
+     "z": 8008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 5600,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Vom Yebokangal Ri auf den Westgrat",
+     "von_z": 5600,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Langer Westgrat zum Westgipfel",
+     "von_z": 7000,
+     "bis_z": 7966,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Übergang zum Mittelgipfel",
+     "von_z": 7966,
+     "bis_z": 8008,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Heikler Verbindungsgrat, rund drei Stunden",
+     "von_z": 8008,
+     "bis_z": 8027,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf",
+    "https://publications.americanalpineclub.org/articles/12198903100",
+    "https://publications.americanalpineclub.org/articles/12198828001"
+   ],
+   "offen": "Im Alpinstil in drei Tagen.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_NORDWANDRINNE_1987",
+   "name": "Nordwandrinne (Hinkes, Untch 1987)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "Alan Hinkes und Steve Untch am 19. September 1987",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager am Nordgletscher",
+     "lat": 28.41944,
+     "lon": 85.7725,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwandrinne",
+     "lat": 28.36528,
+     "lon": 85.7675,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 28.35556,
+     "lon": 85.77778,
+     "z": 8008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne",
+     "von_z": 5600,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Gletscher zum Fuß der Nordwand",
+     "von_z": 5600,
+     "bis_z": 7000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Rechte Rinne der Nordwestwand zum Mittelgipfel",
+     "von_z": 7000,
+     "bis_z": 8008,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 8008,
+     "bis_z": 8027,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf",
+    "https://publications.americanalpineclub.org/articles/12198828001"
+   ],
+   "offen": "Lage und Steilheit der Rinne sind geschätzt.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201987_1.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_KOREANERROUTE_2002",
+   "name": "Südwestwand, Koreanische Route (2002)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": "Park Jun-hun und Kang Yeon-ryoung, laut Wikipedia am 5. Mai 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Nyanang Ri",
+     "lat": 28.29028,
+     "lon": 85.75944,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.33306,
+     "lon": 85.77333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Wandteil der Koreaner",
+     "lat": 28.34806,
+     "lon": 85.77611,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+    },
+    {
+     "name": "Südwestwand, unterer Teil",
+     "von_z": 5900,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+    },
+    {
+     "name": "Oberer Wandteil und Grat",
+     "von_z": 7000,
+     "bis_z": 8027,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Gosainthan",
+    "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+   ],
+   "offen": "Nur Name, Namen der Bergsteiger und Jahr belegt, eine Quelle nennt 2001. Verlauf und Grade geschätzt.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_SPANIERROUTE_2000",
+   "name": "Südwestwand zum Westgipfel (Spanier 2000)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2000,
+   "erstbegeher": "E. Sanchez und E. Callado",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter dem Nyanang Ri",
+     "lat": 28.29028,
+     "lon": 85.75944,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 28.33306,
+     "lon": 85.77333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Wandteil der Spanier",
+     "lat": 28.35139,
+     "lon": 85.76694,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 28.35583,
+     "lon": 85.7775,
+     "z": 7966,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher an den Wandfuß",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+    },
+    {
+     "name": "Linker Teil der Südwestwand",
+     "von_z": 5900,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+    },
+    {
+     "name": "Rinnen und Fels zum Westgipfel",
+     "von_z": 7000,
+     "bis_z": 7966,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.pioletsdor.net/presse/2017/forum/Shisha-Pangma-2011-Steck.pdf",
+    "https://publications.americanalpineclub.org/articles/12200442303"
+   ],
+   "offen": "Endet auf dem Westgipfel. Verlauf und Grade geschätzt.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordseite (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Chinesische Expedition unter Hsu Jing, Gipfel am 2. Mai 1964 mit zehn Bergsteigern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Norden",
+     "lat": 28.455,
+     "lon": 85.8,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Nordgletscher",
+     "lat": 28.41944,
+     "lon": 85.7725,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Norden",
+     "lat": 28.39778,
+     "lon": 85.7725,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Norden",
+     "lat": 28.37833,
+     "lon": 85.77361,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 von 1964 am Nordgrat",
+     "lat": 28.35806,
+     "lon": 85.77472,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    },
+    {
+     "name": "Gletscher am Westrand des Yebokangal-Gletschers",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Gang zwischen Yebokangal Ri und Westgrat",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 7000,
+     "bis_z": 7700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Querung durch die steile Nordwand zum Grat und Gipfel",
+     "von_z": 7700,
+     "bis_z": 8027,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf",
+    "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/",
+    "https://www.summitpost.org/shisha-pangma/150807"
+   ],
+   "offen": "Gilt als einfachster Weg auf den Berg.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf",
+    "Abruf https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHISHAPANGMA_NORTH_FACE_NORTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SHISHAPANGMA_ABSTIEG",
+   "name": "Abstieg: Nordseite (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Chinesische Expedition unter Hsu Jing, Gipfel am 2. Mai 1964 mit zehn Bergsteigern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Norden",
+     "lat": 28.455,
+     "lon": 85.8,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Nordgletscher",
+     "lat": 28.41944,
+     "lon": 85.7725,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Norden",
+     "lat": 28.39778,
+     "lon": 85.7725,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Norden",
+     "lat": 28.37833,
+     "lon": 85.77361,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 von 1964 am Nordgrat",
+     "lat": 28.35806,
+     "lon": 85.77472,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shishapangma",
+     "lat": 28.35222,
+     "lon": 85.77972,
+     "z": 8027,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+    },
+    {
+     "name": "Gletscher am Westrand des Yebokangal-Gletschers",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Gang zwischen Yebokangal Ri und Westgrat",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 7000,
+     "bis_z": 7700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    },
+    {
+     "name": "Querung durch die steile Nordwand zum Grat und Gipfel",
+     "von_z": 7700,
+     "bis_z": 8027,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf",
+    "https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/",
+    "https://www.summitpost.org/shisha-pangma/150807"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Shishapangma routes history 1964 Chinese first ascent north side camps; 1982 British south face Scott MacIntyre; 1989 Slovene; 1990 Kurtyka Loretan Troillet; 1993 Wielicki",
+    "Shishapangma 1989 Stremfelj Kozjek central buttress southwest face difficulties; 1993 Wielicki couloir angle; 1987 Kukuczka west ridge",
+    "himalaya-info Shisha Pangma 1964 Erstbesteigung Lager Höhe Nordwand Yebokangal-Gletscher",
+    "Shishapangma southwest face Korean route 2001 Park Jun-hun; Spanish route West summit 2000; 2002 Humar",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Shisha%20Pangma%201964.pdf",
+    "Abruf https://explorersweb.com/a-short-history-of-shisha-pangma-and-its-climbing-routes/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHISHAPANGMA_NORTH_FACE_NORTH_RIDGE_NORMAL_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur der Hauptgipfel hat feste Koordinaten.",
+ "bemerkung_fehlend": "Fehlt: Lagerhöhen der Besteigung 1964 außer 7.700 m, Einzelheiten zu den Wegen von 2000 und 2002. Weitere Varianten an der Südwestwand sind nur als Namen belegt und nicht aufgenommen."
+}

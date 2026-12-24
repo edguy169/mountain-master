@@ -1,0 +1,582 @@
+{
+ "ziel": "OBJ_HIMALAYA_LANGTANG_HIMAL_YALA_PEAK",
+ "name": "Yala Peak",
+ "hoehe": 5500,
+ "lat": 28.24087,
+ "lon": 85.62203,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Yala Peak",
+   "lat": 28.24087,
+   "lon": 85.62203,
+   "z": 5500,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Yala_Peak"
+  },
+  {
+   "art": "ort",
+   "name": "Kyanjin Gompa",
+   "lat": 28.21167,
+   "lon": 85.5675,
+   "z": 3860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.muchbetteradventures.com/magazine/climb-yala-peak-guide/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Yala Kharka",
+   "lat": 28.2225,
+   "lon": 85.59556,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Yala_Peak"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Yala",
+   "lat": 28.225,
+   "lon": 85.61417,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/yala-peak/154124"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Schneewand",
+   "lat": 28.23361,
+   "lon": 85.62083,
+   "z": 5350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher nordöstlich des Gipfels",
+   "lat": 28.24333,
+   "lon": 85.62583,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Yala_Peak"
+  },
+  {
+   "art": "markant",
+   "name": "Nordostgrat",
+   "lat": 28.2425,
+   "lon": 85.625,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Yala_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_YALA_PEAK_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg von Südwesten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F bis PD",
+   "grad_uiaa": "II, Eis bis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kyanjin Gompa",
+     "lat": 28.21167,
+     "lon": 85.5675,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Yala Kharka",
+     "lat": 28.2225,
+     "lon": 85.59556,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Yala",
+     "lat": 28.225,
+     "lon": 85.61417,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schneewand",
+     "lat": 28.23361,
+     "lon": 85.62083,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yala Peak",
+     "lat": 28.24087,
+     "lon": 85.62203,
+     "z": 5500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zum Basislager",
+     "von_z": 3860,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muchbetteradventures.com/magazine/climb-yala-peak-guide/"
+    },
+    {
+     "name": "Weg und Moräne zum Hochlager",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/yala-peak/154124"
+    },
+    {
+     "name": "Welliges Schneegelände und kurze Felsrinne",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+    },
+    {
+     "name": "Schneewand 35 bis 40 Grad, rund 60 m, dann Grat",
+     "von_z": 5350,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/yala-birthday-climb/165230",
+    "https://www.summitpost.org/yala-peak/154124",
+    "https://en.wikipedia.org/wiki/Yala_Peak"
+   ],
+   "offen": "Die Liste nennt Südgrat, 1955 und Graham Foster. Für Name und Jahr fand sich kein Beleg.",
+   "gesucht": [
+    "Yala Peak 5500 first ascent route southwest ridge climbing Langtang trekking peak",
+    "Yala Peak northeast ridge route Tsergo Ri high camp 5100m southwest ridge summit",
+    "Yala Peak first ascent Graham Foster 1955",
+    "Abruf https://www.summitpost.org/yala-peak/154124"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "unbekannt"
+  },
+  {
+   "id": "ROUTE_YALA_PEAK_NORTHEAST_RIDGE",
+   "name": "Nordostgrat (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nordöstlich des Gipfels",
+     "lat": 28.24333,
+     "lon": 85.62583,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 28.2425,
+     "lon": 85.625,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yala Peak",
+     "lat": 28.24087,
+     "lon": 85.62203,
+     "z": 5500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher nordöstlich des Gipfels",
+     "von_z": 5200,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Yala_Peak"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Yala_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Yala_Peak",
+    "https://www.summitpost.org/yala-peak/154124"
+   ],
+   "offen": "Die Liste nennt 1965. Keine Quelle beschreibt eine Route über den Nordostgrat. Reine Schätzung.",
+   "gesucht": [
+    "Yala Peak 5500 first ascent route southwest ridge climbing Langtang trekking peak",
+    "Yala Peak northeast ridge route Tsergo Ri high camp 5100m southwest ridge summit",
+    "Yala Peak first ascent Graham Foster 1955"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "unbekannt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_YALA_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg von Südwesten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F bis PD",
+   "grad_uiaa": "II, Eis bis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kyanjin Gompa",
+     "lat": 28.21167,
+     "lon": 85.5675,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Yala Kharka",
+     "lat": 28.2225,
+     "lon": 85.59556,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Yala",
+     "lat": 28.225,
+     "lon": 85.61417,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schneewand",
+     "lat": 28.23361,
+     "lon": 85.62083,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yala Peak",
+     "lat": 28.24087,
+     "lon": 85.62203,
+     "z": 5500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zum Basislager",
+     "von_z": 3860,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muchbetteradventures.com/magazine/climb-yala-peak-guide/"
+    },
+    {
+     "name": "Weg und Moräne zum Hochlager",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/yala-peak/154124"
+    },
+    {
+     "name": "Welliges Schneegelände und kurze Felsrinne",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+    },
+    {
+     "name": "Schneewand 35 bis 40 Grad, rund 60 m, dann Grat",
+     "von_z": 5350,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/yala-birthday-climb/165230",
+    "https://www.summitpost.org/yala-peak/154124",
+    "https://en.wikipedia.org/wiki/Yala_Peak"
+   ],
+   "offen": "Der übliche Weg der Anbieter.",
+   "gesucht": [
+    "Yala Peak 5500 first ascent route southwest ridge climbing Langtang trekking peak",
+    "Yala Peak northeast ridge route Tsergo Ri high camp 5100m southwest ridge summit",
+    "Yala Peak first ascent Graham Foster 1955",
+    "Abruf https://www.summitpost.org/yala-peak/154124"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "unbekannt",
+   "gleich_wie": "ROUTE_YALA_PEAK_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_YALA_PEAK_ABSTIEG",
+   "name": "Abstieg: Normalweg von Südwesten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F bis PD",
+   "grad_uiaa": "II, Eis bis 40 Grad",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kyanjin Gompa",
+     "lat": 28.21167,
+     "lon": 85.5675,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager Yala Kharka",
+     "lat": 28.2225,
+     "lon": 85.59556,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Yala",
+     "lat": 28.225,
+     "lon": 85.61417,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Schneewand",
+     "lat": 28.23361,
+     "lon": 85.62083,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yala Peak",
+     "lat": 28.24087,
+     "lon": 85.62203,
+     "z": 5500,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zum Basislager",
+     "von_z": 3860,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muchbetteradventures.com/magazine/climb-yala-peak-guide/"
+    },
+    {
+     "name": "Weg und Moräne zum Hochlager",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/yala-peak/154124"
+    },
+    {
+     "name": "Welliges Schneegelände und kurze Felsrinne",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+    },
+    {
+     "name": "Schneewand 35 bis 40 Grad, rund 60 m, dann Grat",
+     "von_z": 5350,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/yala-birthday-climb/165230"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/yala-birthday-climb/165230",
+    "https://www.summitpost.org/yala-peak/154124",
+    "https://en.wikipedia.org/wiki/Yala_Peak"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Yala Peak 5500 first ascent route southwest ridge climbing Langtang trekking peak",
+    "Yala Peak northeast ridge route Tsergo Ri high camp 5100m southwest ridge summit",
+    "Yala Peak first ascent Graham Foster 1955",
+    "Abruf https://www.summitpost.org/yala-peak/154124"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "unbekannt",
+   "gleich_wie": "ROUTE_YALA_PEAK_SOUTH_RIDGE_NORMAL_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen nach Angaben von Anbietern. Die Lagen sind am Höhengitter geschätzt. An den Gipfelkoordinaten zeigt das Gitter rund 5.640 m, Summitpost setzt den Gipfel etwa 1,4 km weiter südlich.",
+ "bemerkung_fehlend": "Fehlt: Erstbesteiger und Jahr. Für einen Nordostgrat fand sich kein Beleg."
+}

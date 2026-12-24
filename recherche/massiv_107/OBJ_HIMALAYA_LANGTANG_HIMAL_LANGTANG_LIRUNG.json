@@ -1,0 +1,1619 @@
+{
+ "ziel": "OBJ_HIMALAYA_LANGTANG_HIMAL_LANGTANG_LIRUNG",
+ "name": "Langtang Lirung",
+ "hoehe": 7227,
+ "lat": 28.25611,
+ "lon": 85.51944,
+ "gestein": [
+  {
+   "was": "Grate und Wände allgemein",
+   "gestein": "Fels und Eis, sehr lawinengefährlich",
+   "fest": "normal",
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Langtang Lirung",
+   "lat": 28.25611,
+   "lon": 85.51944,
+   "z": 7227,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "ort",
+   "name": "Kyanjin Gompa",
+   "lat": 28.21167,
+   "lon": 85.5675,
+   "z": 3860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Lirunggletscher",
+   "lat": 28.23472,
+   "lon": 85.55694,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 der Erstbesteiger",
+   "lat": 28.26528,
+   "lon": 85.54,
+   "z": 5710,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 der Erstbesteiger",
+   "lat": 28.26361,
+   "lon": 85.53083,
+   "z": 6280,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 im südöstlichen Gletscherbecken",
+   "lat": 28.2525,
+   "lon": 85.52139,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Südostgrat",
+   "lat": 28.23611,
+   "lon": 85.54806,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 am Südostgrat",
+   "lat": 28.241,
+   "lon": 85.54,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 am Südostgrat",
+   "lat": 28.24472,
+   "lon": 85.52639,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 am Südostgrat",
+   "lat": 28.25111,
+   "lon": 85.52278,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Ostwand",
+   "lat": 28.24444,
+   "lon": 85.54583,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Biwak in der Ostwand",
+   "lat": 28.25417,
+   "lon": 85.5325,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Fünftes Biwak unter dem Gipfelgrat",
+   "lat": 28.25861,
+   "lon": 85.51944,
+   "z": 7100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß der Ostwand",
+   "lat": 28.25333,
+   "lon": 85.53528,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager der Südwestseite",
+   "lat": 28.22139,
+   "lon": 85.47528,
+   "z": 4250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Südwestgrat",
+   "lat": 28.23639,
+   "lon": 85.48361,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 am Südwestgrat",
+   "lat": 28.24389,
+   "lon": 85.49167,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 am Südwestgrat",
+   "lat": 28.25111,
+   "lon": 85.50528,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 am Südwestgrat",
+   "lat": 28.25417,
+   "lon": 85.51556,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Südwand",
+   "lat": 28.21944,
+   "lon": 85.50639,
+   "z": 3600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 unter der Südwand",
+   "lat": 28.22361,
+   "lon": 85.50667,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 an der Südwandrippe",
+   "lat": 28.23556,
+   "lon": 85.50722,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+  },
+  {
+   "art": "markant",
+   "name": "Höhepunkt der Briten 1980",
+   "lat": 28.24167,
+   "lon": 85.51083,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+  },
+  {
+   "art": "markant",
+   "name": "Höhepunkt von Humar 2009",
+   "lat": 28.24694,
+   "lon": 85.51389,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG09301/2009"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf der Nordseite",
+   "lat": 28.292,
+   "lon": 85.535,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG84301/1984"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Fuß des Nordostpfeilers",
+   "lat": 28.28,
+   "lon": 85.533,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG85301/1985"
+  },
+  {
+   "art": "markant",
+   "name": "Höhepunkt am Nordostpfeiler",
+   "lat": 28.272,
+   "lon": 85.53,
+   "z": 5030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LANGTANG_LIRUNG_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Ostgrat, Weg der ersten Besteigung (1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Seishi Wada und Pemba Tsering am 24. Oktober 1978 (Leitung Akira Ban)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lirunggletscher",
+     "lat": 28.23472,
+     "lon": 85.55694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 der Erstbesteiger",
+     "lat": 28.26528,
+     "lon": 85.54,
+     "z": 5710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 der Erstbesteiger",
+     "lat": 28.26361,
+     "lon": 85.53083,
+     "z": 6280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 im südöstlichen Gletscherbecken",
+     "lat": 28.2525,
+     "lon": 85.52139,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lirunggletscher, sehr lawinengefährlich",
+     "von_z": 4200,
+     "bis_z": 5710,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/7/british-langtang-expedition/"
+    },
+    {
+     "name": "Aufstieg zum Ostgrat",
+     "von_z": 5710,
+     "bis_z": 6280,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+    },
+    {
+     "name": "Ostgrat ins südöstliche Gletscherbecken",
+     "von_z": 6280,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197926903/Asia-Nepal-Langtang-Lirung-East-Ridge"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6800,
+     "bis_z": 7227,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197926903/Asia-Nepal-Langtang-Lirung-East-Ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197926903/Asia-Nepal-Langtang-Lirung-East-Ridge",
+    "https://himalayan-database.climbing-history.org/expedition/LANG78301/1978",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Die Liste spricht vom Nordostgrat und 1970. Belegt ist der Ostgrat 1978.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LANGTANG_LIRUNG_SOUTHEAST_RIDGE_STANDARD_ROUTE",
+   "name": "Südostgrat (häufigster Weg, 1980)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Japanische Expedition unter Iwao Otsuka, Gipfel im Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Felsgrat bis 4",
+   "grad_uiaa": "IV, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lirunggletscher",
+     "lat": 28.23472,
+     "lon": 85.55694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südostgrat",
+     "lat": 28.23611,
+     "lon": 85.54806,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Südostgrat",
+     "lat": 28.241,
+     "lon": 85.54,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Südostgrat",
+     "lat": 28.24472,
+     "lon": 85.52639,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südostgrat",
+     "lat": 28.25111,
+     "lon": 85.52278,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Hang auf den Grat",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Sehr steiler Grat mit Fels und Eis, Fixseile und Drahtleitern",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724403/Asia-Nepal-Langtang-Lirung"
+    },
+    {
+     "name": "Eisgrat",
+     "von_z": 6000,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7227,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980",
+    "https://publications.americanalpineclub.org/articles/12198724403/Asia-Nepal-Langtang-Lirung",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Auch Südgrat genannt. Die Database nennt den 26. und den 15. Oktober.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LANGTANG_LIRUNG_EAST_FACE_ONDRA_S_STAR",
+   "name": "Ostwand, Ondra's Star (2024)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2024,
+   "erstbegeher": "Marek Holeček und Ondrej Húserka am 30. Oktober 2024",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "70 Grad und senkrechtes Eis",
+   "grad_uiaa": "V, Eis bis 90 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Ostwand",
+     "lat": 28.24444,
+     "lon": 85.54583,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak in der Ostwand",
+     "lat": 28.25417,
+     "lon": 85.5325,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünftes Biwak unter dem Gipfelgrat",
+     "lat": 28.25861,
+     "lon": 85.51944,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil mit Lawinen und Steinschlag",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+    },
+    {
+     "name": "Schwerste Felsstellen, senkrechtes Eis und lange Querung",
+     "von_z": 5500,
+     "bis_z": 7100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 7100,
+     "bis_z": 7227,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Húserka starb beim Abstieg.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://explorersweb.com/top-10-expeditions-of-2024-4-first-ascent-of-the-east-face-of-langtang-lirung/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LANGTANG_LIRUNG_SOUTH_FACE_BRITISH_ALPINE_STYLE_PROJECT_1981",
+   "name": "Südwand, britischer Versuch (1980)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Briten unter Michael Searle, bis 5.600 m am 2. Mai 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 28.21944,
+     "lon": 85.50639,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Südwand",
+     "lat": 28.22361,
+     "lon": 85.50667,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 an der Südwandrippe",
+     "lat": 28.23556,
+     "lon": 85.50722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhepunkt der Briten 1980",
+     "lat": 28.24167,
+     "lon": 85.51083,
+     "z": 5600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steilhang über dem Tal",
+     "von_z": 3600,
+     "bis_z": 4100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/7/british-langtang-expedition/"
+    },
+    {
+     "name": "Felsen und Rippe",
+     "von_z": 4100,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+    },
+    {
+     "name": "Steile Rippe mit sehr hartem Eis",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980",
+    "https://www.himalayanclub.org/hj/38/7/british-langtang-expedition/"
+   ],
+   "offen": "Die Liste nennt 1981, das ist das Jahr der Berichte. Der Versuch war 1980.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LANGTANG_LIRUNG_EAST_FACE_TO_NORTHEAST_RIDGE_PARAGLIDER_ASSISTED_PROJECT_2017",
+   "name": "Ostwand, Anflug mit dem Gleitschirm (2017)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2017,
+   "erstbegeher": "Antoine Girard und Julien Dusserre",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht geklettert",
+   "grad_uiaa": "keiner",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kyanjin Gompa",
+     "lat": 28.21167,
+     "lon": 85.5675,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager unter der Ostwand",
+     "lat": 28.24444,
+     "lon": 85.54583,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Ostwand",
+     "lat": 28.25333,
+     "lon": 85.53528,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gletscher unter der Ostwand",
+     "von_z": 3860,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Die beiden flogen an die Wand, konnten wegen der Gefahr aber nicht klettern. Die Linie zeigt nur den Zugang.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LANGTANG_LIRUNG_SUEDWESTGRAT_1986",
+   "name": "Südwestgrat (Koreaner 1986)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Koreanische Expedition unter Yoon Keon-Jung, Gipfel am 10. Oktober 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schneewand 80 Grad",
+   "grad_uiaa": "III, Eis bis 80 Grad",
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager der Südwestseite",
+     "lat": 28.22139,
+     "lon": 85.47528,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südwestgrat",
+     "lat": 28.23639,
+     "lon": 85.48361,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Südwestgrat",
+     "lat": 28.24389,
+     "lon": 85.49167,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Südwestgrat",
+     "lat": 28.25111,
+     "lon": 85.50528,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südwestgrat",
+     "lat": 28.25417,
+     "lon": 85.51556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang auf den Südwestgrat",
+     "von_z": 4250,
+     "bis_z": 5100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+    },
+    {
+     "name": "Grat",
+     "von_z": 5500,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+    },
+    {
+     "name": "Schneewand von 80 Grad und oberer Grat",
+     "von_z": 6000,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 7000,
+     "bis_z": 7227,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge",
+    "https://himalayan-database.climbing-history.org/expedition/LANG86301/1986",
+    "https://www.himalayanclub.org/hj/27/14/langtang-lirung-1964/"
+   ],
+   "offen": "Schon 1964 versuchten Briten und Australier diesen Grat bis 6.700 m.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://publications.americanalpineclub.org/articles/12198724501/Asia-Nepal-Langtang-Lirung-Southwest-Ridge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LANGTANG_LIRUNG_SUEDWAND_2010",
+   "name": "Südwand (Iraner 2010)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Iranische Expedition unter Arash Ghiasian, Gipfel am 4. November 2010",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 60 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 28.21944,
+     "lon": 85.50639,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 an der Südwandrippe",
+     "lat": 28.23556,
+     "lon": 85.50722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhepunkt von Humar 2009",
+     "lat": 28.24694,
+     "lon": 85.51389,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Fels und Rippe",
+     "von_z": 3600,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80101/1980"
+    },
+    {
+     "name": "Vereiste Südwand",
+     "von_z": 5000,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG09301/2009"
+    },
+    {
+     "name": "Oberer Wandteil zum Gipfel",
+     "von_z": 6300,
+     "bis_z": 7227,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/LANG/route/S%20Face",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Nur Erfolg, Jahr und Wand belegt. Verlauf und Grade geschätzt. 2009 starb Tomaž Humar hier bei rund 6.300 m.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LANGTANG_LIRUNG_NORDOSTPFEILER_1984",
+   "name": "Nordostpfeiler, Versuche (1984, 1985)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "Amerikaner unter Daniel Newell, bis 5.030 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Nordseite",
+     "lat": 28.292,
+     "lon": 85.535,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Fuß des Nordostpfeilers",
+     "lat": 28.28,
+     "lon": 85.533,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhepunkt am Nordostpfeiler",
+     "lat": 28.272,
+     "lon": 85.53,
+     "z": 5030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher auf der Nordseite",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG84301/1984"
+    },
+    {
+     "name": "Rinne am Pfeiler",
+     "von_z": 4500,
+     "bis_z": 5030,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG85301/1985"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/LANG84301/1984",
+    "https://himalayan-database.climbing-history.org/expedition/LANG85301/1985",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "1985 starben Newell und zwei Begleiter in einer Lawine. Verlauf geschätzt.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LANG84301/1984"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LANGTANG_LIRUNG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Japanische Expedition unter Iwao Otsuka, Gipfel im Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Felsgrat bis 4",
+   "grad_uiaa": "IV, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lirunggletscher",
+     "lat": 28.23472,
+     "lon": 85.55694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südostgrat",
+     "lat": 28.23611,
+     "lon": 85.54806,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Südostgrat",
+     "lat": 28.241,
+     "lon": 85.54,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Südostgrat",
+     "lat": 28.24472,
+     "lon": 85.52639,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südostgrat",
+     "lat": 28.25111,
+     "lon": 85.52278,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Hang auf den Grat",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Sehr steiler Grat mit Fels und Eis, Fixseile und Drahtleitern",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724403/Asia-Nepal-Langtang-Lirung"
+    },
+    {
+     "name": "Eisgrat",
+     "von_z": 6000,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7227,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980",
+    "https://publications.americanalpineclub.org/articles/12198724403/Asia-Nepal-Langtang-Lirung",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Häufigster Weg. Dass er der leichteste ist, ist eine Einschätzung.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LANGTANG_LIRUNG_SOUTHEAST_RIDGE_STANDARD_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LANGTANG_LIRUNG_ABSTIEG",
+   "name": "Abstieg: Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": "Japanische Expedition unter Iwao Otsuka, Gipfel im Oktober 1980",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Felsgrat bis 4",
+   "grad_uiaa": "IV, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lirunggletscher",
+     "lat": 28.23472,
+     "lon": 85.55694,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südostgrat",
+     "lat": 28.23611,
+     "lon": 85.54806,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Südostgrat",
+     "lat": 28.241,
+     "lon": 85.54,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Südostgrat",
+     "lat": 28.24472,
+     "lon": 85.52639,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südostgrat",
+     "lat": 28.25111,
+     "lon": 85.52278,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Langtang Lirung",
+     "lat": 28.25611,
+     "lon": 85.51944,
+     "z": 7227,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zu Lager 1",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Hang auf den Grat",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Sehr steiler Grat mit Fels und Eis, Fixseile und Drahtleitern",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198724403/Asia-Nepal-Langtang-Lirung"
+    },
+    {
+     "name": "Eisgrat",
+     "von_z": 6000,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7227,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/LANG80301/1980",
+    "https://publications.americanalpineclub.org/articles/12198724403/Asia-Nepal-Langtang-Lirung",
+    "https://explorersweb.com/forgotten-7000ers-langtang-lirung/"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Langtang Lirung climbing history first ascent 1978 Japanese east ridge; 1981 British attempt; south face; new routes",
+    "Langtang Lirung southeast ridge camps 6000m 6500m ridge Japanese 1980 first ascent southeast ridge",
+    "Langtang Lirung 2010 Iranian south face first ascent Ghiasian camps",
+    "Langtang Lirung SW Ridge 1986 expedition first ascent southwest ridge Himalayan Database",
+    "\"Langtang Lirung\" 1981 attempt south face British alpine style Fanshawe OR Fotheringham OR Kingsnorth",
+    "Langtang Lirung northeast buttress 1984 1985 Newell expedition avalanche",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/LANG80301/1980"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LANGTANG_LIRUNG_SOUTHEAST_RIDGE_STANDARD_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur der Hauptgipfel hat feste Koordinaten.",
+ "bemerkung_fehlend": "Fehlt: Lagerhöhen an Ostwand und Südwand. Ein Bericht zum Südwandversuch und der Bericht zur Ostwand im American Alpine Journal ließen sich nicht öffnen."
+}

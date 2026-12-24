@@ -43,10 +43,10 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 137.1 Langtang und Jugal (4 Ziele, 14 Einträge)
 
-- [ ] Shishapangma (8027 m), 5, `recherche/massiv_174/OBJ_HIMALAYA_JUGAL_HIMAL_SHISHAPANGMA.json`
-- [ ] Langtang Lirung (7227 m), 5, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_LANGTANG_LIRUNG.json`
-- [ ] Dorje Lakpa (6966 m), 2, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_DORJE_LAKPA.json`
-- [ ] Yala Peak (5500 m), 2, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_YALA_PEAK.json`
+- [x] Shishapangma (8027 m), 5, `recherche/massiv_174/OBJ_HIMALAYA_JUGAL_HIMAL_SHISHAPANGMA.json`
+- [x] Langtang Lirung (7227 m), 5, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_LANGTANG_LIRUNG.json`
+- [x] Dorje Lakpa (6966 m), 2, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_DORJE_LAKPA.json`
+- [x] Yala Peak (5500 m), 2, `recherche/massiv_107/OBJ_HIMALAYA_LANGTANG_HIMAL_YALA_PEAK.json`
 
 # Block Ostalpen
 

@@ -1,0 +1,969 @@
+{
+ "ziel": "OBJ_HIMALAYA_LANGTANG_HIMAL_DORJE_LAKPA",
+ "name": "Dorje Lakpa",
+ "hoehe": 6966,
+ "lat": 28.17389,
+ "lon": 85.77917,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dorje Lakpa",
+   "lat": 28.17389,
+   "lon": 85.77917,
+   "z": 6966,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/DORJ"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Langshisa-Gletscher",
+   "lat": 28.18944,
+   "lon": 85.74417,
+   "z": 4780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel am Fuß des Westgrats",
+   "lat": 28.18278,
+   "lon": 85.75333,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+  },
+  {
+   "art": "markant",
+   "name": "Niedrige Schulter im Westgrat",
+   "lat": 28.18083,
+   "lon": 85.75861,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak am Westgrat",
+   "lat": 28.1775,
+   "lon": 85.76667,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter mit Knick im Westgrat",
+   "lat": 28.17306,
+   "lon": 85.7725,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf der Südseite",
+   "lat": 28.135,
+   "lon": 85.765,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ21301/2021"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager auf der Südseite",
+   "lat": 28.15,
+   "lon": 85.774,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ21301/2021"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak am Fuß der Südwand",
+   "lat": 28.15972,
+   "lon": 85.77361,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ21301/2021"
+  },
+  {
+   "art": "lager",
+   "name": "Zweites Biwak in der Südwand",
+   "lat": 28.16778,
+   "lon": 85.77583,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ21301/2021"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf der Ostseite",
+   "lat": 28.168,
+   "lon": 85.8,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/DORJ"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher unter der Ostwand",
+   "lat": 28.17139,
+   "lon": 85.78806,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/DORJ"
+  },
+  {
+   "art": "markant",
+   "name": "Ostwand",
+   "lat": 28.17361,
+   "lon": 85.78389,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/DORJ"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Nordwestwand",
+   "lat": 28.18056,
+   "lon": 85.76472,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ00302/2000"
+  },
+  {
+   "art": "markant",
+   "name": "Höhepunkt in der Nordwestwand",
+   "lat": 28.17556,
+   "lon": 85.77306,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ00302/2000"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DORJE_LAKPA_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat (Normalweg, 1981)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Kunio Kataoka, Makoto Anbe, Kazunari Murakami, Eiichi Shingyoji und Pemba Tsering am 18. Oktober 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "35 bis 55 Grad",
+   "grad_uiaa": "II, Eis bis 55 Grad",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Langshisa-Gletscher",
+     "lat": 28.18944,
+     "lon": 85.74417,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Westgrats",
+     "lat": 28.18278,
+     "lon": 85.75333,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedrige Schulter im Westgrat",
+     "lat": 28.18083,
+     "lon": 85.75861,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Westgrat",
+     "lat": 28.1775,
+     "lon": 85.76667,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter mit Knick im Westgrat",
+     "lat": 28.17306,
+     "lon": 85.7725,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dorje Lakpa",
+     "lat": 28.17389,
+     "lon": 85.77917,
+     "z": 6966,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel am Grat",
+     "von_z": 4780,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5100,
+     "bis_z": 5250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Ausgesetzter Grat mit Blankeis, 35 bis 45 Grad",
+     "von_z": 5250,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Seracriegel und Grat bis 55 Grad",
+     "von_z": 5950,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Bergschrund, 50 und 55 Grad zum Gipfelaufbau",
+     "von_z": 6400,
+     "bis_z": 6966,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/",
+    "https://himalayan-database.climbing-history.org/expedition/DORJ81301/1981"
+   ],
+   "offen": "Grade nach dem Alleingang von 1992. Schon 1979 sollen zwei Briten ohne Genehmigung oben gewesen sein.",
+   "gesucht": [
+    "Dorje Lakpa 6966 first ascent 1981 Japanese west ridge; east face; climbing history",
+    "Dorje Lakpa east face attempt expedition Jugal Himal",
+    "Dorje Lhakpa NW face NW ridge expedition",
+    "Dorje Lhakpa south face 2021 Zabalza Inoriza Madoz first ascent",
+    "Dorje Lhakpa west face attempt 2000 Slovenia Zaman",
+    "Abruf https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DORJE_LAKPA_EAST_FACE",
+   "name": "Ostwand (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager auf der Ostseite",
+     "lat": 28.168,
+     "lon": 85.8,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": 28.17139,
+     "lon": 85.78806,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand",
+     "lat": 28.17361,
+     "lon": 85.78389,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher der Ostseite",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/DORJ"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/DORJ"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/DORJ",
+    "https://en.wikipedia.org/wiki/Dorje_Lhakpa"
+   ],
+   "offen": "Die Liste nennt 1965. Eine Begehung der Ostwand ist nirgends belegt, die erste Besteigung war 1981 über den Westgrat. Reine Schätzung.",
+   "gesucht": [
+    "Dorje Lakpa 6966 first ascent 1981 Japanese west ridge; east face; climbing history",
+    "Dorje Lakpa east face attempt expedition Jugal Himal",
+    "Dorje Lhakpa NW face NW ridge expedition",
+    "Dorje Lhakpa south face 2021 Zabalza Inoriza Madoz first ascent",
+    "Dorje Lhakpa west face attempt 2000 Slovenia Zaman"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "unbekannt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DORJE_LAKPA_SUEDWAND_2021",
+   "name": "Südwand (Spanier 2021)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2021,
+   "erstbegeher": "Mikel Zabalza, Iker Madoz und Mikel Inoriza am 25. Oktober 2021",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "55 bis 65 Grad",
+   "grad_uiaa": "Eis bis 65 Grad",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Südseite",
+     "lat": 28.135,
+     "lon": 85.765,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager auf der Südseite",
+     "lat": 28.15,
+     "lon": 85.774,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Fuß der Südwand",
+     "lat": 28.15972,
+     "lon": 85.77361,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak in der Südwand",
+     "lat": 28.16778,
+     "lon": 85.77583,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dorje Lakpa",
+     "lat": 28.17389,
+     "lon": 85.77917,
+     "z": 6966,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch das Südtal",
+     "von_z": 4200,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216077"
+    },
+    {
+     "name": "Eisbruch zum Wandfuß",
+     "von_z": 4900,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ21301/2021"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216077"
+    },
+    {
+     "name": "Schnee und Eis 55 bis 65 Grad",
+     "von_z": 6100,
+     "bis_z": 6966,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216077"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216077",
+    "https://himalayan-database.climbing-history.org/expedition/DORJ21301/2021"
+   ],
+   "offen": "Im Alpinstil.",
+   "gesucht": [
+    "Dorje Lakpa 6966 first ascent 1981 Japanese west ridge; east face; climbing history",
+    "Dorje Lakpa east face attempt expedition Jugal Himal",
+    "Dorje Lhakpa NW face NW ridge expedition",
+    "Dorje Lhakpa south face 2021 Zabalza Inoriza Madoz first ascent",
+    "Dorje Lhakpa west face attempt 2000 Slovenia Zaman",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216077"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DORJE_LAKPA_NORDWESTWAND_2000",
+   "name": "Nordwestwand, Versuch (2000)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2000,
+   "erstbegeher": "Andrej Zaman (Slowenien), bis 6.500 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Langshisa-Gletscher",
+     "lat": 28.18944,
+     "lon": 85.74417,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Nordwestwand",
+     "lat": 28.18056,
+     "lon": 85.76472,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhepunkt in der Nordwestwand",
+     "lat": 28.17556,
+     "lon": 85.77306,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter die Nordwestwand",
+     "von_z": 4780,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ00302/2000"
+    },
+    {
+     "name": "Nordwestwand",
+     "von_z": 5500,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/DORJ00302/2000"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/DORJ00302/2000",
+    "https://archive.nepalitimes.com/news.php?id=10812"
+   ],
+   "offen": "Zaman kam dabei ums Leben. 1994 versuchten Amerikaner die Wand und den Nordwestgrat.",
+   "gesucht": [
+    "Dorje Lakpa 6966 first ascent 1981 Japanese west ridge; east face; climbing history",
+    "Dorje Lakpa east face attempt expedition Jugal Himal",
+    "Dorje Lhakpa NW face NW ridge expedition",
+    "Dorje Lhakpa south face 2021 Zabalza Inoriza Madoz first ascent",
+    "Dorje Lhakpa west face attempt 2000 Slovenia Zaman",
+    "Abruf https://himalayan-database.climbing-history.org/expedition/DORJ00302/2000"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DORJE_LAKPA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Kunio Kataoka, Makoto Anbe, Kazunari Murakami, Eiichi Shingyoji und Pemba Tsering am 18. Oktober 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "35 bis 55 Grad",
+   "grad_uiaa": "II, Eis bis 55 Grad",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Langshisa-Gletscher",
+     "lat": 28.18944,
+     "lon": 85.74417,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Westgrats",
+     "lat": 28.18278,
+     "lon": 85.75333,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedrige Schulter im Westgrat",
+     "lat": 28.18083,
+     "lon": 85.75861,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Westgrat",
+     "lat": 28.1775,
+     "lon": 85.76667,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter mit Knick im Westgrat",
+     "lat": 28.17306,
+     "lon": 85.7725,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dorje Lakpa",
+     "lat": 28.17389,
+     "lon": 85.77917,
+     "z": 6966,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel am Grat",
+     "von_z": 4780,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5100,
+     "bis_z": 5250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Ausgesetzter Grat mit Blankeis, 35 bis 45 Grad",
+     "von_z": 5250,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Seracriegel und Grat bis 55 Grad",
+     "von_z": 5950,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Bergschrund, 50 und 55 Grad zum Gipfelaufbau",
+     "von_z": 6400,
+     "bis_z": 6966,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/",
+    "https://himalayan-database.climbing-history.org/expedition/DORJ81301/1981"
+   ],
+   "offen": "Standardweg.",
+   "gesucht": [
+    "Dorje Lakpa 6966 first ascent 1981 Japanese west ridge; east face; climbing history",
+    "Dorje Lakpa east face attempt expedition Jugal Himal",
+    "Dorje Lhakpa NW face NW ridge expedition",
+    "Dorje Lhakpa south face 2021 Zabalza Inoriza Madoz first ascent",
+    "Dorje Lhakpa west face attempt 2000 Slovenia Zaman",
+    "Abruf https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DORJE_LAKPA_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DORJE_LAKPA_ABSTIEG",
+   "name": "Abstieg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Kunio Kataoka, Makoto Anbe, Kazunari Murakami, Eiichi Shingyoji und Pemba Tsering am 18. Oktober 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "35 bis 55 Grad",
+   "grad_uiaa": "II, Eis bis 55 Grad",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Langshisa-Gletscher",
+     "lat": 28.18944,
+     "lon": 85.74417,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Westgrats",
+     "lat": 28.18278,
+     "lon": 85.75333,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Niedrige Schulter im Westgrat",
+     "lat": 28.18083,
+     "lon": 85.75861,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Westgrat",
+     "lat": 28.1775,
+     "lon": 85.76667,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter mit Knick im Westgrat",
+     "lat": 28.17306,
+     "lon": 85.7725,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dorje Lakpa",
+     "lat": 28.17389,
+     "lon": 85.77917,
+     "z": 6966,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sattel am Grat",
+     "von_z": 4780,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5100,
+     "bis_z": 5250,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Ausgesetzter Grat mit Blankeis, 35 bis 45 Grad",
+     "von_z": 5250,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Seracriegel und Grat bis 55 Grad",
+     "von_z": 5950,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    },
+    {
+     "name": "Bergschrund, 50 und 55 Grad zum Gipfelaufbau",
+     "von_z": 6400,
+     "bis_z": 6966,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/",
+    "https://himalayan-database.climbing-history.org/expedition/DORJ81301/1981"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Dorje Lakpa 6966 first ascent 1981 Japanese west ridge; east face; climbing history",
+    "Dorje Lakpa east face attempt expedition Jugal Himal",
+    "Dorje Lhakpa NW face NW ridge expedition",
+    "Dorje Lhakpa south face 2021 Zabalza Inoriza Madoz first ascent",
+    "Dorje Lhakpa west face attempt 2000 Slovenia Zaman",
+    "Abruf https://www.himalayanclub.org/hj/49/3/dorje-lhakpa-1992/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DORJE_LAKPA_WEST_RIDGE_NORMAL_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur der Hauptgipfel hat feste Koordinaten.",
+ "bemerkung_fehlend": "Fehlt: Lagerhöhen der ersten Besteigung. Für eine Ostwandroute fand sich kein Beleg."
+}
