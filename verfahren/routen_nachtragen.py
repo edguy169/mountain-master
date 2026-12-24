@@ -356,7 +356,37 @@ class Karte:
                 kand=[i for i,f in enumerate(e['felder']) if i in sek and int(sek[i][0].get(sp) or 0)==w and F['art'][f]==2 and all(int(q['wert_'+sp] or 0)>=w for q,_ in s.ueber(f,e))]
                 if kand:
                     i=max(kand,key=lambda i:(int(F[sp][e['felder'][i]]),int(F['steil'][e['felder'][i]])));f=e['felder'][i];s.setze(f,sek[i][0],int(sek[i][0].get('fels') or 0) if sp=='fels' else int(F['fels'][f]),w if sp=='eis' else int(F['eis'][f]))
+            if max(int(F[sp][f]) for i,f in enumerate(e['felder']) if i in sek and not sek[i][1].get('abseilen'))<w and s.eigene_stelle(r,e,sp,w):F=s.F
         return s.hat_wert(e)
+    def eigene_stelle(s,r,e,sp,w):
+        """Die schwerste Stelle liegt nur auf Feldern, die auch leichtere Routen benutzen: ein Feld zwischen den Linien teilen, der eigene Teil bekommt den Wert"""
+        kand=[]
+        for j,b in zip(e['_js'],e['abschnitte']):
+            a=r['abschnitte'][j]
+            if int(a.get(sp) or 0)!=w or b.get('abseilen'):continue
+            kand+=[(i,a) for i in range(b['felder_von'],b['felder_bis']+1) if s.F['art'][e['felder'][i]]==2]
+        for i,a in sorted(kand,key=lambda t:-int(s.F['steil'][e['felder'][t[0]]])):
+            f=e['felder'][i];andere=[q for q,_ in s.ueber(f,e) if int(q['wert_'+sp] or 0)<w]
+            if not andere:continue
+            sich=s.merke();P=s.punkte(f)
+            if not len(P[0]):continue
+            g=s.teile(f,s.linie_im_feld(e,f,P),[x for q in andere for x in s.linie_im_feld(q,f,P)])
+            if g is None:continue
+            if g not in e['felder']:      # die Kette muss durch den eigenen Teil gehen
+                k=e['felder'];i=k.index(f);v,n=(k[i-1] if i else None),(k[i+1] if i+1<len(k) else None);n_=next((t for t in ([g],[g,f],[f,g]) if (v is None or t[0] in s.nb(v)) and (n is None or t[-1] in s.nb(n))),None)
+                if n_ is None:s.zurueck(sich);continue
+                e['felder']=k[:i]+n_+k[i+1:];s.F['routen'][g]+=1
+                if f not in n_:s.F['routen'][f]-=1
+                if len(n_)==2:
+                    for b in e['abschnitte']:
+                        if b['felder_bis']<b['felder_von']:continue
+                        if b['felder_von']>i:b['felder_von']+=1
+                        if b['felder_bis']>=i:b['felder_bis']+=1
+            if any(int(q['wert_'+sp] or 0)<w for q,_ in s.ueber(g,e)):s.zurueck(sich);continue
+            wf,we=int(a.get('fels') or 0),int(a.get('eis') or 0);s.setze(g,a,w if sp=='fels' else wf,w if sp=='eis' else we)
+            if s.hat_wert(e) or max(int(s.F[sp][x]) for x in e['felder'])==w:return True
+            s.zurueck(sich)
+        return False
     def maxwert(s,e):
         ohne=set()
         for a in e['abschnitte']:
@@ -493,6 +523,15 @@ class Karte:
                 if len(o)>3:      # der leichteste Weg liegt ganz auf Feldern echter Routen: ihr Wert gilt für die Wand, mit Grund in der Konfig
                     s.kfg.setdefault('leichteste_frei',{})[name]=o[3];s.kfg.setdefault('leichteste_frei_grund',{})[name]='Nachtrag von Routen: Der leichteste Weg liegt ganz auf Feldern echter Routen (%s), seine schwerste Stelle ist %d.'%(', '.join(r['name'] for r in rf[:4]),o[3]);kfg_neu=True;melde.append('Wand %s: Wert %d statt %d, weil echte Routen so hindurchführen'%(name,o[3],o[1]))
         if kfg_neu:s.kfg_neu=True
+    def zaehle(s):
+        """wie viele Routen durch jedes Feld führen, ohne Abseilstellen"""
+        z=np.zeros(s.n,np.int64)
+        for r in s.routen:
+            ab=set()
+            for a in r['abschnitte']:
+                if a.get('abseilen'):ab|=set(range(a['felder_von'],a['felder_bis']+1))
+            z[np.unique([f for i,f in enumerate(r['felder']) if i not in ab]).astype(int)]+=1
+        return z
     def pruefe(s,neue,waende):
         """alles, was sich geändert haben kann. Rückgabe Liste der Fehler"""
         Fe=[];F=s.F;D=s.ansicht()
@@ -501,13 +540,7 @@ class Karte:
             if not k:continue
             if any(b not in s.nb(a) for a,b in zip(k,k[1:])):Fe.append('Lücke in '+r['name'])
             if not s.hat_wert(r):Fe.append('%s: schwerste Stelle %s statt %s'%(r['name'],s.maxwert(r),(r['wert_fels'],r['wert_eis'])))
-        z=np.zeros(s.n,np.int64)
-        for r in s.routen:
-            ab=set()
-            for a in r['abschnitte']:
-                if a.get('abseilen'):ab|=set(range(a['felder_von'],a['felder_bis']+1))
-            z[np.unique([f for i,f in enumerate(r['felder']) if i not in ab]).astype(int)]+=1
-        ab_=np.flatnonzero(z!=F['routen']);Fe+=['Zahl der Routen im Feld %d: %d statt %d'%(f,F['routen'][f],z[f]) for f in ab_[:5]]
+        z=s.zaehle();ab_=np.flatnonzero(z!=F['routen']);Fe+=['Zahl der Routen im Feld %d: %d statt %d'%(f,F['routen'][f],z[f]) for f in ab_[:5]]
         for f in sorted(s.ge_f):
             P=s.punkte(f)
             if not s.gut(P,np.ones(len(P[0]),bool),bool(F['grat'][f] or F['art'][f]==0)):Fe.append('Form von Feld %d'%f)
@@ -592,6 +625,8 @@ def lauf(nr,probe=False):
     for i,r in ist.items():
         if i not in soll and not r.get('folgt') and not str(r['name']).startswith(B.LEICHT_ABSTIEG):weg.append(i)      # fehlt nur der leichteste Weg oder der Abstieg, bleibt der Verweis der Karte
     print('Routen in der Karte %d. Neu %d, Linie geändert %d, Werte geändert %d, nur Angaben geändert %d, weggefallen %d'%(len(ist),len(neu),len(linie),len(werte),len(kopf),len(weg)),flush=True)
+    z=S.zaehle();ab_=np.flatnonzero(z!=S.F['routen'])
+    if len(ab_):print('Zahl der Routen im Feld berichtigt (Fehler vom Bau):',[(int(f),int(S.F['routen'][f]),int(z[f])) for f in ab_[:8]]);S.F['routen']=z.astype(S.F['routen'].dtype)
     F0={k:v.copy() for k,v in S.F.items()};frei=set();rang={'A':0,'B':1,'C':2};ordn=lambda i:(rang.get(soll[i][1].get('stufe'),2),rang.get(soll[i][1].get('wichtig'),2));waende=set()
     for i in weg:frei|=S.heraus(ist[i]);stand.pop(i,None);print('weggefallen',ist[i]['name'],flush=True)
     for i in linie:

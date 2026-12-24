@@ -5,4 +5,745 @@
   {
    "gruppe": "schon in der Karte",
    "routen": 27,
-   "gefunden": 
+   "gefunden": 0,
+   "direkt_daneben": 2,
+   "verschoben_gefunden": 0.0,
+   "verschoben_daneben": 2.5
+  },
+  {
+   "gruppe": "neu nachgetragen",
+   "routen": 53,
+   "gefunden": 0,
+   "direkt_daneben": 8,
+   "verschoben_gefunden": 0.0,
+   "verschoben_daneben": 6.3
+  }
+ ],
+ "routen": [
+  {
+   "name": "Dark Star",
+   "neu": true,
+   "gleiche_felder": 0.56,
+   "mit_nachbarn": 1.0,
+   "linie": 38,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Lost in Translation",
+   "neu": true,
+   "gleiche_felder": 0.2,
+   "mit_nachbarn": 0.93,
+   "linie": 52,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Iron Hawk",
+   "neu": true,
+   "gleiche_felder": 0.34,
+   "mit_nachbarn": 0.83,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "East Buttress",
+   "neu": false,
+   "gleiche_felder": 0.53,
+   "mit_nachbarn": 0.8,
+   "linie": 1,
+   "fels_linie": 8,
+   "fels_route": 7
+  },
+  {
+   "name": "Gulf Stream",
+   "neu": true,
+   "gleiche_felder": 0.55,
+   "mit_nachbarn": 0.79,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Highway to Hell",
+   "neu": true,
+   "gleiche_felder": 0.55,
+   "mit_nachbarn": 0.79,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Squeeze Play",
+   "neu": true,
+   "gleiche_felder": 0.44,
+   "mit_nachbarn": 0.78,
+   "linie": 72,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Aurora",
+   "neu": true,
+   "gleiche_felder": 0.3,
+   "mit_nachbarn": 0.76,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Atlantic Ocean Wall",
+   "neu": true,
+   "gleiche_felder": 0.38,
+   "mit_nachbarn": 0.72,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Lurking Fear",
+   "neu": false,
+   "gleiche_felder": 0.25,
+   "mit_nachbarn": 0.72,
+   "linie": 72,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Reticent Wall",
+   "neu": false,
+   "gleiche_felder": 0.21,
+   "mit_nachbarn": 0.7,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Ready to Go",
+   "neu": true,
+   "gleiche_felder": 0.3,
+   "mit_nachbarn": 0.69,
+   "linie": 33,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "The Dawn Wall",
+   "neu": false,
+   "gleiche_felder": 0.21,
+   "mit_nachbarn": 0.67,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 9
+  },
+  {
+   "name": "Bad Seed",
+   "neu": true,
+   "gleiche_felder": 0.33,
+   "mit_nachbarn": 0.67,
+   "linie": 64,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Eagle's Way",
+   "neu": true,
+   "gleiche_felder": 0.44,
+   "mit_nachbarn": 0.67,
+   "linie": 64,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Mescalito",
+   "neu": false,
+   "gleiche_felder": 0.24,
+   "mit_nachbarn": 0.64,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Atlantis",
+   "neu": true,
+   "gleiche_felder": 0.3,
+   "mit_nachbarn": 0.64,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Horse Chute",
+   "neu": true,
+   "gleiche_felder": 0.38,
+   "mit_nachbarn": 0.62,
+   "linie": 49,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "The Prophet",
+   "neu": true,
+   "gleiche_felder": 0.33,
+   "mit_nachbarn": 0.61,
+   "linie": 64,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Wings of Steel",
+   "neu": true,
+   "gleiche_felder": 0.48,
+   "mit_nachbarn": 0.6,
+   "linie": 73,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Wall of Early Morning Light",
+   "neu": false,
+   "gleiche_felder": 0.24,
+   "mit_nachbarn": 0.58,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Adrift",
+   "neu": true,
+   "gleiche_felder": 0.24,
+   "mit_nachbarn": 0.58,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Space",
+   "neu": true,
+   "gleiche_felder": 0.27,
+   "mit_nachbarn": 0.58,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "The Secret Passage",
+   "neu": true,
+   "gleiche_felder": 0.44,
+   "mit_nachbarn": 0.56,
+   "linie": 64,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "West Buttress",
+   "neu": false,
+   "gleiche_felder": 0.17,
+   "mit_nachbarn": 0.55,
+   "linie": 19,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Sticky Rice",
+   "neu": true,
+   "gleiche_felder": 0.14,
+   "mit_nachbarn": 0.55,
+   "linie": 24,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Tempest",
+   "neu": true,
+   "gleiche_felder": 0.21,
+   "mit_nachbarn": 0.52,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Tangerine Trip",
+   "neu": false,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.5,
+   "linie": 24,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Excalibur",
+   "neu": false,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.5,
+   "linie": 60,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Bad to the Bone",
+   "neu": true,
+   "gleiche_felder": 0.39,
+   "mit_nachbarn": 0.5,
+   "linie": 64,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Hockey Night in Canada",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.48,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Heavy Metal and Tinker Toys",
+   "neu": true,
+   "gleiche_felder": 0.34,
+   "mit_nachbarn": 0.48,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "New Jersey Turnpike",
+   "neu": true,
+   "gleiche_felder": 0.34,
+   "mit_nachbarn": 0.48,
+   "linie": 5,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Mirage",
+   "neu": true,
+   "gleiche_felder": 0.3,
+   "mit_nachbarn": 0.45,
+   "linie": 31,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Allied Forces",
+   "neu": true,
+   "gleiche_felder": 0.17,
+   "mit_nachbarn": 0.45,
+   "linie": 31,
+   "fels_linie": 8,
+   "fels_route": 7
+  },
+  {
+   "name": "Lost in America",
+   "neu": true,
+   "gleiche_felder": 0.2,
+   "mit_nachbarn": 0.45,
+   "linie": 24,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Zodiac",
+   "neu": false,
+   "gleiche_felder": 0.06,
+   "mit_nachbarn": 0.44,
+   "linie": 64,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Aquarian Wall",
+   "neu": false,
+   "gleiche_felder": 0.08,
+   "mit_nachbarn": 0.43,
+   "linie": 12,
+   "fels_linie": 8,
+   "fels_route": 7
+  },
+  {
+   "name": "Never Never Land",
+   "neu": true,
+   "gleiche_felder": 0.08,
+   "mit_nachbarn": 0.43,
+   "linie": 12,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Dihedral Wall",
+   "neu": false,
+   "gleiche_felder": 0.08,
+   "mit_nachbarn": 0.43,
+   "linie": 60,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Heart Route",
+   "neu": false,
+   "gleiche_felder": 0.06,
+   "mit_nachbarn": 0.41,
+   "linie": 69,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Cosmos",
+   "neu": true,
+   "gleiche_felder": 0.2,
+   "mit_nachbarn": 0.4,
+   "linie": 60,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Grape Race",
+   "neu": true,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.39,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Ephemeron",
+   "neu": true,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.36,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "The Shortest Straw",
+   "neu": true,
+   "gleiche_felder": 0.22,
+   "mit_nachbarn": 0.35,
+   "linie": 24,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "North America Wall",
+   "neu": false,
+   "gleiche_felder": 0.14,
+   "mit_nachbarn": 0.34,
+   "linie": 44,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "El Niño",
+   "neu": true,
+   "gleiche_felder": 0.1,
+   "mit_nachbarn": 0.34,
+   "linie": 44,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Wyoming Sheep Ranch",
+   "neu": true,
+   "gleiche_felder": 0.14,
+   "mit_nachbarn": 0.34,
+   "linie": 44,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Continental Drift",
+   "neu": true,
+   "gleiche_felder": 0.14,
+   "mit_nachbarn": 0.34,
+   "linie": 44,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "The Nose",
+   "neu": false,
+   "gleiche_felder": 0.1,
+   "mit_nachbarn": 0.33,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "New Dawn",
+   "neu": true,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.33,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Salathé Wall",
+   "neu": false,
+   "gleiche_felder": 0.17,
+   "mit_nachbarn": 0.32,
+   "linie": 29,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Freerider",
+   "neu": false,
+   "gleiche_felder": 0.17,
+   "mit_nachbarn": 0.32,
+   "linie": 29,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Golden Gate",
+   "neu": false,
+   "gleiche_felder": 0.17,
+   "mit_nachbarn": 0.32,
+   "linie": 29,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "South Seas",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.3,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Mediterraneo",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.3,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Genesis",
+   "neu": true,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.29,
+   "linie": 29,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Disorderly Conduct",
+   "neu": true,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.29,
+   "linie": 29,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Son of Heart",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.29,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "El Corazón",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.29,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Pacific Ocean Wall",
+   "neu": false,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.27,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Every Man for Himself",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.27,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "West Face",
+   "neu": false,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.26,
+   "linie": 59,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Mr. Midwest",
+   "neu": true,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.26,
+   "linie": 59,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Reach for the Sky",
+   "neu": true,
+   "gleiche_felder": 0.12,
+   "mit_nachbarn": 0.22,
+   "linie": 59,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "PreMuir",
+   "neu": true,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.21,
+   "linie": 66,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "The Direct Line (Platinum Wall)",
+   "neu": true,
+   "gleiche_felder": 0.05,
+   "mit_nachbarn": 0.21,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "The Shield",
+   "neu": false,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.2,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Triple Direct",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.2,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Sunkist",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.2,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Flight of the Albatross",
+   "neu": true,
+   "gleiche_felder": 0.09,
+   "mit_nachbarn": 0.2,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Tribal Rite",
+   "neu": false,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.2,
+   "linie": 28,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Quo Vadis",
+   "neu": true,
+   "gleiche_felder": 0.05,
+   "mit_nachbarn": 0.19,
+   "linie": 66,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Neptune",
+   "neu": true,
+   "gleiche_felder": 0.08,
+   "mit_nachbarn": 0.18,
+   "linie": 18,
+   "fels_linie": 9,
+   "fels_route": 8
+  },
+  {
+   "name": "Magic Mushroom",
+   "neu": false,
+   "gleiche_felder": 0.06,
+   "mit_nachbarn": 0.17,
+   "linie": 56,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Muir Wall",
+   "neu": false,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.15,
+   "linie": 28,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "The Shaft",
+   "neu": true,
+   "gleiche_felder": 0.07,
+   "mit_nachbarn": 0.15,
+   "linie": 28,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "Sea of Dreams",
+   "neu": false,
+   "gleiche_felder": 0.05,
+   "mit_nachbarn": 0.14,
+   "linie": 44,
+   "fels_linie": 8,
+   "fels_route": 8
+  },
+  {
+   "name": "East Ledges",
+   "neu": false,
+   "gleiche_felder": 0.0,
+   "mit_nachbarn": 0.0,
+   "linie": 1,
+   "fels_linie": 8,
+   "fels_route": 3
+  },
+  {
+   "name": "Wanderweg von Norden",
+   "neu": false,
+   "gleiche_felder": 0.0,
+   "mit_nachbarn": 0.0,
+   "linie": 1,
+   "fels_linie": 8,
+   "fels_route": 0
+  }
+ ],
+ "felder_der_linien_auf_echten_routen": {
+  "vorher": 0.28,
+  "nachher": 0.66,
+  "wand_auf_routen": 0.73
+ }
+}

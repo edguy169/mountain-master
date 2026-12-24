@@ -33,4 +33,4 @@ nah=[x for x in aus['routen'] if x['mit_nachbarn']>.7]
 for x in aus['routen'][:14]:print(x)
 print('nah',len(nah),'Fels höchstens 1 daneben',sum(abs(x['fels_linie']-x['fels_route'])<=1 for x in nah))
 fe=np.concatenate([f for _,f in L]);auf=set().union(*[S[i][0] for i in alle]);v0=set().union(*[S[i][0] for i in alle-neu]);aus['felder_der_linien_auf_echten_routen']=dict(vorher=round(float(np.isin(fe,list(v0)).mean()),2),nachher=round(float(np.isin(fe,list(auf)).mean()),2),wand_auf_routen=round(len(auf)/len(wand),2));print(aus['felder_der_linien_auf_echten_routen'])
-json.dump(aus,open(os.path.join(W,'blindprobe_el_capitan_vergleich.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1)
+json.dump(aus,open(os.path.join(W,'blindprobe_el_capitan_vergleich.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1,default=lambda x:round(float(x),2) if isinstance(x,np.floating) else int(x))

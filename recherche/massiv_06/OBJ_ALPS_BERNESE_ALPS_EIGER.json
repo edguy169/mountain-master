@@ -621,7 +621,7 @@
    "grad_original": "D (SAC), D G5 mit IV und Fixseilen (SummitPost), Grade IV (Mountain Project), UIAA IV (SummitPost Foto)",
    "grad_uiaa": "IV",
    "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -693,7 +693,7 @@
      "bis_z": 3967,
      "baustein": "Firngrat",
      "fels": 3,
-     "eis": 3,
+     "eis": 2,
      "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
@@ -717,7 +717,7 @@
     "https://www.wikipedia.com/wiki/Timeline_of_climbing_the_Eiger",
     "https://alpinist.com/?p=52536"
    ],
-   "offen": "Datum der Erstbegehung widerspricht sich: 10. September 1921 (en.wikipedia, SummitPost, Mountain Project, Alpinist-Umfeld, Timeline), 18. Mai 1921 (de.wikipedia). Ich nehme 1921. Die Gruppe erstieg die steile Stufe nach SummitPost mit technischer Kletterei, mit Haken, Holzkeilen und einer Holzstange, deshalb frei_bis_1962 false. Die Fixseile heute wurden nach SummitPost später angebracht, die Erstbegeher kamen an einem Tag, deshalb Rang 4. Die Hütte (3355 m) hat die Koordinate laut SummitPost, das Höhengitter zeigt dort 3226 m wegen der steilen Gratkante. Die Höhe 3692 m für den Grossen Turm steht auf der SummitPost-Routenseite (nur als Suchauszug gelesen). Grad der Fixseilstufe: SummitPost IV. wert_eis 3 ist geschätzt für die Firnschneide am Ende, keine Quelle nennt die Steilheit. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Datum der Erstbegehung widerspricht sich: 10. September 1921 (en.wikipedia, SummitPost, Mountain Project, Alpinist-Umfeld, Timeline), 18. Mai 1921 (de.wikipedia). Ich nehme 1921. Die Gruppe erstieg die steile Stufe nach SummitPost mit technischer Kletterei, mit Haken, Holzkeilen und einer Holzstange, deshalb frei_bis_1962 false. Die Fixseile heute wurden nach SummitPost später angebracht, die Erstbegeher kamen an einem Tag, deshalb Rang 4. Die Hütte (3355 m) hat die Koordinate laut SummitPost, das Höhengitter zeigt dort 3226 m wegen der steilen Gratkante. Die Höhe 3692 m für den Grossen Turm steht auf der SummitPost-Routenseite (nur als Suchauszug gelesen). Grad der Fixseilstufe: SummitPost IV. wert_eis war mit 3 geschätzt für die Firnschneide am Ende, keine Quelle nennt die Steilheit. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Nachtrag 24.12.2026 (Schritt 4d): wert_eis 2 statt 3, wie in der Vergleichstabelle des Konzepts.",
    "vor_1963": true
   },
   {
@@ -732,7 +732,7 @@
    "grad_original": "ED2 G14, V-, A0, 60 Grad (SummitPost); ED, 5.8-, 70 Grad Eis (Alpinist); AS, V (de.wikipedia); Schottisch VI,6 oder M5 geschätzt (UKClimbing)",
    "grad_uiaa": "V",
    "wert_fels": 5,
-   "wert_eis": 5,
+   "wert_eis": 6,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -924,7 +924,7 @@
      "bis_z": 3680,
      "baustein": "Kamin",
      "fels": 5,
-     "eis": 4,
+     "eis": 6,
      "steil_grad": 70,
      "griffe": 2,
      "haken": 0,
@@ -932,7 +932,7 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Eiger-Nordwand"
+     "quelle": "https://mountainproject.com/route/125634205/the-heckmair-route-ed2-v-a0-60"
     },
     {
      "name": "Brüchiges Band und Götterquergang",
@@ -1009,9 +1009,11 @@
     "https://UKClimbing.com/articles/page.php?id=3652",
     "https://www.thecrag.com/routes/at/513462771/with-gear-style/alpine/",
     "https://summitpost.org/eiger-north-face-successful-firsts/172514",
-    "https://de.wikipedia.org/wiki/Eiger"
+    "https://de.wikipedia.org/wiki/Eiger",
+    "https://www.bergsteigen.com/touren/eisklettern/heckmair-route-eiger-nordwand/",
+    "https://mountainproject.com/route/125634205/the-heckmair-route-ed2-v-a0-60"
    ],
-   "offen": "Jahr und Erstbegeher gleich in vier Quellen (de und en Wikipedia, SummitPost-Liste, Alpinist), Datum 21. bis 24. Juli 1938. Grad: Quellen nennen V mit A0 (SummitPost, Alpinist 5.8-, de.wikipedia V), also zog man an Haken, deshalb frei_bis_1962 false, ohne dass eine Quelle das Jahr der ersten freien Begehung nennt. Rang 4: vier Männer in einem Zug, drei Biwaks, ohne Fixseile, das Quergangseil von 1936 wird in den Seiten nicht erwähnt. Eisneigung 60 bis 70 Grad (SummitPost, Alpinist), daher wert_eis 5. Die Länge der Wand, 1800 m, steht in mehreren Quellen (SummitPost, de.wikipedia 'über 1800 m'), der Einstieg bei 2250 m ist aus dem Höhengitter am Wandfuß abgelesen und nicht aus der Länge gerechnet. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Die Gefahrenarten (stein, lawine) sind aus der Lage der Stellen geschätzt, keine geöffnete Seite nennt sie. Der Gipfel wird nach de.wikipedia über den Mittellegigrat erreicht, das Gipfeleisfeld liegt knapp darunter. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Jahr und Erstbegeher gleich in vier Quellen (de und en Wikipedia, SummitPost-Liste, Alpinist), Datum 21. bis 24. Juli 1938. Grad: Quellen nennen V mit A0 (SummitPost, Alpinist 5.8-, de.wikipedia V), also zog man an Haken, deshalb frei_bis_1962 false, ohne dass eine Quelle das Jahr der ersten freien Begehung nennt. Rang 4: vier Männer in einem Zug, drei Biwaks, ohne Fixseile, das Quergangseil von 1936 wird in den Seiten nicht erwähnt. Eisneigung 60 bis 70 Grad (SummitPost, Alpinist), daher wert_eis 5. Die Länge der Wand, 1800 m, steht in mehreren Quellen (SummitPost, de.wikipedia 'über 1800 m'), der Einstieg bei 2250 m ist aus dem Höhengitter am Wandfuß abgelesen und nicht aus der Länge gerechnet. Die Höhen der Schlüsselstellen in der Nordwand (Riss, Quergang, Eisfelder, Todesbiwak, Rampe, Spinne, Ausstiegsrisse) nennt keine der geöffneten Seiten. Die Reihenfolge stammt aus Wikipedia (de und en), die Höhen sind von mir nach der Wandhöhe von etwa 1800 m geschätzt. Die Gefahrenarten (stein, lawine) sind aus der Lage der Stellen geschätzt, keine geöffnete Seite nennt sie. Der Gipfel wird nach de.wikipedia über den Mittellegigrat erreicht, das Gipfeleisfeld liegt knapp darunter. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Nachtrag 24.12.2026 (Schritt 4d): wert_eis von 5 auf 6, wie in der Vergleichstabelle des Konzepts. bergsteigen.com nennt für die Route M6 und WI5, Mountain Project gibt den Eiskamin in der Rampe mit M6 an. Die Stelle liegt deshalb im Wasserfallkamin der Rampe, die übrigen Abschnitte bleiben.",
    "vor_1963": true
   },
   {

@@ -32,16 +32,27 @@ const U={uFeld:{value:null},uZust:{value:null},uMaske:{value:null},uSchatten:{va
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uWissen:{value:0},uPick:{value:0},
  uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1}};
 const VS=`out vec2 vUv;out vec3 vWelt;out vec3 vN;uniform sampler2D uMaske,tNormal;uniform vec2 uMaskeGr;uniform float uRes,uHatMaske;
+#ifndef WAND
+out float vM;out vec2 vHinten;
+#endif
 void main(){vUv=uv;vec4 w=modelMatrix*vec4(position,1.);vWelt=w.xyz;vN=normal;
 #ifndef WAND
+ vM=0.;
  // unter einem Wandnetz (Maske 255) tritt das Gelaende ganz in den Berg zurueck, so gibt es weder Loecher noch doppelte Flaechen. Die Maske wird je Zelle gelesen,
  // nicht verwischt, sonst wich das Gelaende am Rand nur halb zurueck und schaute in Zacken hervor (Schritt 4c, Punkt 8). Am Rand liegt das Gelaende knapp hinter dem Netz (polygonOffset in mat)
- if(uHatMaske>.5){vec2 tg=vec2(textureSize(uMaske,0));float m=step(.9,texelFetch(uMaske,ivec2(clamp(floor((w.xz/uRes+.5)/uMaskeGr*tg),vec2(0.),tg-1.)),0).r);vec3 n=texture(tNormal,uv).xyz*2.-1.;w.xz-=normalize(n.xz+vec2(1e-4))*16.*m;w.y-=9.*m;}
+ if(uHatMaske>.5){vec2 tg=vec2(textureSize(uMaske,0));float m=step(.9,texelFetch(uMaske,ivec2(clamp(floor((w.xz/uRes+.5)/uMaskeGr*tg),vec2(0.),tg-1.)),0).r);vec3 n=texture(tNormal,uv).xyz*2.-1.;w.xz-=normalize(n.xz+vec2(1e-4))*16.*m;w.y-=9.*m;vM=m;}
+ vHinten=(projectionMatrix*(viewMatrix*w-vec4(0.,0.,40.,0.))).zw;      // Tiefe eines Punkts 40 m weiter hinten
 #endif
  gl_Position=projectionMatrix*viewMatrix*w;}`;
 const FS=`precision highp float;precision highp sampler2D;
 uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
 uniform float uHover,uZustand,uFarbe,uSchnee,uWissen,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;in vec2 vUv;in vec3 vWelt;in vec3 vN;layout(location=0) out vec4 farbe;
+#ifndef WAND
+in float vM;in vec2 vHinten;
+// Dreiecke, die von der letzten freien Zelle am Wandfuss bis zu einer Zelle unter dem Wandnetz reichen, sind Hunderte Meter hoch und liegen mal vor, mal hinter dem Netz (helle Zacken am El Capitan,
+// Schritt 4d). Ab ein paar Metern neben der freien Zelle rueckt das Gelaende beim Zeichnen 40 m nach hinten: das Netz gewinnt immer, und wo es kein Netz gibt, schliesst das Gelaende weiter die Luecke
+float hinten(){vec3 px=dFdx(vWelt),py=dFdy(vWelt);float mx=dFdx(vM),my=dFdy(vM),a=dot(px,px),b=dot(px,py),c=dot(py,py),g=(c*mx*mx-2.*b*mx*my+a*my*my)/max(a*c-b*b,1e-9);return vM<=0.?0.:smoothstep(2.,8.,vM/sqrt(max(g,1e-9)));}
+#endif
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
@@ -55,6 +66,7 @@ float anWand(vec2 xz){float s=0.;for(int k=0;k<12;k++){float a=float(k)*2.618,r=
 void main(){
  if(vWelt.x<0.||vWelt.z<0.||vWelt.x>uGr.x||vWelt.z>uGr.y)discard;
 #ifndef WAND
+ gl_FragDepth=mix(gl_FragCoord.z,vHinten.x/vHinten.y*.5+.5,hinten());
 #endif
  vec2 p=vUv*uIdGr-.5;ivec2 i0=ivec2(floor(p));vec2 f=fract(p);
  float a=fid(i0),b=fid(i0+ivec2(1,0)),c=fid(i0+ivec2(0,1)),d=fid(i0+ivec2(1,1));
