@@ -55,8 +55,8 @@
    "name": "Südgrat von der Domhütte (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1888,
+   "erstbegeher": "R. F. Ball mit Ambros Supersaxo und Ludwig Zurbriggen am 28. Juli 1888",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "PD+ (SummitPost), ZS- (saas-fee.ch)",
@@ -153,9 +153,10 @@
     "https://www.via-ferrata.de/gipfeldatenbank/bergtour/lenzspitze?tab=reviews",
     "https://zermatt.swiss/p/lenzspitze-01tVj000005DpUzIAK",
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/lenzjoch-4967/hochtouren/",
-    "https://www.summitpost.org/lenzspitze/150653"
+    "https://www.summitpost.org/lenzspitze/150653",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1988-89_files/AJ%201988%20207-212%20Russell%20100YrsAgo.pdf"
    ],
-   "offen": "Südgrat (Normalweg) von der Domhütte. SummitPost: von der Domhütte meist PD+ mit zwei Stellen III, vom Dom her meist AD mit Stellen III+; Gneis oft brüchig, ausgesetzt und windig, Eispassagen möglich; Lenzjoch 4121 m liegt auf dem Zustieg unter der Wand. saas-fee.ch: ZS-. Wikipedia: leichteste Route Südwestgrat über die Westflanke, gemischt, PD. via-ferrata.de: einfacher als der Ostnordost-Anstieg, Schwierigkeit II. Die Erstbesteigung 1870 durch Clinton Thomas Dent mit Alexander Burgener und Franz Burgener (Träger) ging nach Wikipedia und zermatt.swiss durch die Nordostflanke zum Nadeljoch und über den Nordwestgrat, diese Route wird heute kaum begangen. Wer den Südgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1870 mit anderem Namen). Der Gipfel liegt bei 4294 m (4293 m bei Wikipedia). Die Höhe 3400 m und die Lage der Zwischenpunkte sind geschätzt, ein Gegenanstieg zwischen Lenzjoch und Hütte ist nicht belegt. Domhütte 2940 m, Lage 46.10278 / 7.81769 (Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil der Südgrat der übliche Weg von der Domhütte ist und der ganze Nadelgrat schon im 19. Jahrhundert begangen wurde (Überschreitung Lenzspitze zum Nadelhorn 1894). Das Jahr für den Südgrat bleibt offen.",
+   "offen": "Südgrat (Normalweg) von der Domhütte. SummitPost: von der Domhütte meist PD+ mit zwei Stellen III, vom Dom her meist AD mit Stellen III+; Gneis oft brüchig, ausgesetzt und windig, Eispassagen möglich; Lenzjoch 4121 m liegt auf dem Zustieg unter der Wand. saas-fee.ch: ZS-. Wikipedia: leichteste Route Südwestgrat über die Westflanke, gemischt, PD. via-ferrata.de: einfacher als der Ostnordost-Anstieg, Schwierigkeit II. Die Erstbesteigung 1870 durch Clinton Thomas Dent mit Alexander Burgener und Franz Burgener (Träger) ging nach Wikipedia und zermatt.swiss durch die Nordostflanke zum Nadeljoch und über den Nordwestgrat, diese Route wird heute kaum begangen. Wer den Südgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1870 mit anderem Namen). Der Gipfel liegt bei 4294 m (4293 m bei Wikipedia). Die Höhe 3400 m und die Lage der Zwischenpunkte sind geschätzt, ein Gegenanstieg zwischen Lenzjoch und Hütte ist nicht belegt. Domhütte 2940 m, Lage 46.10278 / 7.81769 (Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Begehung des Südgrats am 28. Juli 1888, laut Alpine Journal (Rückblick auf 1888) als damals unbegangener Grat.",
    "gesucht": [
     "Lenzspitze 4294 Südgrat Domhütte Normalweg Erstbesteigung 1870 Nordostgrat Dreieselswand Nadelhorn Überschreitung",
     "Abruf https://en.wikipedia.org/wiki/Lenzspitze",
@@ -164,7 +165,8 @@
     "Lenzspitze Südgrat Lenzjoch erste Besteigung von Süden Domhütte 18 erstmals Südwestgrat Lenzspitze Erstbegehung",
     "Lenzspitze arête sud première ascension depuis le Lenzjoch Südgrat erstbegangen 1880er"
    ],
-   "vor_1963": true
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_LENZSPITZE_ENE_RIDGE_AND_TRAVERSE_TO_NADELHORN",
