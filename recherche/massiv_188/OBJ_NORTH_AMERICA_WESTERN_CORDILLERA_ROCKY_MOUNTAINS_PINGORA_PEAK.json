@@ -1,0 +1,1773 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PINGORA_PEAK",
+ "name": "Pingora Peak",
+ "hoehe": 3610,
+ "lat": 42.77912,
+ "lon": -109.22541,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pingora Peak",
+   "lat": 42.77912,
+   "lon": -109.22541,
+   "z": 3610,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "see",
+   "name": "Lonesome Lake",
+   "lat": 42.7765,
+   "lon": -109.218,
+   "z": 3096,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-pingora-west-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_PINGORA_PEAK_EAST_LEDGES_FIRST_SUMMIT_ASCENT",
+   "name": "East Ledges (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Orrin Bonney",
+    "Frank Garnick",
+    "Notsie Garnick"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, 5.2",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom South Buttress",
+     "lat": 42.77825,
+     "lon": -109.22515,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder quer über die Ostwand",
+     "lat": 42.77885,
+     "lon": -109.2248,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Vorgipfel",
+     "lat": 42.7795,
+     "lon": -109.225,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große flache Platten zur Südostecke",
+     "lat": 42.7789,
+     "lon": -109.2252,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder nach rechts",
+     "von_z": 3420,
+     "bis_z": 3490,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    },
+    {
+     "name": "Vier lange Seillängen zur Rinne",
+     "von_z": 3490,
+     "bis_z": 3560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    },
+    {
+     "name": "Quergang links über Platten",
+     "von_z": 3560,
+     "bis_z": 3590,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    },
+    {
+     "name": "Rampe zum Gipfel",
+     "von_z": 3590,
+     "bis_z": 3610,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109388715/east-ledges",
+    "https://www.summitpost.org/pingora-peak/150313"
+   ],
+   "gesucht": [
+    "Pingora Peak first ascent 1940 routes Northeast Face K-Cracks South Buttress history",
+    "Pingora Peak first ascent 1940 Bonney Garnick routes Northeast Face 1959 K-Cracks South Buttress first ascent history",
+    "Seite geöffnet https://www.mountainproject.com/route/109388715/east-ledges (East Ledges)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: 1940, Bänder quer über die Ostwand, Rinne unter dem Vorgipfel an der Nordostseite, dann flache Platten zur Südostecke; 5 Seillängen, etwa 210 m, 5.2. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Spielliste nennt Roger Phillips, das ist falsch."
+  },
+  {
+   "id": "ROUTE_MX_PINGORA_PEAK_NORTHEAST_FACE",
+   "name": "Northeast Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Harry Daley",
+    "Jim Yensan"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.8+",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rampe am Wandfuß",
+     "lat": 42.77985,
+     "lon": -109.2244,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung mit Dach",
+     "lat": 42.77975,
+     "lon": -109.22465,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Bänder nach links",
+     "lat": 42.7796,
+     "lon": -109.2248,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weite 5.9-Stelle",
+     "lat": 42.77945,
+     "lon": -109.22495,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurzer Schlüsselkamin",
+     "lat": 42.7793,
+     "lon": -109.2252,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe und Verschneidung mit Dach",
+     "von_z": 3290,
+     "bis_z": 3370,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105825209"
+    },
+    {
+     "name": "Lange Länge zum 5.8-Riss",
+     "von_z": 3370,
+     "bis_z": 3450,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105825209"
+    },
+    {
+     "name": "Schräge Bänder und Risse",
+     "von_z": 3450,
+     "bis_z": 3520,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105825209"
+    },
+    {
+     "name": "Aufweitung, Riss und Kamin",
+     "von_z": 3520,
+     "bis_z": 3580,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105825209"
+    },
+    {
+     "name": "Kurzer Schlüsselkamin zum Ostgipfel",
+     "von_z": 3580,
+     "bis_z": 3610,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/105825209"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/105825209",
+    "https://lamountaineers.org/NAC/browserf/climbs/pingora/beta.htm",
+    "https://summitpost.org/northeast-face/166336"
+   ],
+   "gesucht": [
+    "Pingora East Face Fred Beckey aid route Sickle crack first ascent; \"The Southerners\" McMillian Zschiesche 1979; Northeast Face Daley Yensan 1962",
+    "Pingora North Face Daley route first ascent H. Daley J. Yensan 1962 American Alpine Journal Pingora 1963 new route",
+    "Seite geöffnet https://www.mountainproject.com/v/105825209 (Northeast Face)",
+    "Seite geöffnet https://lamountaineers.org/NAC/browserf/climbs/pingora/beta.htm (50 Classics)",
+    "Seite geöffnet https://summitpost.org/northeast-face/166336 (Northeast Face)"
+   ],
+   "offen": "Belegt: 13. August 1962, etwa 360 m, 12 Seillängen, IV 5.8+ (ursprünglich mit Techno), erste freie Begehung durch Harry Frishman und Juris Krisjansons. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Spielliste nennt Geoffrey Johnson, das ist falsch."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_SOUTH_BUTTRESS",
+   "name": "South Buttress (K-Cracks)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Wally Green",
+    "Bill Primak"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, 5.8",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südpfeilers",
+     "lat": 42.7781,
+     "lon": -109.2254,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band",
+     "lat": 42.77835,
+     "lon": -109.22545,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der K-Risse",
+     "lat": 42.7787,
+     "lon": -109.22545,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg über den K-Rissen",
+     "lat": 42.7789,
+     "lon": -109.22542,
+     "z": 3595,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne neben der Kante und Quergang",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827746/south-buttress"
+    },
+    {
+     "name": "Verschneidung mit Handriss",
+     "von_z": 3500,
+     "bis_z": 3570,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827746/south-buttress"
+    },
+    {
+     "name": "K-Risse",
+     "von_z": 3570,
+     "bis_z": 3595,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827746/south-buttress"
+    },
+    {
+     "name": "Rampe zum Gipfel",
+     "von_z": 3595,
+     "bis_z": 3610,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827746/south-buttress"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105827746/south-buttress",
+    "https://www.summitpost.org/pingora-peak/150313"
+   ],
+   "gesucht": [
+    "Pingora Peak first ascent 1940 routes Northeast Face K-Cracks South Buttress history",
+    "Pingora Peak first ascent 1940 Bonney Garnick routes Northeast Face 1959 K-Cracks South Buttress first ascent history",
+    "Seite geöffnet https://www.mountainproject.com/route/105827746/south-buttress (South Buttress)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: 1951, etwa 150 m, 4 Seillängen, II, 5.6, mit dem linken K-Riss 5.8. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_WEST_FACE",
+   "name": "West Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Court Richards",
+    "Richard Ream"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8, A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Tiger Tower und Pingora",
+     "lat": 42.77995,
+     "lon": -109.2265,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Länge frei und technisch",
+     "lat": 42.77975,
+     "lon": -109.2262,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräg links hinauf",
+     "lat": 42.77945,
+     "lon": -109.226,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 3400,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-pingora-west-face/"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 3450,
+     "bis_z": 3540,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-pingora-west-face/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3540,
+     "bis_z": 3610,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-pingora-west-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-pingora-west-face/",
+    "https://www.summitpost.org/pingora-peak/150313"
+   ],
+   "gesucht": [
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Pingora North Face Daley route first ascent H. Daley J. Yensan 1962 American Alpine Journal Pingora 1963 new route",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-pingora-west-face/ (AAJ 1964)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: 21. Juli (AAJ 1964, also 1963), Start am Sattel zwischen Tiger Tower und Pingora, dann hinauf und leicht links, III F8 A3. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Don Lauria",
+    "Ed Speth",
+    "Aaron Schneider"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.7",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 42.7805,
+     "lon": -109.22545,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Seillängen",
+     "lat": 42.78015,
+     "lon": -109.22548,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 42.7798,
+     "lon": -109.2255,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 42.77945,
+     "lon": -109.22548,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 3250,
+     "bis_z": 3340,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-pingora-north-face/"
+    },
+    {
+     "name": "Lange Risslängen",
+     "von_z": 3340,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-pingora-north-face/"
+    },
+    {
+     "name": "Schwerste Stelle",
+     "von_z": 3450,
+     "bis_z": 3540,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-pingora-north-face/"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 3540,
+     "bis_z": 3610,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-pingora-north-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-pingora-north-face/"
+   ],
+   "gesucht": [
+    "Pingora North Face Daley route first ascent H. Daley J. Yensan 1962 American Alpine Journal Pingora 1963 new route",
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-river-range-pingora-north-face/ (AAJ 1965)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: 14. August (AAJ 1965, also 1964; 1963 wegen Wetter abgebrochen), etwa 12 Seillängen, rund 21 Haken, III F7, Abstieg über den Südgrat. Verlauf in der Wand geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_EAST_SOUTHEAST_FACE",
+   "name": "East-Southeast Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Marts",
+    "Davis"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.7, A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unterer Ostfuß",
+     "lat": 42.7786,
+     "lon": -109.2242,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Risse",
+     "lat": 42.77875,
+     "lon": -109.22455,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sichelriss",
+     "lat": 42.77885,
+     "lon": -109.2249,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feiner Haarriss durch glatte Wand",
+     "lat": 42.779,
+     "lon": -109.2252,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockelrisse",
+     "von_z": 3320,
+     "bis_z": 3400,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/northeast-face/comments/166336"
+    },
+    {
+     "name": "Sichelriss",
+     "von_z": 3400,
+     "bis_z": 3480,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/northeast-face/comments/166336"
+    },
+    {
+     "name": "Haarriss oben, technisch",
+     "von_z": 3480,
+     "bis_z": 3570,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/northeast-face/comments/166336"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 3570,
+     "bis_z": 3610,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/northeast-face/comments/166336"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/northeast-face/comments/166336"
+   ],
+   "gesucht": [
+    "Pingora East Face Fred Beckey aid route Sickle crack first ascent; \"The Southerners\" McMillian Zschiesche 1979; Northeast Face Daley Yensan 1962",
+    "Pingora North Face Daley route first ascent H. Daley J. Yensan 1962 American Alpine Journal Pingora 1963 new route",
+    "Seite geöffnet https://www.summitpost.org/northeast-face/comments/166336 (Kommentar zur Northeast Face)",
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt nur durch den Kommentar eines Wiederholers: Juli 1963, Beckey, Marts und Davis, IV 5.7 A3, die oberen 90 m ein Haarriss in glatter Wand. Vornamen von Marts und Davis stehen dort nicht. Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_EAST_FACE_LEFT_SIDE_CRACKS",
+   "name": "East Face, Left Side Cracks",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Elaine Mathews",
+    "Greg Donaldson",
+    "Rich Mathies"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.7+",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rechter der parallelen Risse am Schneefleck",
+     "lat": 42.7785,
+     "lon": -109.2245,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Grasband",
+     "lat": 42.77865,
+     "lon": -109.22475,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites großes Band",
+     "lat": 42.7788,
+     "lon": -109.22495,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Handrisse",
+     "lat": 42.77895,
+     "lon": -109.22515,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 3330,
+     "bis_z": 3430,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827735/east-face-left-side-cracks"
+    },
+    {
+     "name": "Flachere Risse",
+     "von_z": 3430,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827735/east-face-left-side-cracks"
+    },
+    {
+     "name": "Steile Hand- und Schulterrisse",
+     "von_z": 3500,
+     "bis_z": 3570,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827735/east-face-left-side-cracks"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3570,
+     "bis_z": 3610,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105827735/east-face-left-side-cracks"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105827735/east-face-left-side-cracks",
+    "https://www.summitpost.org/pingora-peak/150313"
+   ],
+   "gesucht": [
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Pingora East Face Fred Beckey aid route Sickle crack first ascent; \"The Southerners\" McMillian Zschiesche 1979; Northeast Face Daley Yensan 1962",
+    "Seite geöffnet https://www.mountainproject.com/route/105827735/east-face-left-side-cracks (East Face, Left Side Cracks)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: untere Hälfte 1970 (Elaine Mathews), obere Hälfte 1972 (Donaldson, Mathies), etwa 360 m, 11 Seillängen, III 5.7+. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_SOUTHWEST_FACE_RIGHT",
+   "name": "Southwest Face, Right",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Joe Kelsey",
+    "Dick Williams"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Verschneidung links vom South Buttress",
+     "lat": 42.77825,
+     "lon": -109.2258,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der großen Schuppe",
+     "lat": 42.77845,
+     "lon": -109.22585,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische unter dem kleinen Dach",
+     "lat": 42.77868,
+     "lon": -109.22575,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Gipfelschlitz",
+     "lat": 42.77885,
+     "lon": -109.2256,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechts offene Verschneidung",
+     "von_z": 3440,
+     "bis_z": 3480,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106232307/southwest-face-right?print=1"
+    },
+    {
+     "name": "Dünner Riss und gestapelte Blöcke",
+     "von_z": 3480,
+     "bis_z": 3550,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106232307/southwest-face-right?print=1"
+    },
+    {
+     "name": "Verschneidung nach links und Dach",
+     "von_z": 3550,
+     "bis_z": 3585,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106232307/southwest-face-right?print=1"
+    },
+    {
+     "name": "Steile Rinne zum Gipfel",
+     "von_z": 3585,
+     "bis_z": 3610,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106232307/southwest-face-right?print=1"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/106232307/southwest-face-right?print=1",
+    "https://www.mountainproject.com/area/105826738/pingora"
+   ],
+   "gesucht": [
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Seite geöffnet https://mountainproject.com/route/106232307/southwest-face-right?print=1 (Southwest Face Right)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Pingora \"Triple Cracks\" 5.10 first ascent line Mountain Project Cirque of the Towers"
+   ],
+   "offen": "Belegt: 1972, etwa 140 m, 4 Seillängen, III 5.9. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_TRIPLE_CRACKS",
+   "name": "Triple Cracks",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.10-",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "30 m links der K-Risse am Abseilweg",
+     "lat": 42.7785,
+     "lon": -109.22565,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drei dünne Risse in der Platte",
+     "lat": 42.77865,
+     "lon": -109.22562,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gebogene Verschneidung",
+     "lat": 42.7788,
+     "lon": -109.22556,
+     "z": 3575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linksverschneidung am Abseilweg",
+     "von_z": 3490,
+     "bis_z": 3540,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112153489/triple-cracks"
+    },
+    {
+     "name": "Drei dünne Risse",
+     "von_z": 3540,
+     "bis_z": 3575,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112153489/triple-cracks"
+    },
+    {
+     "name": "Sichelverschneidung und Ausstieg",
+     "von_z": 3575,
+     "bis_z": 3610,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112153489/triple-cracks"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/112153489/triple-cracks",
+    "https://www.mountainproject.com/area/105826738/pingora"
+   ],
+   "gesucht": [
+    "Pingora \"Triple Cracks\" 5.10 first ascent line Mountain Project Cirque of the Towers",
+    "Seite geöffnet https://www.mountainproject.com/route/112153489/triple-cracks (Triple Cracks)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)",
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Pingora Peak first ascent 1940 routes Northeast Face K-Cracks South Buttress history"
+   ],
+   "offen": "Belegt: am Südpfeiler 30 m links der K-Risse, 3 Seillängen, etwa 90 m, III, rechte Ausweichlinie 5.10-. Erstbegeher unbekannt, gemacht spätestens 1980. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_THE_SOUTHERNERS",
+   "name": "The Southerners",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Tom McMillian",
+    "Eric Zschiesche"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unterer östlicher Sporn",
+     "lat": 42.7784,
+     "lon": -109.22405,
+     "z": 3310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterbrochene Risse",
+     "lat": 42.77855,
+     "lon": -109.22445,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandlänge 5.10+",
+     "lat": 42.77872,
+     "lon": -109.22475,
+     "z": 3465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sichelriss",
+     "lat": 42.77884,
+     "lon": -109.22505,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterbrochene Risse",
+     "von_z": 3310,
+     "bis_z": 3400,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822720/the-southerners?print=1"
+    },
+    {
+     "name": "Freie Wandlänge mit weiten Abständen",
+     "von_z": 3400,
+     "bis_z": 3465,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822720/the-southerners?print=1"
+    },
+    {
+     "name": "Sichelriss",
+     "von_z": 3465,
+     "bis_z": 3520,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822720/the-southerners?print=1"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3520,
+     "bis_z": 3610,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822720/the-southerners?print=1"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106822720/the-southerners?print=1"
+   ],
+   "gesucht": [
+    "Pingora East Face Fred Beckey aid route Sickle crack first ascent; \"The Southerners\" McMillian Zschiesche 1979; Northeast Face Daley Yensan 1962",
+    "Pingora North Face Daley route first ascent H. Daley J. Yensan 1962 American Alpine Journal Pingora 1963 new route",
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)"
+   ],
+   "offen": "Belegt: August 1979, Start am unteren östlichen Sporn, Risse 5.8 bis 5.9, Wandlänge 5.10+ zum Fuß des Sichelrisses der alten Beckey-Linie; der Wiederholerkommentar nennt 5.11-. Darüber Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_STEALING_THUNDER",
+   "name": "Stealing Thunder",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "James Garrett",
+    "Dave Madera",
+    "Fred Beckey",
+    "Franziska Garrett"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.10+",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Risssystem rechts der Daley-Route",
+     "lat": 42.77995,
+     "lon": -109.2242,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Längen",
+     "lat": 42.77978,
+     "lon": -109.2244,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung am dünnen Saum",
+     "lat": 42.77962,
+     "lon": -109.22462,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand mit Handriss",
+     "lat": 42.77942,
+     "lon": -109.22485,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 3295,
+     "bis_z": 3380,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108334769"
+    },
+    {
+     "name": "Mittlere Längen",
+     "von_z": 3380,
+     "bis_z": 3470,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108334769"
+    },
+    {
+     "name": "Luftiger Quergang",
+     "von_z": 3470,
+     "bis_z": 3540,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108334769"
+    },
+    {
+     "name": "Handriss und Stufen zum Gipfel",
+     "von_z": 3540,
+     "bis_z": 3610,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108334769"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/108334769"
+   ],
+   "gesucht": [
+    "Pingora East Face Fred Beckey aid route Sickle crack first ascent; \"The Southerners\" McMillian Zschiesche 1979; Northeast Face Daley Yensan 1962",
+    "Pingora North Face Daley route first ascent H. Daley J. Yensan 1962 American Alpine Journal Pingora 1963 new route",
+    "Seite geöffnet https://www.mountainproject.com/route/108334769 (Stealing Thunder)",
+    "Pingora East Face new route first ascent AAJ Cirque of the Towers \"Pingora\" 1962 OR 1967 OR 1972 Southwest Face Left Side Cracks",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: 28. und 29. August 1994, 30 bis 40 m rechts der Daley-Route (Northeast Face), 12 Seillängen, etwa 390 m, IV 5.10+. Beckey und Franziska Garrett kamen nur in den unteren Längen mit. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (East Ledges)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Orrin Bonney",
+    "Frank Garnick",
+    "Notsie Garnick"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, 5.2",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom South Buttress",
+     "lat": 42.77825,
+     "lon": -109.22515,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder quer über die Ostwand",
+     "lat": 42.77885,
+     "lon": -109.2248,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Vorgipfel",
+     "lat": 42.7795,
+     "lon": -109.225,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große flache Platten zur Südostecke",
+     "lat": 42.7789,
+     "lon": -109.2252,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder nach rechts",
+     "von_z": 3420,
+     "bis_z": 3490,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    },
+    {
+     "name": "Vier lange Seillängen zur Rinne",
+     "von_z": 3490,
+     "bis_z": 3560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    },
+    {
+     "name": "Quergang links über Platten",
+     "von_z": 3560,
+     "bis_z": 3590,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    },
+    {
+     "name": "Rampe zum Gipfel",
+     "von_z": 3590,
+     "bis_z": 3610,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109388715/east-ledges"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109388715/east-ledges",
+    "https://www.summitpost.org/pingora-peak/150313"
+   ],
+   "gesucht": [
+    "Pingora Peak first ascent 1940 routes Northeast Face K-Cracks South Buttress history",
+    "Pingora Peak first ascent 1940 Bonney Garnick routes Northeast Face 1959 K-Cracks South Buttress first ascent history",
+    "Seite geöffnet https://www.mountainproject.com/route/109388715/east-ledges (East Ledges)",
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Pingora)",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Die East Ledges sind mit 5.2 der leichteste Weg auf den Gipfel. Lage und Höhen der Zwischenpunkte sind geschätzt.",
+   "gleich_wie": "ROUTE_MX_PINGORA_PEAK_EAST_LEDGES_FIRST_SUMMIT_ASCENT"
+  },
+  {
+   "id": "MM_NEU_PINGORA_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen über den Südpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südpfeilers",
+     "lat": 42.77812,
+     "lon": -109.22538,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der K-Risse",
+     "lat": 42.77868,
+     "lon": -109.22552,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band am Südgrat",
+     "lat": 42.77885,
+     "lon": -109.2255,
+     "z": 3592,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pingora",
+     "lat": 42.77912,
+     "lon": -109.22541,
+     "z": 3610,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier Abseilstellen",
+     "von_z": 3450,
+     "bis_z": 3560,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pingora-peak/150313",
+     "abseilen": true,
+     "hoehe_m": 115
+    },
+    {
+     "name": "Gestuftes Gelände abklettern",
+     "von_z": 3560,
+     "bis_z": 3592,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pingora-peak/150313"
+    },
+    {
+     "name": "Rampe zum Band",
+     "von_z": 3592,
+     "bis_z": 3610,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pingora-peak/150313"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/pingora-peak/150313",
+    "https://www.mountainproject.com/route/105827746/south-buttress"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/pingora-peak/150313 (Abstieg)",
+    "Seite geöffnet https://www.mountainproject.com/route/105827746/south-buttress (South Buttress, Abstieg)",
+    "Pingora Peak first ascent 1940 routes Northeast Face K-Cracks South Buttress history",
+    "Pingora Peak first ascent 1940 Bonney Garnick routes Northeast Face 1959 K-Cracks South Buttress first ascent history",
+    "Seite geöffnet https://www.mountainproject.com/area/105826738/pingora (Routenliste)"
+   ],
+   "offen": "Belegt: vom Gipfel leicht nach Süden und auf einer Rampe zu einem Band am Südgrat, dann vier Abseilstellen (etwa 30, 32, 25 und 30 m) neben dem South Buttress. Jahr meint die Erstbegehung des Pfeilers. Höhen geschätzt."
+  }
+ ]
+}

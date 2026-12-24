@@ -1317,7 +1317,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Wolf’s Head (3703 m), 3, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_WOLF_S_HEAD.json`
 - [ ] Mount Hooker (3860 m), 2, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_HOOKER.json`
 - [ ] Monolith Peak (3718 m), 2, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MONOLITH_PEAK.json`
-- [ ] Pingora Peak (3610 m), 2, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PINGORA_PEAK.json`
+- [x] Pingora Peak (3610 m), 2, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PINGORA_PEAK.json`
 
 ### Stück 236.1 Wind River Range, Gannett Peak (1 Ziele, 3 Einträge)
 
