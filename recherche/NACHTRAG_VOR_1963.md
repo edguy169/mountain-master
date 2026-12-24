@@ -86,7 +86,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [ ] Alphubel, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
   - Ostflanke von der Längflue über den Feegletscher (`ROUTE_ALPHUBEL_EAST_SIDE_VIA_FEEGLETSCHER`)
   - Westgrat (Rotgrat) von der Täschhütte (`ROUTE_ALPHUBEL_ROTGRAT`)
-- [ ] Ober Gabelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN.json`
+- [x] Ober Gabelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN.json`
   - Nordwand (`ROUTE_OBER_GABELHORN_NORTH_FACE`)
 - [x] Grand Cornier, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER.json`
   - Nordwestgrat (Normalweg) von der Cabane de Moiry (`ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE`)

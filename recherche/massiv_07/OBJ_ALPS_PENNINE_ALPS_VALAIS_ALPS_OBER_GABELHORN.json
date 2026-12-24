@@ -337,10 +337,10 @@
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1930,
+   "erstbegeher": "Hans Kiener und Rudolf Schwarzgruber am 30. Juli 1930",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "S / D, Eis 55 Grad (via-ferrata.de)",
    "grad_uiaa": "V",
    "wert_fels": 0,
@@ -434,14 +434,16 @@
     "https://en.wikipedia.org/wiki/Ober_Gabelhorn",
     "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/70"
    ],
-   "offen": "Nordwand (via-ferrata.de: stark vergletschert und selten besucht, Eis 55 Grad, S / D; SummitPost-Logbuch: 450 bis 500 Höhenmeter 45 Grad Schnee und Eis, zweimal begangen, in 5,5 h zurück an der Hütte, Abstieg über den Ostnordostgrat; Wikipedia zur Nordwand: Satzende im gelesenen Text abgeschnitten, deshalb nicht verwendet). Begeher und Jahr der Erstbegehung stehen in keiner gelesenen Quelle, deshalb leer (die Platzhalterliste nennt 1905 mit anderem Namen). Der Wandfuß bei 3590 m ist aus den 450 bis 500 Höhenmetern der Wand unter dem Gipfel abgeleitet, Wandmitte und Lage sind geschätzt. Die Linie ist nur eine Skizze der Wand ohne Spurverlauf. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordwand (via-ferrata.de: stark vergletschert und selten besucht, Eis 55 Grad, S / D; SummitPost-Logbuch: 450 bis 500 Höhenmeter 45 Grad Schnee und Eis, zweimal begangen, in 5,5 h zurück an der Hütte, Abstieg über den Ostnordostgrat; Wikipedia zur Nordwand: Satzende im gelesenen Text abgeschnitten, deshalb nicht verwendet). Der Wandfuß bei 3590 m ist aus den 450 bis 500 Höhenmetern der Wand unter dem Gipfel abgeleitet, Wandmitte und Lage sind geschätzt. Die Linie ist nur eine Skizze der Wand ohne Spurverlauf. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Durchsteigung der Nordwand am 30. Juli 1930.",
    "gesucht": [
     "Ober Gabelhorn 4063 Normalweg Nordostgrat Rothornhütte Arbengrat Mountet Erstbesteigung 1865 Nordwand Grad",
     "Obergabelhorn Nordwand Erstbegehung Arbengrat Erstbegehung Arbenbiwak 3224 Ober Gabelhorn north face route grade",
     "Abruf https://www.via-ferrata.de/gipfeldatenbank/bergtour/obergabelhorn?tab=reviews",
-    "Abruf https://summitpost.org/obergabelhorn-ober-gabelhorn/climbers-log/150252"
+    "Abruf https://summitpost.org/obergabelhorn-ober-gabelhorn/climbers-log/150252",
+    "Ober Gabelhorn Nordwand Erstbegehung 1930 Kiener Schwarzgruber Ober Gabelhorn Nordwand erstmals durchstiegen"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_OBER_GABELHORN_LEICHTESTER_WEG",
