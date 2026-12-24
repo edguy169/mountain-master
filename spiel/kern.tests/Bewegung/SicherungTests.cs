@@ -64,7 +64,7 @@ public static class SicherungTests
                 var lauf = new Stellenlauf();
                 while (true)
                 {
-                    foreach (var l in leute) foreach (var teil in Alles) if (l.Ausstattung[teil] is { } ding) ding.Zustand = Geraetezustand.Gut;       // Stürze machen das Seil schlecht, das zählt hier nicht
+                    Heile(leute, j);
                     var e = u.Versuche(leute, st, wie, tag, uhr, wurf, lauf); bool aus = false; stunden += e.Stunden;
                     for (int p = 0; p < n; p++) if (e.Stuecke[p].Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer)) { schlimm[p]++; aus = true; if (e.Stuecke[p].Tot) tot[p]++; }
                     if (aus || e.Ausgang == Ausgang.Geschafft) break;

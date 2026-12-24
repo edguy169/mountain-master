@@ -43,10 +43,18 @@ public sealed class Geraetewerte
     public double EisAbzug(int wert) => wert < 5 ? 0 : _eisAbzug[Math.Min(wert, 7) - 5];
 }
 
+/// <summary>Wie gut jemand eine Route kennt (P71).</summary>
+/// <param name="Tage">So viele Tage war er wirklich regelmäßig daran. Drei Monate Üben sind 91.</param>
+/// <param name="Geklettert">Schon einmal ganz geklettert.</param>
+/// <param name="VonAnderen">Er weiß von anderen, wie es geht. Dann ist der erste Versuch ein Flash.</param>
+public readonly record struct Einuebung(double Tage, bool Geklettert = false, bool VonAnderen = false);
+
 /// <summary>Kennungen der Teile aus <see cref="Welt.Ausruestung"/>, die beim Klettern zählen.</summary>
 public static class Teil
 {
     public const string Seil = "seil", Steigeisen = "steigeisen", Pickel = "pickel", Eisgeraete = "eisgeraete", Helm = "helm", Felssicherung = "felssicherung", Steigklemmen = "steigklemmen", Nachzug = "nachzug", Trittleitern = "trittleitern", Suchgeraet = "suchgeraet";
+    /// <summary>Keine Teile vom Markt, sie können nur herunterfallen (P125).</summary>
+    public const string Hammer = "hammer", Handschuh = "handschuh";
 }
 
 /// <summary>Was jemand dabeihat, je Teil ein Stück.</summary>
@@ -61,6 +69,14 @@ public sealed class Ausstattung
         set { if (value is null) _teile.Remove(teil); else _teile[teil] = value; }
     }
     public bool Hat(string teil) => this[teil] is not null;
+
+    private readonly HashSet<string> _verloren = new(StringComparer.Ordinal);
+    /// <summary>Es ist heruntergefallen und fehlt für den Rest der Tour (P125).</summary>
+    public void Verliere(string teil) { if (_teile.Remove(teil)) _verloren.Add(teil); }
+    /// <summary>Was unterwegs verloren ging.</summary>
+    public IReadOnlyCollection<string> Verloren => _verloren;
+    /// <summary>Hatte er es dabei, und es ist kaputt oder verloren?</summary>
+    public bool Kaputt(string teil) => _teile.TryGetValue(teil, out var g) && g.Zustand == Geraetezustand.Kaputt;
 
     /// <summary>Das neueste Modell dieses Jahres von jedem genannten Teil. Was es noch nicht gibt, fehlt.</summary>
     public static Ausstattung Neueste(Weltjahr jahr, params string[] teile)
@@ -89,6 +105,8 @@ public sealed class Geher
     public double LastKg { get; set; }
     /// <summary>Wie gut er diese Route eingeübt hat, 0 bis 2,5 Punkte (P71).</summary>
     public double Eingeuebt { get; set; }
+    /// <summary>Was er an einzelnen Routen eingeübt hat, nach Kennung der Route. Die Punkte gelten nur dort, mit und ohne Seil (P71).</summary>
+    public Dictionary<string, Einuebung> Geuebt { get; } = new(StringComparer.Ordinal);
     /// <summary>Kennt er diesen Weg? Dann zählt die Dunkelheit nur halb.</summary>
     public bool KenntWeg { get; set; }
     /// <summary>

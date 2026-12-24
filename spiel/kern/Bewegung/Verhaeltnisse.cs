@@ -29,6 +29,8 @@ public sealed class Verhaeltnisse
 
     public WeltAmBerg Welt { get; }
     private readonly Nassregeln _nass;
+    private readonly Eisanteilregeln _eisanteil;
+    private readonly Dictionary<(int Stufe, int Tag), double> _eislage = new();
     private readonly double _festBis, _harsch;
     private readonly Dictionary<(int Stufe, int Schritt), (Wetterschritt W, double Nass, bool Vereist)> _wetter = new();
     private readonly Dictionary<(int Stufe, int Schritt), Wetterschritt> _roh = new();
@@ -39,7 +41,7 @@ public sealed class Verhaeltnisse
 
     public Verhaeltnisse(WeltAmBerg welt, Bewegungsregeln regeln, JsonElement wetter)
     {
-        Welt = welt; _nass = regeln.Nass; _festBis = regeln.FesterSchneeBisGrad; _harsch = regeln.Punkte.BruchharschStunden;
+        Welt = welt; _nass = regeln.Nass; _eisanteil = regeln.Eisanteil; _festBis = regeln.FesterSchneeBisGrad; _harsch = regeln.Punkte.BruchharschStunden;
         _grenze = Schneegrenzen(welt.Gelaende.Schneegrenze, welt.Wetter.Zone(welt.Zone).Breite, wetter.GetProperty("temperatur"));
     }
 
@@ -74,6 +76,24 @@ public sealed class Verhaeltnisse
         if (Schnee(tag, uhr).Weich(feld)) return false;
         var k = Welt.Schnee.Klasse(feld); var (d, h) = Zeit(tag, uhr + _harsch);
         return Welt.Schnee.Weich(k.Hoehenstufe, k.Richtung, Wetter.TagNr(d), h);
+    }
+
+    /// <summary>Ist der Firn hier bis aufs blanke Eis weggeschmolzen? Unter der Schneegrenze des Monats bleibt vom Winterschnee nichts, und darunter kommt altes Eis hervor.</summary>
+    public bool Ausgeapert(int feld, DateOnly tag, double uhr) => Welt.Gelaende.Z[feld] < _grenze[Zeit(tag, uhr).Tag.Month - 1] && Schnee(tag, uhr).Stufe(feld) == Schneestufe.Keiner;
+
+    /// <summary>Welcher Teil eines Felds mit Fels und Eis gerade Eis ist, 0 bis 1 (P97). In der Karte steht der Sommer, das Wetter der letzten Tage verschiebt es.</summary>
+    public double Eisanteil(int feld, DateOnly tag, double uhr)
+    {
+        int nr = Wetter.TagNr(Zeit(tag, uhr).Tag), stufe = Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]); double lage;
+        lock (_schloss)
+            if (!_eislage.TryGetValue((stufe, nr), out lage))
+            {
+                double summe = 0; bool trocken = true;
+                for (int s = nr * 3 - 1; s >= (nr - _eisanteil.Tage) * 3; s--) { var w = Roh(stufe, s); summe += w.Grad; if (s >= (nr - _eisanteil.TrockenTage) * 3 && (w.RegenMm > 0 || w.SchneeCm > 0)) trocken = false; }
+                if (_eislage.Count >= Hoechstens) _eislage.Clear();
+                _eislage[(stufe, nr)] = lage = _eisanteil.Lage(summe / (_eisanteil.Tage * 3), trocken);
+            }
+        return _eisanteil.Anteil(Welt.Gelaende.AnteilEis[feld] / 100.0, lage);
     }
 
     // ---- Wetter ---------------------------------------------------------------------------------------------------------------------------

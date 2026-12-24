@@ -117,7 +117,7 @@ public static class BewegungTests
         Nahe(2.0 / 3 * 0 + 1.0 / 3, S(fels, w => w is { Schlimm: false, Dunkel: false, Vereist: true, Grad: > -20 }), 1e-9, "vereist wird es zu Fels mit Eis: im Fels einen Punkt weniger, und das Eiskönnen zählt mit");
         var ohne = Mensch(6, u.Welt.Jahr); ohne.Ausstattung[Teil.Steigeisen] = null;
         bool Kalt(Wetterlage w) => w is { SchlechteSicht: false, Schlimm: false, Vereist: false, Nass: 0, Grad: > -20 and < 0 };
-        Nahe(4, S(firn, Kalt) - S(firn, Kalt, ohne), 1e-9, "ohne Steigeisen ab 35 Grad 4 Punkte weniger");
+        Nahe(4.5, S(firn, Kalt) - S(firn, Kalt, ohne), 1e-9, "ohne Steigeisen ab 35 Grad 4 Punkte weniger, und der gute Tritt im harten Firn fällt auch weg");
         // Gerade Eisgeräte von 1963 gegen gebogene ab 1970
         var neu = Mensch(6, u.Welt.Jahr); neu.Ausstattung[Teil.Eisgeraete] = new Geraet(u.Welt.Ausruestung.Modell("eis_1970"));
         var (t1, h1) = Zeit(v, eis, Kalt, 1966, 6, 12); var alt1 = s.Summe(wer, eis, t1, h1); var neu1 = s.Summe(neu, eis, t1, h1);

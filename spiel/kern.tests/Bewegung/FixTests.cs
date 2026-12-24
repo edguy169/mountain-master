@@ -64,7 +64,7 @@ public static class FixTests
         for (int i = 0; i < n; i++)
         {
             var lauf = new Stellenlauf(); Ergebnis e;
-            do { foreach (var teil in Alles) if (er[0].Ausstattung[teil] is { } ding) ding.Zustand = Geraetezustand.Gut; e = u.Versuche(er, st, new Vorgehen(), tag, uhr, wurf, lauf); stueck = e.Stuecke[0]; if (stueck.Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer)) { schlimm++; break; } } while (e.Ausgang != Ausgang.Geschafft);
+            do { Heile(er, j); e = u.Versuche(er, st, new Vorgehen(), tag, uhr, wurf, lauf); stueck = e.Stuecke[0]; if (stueck.Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer)) { schlimm++; break; } } while (e.Ausgang != Ausgang.Geschafft);
         }
         Nahe(a.JeKletterer[0].Sturz, schlimm / (double)n, 4 * Math.Sqrt(a.JeKletterer[0].Sturz / n) + a.JeKletterer[0].Sturz * .06, "schwer verletzt oder tot"); Ist.Wahr(stueck!.Gesichert && stueck.StehtStunden == 0, "gesichert und immer in Bewegung");
     }
@@ -137,7 +137,7 @@ public static class FixTests
             for (int i = 0; i < n; i++)
             {
                 var lauf = new Stellenlauf();
-                for (int v = 0; v < 5; v++) { foreach (var l in wer) foreach (var teil in Alles) if (l.Ausstattung[teil] is { } ding) ding.Zustand = Geraetezustand.Gut; var e = u.Versuche(wer, st, wie, tag, uhr, wurf, lauf); summe += e.Stunden; if (e.Ausgang == Ausgang.Geschafft || e.Stuecke.Any(s => s.Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer))) break; }
+                for (int v = 0; v < 5; v++) { Heile(wer, j); var e = u.Versuche(wer, st, wie, tag, uhr, wurf, lauf); summe += e.Stunden; if (e.Ausgang == Ausgang.Geschafft || e.Stuecke.Any(s => s.Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer))) break; }
             }
             Console.WriteLine($"       {wie.Seil}, {wer.Length} Leute, klappt {a.Klappt:0%}: gefragt {a.Stunden:0.00} h, gewürfelt {summe / n:0.00} h"); Nahe(summe / n, a.Stunden, a.Stunden * .05, "Dauer im Mittel");
         }
@@ -330,5 +330,135 @@ public static class FixTests
         var neu = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); neu.Fixseile.Laden((JsonObject)JsonNode.Parse(u.Fixseile.Speichern().ToJsonString())!); Nahe(u.Plane(leute, hang, am, voll, 15).Stunden, neu.Plane(leute, hang, am, voll, 15).Stunden, 1e-9, "auch nach dem Laden");
         // Ältere Spielstände ohne diese Angabe
         var alt = (JsonObject)JsonNode.Parse(u.Fixseile.Speichern().ToJsonString())!; foreach (var x in alt["stuecke"]!.AsArray()) x!.AsArray().RemoveAt(6); neu.Fixseile.Laden(alt); Ist.Gleich(u.Fixseile.Anzahl, neu.Fixseile.Anzahl, "alte Stände");
+    }
+
+    private static Geher Zustand(Weltjahr j, int koennen, params (string, double)[] stand) { var m = Mensch(koennen, j); return new Geher(m.Wer, KoerperHilfe.Neu(m.Wer, stand), m.Ausstattung); }
+
+    [Pruefung("gegend")]
+    public static void K9_Stuetzen()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var j = u.Welt.Jahr; int flach = Feld(g, i => g.Fels[i] == 0 && g.Eis[i] == 0 && g.Spalten[i] == 0 && g.LawinenHang[i] == 0 && g.Lawinen[3][i] == 0 && g.Stein[i] == 0 && g.Serac[i] == 0), eins = Feld(g, i => Math.Max(g.Fels[i], g.Eis[i]) == 1); var tag = new DateOnly(1966, 7, 20); var w = new Zufall("stuetzen");
+        Geher Benommen() { var x = Zustand(j, 5, ("kalt", 20)); for (double v = 20; x.Koerper.Gehen.Kann != Kann.NurGestuetzt && v < 100; v += 2) x = Zustand(j, 5, ("kalt", v)); return x; }
+        var krank = Benommen(); Ist.Gleich(Kann.NurGestuetzt, krank.Koerper.Gehen.Kann, "er kann nur gestützt gehen"); var stark = Mensch(8, j); var schwach = Mensch(4, j); var st = An(g, flach, 100, 0);
+        // Allein geht es nicht, mit einem Helfer schon
+        Ist.Gleich(Hindernis.KannNichtMehr, u.Versuche(new[] { krank }, st, new Vorgehen(), tag, 10, w).Hindernis, "allein nicht"); var drei = new[] { schwach, krank, stark }; var e = u.Versuche(drei, st, new Vorgehen(), tag, 10, w); Ist.Gleich(Ausgang.Geschafft, e.Ausgang, "gestützt geht es");
+        Ist.Wahr(e.Stuecke[1].WirdGestuetzt && e.Stuecke[2].Stuetzt && !e.Stuecke[0].Stuetzt, "der Kräftigste hält ihn"); Ist.Wahr(e.Stuecke[2].LastAnteil >= 1, "und zahlt wie mit voller Last"); Nahe(0, e.Stuecke[0].LastAnteil, 0, "der Dritte nicht");
+        Ist.Wahr(KoerperHilfe.Regeln.Kosten(stark.Koerper, e.Stuecke[2]) > KoerperHilfe.Regeln.Kosten(stark.Koerper, e.Stuecke[2] with { LastAnteil = 0 }) * 1.2, "das kostet ihn Energie");
+        double allein = Math.Max(u.Rechnung.GehStunden(krank, st, tag, 10), u.Rechnung.GehStunden(stark, st, tag, 10)); Nahe(Math.Max(2 * allein, u.Rechnung.GehStunden(schwach, st, tag, 10)), e.Stunden, 1e-9, "beide doppelt so lang"); Nahe(e.Stunden, u.Frage(drei, st, new Vorgehen(), tag, 10).Stunden, 1e-9, "die Abfrage sagt dasselbe");
+        // Ab Wert 1 geht es nicht mehr, und jeder braucht seinen eigenen Helfer
+        Ist.Gleich(Hindernis.KannNichtMehr, u.Versuche(drei, An(g, eins, 100, 0), new Vorgehen(), tag, 10, w).Hindernis, "ab Wert 1 nicht"); Ist.Gleich(Hindernis.KannNichtMehr, u.Versuche(new[] { krank, Benommen(), stark }, st, new Vorgehen(), tag, 10, w).Hindernis, "zwei Helfer für zwei");
+    }
+
+    [Pruefung("gegend")]
+    public static void K10_Etwas_faellt_herunter()
+    {
+        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"])); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]); var g = rechne.G; var j = u.Welt.Jahr; var w = new Zufall("verliert");
+        int fels = Feld(g, i => g.Fels[i] == 8 && g.Eis[i] == 0 && g.Haken[i] == 2), eis = Feld(g, i => g.Eis[i] == 4 && g.Fels[i] == 0); const int n = 20000;
+        (Dictionary<string, int> Was, int Fehl) Zaehle(int feld, int koennen, params (string, double)[] stand)
+        {
+            var (tag, uhr) = Zeit(rechne.V, feld, Heil, 1966, 6, 10, new[] { 11.0 }); var was = new Dictionary<string, int>(); int fehl = 0; var leute = new[] { Zustand(j, koennen, stand), Zustand(j, koennen, stand) }; var st = An(g, feld);
+            for (int i = 0; i < n; i++) { Heile(leute, j); var e = u.Versuche(leute, st, new Vorgehen(), tag, uhr, w); fehl += e.Stuecke.Count(s => s.Fehlversuche > 0 && !s.Tot); foreach (var s in e.Stuecke) if (s.Verloren is { } v) { Ist.Wahr(s.Fehlversuche > 0, "nur nach einem Fehlversuch"); was[v] = was.GetValueOrDefault(v) + 1; } }
+            return (was, fehl);
+        }
+        void Oft(int feld, double soll, string anderes, params (string, double)[] stand)
+        {
+            var (was, fehl) = Zaehle(feld, 3, stand); double oft = was.Values.Sum() / (double)fehl; Console.WriteLine($"       {fehl} Fehlversuche, {oft:0.0%} verloren: {string.Join(", ", was.Select(x => x.Key + " " + x.Value))}"); Ist.Wahr(fehl > 5000, "genug Fehlversuche"); Nahe(soll, oft, 5 * Math.Sqrt(soll / fehl), "so oft"); Ist.Wahr(was.Keys.OrderBy(x => x).SequenceEqual(new[] { Teil.Handschuh, anderes }.OrderBy(x => x)), "was man in der Hand hat"); Nahe(.5, was[anderes] / (double)was.Values.Sum(), .12, "beides gleich oft");
+        }
+        double taub = 0; for (double v = 1; v < 400 && taub == 0; v += 1) if (Zustand(j, 5, ("haende", v)).Koerper.TaubeHaende) taub = v; Ist.Wahr(taub > 0, "taube Hände");
+        Oft(fels, .02, Teil.Hammer); Oft(eis, .02, Teil.Pickel); Oft(fels, .05, Teil.Hammer, ("haende", taub));
+        // Was weg ist, fehlt
+        var a = Mensch(5, j); a.Ausstattung.Verliere(Teil.Pickel); Ist.Wahr(!a.Ausstattung.Hat(Teil.Pickel) && a.Ausstattung.Verloren.Contains(Teil.Pickel), "der Pickel fehlt");
+    }
+
+    [Pruefung("gegend")]
+    public static void K13_Weiches_Eis_und_blankes_Eis()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1975); var g = u.Rechnung.G; var v = u.Rechnung.V; var j = u.Welt.Jahr; var leute = Zwei(6, j); int eis = Feld(g, i => u.Rechnung.IstEis(i) && g.Eis[i] == 5 && g.Fels[i] == 0);
+        double Haelt(Func<Wetterlage, bool> so) { var (t, h) = Zeit(v, eis, so, 1975); return u.Sicherung.Legt(leute, leute[0], new Punktstand(1, eis, double.NaN, 1), t, h, Gangart.Normal).Haelt; }
+        double kalt = Haelt(w => w.Grad < -2), warm = Haelt(w => w.Grad > 1); Nahe(.95, kalt, 1e-9, "im kalten Eis 95 von 100"); Nahe(.95 * .6, warm, 1e-9, "im weichen nur 0,6-mal so oft");
+        // Firn unter der Schneegrenze, auf dem kein Schnee mehr liegt, ist blank und kostet einen Punkt
+        int firn = Feld(g, i => u.Rechnung.IstFirn(i) && g.Eis[i] == 4 && g.Fels[i] == 0 && g.Z[i] < v.Schneegrenze(8) - 50); var wer = Mensch(6, j); DateOnly blank = default; for (var t = new DateOnly(1975, 8, 1); t.Month < 10; t = t.AddDays(1)) if (v.Schnee(t, 3).Stufe(firn) == Schneestufe.Keiner && v.Um(firn, t, 3) is { Gefroren: true, Schlimm: false, Grad: > -20 }) { blank = t; break; }
+        Ist.Wahr(blank != default, "so ein Tag kommt vor"); Ist.Wahr(v.Ausgeapert(firn, blank, 3) && !u.Rechnung.NochFirn(firn, blank, 3), "ausgeapert"); Ist.Gleich(Untergrund.Blankeis, u.Rechnung.Boden(firn, blank, 3), "auch für die Füße"); Ist.Wahr(!v.Ausgeapert(firn, new DateOnly(1975, 2, 1), 3), "im Winter nicht");
+        double soll = u.Regeln.KoennenEis.Eis * wer.Koennen(Faehigkeit.Eis, 4) + u.Regeln.KoennenEis.Kraft * wer.Koennen(Faehigkeit.Kraft, 4) - u.Regeln.Schwere(4); wer.KenntWeg = true; var x = u.Rechnung.Summe(wer, firn, blank, 3); Nahe(soll - 1, x.Eis, 1e-9, "ein Punkt weniger");
+        Nahe(0, u.Sicherung.FaengtSich(wer, firn, blank, 3), 0, "auf blankem Eis fängt sich keiner");
+    }
+
+    [Pruefung("gegend")]
+    public static void K17_Eine_Route_einueben()
+    {
+        var u = OhneHaken(Ort.Yosemite, 1975); var g = u.Rechnung.G; var p = u.Regeln.Punkte; var j = u.Welt.Jahr;
+        foreach (var (e, soll) in new[] { (new Einuebung(0), 0.0), (new Einuebung(0, false, true), .25), (new Einuebung(0, true), .5), (new Einuebung(7), .75), (new Einuebung(30), 1), (new Einuebung(91), 1.5), (new Einuebung(365), 2), (new Einuebung(1095), 2.5), (new Einuebung(5000), 2.5), (new Einuebung(18.5), .875) }) Nahe(soll, p.Geuebt(e), .0001, $"{e}");
+        int acht = Feld(g, i => g.Fels[i] == 8 && g.Eis[i] == 0), sechs = Feld(g, i => g.Fels[i] == 6 && g.Eis[i] == 0); var tag = new DateOnly(1975, 7, 10); var er = Mensch(7, j); Stelle In(int f, string route) => new() { Nr = 0, Glieder = new[] { new Glied(f, 100, 100) }, LaengeM = 100, Hoehenmeter = 100, Wert = g.Fels[f], Gefahr = 0, Ort = -1, Minuten = 0, Linie = route };
+        double vorher = u.Rechnung.Summe(er, In(acht, "A"), tag, 11).Summe, leicht = u.Rechnung.Summe(er, In(sechs, "A"), tag, 11).Summe; er.Geuebt["A"] = new Einuebung(365);
+        Nahe(vorher + 2, u.Rechnung.Summe(er, In(acht, "A"), tag, 11).Summe, 1e-9, "ein Jahr geübt, zwei Punkte"); Nahe(vorher, u.Rechnung.Summe(er, In(acht, "B"), tag, 11).Summe, 1e-9, "auf einer anderen Route nichts"); Nahe(leicht + .5, u.Rechnung.Summe(er, In(sechs, "A"), tag, 11).Summe, 1e-9, "bis Grad 6 höchstens ein halber"); er.Geuebt.Clear();
+        // Die Tabelle: eine Stelle im 8er mit Fels 7 klappt am Seil in 50 %, eingeübt in 97 %
+        double Klappt(Einuebung e) { er.Geuebt["A"] = e; return u.Plane(new[] { er, Mensch(7, j) }, In(acht, "A"), new Vorgehen(), tag, 11).Leute[0].Klappt; }
+        if (Math.Abs(vorher + 1) < 1e-9) { Nahe(.5, Klappt(new Einuebung(0)), .01, "nie gesehen"); Nahe(.70, Klappt(new Einuebung(0, true)), .02, "einmal geklettert"); Nahe(.85, Klappt(new Einuebung(30)), .02, "ein Monat"); Nahe(.97, Klappt(new Einuebung(365)), .02, "ein Jahr"); }
+        else throw new PruefungFehlt($"die Stelle soll einen Punkt zu schwer sein, ist {vorher}");
+    }
+
+    [Pruefung("gegend")]
+    public static void K18_Fels_und_Eis_im_Jahr()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var v = u.Rechnung.V; var r = u.Regeln.Eisanteil; Nahe(.6, r.Anteil(.3, 1), 1e-4, "aus 30 werden im Winter 60 Prozent"); Nahe(.3, r.Anteil(.3, 0), 0, "im Sommer wie in der Karte"); Nahe(0, r.Anteil(.3, -1), 0, "im trockenen August reiner Fels");
+        int f = Enumerable.Range(0, g.N).Where(i => g.Fels[i] >= 3 && g.Eis[i] >= 3 && g.AnteilEis[i] is >= 20 and <= 60).MinBy(i => g.Z[i]); double karte = g.AnteilEis[f] / 100.0, winter = v.Eisanteil(f, new DateOnly(1966, 1, 20), 12); Ist.Wahr(winter > karte + .1, $"im Januar mehr Eis ({karte:0.00}, {winter:0.00})");
+        DateOnly trocken = default; for (var t = new DateOnly(1966, 7, 1); t.Month < 9; t = t.AddDays(1)) if (v.Eisanteil(f, t, 12) == 0) { trocken = t; break; }
+        Ist.Wahr(trocken != default, "im Sommer ist es einmal reiner Fels"); var wer = Mensch(6, u.Welt.Jahr); wer.Ausstattung[Teil.Steigeisen] = null; var x = u.Rechnung.Summe(wer, f, trocken, 12); Ist.Wahr(double.IsNaN(x.Eis) && x.Summe == x.Fels || v.Um(f, trocken, 12).Vereist, "dann zählt nur der Fels, und ohne Steigeisen fehlt nichts");
+        for (var t = new DateOnly(1966, 1, 1); t.Year == 1966; t = t.AddDays(3)) { double a = v.Eisanteil(f, t, 12); Ist.Wahr(a is >= 0 and <= .8, "immer ein Anteil"); }
+    }
+
+    [Pruefung("gegend")]
+    public static void K19_K21_Notbehelf_fehlende_Teile_und_guter_Firn()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var v = u.Rechnung.V; var j = u.Welt.Jahr; int eis = Feld(g, i => u.Rechnung.IstEis(i) && g.Eis[i] == 4 && g.Fels[i] == 0 && g.Steil[i] >= 40), firn = Feld(g, i => u.Rechnung.IstFirn(i) && g.Eis[i] == 4 && g.Fels[i] == 0 && g.Steil[i] >= 40 && g.Z[i] > v.Schneegrenze(7) + 100);
+        bool Kalt(Wetterlage w) => w is { SchlechteSicht: false, Schlimm: false, Vereist: false, Grad: > -20 and < -1 }; var (tag, uhr) = Zeit(v, eis, Kalt, 1966); double S(Geher x) => u.Rechnung.Summe(x, eis, tag, uhr).Summe; double heil = S(Mensch(6, j));
+        Geher Ohne(string teil, string wie, int ueberleben) { var x = Mensch(6, j, (Faehigkeit.Ueberleben, ueberleben)); if (wie == "kaputt") x.Ausstattung[teil]!.Zustand = Geraetezustand.Kaputt; else if (wie == "verloren") x.Ausstattung.Verliere(teil); else x.Ausstattung[teil] = null; if (teil == Teil.Pickel) x.Ausstattung[Teil.Eisgeraete] = null; return x; }
+        Nahe(heil - 2.25, S(Ohne(Teil.Pickel, "nie gehabt", 6)), 1e-9, "Pickel nicht dabei"); Nahe(heil - 1, S(Ohne(Teil.Pickel, "kaputt", 6)), 1e-9, "Pickel kaputt, mit Notbehelf"); Nahe(heil - 1, S(Ohne(Teil.Pickel, "verloren", 6)), 1e-9, "verloren, mit Notbehelf"); Nahe(heil - 2.25, S(Ohne(Teil.Pickel, "kaputt", 2)), 1e-9, "wer das nicht kann");
+        Nahe(heil - 1, S(Ohne(Teil.Steigeisen, "kaputt", 6)), 1e-9, "Riemen am Steigeisen"); Nahe(heil - 4, S(Ohne(Teil.Steigeisen, "verloren", 6)), 1e-9, "weg ist weg");
+        // Ein Handschuh fehlt bei Frost auch im Fels
+        int fels = Feld(g, i => g.Fels[i] == 5 && g.Eis[i] == 0); var (t2, u2) = Zeit(v, fels, w => Kalt(w) && w.Nass == 0, 1966, 1, 12); var a = Mensch(6, j); double mit = u.Rechnung.Summe(a, fels, t2, u2).Summe; a.Koerper.HandschuhWeg = true; Nahe(mit - 1, u.Rechnung.Summe(a, fels, t2, u2).Summe, 1e-9, "mit einem Socken über der Hand"); var b = Mensch(6, j, (Faehigkeit.Ueberleben, 1)); b.Koerper.HandschuhWeg = true; Nahe(mit - 2.25, u.Rechnung.Summe(b, fels, t2, u2).Summe, 1e-9, "ohne Notbehelf");
+        // K21: harter Firn, in dem die Tritte halten
+        bool gut = false, normal = false; var c = Mensch(6, j); double soll = u.Regeln.KoennenEis.Eis * 6 + u.Regeln.KoennenEis.Kraft * 6 - 4;
+        for (var t = new DateOnly(1966, 5, 1); t.Month < 10; t = t.AddDays(1)) foreach (double h in new[] { 7.0, 10, 13 })
+        {
+            var w = v.Um(firn, t, h); var schnee = v.Schnee(t, h); if (w.SchlechteSicht || w.Schlimm || w.Grad <= -20 || schnee.Weich(firn) || schnee.Stufe(firn) != Schneestufe.Keiner || v.Bruchharsch(firn, t, h)) continue; double s = u.Rechnung.Summe(c, firn, t, h).Eis;
+            if (w.Gefroren) { gut = true; Nahe(soll + .5, s, 1e-9, "gefroren halten die Tritte"); Nahe(soll + 1, u.Rechnung.Summe(c, firn, t, h, spur: true).Eis, 1e-9, "in Stufen zählen die Stufen"); } else { normal = true; Nahe(soll, s, 1e-9, "sonst kostet harter Firn nichts"); }
+        }
+        Ist.Wahr(gut, "guter Firn kommt vor"); Console.WriteLine($"       harter Firn ohne Frost kam {(normal ? "vor" : "nicht vor")}");
+    }
+
+    // ---- Lücken aus RED-C, Punkt 9 -----------------------------------------------------------------------------------------------------------
+
+    [Pruefung("gegend")]
+    public static void Luecke_Unterwegs_nachts_verirrt_man_sich_oefter()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var j = u.Welt.Jahr; var l = Zwei(5, j); foreach (var x in l) x.KenntWeg = false; var tag = Wetterlage.Schoen; var d = JahrTests.Daten["entscheiden_am_berg"].GetProperty("verirren"); double P(Wetterlage w, Gangart g = Gangart.Normal) => u.VerfehltChance(l, w, g); double Z(string n) => d.GetProperty(n).GetDouble();
+        Nahe(Z("je_stelle_bei_orientierung_5"), P(tag), 1e-12, "am Tag"); Nahe(P(tag) * Z("nachts_mal"), P(tag with { Dunkel = true }), 1e-12, "nachts"); Ist.Wahr(Z("nachts_mal") > 1, "nachts öfter"); Nahe(P(tag) * Z("schnell_mal"), P(tag, Gangart.Schnell), 1e-12, "schnell");
+        l[0].KenntWeg = true; Nahe(0, P(tag), 0, "wer den Weg kennt, bei Tag nie"); Ist.Wahr(P(tag with { Dunkel = true }) > 0, "nachts auch der");
+    }
+
+    [Pruefung("gegend")]
+    public static void Luecke_Unterwegs_einzeln_queren_hilft()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var (hang, _, tag) = VollerHang(u); int f = Feld(g, i => g.LawinenHang[i] != 0 && g.LawinenWand[i] == 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2 && g.Spalten[i] == 0 && g.Stein[i] == 0 && g.Serac[i] == 0 && g.Wechte[i] == 0 && u.Rechnung.V.Schnee(tag, 10).Neuschnee(i) >= 40); var st = An(g, f, 280, 0); var leute = Zwei(5, u.Welt.Jahr); var a = u.Frage(leute, st, new Vorgehen(), tag, 10); var b = u.Frage(leute, st, new Vorgehen { Einzeln = true }, tag, 10);
+        // Zusammen liegen beide darunter, einzeln kann der andere graben
+        Ist.Wahr(b.JeKletterer[0].Tot < a.JeKletterer[0].Tot * .95, $"weniger tot ({a.JeKletterer[0].Tot:0.00000}, einzeln {b.JeKletterer[0].Tot:0.00000})"); Ist.Wahr(b.Stunden > a.Stunden * 1.5, "dafür dauert es länger");
+        var t = u.Treffer; Ist.Wahr(t.LawineTot(false, 1, null) < t.LawineTot(false, 0, null) - .01, "ein Helfer rettet manchen");
+    }
+
+    [Pruefung("gegend")]
+    public static void Luecke_UnterwegsWurf_das_Seil_leidet_im_Sturz()
+    {
+        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"])); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]); var g = rechne.G; var j = u.Welt.Jahr; int f = Feld(g, i => g.Fels[i] == 8 && g.Eis[i] == 0 && g.Haken[i] == 2); var (tag, uhr) = Zeit(rechne.V, f, Heil, 1966, 6, 10, new[] { 11.0 }); var leute = Zwei(5, j); var st = An(g, f); var w = new Zufall("leidet"); int gehalten = 0, leidet = 0;
+        for (int i = 0; i < 60000; i++) { Heile(leute, j); var e = u.Versuche(leute, st, new Vorgehen(), tag, uhr, w); if (!e.Stuecke.Any(s => s.Sturz is { Gehalten: true }) || e.Stuecke.Any(s => s.Sturz is { Gehalten: false })) { Ist.Wahr(leute.All(l => l.Ausstattung[Teil.Seil]?.Zustand == Geraetezustand.Gut), "ohne Sturz bleibt es gut"); continue; } gehalten++; if (leute.Any(l => l.Ausstattung[Teil.Seil]?.Zustand != Geraetezustand.Gut)) leidet++; }
+        Ist.Wahr(gehalten > 1000, "genug Stürze"); Nahe(Regeln.Sichern.SeilLeidet, leidet / (double)gehalten, 4 * Math.Sqrt(.1 * .9 / gehalten), "nach jedem zehnten Sturz ist es schlechter");
+    }
+
+    [Pruefung("gegend")]
+    public static void Luecke_Lernen_bei_schlechter_Sicht_erkennt_man_beim_Klettern_halb_so_viel()
+    {
+        var w = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var g = w.Gelaende; var felder = Enumerable.Range(0, g.N).Where(f => g.StufeStein[f] > 0).Take(4000).ToArray(); var er = new Blick(Risiko: 5);
+        double Erkannt(bool sicht) { var k = new EigeneKarte(g.Berg, "sicht"); w.Lernen.Geklettert(k, er, felder, "tour", sicht); return felder.Count(f => (k.Uebersehen(f) & Gefahrenart.Steinschlag) == 0) / (double)felder.Length; }
+        double gut = Erkannt(true), schlecht = Erkannt(false), soll = w.Regeln.GefahrNah * w.Regeln.Erkennt(5); Nahe(soll, gut, .03, "bei guter Sicht"); Nahe(soll / 2, schlecht, .03, "bei schlechter halb so oft");
     }
 }

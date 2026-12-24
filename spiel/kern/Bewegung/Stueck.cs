@@ -92,6 +92,12 @@ public sealed record Stueck
 
     /// <summary>Wie oft es nicht klappte. Jeder Fehlversuch kostet 3 Energie, die Zeit steckt schon in <see cref="Stunden"/>.</summary>
     public int Fehlversuche { get; init; }
+    /// <summary>Was ihm dabei heruntergefallen ist, eine Kennung aus <see cref="Teil"/>, sonst null (P125).</summary>
+    public string? Verloren { get; init; }
+    /// <summary>Er kann nur gestützt gehen, und einer hält ihn (P322).</summary>
+    public bool WirdGestuetzt { get; init; }
+    /// <summary>Er hält jemanden. Das kostet Energie wie mit voller Last.</summary>
+    public bool Stuetzt { get; init; }
     public IReadOnlyList<Unfall> Unfaelle { get; init; } = Array.Empty<Unfall>();
 
     /// <summary>Der erste Sturz, null wenn keiner war.</summary>

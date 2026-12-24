@@ -43,6 +43,12 @@ public sealed class Stellenrechnung
     public bool Platte(int f) => G.Baustein[f] == _platte;
     public bool Quergang(int f) => G.Baustein[f] == _quergang;
     public bool Gletscherbruch(int f) => G.Baustein[f] == _bruch;
+    /// <summary>Firn, der gerade noch Firn ist. Ist er bis aufs blanke Eis weggeschmolzen, gilt dort, was für Eis gilt.</summary>
+    public bool NochFirn(int f, DateOnly tag, double uhr) => IstFirn(f) && !V.Ausgeapert(f, tag, uhr);
+    /// <summary>Welcher Teil des Felds gerade Eis ist, 0 reiner Fels bis 1 reines Eis (P97).</summary>
+    public double Eisanteil(int f, DateOnly tag, double uhr) => G.Eis[f] == 0 ? 0 : G.Fels[f] == 0 ? 1 : V.Eisanteil(f, tag, uhr);
+    /// <summary>Ist das Eis hier weich? Dann halten auch die Schrauben schlecht. Beim Firn zählt, ob er in der Sonne weich wurde.</summary>
+    public bool EisIstWeich(int f, DateOnly tag, double uhr) => NochFirn(f, tag, uhr) ? V.Schnee(tag, uhr).Weich(f) : V.Um(f, tag, uhr).Grad > 0;
     /// <summary>Wert im Fels, 0 wenn dort kein Fels ist. Ebenso im Eis.</summary>
     public int Schwerster(int f) => Math.Max(G.Fels[f], G.Eis[f]);
     /// <summary>Festigkeit 0 fest bis 3 sehr brüchig. Nach Frost und Tauen im Frühling eine Stufe schlechter.</summary>
@@ -59,15 +65,15 @@ public sealed class Stellenrechnung
     public bool AufSchnee(int f, DateOnly tag, Schneestufe tief) => IstFirn(f) || IstEis(f) || G.Gletscher[f] != 0 || tief > Schneestufe.Keiner || V.FesterSchnee(f, tag);
 
     public Untergrund Boden(int f, DateOnly tag, double uhr) =>
-        V.FesterSchnee(f, tag) || IstFirn(f) ? V.Bruchharsch(f, tag, uhr) ? Untergrund.Bruchharsch : Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : Untergrund.Fest;
+        IstFirn(f) && V.Ausgeapert(f, tag, uhr) ? Untergrund.Blankeis : V.FesterSchnee(f, tag) || IstFirn(f) ? V.Bruchharsch(f, tag, uhr) ? Untergrund.Bruchharsch : Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : Untergrund.Fest;
 
     // ---- Summe ------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Die Summe an einem Feld: Können minus Schwere und alles, was dazukommt oder abgeht. Nicht dabei sind das Seil von oben, das Ziehen und die Nerven ohne Seil.</summary>
-    public Punktstand Summe(Geher wer, int f, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0)
+    public Punktstand Summe(Geher wer, int f, DateOnly tag, double uhr, bool abwaerts = false, bool spur = false, double lastAnteil = 0, string? linie = null)
     {
         var w = V.Um(f, tag, uhr); var p = R.Punkte;
-        int fels = G.Fels[f], eis = G.Eis[f], wert = Math.Max(fels, eis);
+        int fels = G.Fels[f], eis = fels > 0 && Eisanteil(f, tag, uhr) <= 0 ? 0 : G.Eis[f], wert = Math.Max(fels, eis);
         bool vereist = w.Vereist && fels > 0;
         if (vereist) eis = Math.Max(eis, fels);                       // Vereister Fels wird zu Fels mit Eis, das Eiskönnen zählt mit
         double sf = double.NaN, se = double.NaN;
@@ -76,7 +82,12 @@ public sealed class Stellenrechnung
         {
             var m = _kraftForm[G.Baustein[f]] ? R.KoennenFelsKraft : R.KoennenFels;
             sf = m.Fels * wer.Koennen(Faehigkeit.Fels, fels) + m.Kraft * wer.Koennen(Faehigkeit.Kraft, fels) - R.Schwere(fels);
-            if (vereist) sf += a.Hat(Teil.Steigeisen) && (a.Hat(Teil.Pickel) || a.Hat(Teil.Eisgeraete)) ? p.Vereist : p.VereistOhneEisen;
+            if (vereist)
+            {
+                // Mit einem Notbehelf geht es auch, der kostet seinen Punkt dazu
+                bool eisen = a.Hat(Teil.Steigeisen), pickel = a.Hat(Teil.Pickel) || a.Hat(Teil.Eisgeraete);
+                sf += (eisen || Behelf(wer, Teil.Steigeisen)) && (pickel || Behelf(wer, Teil.Pickel)) ? Math.Max(p.VereistOhneEisen, p.Vereist + (eisen ? 0 : p.Notbehelf) + (pickel ? 0 : p.Notbehelf)) : p.VereistOhneEisen;
+            }
             else sf += p.Nass * w.Nass;
             if (Festigkeit(f, tag) >= 2) sf += p.Bruechig;
             if (w.Grad < p.GrosseKaelte) sf += p.KlammeFinger;
@@ -84,32 +95,48 @@ public sealed class Stellenrechnung
         if (eis > 0)
         {
             se = R.KoennenEis.Eis * wer.Koennen(Faehigkeit.Eis, eis) + R.KoennenEis.Kraft * wer.Koennen(Faehigkeit.Kraft, eis) - R.Schwere(eis);
-            if (!vereist) se += ImEis(a, f, eis, w, tag, uhr, spur);
+            if (!vereist) se += ImEis(wer, f, eis, w, tag, uhr, spur);
         }
         double s = double.IsNaN(sf) ? double.IsNaN(se) ? 10 : se : double.IsNaN(se) ? sf : R.SchwaechereSeite * Math.Min(sf, se) + (1 - R.SchwaechereSeite) * Math.Max(sf, se);
         s -= wer.Koerper.Stellenabzug(G.Z[f]);
+        if (w.Gefroren && wer.Koerper.HandschuhWeg) s += wer.Koennen(Faehigkeit.Ueberleben) >= p.NotbehelfAb ? p.Notbehelf : p.TeilFehlt;       // eine nackte Hand am kalten Fels
         if (w.Schlimm) s += p.Sturm;
         if (w.Dunkel) s += wer.KenntWeg || IstFirn(f) ? p.DunkelBekannt : p.Dunkel;
         if (lastAnteil > R.LastSchwerAb) s += p.LastSchwer;
-        s += Math.Min(wer.Eingeuebt, wert <= 6 ? p.EinuebenBis6 : p.EinuebenMax);
+        s += Math.Min(Math.Max(wer.Eingeuebt, linie is not null && wer.Geuebt.TryGetValue(linie, out var geuebt) ? p.Geuebt(geuebt) : 0), wert <= 6 ? p.EinuebenBis6 : p.EinuebenMax);
         if (abwaerts) s += R.AbkletternPunkte;
         return new Punktstand(s, f, sf, se);
     }
 
-    private double ImEis(Ausstattung a, int f, int eis, Wetterlage w, DateOnly tag, double uhr, bool spur)
+    /// <summary>
+    /// Kann er sich für dieses Teil notdürftig behelfen? Nur, wenn es ihm kaputtging oder herunterfiel, und nur mit etwas Überleben. Für verlorene Steigeisen gibt es keinen Ersatz.
+    /// </summary>
+    public bool Behelf(Geher wer, string teil) => wer.Koennen(Faehigkeit.Ueberleben) >= R.Punkte.NotbehelfAb && (wer.Ausstattung.Kaputt(teil) || teil != Teil.Steigeisen && wer.Ausstattung.Verloren.Contains(teil));
+
+    private double ImEis(Geher wer, int f, int eis, Wetterlage w, DateOnly tag, double uhr, bool spur)
     {
-        var p = R.Punkte; double s = 0;
-        if (G.Steil[f] >= p.SteigeisenAb) s += a[Teil.Steigeisen] is { } st ? st.Angeschlagen ? p.Angeschlagen : 0 : p.OhneSteigeisen;
+        var p = R.Punkte; var a = wer.Ausstattung; double s = 0;
+        double Fehlt(string teil, double ohne) => Behelf(wer, teil) ? p.Notbehelf : ohne;
+        if (G.Steil[f] >= p.SteigeisenAb) s += a[Teil.Steigeisen] is { } st ? st.Angeschlagen ? p.Angeschlagen : 0 : Fehlt(Teil.Steigeisen, p.OhneSteigeisen);
         var geraete = eis >= R.EisgeraeteAb ? a[Teil.Eisgeraete] : null;
         if (geraete is not null) s += geraete.Werte.EisAbzug(eis) + (geraete.Angeschlagen ? p.Angeschlagen : 0);
-        else if (eis >= R.EisgeraeteAb) s += p.EisOhneGeraete(eis);                  // wie mit geraden Geräten und noch 2,25 Punkte weniger
-        else s += a[Teil.Pickel] is { } pi ? pi.Angeschlagen ? p.Angeschlagen : 0 : a.Hat(Teil.Eisgeraete) ? 0 : p.OhnePickel;
+        else if (eis >= R.EisgeraeteAb) s += p.EisOhneGeraete(eis) + Fehlt(Teil.Eisgeraete, p.TeilFehlt);                  // wie mit geraden Geräten, und das Teil fehlt
+        else s += a[Teil.Pickel] is { } pi ? pi.Angeschlagen ? p.Angeschlagen : 0 : a.Hat(Teil.Eisgeraete) ? 0 : Fehlt(Teil.Pickel, p.OhnePickel);
         s += p.EisKalt(w.Grad);
         if (_duennForm[G.Baustein[f]]) s += p.EisDuenn;
         var schnee = V.Schnee(tag, uhr);
-        if (IstFirn(f)) { if (schnee.Weich(f)) s += p.SchneeWeich; else if (schnee.Stufe(f) == Schneestufe.Keiner && V.Bruchharsch(f, tag, uhr)) s += p.Bruchharsch; }
+        if (NochFirn(f, tag, uhr))
+        {
+            if (schnee.Weich(f)) s += p.SchneeWeich;
+            else if (schnee.Stufe(f) == Schneestufe.Keiner)
+            {
+                if (V.Bruchharsch(f, tag, uhr)) s += p.Bruchharsch;
+                else if (w.Gefroren && !spur && a.Hat(Teil.Steigeisen)) s += p.FirnGriffig;      // die Zacken greifen, und die Tritte halten
+            }
+        }
         else
         {
+            if (IstFirn(f)) s += p.BlankeisStattFirn;
             if (w.Grad > 0) s += p.EisWeich;
             if (!spur && schnee.Stufe(f) > Schneestufe.Keiner) s += p.NeuschneeAufEis;
         }
@@ -121,7 +148,7 @@ public sealed class Stellenrechnung
     {
         var b = new Punktstand(double.PositiveInfinity, st.FeldVon, double.NaN, double.NaN);
         foreach (var g in st.Glieder)
-            if (!st.Klettern || Schwerster(g.Feld) >= 3) { var x = Summe(wer, g.Feld, tag, uhr, abwaerts, spur, lastAnteil); if (x.Summe < b.Summe) b = x; }
+            if (!st.Klettern || Schwerster(g.Feld) >= 3) { var x = Summe(wer, g.Feld, tag, uhr, abwaerts, spur, lastAnteil, st.Linie); if (x.Summe < b.Summe) b = x; }
         return b;
     }
 
@@ -198,7 +225,7 @@ public sealed class Stellenrechnung
     /// </summary>
     public double KletterStunden(Geher wer, Stelle st, Punktstand s, Seilart art, DateOnly tag, double uhr, bool abwaerts = false, Gangart gang = Gangart.Normal, bool spur = false, double lastAnteil = 0)
     {
-        int f = s.Feld, fels = G.Fels[f], eis = G.Eis[f]; double an = fels == 0 ? 1 : eis == 0 ? 0 : G.AnteilEis[f] / 100.0;
+        int f = s.Feld, fels = G.Fels[f], eis = G.Eis[f]; double an = Eisanteil(f, tag, uhr);
         double min = 0;
         if (an < 1) min += (1 - an) * R.KletterMinuten(art, fels) * R.JahrMal(Jahr) * R.GangartZeit(gang, R.MischFels.Fels * wer.Koennen(Faehigkeit.Fels) + R.MischFels.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
         if (an > 0)

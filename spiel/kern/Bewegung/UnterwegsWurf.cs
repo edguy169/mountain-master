@@ -13,6 +13,7 @@ public sealed partial class Unterwegs
         public readonly IReadOnlyList<Geher> Leute = leute; public readonly DateOnly Tag = tag; public readonly double Uhr = uhr; public readonly Zufall Wurf = wurf;
         public readonly List<Unfall>[] Unfaelle = leute.Select(_ => new List<Unfall>()).ToArray();
         public readonly bool[] Tot = leute.Select(l => l.Tot).ToArray(), Liegt = new bool[leute.Count];
+        public readonly string?[] Verloren = new string?[leute.Count];
         public double? Halt;            // Stunden nach Beginn, zu denen es nicht weiterging
         public int HaltFeld; public double Dazu;
         public readonly List<(double, Einschlag, int)> Puffer = new();
@@ -51,14 +52,29 @@ public sealed partial class Unterwegs
                     if (!(trifft ??= wurf.Random() < _welt.Regeln.Erkennt(leute.Max(l => l.Koennen(Faehigkeit.Orientierung))))) spur[i] = Spurstand.Keine;
         }
         double t = 0;
-        foreach (var l in leute) t = Math.Max(t, Rechnung.GehStunden(l, st, tag, uhr, wie.Gangart, spur));
+        var stuetzt = Stuetzen(leute, st);
+        for (int i = 0; i < leute.Count; i++) t = Math.Max(t, Rechnung.GehStunden(leute[i], st, tag, uhr, wie.Gangart, spur) * (stuetzt?[i] > 0 ? _r.GestuetztZeit : 1));       // beide brauchen doppelt so lang
         if (wie.Einzeln && leute.Count > 1) t += t * (leute.Count - 1) * st.Glieder.Where(g => _g.LawinenHang[g.Feld] != 0).Sum(g => g.LaengeM) / Math.Max(1, st.LaengeM);
         return t;
     }
 
+    /// <summary>
+    /// Wer wen hält, je Platz der Seilschaft: 0 niemand, 1 er wird gestützt, 2 er stützt (P322). Jeder, der nur gestützt gehen kann, braucht einen eigenen Helfer daneben, der Kräftigste mit der wenigsten Last kommt zuerst dran.
+    /// null heißt, es geht nicht: zu wenige Helfer, oder das Gelände hat schon Wert 1. Dann wird er gesichert geführt oder abgelassen, das ist Rettung.
+    /// </summary>
+    private static int[]? Stuetzen(IReadOnlyList<Geher> leute, Stelle st)
+    {
+        var r = new int[leute.Count]; int schwach = 0;
+        for (int i = 0; i < r.Length; i++) if (leute[i].Koerper.Gehen.Kann == Kann.NurGestuetzt) { r[i] = 1; schwach++; }
+        if (schwach == 0) return r;
+        if (st.Wert >= 1 || leute.Count < 2 * schwach) return null;
+        foreach (int i in Enumerable.Range(0, r.Length).Where(i => r[i] == 0).OrderByDescending(i => leute[i].Koennen(Faehigkeit.Kraft)).ThenBy(i => leute[i].LastKg).ThenBy(i => i).Take(schwach).ToArray()) r[i] = 2;
+        return r;
+    }
+
     /// <summary>Was beim Gehen im Weg steht. Abfrage und Versuch fragen beide hier.</summary>
     private Hindernis GehenMoeglich(IReadOnlyList<Geher> leute, Stelle st, DateOnly tag, double uhr) =>
-        leute.Count == 0 || leute.Any(l => l.Tot || l.Koerper.Gehen.Kann != Kann.Selbst) ? Hindernis.KannNichtMehr
+        leute.Count == 0 || leute.Any(l => l.Tot || l.Koerper.Gehen.Kann == Kann.GehtNicht) || Stuetzen(leute, st) is null ? Hindernis.KannNichtMehr
         : leute.Any(l => Rechnung.LastAnteil(l, st, tag, uhr) > _r.LastHoechstens + 1e-9) ? Hindernis.ZuVielLast : Hindernis.Keins;
 
     private Ergebnis Gehe(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Zufall wurf, int vorderster)
@@ -223,6 +239,7 @@ public sealed partial class Unterwegs
             if (!ab && !einzeln && !wie.AmFixseil && Ausstattung.Beste(leute, Teil.Seil) is { } seil && wurf.Random() < _r.Sichern.SeilLeidet) seil.Zustand = (Geraetezustand)Math.Min((int)Geraetezustand.Kaputt, (int)seil.Zustand + 1);
         }
         if (scheitert.Count == 0) foreach (var x in freigelegt) Fixseile.GrabeAus(x, tag, uhr + t);
+        foreach (var (i, _) in scheitert) if (!wie.AmFixseil) Verliert(a, i, plan.Leute[i].Punkte.Feld);
         // Wer es geschafft hat, ist oben, auch wenn der Nächste scheitert
         foreach (int i in reihe) { if (scheitert.Any(x => x.I == i)) { if (!einzeln) break; continue; } lauf.Oben.Add(leute[i]); }
         var aus = scheitert.Count == 0 ? Ausgang.Geschafft : stuerzt ? Ausgang.Sturz : Ausgang.Fehlversuch;
@@ -230,6 +247,20 @@ public sealed partial class Unterwegs
         if (aus != Ausgang.Geschafft) return erg with { Wer = leute[wer!.Value] };
         Hinterlasse(ganz, wie, plan, rest);
         return erg with { Haken = plan.HakenVerbraucht * rest, FixseilStuecke = wie.FixseilLegen ? Fixseile.Lege(ganz, tag) : 0 };
+    }
+
+    /// <summary>Nach einem Fehlversuch fällt manchmal etwas herunter, was man gerade in der Hand hat (P125): im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh.</summary>
+    private void Verliert(Lauf a, int i, int feld)
+    {
+        var g = a.Leute[i];
+        if (a.Tot[i] || a.Wurf.Random() >= (g.Koerper.TaubeHaende ? _r.VerliertTaub : _r.Verliert)) return;
+        var teile = new List<string>(2); if (!g.Koerper.HandschuhWeg) teile.Add(Teil.Handschuh);
+        if (a.Wurf.Random() < Rechnung.Eisanteil(feld, a.Tag, a.Uhr)) { string geraet = _g.Eis[feld] >= _r.EisgeraeteAb && g.Ausstattung.Hat(Teil.Eisgeraete) ? Teil.Eisgeraete : Teil.Pickel; if (g.Ausstattung.Hat(geraet)) teile.Add(geraet); }
+        else if (g.Ausstattung[Teil.Felssicherung] is { } fs && fs.Modell.KaufbarAb <= _r.HammerBis) teile.Add(Teil.Hammer);
+        if (teile.Count == 0) return;
+        string was = a.Verloren[i] = teile[(int)(a.Wurf.Random() * teile.Count)];
+        if (was == Teil.Handschuh) g.Koerper.HandschuhWeg = true;
+        else g.Ausstattung.Verliere(was == Teil.Hammer ? Teil.Felssicherung : was);       // ohne Hammer lassen sich die Haken nicht mehr schlagen
     }
 
     private void Hinterlasse(Stelle st, Vorgehen wie, Versuchsplan plan, double teil)
@@ -336,11 +367,11 @@ public sealed partial class Unterwegs
             if (tief > Schneestufe.Keiner) { imSchnee += l; if (spurDa) fertig += l; }
         }
         var haupt = (Schneestufe)Array.IndexOf(tiefe, tiefe.Max()); bool inSpur = imSchnee > 0 && fertig * 2 >= imSchnee;
-        var r = new Stueck[a.Leute.Count];
+        var r = new Stueck[a.Leute.Count]; var stuetzt = plan is null && art is null ? Stuetzen(a.Leute, st) : null;
         for (int i = 0; i < r.Length; i++)
         {
             var g = a.Leute[i]; var k = plan?.Leute[i]; bool gesichert = plan is not null && !wie.AmFixseil && Art(a.Leute, wie) == Seilart.Gesichert;
-            double last = k?.LastAnteil ?? Rechnung.LastAnteil(g, st, a.Tag, a.Uhr);
+            double last = k?.LastAnteil ?? Rechnung.LastAnteil(g, st, a.Tag, a.Uhr); if (stuetzt?[i] == 2) last = Math.Max(1, last);
             var was = art ?? (st.Klettern ? wie.FixseilLegen && !k!.Vorn && Traegt(i) ? Stueckart.Sichern : Stueckart.Klettern : haupt > Schneestufe.Keiner && !inSpur ? Stueckart.Spuren : Stueckart.Gehen);
             r[i] = new Stueck
             {
@@ -349,7 +380,7 @@ public sealed partial class Unterwegs
                 LastKg = wie.Nachziehen && plan is not null ? 0 : g.LastKg, LastAnteil = last, Gesichert = gesichert, MitHaken = wie.MitHaken && plan is not null, AmFixseil = wie.AmFixseil && plan is not null,
                 Ziehen = gesichert && wie.Ziehen && r.Length > 1 && !Rechnung.Quergang(k!.Punkte.Feld) ? k.Vorn ? Ziehen.Zieht : Ziehen.WirdGezogen : Ziehen.Nein,
                 StehtStunden = was is Stueckart.Warten or Stueckart.Sichern ? stunden : gesichert || was == Stueckart.Abseilen ? stunden * _r.StehtAmStand(r.Length) : 0,
-                Fehlversuche = gescheitert?.Contains(i) == true ? 1 : 0, Unfaelle = a.Unfaelle[i],
+                Fehlversuche = gescheitert?.Contains(i) == true ? 1 : 0, Unfaelle = a.Unfaelle[i], Verloren = a.Verloren[i], WirdGestuetzt = stuetzt?[i] == 1, Stuetzt = stuetzt?[i] == 2,
             };
         }
         if (da && art is null)

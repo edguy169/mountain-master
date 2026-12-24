@@ -37,6 +37,12 @@ internal static class BewegungHilfe
         return new Geher(k, new Koerper(k, KoerperHilfe.Regeln), jahr is null ? null : Ausstattung.Neueste(jahr, Alles)) { KenntWeg = true };
     }
 
+    /// <summary>Alles wieder da und heil. Stürze machen das Seil schlecht, und manchmal fällt etwas herunter, das soll beim Zählen nicht stören.</summary>
+    public static void Heile(IEnumerable<Geher> leute, Weltjahr jahr)
+    {
+        foreach (var l in leute) { l.Koerper.HandschuhWeg = false; foreach (string t in Alles) if (l.Ausstattung[t] is not { Zustand: Geraetezustand.Gut } && jahr.Neuestes(t) is { } m) l.Ausstattung[t] = new Geraet(m) { Gekauft = jahr.Jahr }; }
+    }
+
     /// <summary>Eine erfundene Stelle an einem echten Feld.</summary>
     public static Stelle An(Gelaende g, int feld, double meter = 100, double? hoehenmeter = null) => new()
     { Nr = 0, Glieder = new[] { new Glied(feld, meter, hoehenmeter ?? meter) }, LaengeM = meter, Hoehenmeter = hoehenmeter ?? meter, Wert = Math.Max(g.Fels[feld], g.Eis[feld]), Gefahr = 0, Ort = -1, Minuten = 0 };

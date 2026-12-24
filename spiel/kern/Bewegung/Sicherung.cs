@@ -53,7 +53,7 @@ public sealed class Sicherung
         int f = st.Feld; double summe = gefuehlt ?? st.Summe;
         double zeit = summe >= S.LeichtAb ? S.Leicht : summe > S.SchwerBis ? S.Normal : S.Schwer;
         zeit /= vorn.Wagemut * (gang == Gangart.Schnell ? _r.Waghalsig : gang == Gangart.Vorsichtig ? _r.VorsichtigCharakter : 1);
-        var (haelt, minuten) = TeilHier(leute, f, tag);
+        var (haelt, minuten) = TeilHier(leute, f, tag, uhr);
         // Was schon steckt, hängt er zuerst ein, das dauert eine halbe Minute. In der übrigen Zeit legt er eigene
         bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null; var (anteil, alt) = Steckt(f, eigene, neuBohren, tag);
         int drin = Math.Min(JeSeillaenge(f, eigene, neuBohren), (int)Math.Floor(zeit / S.StecktMinuten + 1e-9)), n = minuten <= 0 ? 0 : (int)Math.Floor((zeit - drin * S.StecktMinuten) / minuten + 1e-9);
@@ -69,9 +69,9 @@ public sealed class Sicherung
     private (double Anteil, double Haelt) Steckt(int f, bool eigene, bool neuBohren, DateOnly tag) { var x = _s.Steckt(f, eigene, neuBohren); return (x.Anteil, x.Haelt * (_s.Festigkeit(f, tag) >= 2 && _s.Risse(f) != 4 ? S.BruechigMal : 1)); }
 
     /// <summary>Wie oft ein Teil hier hält und wie viele Minuten es dauert. Bei Fels mit Eis zählt der Anteil.</summary>
-    private (double Haelt, double Minuten) TeilHier(IReadOnlyList<Geher> leute, int f, DateOnly tag)
+    private (double Haelt, double Minuten) TeilHier(IReadOnlyList<Geher> leute, int f, DateOnly tag, double uhr)
     {
-        var g = _s.G; double an = g.Fels[f] == 0 ? 1 : g.Eis[f] == 0 ? 0 : g.AnteilEis[f] / 100.0;
+        var g = _s.G; double an = _s.Eisanteil(f, tag, uhr);
         double hf = 0, mf = 0, he = 0, me = 0;
         if (an < 1)
         {
@@ -79,7 +79,7 @@ public sealed class Sicherung
             if (riss == 4) (hf, mf) = (S.BohrhakenHaelt(_s.Jahr), S.BohrhakenMinuten);
             else if (Ausstattung.Beste(leute, Teil.Felssicherung) is { } fs) (hf, mf) = (HaeltFels(riss, _s.Festigkeit(f, tag), leute), fs.Werte.Minuten * S.RissDauer(riss));
         }
-        if (an > 0 && Ausstattung.Beste(leute, Teil.Eisgeraete) is { } eg) (he, me) = (eg.Werte.EisHaelt * (eg.Angeschlagen ? S.AngeschlagenMal : 1), S.EisMinuten(Math.Max(_s.Jahr, eg.Modell.KaufbarAb) is var j && eg.Modell.KaufbarAb < 1970 ? 1963 : j) * (_r.DuennesEis(g.Bausteine[g.Baustein[f]]) ? S.DuennesEis : 1));
+        if (an > 0 && Ausstattung.Beste(leute, Teil.Eisgeraete) is { } eg) (he, me) = (eg.Werte.EisHaelt * (eg.Angeschlagen ? S.AngeschlagenMal : 1) * (_s.EisIstWeich(f, tag, uhr) ? S.WeichesEisMal : 1), S.EisMinuten(Math.Max(_s.Jahr, eg.Modell.KaufbarAb) is var j && eg.Modell.KaufbarAb < 1970 ? 1963 : j) * (_r.DuennesEis(g.Bausteine[g.Baustein[f]]) ? S.DuennesEis : 1));
         // Hat jemand nur für eines von beiden Material, nimmt er das
         if (mf <= 0) return (he, me);
         if (me <= 0) return (hf, mf);
@@ -125,7 +125,7 @@ public sealed class Sicherung
     /// <summary>Fängt er sich im Firn selbst (P99)? Im weichen zur Hälfte, im harten kaum, in Fels und Eis nie.</summary>
     public double FaengtSich(Geher wer, int feld, DateOnly tag, double uhr)
     {
-        if (!_s.IstFirn(feld) || !wer.Ausstattung.Hat(Teil.Pickel) && !wer.Ausstattung.Hat(Teil.Eisgeraete)) return 0;
+        if (!_s.NochFirn(feld, tag, uhr) || !wer.Ausstattung.Hat(Teil.Pickel) && !wer.Ausstattung.Hat(Teil.Eisgeraete)) return 0;
         return Math.Clamp((_s.V.Schnee(tag, uhr).Weich(feld) ? S.FaengtWeich : S.FaengtHart) + Math.Max(0, wer.Koennen(Faehigkeit.Eis) - 5) * S.FaengtJePunkt, 0, 1);
     }
 
@@ -133,19 +133,19 @@ public sealed class Sicherung
     public Sturzausgang FaelltGleichzeitig(IReadOnlyList<Geher> leute, Geher faellt, Geher haelt, int f, DateOnly tag, double uhr)
     {
         var seil = Ausstattung.Beste(leute, Teil.Seil)!;
-        double selbst = FaengtSich(faellt, f, tag, uhr), p;
+        double selbst = FaengtSich(faellt, f, tag, uhr), p; bool firn = _s.NochFirn(f, tag, uhr);
         if (_s.Felsgrat(f)) p = S.Felsgrat;
         else if (_s.Firngrat(f)) p = S.Firngrat;
-        else if (_s.IstFirn(f)) p = _s.V.Schnee(tag, uhr).Weich(f) ? Math.Clamp((S.FirnVon + S.FirnBis) / 2 + (haelt.Koennen(Faehigkeit.Eis) - 5) * S.FirnJePunkt, S.FirnVon, S.FirnBis) : S.Hart;
+        else if (firn) p = _s.V.Schnee(tag, uhr).Weich(f) ? Math.Clamp((S.FirnVon + S.FirnBis) / 2 + (haelt.Koennen(Faehigkeit.Eis) - 5) * S.FirnJePunkt, S.FirnVon, S.FirnBis) : S.Hart;
         else
         {
-            var (h, min) = TeilHier(leute, f, tag); bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null, drin = JeSeillaenge(f, eigene) >= S.SeillaengeM / S.TeilJeM;
+            var (h, min) = TeilHier(leute, f, tag, uhr); bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null, drin = JeSeillaenge(f, eigene) >= S.SeillaengeM / S.TeilJeM;
             if (drin) h = Math.Max(_s.Risse(f) == 4 ? 0 : h, Steckt(f, eigene, false, tag).Haelt);
-            if (!drin && (min <= 0 || _s.Risse(f) == 4)) p = _s.IstEis(f) ? S.Hart : S.Glatt;
+            if (!drin && (min <= 0 || _s.Risse(f) == 4)) p = _s.IstEis(f) || _s.IstFirn(f) ? S.Hart : S.Glatt;
             else return Faellt(new Zwischensicherung((int)(S.SeillaengeM / S.TeilJeM), h, S.Glatt, 0), seil, 0, false);
         }
         // Im Firn rutscht er, bis das Seil hält, am Fels ist es ein gehaltener Sturz
-        var gehalten = _s.IstFirn(f) || _s.Firngrat(f) ? Sturzausgang.Nichts : Faellt(new Zwischensicherung(0, 0, 1, 0), seil, 0);
+        var gehalten = firn || _s.Firngrat(f) ? Sturzausgang.Nichts : Faellt(new Zwischensicherung(0, 0, 1, 0), seil, 0);
         return Sturzausgang.Nichts.Mal(selbst).Und(gehalten.Mal((1 - selbst) * p)).Und(Sturzausgang.NurAbsturz.Mal((1 - selbst) * (1 - p)));
     }
 

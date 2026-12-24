@@ -29,6 +29,14 @@ public sealed class Bewegungsregeln
     public double AbkletternPunkte { get; }
     public double AbkletternZeit { get; }
     public double ZuDrittMal { get; }
+    public Eisanteilregeln Eisanteil { get; }
+    /// <summary>Wer gestützt wird und wer ihn hält, brauchen so viel länger (P322).</summary>
+    public double GestuetztZeit { get; }
+    /// <summary>So oft geht nach einem Fehlversuch etwas verloren (P125), und mit tauben Fingern.</summary>
+    public double Verliert { get; }
+    public double VerliertTaub { get; }
+    /// <summary>Bis zu diesem Jahr braucht das Material zum Sichern im Fels einen Hammer.</summary>
+    public int HammerBis { get; }
     public double FehlversuchStunden { get; }
     public double ZiehenStunden { get; }
     public double UmstellenStunden { get; }
@@ -95,7 +103,8 @@ public sealed class Bewegungsregeln
         _minuten = new[] { L(k, "ohne_seil"), L(k, "gleichzeitig"), L(k, "gesichert") };
         _summeZeit = Tab(k.GetProperty("summe_zeit")); _jahr = new Stufen(k.GetProperty("jahr_mal")); EisgeraeteAb = (int)Z(k, "eisgeraete_ab_wert");
         AbkletternPunkte = Z(k.GetProperty("abklettern"), "punkte"); AbkletternZeit = Z(k.GetProperty("abklettern"), "zeit"); ZuDrittMal = Z(k, "zu_dritt_mal");
-        FehlversuchStunden = Z(k, "fehlversuch_minuten") / 60; ZiehenStunden = Z(k, "ziehen_minuten") / 60; UmstellenStunden = Z(k, "umstellen_minuten") / 60;
+        var vl = k.GetProperty("verliert"); (Verliert, VerliertTaub, HammerBis) = (Z(vl, "chance"), Z(vl, "taub"), (int)Z(vl, "hammer_bis_jahr"));
+        GestuetztZeit = Z(k, "gestuetzt_zeit_mal"); FehlversuchStunden = Z(k, "fehlversuch_minuten") / 60; ZiehenStunden = Z(k, "ziehen_minuten") / 60; UmstellenStunden = Z(k, "umstellen_minuten") / 60;
         _steht2 = Z(k.GetProperty("steht_am_stand"), "2"); _steht3 = Z(k.GetProperty("steht_am_stand"), "3");
         MischFels = (Z(k.GetProperty("mischung_fels"), "fels"), Z(k.GetProperty("mischung_fels"), "ausdauer")); MischEis = (Z(k.GetProperty("mischung_eis"), "eis"), Z(k.GetProperty("mischung_eis"), "ausdauer"));
 
@@ -119,7 +128,7 @@ public sealed class Bewegungsregeln
         Punkte = new Punktwerte(d.GetProperty("punkte"), Z(l, "schwer_punkte"));
         Haken = new Hakenregeln(d.GetProperty("mit_haken"));
         Sichern = new Sicherungsregeln(d.GetProperty("sicherung"), d.GetProperty("gleichzeitig"), d.GetProperty("sturz_im_firn"));
-        Abseilen = new Abseilregeln(d.GetProperty("abseilen")); Fixseil = new Fixseilregeln(d.GetProperty("fixseil")); Etappen = new Etappenregeln(d.GetProperty("etappen")); Nass = new Nassregeln(d.GetProperty("nass"));
+        Abseilen = new Abseilregeln(d.GetProperty("abseilen")); Fixseil = new Fixseilregeln(d.GetProperty("fixseil")); Etappen = new Etappenregeln(d.GetProperty("etappen")); Nass = new Nassregeln(d.GetProperty("nass")); Eisanteil = new Eisanteilregeln(d.GetProperty("eisanteil"));
         BlitzJeStunde = Z(d.GetProperty("blitz"), "je_stunde"); BlitzTot = Z(d.GetProperty("blitz"), "tot"); FesterSchneeBisGrad = Z(d.GetProperty("fester_schnee"), "hoechstens_grad");
 
         var z = d.GetProperty("ausruestung_zeit");
@@ -246,7 +255,8 @@ public sealed class Kurve
 /// <summary>Was beim Klettern an Punkten dazukommt und abgeht.</summary>
 public sealed class Punktwerte
 {
-    public readonly double Sturm, Dunkel, DunkelBekannt, EinuebenBis6, EinuebenMax, Nass, Vereist, VereistOhneEisen, Bruechig, KlammeFinger, GrosseKaelte, EisWeich, EisDuenn, NeuschneeAufEis, GuteStufen, SchneeWeich, Bruchharsch, BruchharschStunden, SteigeisenAb, LastSchwer, OhneSteigeisen, OhnePickel, Angeschlagen;
+    public readonly double Sturm, Dunkel, DunkelBekannt, EinuebenBis6, EinuebenMax, Nass, Vereist, VereistOhneEisen, Bruechig, KlammeFinger, GrosseKaelte, EisWeich, EisDuenn, NeuschneeAufEis, GuteStufen, SchneeWeich, Bruchharsch, BruchharschStunden, SteigeisenAb, LastSchwer, OhneSteigeisen, OhnePickel, Angeschlagen, TeilFehlt, Notbehelf, NotbehelfAb, FirnGriffig, BlankeisStattFirn, Flash;
+    private readonly Tabelle _geuebt;
     private readonly Tabelle _eisKalt;
     private readonly double _eisKaltAb;
     private readonly double[] _eisOhne;
@@ -256,11 +266,14 @@ public sealed class Punktwerte
         Sturm = Z("sturm"); Dunkel = Z("dunkel"); DunkelBekannt = Z("dunkel_bekannt_oder_firn"); EinuebenBis6 = Z("einueben_bis_grad_6"); EinuebenMax = Z("einueben_hoechstens"); Nass = Z("fels_nass");
         Vereist = Z("fels_vereist"); VereistOhneEisen = Z("fels_vereist_ohne_eisen"); Bruechig = Z("fels_bruechig"); KlammeFinger = Z("klamme_finger"); GrosseKaelte = Z("grosse_kaelte_grad"); EisWeich = Z("eis_weich"); EisDuenn = Z("eis_duenn");
         NeuschneeAufEis = Z("neuschnee_auf_eis"); GuteStufen = Z("gute_stufen"); SchneeWeich = Z("schnee_weich"); Bruchharsch = Z("bruchharsch"); BruchharschStunden = Z("bruchharsch_stunden"); SteigeisenAb = Z("steigeisen_ab_grad"); LastSchwer = lastSchwer; OhneSteigeisen = Z("ohne_steigeisen"); OhnePickel = Z("ohne_pickel"); Angeschlagen = Z("angeschlagen");
+        TeilFehlt = Z("teil_fehlt"); Notbehelf = Z("notbehelf"); NotbehelfAb = Z("notbehelf_ab_ueberleben"); FirnGriffig = Z("firn_griffig"); BlankeisStattFirn = Z("blankeis_statt_firn"); Flash = Bewegungsregeln.Z(d.GetProperty("einueben"), "flash"); _geuebt = new Tabelle(d.GetProperty("einueben").GetProperty("tage"));
         var e = d.GetProperty("eis_sehr_kalt").EnumerateArray().Select(x => (X: x[0].GetDouble(), Y: x[1].GetDouble())).OrderBy(x => x.X).ToArray();
         _eisKalt = new Tabelle(e.Select(x => x.X).ToArray(), e.Select(x => x.Y).ToArray()); _eisKaltAb = e[^1].X; _eisOhne = Bewegungsregeln.L(d, "eis_ohne_geraete_ab_5");
     }
-    /// <summary>Punkte weniger im Eis ab Wert 5, wenn jemand gar keine Eisgeräte dabeihat.</summary>
-    public double EisOhneGeraete(int wert) => wert < 5 ? 0 : _eisOhne[Math.Min(wert, 7) - 5] + OhnePickel;
+    /// <summary>Punkte, weil man diese Route kennt oder eingeübt hat (P71), noch ohne die Grenze bei leichten Stellen.</summary>
+    public double Geuebt(Einuebung e) => e.Tage >= 1 ? _geuebt[e.Tage] : e.Geklettert ? _geuebt[1] : e.VonAnderen ? Flash : 0;
+    /// <summary>Punkte weniger im Eis ab Wert 5 ohne Eisgeräte, wie mit geraden. Dass ein wichtiges Teil fehlt, kommt noch dazu.</summary>
+    public double EisOhneGeraete(int wert) => wert < 5 ? 0 : _eisOhne[Math.Min(wert, 7) - 5];
     public double EisKalt(double grad) => grad > _eisKaltAb ? 0 : _eisKalt[grad];
 }
 
@@ -282,7 +295,7 @@ public sealed class Hakenregeln
 
 public sealed class Sicherungsregeln
 {
-    public readonly double SeillaengeM, Leicht, Normal, Schwer, LeichtAb, SchwerBis, DuennesEis, BohrhakenMinuten, StecktMinuten, BruechigMal, AngeschlagenMal, JeAusgerissen, KraftJePunkt, KraftAb, SeilReisst, SeilLeidet;
+    public readonly double SeillaengeM, Leicht, Normal, Schwer, LeichtAb, SchwerBis, DuennesEis, BohrhakenMinuten, StecktMinuten, BruechigMal, WeichesEisMal, AngeschlagenMal, JeAusgerissen, KraftJePunkt, KraftAb, SeilReisst, SeilLeidet;
     public readonly int StandTeile;
     public readonly double Felsgrat, Firngrat, FirnJePunkt, Hart, Glatt, TeilJeM, FirnVon, FirnBis, FaengtWeich, FaengtHart, FaengtJePunkt;
     private readonly double[] _riss;
@@ -292,7 +305,7 @@ public sealed class Sicherungsregeln
     {
         double Z(string n) => Bewegungsregeln.Z(s, n);
         SeillaengeM = Z("seillaenge_m"); Leicht = Z("minuten_leicht"); Normal = Z("minuten_normal"); Schwer = Z("minuten_schwer"); LeichtAb = Z("leicht_ab_summe"); SchwerBis = Z("schwer_bis_summe"); DuennesEis = Z("duennes_eis_dauer_mal");
-        BohrhakenMinuten = Z("bohrhaken_minuten"); StecktMinuten = Z("steckt_minuten"); BruechigMal = Z("bruechig_haelt_mal"); AngeschlagenMal = Z("angeschlagen_haelt_mal"); JeAusgerissen = Z("je_ausgerissenes_mal"); StandTeile = (int)Z("stand_teile");
+        BohrhakenMinuten = Z("bohrhaken_minuten"); StecktMinuten = Z("steckt_minuten"); BruechigMal = Z("bruechig_haelt_mal"); WeichesEisMal = Z("weiches_eis_haelt_mal"); AngeschlagenMal = Z("angeschlagen_haelt_mal"); JeAusgerissen = Z("je_ausgerissenes_mal"); StandTeile = (int)Z("stand_teile");
         KraftJePunkt = Z("kraft_haelt_je_punkt"); KraftAb = Z("kraft_ab"); SeilReisst = Z("seil_reisst_angeschlagen"); SeilLeidet = Z("seil_leidet");
         _riss = Bewegungsregeln.L(s, "riss_dauer_mal"); _eisen = new Stufen(s.GetProperty("eisen_minuten")); _bohr = new Stufen(s.GetProperty("bohrhaken_haelt"));
         _ohneAngabe = s.GetProperty("risse_ohne_angabe").EnumerateObject().Where(p => p.Value.ValueKind == JsonValueKind.Number).ToDictionary(p => p.Name, p => p.Value.GetInt32(), StringComparer.Ordinal);
@@ -351,4 +364,19 @@ public sealed class Nassregeln
         double Z(string n) => Bewegungsregeln.Z(d, n);
         Schauer = Z("schauer_stunden"); Dauerregen = Z("dauerregen_stunden"); WolkenMal = Z("wolken_mal"); Vereist = Z("vereist_stunden"); DauerregenAb = (int)Z("dauerregen_ab_schritten"); RueckblickTage = (int)Z("rueckblick_tage");
     }
+}
+
+/// <summary>Wie sich der Anteil Eis eines Felds mit Fels und Eis im Jahr verschiebt (P97).</summary>
+public sealed class Eisanteilregeln
+{
+    public readonly double WinterDazu, WinterUnter, Sommer, TrockenUeber, KeinsUnter;
+    public readonly int Tage, TrockenTage;
+    internal Eisanteilregeln(JsonElement d)
+    {
+        double Z(string n) => Bewegungsregeln.Z(d, n);
+        WinterDazu = Z("winter_dazu"); WinterUnter = Z("winter_unter_grad"); Sommer = Z("sommer_grad"); TrockenUeber = Z("trocken_ueber_grad"); KeinsUnter = Z("keins_unter"); Tage = (int)Z("tage"); TrockenTage = (int)Z("trocken_tage");
+    }
+    /// <summary>Von 1 (voller Winter) über 0 (wie in der Karte) bis -1 (warm und trocken).</summary>
+    public double Lage(double mittel, bool trocken) => mittel < Sommer ? Math.Min(1, (Sommer - mittel) / (Sommer - WinterUnter)) : trocken ? -Math.Min(1, (mittel - Sommer) / (TrockenUeber - Sommer)) : 0;
+    public double Anteil(double karte, double lage) { double a = lage >= 0 ? karte + lage * (1 - karte) * WinterDazu : karte * (1 + lage); return a < KeinsUnter ? 0 : a; }
 }
