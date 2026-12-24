@@ -30,6 +30,28 @@ public sealed partial class Spielkern
         return k;
     }
 
+    /// <summary>Alle wieder gesund und ausgeruht, für eine neue einzelne Tour mit denselben Leuten.</summary>
+    public void VergissKoerper() => _koerper.Clear();
+
+    /// <summary>
+    /// Trägt das Ergebnis einer Bewegung in die Körper ein: Energie, Kälte, Flasche und Verletzungen. Temperatur und Wind kommen aus dem Wetter der Welt, für die Mitte des Stücks.
+    /// </summary>
+    /// <param name="leute">Dieselben wie bei der Bewegung, für den Helm.</param>
+    public List<Koerpermeldung> TrageEin(Bewegung.Ergebnis ergebnis, IReadOnlyList<Bewegung.Geher> leute)
+    {
+        var welt = Welt ?? throw new InvalidOperationException("Erst eine Welt bauen");
+        var m = new List<Koerpermeldung>();
+        foreach (var s in ergebnis.Stuecke)
+        {
+            Bewegung.Geher? g = null;
+            foreach (var x in leute) if (x.Wer.Nummer == s.Kletterer) g = x;
+            var (tag, uhr) = MountainMaster.Kern.Bewegung.Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2);
+            var helm = g?.Ausstattung[Bewegung.Teil.Helm];
+            Koerperregeln.Bewege(g?.Koerper ?? Koerper(s.Kletterer), s, Umgebung.Aus(welt.Wetter, welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), Wuerfel, m, helm is not null, helm?.Angeschlagen ?? false);
+        }
+        return m;
+    }
+
     private void SpeichereKoerper(JsonObject stand)
     {
         var o = new JsonObject();
