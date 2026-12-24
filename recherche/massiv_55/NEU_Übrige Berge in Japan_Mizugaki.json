@@ -1,0 +1,1159 @@
+{
+ "ziel": "NEU|Übrige Berge in Japan|Mizugaki",
+ "name": "Mizugaki",
+ "hoehe": 2230,
+ "lat": 35.89333,
+ "lon": 138.59194,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Biotitgranit",
+   "fest": "fest",
+   "quelle": "https://yamahack.com/2900"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mizugaki",
+   "lat": 35.89333,
+   "lon": 138.59194,
+   "z": 2230,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=350"
+  },
+  {
+   "art": "huette",
+   "name": "Fujimidaira Hütte",
+   "lat": 35.875,
+   "lon": 138.5952,
+   "z": 1810,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+  },
+  {
+   "art": "markant",
+   "name": "Oyasuri Felsnadel",
+   "lat": 35.8922,
+   "lon": 138.5919,
+   "z": 2145,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yamareco.com/modules/yamareco/detail-979341.html"
+  },
+  {
+   "art": "markant",
+   "name": "Elfgesichter Fels (十一面岩)",
+   "lat": 35.895,
+   "lon": 138.5875,
+   "z": 2040,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/"
+  },
+  {
+   "art": "markant",
+   "name": "Omen Wand (大面岩)",
+   "lat": 35.8925,
+   "lon": 138.5868,
+   "z": 1945,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MIZUGAKI_FUJIMIDAIRA_WEG",
+   "name": "Weg über Fujimidaira (富士見平コース)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mizugaki Sanso",
+     "lat": 35.8703,
+     "lon": 138.59,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujimidaira Hütte",
+     "lat": 35.875,
+     "lon": 138.5952,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bach Amatorigawa mit Momotaro Stein",
+     "lat": 35.885,
+     "lon": 138.5915,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "unter dem Feilenfelsen",
+     "lat": 35.8917,
+     "lon": 138.5928,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mizugaki",
+     "lat": 35.89333,
+     "lon": 138.59194,
+     "z": 2230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zur Hütte",
+     "von_z": 1520,
+     "bis_z": 1810,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    },
+    {
+     "name": "Ebener Weg und Abstieg zum Bach",
+     "von_z": 1810,
+     "bis_z": 1780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    },
+    {
+     "name": "Steiler Weg zwischen großen Granitblöcken",
+     "von_z": 1780,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=350"
+    },
+    {
+     "name": "Blockfels mit Seilen und Ketten zum Gipfel",
+     "von_z": 2060,
+     "bis_z": 2230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=42338",
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=350"
+   ],
+   "offen": "Alter Verehrungsberg, ein Jahr gibt es nicht. Dass der Weg in dieser Form vor 1963 bestand, ist angenommen. Zwischen Hütte und Bach geht es kurz runter. Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 富士見平小屋 登山道 天鳥川 桃太郎岩 標高 瑞牆山荘 歴史 開設"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über Fujimidaira)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mizugaki Sanso",
+     "lat": 35.8703,
+     "lon": 138.59,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujimidaira Hütte",
+     "lat": 35.875,
+     "lon": 138.5952,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bach Amatorigawa mit Momotaro Stein",
+     "lat": 35.885,
+     "lon": 138.5915,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "unter dem Feilenfelsen",
+     "lat": 35.8917,
+     "lon": 138.5928,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mizugaki",
+     "lat": 35.89333,
+     "lon": 138.59194,
+     "z": 2230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zur Hütte",
+     "von_z": 1520,
+     "bis_z": 1810,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    },
+    {
+     "name": "Ebener Weg und Abstieg zum Bach",
+     "von_z": 1810,
+     "bis_z": 1780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    },
+    {
+     "name": "Steiler Weg zwischen großen Granitblöcken",
+     "von_z": 1780,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=350"
+    },
+    {
+     "name": "Blockfels mit Seilen und Ketten zum Gipfel",
+     "von_z": 2060,
+     "bis_z": 2230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=350"
+   ],
+   "offen": "Gleiche Linie wie der Weg über Fujimidaira. Es geht kurz runter.",
+   "gesucht": [
+    "瑞牆山 富士見平小屋 登山道 天鳥川 桃太郎岩 標高 瑞牆山荘 歴史 開設",
+    "瑞牆山 クライミング 開拓史 十一面岩 大面岩 大ヤスリ岩 初登 1960年代 ルート 年"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_MIZUGAKI_FUJIMIDAIRA_WEG",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_ABSTIEG",
+   "name": "Abstieg über Fujimidaira",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mizugaki Sanso",
+     "lat": 35.8703,
+     "lon": 138.59,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujimidaira Hütte",
+     "lat": 35.875,
+     "lon": 138.5952,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bach Amatorigawa mit Momotaro Stein",
+     "lat": 35.885,
+     "lon": 138.5915,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "unter dem Feilenfelsen",
+     "lat": 35.8917,
+     "lon": 138.5928,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mizugaki",
+     "lat": 35.89333,
+     "lon": 138.59194,
+     "z": 2230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zur Hütte",
+     "von_z": 1520,
+     "bis_z": 1810,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    },
+    {
+     "name": "Ebener Weg und Abstieg zum Bach",
+     "von_z": 1810,
+     "bis_z": 1780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    },
+    {
+     "name": "Steiler Weg zwischen großen Granitblöcken",
+     "von_z": 1780,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=350"
+    },
+    {
+     "name": "Blockfels mit Seilen und Ketten zum Gipfel",
+     "von_z": 2060,
+     "bis_z": 2230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=42338"
+   ],
+   "offen": "Gleiche Linie wie der Aufstieg. Wegpunkte in Aufstiegsrichtung, es geht kurz runter.",
+   "gesucht": [
+    "瑞牆山 富士見平小屋 登山道 天鳥川 桃太郎岩 標高 瑞牆山荘 歴史 開設"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_MIZUGAKI_FUJIMIDAIRA_WEG",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_OYASURI_HIGHPEAK",
+   "name": "Oyasuri Fels, Highpeak Route (大ヤスリ岩ハイピークルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": [
+    "東京ハイピーク・クラブ"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 A1",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Feilenfels Einstieg im Kamin",
+     "lat": 35.8918,
+     "lon": 138.5924,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feilenfels Ende der ersten Länge",
+     "lat": 35.8919,
+     "lon": 138.5922,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feilenfels große Terrasse",
+     "lat": 35.892,
+     "lon": 138.5921,
+     "z": 2115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Feilenfels Spitze des Oyasuri",
+     "lat": 35.8922,
+     "lon": 138.5919,
+     "z": 2145,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Kamin mit Quergang",
+     "von_z": 2050,
+     "bis_z": 2085,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://dakekanba-club.com/2002/10/post_205.php"
+    },
+    {
+     "name": "Kurzer Weg auf die Terrasse",
+     "von_z": 2085,
+     "bis_z": 2115,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://dakekanba-club.com/2002/10/post_205.php"
+    },
+    {
+     "name": "Bohrhakenleiter auf die Spitze",
+     "von_z": 2115,
+     "bis_z": 2145,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://dakekanba-club.com/2002/10/post_205.php"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/",
+    "https://www.yamareco.com/modules/yamareco/detail-979341.html",
+    "http://dakekanba-club.com/2002/10/post_205.php"
+   ],
+   "offen": "Erste Kletterroute am Mizugaki, 20. März 1970. Ein Führer nennt 105 m und 5.9 A1. Längen der Seillängen aus einem Bericht, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 クライミング 開拓史 十一面岩 大面岩 大ヤスリ岩 初登 1960年代 ルート 年"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_OMEN_LINKER_GRAT",
+   "name": "Omen Wand, Linker Grat (大面岩左稜線)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Omen Wandfuß",
+     "lat": 35.8919,
+     "lon": 138.5856,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omen erster Gratstand",
+     "lat": 35.8921,
+     "lon": 138.586,
+     "z": 1845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omen Schlüsselwand",
+     "lat": 35.8923,
+     "lon": 138.5864,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omen Reibungsplatte",
+     "lat": 35.8925,
+     "lon": 138.5868,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Omen Gipfel des Omen",
+     "lat": 35.8928,
+     "lon": 138.5873,
+     "z": 2000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moosige Platte, Gratplatte und Baumkletterei",
+     "von_z": 1800,
+     "bis_z": 1845,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.dimountainphotos.com/entry/mizugaki-ohzurasaryousen"
+    },
+    {
+     "name": "Luftige Querung und Bohrhakenwand",
+     "von_z": 1845,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.dimountainphotos.com/entry/mizugaki-ohzurasaryousen"
+    },
+    {
+     "name": "Platte an der rechten Kante und Querung",
+     "von_z": 1900,
+     "bis_z": 1945,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.dimountainphotos.com/entry/mizugaki-ohzurasaryousen"
+    },
+    {
+     "name": "Wald, Riss zwischen zwei Wänden und Ausstieg",
+     "von_z": 1945,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.dimountainphotos.com/entry/mizugaki-ohzurasaryousen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.dimountainphotos.com/entry/mizugaki-ohzurasaryousen",
+    "https://www.yamareco.com/modules/yamareco/detail-8075505.html"
+   ],
+   "offen": "10 Seillängen, rund 245 m, schwerste Stelle 5.10c. Jahr und Erstbegeher nicht gefunden. Die ersten Linien am Fels entstanden um 1975, also sicher nach Spielbeginn. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 大面岩 左稜線 カンマンボロン 左岩稜 小川山 1975年 初登 十一面岩正面壁ルート"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_BELLE_JOUEUSE",
+   "name": "Elfgesichter Stirnwand, Belle Joueuse (ベルジュエール)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11b",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Belle Joueuse Einstieg unter dem Dach",
+     "lat": 35.8954,
+     "lon": 138.5866,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Joueuse Ecken",
+     "lat": 35.8952,
+     "lon": 138.5869,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Joueuse große Schuppe",
+     "lat": 35.895,
+     "lon": 138.5872,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Joueuse Band",
+     "lat": 35.8949,
+     "lon": 138.5875,
+     "z": 2005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Joueuse oberer Eckriss",
+     "lat": 35.8947,
+     "lon": 138.5878,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belle Joueuse Gipfelgrat",
+     "lat": 35.8945,
+     "lon": 138.5882,
+     "z": 2090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand, Dach und Platte",
+     "von_z": 1870,
+     "bis_z": 1925,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/berujuel/"
+    },
+    {
+     "name": "Ecke und Eckriss",
+     "von_z": 1925,
+     "bis_z": 1970,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/berujuel/"
+    },
+    {
+     "name": "Schuppenriss und Kamin",
+     "von_z": 1970,
+     "bis_z": 2005,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/berujuel/"
+    },
+    {
+     "name": "Band und gerader Riss",
+     "von_z": 2005,
+     "bis_z": 2045,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/berujuel/"
+    },
+    {
+     "name": "Felsgrat mit einer schweren Stelle",
+     "von_z": 2045,
+     "bis_z": 2090,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/berujuel/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kyokarakimiwa.com/berujuel/",
+    "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/",
+    "https://www.akatsuki-climbing.com/%E3%83%AB%E3%83%BC%E3%83%88%E7%B4%B9%E4%BB%8B%E7%91%9E%E7%89%86/"
+   ],
+   "offen": "10 Seillängen, rund 300 m, 5.11b. Eine Quelle nennt 1983, eine andere nur Anfang der 1980er Jahre. Erstbegeher nicht gefunden. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 十一面岩 ベルジュエール 末端壁 春うらら 調和の幻想 ピッチ グレード 初登者 ルート解説"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_CHOWA_NO_GENSO",
+   "name": "Endwand, Chowa no Genso (調和の幻想)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Harmonie rechter Wandfuß",
+     "lat": 35.8959,
+     "lon": 138.58515,
+     "z": 1785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Harmonie Querband",
+     "lat": 35.89575,
+     "lon": 138.58535,
+     "z": 1835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Harmonie Kante",
+     "lat": 35.89565,
+     "lon": 138.5855,
+     "z": 1865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Harmonie Ausstieg",
+     "lat": 35.89555,
+     "lon": 138.58565,
+     "z": 1900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss und Handriss",
+     "von_z": 1785,
+     "bis_z": 1835,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tagajo.org/report/%E7%91%9E%E7%89%86%E5%B1%B1%E5%8D%81%E4%B8%80%E9%9D%A2%E5%B2%A9%E6%9C%AB%E7%AB%AF%E5%A3%81%E3%80%80%E3%80%8C%E8%AA%BF%E5%92%8C%E3%81%AE%E5%B9%BB%E6%83%B3%E3%80%8D/"
+    },
+    {
+     "name": "Senkrechte Kante",
+     "von_z": 1835,
+     "bis_z": 1865,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tagajo.org/report/%E7%91%9E%E7%89%86%E5%B1%B1%E5%8D%81%E4%B8%80%E9%9D%A2%E5%B2%A9%E6%9C%AB%E7%AB%AF%E5%A3%81%E3%80%80%E3%80%8C%E8%AA%BF%E5%92%8C%E3%81%AE%E5%B9%BB%E6%83%B3%E3%80%8D/"
+    },
+    {
+     "name": "Kaminverschneidung und Platte",
+     "von_z": 1865,
+     "bis_z": 1900,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tagajo.org/report/%E7%91%9E%E7%89%86%E5%B1%B1%E5%8D%81%E4%B8%80%E9%9D%A2%E5%B2%A9%E6%9C%AB%E7%AB%AF%E5%A3%81%E3%80%80%E3%80%8C%E8%AA%BF%E5%92%8C%E3%81%AE%E5%B9%BB%E6%83%B3%E3%80%8D/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://kyokarakimiwa.com/chowanogenso/",
+    "https://tagajo.org/report/%E7%91%9E%E7%89%86%E5%B1%B1%E5%8D%81%E4%B8%80%E9%9D%A2%E5%B2%A9%E6%9C%AB%E7%AB%AF%E5%A3%81%E3%80%80%E3%80%8C%E8%AA%BF%E5%92%8C%E3%81%AE%E5%B9%BB%E6%83%B3%E3%80%8D/"
+   ],
+   "offen": "5 Seillängen, rund 150 m, 5.10a. Jahr und Erstbegeher nicht gefunden, die Wand wurde erst ab den 1970er Jahren erschlossen. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 十一面岩 ベルジュエール 末端壁 春うらら 調和の幻想 ピッチ グレード 初登者 ルート解説"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_HARU_URARA",
+   "name": "Endwand, Haru Urara (春うらら)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11b und 5.12a",
+   "grad_uiaa": "IX-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Haru Urara Wandfuß",
+     "lat": 35.89598,
+     "lon": 138.58495,
+     "z": 1785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haru Urara Stand",
+     "lat": 35.89585,
+     "lon": 138.58505,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haru Urara Ausstieg",
+     "lat": 35.89575,
+     "lon": 138.58515,
+     "z": 1845,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillänge, 5.11b",
+     "von_z": 1785,
+     "bis_z": 1815,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/"
+    },
+    {
+     "name": "Zweite Seillänge, 5.12a",
+     "von_z": 1815,
+     "bis_z": 1845,
+     "baustein": "Riss",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.climbing-net.com/iwaba_detail/%E7%91%9E%E7%89%86%E5%B1%B1/"
+   ],
+   "offen": "Freikletterfassung 1981 und 1984 durch 戸田直樹, erste Begehung davor nicht belegt. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 十一面岩 ベルジュエール 末端壁 春うらら 調和の幻想 ピッチ グレード 初登者 ルート解説"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MIZUGAKI_TSUBASA",
+   "name": "Elfgesichter Stirnwand, Flügelroute (翼ルート)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10b",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Flügelroute Einstieg am Schwalbendach",
+     "lat": 35.8957,
+     "lon": 138.5861,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flügelroute Wandmitte",
+     "lat": 35.8953,
+     "lon": 138.5867,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flügelroute Eckriss",
+     "lat": 35.8949,
+     "lon": 138.5874,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flügelroute Gipfel der Stirnwand",
+     "lat": 35.8946,
+     "lon": 138.5881,
+     "z": 2090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ecke, breiter Riss und kleines Dach",
+     "von_z": 1860,
+     "bis_z": 1960,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sato-alp.com/2021/06/"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 1960,
+     "bis_z": 2040,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sato-alp.com/2021/06/"
+    },
+    {
+     "name": "Schöner Eckriss und Ausstiegsplatte",
+     "von_z": 2040,
+     "bis_z": 2090,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sato-alp.com/2021/06/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sato-alp.com/2021/06/"
+   ],
+   "offen": "Erstbegehung 1979, Namen nicht genannt. 7 Seillängen und mehr, 5.10b. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "瑞牆山 クライミング 開拓史 十一面岩 大面岩 大ヤスリ岩 初登 1960年代 ルート 年"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Vor 1963 ist keine Kletterroute belegt, die Erschließung begann laut Quelle 1970. Die vielen weiteren Freikletterwege sind nicht erfasst."
+}
