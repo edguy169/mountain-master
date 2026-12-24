@@ -248,7 +248,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aguja Rafael Juárez (2450 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_RAFAEL_JUAREZ.json`
 - [x] El Mocho (1951 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_EL_MOCHO.json`
 - [x] Punta Herron (2750 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_PUNTA_HERRON.json`
-- [ ] Cerro Piergiorgio (2719 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_PIERGIORGIO.json`
+- [x] Cerro Piergiorgio (2719 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_PIERGIORGIO.json`
 - [ ] Aguja de la Silla (2938 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DE_LA_SILLA.json`
 - [ ] Cerro Pollone (2579 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_POLLONE.json`
 - [ ] Cerro Marconi Central (2401 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_MARCONI_CENTRAL.json`

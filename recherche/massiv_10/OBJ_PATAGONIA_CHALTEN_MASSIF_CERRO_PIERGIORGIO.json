@@ -1,0 +1,1744 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_PIERGIORGIO",
+ "name": "Cerro Piergiorgio",
+ "hoehe": 2719,
+ "lat": -49.25656,
+ "lon": -73.09444,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide), Gipfelaufbau mit Rauhreispilz",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cerro Piergiorgio",
+   "lat": -49.25656,
+   "lon": -73.09444,
+   "z": 2719,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+  },
+  {
+   "art": "lager",
+   "name": "Niponino (Basislager im Torre-Tal)",
+   "lat": -49.2985,
+   "lon": -73.064,
+   "z": 1000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand (Cara Este)",
+   "lat": -49.257,
+   "lon": -73.0865,
+   "z": 2370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwestwand am Glaciar Marconi",
+   "lat": -49.254,
+   "lon": -73.101,
+   "z": 1920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/greenpeace.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des rechten Pfeilers der Westwand",
+   "lat": -49.259,
+   "lon": -73.1,
+   "z": 2040,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/all.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Rinne links der Nordwestwand",
+   "lat": -49.2535,
+   "lon": -73.095,
+   "z": 2320,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen Cerro Pollone und Cerro Piergiorgio",
+   "lat": -49.255,
+   "lon": -73.0915,
+   "z": 2500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Gipfelpilzes (Ostgrat)",
+   "lat": -49.2565,
+   "lon": -73.0943,
+   "z": 2712,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2719 m in der Massivliste, Pataclimb und AAJ nennen ca. 2700 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Gipfel sind geschätzt. Der Fuß der Nordwestwand liegt mit 1920 m auf den rund 800 m Wandhöhe der AAJ Angabe, die Pfeilerfüße und der Fuß der Rinne ergeben sich aus den Routenlängen von 500 bis 600 m. Der Fuß der Ostwand liegt mit 2370 m auf den 350 m der Cara Este. Niponino hat dieselbe Höhe wie in den Dateien der Nachbarberge.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, die Abschnitte sind aus dem Gesamtgrad und den Angaben verteilt. Der Zustieg zu den Westwandrouten (Niponino über den Glaciar Marconi) ist nicht als Abschnitte aufgeführt. Ein Versuch von Copp 2002 an der Westwand (AAJ) hat keine Linie. Zu einer weiteren Neutour an der Ostwand rechts der Skvarca Route, die in einem Bericht angedeutet wird, steht kein Name. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_CARA_ESTE",
+   "name": "Cara Este (Skvarca Route, Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Jorge und Pedro Skvarca (Argentinien) am 17. Januar 1963 mit Mario Castellazzo, Serif Pasic, Carlos Porta und Eduardo Monelos, wenige Meter unter dem Gipfel umgekehrt; Versuch Insúa und Comesaña Februar 1962; erste vollständige Besteigung mit Gipfel Colin Haley und Rolando Garibotti am 23. Januar 2014 (AAJ, Saison 2013 bis 2014)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 70 Grad Schnee und Eis, 6a C1 M5 (Pataclimb)",
+   "grad_uiaa": "VI+, C1, M5",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Wegs zum Boquete",
+     "lat": -49.2773,
+     "lon": -73.0755,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.257,
+     "lon": -73.0865,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felslängen",
+     "lat": -49.25687,
+     "lon": -73.08878,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Quergangs",
+     "lat": -49.25667,
+     "lon": -73.09242,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -49.2566,
+     "lon": -73.09378,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Piergiorgio",
+     "lat": -49.25656,
+     "lon": -73.09444,
+     "z": 2719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Boquete",
+     "von_z": 1000,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostwand, zerklüftet",
+     "von_z": 1700,
+     "bis_z": 2370,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Gemäßigtes Eis im unteren Teil",
+     "von_z": 2370,
+     "bis_z": 2470,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Drei steile Felslängen mit Haken von früheren Begehungen",
+     "von_z": 2470,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Eis und Firn, die letzte Felslänge ist links über eine Eisrinne vermeidbar",
+     "von_z": 2540,
+     "bis_z": 2630,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Quergang nach links zum Fuß des Gipfelblocks",
+     "von_z": 2630,
+     "bis_z": 2690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Enger Kamin zum Gipfel nach 15 m Abseilen",
+     "von_z": 2690,
+     "bis_z": 2719,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://americanalpineclub.org/publications/aaj/aguja-volonqui-east-buttress-el-lobito-cerro-marconi-central-east-face-la-superwhillans-cerro-pier-giorgio-east-face-first-complete-ascents/"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/aguja-volonqui-east-buttress-el-lobito-cerro-marconi-central-east-face-la-superwhillans-cerro-pier-giorgio-east-face-first-complete-ascents/"
+   ],
+   "offen": "Zustieg von Niponino über den Boquete del Piergiorgio oder über den Paso Cuadrado und den Glaciar Fitz Roy Norte (Pataclimb), der Eintrag nimmt den Weg von Niponino. Die Seite nennt 350 m ohne Seillängen, die Aufteilung ist aus den Angaben verteilt (drei steile Felslängen mit 5, A1 und A1 oder 6a, mäßiges Eis, 80 m Quergang nach links, 15 m Abseilen in einen engen Kamin, nach 30 m Gipfel). Das 15 m Abseilen ist nicht als eigener Abschnitt aufgeführt. Die Höhen sind angesetzt. Die Skvarca Brüder drehten wenige Meter unter dem Gipfel um, ihren Höchstpunkt markierte ein Holzkeil, der Gipfel wurde nach AAJ erst 2014 erreicht. Kamin Variante Jon Griffith und Wil Sim 2010, Mathis und Schenk waren Ende 2013 nah dran. Das AAJ nennt die Besteiger 2014 erste vollständige Besteigung des Kamms mit Gipfel. Abstieg auf demselben Weg.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CERRO_PIERGIORGIO_GREENPEACE_WEST_FACE",
+   "name": "Greenpeace (Nordwestwand, rechts)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Mario Mànica und Renzo Vettori (Italien), 22. November 1985, bis zum Nadelturm Pilastro Fava südlich des Hauptgipfels, nicht auf den Gipfel; Versuch Ballerini und Valtolina Dezember 1984; Wiederholung Banderet und Maillefer Dezember 1985",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "800 m, 50 Grad, 6b A0 (Pataclimb)",
+   "grad_uiaa": "VII, A0",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand am Glaciar Marconi",
+     "lat": -49.254,
+     "lon": -73.101,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak Länge 9",
+     "lat": -49.2549,
+     "lon": -73.0987,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak Länge 14",
+     "lat": -49.2557,
+     "lon": -73.09665,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nadelturms",
+     "lat": -49.25631,
+     "lon": -73.09509,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilastro Fava",
+     "lat": -49.25644,
+     "lon": -73.09476,
+     "z": 2680,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wandhälfte, vier Fixseile über vier Tage",
+     "von_z": 1920,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/greenpeace.html"
+    },
+    {
+     "name": "Obere Wandhälfte, nasse und fragwürdige Kamine",
+     "von_z": 2300,
+     "bis_z": 2680,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/greenpeace.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/greenpeace.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://americanalpineclub.org/publications/aaj/aguja-volonqui-east-buttress-el-lobito-cerro-marconi-central-east-face-la-superwhillans-cerro-pier-giorgio-east-face-first-complete-ascents/"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/greenpeace.html"
+   ],
+   "offen": "Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Die Route endet am Pilastro Fava, einem Nadelturm unmittelbar südlich des Hauptgipfels, nicht auf dem Gipfel. Die Seite nennt keine Längen und Einzelgrade der Abschnitte, die Aufteilung und die Höhen sind angesetzt (800 m Länge ergeben rund 760 m Höhe). Biwaks auf dem Kopf der Längen 9 und 14 beim Aufstieg und auf 14 beim Abstieg, der Pilastro dei Trentini ist der Pfeiler. Abstieg auf derselben Route. Die Haken Angabe ist angesetzt, die Seite nennt nur A0.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_ALL_YOU_NEED_IS_LOVE",
+   "name": "All You Need Is Love (rechter Pfeiler der Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "David Autheman und Michel Bordet (Frankreich), 30. November 1999, bis rund 80 m unter dem Gipfel, dann Rückzug",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, A3 5+ (Pataclimb)",
+   "grad_uiaa": "VI, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Pfeilers der Westwand",
+     "lat": -49.259,
+     "lon": -73.1,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Plattenlängen",
+     "lat": -49.25846,
+     "lon": -73.09877,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Verschneidungsteils",
+     "lat": -49.25771,
+     "lon": -73.09705,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fixseilhöhe",
+     "lat": -49.25684,
+     "lon": -73.09509,
+     "z": 2640,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünf Längen auf kompakten Platten mit Hakenhilfe, Bohrhaken und Nieten",
+     "von_z": 2040,
+     "bis_z": 2190,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/all.html"
+    },
+    {
+     "name": "Verschneidung nach den Platten, bis zu den Fixseilen",
+     "von_z": 2190,
+     "bis_z": 2640,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/all.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/all.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/all.html"
+   ],
+   "offen": "Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Die Besteiger kamen mit Fixseilen bis rund 80 m unter den Gipfel und kehrten um. Belegt sind nur die zwei Teile (fünf Plattenlängen, dann Verschneidung). Die Quellen nennen keine Aufteilung der Grade, beide Teile tragen deshalb den Gesamtgrad A3 5+ (Stufe 8). Höhen und Haken Angabe sind angesetzt. Der Pfeiler liegt rechts in der Wand (Pataclimb). Abstieg über dieselbe Route.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_VIA_DEL_HERMANO",
+   "name": "Vía del Hermano (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Herve Barmasse und Christian Brenna (Italien) mit Hilfe von Mario Conti und Giovanni Ongaro, Februar 2008 (Fixseile 2007), Rückzug am Gipfelkamm",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "850 m, 29 Längen, 6b+ A3 (Pataclimb)",
+   "grad_uiaa": "VII+, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand am Glaciar Marconi",
+     "lat": -49.254,
+     "lon": -73.101,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Vía del Hermano",
+     "lat": -49.25522,
+     "lon": -73.09788,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der letzten Längen",
+     "lat": -49.25605,
+     "lon": -73.09575,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelkamm",
+     "lat": -49.25647,
+     "lon": -73.09468,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen, teils auf der Linie der Ferrari und Ragni Route",
+     "von_z": 1920,
+     "bis_z": 2150,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/via.html"
+    },
+    {
+     "name": "Platten mit rund 40 Hakenlöchern",
+     "von_z": 2150,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/via.html"
+    },
+    {
+     "name": "Verschneidungen und Risse in der oberen Wand",
+     "von_z": 2400,
+     "bis_z": 2600,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/via.html"
+    },
+    {
+     "name": "Obere Längen zum Gipfelkamm",
+     "von_z": 2600,
+     "bis_z": 2690,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/via.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/via.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/via.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+   ],
+   "offen": "Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Drei Längen der Linie von Ferrari und den Ragni di Lecco bleiben stehen, die Route hat rund 40 Hakenlöcher und sechs Fortschrittsbohrhaken. Die Besteiger erreichten den Gipfel nicht, sie kehrten am Gipfelkamm um. Die letzten fünf Längen der Route nutzten später die Besteiger der Gringos Locos 2025. Höhen und Aufteilung sind angesetzt (850 m Länge ergeben rund 770 m Höhe), die Seite nennt keine Einzelgrade je Länge. Abstieg über dieselbe Route.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ATTEMPT_CERRO_PIERGIORGIO_1995_GIORDANI_MASPES_NORTHWEST_FACE",
+   "name": "Versuch Giordani und Maspes 1995 (Nordwestwand)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Maurizio Giordani und Gian Luca Maspes (Italien) mit Helfern, Ende 1995; Maspes stieg 2006 mit Andreola, Astner, Barmasse und Parimbelli elf Längen wieder",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 Längen, rund 600 m, mehr als 60 Hakenzüge (Pataclimb)",
+   "grad_uiaa": "A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand am Glaciar Marconi",
+     "lat": -49.254,
+     "lon": -73.101,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte beim Versuch 1995",
+     "lat": -49.2549,
+     "lon": -73.0987,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt 1995",
+     "lat": -49.25586,
+     "lon": -73.09624,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Linie bis zum Höchstpunkt, mehr als 60 Hakenzüge",
+     "von_z": 1920,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/attempt.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/attempt.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://www.karpos-outdoor.com/AT/en/stories/patagonian-chronicles"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/attempt.html",
+    "Abruf https://www.karpos-outdoor.com/AT/en/stories/patagonian-chronicles"
+   ],
+   "offen": "Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Die Linie blieb rund 200 m unter dem Gipfelkamm stehen und wurde 2025 als Gringos Locos vollendet. Das erste Fixseil war nach Jahren zerschlissen. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad A2 (Stufe 7). Die Höhen sind angesetzt (rund 600 m Länge ergeben bis rund 2500 m Höhe), der Höchstpunkt liegt nach Pataclimb rund 200 m unter dem Kamm. Der alte Eintrag nennt den Versuch Nordwestwand.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_PEPE_RAYO",
+   "name": "Pepe Rayo (Nordwestwand, links)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Mauro Girardi, Lorenzo Nadali, Pietro dal Prá und Andrea Sarchi (Italien), Januar bis Februar 1996, bis zum Ostgrat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, 16 Längen, 7a A3+ (Pataclimb)",
+   "grad_uiaa": "VIII, A3+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Pfeilers der Westwand",
+     "lat": -49.259,
+     "lon": -73.1,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Pepe Rayo",
+     "lat": -49.25789,
+     "lon": -73.09746,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": -49.25713,
+     "lon": -73.09574,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": -49.2567,
+     "lon": -73.09476,
+     "z": 2680,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route zum Ostgrat, Bohrhaken nur an den Ständen",
+     "von_z": 2040,
+     "bis_z": 2680,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/pepe.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/pepe.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/pepe.html"
+   ],
+   "offen": "Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Die Route liegt ganz links in der Nordwestwand und führt zum Ostgrat. Ob der Gipfel erreicht wurde, sagt die Seite nicht, der Eintrag endet deshalb unter dem Gipfel. Der Name erinnert an José Luis Domeño Rayo, der am 30. Januar 1996 starb. Der Fuß liegt hier mit 2040 m nur gesetzt, damit die 600 m Länge zum Ostgrat auf rund 2680 m passen. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad 7a A3+ (Stufe 8). Abstieg über dieselbe Route.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_ESPERANDO_LA_CUMBRE",
+   "name": "Esperando la Cumbre (Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Maurizio Giordani und Gian Luca Maspes (Italien), 4. und 5. Dezember 1996, bis zum Fuß des Gipfelpilzes; Versuch Fava und Mengelle mit Barozzi und Aristarain 1963 an der oberen Hälfte",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 6a C1, 75 Grad (Pataclimb)",
+   "grad_uiaa": "VI+, C1",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Rinne links der Nordwestwand",
+     "lat": -49.2535,
+     "lon": -73.095,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfropfen im Couloir",
+     "lat": -49.25434,
+     "lon": -73.0948,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Cerro Pollone und Cerro Piergiorgio",
+     "lat": -49.255,
+     "lon": -73.0915,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Quergangs",
+     "lat": -49.25564,
+     "lon": -73.0945,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelpilzes (Ostgrat)",
+     "lat": -49.2565,
+     "lon": -73.0943,
+     "z": 2712,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Couloir Längen, Eis",
+     "von_z": 2320,
+     "bis_z": 2430,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+    },
+    {
+     "name": "Pfropfen im Couloir, mit Hakenhilfe",
+     "von_z": 2430,
+     "bis_z": 2500,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+    },
+    {
+     "name": "Quergang nach Süden zum kurzen Pfeiler",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+    },
+    {
+     "name": "Ostgrat bis zum Fuß des Gipfelpilzes",
+     "von_z": 2600,
+     "bis_z": 2712,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html"
+   ],
+   "offen": "Vier Längen im Couloir links der Nordwestwand (Hakenhilfe am Pfropfen), dann Quergang nach Süden von der Scharte zwischen Pollone und Piergiorgio zu einem kurzen Pfeiler und über den Ostgrat zum Fuß des Gipfelpilzes (rund 7 m), den die Besteiger als zu unsicher nicht kletterten. Wiederholer steigen von Osten über den Paso Cuadrado ein und lassen die ersten vier Längen aus, der Eintrag nimmt die Linie der Erstbegeher vom Couloir. Der Abstieg ging zurück zur Scharte und über den Glaciar Fitz Roy Norte zum Paso Cuadrado. Höhen und Aufteilung sind angesetzt (400 m Länge), der Zustieg zum Fuß des Couloirs ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_PILAR_CANINO",
+   "name": "Pilar Canino (Westwand, Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Katsutaka Yokoyama und Takaaki Nagato (Japan), Januar 2016, frei; vorher kamen Kauffman und Schaffer bis drei Längen unter das Ziel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "rund 500 m Höhe, 600 m Kletterlänge, 17 Längen, 7b (Pataclimb)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Pfeilers der Westwand",
+     "lat": -49.259,
+     "lon": -73.1,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": -49.2581,
+     "lon": -73.09795,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Offenwidth Längen",
+     "lat": -49.25735,
+     "lon": -73.09623,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": -49.2572,
+     "lon": -73.09591,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen, breite Risse",
+     "von_z": 2040,
+     "bis_z": 2290,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/canino.html"
+    },
+    {
+     "name": "Lange anhaltende Breitrisse",
+     "von_z": 2290,
+     "bis_z": 2500,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/canino.html"
+    },
+    {
+     "name": "Letzte Länge, Offenwidth am ganzen Körper",
+     "von_z": 2500,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/canino.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/canino.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/canino.html"
+   ],
+   "offen": "Die Route liegt auf der linken Seite des Pfeilers ganz rechts in der Westwand. Sie endet am Pfeilerkopf, nicht auf dem Gipfel, die Höhe des Pfeilerkopfs ist aus den 500 m Höhengewinn gesetzt und passt nicht sicher zu All You Need Is Love, die Seite nennt keinen Gipfel. Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Der Abstieg erfolgte über dieselbe Route, die Besteiger setzten beim Abseilen Sicherungen. Die Haken Angabe 1 gilt für die Absicherung mit eigenem Gerät. Die Aufteilung ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_SKULL_FUCK",
+   "name": "Skull Fuck (Westwand, Pfeiler rechts)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Pete Fasoldt und Jonathan Schaffer (USA), Januar 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m, 12 Längen, 6c+ (5.11b/c) (Pataclimb)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Pfeilers der Westwand",
+     "lat": -49.259,
+     "lon": -73.1,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": -49.2581,
+     "lon": -73.09795,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Längen",
+     "lat": -49.25742,
+     "lon": -73.0964,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": -49.2572,
+     "lon": -73.09591,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen ohne Offenwidth",
+     "von_z": 2040,
+     "bis_z": 2290,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/skull.html"
+    },
+    {
+     "name": "Obere Längen, Schlüssellänge 6c+",
+     "von_z": 2290,
+     "bis_z": 2540,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/skull.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/skull.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/skull.html"
+   ],
+   "offen": "Die Route liegt auf der rechten Seite desselben Pfeilers wie der Pilar Canino und hat keine Offenwidth Längen. Sie endet am Pfeilerkopf, nicht auf dem Gipfel, die Höhe ist aus den 500 m Länge gesetzt. Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. Abstieg per Abseilen über den Pilar Canino. Die Aufteilung und die Haken Angabe sind angesetzt, die Seite nennt keine Einzelgrade und nichts zu Bohrhaken.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_GRINGOS_LOCOS",
+   "name": "Gringos Locos (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2025,
+   "erstbegeher": "Matteo Della Bordella, Dario Eynard und Mirco Grasso (Italien), vollendet Februar 2025, Gipfel am 27. Februar gegen 3 Uhr; Beginn der Linie Maurizio Giordani und Gian Luca Maspes 1995",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "27 Längen, 7a (5.11d) und A2, rund 900 bis 1000 m (Planet Mountain, Karpos)",
+   "grad_uiaa": "VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand am Glaciar Marconi",
+     "lat": -49.254,
+     "lon": -73.101,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Gringos Locos",
+     "lat": -49.25522,
+     "lon": -73.09788,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt 1995 der Gringos Locos",
+     "lat": -49.25586,
+     "lon": -73.09624,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der letzten fünf Längen",
+     "lat": -49.25599,
+     "lon": -73.09591,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Piergiorgio",
+     "lat": -49.25656,
+     "lon": -73.09444,
+     "z": 2719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 1920,
+     "bis_z": 2100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+    },
+    {
+     "name": "Plattenlängen, Schlüsselstellen frei und mit Hakenhilfe",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+    },
+    {
+     "name": "Verschneidung bis zum Höchstpunkt 1995",
+     "von_z": 2300,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+    },
+    {
+     "name": "Eine neue Länge über den Höchstpunkt von 1995",
+     "von_z": 2500,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+    },
+    {
+     "name": "Letzte fünf Längen der Vía del Hermano zum Gipfel",
+     "von_z": 2540,
+     "bis_z": 2719,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html",
+    "https://explorersweb.com/italians-solve-mirror-smooth-wall-in-patagonia/",
+    "https://gripped.com/news/new-27-pitch-rock-climb-opened-in-patagonia/",
+    "https://www.karpos-outdoor.com/AT/en/stories/patagonian-chronicles",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/attempt.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/gringos-locos-cerro-piergiorgio-patagonia-finally-completed-matteo-della-bordella-dario-eynard-mirco-grasso.html",
+    "Abruf https://explorersweb.com/italians-solve-mirror-smooth-wall-in-patagonia/",
+    "Abruf https://gripped.com/news/new-27-pitch-rock-climb-opened-in-patagonia/",
+    "Abruf https://www.karpos-outdoor.com/AT/en/stories/patagonian-chronicles"
+   ],
+   "offen": "Die Linie folgt der Linie von Giordani und Maspes von 1995 bis über deren Höchstpunkt, setzt eine Länge darüber und mündet dann in die letzten fünf Längen der Vía del Hermano. Die Besteiger nutzten etwa 480 m Fixseile, die Begehung war nicht im Alpinstil, die Zustieg zum Wandfuß dauerte rund 10 Stunden. Der Abstieg bis zum Wandfuß dauerte bis etwa 15 Uhr des nächsten Tages. Quellen sind Zeitungsberichte und die Seite von Karpos, keine Pataclimb Seite. Höhen, Aufteilung und Haken Angabe sind angesetzt, Einzelgrade je Länge stehen nicht in den Berichten. Der Zustieg von Niponino über den Glaciar Marconi zum Wandfuß ist nicht als Abschnitt aufgeführt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_SCRUMBLE_DE_MANZANA",
+   "name": "Scrumble de Manzana (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2020,
+   "erstbegeher": "Alessandro Baù und Giovanni Zaccaria (Italien), Januar 2020, Hinweis von Rolando Garibotti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Dünne Eislinie rund 200 m, danach Esperando la Cumbre (Planet Mountain)",
+   "grad_uiaa": "AI4",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.257,
+     "lon": -73.0865,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Eislinie",
+     "lat": -49.25675,
+     "lon": -73.09105,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Esperando",
+     "lat": -49.25671,
+     "lon": -73.09173,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelpilzes (Ostgrat)",
+     "lat": -49.2565,
+     "lon": -73.0943,
+     "z": 2712,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünne Eislinie in der Ostwand, rund 200 m",
+     "von_z": 2370,
+     "bis_z": 2570,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html"
+    },
+    {
+     "name": "Querung nach einmal Abseilen zum Ostgrat der Esperando la Cumbre",
+     "von_z": 2570,
+     "bis_z": 2600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html"
+    },
+    {
+     "name": "Ostgrat der Esperando la Cumbre zum Gipfelpilz",
+     "von_z": 2600,
+     "bis_z": 2712,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/cerro-piergiorgio-patagonia-east-face-climb-alessandro-bau-giovanni-zaccaria.html"
+   ],
+   "offen": "Der Bericht nennt keinen Grad, keine Längen und keine Seillängen, die Eislinie wird als dünn und rund 200 m hoch beschrieben, der Grad AI4 und alle Abschnitte sind deshalb angesetzt. Nach einmal Abseilen schlossen sich die Besteiger der Esperando la Cumbre an und gingen weiter auf den Gipfelpilz, ob sie oben standen, sagt der Bericht nicht, der Eintrag endet deshalb unter dem Gipfel. Der Zustieg dauerte fast 7 Stunden nach einer Nacht im Zelt im Wald zwischen Piedra del Fraile und Piedra Negra, er ist nicht aufgeführt. Der Name erinnert an den Apfelkuchen im Rifugio Fraile. Der Abstieg ist nicht beschrieben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Cara Este",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Jorge und Pedro Skvarca (Argentinien) am 17. Januar 1963 mit Mario Castellazzo, Serif Pasic, Carlos Porta und Eduardo Monelos, wenige Meter unter dem Gipfel umgekehrt; Versuch Insúa und Comesaña Februar 1962; erste vollständige Besteigung mit Gipfel Colin Haley und Rolando Garibotti am 23. Januar 2014 (AAJ, Saison 2013 bis 2014)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 70 Grad Schnee und Eis, 6a C1 M5 (Pataclimb)",
+   "grad_uiaa": "VI+, C1, M5",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Wegs zum Boquete",
+     "lat": -49.2773,
+     "lon": -73.0755,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.257,
+     "lon": -73.0865,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felslängen",
+     "lat": -49.25687,
+     "lon": -73.08878,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Quergangs",
+     "lat": -49.25667,
+     "lon": -73.09242,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -49.2566,
+     "lon": -73.09378,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Piergiorgio",
+     "lat": -49.25656,
+     "lon": -73.09444,
+     "z": 2719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Boquete",
+     "von_z": 1000,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Ostwand, zerklüftet",
+     "von_z": 1700,
+     "bis_z": 2370,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Gemäßigtes Eis im unteren Teil",
+     "von_z": 2370,
+     "bis_z": 2470,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Drei steile Felslängen mit Haken von früheren Begehungen",
+     "von_z": 2470,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Eis und Firn, die letzte Felslänge ist links über eine Eisrinne vermeidbar",
+     "von_z": 2540,
+     "bis_z": 2630,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Quergang nach links zum Fuß des Gipfelblocks",
+     "von_z": 2630,
+     "bis_z": 2690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    },
+    {
+     "name": "Enger Kamin zum Gipfel nach 15 m Abseilen",
+     "von_z": 2690,
+     "bis_z": 2719,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "https://americanalpineclub.org/publications/aaj/aguja-volonqui-east-buttress-el-lobito-cerro-marconi-central-east-face-la-superwhillans-cerro-pier-giorgio-east-face-first-complete-ascents/"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/esperando.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/aguja-volonqui-east-buttress-el-lobito-cerro-marconi-central-east-face-la-superwhillans-cerro-pier-giorgio-east-face-first-complete-ascents/"
+   ],
+   "offen": "Die Cara Este ist die kürzeste Linie auf den Gipfel mit der niedrigsten angegebenen Schwierigkeit (6a C1 M5, 350 m). Dass sie der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Cara Este.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_CERRO_PIERGIORGIO_CARA_ESTE"
+  },
+  {
+   "id": "MM_NEU_CERRO_PIERGIORGIO_ABSTIEG",
+   "name": "Üblicher Abstieg über die Cara Este (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Jorge und Pedro Skvarca (Argentinien) mit Gefährten, 17. Januar 1963 (Aufstieg, Abstieg auf demselben Weg laut Pataclimb)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Cara Este (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.257,
+     "lon": -73.0865,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Cara Este",
+     "lat": -49.25679,
+     "lon": -73.09037,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Piergiorgio",
+     "lat": -49.25656,
+     "lon": -73.09444,
+     "z": 2719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über das Eis zum Fuß der Ostwand",
+     "von_z": 2370,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+     "abseilen": true,
+     "hoehe_m": 170
+    },
+    {
+     "name": "Abseilen über die Felslängen",
+     "von_z": 2540,
+     "bis_z": 2640,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+     "abseilen": true,
+     "hoehe_m": 100
+    },
+    {
+     "name": "Abseilen vom Gipfel bis zum Quergang",
+     "von_z": 2640,
+     "bis_z": 2719,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+     "abseilen": true,
+     "hoehe_m": 79
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio.html",
+    "pataclimb Cerro Piergiorgio routes Pollone group",
+    "Cerro Piergiorgio Skvarca 1963 east face Garibotti Haley 2014 first complete ascent",
+    "Cerro Piergiorgio new route first ascent Chaltén west face",
+    "Gringos Locos Cerro Piergiorgio Della Bordella Eynard Grasso 2025",
+    "Cerro Piergiorgio east face Scrumble de Manzana Baù Zaccaria 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/piergiorgio/Eface.html"
+   ],
+   "offen": "Die Seite sagt nur, dass der Abstieg auf demselben Weg erfolgt. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Zahl der Abseilstellen und die Längen sind aus den Höhen gerechnet und nicht belegt. Der Rückweg vom Fuß der Ostwand zum Boquete oder nach Niponino ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
