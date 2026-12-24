@@ -1491,7 +1491,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 224.1 Central Volcanic Zone, Llullaillaco (1 Ziele, 2 Einträge)
 
-- [ ] Llullaillaco (6739 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO.json`
+- [x] Llullaillaco (6739 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO.json`
 
 ### Stück 246.1 Cordillera Occidental (3 Ziele, 6 Einträge)
 

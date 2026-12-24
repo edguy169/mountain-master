@@ -1,0 +1,1631 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO",
+ "name": "Llullaillaco",
+ "hoehe": 6739,
+ "lat": -24.71993,
+ "lon": -68.53727,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Dazit und Andesit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Llullaillaco"
+  },
+  {
+   "was": "Südwand unterer Teil",
+   "gestein": "Basalt",
+   "fest": "normal",
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager im Bachbett",
+   "lat": -24.6749,
+   "lon": -68.58189,
+   "z": 4700,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/chile-nw-route/185668"
+  },
+  {
+   "art": "scharte",
+   "name": "Portezuelo",
+   "lat": -24.71837,
+   "lon": -68.54083,
+   "z": 6400,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/chile-nw-route/185668"
+  },
+  {
+   "art": "markant",
+   "name": "Inka-Sattel mit Ruine",
+   "lat": -24.718,
+   "lon": -68.5345,
+   "z": 6522,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2",
+   "lat": -24.7105,
+   "lon": -68.5295,
+   "z": 5852,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LLULLAILLACO_INCA_ROUTE_ARCHAEOLOGICAL_SUMMIT_APPROACH",
+   "name": "Inkaweg (Nordost)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Inka",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordost",
+     "lat": -24.675,
+     "lon": -68.5,
+     "z": 4907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Tal nach Südwesten",
+     "lat": -24.695,
+     "lon": -68.515,
+     "z": 5199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -24.7,
+     "lon": -68.52,
+     "z": 5422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager mit Wasserstelle",
+     "lat": -24.708,
+     "lon": -68.527,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": -24.7105,
+     "lon": -68.5295,
+     "z": 5852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inka-Sattel mit Ruine",
+     "lat": -24.718,
+     "lon": -68.5345,
+     "z": 6522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sanfte Hänge im Tal",
+     "von_z": 4907,
+     "bis_z": 5199,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Talboden",
+     "von_z": 5199,
+     "bis_z": 5422,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Steileres loses Gelände",
+     "von_z": 5422,
+     "bis_z": 5730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Schutt zum oberen Lager",
+     "von_z": 5730,
+     "bis_z": 5852,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 5852,
+     "bis_z": 6522,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Pfad über die Ruinen zum höchsten Punkt",
+     "von_z": 6522,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087 Inkaweg",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Llullaillaco Inkaweg",
+    "Llullaillaco Inca route archaeological ascent",
+    "Llullaillaco ascenso precolombino ruta inca"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087",
+    "https://en.wikipedia.org/wiki/Llullaillaco"
+   ],
+   "offen": "Begangen von den Inka vor 1520, genaues Jahr unbekannt. Lagerhöhen aus dem Bericht, Punkte dazwischen geschätzt."
+  },
+  {
+   "id": "ROUTE_LLULLAILLACO_NORMAL_ROUTE_NORTHEAST_SLOPES",
+   "name": "Normalweg, leichtester Anstieg über Nordost",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordost",
+     "lat": -24.675,
+     "lon": -68.5,
+     "z": 4907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Tal nach Südwesten",
+     "lat": -24.695,
+     "lon": -68.515,
+     "z": 5199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -24.7,
+     "lon": -68.52,
+     "z": 5422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager mit Wasserstelle",
+     "lat": -24.708,
+     "lon": -68.527,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": -24.7105,
+     "lon": -68.5295,
+     "z": 5852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inka-Sattel mit Ruine",
+     "lat": -24.718,
+     "lon": -68.5345,
+     "z": 6522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sanfte Hänge im Tal",
+     "von_z": 4907,
+     "bis_z": 5199,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Talboden",
+     "von_z": 5199,
+     "bis_z": 5422,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Steileres loses Gelände",
+     "von_z": 5422,
+     "bis_z": 5730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Schutt zum oberen Lager",
+     "von_z": 5730,
+     "bis_z": 5852,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 5852,
+     "bis_z": 6522,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Pfad über die Ruinen zum höchsten Punkt",
+     "von_z": 6522,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087 Normalweg Nordost",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Llullaillaco Normalweg Nordost",
+    "Llullaillaco first ascent 1950 who climbed",
+    "Llullaillaco primera ascensión 1950 o 1952 González Harseim",
+    "Llullaillaco normal route northeast Tolar Grande"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087",
+    "https://en.wikipedia.org/wiki/Llullaillaco"
+   ],
+   "offen": "Gleiche Linie wie der Inkaweg. 1950 ist die erste verzeichnete Besteigung des Berges laut Wikipedia, ohne Namen und ohne Angabe des Weges.",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_LLULLAILLACO_INCA_ROUTE_ARCHAEOLOGICAL_SUMMIT_APPROACH"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_NORDWEST_CHILE",
+   "name": "Nordwestroute von Chile",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": "Bión González, Juan Harseim",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, bis 45 Grad Schnee",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "CONAF-Hütte Seite Chile",
+     "lat": -24.635,
+     "lon": -68.62,
+     "z": 4172,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einzelner großer Felsblock",
+     "lat": -24.65353,
+     "lon": -68.59935,
+     "z": 4321,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager im Bachbett",
+     "lat": -24.6749,
+     "lon": -68.58189,
+     "z": 4700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 2 am Lavastrom",
+     "lat": -24.702,
+     "lon": -68.562,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portezuelo",
+     "lat": -24.71837,
+     "lon": -68.54083,
+     "z": 6400,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Felsblock",
+     "von_z": 4172,
+     "bis_z": 4321,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-nw-route/185668"
+    },
+    {
+     "name": "Bachbett hinauf",
+     "von_z": 4321,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-nw-route/185668"
+    },
+    {
+     "name": "Neben dem Lavastrom",
+     "von_z": 4700,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-nw-route/185668"
+    },
+    {
+     "name": "Schnee und Steilstück zum Sattel",
+     "von_z": 5700,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-nw-route/185668"
+    },
+    {
+     "name": "Durch die Blöcke zum höchsten Punkt",
+     "von_z": 6400,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-nw-route/185668"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/chile-nw-route/185668 Nordwestroute",
+    "Seite geöffnet https://www.andeshandbook.org/en/montanismo/cerro/43/Llullaillaco Nordwestroute",
+    "Llullaillaco Chile NW route CONAF refuge",
+    "Llullaillaco primera ascensión deportiva 1952 ruta chilena"
+   ],
+   "quellen": [
+    "https://summitpost.org/chile-nw-route/185668",
+    "https://www.andeshandbook.org/en/montanismo/cerro/43/Llullaillaco"
+   ],
+   "offen": "González und Harseim standen am 1. Dezember 1952 oben. Dass sie genau diese Linie nahmen, ist nicht belegt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_SUEDOST_1953",
+   "name": "Südostroute 1953",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "Rodolfo Dangl, Rudel, Morghen",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Südost",
+     "lat": -24.745,
+     "lon": -68.505,
+     "z": 5088,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südosthänge",
+     "lat": -24.74,
+     "lon": -68.515,
+     "z": 5324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostflanke Mitte",
+     "lat": -24.73,
+     "lon": -68.525,
+     "z": 5813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -24.724,
+     "lon": -68.532,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Flanke",
+     "von_z": 5088,
+     "bis_z": 5324,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Steiler Schutt",
+     "von_z": 5324,
+     "bis_z": 5813,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Steile Flanke mit Firn",
+     "von_z": 5813,
+     "bis_z": 6350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Blockgelände oben",
+     "von_z": 6350,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f Südostroute",
+    "Seite geöffnet https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087 Südostroute",
+    "Llullaillaco 1953 Dangl Rudel Morghen ruta sureste",
+    "Llullaillaco southeast route first ascent 1953",
+    "Rudel Llullaillaco 1953 expedición"
+   ],
+   "quellen": [
+    "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f",
+    "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+   ],
+   "offen": "Nur Jahr, Namen und Südostseite belegt. Ganze Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_SUEDWAND_1997",
+   "name": "Südwand direkt 1997",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Gustavo Lisi, Rafael Monti",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "60 Grad, etwa 300 m Mischgelände",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": 3,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Moräne an der Südwand",
+     "lat": -24.765,
+     "lon": -68.536,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Basaltfelsen",
+     "lat": -24.754,
+     "lon": -68.536,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager hinter der Kuppe",
+     "lat": -24.745,
+     "lon": -68.536,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg linke Rinne",
+     "lat": -24.734,
+     "lon": -68.538,
+     "z": 5902,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzte Felsen",
+     "lat": -24.7205,
+     "lon": -68.5374,
+     "z": 6690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Basaltfelsen",
+     "von_z": 5000,
+     "bis_z": 5200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/"
+    },
+    {
+     "name": "Flache Rinne",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/"
+    },
+    {
+     "name": "Zur zentralen Rinne",
+     "von_z": 5600,
+     "bis_z": 5902,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/"
+    },
+    {
+     "name": "Linke Rinne und steiles Mischgelände",
+     "von_z": 5902,
+     "bis_z": 6690,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/"
+    },
+    {
+     "name": "Letzte 50 m Fels",
+     "von_z": 6690,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/ Südwand 1997",
+    "Seite geöffnet https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f Südwand 1997",
+    "AAJ 1998 Argentina Llullaillaco south route Gustavo Lisi Monti",
+    "Llullaillaco ruta sur directa 1997 Lisi Monti"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-northern-andes-volcan-llullaillaco-new-route/",
+    "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f"
+   ],
+   "offen": "29. März 1997. Höhen und Gelände aus dem AAJ, Koordinaten geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_SUEDWAND_VITRY_VARIANTE",
+   "name": "Südwand, Eisrinne Vitry",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Christian Vitry, Guillermo Glass, Sebastián Cura, Jaime Soriano",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eisrinne fast 1000 m, ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager im Süden",
+     "lat": -24.762,
+     "lon": -68.534,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager Südwand",
+     "lat": -24.738,
+     "lon": -68.5345,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "lat": -24.732,
+     "lon": -68.535,
+     "z": 5943,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "lat": -24.726,
+     "lon": -68.536,
+     "z": 6303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Hochlager",
+     "von_z": 5050,
+     "bis_z": 5800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f"
+    },
+    {
+     "name": "Einstieg in die Rinne",
+     "von_z": 5800,
+     "bis_z": 5943,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f"
+    },
+    {
+     "name": "Eisrinne Mitte",
+     "von_z": 5943,
+     "bis_z": 6303,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f"
+    },
+    {
+     "name": "Ausstieg aus der Rinne",
+     "von_z": 6303,
+     "bis_z": 6739,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f Eisrinne Vitry",
+    "Llullaillaco cara sur canaleta de hielo Vitry 2014",
+    "Vitry Glass Cura Soriano Llullaillaco",
+    "Llullaillaco south face ice couloir variant",
+    "Makalu Team Llullaillaco cara sur variante"
+   ],
+   "quellen": [
+    "https://revistadigital.culturademontania.org.ar/articulo/64de88f85eccfa9ac251501f"
+   ],
+   "offen": "Jahr 2014 aus dem Datum des Artikels erschlossen. Variante zwischen Südost und Südwand, Linie und Neigung geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_SUEDWAND_HUAMAN",
+   "name": "Südwand Huamán",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2021,
+   "erstbegeher": "Christian Vitry, Adrián Gandino, Gerardo Casaldi, Federico Sánchez",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "800 m Eisrinne, ohne Grad",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": 2,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Huamán",
+     "lat": -24.764,
+     "lon": -68.54,
+     "z": 5064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß der Rinne",
+     "lat": -24.737,
+     "lon": -68.54,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne Mitte Huamán",
+     "lat": -24.73,
+     "lon": -68.539,
+     "z": 6122,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne oben Huamán",
+     "lat": -24.724,
+     "lon": -68.538,
+     "z": 6488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Hochlager",
+     "von_z": 5064,
+     "bis_z": 5850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-llullaillaco-south-face/"
+    },
+    {
+     "name": "Vereiste Rinne unten",
+     "von_z": 5850,
+     "bis_z": 6122,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-llullaillaco-south-face/"
+    },
+    {
+     "name": "Vereiste Rinne oben",
+     "von_z": 6122,
+     "bis_z": 6488,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-llullaillaco-south-face/"
+    },
+    {
+     "name": "Leichtes Mischgelände",
+     "von_z": 6488,
+     "bis_z": 6739,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-llullaillaco-south-face/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/volcan-llullaillaco-south-face/ Huamán",
+    "Llullaillaco South Face Huaman 2021 Vitry",
+    "Llullaillaco cara sur 2021 Gandino Casaldi nueva ruta",
+    "Huaman couloir 800 m Llullaillaco",
+    "Grupo Champaquí Llullaillaco cara sur"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/volcan-llullaillaco-south-face/",
+    "https://www.lavozdesanjusto.com.ar/apasionados-por-las-alturas-129341"
+   ],
+   "offen": "Februar 2021. Vereiste Rinne, 800 m, mit leichtem Mischgelände. Lage der Rinne und Neigung geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_ARGENTINIEN_SUEDRINNE",
+   "name": "Argentinische Südrinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Ende der Fahrspur Süd",
+     "lat": -24.76862,
+     "lon": -68.53472,
+     "z": 5040,
+     "genau": "belegt"
+    },
+    {
+     "name": "Biwakplatz unten",
+     "lat": -24.755,
+     "lon": -68.5355,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager an der Rinne",
+     "lat": -24.744,
+     "lon": -68.5368,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrinne oben",
+     "lat": -24.73,
+     "lon": -68.5375,
+     "z": 6126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Biwak",
+     "von_z": 5040,
+     "bis_z": 5650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/argentinian-south-gully/1050775"
+    },
+    {
+     "name": "Zum Lager an der Rinne",
+     "von_z": 5650,
+     "bis_z": 5900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/argentinian-south-gully/1050775"
+    },
+    {
+     "name": "Südrinne",
+     "von_z": 5900,
+     "bis_z": 6126,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/argentinian-south-gully/1050775"
+    },
+    {
+     "name": "Ausstieg über Schutt",
+     "von_z": 6126,
+     "bis_z": 6739,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/argentinian-south-gully/1050775"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/argentinian-south-gully/1050775 Südrinne",
+    "Llullaillaco Argentinian south gully PD",
+    "Llullaillaco south gully 2018 first ascent",
+    "Llullaillaco southern gully from car track",
+    "canaleta sur Llullaillaco acceso vehicular"
+   ],
+   "quellen": [
+    "https://summitpost.org/argentinian-south-gully/1050775"
+   ],
+   "offen": "Die Autoren erkundeten die Linie 2018, ob sie vorher begangen war, ist offen. Vielleicht gleich mit einer der anderen Südrinnen. Punkte geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordost)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordost",
+     "lat": -24.675,
+     "lon": -68.5,
+     "z": 4907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Tal nach Südwesten",
+     "lat": -24.695,
+     "lon": -68.515,
+     "z": 5199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -24.7,
+     "lon": -68.52,
+     "z": 5422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager mit Wasserstelle",
+     "lat": -24.708,
+     "lon": -68.527,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": -24.7105,
+     "lon": -68.5295,
+     "z": 5852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inka-Sattel mit Ruine",
+     "lat": -24.718,
+     "lon": -68.5345,
+     "z": 6522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sanfte Hänge im Tal",
+     "von_z": 4907,
+     "bis_z": 5199,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Talboden",
+     "von_z": 5199,
+     "bis_z": 5422,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Steileres loses Gelände",
+     "von_z": 5422,
+     "bis_z": 5730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Schutt zum oberen Lager",
+     "von_z": 5730,
+     "bis_z": 5852,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 5852,
+     "bis_z": 6522,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Pfad über die Ruinen zum höchsten Punkt",
+     "von_z": 6522,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Llullaillaco easiest route Inca northeast",
+    "Seite geöffnet https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087 leichtester Weg",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Llullaillaco leichtester Weg",
+    "Llullaillaco ruta mas facil"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087",
+    "https://en.wikipedia.org/wiki/Llullaillaco"
+   ],
+   "offen": "Gleiche Linie wie der Inkaweg.",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_LLULLAILLACO_INCA_ROUTE_ARCHAEOLOGICAL_SUMMIT_APPROACH"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_LLULLAILLACO_ABSTIEG",
+   "name": "Abstieg über Nordost",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordost",
+     "lat": -24.675,
+     "lon": -68.5,
+     "z": 4907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Tal nach Südwesten",
+     "lat": -24.695,
+     "lon": -68.515,
+     "z": 5199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": -24.7,
+     "lon": -68.52,
+     "z": 5422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager mit Wasserstelle",
+     "lat": -24.708,
+     "lon": -68.527,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": -24.7105,
+     "lon": -68.5295,
+     "z": 5852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inka-Sattel mit Ruine",
+     "lat": -24.718,
+     "lon": -68.5345,
+     "z": 6522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Llullaillaco",
+     "lat": -24.71993,
+     "lon": -68.53727,
+     "z": 6739,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sanfte Hänge im Tal",
+     "von_z": 4907,
+     "bis_z": 5199,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Talboden",
+     "von_z": 5199,
+     "bis_z": 5422,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Steileres loses Gelände",
+     "von_z": 5422,
+     "bis_z": 5730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Schutt zum oberen Lager",
+     "von_z": 5730,
+     "bis_z": 5852,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 5852,
+     "bis_z": 6522,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    },
+    {
+     "name": "Pfad über die Ruinen zum höchsten Punkt",
+     "von_z": 6522,
+     "bis_z": 6739,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Llullaillaco descent route",
+    "Seite geöffnet https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087 Abstieg",
+    "Seite geöffnet https://www.andeshandbook.org/en/montanismo/cerro/43/Llullaillaco Abstieg",
+    "Llullaillaco descenso acarreo"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/2020-llullaillaco-northeast-inca-route-trip-report/1049087",
+    "https://en.wikipedia.org/wiki/Llullaillaco"
+   ],
+   "offen": "Gleiche Linie wie der Inkaweg.",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_LLULLAILLACO_INCA_ROUTE_ARCHAEOLOGICAL_SUMMIT_APPROACH"
+  }
+ ]
+}
