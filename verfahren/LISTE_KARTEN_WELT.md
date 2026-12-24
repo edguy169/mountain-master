@@ -214,7 +214,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 17.1 Allgäuer und Lechtaler Alpen | 6 | 581 | Copernicus 30 m |
+| [x] | 17.1 Allgäuer und Lechtaler Alpen | 6 | 581 | Copernicus 30 m |
 | [x] | 22.1 Hochschwab | 1 | 113 | Copernicus 30 m |
 | [x] | 37.1 Totes Gebirge | 2 | 138 | Copernicus 30 m |
 | [ ] | 62.1 Julische Alpen | 3 | 299 | Copernicus 30 m |

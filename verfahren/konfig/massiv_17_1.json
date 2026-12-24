@@ -1,0 +1,771 @@
+{
+ "nr": 20,
+ "name": "Allgäuer und Lechtaler Alpen",
+ "ordner": "massiv_20_allgaeuer_und_lechtaler_alpen",
+ "stueck": "17.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  20,
+  42
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "oesterreich",
+  "bayern",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 2800,
+ "hauptwind_grad": 279,
+ "gestein": {
+  "standard": "Dolomit",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Höfats",
+    "gestein": "Kalk",
+    "fest": 3,
+    "umkreis": [
+     47.3675,
+     10.3489,
+     1500
+    ],
+    "quelle": "Aptychenkalk und Hornstein mit Steilgras, Wikipedia Höfats"
+   },
+   {
+    "name": "Parseierspitze Gipfelbau",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umkreis": [
+     47.17427,
+     10.47823,
+     900
+    ],
+    "z": [
+     2700,
+     3100
+    ],
+    "quelle": "Aptychenkalk über Mergel und Radiolarit, Wikipedia Parseierspitze"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Parseierspitze",
+   "lat": 47.17427,
+   "lon": 10.47823,
+   "z": 3036,
+   "id": "OBJ_ALPS_LECHTAL_ALPS_PARSEIERSPITZE",
+   "suche_m": 150
+  },
+  {
+   "name": "Großer Krottenkopf",
+   "lat": 47.31155,
+   "lon": 10.35566,
+   "z": 2656,
+   "id": "NEU|Allgäuer Alpen|Großer Krottenkopf",
+   "suche_m": 150
+  },
+  {
+   "name": "Mädelegabel",
+   "lat": 47.29989,
+   "lon": 10.29574,
+   "z": 2645,
+   "id": "NEU|Allgäuer Alpen|Mädelegabel",
+   "suche_m": 150
+  },
+  {
+   "name": "Trettachspitze",
+   "lat": 47.303607,
+   "lon": 10.295452,
+   "z": 2595,
+   "id": "NEU|Allgäuer Alpen|Trettachspitze",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Hochvogel",
+   "lat": 47.38036,
+   "lon": 10.43677,
+   "z": 2592,
+   "id": "NEU|Allgäuer Alpen|Hochvogel",
+   "suche_m": 150
+  },
+  {
+   "name": "Höfats",
+   "lat": 47.36615,
+   "lon": 10.35055,
+   "z": 2259,
+   "id": "NEU|Allgäuer Alpen|Höfats",
+   "suche_m": 40
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e02a057": 5,
+  "e07a123": 5
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Oberstdorf Trettach",
+   "lat": 47.4081,
+   "lon": 10.2662,
+   "art": "tal"
+  },
+  {
+   "name": "Oytal",
+   "lat": 47.3895,
+   "lon": 10.3102,
+   "art": "tal"
+  },
+  {
+   "name": "Käseralpe",
+   "lat": 47.371,
+   "lon": 10.3698,
+   "art": "tal"
+  },
+  {
+   "name": "Himmelecksattel",
+   "lat": 47.379,
+   "lon": 10.3853,
+   "art": "pass"
+  },
+  {
+   "name": "Bärgündele",
+   "lat": 47.4045,
+   "lon": 10.4104,
+   "art": "tal"
+  },
+  {
+   "name": "Giebelhaus",
+   "lat": 47.4261,
+   "lon": 10.4166,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel der Notländ",
+   "lat": 47.41376,
+   "lon": 10.4436,
+   "art": "pass"
+  },
+  {
+   "name": "Schwarzwassertal",
+   "lat": 47.411,
+   "lon": 10.477,
+   "art": "tal"
+  },
+  {
+   "name": "Schwarzwasser unten",
+   "lat": 47.4128,
+   "lon": 10.526,
+   "art": "tal"
+  },
+  {
+   "name": "Forchach",
+   "lat": 47.4282,
+   "lon": 10.5857,
+   "art": "tal"
+  },
+  {
+   "name": "Stanzach",
+   "lat": 47.3981,
+   "lon": 10.5705,
+   "art": "tal"
+  },
+  {
+   "name": "Vorderhornbach",
+   "lat": 47.3816,
+   "lon": 10.5581,
+   "art": "tal"
+  },
+  {
+   "name": "Elmen",
+   "lat": 47.3526,
+   "lon": 10.5449,
+   "art": "tal"
+  },
+  {
+   "name": "Häselgehr",
+   "lat": 47.3243,
+   "lon": 10.5198,
+   "art": "tal"
+  },
+  {
+   "name": "Gramais",
+   "lat": 47.2826,
+   "lon": 10.5103,
+   "art": "tal"
+  },
+  {
+   "name": "Gramais Talschluss",
+   "lat": 47.2466,
+   "lon": 10.5386,
+   "art": "tal"
+  },
+  {
+   "name": "Bitterscharte",
+   "lat": 47.21916,
+   "lon": 10.53686,
+   "art": "pass"
+  },
+  {
+   "name": "Medriol",
+   "lat": 47.1963,
+   "lon": 10.5415,
+   "art": "tal"
+  },
+  {
+   "name": "Zammer Loch",
+   "lat": 47.1766,
+   "lon": 10.5647,
+   "art": "tal"
+  },
+  {
+   "name": "Zams",
+   "lat": 47.1704,
+   "lon": 10.6017,
+   "art": "tal"
+  },
+  {
+   "name": "Landeck",
+   "lat": 47.1534,
+   "lon": 10.5795,
+   "art": "tal"
+  },
+  {
+   "name": "Pians",
+   "lat": 47.1366,
+   "lon": 10.5299,
+   "art": "tal"
+  },
+  {
+   "name": "Flirsch",
+   "lat": 47.1344,
+   "lon": 10.4242,
+   "art": "tal"
+  },
+  {
+   "name": "Schnann",
+   "lat": 47.1494,
+   "lon": 10.3906,
+   "art": "tal"
+  },
+  {
+   "name": "Alperschonjoch",
+   "lat": 47.17966,
+   "lon": 10.3855,
+   "art": "pass"
+  },
+  {
+   "name": "Alperschontal",
+   "lat": 47.2066,
+   "lon": 10.4123,
+   "art": "tal"
+  },
+  {
+   "name": "Madau",
+   "lat": 47.2309,
+   "lon": 10.4355,
+   "art": "tal"
+  },
+  {
+   "name": "Bach",
+   "lat": 47.2784,
+   "lon": 10.4142,
+   "art": "tal"
+  },
+  {
+   "name": "Holzgau",
+   "lat": 47.2612,
+   "lon": 10.3642,
+   "art": "tal"
+  },
+  {
+   "name": "Steeg",
+   "lat": 47.2462,
+   "lon": 10.3119,
+   "art": "tal"
+  },
+  {
+   "name": "Lech bei Lechleiten",
+   "lat": 47.2489,
+   "lon": 10.2647,
+   "art": "tal"
+  },
+  {
+   "name": "Lech unter dem Schrofenpass",
+   "lat": 47.2539,
+   "lon": 10.2216,
+   "art": "tal"
+  },
+  {
+   "name": "Schrofenpass",
+   "lat": 47.27623,
+   "lon": 10.20194,
+   "art": "pass"
+  },
+  {
+   "name": "Rappenalptal",
+   "lat": 47.2936,
+   "lon": 10.2222,
+   "art": "tal"
+  },
+  {
+   "name": "Einödsbach",
+   "lat": 47.3477,
+   "lon": 10.2643,
+   "art": "tal"
+  },
+  {
+   "name": "Birgsau",
+   "lat": 47.3611,
+   "lon": 10.2662,
+   "art": "tal"
+  }
+ ],
+ "grob_rand": [
+  0.06,
+  0.12,
+  0.07,
+  0.1
+ ],
+ "wegpunkte_berichtigt": {
+  "Kemptner Hütte": [
+   47.31336,
+   10.32779,
+   1844
+  ],
+  "Oberes Mädelejoch": [
+   47.31032,
+   10.33837,
+   2033
+  ],
+  "Krottenkopfscharte": [
+   47.30723,
+   10.35722,
+   2350
+  ],
+  "Hermannskarscharte": [
+   47.31371,
+   10.3551,
+   2454
+  ],
+  "Gratstufen": [
+   47.31281,
+   10.355614,
+   2540
+  ],
+  "Prinz-Luitpold-Haus": [
+   47.39244,
+   10.42,
+   1846
+  ],
+  "Balkenscharte": [
+   47.389,
+   10.42998,
+   2156
+  ],
+  "Hinterhornbach": [
+   47.36045,
+   10.46173,
+   1101
+  ],
+  "Höfats Ostgipfel": [
+   47.366094,
+   10.350621,
+   2259
+  ],
+  "Gipfel Höfats Ostgipfel": [
+   47.366094,
+   10.350621,
+   2259
+  ],
+  "Höfatsscharte": [
+   47.36665,
+   10.3497,
+   2207
+  ],
+  "Westgipfel": [
+   47.36711,
+   10.348462,
+   2256
+  ],
+  "Biwakschachtel": [
+   47.36464,
+   10.34805,
+   1960
+  ],
+  "Älpelesattel": [
+   47.35744,
+   10.35674,
+   1772
+  ],
+  "Dietersbachalpe": [
+   47.3545,
+   10.34527,
+   1325
+  ],
+  "Gerstruben": [
+   47.36947,
+   10.31319,
+   1154
+  ],
+  "Waltenbergerhaus": [
+   47.29772,
+   10.28223,
+   2085
+  ],
+  "Augsburger Hütte": [
+   47.16637,
+   10.49364,
+   2289
+  ],
+  "Memminger Hütte": [
+   47.20057,
+   10.47857,
+   2242
+  ],
+  "Patrolscharte": [
+   47.17409,
+   10.48242,
+   2846
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_NORDOSTRINNE|Einstieg Rinne der Nordostwand": [
+   47.313271,
+   10.35847,
+   2300
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_NORDOSTRINNE|Mitte Rinne der Nordostwand": [
+   47.312167,
+   10.356722,
+   2460
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_NORDOSTWAND|Einstieg Nordostwand": [
+   47.313771,
+   10.35802,
+   2300
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_NORDOSTWAND|Mitte Nordostwand": [
+   47.312529,
+   10.356533,
+   2430
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_OSTWAND|Einstieg Ostwand": [
+   47.312405,
+   10.359374,
+   2290
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_OSTWAND|Mitte Ostwand": [
+   47.311803,
+   10.357043,
+   2450
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_WESTWAND|Einstieg Westwand": [
+   47.311773,
+   10.351949,
+   2250
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_WESTWAND|Mitte Westwand": [
+   47.311611,
+   10.35426,
+   2420
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_SUEDWESTWAND|Einstieg Südwestflanke": [
+   47.309381,
+   10.351991,
+   2330
+  ],
+  "MM_NEU_GROSSER_KROTTENKOPF_SUEDWESTWAND|Mitte Südwestflanke": [
+   47.310606,
+   10.354063,
+   2470
+  ],
+  "MM_NEU_HOCHVOGEL_NORDPFEILER|Einstieg Nordpfeiler": [
+   47.383486,
+   10.436855,
+   2220
+  ],
+  "MM_NEU_HOCHVOGEL_NORDPFEILER|Mitte Nordpfeiler": [
+   47.382114,
+   10.436818,
+   2420
+  ],
+  "MM_NEU_HOCHVOGEL_NORDOSTWAND|Einstieg Nordostwand": [
+   47.382327,
+   10.439293,
+   2195
+  ],
+  "MM_NEU_HOCHVOGEL_NORDOSTWAND|Mitte Nordostwand": [
+   47.381649,
+   10.438423,
+   2370
+  ],
+  "MM_NEU_HOCHVOGEL_OSTNORDOSTGRAT|Einstieg Ostnordostgrat": [
+   47.38133,
+   10.44596,
+   2180
+  ],
+  "MM_NEU_HOCHVOGEL_OSTNORDOSTGRAT|Mitte Ostnordostgrat": [
+   47.38044,
+   10.44339,
+   2350
+  ],
+  "MM_NEU_HOCHVOGEL_SUEDOSTWAND|Einstieg Südostwand": [
+   47.378757,
+   10.439045,
+   2217
+  ],
+  "MM_NEU_HOCHVOGEL_SUEDOSTWAND|Mitte Südostwand": [
+   47.379243,
+   10.438356,
+   2420
+  ],
+  "MM_NEU_HOCHVOGEL_WESTPFEILER|Einstieg Westpfeiler": [
+   47.38041,
+   10.432764,
+   2300
+  ],
+  "MM_NEU_HOCHVOGEL_WESTPFEILER|Mitte Westpfeiler": [
+   47.380393,
+   10.434154,
+   2420
+  ],
+  "MM_NEU_HOCHVOGEL_SUEDWESTWAND|Einstieg Südwestwand": [
+   47.37908,
+   10.434815,
+   2280
+  ],
+  "MM_NEU_HOCHVOGEL_SUEDWESTWAND|Mitte Südwestwand": [
+   47.37972,
+   10.435792,
+   2430
+  ],
+  "MM_NEU_HOEFATS_OSTGIPFEL_NORDWESTGRAT|Einstieg Nordwestgrat des Ostgipfels": [
+   47.368137,
+   10.348929,
+   2080
+  ],
+  "MM_NEU_HOEFATS_OSTGIPFEL_NORDWESTGRAT|Mitte Nordwestgrat des Ostgipfels": [
+   47.366738,
+   10.349446,
+   2180
+  ],
+  "MM_NEU_HOEFATS_SUEDOSTWAND|Einstieg Südostwand": [
+   47.364961,
+   10.352711,
+   2000
+  ],
+  "MM_NEU_HOEFATS_SUEDOSTWAND|Mitte Südostwand": [
+   47.365357,
+   10.351991,
+   2140
+  ],
+  "MM_NEU_TRETTACHSPITZE_OSTWAND_LOBENHOFFER|Einstieg Ostwand": [
+   47.304224,
+   10.298078,
+   2160
+  ],
+  "MM_NEU_TRETTACHSPITZE_OSTWAND_LOBENHOFFER|Wandmitte": [
+   47.303981,
+   10.297046,
+   2380
+  ],
+  "MM_NEU_TRETTACHSPITZE_ORIENTEXPRESS|Einstieg Orientexpress": [
+   47.30342,
+   10.298083,
+   2180
+  ],
+  "MM_NEU_TRETTACHSPITZE_ORIENTEXPRESS|Wandmitte Orientexpress": [
+   47.303521,
+   10.296669,
+   2390
+  ],
+  "MM_NEU_TRETTACHSPITZE_SCHWARZER_RISS|Einstieg Schwarzer Riss (Westwand)": [
+   47.303824,
+   10.292393,
+   2233
+  ],
+  "MM_NEU_TRETTACHSPITZE_SCHWARZER_RISS|Mitte Schwarzer Riss (Westwand)": [
+   47.303693,
+   10.294235,
+   2400
+  ],
+  "MM_NEU_TRETTACHSPITZE_SHOW_MUST_GO_ON|Einstieg The Show must go on (Westwand)": [
+   47.30317,
+   10.292886,
+   2233
+  ],
+  "MM_NEU_TRETTACHSPITZE_SHOW_MUST_GO_ON|Mitte The Show must go on (Westwand)": [
+   47.303372,
+   10.294073,
+   2400
+  ],
+  "MM_NEU_PARSEIERSPITZE_WESTWAND|Einstieg Westwand": [
+   47.174333,
+   10.473316,
+   2651
+  ],
+  "MM_NEU_PARSEIERSPITZE_WESTWAND|Mitte Westwand": [
+   47.174296,
+   10.476185,
+   2831
+  ],
+  "MM_NEU_PARSEIERSPITZE_SUEDGRAT|Einstieg Südgrat": [
+   47.17212,
+   10.47784,
+   2889
+  ],
+  "MM_NEU_PARSEIERSPITZE_SUEDGRAT|Mitte Südgrat": [
+   47.1732,
+   10.4778,
+   2991
+  ],
+  "MM_NEU_PARSEIERSPITZE_NORDGRAT|Einstieg Nordgrat": [
+   47.176721,
+   10.478298,
+   2766
+  ],
+  "MM_NEU_PARSEIERSPITZE_NORDGRAT|Mitte Nordgrat": [
+   47.175799,
+   10.478272,
+   2850
+  ],
+  "MM_NEU_PARSEIERSPITZE_WEISSER_TURM|Einstieg Weißer Turm und Gipfelturm über den Nordgrat": [
+   47.178714,
+   10.477207,
+   2770
+  ],
+  "MM_NEU_PARSEIERSPITZE_WEISSER_TURM|Mitte Weißer Turm und Gipfelturm über den Nordgrat": [
+   47.175759,
+   10.477887,
+   2880
+  ],
+  "MM_NEU_PARSEIERSPITZE_NORDOSTWAND|Einstieg Nordostwand": [
+   47.176922,
+   10.48227,
+   2556
+  ],
+  "MM_NEU_PARSEIERSPITZE_NORDOSTWAND|Mitte Nordostwand": [
+   47.175034,
+   10.479394,
+   2830
+  ],
+  "MM_NEU_HOCHVOGEL_OSTSCHULTER_NORDWAND|Einstieg Nordwand der Ostschulter": [
+   47.381969,
+   10.439924,
+   2230
+  ],
+  "MM_NEU_HOCHVOGEL_OSTSCHULTER_NORDWAND|Mitte Nordwand der Ostschulter": [
+   47.3813,
+   10.4401,
+   2380
+  ],
+  "Einstieg Nordwestgrat": [
+   47.3052,
+   10.293903,
+   2360
+  ],
+  "Grathöhe": [
+   47.3042,
+   10.29435,
+   2470
+  ],
+  "Fuß der Nordwand": [
+   47.30581,
+   10.295638,
+   2330
+  ],
+  "Grat über den Wilden Gräben": [
+   47.30444,
+   10.29646,
+   2469
+  ],
+  "Felsband unter dem Gipfelüberhang": [
+   47.30395,
+   10.29605,
+   2540
+  ],
+  "Trettachrinne": [
+   47.30556,
+   10.297814,
+   2244
+  ],
+  "Grasrippe unter dem Wandabbruch": [
+   47.303232,
+   10.296831,
+   2350
+  ],
+  "MM_NEU_MAEDELEGABEL_NORDOSTWAND|Trettachrinne": [
+   47.302129,
+   10.298401,
+   2244
+  ],
+  "MM_NEU_MAEDELEGABEL_NORDOSTWAND|Grasrippe unter dem Wandabbruch": [
+   47.301622,
+   10.297798,
+   2350
+  ],
+  "MM_NEU_MAEDELEGABEL_NORDOSTWAND|Große Schutterrasse": [
+   47.301027,
+   10.297091,
+   2450
+  ]
+ },
+ "wegpunkte_grund": "Ostwandrouten nach der Himmelsrichtung, Lobenhoffer rechts, Orientexpress links davon",
+ "orte_korrektur": {
+  "Nordostwand": {
+   "lat": 47.3017,
+   "lon": 10.2979,
+   "z": 2314
+  }
+ },
+ "leichteste_frei_grund": {
+  "e02a057": "Die Route „Westwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e07a123": "Die Route „Nordwand der Ostschulter“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a057": 5,
+  "e07a123": 5
+ },
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_HOEFATS_LEICHTESTER_WEG",
+   "abschnitt": "Letzter Grat zum Gipfelkreuz",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang am Grat auf ein Feld daneben, der Gipfelgrat ist leichter Fels (I)"
+  },
+  {
+   "route": "MM_NEU_HOEFATS_OSTGIPFEL_NORDWESTGRAT",
+   "abschnitt": "Oberer Teil",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang am Gipfel auf ein Gratfeld hinter dem Ostgipfel und zurück, Schwierigkeit bleibt"
+  },
+  {
+   "route": "MM_NEU_HOEFATS_UEBERSCHREITUNG",
+   "abschnitt": "Zweiter Gipfel und Mittelgipfel, Fels bis III und Gras",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang am Gipfel auf ein Gratfeld hinter dem Ostgipfel und zurück, Schwierigkeit bleibt"
+  }
+ ]
+}
