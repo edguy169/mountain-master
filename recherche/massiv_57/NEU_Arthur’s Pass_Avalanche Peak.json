@@ -1,0 +1,556 @@
+{
+ "ziel": "NEU|Arthur’s Pass|Avalanche Peak",
+ "name": "Avalanche Peak",
+ "hoehe": 1833,
+ "lat": -42.94306,
+ "lon": 171.53611,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Avalanche Peak",
+   "lat": -42.94306,
+   "lon": 171.53611,
+   "z": 1833,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_AVALANCHE_PEAK_TRACK",
+   "name": "Avalanche Peak Track",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Start bei der Glasgow Brücke",
+     "lat": -42.942,
+     "lon": 171.5622,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldgrenze Avalanche Peak Track",
+     "lat": -42.941,
+     "lon": 171.551,
+     "z": 1240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markierungsstangen am Rücken",
+     "lat": -42.9418,
+     "lon": 171.543,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Avalanche Peak",
+     "lat": -42.94306,
+     "lon": 171.53611,
+     "z": 1833,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Waldweg",
+     "von_z": 740,
+     "bis_z": 1240,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+    },
+    {
+     "name": "Stangen über Grasrücken",
+     "von_z": 1240,
+     "bis_z": 1570,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+    },
+    {
+     "name": "Felsiger Gipfelgrat",
+     "von_z": 1570,
+     "bis_z": 1833,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/",
+    "https://planmywalk.nz/tracks/avalanche-peak-route",
+    "https://nelsontrails.co.nz/avalanche-peak/"
+   ],
+   "offen": "Markierter Wanderweg, im Winter Lawinengefahr. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Avalanche Peak Arthur's Pass Avalanche Peak Track Scotts Track route description DOC first ascent"
+   ]
+  },
+  {
+   "id": "MM_NEU_AVALANCHE_PEAK_SCOTTS",
+   "name": "Scotts Track",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Start Scotts Track",
+     "lat": -42.949,
+     "lon": 171.559,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldgrenze Scotts Track",
+     "lat": -42.9478,
+     "lon": 171.5495,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrücken Scotts Track",
+     "lat": -42.9462,
+     "lon": 171.5425,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Avalanche Peak",
+     "lat": -42.94306,
+     "lon": 171.53611,
+     "z": 1833,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gleichmäßiger Waldweg",
+     "von_z": 930,
+     "bis_z": 1280,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+    },
+    {
+     "name": "Stangen über den Rücken",
+     "von_z": 1280,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+    },
+    {
+     "name": "Felsiger Schluss",
+     "von_z": 1600,
+     "bis_z": 1833,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-route/",
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/",
+    "https://nelsontrails.co.nz/avalanche-peak/"
+   ],
+   "offen": "Weniger steil als der Avalanche Peak Track. Start an der Devils Punchbowl.",
+   "vor_1963": false,
+   "gesucht": [
+    "Avalanche Peak Arthur's Pass Avalanche Peak Track Scotts Track route description DOC first ascent",
+    "climbnz Avalanche Peak Arthur's Pass climbing routes south face couloir winter ice Crow face"
+   ]
+  },
+  {
+   "id": "MM_NEU_AVALANCHE_PEAK_CROW_SEITE",
+   "name": "Von der Crow Seite (Geröllrinne und Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Crow Tal bei der Crow Hütte",
+     "lat": -42.937,
+     "lon": 171.519,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Schuttfeld",
+     "lat": -42.9415,
+     "lon": 171.527,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttkopf südlich des Gipfels",
+     "lat": -42.9443,
+     "lon": 171.5335,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Avalanche Peak",
+     "lat": -42.94306,
+     "lon": 171.53611,
+     "z": 1833,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt steil hinauf",
+     "von_z": 1100,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 1500,
+     "bis_z": 1780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+    },
+    {
+     "name": "Schmaler felsiger Grat",
+     "von_z": 1780,
+     "bis_z": 1833,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/",
+    "https://www.arthurspass.com/index.php?page=97"
+   ],
+   "offen": "Unmarkiert. In der Quelle als Abstieg zur Crow Hütte beschrieben, hier umgekehrt.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Avalanche Peak Arthur's Pass climbing routes south face couloir winter ice Crow face"
+   ]
+  },
+  {
+   "id": "MM_NEU_AVALANCHE_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Scotts Track)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Start Scotts Track",
+     "lat": -42.949,
+     "lon": 171.559,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldgrenze Scotts Track",
+     "lat": -42.9478,
+     "lon": 171.5495,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrücken Scotts Track",
+     "lat": -42.9462,
+     "lon": 171.5425,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Avalanche Peak",
+     "lat": -42.94306,
+     "lon": 171.53611,
+     "z": 1833,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gleichmäßiger Waldweg",
+     "von_z": 930,
+     "bis_z": 1280,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+    },
+    {
+     "name": "Stangen über den Rücken",
+     "von_z": 1280,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+    },
+    {
+     "name": "Felsiger Schluss",
+     "von_z": 1600,
+     "bis_z": 1833,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/arthurs-pass-national-park/things-to-do/tracks/avalanche-peak-crow-river-route/"
+   ],
+   "offen": "Scotts Track gilt als sanfter.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Avalanche Peak Arthur's Pass climbing routes south face couloir winter ice Crow face"
+   ],
+   "gleich_wie": "MM_NEU_AVALANCHE_PEAK_SCOTTS"
+  },
+  {
+   "id": "MM_NEU_AVALANCHE_PEAK_ABSTIEG",
+   "name": "Abstieg über den Scotts Track",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Start Scotts Track",
+     "lat": -42.949,
+     "lon": 171.559,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldgrenze Scotts Track",
+     "lat": -42.9478,
+     "lon": 171.5495,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrücken Scotts Track",
+     "lat": -42.9462,
+     "lon": 171.5425,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Avalanche Peak",
+     "lat": -42.94306,
+     "lon": 171.53611,
+     "z": 1833,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gleichmäßiger Waldweg",
+     "von_z": 930,
+     "bis_z": 1280,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planmywalk.nz/tracks/avalanche-peak-route"
+    },
+    {
+     "name": "Stangen über den Rücken",
+     "von_z": 1280,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planmywalk.nz/tracks/avalanche-peak-route"
+    },
+    {
+     "name": "Felsiger Schluss",
+     "von_z": 1600,
+     "bis_z": 1833,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planmywalk.nz/tracks/avalanche-peak-route"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://planmywalk.nz/tracks/avalanche-peak-route"
+   ],
+   "offen": "So von der Quelle empfohlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Avalanche Peak Arthur's Pass Avalanche Peak Track Scotts Track route description DOC first ascent"
+   ],
+   "gleich_wie": "MM_NEU_AVALANCHE_PEAK_SCOTTS"
+  }
+ ]
+}
