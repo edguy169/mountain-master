@@ -40,6 +40,8 @@ Alle 15 Funde, die Spuren und der Nachtrag aus FIX-5b sind erledigt. Zu jedem Fu
 
 Dazu die 15 verdrehten Stellen, die RED-C bis jetzt als unbemerkt gemeldet hat. Sie fallen jetzt alle auf (`kern.tests/Suche/LueckenTests.cs`, mit absichtlich verdrehtem Code nachgewiesen).
 
+Vier weitere alte Prüfungen waren schon vor FIX-6 rot, meist wegen des neuen Wetters. Am Spiel war nichts falsch, sie suchen sich jetzt einen passenden Tag (`SicherungTests` Fixseile, `Fix4Tests` N59, `FixTests` Lawinenhang) oder rechnen mit den 77 % aus P179 (`EreignisTests` Fernglas).
+
 ## Der Suchlauf
 
 `dotnet run -- zufall expedition` oder `zufall szenen`, mit `--nr` ein einzelner Lauf, mit `--spur` steht dabei, was er tut. Mit `zwilling-szenen` und `zwilling-expedition` läuft jeder Lauf einmal mit und einmal ohne Laden, beides muss gleich enden.
