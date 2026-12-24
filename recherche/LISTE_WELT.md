@@ -523,7 +523,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Stanage Edge (458 m), 0, `recherche/massiv_157/NEU_Peak District_Stanage Edge.json`
 - [x] Curbar Edge, 0, `recherche/massiv_157/NEU_Peak District_Curbar Edge.json`
-- [ ] Froggatt Edge, 0, `recherche/massiv_157/NEU_Peak District_Froggatt Edge.json`
+- [x] Froggatt Edge, 0, `recherche/massiv_157/NEU_Peak District_Froggatt Edge.json`
 
 ### Stück 179.1 Calanques (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
