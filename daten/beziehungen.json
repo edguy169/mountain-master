@@ -1,0 +1,156 @@
+{
+ "stand": "v449, P94, P130, P149 und P181, dazu die Bemerkung zum Vertrauen bei P177 und P178. Alles Startwerte. Je Anlass [Vertrauen, Sympathie] und wer danach anders denkt: wer ist der, der es erlebt oder getan hat, zu ist der andere",
+ "grundwert": 50,
+ "vertrauen_hoechstens_ueber_sympathie": 30,
+ "dabei_mal": 0.55,
+ "gehoert_mal": 0.3,
+ "glaubt_unschuldig_ab_vertrauen": 50,
+ "sympathie_erholt_sich": {
+  "unter": 50,
+  "halbiert_in_tagen": 365,
+  "gelassen_mal": 2,
+  "stolz_streitlustig_mal": 0.5,
+  "_": "mal ist das Tempo. Ist durch ihn jemand gestorben, bleibt die Hälfte des Verlusts für immer",
+  "nach_tod_bleibt": 0.5
+ },
+ "anlaesse": {
+  "EgoistischGehandelt": {
+   "werte": [-7, -10],
+   "denkt": "zu"
+  },
+  "WocheMitgearbeitet": {
+   "werte": [1, 0],
+   "denkt": "zu"
+  },
+  "Geredet": {
+   "werte": [1, 1],
+   "denkt": "beide"
+  },
+  "StreitGeklaert": {
+   "werte": [2, 8],
+   "denkt": "beide"
+  },
+  "UnfaireAuswahl": {
+   "werte": [-2, -1],
+   "denkt": "wer"
+  },
+  "AbspracheGebrochen": {
+   "werte": [-11, -10],
+   "denkt": "zu"
+  },
+  "AbspracheGebrochenGutGegangen": {
+   "werte": [-5, 0],
+   "denkt": "zu"
+  },
+  "Verschwiegen": {
+   "werte": [-5, 0],
+   "denkt": "zu"
+  },
+  "AufEigeneFaust": {
+   "werte": [-5, 0],
+   "denkt": "zu"
+  },
+  "SchlechtGefuehrt": {
+   "werte": [-8, -6],
+   "denkt": "wer"
+  },
+  "PlatzBekommen": {
+   "werte": [0, -2],
+   "denkt": "wer"
+  },
+  "Geholfen": {
+   "werte": [8, 9],
+   "denkt": "zu"
+  },
+  "AufgabeZugetraut": {
+   "werte": [3, 3],
+   "denkt": "wer"
+  },
+  "AufgabeErledigt": {
+   "werte": [5, 3],
+   "denkt": "zu"
+  },
+  "EtappenzielGeschafft": {
+   "werte": [2.5, 2.5],
+   "denkt": "beide"
+  },
+  "ZielGeschafft": {
+   "werte": [5, 6],
+   "denkt": "beide"
+  },
+  "GrossesGeschafft": {
+   "werte": [6, 9],
+   "denkt": "beide"
+  },
+  "Zusammengewachsen": {
+   "werte": [6, 9],
+   "denkt": "beide"
+  },
+  "SchwererStreit": {
+   "werte": [-7, -14],
+   "denkt": "beide"
+  },
+  "SchlechtGefuehrtLeicht": {
+   "werte": [-12, -10],
+   "denkt": "wer"
+  },
+  "SchlechtGefuehrtSchwer": {
+   "werte": [-17, -14],
+   "denkt": "wer"
+  },
+  "SchlechtGefuehrtFastTot": {
+   "werte": [-22, -19],
+   "denkt": "wer"
+  },
+  "SchlechtGefuehrtTot": {
+   "werte": [-28, -27],
+   "denkt": "wer"
+  }
+ },
+ "schwere_tage": {
+  "_": "P94. Gibt es einen Anlass, wird je Paar einmal gewürfelt, jeder Anlass einmal je Tour. Jeder weitere Streit desselben Duos zählt doppelt",
+  "passt": [0.2, 0.01],
+  "weder_noch": [0.05, 0.01],
+  "noch_einmal_mal": 2,
+  "streitlustig_mal": 1.5,
+  "gegensatz": {
+   "unabhaengig+kontrollierend": 0.23,
+   "vorsichtig+waghalsig": 0.21,
+   "teamspieler+egoistisch": 0.21,
+   "verantwortungsbewusst+verantwortungslos": 0.21,
+   "mitfuehlend+gefuehlskalt": 0.19,
+   "diszipliniert+undiszipliniert": 0.17,
+   "anpassungsfaehig+starr": 0.13,
+   "geduldig+ungeduldig": 0.11,
+   "entschlossen+unentschlossen": 0.11,
+   "wetteifernd+wetteifernd": 0.07,
+   "gesellig+verschlossen": 0.06
+  },
+  "anlass": {
+   "Sturmtage": {
+    "passt": ["geduldig+geduldig", "gesellig+gesellig"],
+    "gegensatz": ["geduldig+ungeduldig", "gesellig+verschlossen", "diszipliniert+undiszipliniert"]
+   },
+   "WeiterOderUmkehren": {
+    "passt": ["vorsichtig+vorsichtig", "waghalsig+waghalsig"],
+    "gegensatz": ["vorsichtig+waghalsig", "entschlossen+unentschlossen", "anpassungsfaehig+starr"]
+   },
+   "Gipfelteam": {
+    "passt": ["teamspieler+teamspieler"],
+    "gegensatz": ["teamspieler+egoistisch", "wetteifernd+wetteifernd"]
+   },
+   "ArbeitUndLasten": {
+    "passt": ["verantwortungsbewusst+verantwortungsbewusst", "unabhaengig+gelassen"],
+    "gegensatz": ["verantwortungsbewusst+verantwortungslos", "unabhaengig+kontrollierend"]
+   },
+   "EssenKnapp": {
+    "passt": ["teamspieler+teamspieler"],
+    "gegensatz": ["teamspieler+egoistisch"]
+   },
+   "VerletztOderTot": {
+    "passt": ["treu+treu", "aufopfernd+teamspieler"],
+    "gegensatz": ["mitfuehlend+gefuehlskalt"]
+   }
+  }
+ }
+}

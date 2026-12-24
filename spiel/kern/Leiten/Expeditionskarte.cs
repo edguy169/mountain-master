@@ -63,6 +63,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Jetzt hängen Seile an den Kletterstellen bis zu diesem Lager, auch für alle, die Feld für Feld gehen.</summary>
     public void Vorbereitet(int lager, DateOnly tag) { for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && !(_v.U.Fixseile.Liegt(st) && _v.U.Fixseile.An(st, tag).All(s => s.Zustand == Geraetezustand.Gut))) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss(); }
 
+    public int Fernglas(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); return wer.Karte is not { } k ? 0 : _welt.Lernen.Fernglas(k, wer.Blick, f, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); }
+
     /// <summary>Ein Lager geht verloren, wenn eine Lawine oder ein Serac darüber kommt, oder wenn im Sturm die Zelte brechen. ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).</summary>
     public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w)
     {

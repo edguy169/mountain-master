@@ -13,13 +13,14 @@ public sealed partial class Expedition
 
     private void Morgen()
     {
+        foreach (var x in Leute) if (x.KommtAm <= Heute) { x.KommtAm = null; if (x.M.Lebt) Melde("berg.lager_erreicht", 15, 0, werte: new[] { Ort(0), 15.0 }, dazu: new[] { x.Nummer }); }
         if (!Da.Any()) { Stand = Leute.Any(l => l.M.Lebt) ? Expeditionsstand.KeinerMehrFuerDenGipfel : Expeditionsstand.AlleTot; return; }
         // Ist der Leiter tot, übernimmt der mit der besten Führung (P178)
         if (!Chef.Da) { Leiter = Da.OrderBy(x => x.Hochtraeger).ThenByDescending(x => x.M.Koerper.Koennen(Faehigkeit.Fuehrung)).First().Nummer; Melde("berg.plan_geaendert", 7, 0, new[] { Leiter }); }
         // Mit einer Lungenentzündung oder schwer verletzt gehört man ganz hinunter, ein hohes Basislager reicht nicht (P65, P192)
         foreach (var x in Da.Where(x => x.Wo == 0 && !x.M.Spieler && x.M.Koerper.Leiden.Any(l => l.Art == Zustandsart.Lungenentzuendung && Plan.Basis >= 4500 || l.Stufe >= Stufe.Schwer && l.Art is not (Zustandsart.Hoehenkrankheit or Zustandsart.Panik or Zustandsart.Hunger or Zustandsart.Durst))).ToArray()) { x.Heim = true; Melde("berg.heimgehen", 9, 0, new[] { x.Nummer }); if (!Da.Any()) { Stand = Expeditionsstand.KeinerMehrFuerDenGipfel; return; } }
         if (!Chef.Da) Leiter = Da.OrderBy(x => x.Hochtraeger).ThenByDescending(x => x.M.Koerper.Koennen(Faehigkeit.Fuehrung)).First().Nummer;
-        Kranke(); Gespraeche(); if (_tote.Count > 0) NachUnglueck(); if (_zerstoert.Count > 0) LagerWeg(); if (Stand != Expeditionsstand.Laeuft) return;
+        Visite(); ErsetzeKaputtes(); Kranke(); Gespraeche(); if (TagNr == Basislager.ArbeitSchweisstNach) SchwererTag(Tourlage.ArbeitUndLasten, Da); if (_tote.Count > 0) NachUnglueck(); if (_zerstoert.Count > 0) LagerWeg(); if (Stand != Expeditionsstand.Laeuft) return;
         foreach (var x in Da.Where(x => x.Nummer != Leiter && !x.M.Spieler).ToArray()) { var m = L.MachtNochMit(Jetzt(x), Jetzt(Chef)); if (m == Mitmachen.GehtHeim) WillHeim(x); else if (m == Mitmachen.BleibtUnten) x.BleibtUnten = true; }
         if (TageUebrig <= 0) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.ZeitVorbei); return; }
         ZuGefaehrlich(); if (Stand != Expeditionsstand.Laeuft) return;
@@ -39,7 +40,7 @@ public sealed partial class Expedition
             if (x.Nummer != Leiter && L.Verschweigt(Jetzt(x), k, x.M.Ziel, chef, x.Rolle == Bergaufgabe.Gipfel || Angriff?.Leute.Contains(x.Nummer) == true || !x.WarOben))
             {
                 if (!x.Schwieg) { x.Schwieg = true; Melde("berg.verschweigt", 7, x.Wo, new[] { x.Nummer }); } var arzt = Arzt(x); var nachbar = Da.FirstOrDefault(o => o != x && o.Wo == x.Wo && o != arzt);
-                var wer = L.FaelltAuf(k, arzt?.Wo == x.Wo ? Jetzt(arzt) : null, nachbar is null ? null : Jetzt(nachbar), nachbar is null ? Naehe.Fremder : nachbar.M.Naehe(x.Nummer), _w); if (wer == Leiterregeln.WerMerktEs.Niemand) continue;
+                var wer = L.FaelltAuf(k, arzt?.Wo == x.Wo ? AlsArzt(arzt) : null, nachbar is null ? null : Jetzt(nachbar), nachbar is null ? Naehe.Fremder : nachbar.M.Naehe(x.Nummer), _w); if (wer == Leiterregeln.WerMerktEs.Niemand) continue;
                 Folge(x.Nummer, Leiter, Folgeart.Verschwiegen); int merkt = wer == Leiterregeln.WerMerktEs.Arzt ? arzt!.Nummer : wer == Leiterregeln.WerMerktEs.Zeltnachbar ? nachbar!.Nummer : Leiter; if (merkt != x.Nummer) Melde("berg.fliegt_auf", 7, x.Wo, new[] { merkt, x.Nummer });
             }
             else Melde(k >= 46 ? "berg.hoehenkrank" : "berg.kopfweh", 7, x.Wo, new[] { x.Nummer });
@@ -50,13 +51,13 @@ public sealed partial class Expedition
     private void Gespraeche()
     {
         var da = Da.Where(x => x.Wo == Chef.Wo && x != Chef).ToArray(); if (da.Length == 0) return; var pers = da.Select(Jetzt).ToArray(); var chef = Jetzt(Chef); var paare = new List<(Person, Person, double)>();
-        for (int i = 0; i < pers.Length; i++) for (int j = i + 1; j < pers.Length; j++) { double s = Math.Min(pers[i].Sympathie(pers[j]), pers[j].Sympathie(pers[i])); if (s < 50 && TagNr - Math.Max(da[i].ZuletztGeredet, da[j].ZuletztGeredet) >= L.RedenAlleTage) paare.Add((pers[i], pers[j], s)); }
+        for (int i = 0; i < pers.Length; i++) for (int j = i + 1; j < pers.Length; j++) { double s = Math.Min(pers[i].Sympathie(pers[j]), pers[j].Sympathie(pers[i])); if (Streit(pers[i].Nummer, pers[j].Nummer) > 0) s = Math.Min(s, L.StreitUnter - 1); if (s < 50 && TagNr - Math.Max(da[i].ZuletztGeredet, da[j].ZuletztGeredet) >= L.RedenAlleTage) paare.Add((pers[i], pers[j], s)); }
         foreach (var g in L.MitWemReden(chef, pers, paare, n => Von(n).ZuletztGeredet is > -99 and var t ? t : null, TagNr, _w))
         {
             var x = Von(g.Wer); x.ZuletztGeredet = TagNr;
             if (g.Art == Gespraechsart.MutMachen) { x.M.Koerper.Verfassung += Basislager.MutMachen(chef[Faehigkeit.Fuehrung]); Melde("berg.mut_gemacht", 18, x.Wo, new[] { Leiter, x.Nummer }); }
-            else if (g.Mit is int mit) { if (Von(mit).ZuletztGeredet == TagNr) continue; Von(mit).ZuletztGeredet = TagNr; Melde("berg.streit", 18, x.Wo, new[] { x.Nummer, mit }); if (Math.Min(Jetzt(x).Vertrauen(Jetzt(Von(mit))), Jetzt(Von(mit)).Vertrauen(Jetzt(x))) >= Basislager.StreitVertrauenAb) { Folge(x.Nummer, mit, Folgeart.StreitGeklaert); Melde("berg.vertragen", 19, x.Wo, new[] { x.Nummer, mit }); } }
-            Folge(x.Nummer, Leiter, Folgeart.Geredet);
+            else if (g.Mit is int mit) { if (Von(mit).ZuletztGeredet == TagNr) continue; Von(mit).ZuletztGeredet = TagNr; Melde("berg.streit", 18, x.Wo, new[] { x.Nummer, mit }); if (Jetzt(x).Vertrauen(Jetzt(Von(mit))) >= Basislager.StreitVertrauenAb) Vertrage(x, Von(mit)); }
+            else Folge(x.Nummer, Leiter, Folgeart.Geredet);
         }
     }
 
@@ -129,8 +130,8 @@ public sealed partial class Expedition
         int n = P.Gipfel.WieViele(reihe.Count, Da.Count(), Gelaende, Plan.Lager.Count > 0 && Plan.Lager[^1].Eng, Letztes == 0 ? null : Math.Max(2, Schlafplaetze(Letztes) - helfer)); var team = P.Gipfel.Team(reihe, anw, n);
         if (team.Count == 0) { if (TageUebrig <= rest + 4 || kl.Count < 2) Schluss(Expeditionsstand.KeinerMehrFuerDenGipfel); return; }
         var leute = team.Select(i => fertig[i].Nummer).ToArray(); var hilf = Da.Where(x => !leute.Contains(x.Nummer) && KannArbeiten(x)).OrderBy(x => x.Rolle == Bergaufgabe.Helfer ? 0 : x.Hochtraeger ? 1 : 2).ThenByDescending(x => x.M.Koerper.Koennen(Faehigkeit.Hoehe)).Take(helfer).Select(x => x.Nummer).ToArray();
-        Melde("berg.gutes_wetter_kommt", 7, 0, new[] { Leiter }); foreach (int i in leute) Melde("berg.gipfelteam", 7, 0, new[] { i }); foreach (var x in fertig.Where(x => !leute.Contains(x.Nummer) && x.M.Ziel >= Zielgewicht.Gross)) { x.Enttaeuscht = true; Melde("berg.nicht_im_gipfelteam", 7, 0, new[] { x.Nummer }); }
-        if (Gipfelwahl.Unfair(team, reihe, anw, leitet, b.Eis)) foreach (var x in fertig.Where(x => !leute.Contains(x.Nummer))) Folge(x.Nummer, Leiter, Folgeart.UnfaireAuswahl);
+        Melde("berg.gutes_wetter_kommt", 7, 0, new[] { Leiter }); foreach (int i in leute) { Melde("berg.gipfelteam", 7, 0, new[] { i }); Folge(i, Leiter, Folgeart.AufgabeZugetraut); } SchwererTag(Tourlage.Gipfelteam, Da.Where(x => !x.Hochtraeger)); foreach (var x in fertig.Where(x => !leute.Contains(x.Nummer) && x.M.Ziel >= Zielgewicht.Gross)) { x.Enttaeuscht = true; Melde("berg.nicht_im_gipfelteam", 7, 0, new[] { x.Nummer }); }
+        if (Gipfelwahl.Unfair(team, reihe, anw, leitet, b.Eis)) foreach (var x in fertig.Where(x => !leute.Contains(x.Nummer))) Unfair(x, leute, b);
         Los(leute, hilf);
     }
     private void Los(int[] leute, int[] helfer) { Angriff = new Gipfelangriff { Leute = leute, Helfer = helfer, Weg = GipfelWeg }; foreach (var x in leute.Select(Von)) { x.RundeZiel = -1; x.Pause = 0; } }
@@ -141,10 +142,12 @@ public sealed partial class Expedition
     /// <returns>Falsch, wenn es das letzte Lager noch nicht gibt oder jemand nicht da ist.</returns>
     public bool SchickeZumGipfel(IReadOnlyList<int> leute, IReadOnlyList<int>? helfer = null)
     {
-        if (leute.Count == 0 || NaechstesLager <= Letztes || leute.Concat(helfer ?? Array.Empty<int>()).Any(n => Leute.All(l => l.Nummer != n || !l.Da))) return false; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); Los(leute.ToArray(), helfer?.ToArray() ?? Array.Empty<int>()); foreach (int i in leute) Melde("berg.gipfelteam", 7, 0, new[] { i });
-        var wollen = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.Nummer != Leiter && P.Gipfel.KommtInFrage(Als(x, b))).ToArray(); double schlechtester = wollen.Where(x => leute.Contains(x.Nummer) && !x.Versprochen).Select(x => Gipfelwahl.Wert(Als(x, b), b.Eis)).DefaultIfEmpty(100).Min(); foreach (var x in wollen) if (!leute.Contains(x.Nummer) && Gipfelwahl.Wert(Als(x, b), b.Eis) > schlechtester + 1e-9) Folge(x.Nummer, Leiter, Folgeart.UnfaireAuswahl);
+        if (leute.Count == 0 || NaechstesLager <= Letztes || leute.Concat(helfer ?? Array.Empty<int>()).Any(n => Leute.All(l => l.Nummer != n || !l.Da))) return false; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); Los(leute.ToArray(), helfer?.ToArray() ?? Array.Empty<int>()); foreach (int i in leute) { Melde("berg.gipfelteam", 7, 0, new[] { i }); Folge(i, Leiter, Folgeart.AufgabeZugetraut); } SchwererTag(Tourlage.Gipfelteam, Da.Where(x => !x.Hochtraeger));
+        var wollen = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.Nummer != Leiter && P.Gipfel.KommtInFrage(Als(x, b))).ToArray(); double schlechtester = wollen.Where(x => leute.Contains(x.Nummer) && !x.Versprochen).Select(x => Gipfelwahl.Wert(Als(x, b), b.Eis)).DefaultIfEmpty(100).Min(); foreach (var x in wollen) if (!leute.Contains(x.Nummer) && Gipfelwahl.Wert(Als(x, b), b.Eis) > schlechtester + 1e-9) Unfair(x, leute, b);
         return true;
     }
+    /// <summary>Er kam unfair nicht ins Gipfelteam. Das trägt er dem Leiter nach und denen, die schlechter sind und trotzdem gehen (P130).</summary>
+    private void Unfair(Expeditionsteilnehmer x, IReadOnlyList<int> team, Etappenblick b) { Folge(x.Nummer, Leiter, Folgeart.UnfaireAuswahl); double w = Gipfelwahl.Wert(Als(x, b), b.Eis); foreach (int n in team) if (n != x.Nummer && Gipfelwahl.Wert(Als(Von(n), b), b.Eis) < w) Folge(x.Nummer, n, Folgeart.PlatzBekommen); }
     /// <summary>Der Spieler leitet und ruft das Gipfelteam zurück.</summary>
     public void RufeZurueck() { if (Angriff is { } a) a.Zurueck = true; }
     /// <summary>Der Spieler leitet und bricht die Expedition ab.</summary>
@@ -195,7 +198,7 @@ public sealed partial class Expedition
         var (chance, grund) = P.Gipfel.SagtJa(a, w, wo, v); bool ja = chance > 0 && _w.Random() < chance; _gefragt[(wer, statt)] = (lage, ja, ja ? Absagegrund.Keiner : grund); return (ja, ja ? Absagegrund.Keiner : grund);
     }
     /// <summary>Er lehnt seinen Auftrag ab. Ohne guten Grund zählt das beim Leiter wie egoistisch gehandelt (P68).</summary>
-    public bool LehntAb(int wer) { var x = Von(wer); bool grund = x.M.Koerper.Energie < Basislager.AusruhenUnter || x.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel; if (!grund) Folge(wer, Leiter, Folgeart.EgoistischGehandelt); Melde("berg.auftrag_abgelehnt", 7, x.Wo, new[] { wer, Leiter }); return grund; }
+    public bool LehntAb(int wer) { var x = Von(wer); bool grund = GuterGrund(x); if (!grund) Folge(wer, Leiter, Folgeart.EgoistischGehandelt); Melde("berg.auftrag_abgelehnt", 7, x.Wo, new[] { wer, Leiter }); return grund; }
 
     // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -206,19 +209,21 @@ public sealed partial class Expedition
         ["angriff"] = Angriff is not { } a ? null : new JsonObject { ["leute"] = JsonSerializer.SerializeToNode(a.Leute), ["helfer"] = JsonSerializer.SerializeToNode(a.Helfer), ["weg"] = JsonSerializer.SerializeToNode(a.Weg), ["gewartet"] = a.Gewartet, ["oben"] = a.ObenGewartet, ["zurueck"] = a.Zurueck, ["geschafft"] = a.Geschafft },
         ["oben"] = new JsonArray(Gipfel.Select(g => (JsonNode?)new JsonObject { ["tag"] = g.Tag.DayNumber, ["wer"] = JsonSerializer.SerializeToNode(g.Leute) }).ToArray()), ["lagerfrage"] = LagerFrage?.Lager, ["wege"] = LagerFrage is null ? null : JsonSerializer.SerializeToNode(LagerFrage.Value.Wege), ["folgen"] = JsonSerializer.SerializeToNode(Folgen),
         ["gefragt"] = new JsonArray(_gefragt.Select(g => (JsonNode?)new JsonArray(g.Key.Item1, g.Key.Item2, g.Value.Lage, g.Value.Ja ? 1 : 0, (int)g.Value.Grund)).ToArray()),
+        ["arzt"] = ArztNummer, ["funk"] = Funk, ["streit"] = new JsonArray(_streit.Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()), ["geredet"] = new JsonArray(_geredet.Where(s => TagNr - s.Value < Basislager.AlleTage).Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()), ["hatte"] = new JsonArray(_hatte.Select(h => (JsonNode?)new JsonArray(h.Order().Select(n => (JsonNode?)n).ToArray())).ToArray()),
     };
     private sealed record PlanStand(int Zahl, Geplant[] Lager, double Basis, double[] Hoehen, int Gross, Lagerbedarf[] Bedarf, int Reserve, bool Flaschen, int Gipfelgruppe, int Gipfelgruppen, double Mitte, double Von_, double Bis, double RundenTage, double Tage, Eingeteilt[] Leute, int[] ZuWenig)
     {
         public static PlanStand Von(Expeditionsplan p) => new((int)p.Zahl, p.Lager.ToArray(), p.Basis, p.Hoehen, p.Gross, p.Bedarf, (int)p.Reserve, p.Flaschen, p.Gipfelgruppe, p.Gipfelgruppen, p.Aufbau.Mitte, p.Aufbau.Von, p.Aufbau.Bis, p.RundenTage, p.Tage, p.Leute.ToArray(), p.ZuWenigHoehe.ToArray());
         public Expeditionsplan Plan() => new((Lagerzahl)Zahl, Lager, Basis, Hoehen, Gross, Bedarf, (Reserve)Reserve, Flaschen, Gipfelgruppe, Gipfelgruppen, (Mitte, Von_, Bis), RundenTage, Tage, Leute, new Dictionary<int, Rundenplan>(), ZuWenig);
     }
-    public static Expedition Laden(JsonObject o, Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Zufall wurf, Func<JsonObject, Mitglied> mitglied)
+    public static Expedition Laden(JsonObject o, Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Zufall wurf, Func<JsonObject, Mitglied> mitglied, Beziehungen? beziehungen = null, Abnutzung? abnutzung = null, double funkKommtDurch = .62)
     {
         static T L<T>(JsonNode? n) => n.Deserialize<T>()!; var z = L<int[]>(o["zahlen"]);
-        var x = new Expedition(planer, koerper, gemuet, basis, berg, L<PlanStand>(o["plan"]).Plan(), DateOnly.FromDayNumber(L<int>(o["beginn"])), L<int>(o["frist"]), L<double>(o["reserve"]), wurf) { Heute = DateOnly.FromDayNumber(L<int>(o["heute"])), Leiter = L<int>(o["leiter"]), Stand = (Expeditionsstand)L<int>(o["stand"]), Versuche = L<int>(o["versuche"]), SelbstEinteilen = L<bool>(o["selbst"]), Gipfelhoehe = L<double>(o["gipfel_m"]), Gelaende = (Gipfelgelaende)L<int>(o["gelaende"]), Gehtage = L<double>(o["gehtage"]), NurDieExpedition = L<bool>(o["fuer_andere"]), _pauseBis = z[0], _arbeitstage = z[1], _ungefaehrlich = z[2], _unglueck = z[3], _letztesUnglueck = z[4], _naechsterAngriff = z[5], _saat = z[6], _ruhteVorDemSteilen = L<bool>(o["ruhte"]) };
+        var x = new Expedition(planer, koerper, gemuet, basis, berg, L<PlanStand>(o["plan"]).Plan(), DateOnly.FromDayNumber(L<int>(o["beginn"])), L<int>(o["frist"]), L<double>(o["reserve"]), wurf) { Heute = DateOnly.FromDayNumber(L<int>(o["heute"])), Leiter = L<int>(o["leiter"]), Stand = (Expeditionsstand)L<int>(o["stand"]), Versuche = L<int>(o["versuche"]), SelbstEinteilen = L<bool>(o["selbst"]), Gipfelhoehe = L<double>(o["gipfel_m"]), Gelaende = (Gipfelgelaende)L<int>(o["gelaende"]), Gehtage = L<double>(o["gehtage"]), NurDieExpedition = L<bool>(o["fuer_andere"]), _pauseBis = z[0], _arbeitstage = z[1], _ungefaehrlich = z[2], _unglueck = z[3], _letztesUnglueck = z[4], _naechsterAngriff = z[5], _saat = z[6], _ruhteVorDemSteilen = L<bool>(o["ruhte"]), Abnutzung = abnutzung, FunkKommtDurch = funkKommtDurch, _bez = beziehungen, ArztNummer = o["arzt"]?.GetValue<int>(), Funk = o["funk"]?.GetValue<bool>() ?? true };
         foreach (var l in o["lager"]!.AsArray()) x.Lager.Add(Expeditionslager.Laden(l!.AsObject())); foreach (var l in o["leute"]!.AsArray()) x.Leute.Add(Expeditionsteilnehmer.Laden(l!.AsObject(), mitglied));
         if (o["angriff"] is JsonObject a) x.Angriff = new() { Leute = L<int[]>(a["leute"]), Helfer = L<int[]>(a["helfer"]), Weg = L<int[]>(a["weg"]), Gewartet = L<int>(a["gewartet"]), ObenGewartet = L<int>(a["oben"]), Zurueck = L<bool>(a["zurueck"]), Geschafft = L<bool>(a["geschafft"]) };
         foreach (var g in o["oben"]!.AsArray()) x.Gipfel.Add((DateOnly.FromDayNumber(L<int>(g!["tag"])), L<int[]>(g["wer"]))); if (o["lagerfrage"] is { } f) x.LagerFrage = (L<int>(f), L<Ausweg[]>(o["wege"])); x.Folgen.AddRange(L<Beziehungsfolge[]>(o["folgen"])); foreach (var g in o["gefragt"]!.AsArray()) { var q = L<int[]>(g); x._gefragt[(q[0], q[1])] = (q[2], q[3] == 1, (Absagegrund)q[4]); }
+        if (o["streit"] is JsonArray st) foreach (var s in st) { var q = L<int[]>(s); x._streit[(q[0], q[1])] = q[2]; } if (o["geredet"] is JsonArray gr) foreach (var s in gr) { var q = L<int[]>(s); x._geredet[(q[0], q[1])] = q[2]; } if (o["hatte"] is JsonArray ht) for (int i = 0; i < ht.Count; i++) x._hatte[i].UnionWith(L<int[]>(ht[i])); beziehungen?.Verbinde(x.Leute.Select(l => l.M).ToArray());
         return x;
     }
 }

@@ -4,19 +4,29 @@ using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern.Leiten;
 
-/// <summary>Was einer an einem Tag tut (P67, P98, P119).</summary>
-public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust }
+/// <summary>Was einer an einem Tag tut (P67, P98, P119). Ab KleineTour ist es etwas, das man sich im Basislager selbst aussucht.</summary>
+public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust, KleineTour, Reden, MutMachen, StreitKlaeren, Besuchen, Schreiben }
 
 /// <summary>Der Auftrag eines Einzelnen für heute.</summary>
 /// <param name="Von">Lager, von dem es losgeht, 0 ist das Basislager.</param>
 /// <param name="Nach">Lager, zu dem es geht. Nach dem letzten Lager kommt der Gipfel.</param>
 /// <param name="Gruppe">Wer dieselbe Zahl hat, geht zusammen. 0 heißt allein im Lager.</param>
+/// <param name="Mit">Mit wem er redet, wem er Mut macht oder mit wem er sich verträgt.</param>
+/// <param name="Frei">Er hat heute keinen Auftrag und sucht sich das selbst aus.</param>
 /// <param name="Leicht">Mit wenig Last, etwa wer oben am Weg arbeiten soll. Sonst nimmt jeder etwas mit hinauf.</param>
-public readonly record struct Tagesauftrag(int Wer, Tagwerk Was, int Von, int Nach, int Gruppe = 0, bool Leicht = false);
+public readonly record struct Tagesauftrag(int Wer, Tagwerk Was, int Von, int Nach, int Gruppe = 0, bool Leicht = false, int Mit = 0, bool Frei = false);
 
-/// <summary>Was zwischen zwei Leuten hängen bleibt. Die Werte dafür stehen in der Tabelle der Beziehungen (P130), eintragen wird sie, wer Beziehungen verwaltet.</summary>
-public enum Folgeart : byte { EgoistischGehandelt, WocheMitgearbeitet, Geredet, StreitGeklaert, UnfaireAuswahl, AbspracheGebrochen, AbspracheGebrochenGutGegangen, Verschwiegen, AufEigeneFaust, SchlechtGefuehrt }
-public readonly record struct Beziehungsfolge(DateOnly Tag, int Wer, int Zu, Folgeart Art);
+/// <summary>Was zwischen zwei Leuten hängen bleibt. Die Werte dafür stehen in der Tabelle der Beziehungen (P130), eingetragen werden sie sofort in <see cref="Beziehungen"/>.</summary>
+public enum Folgeart : byte
+{
+    EgoistischGehandelt, WocheMitgearbeitet, Geredet, StreitGeklaert, UnfaireAuswahl, AbspracheGebrochen, AbspracheGebrochenGutGegangen, Verschwiegen, AufEigeneFaust,
+    /// <summary>Es ging gerade noch gut.</summary>
+    SchlechtGefuehrt,
+    PlatzBekommen, Geholfen, AufgabeZugetraut, AufgabeErledigt, EtappenzielGeschafft, ZielGeschafft, GrossesGeschafft, Zusammengewachsen, SchwererStreit, SchlechtGefuehrtLeicht, SchlechtGefuehrtSchwer, SchlechtGefuehrtFastTot, SchlechtGefuehrtTot,
+}
+/// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
+/// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>
+public readonly record struct Beziehungsfolge(DateOnly Tag, int Wer, int Zu, Folgeart Art, double Mal = 1);
 
 /// <summary>Einer in der Expedition.</summary>
 public sealed class Expeditionsteilnehmer
@@ -45,18 +55,38 @@ public sealed class Expeditionsteilnehmer
     public bool Enttaeuscht { get; internal set; }
     /// <summary>Tage in Folge, an denen es oben nichts zu essen und kein Gas gab.</summary>
     public int OhneEssen { get; internal set; }
+    /// <summary>Er ist von Beruf Arzt und behandelt wie mit Überleben 9 (P120).</summary>
+    public bool ArztVonBeruf { get; init; }
+    /// <summary>Was er an ruhigen Tagen tut, das Erste, was heute geht (P119). Leer heißt ausruhen.</summary>
+    public List<Tagwerk> Dauerliste { get; } = new();
+    /// <summary>Halbe Tage, die er hier trainiert und geschrieben hat. Was sie bringen, rechnet das Leben zuhause.</summary>
+    public double Trainingstage { get; internal set; }
+    public double Schreibtage { get; internal set; }
+    /// <summary>Wo er zuletzt gemeldet war und wann, so weit es im Basislager bekannt ist.</summary>
+    public int GemeldetWo { get; internal set; }
+    public int GemeldetAm { get; internal set; }
+    /// <summary>Er ist auf dem Anmarsch zurückgeblieben und kommt erst an diesem Tag, sonst null.</summary>
+    public DateOnly? KommtAm { get; internal set; }
+    /// <summary>Der Arzt wollte ihn hinunterschicken, der Leiter hat es nicht getan.</summary>
+    public bool RatUebergangen { get; internal set; }
+    /// <summary>Ihm fehlt etwas, ohne das er nicht auf den Gletscher kann, und niemand hat es übrig.</summary>
+    public bool OhneAusruestung { get; internal set; }
+    internal int ZuletztGedrueckt = -99, Gepflegt;
     internal int ZuletztGeredet = -99, RundeZiel = -1, RundeNaechte, Mitgearbeitet; internal bool Schwieg;
-    public int Nummer => M.Nummer; public bool Da => M.Lebt && !Heim;
+    public int Nummer => M.Nummer; public bool Da => M.Lebt && !Heim && KommtAm is null;
     public Expeditionsteilnehmer(Mitglied m) { M = m; }
 
     internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
     {
-        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen), ["krank"] = KrankGestern, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg),
+        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen), ["krank"] = KrankGestern, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung),
+        ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber,
     };
     internal static Expeditionsteilnehmer Laden(JsonObject o, Func<JsonObject, Mitglied> mitglied)
     {
         var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray();
-        return new(mitglied(o["m"]!.AsObject())) { Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5] };
+        var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5] };
+        if (o["liste"] is JsonArray li) x.Dauerliste.AddRange(li.Select(d => (Tagwerk)d!.GetValue<int>())); if (o["lager"] is JsonArray la) (x.Trainingstage, x.Schreibtage) = (la[0]!.GetValue<double>(), la[1]!.GetValue<double>());
+        if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); return x;
     }
 }
 
@@ -76,9 +106,13 @@ public sealed class Expeditionslager
     public double DepotKg { get; internal set; }
     /// <summary>Tage, seit jemand die Seile auf dem Weg hierher geprüft hat.</summary>
     public int SeileSeit { get; internal set; }
+    /// <summary>Einheiten Medizin (P326).</summary>
+    public int Medizin { get; internal set; }
+    /// <summary>Was unten zuletzt über dieses Lager bekannt war: an welchem Tag, wie viele Rationen, wie viele Leute, ob es stand.</summary>
+    public (int Tag, double Rationen, int Leute, bool Stand) Gemeldet { get; internal set; }
 
-    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, DepotKg), ["seile"] = SeileSeit };
-    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], DepotKg = w[4], SeileSeit = o["seile"]!.GetValue<int>() }; }
+    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, DepotKg), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) };
+    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], DepotKg = w[4], SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
 }
 
 /// <summary>Wie eine Etappe an einem Tag aussieht, so wie es die Leute erwarten.</summary>
@@ -102,4 +136,6 @@ public interface IExpeditionsberg
     IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
     /// <summary>Der Weg zu diesem Lager ist fertig, an den steilen Stellen hängen jetzt Seile, oder sie sind gerade ausgebessert worden.</summary>
     void Vorbereitet(int lager, DateOnly tag) { }
+    /// <summary>Einer schaut einen Tag lang mit dem Fernglas hinauf und trägt es in seine Karte ein (P104, P110). Gibt, wie viele Felder er gesehen hat, 0 bei schlechter Sicht oder ohne Karte.</summary>
+    int Fernglas(Mitglied wer, int lager, DateOnly tag) => 0;
 }

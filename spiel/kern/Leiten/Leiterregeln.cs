@@ -98,6 +98,10 @@ public sealed class Leiterregeln
 
     // ---- Leute fit machen (P175) --------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Höher bringt Trainieren nichts.</summary>
+    public double TrainierenBis => _trainM;
+    /// <summary>Mögen sich zwei so wenig, dann haben sie Streit.</summary>
+    public double StreitUnter => _streitUnter;
     public bool DarfTrainieren(Person p, double hoehe, double krank = 0, bool aufgabe = false) => hoehe <= _trainM && p.Energie >= _trainE && krank < _nichtHoeher && p.Verletzt == 0 && !aufgabe;
 
     /// <summary>Was der Leiter mit einem Höhenkranken macht, soweit er davon weiß.</summary>

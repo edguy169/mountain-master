@@ -27,8 +27,8 @@ public sealed class Mitglied
     public double Familie { get; init; } = 1;
     /// <summary>Kommt er gerade von einer gescheiterten Tour (P297)?</summary>
     public bool NachScheitern { get; init; }
-    public Func<int, double>? Vertraut { get; init; }
-    public Func<int, double>? Mag { get; init; }
+    public Func<int, double>? Vertraut { get; set; }
+    public Func<int, double>? Mag { get; set; }
     /// <summary>Wie nah er jemandem steht. Ohne Angabe sind alle aus der Gruppe das eigene Team.</summary>
     public Func<int, Naehe>? Steht { get; init; }
 
