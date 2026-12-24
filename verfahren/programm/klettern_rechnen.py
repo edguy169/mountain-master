@@ -101,7 +101,7 @@ def rechnen(K,nur=None,bei=None,umkreis=None):
             x=np.clip(np.sort(v),lo,max(lo,ge-lo-(n-1)*ab))+np.arange(n)*ab
             for q,(_,i_) in zip(x,r_):q=min(q,s[-1]);J['linien'][i_]['bei']=[[round(float(np.interp(q,s,a[:,k])-nu[k]),1) for k in (0,1)]]
         if n:e['streifen']=[dict(name=i_,bei=J['linien'][i_]['bei'][0]) for _,i_ in r_]      # je Route ein eigener Streifen Felder
-        gm=lab==i;zz=np.where(ndi.binary_dilation(gm,iterations=4),Z,-1e9);ii,jj=np.unravel_index(np.argmax(zz),Z.shape);gp=next((q for q in J['gipfel'] if q['id']==D.get('ziel')),None)
+        gm=lab==i;zz=np.where(ndi.binary_dilation(gm,iterations=4),Z,-1e9);ii,jj=np.unravel_index(np.argmax(zz),Z.shape);gp=next((q for q in J['gipfel'] if q['id']==e.get('ziel',D.get('ziel'))),None)
         if gp and next(q for q in J['felsen'] if q['recherche']==e['recherche'])['kurz']==e['kurz']:lo_,la_=TI.transform(x0+jj+.5,y1-ii-.5);gp.update(lat=round(la_,6),lon=round(lo_,6),z=round(float(Z[ii,jj])))
         mi=a.mean(0)-nu;print('%s: %s, Höhe %d m, Fuß %d m lang, Mitte %d m Ost %d m Nord vom Nullpunkt, Höhen %d bis %d, %d Routen (Abstand %.0f m)'%(e['kurz'],'Turm' if zu else 'Wand nach %d Grad'%round(math.degrees(math.atan2(*(a.mean(0)-b.mean(0))))%360),h,ge,*mi,Z[gm].min(),Z[gm].max(),n,ab),'| ACHTUNG eng, laenge_m größer oder zweiter Fels' if n and ab<7 else '')
     J.setdefault('offen_punkte',[]);t='Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.'

@@ -10,7 +10,7 @@
   python3 kletter.py KARTE routen ORDNER                      nach dem Bauen: jede Wand von vorn mit Routen, dazu jede Route einzeln
   python3 kletter.py KARTE bilder ORDNER [FELS]               Übersicht und Hauptwand (von vorn, von der Seite mit Feldern), mehr braucht der Abschluss nicht
   python3 kletter.py KARTE foto aus.jpg "ORT|zielX,zielY|vonX,vonY|vonHoehe|zielHoehe[|1]" ...     3D-Bilder als Blatt. ORT ist ein Gipfel der Karte, Meter nach Osten und Norden vom Ort, Höhen gegen den Ort, 1 zeigt die Schwierigkeit"""
-import sys,os,json,glob,math,types,subprocess,time,numpy as np,cv2
+import sys,os,re,json,glob,math,types,subprocess,time,numpy as np,cv2
 import laden
 from laden import konfig,konfigdatei,arbeit,V,P
 from pyproj import Transformer
@@ -35,8 +35,9 @@ def anlegen(st,zu={}):
         if not isinstance(D,dict) or 'routen' not in D:continue
         if D.get('lat') is None:print('ohne Lage:',D.get('name'));D['lat'],D['lon']=la,lo
         if math.hypot((D['lat']-la)*111.3,(D['lon']-lo)*111.3*math.cos(math.radians(la)))>max(8,1.2*111.3*math.hypot(b[2]-b[0],(b[3]-b[1])*math.cos(math.radians(la)))):weit.append(D['name']);continue
+        zi=re.sub(r'\W|_','',D['ziel']).lower();echt=next((q for q in laden.ziele({'stueck':st}) if re.sub(r'\W|_','',q).lower()==zi),D['ziel']);D['_ziel']=echt      # manche Recherche schreibt die Kennung mit Unterstrichen statt Strichen
         x,y=T.transform(D['lon'],D['lat']);k=neu.slug(D['name'])[:24]
-        K['felsen'].append(dict(kurz=k,name=D['name'],nullpunkt=[round(x),round(y)],umkreis_m=90,recherche=os.path.basename(g)[:-5],netz_m=.5,feld_min_m=6.3,breite_m=11,hoehe_m=11,tiefe=20,absatz_m=4,glatt=5,mind_hoehe=8,flanke=2,fuss=[],oben=[]));K['gipfel'].append(dict(id=D['ziel'],name=D['name'],lat=D['lat'],lon=D['lon'],z=round(D.get('hoehe') or 0)));hier={}
+        K['felsen'].append(dict(kurz=k,name=D['name'],nullpunkt=[round(x),round(y)],umkreis_m=90,recherche=os.path.basename(g)[:-5],netz_m=.5,feld_min_m=6.3,breite_m=11,hoehe_m=11,tiefe=20,absatz_m=4,glatt=5,mind_hoehe=8,flanke=2,fuss=[],oben=[]));K['felsen'][-1].update(dict(ziel=echt) if echt!=D['ziel'] else {});K['gipfel'].append(dict(id=echt,name=D['name'],lat=D['lat'],lon=D['lon'],z=round(D.get('hoehe') or 0)));hier={}
         for r in D['routen']:
             sig=(r['name'],json.dumps((r.get('wegpunkte') or [None])[-1],sort_keys=True))
             if ('LEICHTESTER' in r['id'] or r['name'] in [q for q,_ in hier]) and any(q==r['name'] for q,_ in hier):K['linien'][r['id']]='folgt:'+next(v for (q,_),v in hier.items() if q==r['name'])
