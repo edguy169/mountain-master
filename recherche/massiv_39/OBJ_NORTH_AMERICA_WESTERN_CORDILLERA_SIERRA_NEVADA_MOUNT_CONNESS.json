@@ -1,0 +1,1474 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS",
+ "name": "Mount Conness",
+ "hoehe": 3837,
+ "lat": 37.96705,
+ "lon": -119.3213,
+ "gestein": [
+  {
+   "was": "Gipfelbau und Südwestwand",
+   "gestein": "Granit, stellenweise verwittert",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/mountain/150473"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Conness",
+   "lat": 37.96699,
+   "lon": -119.32125,
+   "z": 3835,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Conness",
+   "bemerkung": "Höhe 3840 m laut Wikipedia, 3837 m laut Massivliste, Höhenraster 3835 m."
+  },
+  {
+   "art": "lager",
+   "name": "Sawmill Campingplatz",
+   "lat": 37.956,
+   "lon": -119.2685,
+   "z": 2974,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://www.mountainproject.com/route/126787866/east-ridge",
+   "bemerkung": "Üblicher Ausgangspunkt an der Saddlebag Lake Straße."
+  },
+  {
+   "art": "lager",
+   "name": "Young Lakes",
+   "lat": 37.95,
+   "lon": -119.345,
+   "z": 3012,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204",
+   "bemerkung": "Seen westlich unter dem Berg, Lager für den langen Zustieg von Tuolumne Meadows."
+  },
+  {
+   "art": "markant",
+   "name": "Alpine Lake",
+   "lat": 37.961,
+   "lon": -119.3,
+   "z": 3230,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://themtsarecalling.com/connesswestridge/"
+  },
+  {
+   "art": "scharte",
+   "name": "Abstiegsscharte mit Steinmann über der Südwestrinne",
+   "lat": 37.963,
+   "lon": -119.3205,
+   "z": 3640,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://themtsarecalling.com/connesswestridge/",
+   "bemerkung": "Von hier führt die sandige Rinne an den Fuß der Südwestwand. Lage geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Gedenktafel für Don Goodrich",
+   "lat": 37.96562,
+   "lon": -119.32232,
+   "z": 3480,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/v/112113233",
+   "bemerkung": "Am Fuß der Südwestwand, rechts oberhalb der ersten Seillänge."
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_CONNESS_WEST_RIDGE",
+   "name": "West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": [
+    "Dick Long",
+    "Jim Wilson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.6 (II)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nische am Fuß des Westgrats",
+     "lat": 37.96739,
+     "lon": -119.32808,
+     "z": 3371,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Vorbaus nach zwei Seillängen",
+     "lat": 37.96719,
+     "lon": -119.32723,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unteres Drittel",
+     "lat": 37.96639,
+     "lon": -119.32638,
+     "z": 3507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Mitte",
+     "lat": 37.96699,
+     "lon": -119.32552,
+     "z": 3577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgehung des Turms",
+     "lat": 37.96679,
+     "lon": -119.32467,
+     "z": 3634,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": 37.96679,
+     "lon": -119.32381,
+     "z": 3695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Grats am Blockfeld",
+     "lat": 37.96699,
+     "lon": -119.32296,
+     "z": 3755,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Rinne zwischen den zwei Vorbauten, erste Seillänge",
+     "von_z": 3371,
+     "bis_z": 3405,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Kamin mit Piazen und Spreizen",
+     "von_z": 3405,
+     "bis_z": 3440,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Kleines Dach mit großen Griffen",
+     "von_z": 3440,
+     "bis_z": 3462,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Leichter Grat in Stufen",
+     "von_z": 3462,
+     "bis_z": 3540,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Fingerrisse",
+     "von_z": 3540,
+     "bis_z": 3585,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Grat zum Turm",
+     "von_z": 3585,
+     "bis_z": 3640,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Ausgesetzter Quergang rechts um den Turm, unter den Füßen die Südwestwand",
+     "von_z": 3640,
+     "bis_z": 3675,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3675,
+     "bis_z": 3755,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    },
+    {
+     "name": "Blockfeld zum Gipfel",
+     "von_z": 3755,
+     "bis_z": 3835,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://themtsarecalling.com/connesswestridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://themtsarecalling.com/connesswestridge/",
+    "https://summitpost.org/west-ridge/155824",
+    "https://www.mountainproject.com/route/106167844/west-ridge",
+    "https://lamountaineers.org/NAC/browserf/climbs/conness/beta.htm",
+    "https://fastestknowntime.com/route/mt-conness-ca"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr 1957 und Dick Long stehen bei zwei Seiten, Jim Wilson nur bei einer. Mountain Project nennt die Erstbegeher unbekannt. Die Höhen der einzelnen Stellen sind verteilt.",
+   "gesucht": [
+    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject",
+    "Mount Conness West Ridge mountainproject FA Dick Long 1957 descent gully pitches",
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_CONNESS_NORTH_RIDGE",
+   "name": "North Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Galen Rowell",
+    "Barry Hagen"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tiefster Punkt des Verbindungsgrats zum North Peak",
+     "lat": 37.9742,
+     "lon": -119.3191,
+     "z": 3529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm",
+     "lat": 37.97059,
+     "lon": -119.32325,
+     "z": 3671,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm mit Abseilstand",
+     "lat": 37.96924,
+     "lon": -119.32325,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Nordgrat",
+     "lat": 37.969,
+     "lon": -119.32325,
+     "z": 3693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Mitte",
+     "lat": 37.96834,
+     "lon": -119.3225,
+     "z": 3735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fenster zwischen den oberen Türmen",
+     "lat": 37.96744,
+     "lon": -119.32175,
+     "z": 3826,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Verbindungsgrat",
+     "von_z": 3529,
+     "bis_z": 3640,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Erster Turm, oben steiler",
+     "von_z": 3640,
+     "bis_z": 3671,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Flanke zum zweiten Turm",
+     "von_z": 3671,
+     "bis_z": 3693,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Aufschwung des zweiten Turms",
+     "von_z": 3693,
+     "bis_z": 3703,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Vom Turm in die Scharte, abklettern oder zweimal abseilen",
+     "von_z": 3703,
+     "bis_z": 3705,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Grathöhe nach der Scharte",
+     "von_z": 3705,
+     "bis_z": 3790,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Gratschneide bis unter die Türme",
+     "von_z": 3790,
+     "bis_z": 3826,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    },
+    {
+     "name": "Ins Fenster abklettern und auf der Ostseite zum Gipfel",
+     "von_z": 3826,
+     "bis_z": 3835,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/route/156776/north-ridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/route/156776/north-ridge.html",
+    "https://www.mountainproject.com/route/105982681/north-ridge",
+    "https://fastestknowntime.com/route/mt-conness-ca"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Vom zweiten Turm geht es runter in die Scharte, diese Stelle ist die schwerste. Jahr und Namen sind strittig: Mountain Project nennt Galen Rowell und Barry Hagen 1969, Fastest Known Time Susanne Pestel und Herbert Rickert 1968. Eingetragen ist die erste Angabe.",
+   "gesucht": [
+    "Mount Conness North Ridge 5.6 route description notch towers from North Peak first ascent",
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King",
+    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MOUNT_CONNESS_EAST_RIDGE",
+   "name": "East Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Alpine Lake unter dem Ostgrat",
+     "lat": 37.961,
+     "lon": -119.3,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 37.9697,
+     "lon": -119.2945,
+     "z": 3329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Ostgrat",
+     "lat": 37.9689,
+     "lon": -119.305,
+     "z": 3589,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Rand des Hochplateaus",
+     "lat": 37.968,
+     "lon": -119.309,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchste Stufe des Hochplateaus",
+     "lat": 37.96539,
+     "lon": -119.31442,
+     "z": 3775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Grat",
+     "lat": 37.96659,
+     "lon": -119.3204,
+     "z": 3788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockfeld vom See zum Pfeiler",
+     "von_z": 3230,
+     "bis_z": 3329,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/east-ridge-from-alpine-lake/155656"
+    },
+    {
+     "name": "Ostpfeiler",
+     "von_z": 3329,
+     "bis_z": 3480,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/east-ridge-from-alpine-lake/155656"
+    },
+    {
+     "name": "Südseite des Grats unter der Schneide",
+     "von_z": 3480,
+     "bis_z": 3589,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/east-ridge-from-alpine-lake/155656"
+    },
+    {
+     "name": "Grat hinter der Scharte",
+     "von_z": 3589,
+     "bis_z": 3609,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/east-ridge-from-alpine-lake/155656"
+    },
+    {
+     "name": "Geröll und Platten über das Hochplateau",
+     "von_z": 3609,
+     "bis_z": 3775,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/east-ridge-from-alpine-lake/155656"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat",
+     "von_z": 3775,
+     "bis_z": 3835,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/east-ridge-from-alpine-lake/155656"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/126787866/east-ridge",
+    "https://www.summitpost.org/east-ridge-from-alpine-lake/155656",
+    "https://summitpost.org/mountain/150473",
+    "https://themtsarecalling.com/connesswestridge/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr und Erstbegeher unbekannt. Unterer Teil nach der SummitPost Beschreibung geschätzt, die Seite selbst ließ sich nur im Suchergebnis lesen.",
+   "gesucht": [
+    "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost",
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King",
+    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MOUNT_CONNESS_HARDING_ROUTE_SOUTHWEST_FACE",
+   "name": "Harding Route / Southwest Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": [
+    "Warren Harding",
+    "Glen Denny",
+    "Herb Swedlund"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "grad_original": "YDS 5.10c, Grade IV",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Südwestwand unter der Gedenktafel",
+     "lat": 37.9656,
+     "lon": -119.3224,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach der schwersten Seillänge",
+     "lat": 37.9658,
+     "lon": -119.32222,
+     "z": 3548,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz über dem breiten Riss",
+     "lat": 37.966,
+     "lon": -119.32205,
+     "z": 3635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach dem Quergang",
+     "lat": 37.9661,
+     "lon": -119.32195,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 37.96635,
+     "lon": -119.32175,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung zum Dach, oft nass",
+     "von_z": 3470,
+     "bis_z": 3498,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Fingerriss und Piazschuppe, Schlüsselstelle",
+     "von_z": 3498,
+     "bis_z": 3548,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Schuppe zur brüchigen Verschneidung und Quergang unter dem Dach",
+     "von_z": 3548,
+     "bis_z": 3595,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Eckriss, dann breiter Riss an alten Bohrhaken",
+     "von_z": 3595,
+     "bis_z": 3635,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Quergang auf dem Band nach rechts und Schritt am alten Bohrhaken",
+     "von_z": 3635,
+     "bis_z": 3657,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Steile Verschneidung zum Kamin",
+     "von_z": 3657,
+     "bis_z": 3684,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Ausgestellte Risse mit Henkeln",
+     "von_z": 3684,
+     "bis_z": 3729,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Lose Verschneidung zur Rampe",
+     "von_z": 3729,
+     "bis_z": 3769,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Kurzer steiler Eckriss",
+     "von_z": 3769,
+     "bis_z": 3780,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    },
+    {
+     "name": "Leichtes Blockgelände zum Gipfel",
+     "von_z": 3780,
+     "bis_z": 3835,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/conness-harding/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/112113233",
+    "https://stephabegg.com/trip-reports/california/conness-harding/",
+    "https://americanalpineclub.org/publications/aaj/new-ways-up-old-walls-high-sierra/",
+    "https://en.wikipedia.org/wiki/Mount_Conness"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste Begehung im Mai 1959 über vier Tage mit viel Hakenkletterei und einigen Bohrhaken, erste freie Begehung 1976 durch Galen Rowell und Chris Vandiver. Die Höhen der Stände sind aus den Seillängen verteilt.",
+   "gesucht": [
+    "Mount Conness Harding Route southwest face 1959 first ascent pitches grade",
+    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject",
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "name_spiel": "Hardwick Route / Southwest Face"
+  },
+  {
+   "id": "MM_NEU_CONNESS_PLAN_B",
+   "name": "Plan B",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Jimmy Haden",
+    "Paul Teare"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS V 5.11-",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechter Teil der Südwestwand",
+     "lat": 37.9652,
+     "lon": -119.3218,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des geknickten Fingerrisses",
+     "lat": 37.96535,
+     "lon": -119.3217,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in halber Höhe unter den orangen Verschneidungen",
+     "lat": 37.9656,
+     "lon": -119.3216,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 37.9661,
+     "lon": -119.3212,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze rechtsseitige Verschneidung",
+     "von_z": 3470,
+     "bis_z": 3510,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    },
+    {
+     "name": "Geknickter Fingerriss",
+     "von_z": 3510,
+     "bis_z": 3565,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    },
+    {
+     "name": "Piazverschneidung nach links",
+     "von_z": 3565,
+     "bis_z": 3615,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    },
+    {
+     "name": "Band nach rechts",
+     "von_z": 3615,
+     "bis_z": 3620,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    },
+    {
+     "name": "Steile Ecke und Wandkletterei, Schlüsselstelle",
+     "von_z": 3620,
+     "bis_z": 3680,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    },
+    {
+     "name": "Obere Risse bis zur Kante",
+     "von_z": 3680,
+     "bis_z": 3780,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    },
+    {
+     "name": "Leichtes Blockgelände zum Gipfel",
+     "von_z": 3780,
+     "bis_z": 3835,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-sierra-nevada-conness-plan-b/",
+    "https://americanalpineclub.org/publications/aaj/new-ways-up-old-walls-high-sierra/"
+   ],
+   "offen": "Sieben meist 60 m lange Seillängen. Das Jahr steht nicht im Text, 2001 folgt aus dem Jahrgang 2002 des Jahrbuchs. Der Bericht beschreibt nur den unteren und mittleren Teil, die oberen Risse und alle Höhen sind geschätzt.",
+   "gesucht": [
+    "Mount Conness \"Rosy Crown\" route southwest face first ascent",
+    "Mount Conness southwest face new route AAJ free climb Peter Croft Conness wall 5.12",
+    "Mount Conness Harding Route southwest face 1959 first ascent pitches grade"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CONNESS_LEICHTESTER_WEG",
+   "name": "Südhang von den Young Lakes",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS Klasse 2",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Young Lakes",
+     "lat": 37.95,
+     "lon": -119.345,
+     "z": 3012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner See über den Young Lakes",
+     "lat": 37.9535,
+     "lon": -119.3345,
+     "z": 3118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des breiten Hangs",
+     "lat": 37.956,
+     "lon": -119.33,
+     "z": 3229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Hang rechts der Südwestwand",
+     "lat": 37.959,
+     "lon": -119.323,
+     "z": 3512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang",
+     "lat": 37.961,
+     "lon": -119.32,
+     "z": 3651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochplateau rechts der Südwestwand",
+     "lat": 37.964,
+     "lon": -119.3185,
+     "z": 3693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Grat",
+     "lat": 37.96659,
+     "lon": -119.3204,
+     "z": 3788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Wiesen zum kleinen See",
+     "von_z": 3012,
+     "bis_z": 3118,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204"
+    },
+    {
+     "name": "Blockfelder zum Hangfuß",
+     "von_z": 3118,
+     "bis_z": 3229,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204"
+    },
+    {
+     "name": "Breiter Südwesthang",
+     "von_z": 3229,
+     "bis_z": 3651,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204"
+    },
+    {
+     "name": "Rand des Hochplateaus",
+     "von_z": 3651,
+     "bis_z": 3720,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204"
+    },
+    {
+     "name": "Schmaler Grat mit luftigen Bändern zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3835,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-slope-from-young-lakes/156204"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/south-slope-from-young-lakes/156204",
+    "https://summitpost.org/mountain/150473"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr und Erstbegeher unbekannt. Die Erstbesteigung des Bergs 1864 durch Clarence King und James Gardiner ist belegt, ihr genauer Weg nicht.",
+   "gesucht": [
+    "Mount Conness class 2 from Young Lakes west slopes route Secor first ascent 1864 Clarence King route taken",
+    "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King",
+    "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CONNESS_ABSTIEG",
+   "name": "Abstieg über den Südostgrat und zum Alpine Lake",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS Klasse 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sawmill Campingplatz",
+     "lat": 37.956,
+     "lon": -119.2685,
+     "z": 2974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpine Lake unter dem Ostgrat",
+     "lat": 37.961,
+     "lon": -119.3,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rinne unter dem Hochplateau",
+     "lat": 37.9625,
+     "lon": -119.3075,
+     "z": 3493,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchste Stufe des Hochplateaus",
+     "lat": 37.96539,
+     "lon": -119.31442,
+     "z": 3775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Grat",
+     "lat": 37.96659,
+     "lon": -119.3204,
+     "z": 3788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Conness",
+     "lat": 37.96699,
+     "lon": -119.32125,
+     "z": 3835,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und Pfad zurück (im Aufstieg gelesen)",
+     "von_z": 2974,
+     "bis_z": 3230,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126787866/east-ridge"
+    },
+    {
+     "name": "Blockhalden über dem See",
+     "von_z": 3230,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126787866/east-ridge"
+    },
+    {
+     "name": "Wasserfallrinne, im Frühsommer nass",
+     "von_z": 3400,
+     "bis_z": 3550,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126787866/east-ridge"
+    },
+    {
+     "name": "Hochplateau",
+     "von_z": 3550,
+     "bis_z": 3775,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126787866/east-ridge"
+    },
+    {
+     "name": "Gestufte Trittspur am Südostgrat",
+     "von_z": 3775,
+     "bis_z": 3835,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126787866/east-ridge"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/126787866/east-ridge",
+    "https://stephabegg.com/trip-reports/california/conness-harding/",
+    "https://themtsarecalling.com/connesswestridge/",
+    "https://www.mountainproject.com/route/105982681/north-ridge"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg zum Saddlebag Lake. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost",
+    "Mount Conness West Ridge 12 pitches 5.6 first ascent Harding Rowell southwest face routes mountainproject",
+    "Mount Conness West Ridge mountainproject FA Dick Long 1957 descent gully pitches"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nicht eingetragen: Friendly Muscle (nur rund 180 m, rechtes Ende der Südwand), Unfinished (rund 120 m), Rosy Crown (nur im Bericht zu Plan B erwähnt, Verlauf und Grad unbekannt), die Verbindung vom North Peak über Nord und Westgrat (keine eigene Linie). summitpost.org ließ die Bergseite und die Ostgratseite beim Abruf nicht lesen."
+}
