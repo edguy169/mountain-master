@@ -1,0 +1,917 @@
+{
+ "ziel": "NEU|Grigna und Resegone|Resegone",
+ "name": "Resegone",
+ "hoehe": 1875,
+ "lat": 45.85833,
+ "lon": 9.46889,
+ "gestein": [
+  {
+   "was": "Kalk und Dolomit mit vielen Zacken",
+   "gestein": "Dolomit",
+   "fest": "normal",
+   "quelle": "https://www.mountlive.com/signori-il-resegone/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "startort",
+   "name": "Piani d Erna",
+   "lat": 45.865,
+   "lon": 9.445,
+   "z": 1329,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://f.hikr.org/files/521096.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Azzoni",
+   "lat": 45.8585,
+   "lon": 9.468,
+   "z": 1860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://f.hikr.org/files/521096.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_RESEGONE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Sentiero 1)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter der Stoppani Seite",
+     "lat": 45.862,
+     "lon": 9.458,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Azzoni",
+     "lat": 45.8585,
+     "lon": 9.468,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1329,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 1450,
+     "bis_z": 1860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+    },
+    {
+     "name": "Gipfelweg",
+     "von_z": 1860,
+     "bis_z": 1875,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountlive.com/signori-il-resegone/",
+    "https://f.hikr.org/files/521096.pdf"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Normalweg."
+  },
+  {
+   "id": "MM_NEU_RESEGONE_ABSTIEG",
+   "name": "Abstieg über den Sentiero 1",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter der Stoppani Seite",
+     "lat": 45.862,
+     "lon": 9.458,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Azzoni",
+     "lat": 45.8585,
+     "lon": 9.468,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1329,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 1450,
+     "bis_z": 1860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+    },
+    {
+     "name": "Gipfelweg",
+     "von_z": 1860,
+     "bis_z": 1875,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountlive.com/signori-il-resegone/",
+    "https://f.hikr.org/files/521096.pdf"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_RESEGONE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_RESEGONE_FERRATA_DEL_CENTENARIO",
+   "name": "Ferrata del Centenario",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Klettersteig)",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo del Fò",
+     "lat": 45.853,
+     "lon": 9.455,
+     "z": 1284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pian Serrada",
+     "lat": 45.855,
+     "lon": 9.465,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Passo",
+     "von_z": 1329,
+     "bis_z": 1284,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
+    },
+    {
+     "name": "Leitern und Ketten",
+     "von_z": 1284,
+     "bis_z": 1700,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
+    },
+    {
+     "name": "Gipfelweg",
+     "von_z": 1700,
+     "bis_z": 1875,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/",
+    "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/",
+    "https://www.mountlive.com/signori-il-resegone/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Ältester Klettersteig der Lombardei. Zuerst geht es runter zum Passo del Fò."
+  },
+  {
+   "id": "MM_NEU_RESEGONE_FERRATA_DE_FRANCO",
+   "name": "Ferrata Silvano De Franco",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Klettersteig)",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg De Franco",
+     "lat": 45.8565,
+     "lon": 9.467,
+     "z": 1710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg De Franco",
+     "lat": 45.858,
+     "lon": 9.4685,
+     "z": 1840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg",
+     "von_z": 1329,
+     "bis_z": 1710,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Versicherte Wand",
+     "von_z": 1710,
+     "bis_z": 1840,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Gratstück",
+     "von_z": 1840,
+     "bis_z": 1875,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/",
+    "https://www.mountlive.com/signori-il-resegone/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Endet nahe der Punta Cermenati."
+  },
+  {
+   "id": "MM_NEU_RESEGONE_FERRATA_GAMMA_2",
+   "name": "Ferrata Gamma 2 zum Dente",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D (Klettersteig, geschätzt)",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Gamma 2",
+     "lat": 45.8555,
+     "lon": 9.462,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dente del Resegone",
+     "lat": 45.8565,
+     "lon": 9.4675,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Gamma 2",
+     "von_z": 1329,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Ketten und Leitern",
+     "von_z": 1600,
+     "bis_z": 1810,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Kamm zur Cermenati",
+     "von_z": 1810,
+     "bis_z": 1875,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm",
+    "https://www.mountlive.com/signori-il-resegone/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Einer der schwersten Klettersteige der Gegend. Geht über den Dente."
+  },
+  {
+   "id": "MM_NEU_RESEGONE_CANALONE_CERMENATI",
+   "name": "Canalone Cermenati (Winter)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Croce delle Bedulette",
+     "lat": 45.861,
+     "lon": 9.459,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Cermenati",
+     "lat": 45.859,
+     "lon": 9.467,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1329,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
+    },
+    {
+     "name": "Unteres Couloir",
+     "von_z": 1500,
+     "bis_z": 1700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 1700,
+     "bis_z": 1875,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.lucalorenzetti.com/resegone-canale-cermenati/",
+    "https://www.mountlive.com/signori-il-resegone/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Winterroute mit Ketten."
+  },
+  {
+   "id": "MM_NEU_RESEGONE_CANALONE_BOBBIO",
+   "name": "Canalone Bobbio",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F (geschätzt)",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Bobbio",
+     "lat": 45.857,
+     "lon": 9.46,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dente und Cima Pozzi",
+     "lat": 45.8555,
+     "lon": 9.467,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Bobbio",
+     "von_z": 1329,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Bobbio Rinne",
+     "von_z": 1550,
+     "bis_z": 1760,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Kamm zur Cermenati",
+     "von_z": 1760,
+     "bis_z": 1875,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/",
+    "https://www.mountlive.com/signori-il-resegone/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Teilweise versichert."
+  },
+  {
+   "id": "MM_NEU_RESEGONE_CANALE_VAL_NEGRA",
+   "name": "Canale Val Negra",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Piani d Erna",
+     "lat": 45.865,
+     "lon": 9.445,
+     "z": 1329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Val Negra",
+     "lat": 45.86,
+     "lon": 9.458,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Azzoni",
+     "lat": 45.8585,
+     "lon": 9.468,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Resegone",
+     "lat": 45.85833,
+     "lon": 9.46889,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Val Negra",
+     "von_z": 1329,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://f.hikr.org/files/521096.pdf"
+    },
+    {
+     "name": "Val Negra Rinne",
+     "von_z": 1400,
+     "bis_z": 1860,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://f.hikr.org/files/521096.pdf"
+    },
+    {
+     "name": "Gipfelstück",
+     "von_z": 1860,
+     "bis_z": 1875,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://f.hikr.org/files/521096.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://f.hikr.org/files/521096.pdf",
+    "https://www.mountlive.com/signori-il-resegone/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Leichte Rinne mit kurzer versicherter Stelle."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Klettersteige am Pizzo d'Erna (Gamma 1) führen nicht auf den Resegone und fehlen."
+}
