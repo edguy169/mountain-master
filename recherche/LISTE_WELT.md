@@ -980,7 +980,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 281.1 Ethiopian Highlands, Abuna Yosef (1 Ziele, 1 Einträge)
 
-- [ ] Abuna Yosef (4260 m), 1, `recherche/massiv_229/OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_ABUNA_YOSEF.json`
+- [x] Abuna Yosef (4260 m), 1, `recherche/massiv_229/OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_ABUNA_YOSEF.json`
 
 ### Stück 282.1 Ethiopian Highlands, Ras Dashen (1 Ziele, 1 Einträge)
 
