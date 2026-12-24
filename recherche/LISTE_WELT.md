@@ -1095,7 +1095,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 2.4 Siachen Muztagh, Saltoro Kangri (7 Ziele, 11 Einträge)
 
 - [x] Saltoro Kangri (7742 m), 2, `recherche/massiv_186/OBJ_KARAKORAM_SIACHEN_MUZTAGH_SALTORO_KANGRI.json`
-- [ ] Teram Kangri I (7462 m), 2, `recherche/massiv_186/OBJ_KARAKORAM_SIACHEN_MUZTAGH_TERAM_KANGRI_I.json`
+- [x] Teram Kangri I (7462 m), 2, `recherche/massiv_186/OBJ_KARAKORAM_SIACHEN_MUZTAGH_TERAM_KANGRI_I.json`
 - [ ] Sherpi Kangri I (7380 m), 2, `recherche/massiv_214/OBJ_KARAKORAM_SALTORO_MOUNTAINS_SHERPI_KANGRI_I.json`
 - [x] Apsarasas Kangri I (7245 m), 2, `recherche/massiv_186/OBJ_KARAKORAM_SIACHEN_MUZTAGH_APSARASAS_KANGRI_I.json`
 - [ ] K12 (7428 m), 1, `recherche/massiv_214/OBJ_KARAKORAM_SALTORO_MOUNTAINS_K12.json`
