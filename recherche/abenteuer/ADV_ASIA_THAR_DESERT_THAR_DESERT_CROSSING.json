@@ -1,0 +1,136 @@
+{
+ "ziel": "ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING",
+ "name": "Thar Desert Crossing",
+ "start": {
+  "name": "Jodhpur",
+  "lat": 26.29,
+  "lon": 73.02
+ },
+ "ende": {
+  "name": "Mirpur Khas",
+  "lat": 25.53,
+  "lon": 69.01
+ },
+ "laenge_km": 495.0,
+ "wegpunkte": [
+  {
+   "name": "Jodhpur",
+   "lat": 26.29,
+   "lon": 73.02,
+   "z": 230,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Barmer",
+   "lat": 25.75,
+   "lon": 71.39,
+   "z": 230,
+   "km": 200.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Grenze bei Munabao",
+   "lat": 25.73,
+   "lon": 70.27,
+   "z": 100,
+   "km": 325.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Umarkot (Thar, Pakistan)",
+   "lat": 25.36,
+   "lon": 69.74,
+   "z": 20,
+   "km": 415.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Mirpur Khas",
+   "lat": 25.53,
+   "lon": 69.01,
+   "z": 15,
+   "km": 495.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Steppe bis Barmer",
+   "von_km": 0.0,
+   "bis_km": 200.0,
+   "boden": "Geröll",
+   "hoehe_von": 230,
+   "hoehe_bis": 230,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel"
+   ]
+  },
+  {
+   "name": "Dünen an der Grenze",
+   "von_km": 200.0,
+   "bis_km": 325.0,
+   "boden": "Dünen",
+   "hoehe_von": 230,
+   "hoehe_bis": 100,
+   "gefahren": [
+    "Staubsturm",
+    "Hitze",
+    "Militär an der Grenze"
+   ]
+  },
+  {
+   "name": "Sindh-Thar",
+   "von_km": 325.0,
+   "bis_km": 415.0,
+   "boden": "Sand",
+   "hoehe_von": 100,
+   "hoehe_bis": 20,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Schlangen"
+   ]
+  },
+  {
+   "name": "Bewässertes Land bis Mirpur Khas",
+   "von_km": 415.0,
+   "bis_km": 495.0,
+   "boden": "Sand",
+   "hoehe_von": 20,
+   "hoehe_bis": 15,
+   "gefahren": [
+    "Hitze",
+    "Monsunregen"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "November bis Februar",
+  "temperatur": "geschätzt 5 bis 30 Grad im Winter, im Mai 46 bis 51 Grad belegt für Jaisalmer und Phalodi",
+  "wind": "heißer Loo-Wind im Frühsommer, Staubstürme, Monsun Juli bis September"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": null,
+   "wer": "kein Name belegt, seit Jahrhunderten Karawanenweg zwischen Rajasthan und Sindh (geschätzt)",
+   "quelle": "daten/routen.json"
+  }
+ ],
+ "stand_1963": "Seit Jahrhunderten von Karawanen begangen, dazu Eisenbahn Jodhpur nach Hyderabad. Ein benannter Expeditionsweg ist nicht belegt.",
+ "anreise": {
+  "wie": "Zug nach Jodhpur (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Grenze Indien und Pakistan, 1963 schwierig, seit 1965 an dieser Stelle zeitweise ganz geschlossen, heute zu Fuß nicht erlaubt (geschätzt)"
+ },
+ "stationen": [],
+ "varianten": "Nur auf der indischen Seite, zum Beispiel Bikaner bis Jaisalmer.",
+ "quellen": [
+  "https://dandlwandering10.blogspot.com/2018/05/across-thar-desert-from-bikaner-to.html",
+  "https://www.newkerala.com/news/a/rajasthan-jaisalmer-sizzles-46c-as-heatwave-intensifies-232.htm",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Sehr dünn belegt. Keine Quelle zu einer Querung zu Fuß gefunden, die ganze Strecke ist eine Annahme. Keine Rekorde mit Namen, keine Stationen."
+}

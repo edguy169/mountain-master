@@ -23,5 +23,5 @@ Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei E
 - [x] Shackleton Endurance Escape Recreation, 1, `recherche/abenteuer/ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION.json`. Nur die Überquerung von Südgeorgien zu Fuß, die Bootsfahrt ist die Anreise (P331).
 - [x] South Island Alpine Traverse, 1, `recherche/abenteuer/ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE.json`.
 - [x] Taklamakan Desert Crossing, 1, `recherche/abenteuer/ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING.json`.
-- [ ] Thar Desert Crossing, 1, `recherche/abenteuer/ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING.json`.
+- [x] Thar Desert Crossing, 1, `recherche/abenteuer/ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING.json`.
 - [x] Ténéré Crossing, 1, `recherche/abenteuer/ADV_AFRICA_TENERE_TENERE_CROSSING.json`.
