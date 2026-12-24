@@ -349,7 +349,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 89.1 Jotunheimen (2 Ziele, 9 Einträge)
 
 - [x] Store Skagastølstind (2405 m), 6, `recherche/massiv_83/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STORE_SKAGAST_LSTIND.json`
-- [ ] Galdhøpiggen (2469 m), 3, `recherche/massiv_83/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_GALDH_PIGGEN.json`
+- [x] Galdhøpiggen (2469 m), 3, `recherche/massiv_83/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_GALDH_PIGGEN.json`
 
 ### Stück 90.1 Romsdal Alps (2 Ziele, 10 Einträge)
 

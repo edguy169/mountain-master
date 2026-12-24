@@ -1,0 +1,681 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_GALDH_PIGGEN",
+ "name": "Galdhøpiggen",
+ "hoehe": 2469,
+ "lat": 61.63647,
+ "lon": 8.31244,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": null,
+   "fest": "normal",
+   "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Spiterstulen",
+   "lat": 61.62483,
+   "lon": 8.40458,
+   "z": 1106,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Juvasshytta",
+   "lat": 61.67278,
+   "lon": 8.3707,
+   "z": 1841,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Keilhaus topp",
+   "lat": 61.63495,
+   "lon": 8.32638,
+   "z": 2355,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Svellnose",
+   "lat": 61.63364,
+   "lon": 8.33804,
+   "z": 2272,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Glittertinden",
+   "lat": 61.65128,
+   "lon": 8.55755,
+   "z": 2452,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GALDHPIGGEN_SPITERSTULEN_ROUTE",
+   "name": "Spiterstulen-Route über Svellnose und Keilhaus topp",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin F (Blockstellen I)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Spiterstulen",
+     "lat": 61.62483,
+     "lon": 8.40458,
+     "z": 1106,
+     "genau": "belegt"
+    },
+    {
+     "name": "Svellnose",
+     "lat": 61.63364,
+     "lon": 8.33804,
+     "z": 2272,
+     "genau": "belegt"
+    },
+    {
+     "name": "Keilhaus topp",
+     "lat": 61.63495,
+     "lon": 8.32638,
+     "z": 2355,
+     "genau": "belegt"
+    },
+    {
+     "name": "Galdhøpiggen",
+     "lat": 61.63647,
+     "lon": 8.31244,
+     "z": 2469,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Pfad und Blockhalden auf die Svellnose",
+     "von_z": 1106,
+     "bis_z": 2272,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Grat über den Keilhaus topp",
+     "von_z": 2272,
+     "bis_z": 2355,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Geröll, Firn und kleine Gletscherstücke zum Gipfel",
+     "von_z": 2355,
+     "bis_z": 2469,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/eastern-ridge-from-spiterstulen/239068",
+    "https://en.wikipedia.org/wiki/Galdh%C3%B8piggen"
+   ],
+   "gesucht": [
+    "Galdhøpiggen Spiterstulen route ascent description height Svellnosbreen Keilhaus topp",
+    "Seite geöffnet: https://summitpost.org/eastern-ridge-from-spiterstulen/239068 (Spiterstulen Route)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Galdh%C3%B8piggen (Spiterstulen Route)"
+   ],
+   "offen": "Rot markiert, rund 1350 Höhenmeter. Jahr und Erstbegeher dieser Route nicht gefunden (der Berg wurde 1850 erstmals bestiegen)."
+  },
+  {
+   "id": "ROUTE_GALDHPIGGEN_JUVASSHYTTASTYGGEBREEN_ROUTE",
+   "name": "Juvasshytta und Styggebreen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin F, Grad I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Juvasshytta",
+     "lat": 61.67278,
+     "lon": 8.3707,
+     "z": 1841,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rand des Styggebreen",
+     "lat": 61.655,
+     "lon": 8.342,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat mit großem Steinmann",
+     "lat": 61.642,
+     "lon": 8.32,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galdhøpiggen",
+     "lat": 61.63647,
+     "lon": 8.31244,
+     "z": 2469,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiniger Pfad über die Hochfläche",
+     "von_z": 1841,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ut.no/turforslag/116788"
+    },
+    {
+     "name": "Styggebreen am Seil",
+     "von_z": 2040,
+     "bis_z": 2190,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggebreen-glacier-route-galdh-piggen/764582"
+    },
+    {
+     "name": "Steiler Firnhang auf den Grat",
+     "von_z": 2190,
+     "bis_z": 2280,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/styggebreen-glacier-route-galdh-piggen/764582"
+    },
+    {
+     "name": "Grat und letzte Eisrampe zum Gipfel",
+     "von_z": 2280,
+     "bis_z": 2469,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://scandinavianmountains.com/areas/10-galdh%C3%B8piggen-massif/mountains/10.01-galdh%C3%B8piggen/alternative.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/styggebreen-glacier-route-galdh-piggen/764582",
+    "https://scandinavianmountains.com/areas/10-galdh%C3%B8piggen-massif/mountains/10.01-galdh%C3%B8piggen/alternative.htm",
+    "https://ut.no/turforslag/116788"
+   ],
+   "gesucht": [
+    "Galdhøpiggen Juvasshytta Styggebreen guided glacier crossing route Piggholet",
+    "Seite geöffnet: https://summitpost.org/styggebreen-glacier-route-galdh-piggen/764582 (Juvasshytta–Styggebreen Route)",
+    "Seite geöffnet: https://scandinavianmountains.com/areas/10-galdh%C3%B8piggen-massif/mountains/10.01-galdh%C3%B8piggen/alternative.htm (Route from Juvvasshytta)",
+    "Seite geöffnet: https://ut.no/turforslag/116788 (Galdhøpiggen fra Juvasshytta)"
+   ],
+   "offen": "Kürzeste Route, rund 630 Höhenmeter, nur mit Führer über den Gletscher. Jahr und Erstbegeher nicht gefunden."
+  },
+  {
+   "id": "ROUTE_GALDHPIGGEN_GALDHPIGGENGLITTERTIND_HIGH_TRAVERSE",
+   "name": "Überschreitung Glittertind und Galdhøpiggen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Glittertinden",
+     "lat": 61.65128,
+     "lon": 8.55755,
+     "z": 2452,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stendalen",
+     "lat": 61.646,
+     "lon": 8.5,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spiterstulen",
+     "lat": 61.62483,
+     "lon": 8.40458,
+     "z": 1106,
+     "genau": "belegt"
+    },
+    {
+     "name": "Svellnose",
+     "lat": 61.63364,
+     "lon": 8.33804,
+     "z": 2272,
+     "genau": "belegt"
+    },
+    {
+     "name": "Keilhaus topp",
+     "lat": 61.63495,
+     "lon": 8.32638,
+     "z": 2355,
+     "genau": "belegt"
+    },
+    {
+     "name": "Galdhøpiggen",
+     "lat": 61.63647,
+     "lon": 8.31244,
+     "z": 2469,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnplateau und Schneehang hinunter vom Glittertind",
+     "von_z": 2452,
+     "bis_z": 2000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/from-spiterstulen/1082993"
+    },
+    {
+     "name": "Steiniger Abstieg über Stendalen ins Visdalen",
+     "von_z": 2000,
+     "bis_z": 1106,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/from-spiterstulen/1082993"
+    },
+    {
+     "name": "Markierter Pfad und Blockhalden auf die Svellnose",
+     "von_z": 1106,
+     "bis_z": 2272,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Grat über den Keilhaus topp",
+     "von_z": 2272,
+     "bis_z": 2355,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Geröll, Firn und kleine Gletscherstücke zum Gipfel",
+     "von_z": 2355,
+     "bis_z": 2469,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/from-spiterstulen/1082993",
+    "https://summitpost.org/eastern-ridge-from-spiterstulen/239068",
+    "https://huntingforbliss.com/glittertind-hike"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://huntingforbliss.com/glittertind-hike (Glittertind von Spiterstulen)",
+    "Galdhøpiggen Glittertind traverse route Spiterstulen crossing summit to summit",
+    "Galdhøpiggen Glittertind samme dag tur fra Juvasshytta Spiterstulen traverse begge toppene rute",
+    "Seite geöffnet: https://summitpost.org/from-spiterstulen/1082993 (Glittertind von Spiterstulen)",
+    "Seite geöffnet: https://summitpost.org/eastern-ridge-from-spiterstulen/239068 (Galdhøpiggen von Spiterstulen)"
+   ],
+   "offen": "Eine beschriebene Überschreitung als eine Route wurde nicht gefunden. Zusammengesetzt aus den beiden Wegen über Spiterstulen, erst bergab (runter vom Glittertind ins Tal), dann hinauf. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GALDHPIGGEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Spiterstulen (ohne Gletscherseil)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin F",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Spiterstulen",
+     "lat": 61.62483,
+     "lon": 8.40458,
+     "z": 1106,
+     "genau": "belegt"
+    },
+    {
+     "name": "Svellnose",
+     "lat": 61.63364,
+     "lon": 8.33804,
+     "z": 2272,
+     "genau": "belegt"
+    },
+    {
+     "name": "Keilhaus topp",
+     "lat": 61.63495,
+     "lon": 8.32638,
+     "z": 2355,
+     "genau": "belegt"
+    },
+    {
+     "name": "Galdhøpiggen",
+     "lat": 61.63647,
+     "lon": 8.31244,
+     "z": 2469,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Pfad und Blockhalden auf die Svellnose",
+     "von_z": 1106,
+     "bis_z": 2272,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Grat über den Keilhaus topp",
+     "von_z": 2272,
+     "bis_z": 2355,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Geröll, Firn und kleine Gletscherstücke zum Gipfel",
+     "von_z": 2355,
+     "bis_z": 2469,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/eastern-ridge-from-spiterstulen/239068",
+    "https://www.visitnorway.no/listings/galdhopiggen-med-eller-utan-guide-fra-spiterstulen/213720/"
+   ],
+   "gesucht": [],
+   "offen": "Gleiche Linie wie die Spiterstulen-Route.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_GALDHPIGGEN_SPITERSTULEN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GALDHPIGGEN_ABSTIEG",
+   "name": "Abstieg nach Spiterstulen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Spiterstulen (Ziel)",
+     "lat": 61.62483,
+     "lon": 8.40458,
+     "z": 1106,
+     "genau": "belegt"
+    },
+    {
+     "name": "Svellnose",
+     "lat": 61.63364,
+     "lon": 8.33804,
+     "z": 2272,
+     "genau": "belegt"
+    },
+    {
+     "name": "Keilhaus topp",
+     "lat": 61.63495,
+     "lon": 8.32638,
+     "z": 2355,
+     "genau": "belegt"
+    },
+    {
+     "name": "Galdhøpiggen",
+     "lat": 61.63647,
+     "lon": 8.31244,
+     "z": 2469,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Pfad und Blockhalden auf die Svellnose",
+     "von_z": 1106,
+     "bis_z": 2272,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Grat über den Keilhaus topp",
+     "von_z": 2272,
+     "bis_z": 2355,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    },
+    {
+     "name": "Geröll, Firn und kleine Gletscherstücke zum Gipfel",
+     "von_z": 2355,
+     "bis_z": 2469,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/eastern-ridge-from-spiterstulen/239068"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg auf dem Aufstiegsweg, rund zwei Stunden.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_GALDHPIGGEN_SPITERSTULEN_ROUTE"
+  }
+ ]
+}
