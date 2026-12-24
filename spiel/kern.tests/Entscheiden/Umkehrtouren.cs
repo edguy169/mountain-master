@@ -88,7 +88,7 @@ public static class Umkehrtouren
         foreach (var f in Alle.Where(f => f.Tour.Name.Contains(nur)))
             foreach (int st in stufe is int s ? new[] { s } : new[] { f.Passend, f.Schwach })
             {
-                var uhr = Stopwatch.StartNew(); var l = new Ausgegangen[zahl]; Parallel.For(0, zahl, i => { l[i] = Lauf(f, i, st); l[i].Tour = null!; l[i].Gruppe = null!; }); double M(IEnumerable<double> x) { var y = x.OrderBy(z => z).ToArray(); return y.Length == 0 ? 0 : y[y.Length / 2]; }
+                var uhr = Stopwatch.StartNew(); var l = new Ausgegangen[zahl]; Parallel.For(0, zahl, new ParallelOptions { MaxDegreeOfParallelism = Environment.ProcessorCount }, i => { var eine = Stopwatch.StartNew(); using var wecker = new Timer(_ => aus.WriteLine($"   LANGSAM: Tour {i} rechnet schon {eine.Elapsed.TotalSeconds:0} s"), null, 15000, 15000); l[i] = Lauf(f, i, st); l[i].Tour = null!; l[i].Gruppe = null!; }); double M(IEnumerable<double> x) { var y = x.OrderBy(z => z).ToArray(); return y.Length == 0 ? 0 : y[y.Length / 2]; }
                 var oben = l.Where(e => e.Oben).ToArray(); var um = l.Where(e => !e.Oben).ToArray();
                 aus.WriteLine($"{f.Tour.Name}, Stufe {st}: {zahl} Touren in {uhr.Elapsed.TotalSeconds:0} s");
                 aus.WriteLine($"   oben {oben.Length}, gar nicht erst losgegangen {um.Count(e => e.Heil && e.Stunden < .01)}, umgekehrt und heil unten {um.Count(e => e.Heil && e.Stunden >= .01)} (davon {um.Count(e => e.Heil && e.Stunden >= .01 && e.Geweigert)}, weil einer sich weigerte), Tote {l.Sum(e => e.Tote)} in {l.Count(e => e.Tote > 0)} Touren, schwer verletzt {l.Sum(e => e.Schwer)}, Stürze je Tour {l.Average(e => e.Stuerze):0.00}, Biwaks {l.Average(e => e.Biwaks):0.0}");
