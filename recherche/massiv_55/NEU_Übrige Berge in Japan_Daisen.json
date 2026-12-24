@@ -67,6 +67,17 @@
    "baujahr": null,
    "lager": null,
    "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+  },
+  {
+   "art": "markant",
+   "name": "Obyobu Felswand",
+   "lat": 35.374,
+   "lon": 133.55,
+   "z": 1530,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mlit.go.jp/tagengo-db/H30-01013.html"
   }
  ],
  "routen": [
@@ -630,7 +641,872 @@
     "伯耆大山 北壁 弥山尾根 初登攀 昭和 山岳会 開拓史"
    ],
    "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DAISEN_BESSAN_GRAT",
+   "name": "Bessan Grat (北壁別山尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "池田滋",
+    "馬場正義"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bessan Grat Beginn im Tal",
+     "lat": 35.3776,
+     "lon": 133.5433,
+     "z": 1155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessan Grat unterer Rücken",
+     "lat": 35.376,
+     "lon": 133.5436,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessan Grat Steilstufe",
+     "lat": 35.3744,
+     "lon": 133.5438,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessan Grat Vorgipfel",
+     "lat": 35.37322,
+     "lon": 133.54398,
+     "z": 1545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessan Grat Ende am Hauptgrat",
+     "lat": 35.37178,
+     "lon": 133.54215,
+     "z": 1625,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bewaldeter Fuß zwischen den beiden Gräben",
+     "von_z": 1155,
+     "bis_z": 1220,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    },
+    {
+     "name": "Felsiger Grat mit Schnee",
+     "von_z": 1220,
+     "bis_z": 1370,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    },
+    {
+     "name": "Steiler Aufschwung zum Vorgipfel",
+     "von_z": 1370,
+     "bis_z": 1545,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    },
+    {
+     "name": "Schmaler Schneegrat zum Hauptgrat",
+     "von_z": 1545,
+     "bis_z": 1625,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+   ],
+   "offen": "Erstbegehung Ende Mai 1931 durch zwei Studenten der 6. Oberschule, beschrieben als der Felsgrat zwischen Bessan Graben und Misen Graben. Wie weit er mit der Mittelrippe übereinstimmt, ist offen. Linie und Feldwerte geschätzt.",
+   "gesucht": [
+    "大山北壁 別山尾根 雪稜 登攀 記録",
+    "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀",
+    "大山北壁 弥山尾根東稜 別山尾根 七合尾根 冬季登攀 取付き"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DAISEN_BYOBU_GRAT",
+   "name": "Byobu Grat (屏風尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1939,
+   "erstbegeher": [
+    "泉尾",
+    "小野 (広島山岳会)"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Byobu Grat Fuß",
+     "lat": 35.3766,
+     "lon": 133.552,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Byobu Grat Mitte",
+     "lat": 35.375,
+     "lon": 133.5524,
+     "z": 1512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Byobu Grat Ende oben",
+     "lat": 35.3742,
+     "lon": 133.5522,
+     "z": 1582,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bewachsener brüchiger Grat unten",
+     "von_z": 1435,
+     "bis_z": 1512,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    },
+    {
+     "name": "Scharfer oberer Gratteil",
+     "von_z": 1512,
+     "bis_z": 1582,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+   ],
+   "offen": "Nur Name, Jahr (März 1939) und Namen belegt. Lage an der Ostseite der Nordwand und alle Werte geschätzt.",
+   "gesucht": [
+    "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁",
+    "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DAISEN_NAKANOSAWA",
+   "name": "Nakanosawa (中ノ沢)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "erstbegeher": [
+    "石橋省三",
+    "加藤秀木",
+    "田中丸吉三郎",
+    "小野庸"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Nakanosawa Einstieg der Platten",
+     "lat": 35.3756,
+     "lon": 133.5462,
+     "z": 1262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nakanosawa zweite Steilstufe",
+     "lat": 35.374,
+     "lon": 133.5461,
+     "z": 1455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nakanosawa Verengung",
+     "lat": 35.3727,
+     "lon": 133.546,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nakanosawa Ausstieg",
+     "lat": 35.3713,
+     "lon": 133.546,
+     "z": 1712,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breite Platten im unteren Graben",
+     "von_z": 1262,
+     "bis_z": 1455,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.kac.gr.jp/241104nakanosawa/"
+    },
+    {
+     "name": "Obere Stufe mit losen Steinen",
+     "von_z": 1455,
+     "bis_z": 1610,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.kac.gr.jp/241104nakanosawa/"
+    },
+    {
+     "name": "Schrofen zum Hauptgrat",
+     "von_z": 1610,
+     "bis_z": 1712,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.kac.gr.jp/241104nakanosawa/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm",
+    "https://www.kac.gr.jp/241104nakanosawa/"
+   ],
+   "offen": "Jahr und Namen sind die der ersten Winterbegehung (27. und 28. Dezember 1939). Wer den Graben zuerst im Sommer ging, ist nicht belegt. Er liegt rechts neben der Kobyobu Wand, unten fester, oben lose. Linie und Werte geschätzt.",
+   "gesucht": [
+    "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁",
+    "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DAISEN_OBYOBU_MINATO",
+   "name": "Obyobu Wand, Minato Route (大屏風岩港ルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1948,
+   "erstbegeher": [
+    "港叶",
+    "岡田允克"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Obyobu Minato Wandfuß",
+     "lat": 35.3754,
+     "lon": 133.5503,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obyobu Minato unteres Band",
+     "lat": 35.3744,
+     "lon": 133.5503,
+     "z": 1505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obyobu Minato Wandmitte",
+     "lat": 35.3737,
+     "lon": 133.5504,
+     "z": 1555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obyobu Minato Ausstieg",
+     "lat": 35.3726,
+     "lon": 133.5503,
+     "z": 1618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil in lockerem Fels",
+     "von_z": 1440,
+     "bis_z": 1505,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.oct-net.ne.jp/w-hasama/tokokainokaze/kuriwagatouhan/171009kuriwagatouhan.html"
+    },
+    {
+     "name": "Mittlerer Wandteil mit kleinem Überhang",
+     "von_z": 1505,
+     "bis_z": 1555,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.oct-net.ne.jp/w-hasama/tokokainokaze/kuriwagatouhan/171009kuriwagatouhan.html"
+    },
+    {
+     "name": "Erdiger steiler Ausstieg",
+     "von_z": 1555,
+     "bis_z": 1618,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.oct-net.ne.jp/w-hasama/tokokainokaze/kuriwagatouhan/171009kuriwagatouhan.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm",
+    "http://www.oct-net.ne.jp/w-hasama/tokokainokaze/kuriwagatouhan/171009kuriwagatouhan.html"
+   ],
+   "offen": "Erstbegehung 23. November 1948. Ein späterer Bericht nennt etwa 10 Seillängen, weiche Haken und einen kleinen Überhang, die Zuordnung dieser Stelle zur Route ist nicht sicher. Linie und Werte geschätzt, Schreibweise des zweiten Namens unsicher.",
+   "gesucht": [
+    "大屏風岩 港ルート 港叶 初登 大屏風岩中央カンテ 昭和28年 大山 登攀の歴史",
+    "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DAISEN_OBYOBU_KAGAMIIWA",
+   "name": "Obyobu Wand, Kagamiiwa Route (大屏風岩鏡岩ルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": [
+    "小林義明",
+    "上田満",
+    "小島勉",
+    "山村健児"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Obyobu Kagamiiwa Wandfuß in der Westrinne",
+     "lat": 35.3753,
+     "lon": 133.5489,
+     "z": 1410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obyobu Kagamiiwa Fuß des Spiegelfels",
+     "lat": 35.3743,
+     "lon": 133.5492,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obyobu Kagamiiwa oberes Ende der Platte",
+     "lat": 35.3734,
+     "lon": 133.5494,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obyobu Kagamiiwa Ausstieg",
+     "lat": 35.3725,
+     "lon": 133.5495,
+     "z": 1600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Westrinne",
+     "von_z": 1410,
+     "bis_z": 1470,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/77-daesen-kante-fuyu/77-daisen-kanteno-haitai.html"
+    },
+    {
+     "name": "Künstliche Kletterei am Spiegelfels",
+     "von_z": 1470,
+     "bis_z": 1530,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/77-daesen-kante-fuyu/77-daisen-kanteno-haitai.html"
+    },
+    {
+     "name": "Brüchiger Ausstieg",
+     "von_z": 1530,
+     "bis_z": 1600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/77-daesen-kante-fuyu/77-daisen-kanteno-haitai.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm",
+    "http://www1.megaegg.ne.jp/~yama1349/77-daesen-kante-fuyu/77-daisen-kanteno-haitai.html"
+   ],
+   "offen": "Erstbegehung 24. September 1952 durch die Bergsteiger der Yahata Stahlwerke mit vielen künstlichen Haken. Der genaue Verlauf ist laut Quelle schwer zu bestimmen. Erste Winterbegehung durch eine Gruppe aus Kobe, Jahr nicht lesbar. Linie und Werte geschätzt.",
+   "gesucht": [
+    "大山北壁 鏡岩ルート 初登 八幡製鉄所山岳部 大屏風岩中央カンテ 初登攀 昭和",
+    "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DAISEN_BESSAN_STIRNWAND",
+   "name": "Bessan Stirnwand (別山正面)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1948,
+   "erstbegeher": [
+    "港叶",
+    "高田允克"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bessan Stirnwand Wandfuß",
+     "lat": 35.375,
+     "lon": 133.5444,
+     "z": 1325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessan Stirnwand Wandmitte",
+     "lat": 35.3741,
+     "lon": 133.5442,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bessan Stirnwand Vorgipfel",
+     "lat": 35.37318,
+     "lon": 133.544,
+     "z": 1546,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der rechten Rinne",
+     "von_z": 1325,
+     "bis_z": 1440,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    },
+    {
+     "name": "Steile Stirnwand",
+     "von_z": 1440,
+     "bis_z": 1546,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/108-daien-hatu-touhan/108-daisen-hatu-touhan-rekisi.htm"
+   ],
+   "offen": "Laut Klettergeschichte 1948 erstbegangen. Wo genau an der Wand, ist nicht belegt. 1951 ging ein Alleingänger die rechte Rinne. Linie und Werte geschätzt.",
+   "gesucht": [
+    "大屏風岩 港ルート 港叶 初登 大屏風岩中央カンテ 昭和28年 大山 登攀の歴史",
+    "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DAISEN_TAKISAWA_GRAT",
+   "name": "Takisawa Grat (滝沢尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Takisawa Grat Fuß",
+     "lat": 35.3758,
+     "lon": 133.5445,
+     "z": 1271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Takisawa Grat Felsaufschwung",
+     "lat": 35.3742,
+     "lon": 133.5445,
+     "z": 1383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Takisawa Grat Buschgrat",
+     "lat": 35.3729,
+     "lon": 133.5445,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Takisawa Grat Ende am Hauptgrat",
+     "lat": 35.3713,
+     "lon": 133.5445,
+     "z": 1682,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels am Gratfuß, rechts umgehbar",
+     "von_z": 1271,
+     "bis_z": 1383,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.arashi.fuyu.gs/yamahoukoku3/20230304daisentakisawaone.pdf"
+    },
+    {
+     "name": "Buschiger Grat",
+     "von_z": 1383,
+     "bis_z": 1540,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www.arashi.fuyu.gs/yamahoukoku3/20230304daisentakisawaone.pdf"
+    },
+    {
+     "name": "Oberer Schneegrat",
+     "von_z": 1540,
+     "bis_z": 1682,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.arashi.fuyu.gs/yamahoukoku3/20230304daisentakisawaone.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.arashi.fuyu.gs/yamahoukoku3/20230304daisentakisawaone.pdf"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Ein Bericht nennt eine etwas knifflige Stelle in der zweiten Seillänge. Linie und Werte geschätzt.",
+   "gesucht": [
+    "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁",
+    "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DAISEN_MISEN_OSTRIPPE",
+   "name": "Misen Grat, Ostrippe (弥山尾根東稜)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Misen Ostrippe Fuß",
+     "lat": 35.376,
+     "lon": 133.5418,
+     "z": 1222,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misen Ostrippe Mitte",
+     "lat": 35.3742,
+     "lon": 133.5415,
+     "z": 1344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misen Ostrippe obere Schneide",
+     "lat": 35.3728,
+     "lon": 133.5413,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misen Ostrippe Ende am Hauptgrat",
+     "lat": 35.3712,
+     "lon": 133.5411,
+     "z": 1670,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rücken",
+     "von_z": 1222,
+     "bis_z": 1344,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=311808"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 1344,
+     "bis_z": 1530,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=311808"
+    },
+    {
+     "name": "Schmale Schneide",
+     "von_z": 1530,
+     "bis_z": 1670,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=311808"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=311808"
+   ],
+   "offen": "Nur der Name ist belegt. Linie und Werte geschätzt.",
+   "gesucht": [
+    "大山北壁 弥山尾根東稜 別山尾根 七合尾根 冬季登攀 取付き",
+    "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
   }
  ],
- "bemerkung_fehlend": "Noch nicht vollständig. Nicht einzeln gesucht sind Misen Grat Ostrippe (弥山尾根東稜), Bessan Grat (別山尾根), 7. Stationsgrat (七合尾根), die Platten Takizawa und Nakanosawa sowie die Wände Obyobu und Kobyobu."
+ "bemerkung_fehlend": "Weitere in der Klettergeschichte genannte Ziele sind nicht einzeln erfasst, darunter der Grat an der 7. und 8. Station, Tengusawa, Ninosawa, Sambonyari und die Westwand des Sankoho (1951). Die Lage aller Wege in der Nordwand ist geschätzt, die Wände verändern sich durch Einstürze."
 }

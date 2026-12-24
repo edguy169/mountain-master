@@ -427,7 +427,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 45.1 Übrige Berge in Japan, Daisen (1 Ziele, 0 Einträge)
 
-- [ ] Daisen (1729 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Daisen.json`
+- [x] Daisen (1729 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Daisen.json`
 
 ### Stück 43.1 Akaishi-Gebirge, Aka-dake (4 Ziele, 5 Einträge)
 
