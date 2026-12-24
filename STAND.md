@@ -54,6 +54,9 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | S6 | Programmieren, Oberfläche: alle Seiten, 3D-Ansicht, Anschluss an das Spiel. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.3 angenommen (24.12.2026). S6.4 (Seiten an das Spiel hängen) freigegeben, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
 | S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Freigegeben am 24.12.2026 |
 | RED 2 | Zwei Prüfungen für S4 und S5. Auftrag `spiel/AUFTRAG_RED.md`, Runde 2 | Freigegeben am 24.12.2026 |
+| WM-G | World Mode, Gerüst samt Kalender. Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
+| D1 | World Mode, Daten Berge (A28, A29, A50). Auftrag `recherche/AUFTRAG_DATEN_WM.md` | Freigegeben am 24.12.2026 |
+| D2 | World Mode, Daten Orte und Wege (A39, A40, A47). Auftrag `recherche/AUFTRAG_DATEN_WM.md` | Freigegeben am 24.12.2026 |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
@@ -84,7 +87,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Dritte Kartenwelle vorbereitet (24.12.2026).** Der Rest der Welt sind 270 Karten in 17 Paketen, Aufteilung in `verfahren/LISTE_KARTEN_WELT.md`. Der Auftraggeber wartet damit, bis das gemeinsame Bauprogramm fertig ist (24.12.2026). Das beginnt, sobald die Dolomiten fertig sind (Auftrag BP).
 
-**Coding-Plan World Mode v3 (24.12.2026).** 39 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v3.md`. Noch nicht freigegeben, beginnt nach der Abnahme des Prototyps.
+**Coding-Plan World Mode v4 (24.12.2026).** 39 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v4.md`. Gerüst und Daten laufen seit 24.12.2026, die acht Themen beginnen nach den Korrekturen aus RED 2.
 
 **Blüemlisalp (3.3) und Gran Paradiso (30.1) angenommen (24.12.2026).** `FERTIG` beim Betreuer bei beiden ja. Bilder und Bericht kommen mit den Écrins.
 

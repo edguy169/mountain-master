@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v3
+# Mountain Master Coding-Plan World Mode v4
 
 Dec 24, 2026 · @Pascal
 
@@ -8,7 +8,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 
 | Was schon da ist | Woher |
 | --- | --- |
-| Alle Regeln, fertig besprochen und geprüft | Konzept v449, Punkte 8 bis 11 und 9.2a bis 9.8 |
+| Alle Regeln, fertig besprochen und geprüft | Konzept v450, Punkte 8 bis 11 und 9.2a bis 9.8 |
 | Rund 70 Probeprogramme mit Zahlen | verfahren/spiel/ |
 | Daten zu Kletterern, Ländern, Löhnen, Vereinen, Geldgebern, Orten und Namen | daten/ |
 | Entwürfe aller Seiten | oberflaeche/ |
@@ -60,18 +60,29 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
 | WM8.4 | Verkaufsfertig | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A9 | keine | WM8.3 |
 
-## Wellen
+## Ablauf
 
-| Welle | Pakete gleichzeitig | Warum so |
+Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem Chat, die gleichzeitig laufen. Fehlt etwas aus einem anderen Thema, baut man mit einem Platzhalter weiter und tauscht ihn später.
+
+| Schritt | Wer | Was | Wann |
+| --- | --- | --- | --- |
+| Gerüst | 1 Chat | WM0.1 und alle Anschlüsse zwischen den Themen, mit Platzhaltern | seit 24.12.2026, neben RED |
+| Daten | 2 Chats mit Sonnet | A28, A29, A50 und A39, A40, A47 | seit 24.12.2026 |
+| Themen | 8 Chats | siehe unten | wenn das Gerüst geprüft ist und die Fehler aus RED 2 behoben sind |
+| Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
+| Abnahme | Betreuer | prüft, legt Fragen vor | danach |
+| Schluss | | WM7.3, WM8.1 bis WM8.4, WM7.4 | nacheinander |
+
+| Thema | Ordner in spiel/kern/Karriere/ | Pakete in dieser Reihenfolge |
 | --- | --- | --- |
-| 1 | WM0.1, WM0.3, WM1.1, WM1.3, WM2.1 | Eigene Ordner, brauchen nur den Prototyp |
-| 2 | WM0.2, WM0.4, WM1.2, WM1.4, WM2.2, WM3.1, WM5.1, WM6.1, WM7.1 | Kalender, Leute und Beziehungen stehen |
-| 3 | WM3.2 bis WM3.4, WM5.2, WM5.3, WM5.5, WM5.6, WM6.2, WM6.3, WM4.5 | Jetzt können andere Kletterer leben und planen |
-| 4 | WM4.1 bis WM4.4, WM5.4, WM6.4, WM6.5, WM1.5, WM7.2 | Braucht Planung, Geld und Ruhm |
-| 5 | WM7.3, WM8.1 | Texte und zwei RED-Prüfungen |
-| 6 | WM8.2 bis WM8.4, WM7.4 | Probekarrieren, Eichen, Verkauf |
-
-Es fängt an, wenn der Prototyp mit S4, S5 und der zweiten Runde RED abgenommen ist. WM1.1, WM1.3 und WM5.1 hängen kaum am Berg und könnten früher los.
+| 1 Zeit | Zeit/ | WM0.2, WM0.3, WM0.4 |
+| 2 Leute | Leute/ | WM1.1, WM1.3, WM1.4, WM1.2, WM1.5 |
+| 3 Beziehungen | Beziehungen/ | WM2.1, WM2.2, WM5.5, WM5.6, WM4.5 |
+| 4 Planung | Planung/ | WM3.1, WM3.2, WM3.3, WM3.4 |
+| 5 Expeditionen | Expeditionen/ | WM4.1, WM4.2, WM4.3, WM4.4 |
+| 6 Geld | Geld/ | WM5.1, WM5.2, WM5.3, WM5.4 |
+| 7 Ruhm | Ruhm/ | WM6.1, WM6.2, WM6.3, WM6.5, WM6.4 |
+| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2 |
 
 ## Tests und Abnahme
 
@@ -88,7 +99,7 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 
 | Punkt | Was | Vorschlag |
 | --- | --- | --- |
-| Daten | Bergwerte (A28), Erstbesteigungen (A29), Anmärsche (A39), Orte (A40), Tote bis 1962 (A50) und erstes Dorf (A47) | Als Recherche mit Sonnet, kann sofort losgehen, die Karten brauchen sie nicht |
+| Daten | Bergwerte (A28), Erstbesteigungen (A29), Anmärsche (A39), Orte (A40), Tote bis 1962 (A50) und erstes Dorf (A47) | Läuft seit 24.12.2026, Auftrag recherche/AUFTRAG_DATEN_WM.md |
 | Ereignisse | Viele Lagen zuhause haben noch keinen Text (A49, A10) | Erst zählen, wie oft eine Lage vorkommt, dann schreiben |
 | Tempo | Normale Wochen sind unkritisch, der Vortest brauchte 0,04 Sekunden (P117). Seit P343 planen die Leute übers Jahr verteilt, voll wird es nur im Hochsommer | Die Hochsommerwoche in WM0.2 messen |
 | Größe | Alle Karten zusammen sollen höchstens rund 6 GB haben (P329) | Nach der dritten Kartenwelle messen, sonst Grundspiel und Kartenpaket |
