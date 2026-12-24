@@ -125,7 +125,7 @@ public sealed partial class Spielwerte
     public string SpielweiseWaehlen(int nr)
     {
         if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; HoleFrage(f); if (nr == 2) { var vorher = f.Spielweise; f.BisZumEnde(); string weiter = Weiter(); if (_t.Laeuft && _kern.Bergtour is { } t) t.Spielweise = vorher; return weiter; }
-        f.Spielweise = nr == 1 ? Spielweise.BeiGefahr : Spielweise.Selbst; return Seitennamen.AmBerg;
+        _t.Weise = f.Spielweise = nr == 1 ? Spielweise.BeiGefahr : Spielweise.Selbst; return Seitennamen.AmBerg;
     }
 
     /// <summary>Nach dem Laden stellt die Tour die offene Frage erst wieder, wenn sie weitergeht. Dabei entscheidet man selbst, sonst fragt sie vielleicht nicht mehr. Fragen anderer Teams hebt schon das Laden auf.</summary>

@@ -195,7 +195,7 @@ public sealed partial class Bergtour
         {
             if (ReferenceEquals(x, g) || x.Stand != Gruppenstand.Unterwegs || x.Not is not null || n.Boten.Contains(x.Nr) || !ReferenceEquals(x.Auf, g.Auf) || Math.Abs((x.Jetzt - g.Jetzt).TotalHours) > 2 || Meter(x.Feld, f) > Rettung!.Regeln.RufweiteM) continue;
             var mit = x.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Naehe(n.Wer) >= Entscheiden.Naehe.Team && !(l.Spieler && Spielweise != Spielweise.Ueberspringen)).ToArray(); if (mit.Length == 0 || mit.Length != x.Lebende.Count()) continue;
-            foreach (var l in mit) x.Leute.Remove(l); g.Leute.AddRange(mit); g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); n.Entschieden = false; Sage("notfall.helfer_da", g, mit[0].Nummer, n.Wer); x.Stand = Gruppenstand.Unten;
+            foreach (var l in mit) { x.Leute.Remove(l); if (ReferenceEquals(x.Fuehrer, l)) x.Fuehrer = null; } g.Leute.AddRange(mit); x.Seile.Clear(); g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); n.Entschieden = false; Sage("notfall.helfer_da", g, mit[0].Nummer, n.Wer); x.Stand = Gruppenstand.Unten;
         }
     }
     private double Meter(int a, int b) { double x = (double)_g.X[a] - _g.X[b], y = (double)_g.Y[a] - _g.Y[b], z = (double)_g.Z[a] - _g.Z[b]; return Math.Sqrt(x * x + y * y + z * z); }

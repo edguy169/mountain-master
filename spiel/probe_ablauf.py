@@ -254,7 +254,7 @@ async def auf_tour(s,ok,wie,foto):
     ok(bilder and await wo(s)=='bericht',f'{wie}, die Tour am El Capitan geht bis zum Bericht');await seite('bericht');await s.klick(css='.fuss .gross >> nth=0',nach='blatt');await s.pruefe(f'{wie} Tagebuch');await s.klick(css='.kreuz',nach='bericht');await zum_start(s)
     # Everest
     await losgehen(s,2,5,9,frei=True);await seite('expedition')
-    await s.klick(merk='gruppe0',nach='morgen');await seite('morgen');await s.klick(merk='ruhig');await s.pruefe(f'{wie} morgen gewählt');await s.klick(css='.ende .haupt',nach='expedition')
+    await s.klick(merk='gruppe0',nach='morgen');await seite('morgen');await s.klick(merk='ruhig');await s.pruefe(f'{wie} morgen gewählt');await s.klick(merk='ruhig');await s.klick(css='.zwei > div:first-child .aufgabe >> nth=0');await s.klick(css='.ende .haupt',nach='expedition')
     await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await seite('vorraete');await s.klick(css='.kreuz',nach='expedition')
     await s.klick(merk='navplanung',nach='planung');await s.pruefe(f'{wie} planung am Everest');await s.klick(merk='absagen',nach='frage');await seite('frage');await s.klick(css='.kreuz',nach='planung');await s.klick(merk='zurueck',nach='expedition')
     berg=False
@@ -265,7 +265,7 @@ async def auf_tour(s,ok,wie,foto):
             await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0')
         elif n=='expedition':
             if i in(3,20,45):await s.pruefe(f'{wie} expedition, Schritt {i}')
-            k=await s.g.locator('.jetzt .tinte').count();await s.irgendwohin(css='.jetzt .tinte >> nth=0' if k and i%2 else '[data-merk="ereignis"]')
+            k=await s.g.locator('.jetzt .tinte').count();await s.irgendwohin(css='.jetzt .tinte >> nth=0' if k and i%2==0 else '[data-merk="ereignis"]')
         elif n=='frage':await s.pruefe(f'{wie} frage unterwegs');await s.irgendwohin(merk='antwort0')
         else:break
         if i==40 and await wo(s)=='expedition':await seite('expedition_lager')

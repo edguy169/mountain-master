@@ -36,7 +36,7 @@ public sealed partial class Spielwerte
     /// <summary>Den eigenen Auftrag selbst gehen, Szene für Szene. Der Tag der anderen wird danach gerechnet.</summary>
     private string GeheEtappe()
     {
-        var a = Auftraege(); if (_kern.BeginneEtappe(a) is null) { EinTag(); return NachTag(); } _t.Heute = a.Select(x => HandAuftrag.Aus(x)).ToList(); _t.Unterwegs = true; _t.Gruende.Clear(); _kern.BeginneSzenen(_t.Ich); return Weiter();
+        var a = Auftraege(); if (_kern.BeginneEtappe(a) is not { } tour) { EinTag(); return NachTag(); } var g = tour.Gruppen[0]; tour.Spielweise = _t.Weise ?? _kern.Voreinstellung(g.Leute.First(l => l.Nummer == _t.Ich), g.Auf, g.Ab, g.Beginn); _t.Heute = a.Select(x => HandAuftrag.Aus(x)).ToList(); _t.Unterwegs = true; _t.Gruende.Clear(); _kern.BeginneSzenen(_t.Ich); return Weiter();
     }
     private string NachEtappe()
     {
