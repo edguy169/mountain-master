@@ -74,6 +74,7 @@ class Karte:
             s.merke('bau_begonnen',1)
         return s.bau()
 if __name__=='__main__':
+    print('ACHTUNG: Keine Webseiten öffnen (kein WebFetch, WebSearch, Browser), jede müsste der Auftraggeber von Hand erlauben. Unklares mit OpenStreetMap und Gelände klären, als geschätzt kennzeichnen, weiterbauen.',file=sys.stderr,flush=True)
     k=Karte(sys.argv[1]);a=sys.argv[2:]
     if a[:1]==['stand']:print(json.dumps(k.S,ensure_ascii=False));sys.exit()
     if 'routen' in a:      # Felder bleiben, nur Routen und Sperren neu

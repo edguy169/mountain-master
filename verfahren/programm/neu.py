@@ -1,6 +1,6 @@
 """Legt die Einstellungsdatei (Konfig) einer neuen Karte an, danach reicht karte.py: python3 neu.py STUECK [LANDSCHAFT] [schalter=wert ...]
 STUECK ist die Nummer aus daten/karten.json (zum Beispiel 48.1). Ohne LANDSCHAFT wählt das Programm nach Lage und Höhenquellen, ohne hoehen= die besten freien Höhen der Gegend.
-Was nur geschätzt ist (Baumgrenze, Schneegrenze, Gestein), steht in der Datei unter zu_pruefen und gehört vor dem Bau nachgeschlagen, zum Beispiel gestein=Granit fest=0 schneegrenze=3100.
+Was nur geschätzt ist (Baumgrenze, Schneegrenze, Gestein), steht in der Datei unter zu_pruefen und wird aus Recherche, OpenStreetMap und Gelände geschätzt, nicht im Netz gesucht, zum Beispiel gestein=Granit fest=0 schneegrenze=3100.
 Schon fertige Nachbarstücke geben das Koordinatennetz und die Rasterweite vor, damit die Karten genau aneinander passen."""
 import sys,os,json,re,unicodedata,numpy as np
 import laden,quellen,nachbar
@@ -63,6 +63,7 @@ def anlegen(st,land=None,zu={}):
     f=os.path.join(laden.V,'konfig','massiv_%s.json'%key);json.dump(K,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);n=sum(len(D['routen']) for D in __import__('recherche').recherche(laden.konfig(key),True))
     print('Angelegt',os.path.relpath(f),'| Landschaft',land,'| Höhen',hoehen,'| Netz',K['epsg'],'| Ziele',len(K['gipfel']),'ohne Eintrag',fehlt,'| Routen in der Recherche',n,'| bitte prüfen:',', '.join(K['zu_pruefen']));return key
 if __name__=='__main__':
+    print('ACHTUNG: Keine Webseiten öffnen (kein WebFetch, WebSearch, Browser), jede müsste der Auftraggeber von Hand erlauben. Unklares mit OpenStreetMap und Gelände klären, als geschätzt kennzeichnen, weiterbauen.',file=sys.stderr,flush=True)
     if len(sys.argv)<2:raise SystemExit(__doc__)
     a=sys.argv[2:];land=a.pop(0) if a and '=' not in a[0] else None;zu={}
     for q in a:

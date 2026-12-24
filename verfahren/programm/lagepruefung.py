@@ -129,6 +129,7 @@ def pruefen(O,laut=True):
         print('Routen mit Himmelsrichtung %d: falsch %d, prüfen %d (ohne Himmelsrichtung %d) | Hütten und Pässe %d: falsch %d, prüfen %d, ohne Treffer %d%s'%(len(S),z(S,'FALSCH'),z(S,'PRÜFEN'),ohne,len(P),z(P,'FALSCH'),z(P,'PRÜFEN'),z(P,'ohne Treffer'),', ohne Netz %d'%z(P,'ohne Netz') if z(P,'ohne Netz') else ''))
     return dict(ordner=K.kopf['ordner'],name=K.kopf['name'],routen=S,ohne_richtung=ohne,orte=P)
 if __name__=='__main__':
+    print('ACHTUNG: Keine Webseiten öffnen (kein WebFetch, WebSearch, Browser), jede müsste der Auftraggeber von Hand erlauben. Unklares mit OpenStreetMap und Gelände klären, als geschätzt kennzeichnen, weiterbauen.',file=sys.stderr,flush=True)
     a=sys.argv[1:];NETZ[0]='--ohnenetz' not in a;aus=a[a.index('--json')+1] if '--json' in a else None;a=[q for i,q in enumerate(a) if not q.startswith('--') and (i==0 or a[i-1]!='--json')];E=[]
     for q in a:
         if not os.path.exists(os.path.join(q,'massiv.json')):from laden import konfig,MASSIVE;q=os.path.join(MASSIVE,konfig(q)['ordner'])

@@ -1,5 +1,7 @@
 # Eine Karte bauen
 
+> **Keine Webseiten öffnen und nicht im Netz suchen (gilt ab sofort, 24.12.2026, 23:20 Uhr).** WebFetch, WebSearch und der Browser sind beim Kartenbau verboten, auch für Agenten. Jede Seite muss der Auftraggeber von Hand erlauben, und nachts sitzt niemand da. Erlaubt ist nur, was das Bauprogramm selbst lädt (Höhen, Bilder, OpenStreetMap). Unklare Lagen klärt man mit Recherche, Namen und Höhen aus OpenStreetMap und dem Gelände. Bleibt es unklar, die beste Lage nehmen, in der Konfig als geschätzt kennzeichnen und in den Bericht unter „Später nachsehen“ schreiben. Nicht nachfragen, nicht warten.
+
 Ein Programm für alle Landschaften. Alle Befehle laufen im Ordner `verfahren/programm/`. KARTE ist die Stücknummer (3.1), der Ordner (massiv_05_mont_blanc) oder der Schlüssel der Konfig (05).
 
 ## Einrichten (einmal je Rechner)
@@ -23,7 +25,7 @@ python3 fertig.py 125.1                                          # offen.md schr
 
 `neu.py` meldet `ACHTUNG`, wenn der Gipfel in der Kartenliste und in der Recherche mehr als 300 m auseinanderliegen (132 von 978 Bergen). Dann gilt die Lage der Recherche, am Bild prüfen. Bei Bergen aus Vulkangestein setzt es `vulkan` selbst dazu. Einzelne Berge bekommen `grenze_ring`, bei Hochflächen und breiten Massiven den Schalter löschen, wenn der Ring über den Berg läuft.
 
-Danach im Kartenprojekt `git pull --rebase`, nur den eigenen Ordner und `index.json` hinzufügen, hochladen. Was `neu.py` unter `zu_pruefen` nennt, vorher nachschlagen. Eine bestehende Karte baut `karte.py` ohne `neu.py`.
+Danach im Kartenprojekt `git pull --rebase`, nur den eigenen Ordner und `index.json` hinzufügen, hochladen. Was `neu.py` unter `zu_pruefen` nennt, aus Recherche, OpenStreetMap und Gelände schätzen, nicht im Netz suchen. Eine bestehende Karte baut `karte.py` ohne `neu.py`.
 
 ## Drei Karten zugleich
 

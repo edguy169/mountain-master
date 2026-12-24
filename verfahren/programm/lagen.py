@@ -216,6 +216,7 @@ class Lagen:
                 e['zustieg']=fertig[a,b]
         ab()
 if __name__=='__main__':
+    print('ACHTUNG: Keine Webseiten öffnen (kein WebFetch, WebSearch, Browser), jede müsste der Auftraggeber von Hand erlauben. Unklares mit OpenStreetMap und Gelände klären, als geschätzt kennzeichnen, weiterbauen.',file=sys.stderr,flush=True)
     if len(sys.argv)<3:raise SystemExit(__doc__)
     k,was,x=sys.argv[1],sys.argv[2],sys.argv[3:];o=[v for v in x if v in('fertig','bild','setzen','leer')];x=[v for v in x if v not in o]
     if was=='rechnen':import wegpunkte;wegpunkte.rechnen(laden.schluessel(k))
