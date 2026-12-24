@@ -63,17 +63,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unter der Fuorcla dal Zupò",
+     "name": "Tal unter der Forcola Ovest",
      "lat": 46.371,
      "lon": 9.925,
-     "z": 3750,
+     "z": 3700,
      "genau": "geschätzt"
     },
     {
      "name": "Forcola Ovest dello Zupò",
      "lat": 46.3685,
      "lon": 9.9285,
-     "z": 3840,
+     "z": 3851,
      "genau": "geschätzt"
     },
     {
@@ -86,25 +86,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Firnterrasse vom Rifugio Marco e Rosa",
+     "name": "Unter den Bellavista Terrassen ins Tal zwischen Zupò und Crast' Agüzza",
      "von_z": 3609,
-     "bis_z": 3750,
+     "bis_z": 3700,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+     "quelle": "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste"
     },
     {
-     "name": "Hang zur Scharte",
-     "von_z": 3750,
-     "bis_z": 3840,
+     "name": "In der Mitte den Hang hinauf zur Forcola Ovest dello Zupò",
+     "von_z": 3700,
+     "bis_z": 3851,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -115,37 +115,39 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste"
     },
     {
-     "name": "Kurzer Südwestgrat",
-     "von_z": 3840,
+     "name": "Südwestgrat, erst Schnee, dann leichte Felsstufen zum Gipfel",
+     "von_z": 3851,
      "bis_z": 3996,
-     "baustein": "Leichter Fels",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
      "eis": 2,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2",
+    "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste",
+    "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/",
+    "https://summitpost.org/piz-zup/climbers-log/456413",
     "https://www.summitpost.org/piz-zup/456413",
-    "https://summitpost.org/piz-zup/climbers-log/456413"
+    "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
    ],
    "gesucht": [
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+    "Piz Zupò Normalweg Fuorcla dal Zupò Marco e Rosa Südwestgrat Tourenbericht",
+    "Pizzo Zupò cresta nord-ovest via normale italiana relazione forcola nord",
+    "Pizzo Zupò cresta sud-ovest forcola occidentale relazione gradoni rocciosi"
    ],
-   "offen": "9. Juli 1863."
+   "offen": "9. Juli 1863. Höhe der Scharte 3851 laut SummitPost. Der Zustieg stammt aus einer Beschreibung zum Piz Argient über dieselbe Scharte."
   },
   {
    "id": "MM_NEU_PIZ_ZUPO_LEICHTESTER_WEG",
@@ -173,17 +175,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unter der Fuorcla dal Zupò",
+     "name": "Tal unter der Forcola Ovest",
      "lat": 46.371,
      "lon": 9.925,
-     "z": 3750,
+     "z": 3700,
      "genau": "geschätzt"
     },
     {
      "name": "Forcola Ovest dello Zupò",
      "lat": 46.3685,
      "lon": 9.9285,
-     "z": 3840,
+     "z": 3851,
      "genau": "geschätzt"
     },
     {
@@ -196,25 +198,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Firnterrasse vom Rifugio Marco e Rosa",
+     "name": "Unter den Bellavista Terrassen ins Tal zwischen Zupò und Crast' Agüzza",
      "von_z": 3609,
-     "bis_z": 3750,
+     "bis_z": 3700,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+     "quelle": "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste"
     },
     {
-     "name": "Hang zur Scharte",
-     "von_z": 3750,
-     "bis_z": 3840,
+     "name": "In der Mitte den Hang hinauf zur Forcola Ovest dello Zupò",
+     "von_z": 3700,
+     "bis_z": 3851,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -225,23 +227,23 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste"
     },
     {
-     "name": "Kurzer Südwestgrat",
-     "von_z": 3840,
+     "name": "Südwestgrat, erst Schnee, dann leichte Felsstufen zum Gipfel",
+     "von_z": 3851,
      "bis_z": 3996,
-     "baustein": "Leichter Fels",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
      "eis": 2,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
     }
    ],
    "stufe": "A",
@@ -283,17 +285,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unter der Fuorcla dal Zupò",
+     "name": "Tal unter der Forcola Ovest",
      "lat": 46.371,
      "lon": 9.925,
-     "z": 3750,
+     "z": 3700,
      "genau": "geschätzt"
     },
     {
      "name": "Forcola Ovest dello Zupò",
      "lat": 46.3685,
      "lon": 9.9285,
-     "z": 3840,
+     "z": 3851,
      "genau": "geschätzt"
     },
     {
@@ -306,25 +308,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Firnterrasse vom Rifugio Marco e Rosa",
+     "name": "Unter den Bellavista Terrassen ins Tal zwischen Zupò und Crast' Agüzza",
      "von_z": 3609,
-     "bis_z": 3750,
+     "bis_z": 3700,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/piz-zup/climbers-log/456413"
+     "quelle": "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste"
     },
     {
-     "name": "Hang zur Scharte",
-     "von_z": 3750,
-     "bis_z": 3840,
+     "name": "In der Mitte den Hang hinauf zur Forcola Ovest dello Zupò",
+     "von_z": 3700,
+     "bis_z": 3851,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -335,23 +337,23 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://mono.gulliver.it/itinerari/argient-piz-per-il-giro-delle-belleviste"
     },
     {
-     "name": "Kurzer Südwestgrat",
-     "von_z": 3840,
+     "name": "Südwestgrat, erst Schnee, dann leichte Felsstufen zum Gipfel",
+     "von_z": 3851,
      "bis_z": 3996,
-     "baustein": "Leichter Fels",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
      "eis": 2,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
     }
    ],
    "stufe": "A",
@@ -379,8 +381,8 @@
    "frei_bis_1962": true,
    "grad_original": "PD-",
    "grad_uiaa": 2,
-   "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_fels": 3,
+   "wert_eis": 3,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -390,6 +392,13 @@
      "lat": 46.3756,
      "lon": 9.9125,
      "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken unter der Forcola Nord",
+     "lat": 46.3715,
+     "lon": 9.916,
+     "z": 3760,
      "genau": "geschätzt"
     },
     {
@@ -416,10 +425,42 @@
    ],
    "abschnitte": [
     {
-     "name": "Firnterrasse zur Nordscharte",
+     "name": "Steiler erster Hang, dann Querung unter Argient und Zupò und rechts ins Becken",
      "von_z": 3609,
-     "bis_z": 3840,
+     "bis_z": 3760,
      "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
+    },
+    {
+     "name": "Steiler Schnee und ein kurzes Stück Blankeis und Mischgelände zur Forcola Nord",
+     "von_z": 3760,
+     "bis_z": 3840,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
+    },
+    {
+     "name": "Grat erst verschneit",
+     "von_z": 3840,
+     "bis_z": 3920,
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
      "steil_grad": 35,
@@ -427,53 +468,36 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
     },
     {
-     "name": "Unterer Grat",
-     "von_z": 3840,
-     "bis_z": 3920,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
-    },
-    {
-     "name": "Oberer Grat",
+     "name": "Dann Fels, schöne Stellen II in gutem Gestein, zum Gipfel",
      "von_z": 3920,
      "bis_z": 3996,
      "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
      "haken": 0,
-     "fest": "normal",
+     "fest": "fest",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/piz-zup/456413"
+     "quelle": "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/itinerari/argent-piz-piz-zupo-traversata/2003/08/10/105778/",
     "https://www.summitpost.org/piz-zup/456413"
    ],
    "gesucht": [
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
-    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà",
-    "Piz Zupò NNW ridge Forcola Nord Freshfield Devouassoud 1871 ascent"
+    "Piz Zupò Normalweg Fuorcla dal Zupò Marco e Rosa Südwestgrat Tourenbericht",
+    "Pizzo Zupò cresta nord-ovest via normale italiana relazione forcola nord",
+    "Piz Zupò northwest ridge Forcola Nord climbing report grade II summit"
    ],
    "offen": "14. August 1871. Die Liste führt 1869."
   },
@@ -580,11 +604,9 @@
     "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
    ],
    "gesucht": [
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+    "Pizzo Zupò parete sud via Fellaria bivacco Pansera relazione 1906"
    ],
-   "offen": "13. August 1906. Keine ernsten Schwierigkeiten bei guten Verhältnissen. Höhen geschätzt."
+   "offen": "13. August 1906. Laut SummitPost bei guten Verhältnissen ohne ernste Schwierigkeiten. Höhen geschätzt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_PIZ_ZUPO_SUEDSPORN",
@@ -689,11 +711,9 @@
     "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
    ],
    "gesucht": [
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+    "Piz Zupò Südsporn Zippert 1908 Südostgrat Fellaria Route"
    ],
-   "offen": "21. September 1908. Wegen Steinschlag nicht empfohlen. Höhen geschätzt."
+   "offen": "21. September 1908. Wegen Steinschlag nicht empfohlen. Höhen geschätzt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_PIZ_ZUPO_SUEDOSTGRAT",
@@ -798,11 +818,9 @@
     "https://en.wikipedia.org/wiki/Piz_Zup%C3%B2"
    ],
    "gesucht": [
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868"
+    "Pizzo Zupò cresta sud-est dal bivacco Pansera relazione anticima 3924"
    ],
-   "offen": "4. August 1880. Zwischen Vorgipfel und Hauptgipfel liegt eine Senke."
+   "offen": "4. August 1880. Zwischen Vorgipfel und Hauptgipfel liegt eine Senke. Keine Quelle nennt den Verlauf."
   }
  ],
  "bemerkung_orte": "Lage geschätzt.",
