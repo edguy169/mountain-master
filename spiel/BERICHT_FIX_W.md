@@ -47,11 +47,25 @@ Der Sturmwert einer Zone kann jetzt über 1 liegen (höchstens 2). Die Formeln a
 
 **Je 1.000 Touren zu zweit**
 
-Rechnet noch.
+| Route | Können | Oben vorher | jetzt | Gar nicht los vorher | jetzt | Tote vorher | jetzt | Stunden hinauf vorher | jetzt |
+|---|---|---|---|---|---|---|---|---|---|
+| The Nose 1963 | 6 | 951 | 960 | 0 | 0 | 7 | 5 | 132,2 | 132,8 |
+| The Nose 1963 | 4 | 83 | 64 | 2 | 3 | 9 | 8 | 249,0 | 248,5 |
+| The Nose 1975 | 6 | 973 | 976 | 0 | 0 | 6 | 5 | 49,2 | 49,9 |
+| The Nose 1975 | 4 | 362 | 341 | 0 | 0 | 6 | 4 | 99,0 | 99,2 |
+| Eiger-Nordwand 1966 | 6 | 2 | 4 | 24 | 24 | 82 | 115 | 103,3 | 78,9 |
+| Eiger-Nordwand 1966 | 4 | 0 | 0 | 295 | 298 | 12 | 3 |  |  |
+| Eiger-Westflanke 1966 | 4 | 389 | 410 | 480 | 461 | 18 | 18 | 13,4 | 13,5 |
+| Eiger-Westflanke 1966 | 2 | 0 | 0 | 1000 | 1000 | 0 | 0 |  |  |
 
 **Je 200 Touren in Patagonien**, Januar und Februar 1985. Los geht es an einem guten Tag, hinunter wird über den Aufstieg abgeseilt. Die alte Zeit am Cerro Torre stammt nur von wenigen Seilschaften.
 
-Rechnet noch.
+| Route | Können | Oben vorher | jetzt | Gar nicht los vorher | jetzt | Tote vorher | jetzt | Stunden hinauf vorher | jetzt |
+|---|---|---|---|---|---|---|---|---|---|
+| Fitz Roy Supercanaleta 1985 | 7 | 138 | 150 | 15 | 15 | 28 | 29 | 13,2 | 13,3 |
+| Fitz Roy Supercanaleta 1985 | 6 | 72 | 80 | 38 | 22 | 34 | 39 | 33,0 | 31,2 |
+| Cerro Torre Compresor 1985 | 7 | 6 | 10 | 0 | 0 | 9 | 6 | 98,7 | 75,1 |
+| Cerro Torre Compresor 1985 | 6 | 0 | 0 | 0 | 0 | 11 | 5 |  |  |
 
 **Je 30 Expeditionen am Everest 1963.** Gerechnet sind nur die beiden Teams, die überhaupt hinaufkommen, die fünf schwächeren aus `BERICHT_S4e.md` nicht. Bei 30 Läufen sind Unterschiede von 10 Prozentpunkten Zufall.
 
@@ -112,7 +126,7 @@ Rechnet noch.
 |---|---|---|
 | 1 | **Im Zelt auskühlen. Dringend.** Unter gefühlt minus 20 Grad wird einem im Spiel im Zelt nicht mehr warm, man kühlt jede Nacht weiter aus. In echt schläft man am Pol im guten Schlafsack warm | Im Zelt wird einem bis gefühlt minus 45 Grad wieder warm, nur langsamer. Probe mit 20 Durchläufen (nicht eingebaut): Südpol 100 % am Ziel, 45 Tage mit Können 8 und 54 mit 5, das Konzept nennt 49. Nordpol mit Können 8 in 54 Tagen (in echt 52 bis 58), aber nur 20 % am Ziel. Die Antarktis quer bleibt fast unmöglich. Die genauen Zahlen stehen bei W1. Vorher am Everest und am Eiger nachmessen, dort gilt dieselbe Zahl |
 | 2 | **Monsun.** In Nepal regnet oder schneit es im Spiel im Juli an 63 % der Tage, in Kathmandu gemessen sind es 96. Die Menge stimmt | Im Monsun mehr schlechte Tage mit weniger Schnee je Tag. Das braucht eine kleine neue Regel, deshalb habe ich es gelassen |
-| 3 | **Kurze Schauer (B5).** Regen dauert immer volle acht Stunden. Die Zahl der Regentage am Eiger passt (Juli 49 % im Spiel, 44 % gemessen) | Im Sommer dauert ein Regen in den Alpen meist nur zwei bis drei Stunden. Auch das wäre eine neue Regel |
+| 3 | **Kurze Schauer (B5).** Regen dauert immer volle acht Stunden. Die Zahl der Regentage am Eiger passt (Juli 49 % im Spiel, 44 % gemessen) | Im Sommer einen Teil des Regens auf zwei bis drei Stunden kürzen (geschätzt, nicht nachgeschlagen). Auch das wäre eine neue Regel |
 | 4 | **Annahme: Temperatur am Boden.** Das Konzept kennt nur die Tabelle für 5.500 m | Bei P302 nachtragen: „Wo es Messwerte vom Boden gibt, gelten die. 1.000 m darüber gilt wieder die Tabelle“ |
 | 5 | **Annahme: Tropen.** In 28 tropischen Zonen habe ich Sturm und Wind nicht verändert. Dort heißt Sturm Gewitter, und Wind von 60 km/h gibt es fast nie | So lassen |
 | 6 | **Annahme: Himalaya und Anden.** Dort stürmt es im Winter auch bei klarem Himmel. Deshalb ist nur der Wind stärker geworden, nicht die Zahl der schlechten Tage | So lassen |
