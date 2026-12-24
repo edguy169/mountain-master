@@ -1,0 +1,1069 @@
+{
+ "ziel": "NEU|Alpstein|Kreuzberge",
+ "name": "Kreuzberge",
+ "hoehe": 2065,
+ "lat": 47.23944,
+ "lon": 9.41556,
+ "gestein": [
+  {
+   "was": "Acht Kalktürme in einer Reihe, fester Schrattenkalk mit Gras in leichtem Gelände",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://www.morchel.org/ziele-geschichten/kreuzberge-juli-2012/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Berggasthaus Bollenwees",
+   "lat": 47.25,
+   "lon": 9.414,
+   "z": 1470,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.outdooractive.com/de/climbingspot/klettergebiet/kreuzberge/225833140/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KREUZBERGE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (VII. Kreuzberg Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Biedermann",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2a",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Roslenalp",
+     "lat": 47.237,
+     "lon": 9.409,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am VII. Kreuzberg",
+     "lat": 47.2396,
+     "lon": 9.415,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kreuzberg VII",
+     "lat": 47.23944,
+     "lon": 9.41556,
+     "z": 2065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge zur Scharte",
+     "von_z": 1750,
+     "bis_z": 2020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902"
+    },
+    {
+     "name": "Kurze Kletterei auf den Gipfel",
+     "von_z": 2020,
+     "bis_z": 2065,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902",
+    "https://www.outdooractive.com/de/climbingspot/klettergebiet/kreuzberge/225833140/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "50 m Kletterei, 2a. Ausgangspunkt geschätzt. Der Gipfel wurde schon früher erreicht."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_ABSTIEG",
+   "name": "Abstieg vom VII. Kreuzberg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Biedermann",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2a",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Roslenalp",
+     "lat": 47.237,
+     "lon": 9.409,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am VII. Kreuzberg",
+     "lat": 47.2396,
+     "lon": 9.415,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kreuzberg VII",
+     "lat": 47.23944,
+     "lon": 9.41556,
+     "z": 2065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge zur Scharte",
+     "von_z": 1750,
+     "bis_z": 2020,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902"
+    },
+    {
+     "name": "Kurze Kletterei auf den Gipfel",
+     "von_z": 2020,
+     "bis_z": 2065,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902",
+    "https://www.outdooractive.com/de/climbingspot/klettergebiet/kreuzberge/225833140/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert. Ausgangspunkt geschätzt. Der Gipfel wurde schon früher erreicht.",
+   "gleich_wie": "MM_NEU_KREUZBERGE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_VII_WESTGRAT",
+   "name": "VII. Kreuzberg Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Richard Güttler und Gottfried Müller",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3c",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg VII. Kreuzberg Westgrat",
+     "lat": 47.238640000000004,
+     "lon": 9.415,
+     "z": 2025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte VII. Kreuzberg Westgrat",
+     "lat": 47.23904,
+     "lon": 9.415,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg VII. Kreuzberg Westgrat",
+     "lat": 47.23944,
+     "lon": 9.415,
+     "z": 2065,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratbeginn",
+     "von_z": 2025,
+     "bis_z": 2045,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2045,
+     "bis_z": 2065,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217902",
+    "https://www.sac-cas.ch/de/die-alpen/aus-der-alpinen-erschliessungsgeschichte-der-kreuzberge-1-5529/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "30. September 1906. Zwei kurze Seillängen."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_I_FLUGROUTE",
+   "name": "I. Kreuzberg Flugroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Frommenwiler und M. Niedermann",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "5c+",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg I. Kreuzberg Flugroute",
+     "lat": 47.2427,
+     "lon": 9.422,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte I. Kreuzberg Flugroute",
+     "lat": 47.2431,
+     "lon": 9.422,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg I. Kreuzberg Flugroute",
+     "lat": 47.2435,
+     "lon": 9.422,
+     "z": 1890,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler erster Teil",
+     "von_z": 1690,
+     "bis_z": 1790,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217470"
+    },
+    {
+     "name": "Platten zum Gipfel",
+     "von_z": 1790,
+     "bis_z": 1890,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217470"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217470",
+    "https://de.wikipedia.org/wiki/Chr%C3%BCzberg"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "200 m, sieben Seillängen. Höhen geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_II_SUEDWAND",
+   "name": "II. Kreuzberg Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Hell und Paul Schafflützel",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg II. Kreuzberg Südwand",
+     "lat": 47.2417,
+     "lon": 9.4205,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte II. Kreuzberg Südwand",
+     "lat": 47.2421,
+     "lon": 9.4205,
+     "z": 1804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg II. Kreuzberg Südwand",
+     "lat": 47.2425,
+     "lon": 9.4205,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwand",
+     "von_z": 1640,
+     "bis_z": 1804,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217542"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 1804,
+     "bis_z": 1969,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217542"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217542",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/2-chruezberg-2-kreuzberg-396/archive/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "330 m, zehn Seillängen. Höhen geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_II_SUEDWANDVERSCHNEIDUNG",
+   "name": "II. Kreuzberg Südwandverschneidung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Seth Abderhalden und Max Niedermann",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "6a",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg II. Kreuzberg Südwandverschneidung",
+     "lat": 47.2417,
+     "lon": 9.4202,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte II. Kreuzberg Südwandverschneidung",
+     "lat": 47.2421,
+     "lon": 9.4202,
+     "z": 1784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg II. Kreuzberg Südwandverschneidung",
+     "lat": 47.2425,
+     "lon": 9.4202,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Verschneidung",
+     "von_z": 1600,
+     "bis_z": 1784,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217542"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 1784,
+     "bis_z": 1969,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217542"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217542",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/2-chruezberg-2-kreuzberg-396/archive/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "390 m, zwölf Seillängen. Höhen geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_III_SUEDRIPPLI",
+   "name": "III. Kreuzberg Schmales Südrippli",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. Biedermann und C. Hartmann",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3c",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg III. Kreuzberg Schmales Südrippli",
+     "lat": 47.240700000000004,
+     "lon": 9.419,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte III. Kreuzberg Schmales Südrippli",
+     "lat": 47.2411,
+     "lon": 9.419,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg III. Kreuzberg Schmales Südrippli",
+     "lat": 47.2415,
+     "lon": 9.419,
+     "z": 2020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Rippli",
+     "von_z": 1880,
+     "bis_z": 1950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217614"
+    },
+    {
+     "name": "Oberes Rippli",
+     "von_z": 1950,
+     "bis_z": 2020,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217614"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217614",
+    "https://www.outdooractive.com/de/climbingspot/klettergebiet/kreuzberge/225833140/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "140 m, vier Seillängen. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_III_SANDUEHRLIWEG",
+   "name": "III. Kreuzberg Sandührliweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "erstbegeher": "T. Gschwend und W. Heeb",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg III. Kreuzberg Sandührliweg",
+     "lat": 47.240700000000004,
+     "lon": 9.4186,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte III. Kreuzberg Sandührliweg",
+     "lat": 47.2411,
+     "lon": 9.4186,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg III. Kreuzberg Sandührliweg",
+     "lat": 47.2415,
+     "lon": 9.4186,
+     "z": 2020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand mit Sanduhren",
+     "von_z": 1860,
+     "bis_z": 1940,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217614"
+    },
+    {
+     "name": "Schlüsselseillänge",
+     "von_z": 1940,
+     "bis_z": 2020,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217614"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217614",
+    "https://de.wikipedia.org/wiki/Chr%C3%BCzberg"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "160 m, vier Seillängen. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_IV_WECKERTDRISS",
+   "name": "IV. Kreuzberg Nordwand (Weckertweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Werner Weckert, Karl Sutter und Georges Hermanutz",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4a",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg IV. Kreuzberg Nordwand (Weckertweg)",
+     "lat": 47.2415,
+     "lon": 9.4173,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte IV. Kreuzberg Nordwand (Weckertweg)",
+     "lat": 47.2411,
+     "lon": 9.4173,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg IV. Kreuzberg Nordwand (Weckertweg)",
+     "lat": 47.2407,
+     "lon": 9.4173,
+     "z": 2050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand",
+     "von_z": 1900,
+     "bis_z": 1975,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/aus-der-alpinen-erschliessungsgeschichte-der-kreuzberge-1-5529/"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 1975,
+     "bis_z": 2050,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/aus-der-alpinen-erschliessungsgeschichte-der-kreuzberge-1-5529/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/aus-der-alpinen-erschliessungsgeschichte-der-kreuzberge-1-5529/",
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217686"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "29. Juni 1930. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_V_WESTGRAT",
+   "name": "V. Kreuzberg Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1905,
+   "jahr_genau": "belegt",
+   "erstbegeher": "K. Huber, E. Pichl und V. Sohm",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2b",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg V. Kreuzberg Westgrat",
+     "lat": 47.239200000000004,
+     "lon": 9.4164,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte V. Kreuzberg Westgrat",
+     "lat": 47.2396,
+     "lon": 9.4164,
+     "z": 1992,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg V. Kreuzberg Westgrat",
+     "lat": 47.24,
+     "lon": 9.4164,
+     "z": 2054,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsenfenster und unterer Grat",
+     "von_z": 1930,
+     "bis_z": 1992,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217758"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 1992,
+     "bis_z": 2054,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217758"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217758",
+    "https://www.sac-cas.ch/de/die-alpen/aus-der-alpinen-erschliessungsgeschichte-der-kreuzberge-1-5529/",
+    "https://www.morchel.org/ziele-geschichten/kreuzberge-juli-2012/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "140 m, vier Seillängen. 12. September 1905."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_VIII_WEST",
+   "name": "VIII. Kreuzberg West",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1944,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Dubler, M. Herzig, F. Mellinger und H. Wirth",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4a",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg VIII. Kreuzberg West",
+     "lat": 47.2384,
+     "lon": 9.4138,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte VIII. Kreuzberg West",
+     "lat": 47.2388,
+     "lon": 9.4138,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg VIII. Kreuzberg West",
+     "lat": 47.2392,
+     "lon": 9.4138,
+     "z": 2040,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Westseite",
+     "von_z": 1850,
+     "bis_z": 1945,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217974"
+    },
+    {
+     "name": "Obere Westseite",
+     "von_z": 1945,
+     "bis_z": 2040,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217974"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217974",
+    "https://www.morchel.org/ziele-geschichten/kreuzberge-juli-2012/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "190 m, sechs Seillängen. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_KREUZBERGE_VIII_SUEDWESTPFEILER",
+   "name": "VIII. Kreuzberg Südwestpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "jahr_genau": "belegt",
+   "erstbegeher": "K. Gurtner und H. Sutter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5a",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg VIII. Kreuzberg Südwestpfeiler",
+     "lat": 47.2379,
+     "lon": 9.4139,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte VIII. Kreuzberg Südwestpfeiler",
+     "lat": 47.2383,
+     "lon": 9.4139,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg VIII. Kreuzberg Südwestpfeiler",
+     "lat": 47.2387,
+     "lon": 9.4139,
+     "z": 2040,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1700,
+     "bis_z": 1870,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217974"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 1870,
+     "bis_z": 2040,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217974"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507217974",
+    "https://www.outdooractive.com/de/climbingspot/klettergebiet/kreuzberge/225833140/"
+   ],
+   "gesucht": [
+    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
+    "thecrag II. Kreuzberg Südwandverschneidung; III. Kreuzberg Sandührliweg Südrippli; IV. Kreuzberg Westwand Erstbegehung",
+    "V. VI. VII. Kreuzberg Westgrat Südwand Erstbegehung Niedermann Hell Schafflützel Länge"
+   ],
+   "offen": "360 m, elf Seillängen. Höhen geschätzt."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "An den Kreuzbergen gibt es über 100 Routen, hier stehen nur die bekanntesten."
+}
