@@ -1,0 +1,1338 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TUTOKO",
+ "name": "Mount Tutoko",
+ "hoehe": 2723,
+ "lat": -44.5953,
+ "lon": 168.0122,
+ "gestein": [
+  {
+   "was": "Grate und Wände",
+   "gestein": "nicht belegt, Fels der Darran Berge",
+   "fest": "normal",
+   "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+  }
+ ],
+ "orte": [
+  {
+   "art": "biwak",
+   "name": "Turners Biwak",
+   "lat": -44.612,
+   "lon": 168.018,
+   "z": 1100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Tutoko",
+   "lat": -44.5953,
+   "lon": 168.0122,
+   "z": 2723,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Tutoko"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TUTOKO_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "North West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1924,
+   "erstbegeher": "Peter Graham, Samuel Turner",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestgrats über dem Donne Gletscher",
+     "lat": -44.586,
+     "lon": 168.002,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Felsrippe",
+     "lat": -44.5895,
+     "lon": 168.0065,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Wand, Kamin auf der Westseite",
+     "lat": -44.5935,
+     "lon": 168.0105,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Felsgrat",
+     "von_z": 2050,
+     "bis_z": 2280,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    },
+    {
+     "name": "Linke Felsrippe zur Oberste Wand",
+     "von_z": 2280,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    },
+    {
+     "name": "Oberste Wand durch die Schwachstelle",
+     "von_z": 2560,
+     "bis_z": 2723,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge",
+    "https://en.wikipedia.org/wiki/Mount_Tutoko"
+   ],
+   "offen": "März 1924. Grad in keiner Quelle, Werte und Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tutoko climbnz North-West Ridge South East Ridge Donne Face first ascent route description",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Tutoko (North West Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (North West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_TUTOKO_DONNE_FACE_SOUTHEAST_RIDGE",
+   "name": "South East Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Dick Irvin, Gerry Hall-Jones, Peter Robinson, Lloyd Warburton",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 3, Australisch 14",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -44.6045,
+     "lon": 168.0205,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Felsaufschwung",
+     "lat": -44.6015,
+     "lon": 168.018,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte links und Firngrat",
+     "lat": -44.6,
+     "lon": 168.0165,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Aufschwung",
+     "lat": -44.5985,
+     "lon": 168.015,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erster Felsaufschwung, schwere Stelle 13",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/south-east-ridge"
+    },
+    {
+     "name": "Firnfeld, zweite Stufe und Platte nach links",
+     "von_z": 2200,
+     "bis_z": 2320,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 2320,
+     "bis_z": 2430,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Dritter Aufschwung, schwere Stelle 14",
+     "von_z": 2430,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Langer Firnhang mit Spalten zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2723,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/south-east-ridge",
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko",
+    "http://publications.americanalpineclub.org/articles/12195704000/Climbs-in-the-New-Zealand-Alps",
+    "https://adventuremagazine.co.nz/mount-tutoko-king-of-fiordland/"
+   ],
+   "offen": "8. Januar 1956, laut Adventure Magazine heute der beliebteste Weg. Die alte Liste nennt zusätzlich Donne Face, die Quellen nennen nur den Grat. Punkte und Höhen geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tutoko climbnz North-West Ridge South East Ridge Donne Face first ascent route description",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (South East Ridge)",
+    "Tutoko Donne Face South East Ridge 1956 Irvin Hall-Jones Robinson Warburton first ascent"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_SOUTH_EAST_RIDGE_SNOWFACE",
+   "name": "South East Ridge and Snowface (Winter)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, WI2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -44.6045,
+     "lon": 168.02,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Südseite",
+     "lat": -44.6025,
+     "lon": 168.0155,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnwand",
+     "lat": -44.599,
+     "lon": 168.0135,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg am Grat",
+     "von_z": 2000,
+     "bis_z": 2250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Umgehung der Aufschwünge in der Südseite",
+     "von_z": 2250,
+     "bis_z": 2500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Firnwand zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2723,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+   ],
+   "offen": "Erste Winterbegehung ohne Namen und Jahr.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_AGE_GLACIER_FACE",
+   "name": "Age Glacier Face (South Face)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Bill Blee, Ron Dickie, Bill Gordon, Ralph Miller",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Age Gletscher, rechte Seite",
+     "lat": -44.6075,
+     "lon": 168.013,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Felsstufen",
+     "lat": -44.603,
+     "lon": 168.0125,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südseite",
+     "lat": -44.599,
+     "lon": 168.012,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher am rechten Rand",
+     "von_z": 1900,
+     "bis_z": 2150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 2150,
+     "bis_z": 2450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Obere Flanke zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2723,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+   ],
+   "offen": "Benutzt bei der ersten Überschreitung im Januar 1955, ob das die erste Begehung dieser Seite war, ist nicht belegt. Werte und Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (Age Glacier Face)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_SOUTH_WEST_RIDGE",
+   "name": "South West Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Über den kleinen Tauihu Peak",
+     "lat": -44.609,
+     "lon": 167.996,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Firnhang neben dem gebrochenen Grat",
+     "lat": -44.605,
+     "lon": 168.0,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler mit tiefem Kamin, links umgangen",
+     "lat": -44.6,
+     "lon": 168.0055,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über Tauihu Peak",
+     "von_z": 1500,
+     "bis_z": 1950,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Steiler Firnhang",
+     "von_z": 1950,
+     "bis_z": 2350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Pfeiler links umgehen, Platten",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Gipfelfirnfelder",
+     "von_z": 2550,
+     "bis_z": 2723,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko",
+    "https://adventuremagazine.co.nz/mount-tutoko-king-of-fiordland/"
+   ],
+   "offen": "Adventure Magazine nennt 1951 für den ersten Aufstieg aus dem Tutoko Tal über den Südwestgrat, wohl derselbe wie bei der Rodda Route. Namen fehlen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (South West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_RODDA_ROUTE",
+   "name": "Rodda Route (rechter Rand der Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": "Roland Rodda und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Buschrücken vom Tutoko Tal",
+     "lat": -44.601,
+     "lon": 167.989,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiles Gras, Stufen und Rinnen",
+     "lat": -44.6,
+     "lon": 167.994,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Band",
+     "lat": -44.599,
+     "lon": 167.999,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat über dem großen Felsbollwerk",
+     "lat": -44.5975,
+     "lon": 168.0065,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Buschrücken",
+     "von_z": 900,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Steiles Gras, Felsstufen und Rinnen",
+     "von_z": 1500,
+     "bis_z": 1900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Zum Südwestgrat",
+     "von_z": 1900,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Grat und Firn zum Gipfel",
+     "von_z": 2350,
+     "bis_z": 2723,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://www.alpinist.com/doc/web13x/newswire-tutoko-last-great-project",
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+   ],
+   "offen": "1951, rund 2100 m, drei Tage Weg durch den Busch und drei Tage Klettern. Verlauf oben geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (Rodda Route)",
+    "Mount Tutoko climbnz North-West Ridge South East Ridge Donne Face first ascent route description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_WEST_FACE_LINKS_1971",
+   "name": "West Face, indirekte Route links (1971)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "Paul Corradine, Harold Jacobs",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Linker Rand der Westwand",
+     "lat": -44.592,
+     "lon": 167.9895,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte links",
+     "lat": -44.5925,
+     "lon": 167.997,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": -44.594,
+     "lon": 168.006,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer linker Wandteil",
+     "von_z": 900,
+     "bis_z": 1600,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.alpinist.com/doc/web13x/newswire-tutoko-last-great-project"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1600,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.alpinist.com/doc/web13x/newswire-tutoko-last-great-project"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2350,
+     "bis_z": 2723,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.alpinist.com/doc/web13x/newswire-tutoko-last-great-project"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.alpinist.com/doc/web13x/newswire-tutoko-last-great-project"
+   ],
+   "offen": "Belegt sind Lage ganz links, Erstbegeher und dass sie an einem Tag gelang. Linie und Werte geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_WEST_FACE_MCKINNON",
+   "name": "West Face (McKinnon)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Guy McKinnon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Wandfuß",
+     "lat": -44.5955,
+     "lon": 167.9885,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem in Wandmitte",
+     "lat": -44.5955,
+     "lon": 167.996,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Couloir",
+     "lat": -44.5955,
+     "lon": 168.004,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Wand",
+     "lat": -44.5955,
+     "lon": 168.0095,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eis und Schnee im unteren Rinnensystem",
+     "von_z": 850,
+     "bis_z": 1500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212532/Mt-Tutoko-West-Face"
+    },
+    {
+     "name": "Mittleres Couloir",
+     "von_z": 1500,
+     "bis_z": 2150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 2150,
+     "bis_z": 2550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Oberste Wand",
+     "von_z": 2550,
+     "bis_z": 2723,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212532/Mt-Tutoko-West-Face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/13201212532/Mt-Tutoko-West-Face",
+    "http://www.alpinist.com/doc/web13x/newswire-tutoko-last-great-project",
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+   ],
+   "offen": "Allein, 11. Juli, das Jahr steht nicht in den gelesenen Abschnitten. Rund 1900 m.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (West Face)",
+    "Mount Tutoko climbnz North-West Ridge South East Ridge Donne Face first ascent route description"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_WEST_FACE_TO_NW_RIDGE",
+   "name": "West Face to North West Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talschluss des Tutoko Tals",
+     "lat": -44.589,
+     "lon": 167.99,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrinnen",
+     "lat": -44.5882,
+     "lon": 167.995,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten und Firnfeld unter dem Grat",
+     "lat": -44.5875,
+     "lon": 168.0,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": -44.59,
+     "lon": 168.007,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasrinnen zwischen Kesselwand und Westwand",
+     "von_z": 800,
+     "bis_z": 1400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Platten zum Firnfeld",
+     "von_z": 1400,
+     "bis_z": 1850,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Firnfeld zum Grat",
+     "von_z": 1850,
+     "bis_z": 2300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 2300,
+     "bis_z": 2723,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+   ],
+   "offen": "Ohne Jahr und Namen. 18 Stunden bis zur Straße zurück.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (North West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1924,
+   "erstbegeher": "Peter Graham, Samuel Turner",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestgrats über dem Donne Gletscher",
+     "lat": -44.586,
+     "lon": 168.002,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Felsrippe",
+     "lat": -44.5895,
+     "lon": 168.0065,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Wand, Kamin auf der Westseite",
+     "lat": -44.5935,
+     "lon": 168.0105,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Felsgrat",
+     "von_z": 2050,
+     "bis_z": 2280,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    },
+    {
+     "name": "Linke Felsrippe zur Oberste Wand",
+     "von_z": 2280,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    },
+    {
+     "name": "Oberste Wand durch die Schwachstelle",
+     "von_z": 2560,
+     "bis_z": 2723,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge",
+    "https://en.wikipedia.org/wiki/Mount_Tutoko"
+   ],
+   "offen": "Welcher Weg der leichteste ist, nennt keine Quelle. Eingetragen ist der Weg der Erstbesteiger, am beliebtesten ist heute laut Adventure Magazine der South East Ridge.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Tutoko climbnz North-West Ridge South East Ridge Donne Face first ascent route description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_TUTOKO_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TUTOKO_ABSTIEG",
+   "name": "Abstieg über den North West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestgrats über dem Donne Gletscher",
+     "lat": -44.586,
+     "lon": 168.002,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Felsrippe",
+     "lat": -44.5895,
+     "lon": 168.0065,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Wand, Kamin auf der Westseite",
+     "lat": -44.5935,
+     "lon": 168.0105,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tutoko",
+     "lat": -44.5953,
+     "lon": 168.0122,
+     "z": 2723,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Felsgrat",
+     "von_z": 2050,
+     "bis_z": 2280,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    },
+    {
+     "name": "Linke Felsrippe zur Oberste Wand",
+     "von_z": 2280,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    },
+    {
+     "name": "Oberste Wand durch die Schwachstelle",
+     "von_z": 2560,
+     "bis_z": 2723,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko/north-west-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko"
+   ],
+   "offen": "Die Überschreiter von 1955 stiegen hier zum Donne Gletscher ab. Der Weg zurück über Turners Pass ist wegen des Gletscherrückgangs schwerer geworden.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (Abstieg)"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_TUTOKO_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

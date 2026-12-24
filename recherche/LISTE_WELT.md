@@ -750,7 +750,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Mitre Peak (1690 m), 0, `recherche/massiv_59/NEU_Fiordland_Mitre Peak.json`
 - [x] Sabre Peak (2160 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_SABRE_PEAK.json`
-- [ ] Mount Tutoko (2723 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TUTOKO.json`
+- [x] Mount Tutoko (2723 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TUTOKO.json`
 
 ### Stück 52.1 Neuseeländische Alpen, Mount Earnslaw (1 Ziele, 0 Einträge)
 
