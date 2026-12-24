@@ -185,13 +185,11 @@
     "https://en.Wikipedia.com/wiki/List_of_first_ascents_in_the_Sierra_Nevada_(U.S.)",
     "https://climber.org/reports/1998/393.html"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Führer von 1954 und die Liste bei Wikipedia nennen die Landvermesser des USGS 1909, ohne Namen. Dass sie genau hier gingen, ist wahrscheinlich, nicht sicher.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Führer von 1954 und die Liste bei Wikipedia nennen die Landvermesser des USGS 1909, ohne Namen. Dass sie genau hier gingen, ist wahrscheinlich, nicht sicher. Den Verlauf der Südostwand selbst beschreibt keine gelesene Quelle genauer.",
    "gesucht": [
+    "Temple Crag Southeast Face class 2-3 from Contact Pass route description",
     "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
-    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak",
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag descent Contact Pass rappel directions from summit"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -459,11 +457,11 @@
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
     "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste technische Route am Berg. Höhen geschätzt.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste technische Route am Berg. Höhen geschätzt. Den Verlauf beschreibt keine gelesene Quelle genauer.",
    "gesucht": [
+    "Temple Crag North Face route snow chimney class 4 description Secor",
     "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -677,7 +675,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Bänder zum Einstieg",
+     "name": "Bänder zum Einstieg (rund 90 m, Klasse 3 bis 4)",
      "von_z": 3520,
      "bis_z": 3560,
      "baustein": "Leichter Fels",
@@ -693,7 +691,7 @@
      "quelle": "https://summitpost.org/venusian-blind-arete/162928"
     },
     {
-     "name": "Offene Verschneidung und Seillängen zum Grat",
+     "name": "Offene Verschneidung und Seillängen zum Grat (Anseilen an kurzer rechtsseitiger Verschneidung)",
      "von_z": 3560,
      "bis_z": 3700,
      "baustein": "Verschneidung",
@@ -709,7 +707,7 @@
      "quelle": "https://summitpost.org/venusian-blind-arete/162928"
     },
     {
-     "name": "Über und um die Türme",
+     "name": "Über und um die Türme (etwa bis 9. Seillänge)",
      "von_z": 3700,
      "bis_z": 3775,
      "baustein": "Felsgrat",
@@ -725,7 +723,7 @@
      "quelle": "https://summitpost.org/venusian-blind-arete/162928"
     },
     {
-     "name": "Letzter großer Turm und dünn gesicherte Schneide",
+     "name": "Letzter großer Turm und dünn gesicherte Schneide (10. Seillänge, rund 8 m ungesicherter Quergang)",
      "von_z": 3775,
      "bis_z": 3820,
      "baustein": "Felsgrat",
@@ -781,9 +779,9 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 13 Seillängen, rund 450 m Kletterlänge. Die Höhen der Türme sind verteilt, die Lage der Grate untereinander ist aus den Beschreibungen geschätzt.",
    "gesucht": [
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Temple Crag Venusian Blind Arete pitch by pitch route description trip report",
     "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -854,7 +852,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Gestufter Pfeiler zum Seilbeginn",
+     "name": "Gestufter Pfeiler zum Seilbeginn (erst rund 60 m Bänder, dann rund 6 Seillängen Klasse 4)",
      "von_z": 3550,
      "bis_z": 3640,
      "baustein": "Felsgrat",
@@ -870,7 +868,7 @@
      "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
     },
     {
-     "name": "Grat bis zur luftigen Umgehung des Gendarmen",
+     "name": "Grat bis zur luftigen Umgehung des Gendarmen (5.7, danach rund 5 m abklettern)",
      "von_z": 3640,
      "bis_z": 3696,
      "baustein": "Quergang",
@@ -886,7 +884,7 @@
      "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
     },
     {
-     "name": "Risse zur Plattform unter dem Turm",
+     "name": "Risse zur Plattform unter dem Turm (5.7 Kamin und rund 6 m Verschneidung 5.8)",
      "von_z": 3696,
      "bis_z": 3766,
      "baustein": "Riss",
@@ -902,7 +900,7 @@
      "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
     },
     {
-     "name": "Ibrium Tower, rechts herum über losen Grat",
+     "name": "Ibrium Tower, rechts herum über losen Grat (rund 50 m Band, direkt durch die Wand 5.9)",
      "von_z": 3766,
      "bis_z": 3810,
      "baustein": "Riss",
@@ -918,7 +916,7 @@
      "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
     },
     {
-     "name": "Aufschwünge auf der Schneide",
+     "name": "Aufschwünge auf der Schneide (Rinne rund 55 m 5.7, Stufe rund 55 m 5.7, Riss 5.8)",
      "von_z": 3810,
      "bis_z": 3845,
      "baustein": "Felsgrat",
@@ -934,7 +932,7 @@
      "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
     },
     {
-     "name": "Rückseite zum Gipfel",
+     "name": "Rückseite zum Gipfel (Gipfelriss rund 15 m 5.6, dann Klasse 2 bis 3)",
      "von_z": 3845,
      "bis_z": 3957,
      "baustein": "Weg und Geröll",
@@ -958,9 +956,8 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 18 Seillängen, rund 600 m Kletterlänge. Unterer Teil im Juli 1969 (Connors, Jensen), oberer im September 1969 (Armstrong, Dreisbach).",
    "gesucht": [
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag Moon Goddess Arete pitch by pitch Ibrium Tower description",
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1024,7 +1021,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Einstiegsverschneidung und untere Risse",
+     "name": "Einstiegsverschneidung und untere Risse (1. Seillänge rund 21 m)",
      "von_z": 3592,
      "bis_z": 3713,
      "baustein": "Verschneidung",
@@ -1040,7 +1037,7 @@
      "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
     },
     {
-     "name": "Grattürme mit Umgehungen",
+     "name": "Grattürme mit Umgehungen (Klasse 3 bis 5.7, meist gleichzeitig geklettert)",
      "von_z": 3713,
      "bis_z": 3790,
      "baustein": "Felsgrat",
@@ -1056,7 +1053,7 @@
      "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
     },
     {
-     "name": "Schlüsselstelle vor der Seilbrücke",
+     "name": "Schlüsselstelle vor der Seilbrücke (Seilbrücke rund 6 m)",
      "von_z": 3790,
      "bis_z": 3814,
      "baustein": "Riss",
@@ -1108,13 +1105,15 @@
    "quellen": [
     "https://www.mountainproject.com/route/105811901/sun-ribbon-arete",
     "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf",
-    "https://www.lamountaineers.org/NAC/browserf/climbs/templecr/beta.htm"
+    "https://www.lamountaineers.org/NAC/browserf/climbs/templecr/beta.htm",
+    "https://www.mountainproject.com/v/111976649",
+    "https://summitpost.org/temple-crag-sun-ribbon-arete/170189"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 22 Seillängen, rund 600 m Kletterlänge. Wo genau die Seilbrücke und die schwerste Stelle liegen, ist geschätzt. Die schwerste Stelle lässt sich mit einer Seillänge 5.7 umgehen.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 22 Seillängen, rund 600 m Kletterlänge. Wo genau die Seilbrücke und die schwerste Stelle liegen, ist geschätzt. Die schwerste Stelle lässt sich mit einer Seillänge 5.7 umgehen. Mountain Project nennt 22 Seillängen, aber keine einzeln.",
    "gesucht": [
+    "Temple Crag Sun Ribbon Arete pitches Tyrolean traverse description topo",
     "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Sun Ribbon Arete Temple Crag trip report first tower notch 5.10a pitches"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1191,7 +1190,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rechtsseitige Verschneidung, Schlüsselstelle",
+     "name": "Rechtsseitige Verschneidung, Schlüsselstelle (1. Seillänge, 5.10b)",
      "von_z": 3538,
      "bis_z": 3570,
      "baustein": "Verschneidung",
@@ -1207,7 +1206,7 @@
      "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
     },
     {
-     "name": "Anhaltende Verschneidungen und Fingerriss",
+     "name": "Anhaltende Verschneidungen und Fingerriss (2. bis 4. Seillänge, 5.7 bis 5.10a)",
      "von_z": 3570,
      "bis_z": 3620,
      "baustein": "Verschneidung",
@@ -1223,7 +1222,7 @@
      "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
     },
     {
-     "name": "Kamin und Dach im unteren Pfeiler",
+     "name": "Kamin und Dach im unteren Pfeiler (5. und 6. Seillänge, 5.8)",
      "von_z": 3620,
      "bis_z": 3660,
      "baustein": "Kamin",
@@ -1239,7 +1238,7 @@
      "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
     },
     {
-     "name": "Ausgesetzter Grat der Klasse 4",
+     "name": "Ausgesetzter Grat der Klasse 4 (7. bis 9. Seillänge)",
      "von_z": 3660,
      "bis_z": 3720,
      "baustein": "Felsgrat",
@@ -1255,7 +1254,7 @@
      "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
     },
     {
-     "name": "Mittlerer Pfeiler",
+     "name": "Mittlerer Pfeiler (ab 10. Seillänge, 5.7)",
      "von_z": 3720,
      "bis_z": 3850,
      "baustein": "Riss",
@@ -1271,7 +1270,7 @@
      "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
     },
     {
-     "name": "Gendarmen, Abseilstellen und loser Grat",
+     "name": "Gendarmen, Abseilstellen und loser Grat (meist Klasse 4 bis 5 mit Abseilen)",
      "von_z": 3850,
      "bis_z": 3920,
      "baustein": "Felsgrat",
@@ -1311,9 +1310,9 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Rund 700 m Kletterlänge. Unterer Pfeiler 1970 (Jensen, Fischer), ganze Route 1971 (Jensen, Brueckner), ohne Hilfsmittel 1975. Kurze Abstiege auf dem Grat sind in den Abschnitten nicht abgebildet.",
    "gesucht": [
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag Dark Star 30 pitches route description trip report pitch",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner",
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1466,9 +1465,7 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Sieben Seillängen. Namen der Erstbegeher nennt die Seite nicht.",
    "gesucht": [
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1594,16 +1591,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
-    "https://www.summitpost.org/temple-crag/150844",
+    "https://en.Wikipedia.com/wiki/List_of_first_ascents_in_the_Sierra_Nevada_(U.S.)",
     "https://climber.org/reports/1998/393.html"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie die Southeast Face.",
    "gesucht": [
+    "Temple Crag Southeast Face class 2-3 from Contact Pass route description",
     "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
-    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak",
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag descent Contact Pass rappel directions from summit"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_TEMPLE_CRAG_SOUTHEAST_FACE"
@@ -1701,7 +1696,7 @@
      "quelle": "https://summitpost.org/venusian-blind-arete/162928"
     },
     {
-     "name": "Stufe über dem Pass, meist abgeseilt",
+     "name": "Stufe über dem Pass, meist abgeseilt (Kamin rund 11 m, Klasse 4)",
      "von_z": 3608,
      "bis_z": 3632,
      "baustein": "Leichter Fels",
@@ -1717,7 +1712,7 @@
      "quelle": "https://summitpost.org/venusian-blind-arete/162928"
     },
     {
-     "name": "Gestufter Rücken",
+     "name": "Gestufter Rücken (erst rund 30 m Klasse 3)",
      "von_z": 3632,
      "bis_z": 3829,
      "baustein": "Weg und Geröll",
@@ -1733,7 +1728,7 @@
      "quelle": "https://summitpost.org/venusian-blind-arete/162928"
     },
     {
-     "name": "Geröll zum Gipfel",
+     "name": "Geröll zum Gipfel (am Gipfelblock rund 4,5 m Riss Klasse 4, oder luftig rechts darüber herum)",
      "von_z": 3829,
      "bis_z": 3957,
      "baustein": "Weg und Geröll",
@@ -1753,13 +1748,13 @@
    "quellen": [
     "https://summitpost.org/venusian-blind-arete/162928",
     "https://www.mountainproject.com/route/105804358/moon-goddess-arete",
-    "https://www.summitpost.org/route/165874/contact-pass.html"
+    "https://www.summitpost.org/route/165874/contact-pass.html",
+    "https://www.mountainproject.com/route/201790398/contact-pass-crack"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg nach allen Nordgraten, die Stufe über dem Pass sind rund 25 m. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
-    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
-    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+    "Temple Crag descent Contact Pass rappel directions from summit",
+    "Temple Crag Southeast Face class 2-3 from Contact Pass route description"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
