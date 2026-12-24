@@ -39,7 +39,7 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 | U10 | Am Amazonas ertrinken 1 bis 2 von 100 Leuten, und 5 bis 9 werden gerettet. Für den Weg zu Fuß gibt es kaum echte Zahlen, nur einzelne Leute haben es geschafft | Die Chance am Fluss (`gefahr_regeln.wasser`) ist ein Startwert. Erst ändern, wenn jemand es beim Spielen zu hart findet | S8.1b |
 | W1 | **Dringend.** Unter gefühlt minus 20 Grad kühlt man im Spiel auch im Zelt weiter aus, statt warm zu werden. Mit der gemessenen Kälte sterben deshalb am Südpol und am Nordpol fast alle oder werden gerettet, auch gute Leute. In echt schläft man dort warm | In `daten/koerper.json` unter `kuehlt_je_stunde` das Zelt von -1, -0,2, 0,1, 0,2, 0,8 auf -1, -1, -0,7, -0,5, 0,3 setzen. Probe damit: Südpol 100 % am Ziel in 45 bis 54 Tagen, Nordpol mit Können 8 in 54 Tagen (echt 52 bis 58), aber nur 20 % am Ziel. Vorher am Everest und in der Nordwand nachmessen | FIX-W |
 | W2 | Im Monsun gibt es in Nepal zu wenige Tage mit Niederschlag, im Juli 63 statt gemessen 96 % (Kathmandu). Die Menge stimmt | Im Monsun mehr schlechte Tage mit weniger Schnee je Tag, Frage 2 in `spiel/BERICHT_FIX_W.md` | FIX-W |
-| W3 | Der mittlere Wind liegt an hohen und stürmischen Bergen rund ein Fünftel über der Messung, in Schottland 56 statt 40 km/h. Dafür stimmen die Sturmtage | So lassen, die Phasen (P302) lassen nicht mehr Unterschied zwischen ruhigen und stürmischen Tagen zu | FIX-W |
+| W3 | Der mittlere Wind liegt in den meisten Zonen gut ein Zehntel über der Messung, in Schottland deutlich mehr (56 statt 40 km/h). Dafür stimmen die Sturmtage | So lassen, die Phasen (P302) lassen nicht mehr Unterschied zwischen ruhigen und stürmischen Tagen zu | FIX-W |
 
 Erledigt:
 
@@ -50,5 +50,5 @@ Erledigt:
 - Wert der Routen in Wadi Rum (L6). Am 24.12.2026 erledigt, das Konzept nennt jetzt 26, 67 und 186 wie das Spiel.
 - Zu warm an den Polen und auf Inlandeis (U1), am 24.12.2026 mit FIX-W behoben. 51 Zonen haben jetzt gemessene Temperaturen am Boden. Nordpol im März und April minus 25 Grad, Südpol im November und Dezember minus 31. Die Folge für den Körper steht als W1 oben.
 - Zu wenig Sturm in Patagonien (U2), am 24.12.2026 mit FIX-W behoben. Jetzt stürmt es dort an 55 bis 60 % der Tage wie gemessen.
-- Fast nie Sturm am Eiger im Sommer (B4), am 24.12.2026 mit FIX-W behoben. Auf 3.450 m gibt es im Mai 2 Tage ab 60 km/h, im Juni 0,4, im Januar 8,5. Am Jungfraujoch gemessen sind es 2, 1,6 und 7. Im Juli und August bleibt es im Spiel bei null, gemessen 0,7 und 0,1.
+- Fast nie Sturm am Eiger im Sommer (B4), am 24.12.2026 mit FIX-W behoben. Auf 3.450 m gibt es im Mai 2 Tage ab 60 km/h, im Juni 0,4, im Januar 8,5. Am Jungfraujoch gemessen sind es 2,2, 1,5 und 7,6. Im Juli und August bleibt es im Spiel bei null, gemessen sind es 0,7 und 0.
 - Zu gutes Wetter am K2 im Oktober (E2), am 24.12.2026 mit FIX-W behoben. Der Oktober hat jetzt 43 % gute Tage (vorher 59), der Juli 38, der Sturm am Gipfel ist im Oktober häufiger.
