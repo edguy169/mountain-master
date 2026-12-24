@@ -52,7 +52,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 115.1 Ecuadorian Andes, Illiniza Sur | 2 | 133 | Copernicus 30 m |
 | [x] | 116.1 Ecuadorian Andes, Rucu Pichincha | 1 | 113 | Copernicus 30 m |
 | [x] | 128.1 Colombian Andes, Nevado del Huila | 1 | 113 | Copernicus 30 m |
-| [ ] | 129.1 Colombian Andes, Nevado del Ruiz | 2 | 385 | Copernicus 30 m |
+| [x] | 129.1 Colombian Andes, Nevado del Ruiz | 2 | 385 | Copernicus 30 m |
 | [ ] | 223.1 Central Volcanic Zone, Ojos del Salado | 5 | 983 | Copernicus 30 m |
 | [ ] | 224.1 Central Volcanic Zone, Llullaillaco | 1 | 113 | Copernicus 30 m |
 | [ ] | 225.1 Central Volcanic Zone, Monte Pissis | 2 | 448 | Copernicus 30 m |
