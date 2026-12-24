@@ -1,0 +1,1416 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA",
+ "name": "Piz Bernina",
+ "hoehe": 4048,
+ "lat": 46.38239,
+ "lon": 9.90811,
+ "gestein": [
+  {
+   "was": "Fels und Eis am einzigen Viertausender der Ostalpen",
+   "gestein": "Granit und Diorit",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Piz_Bernina"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Marco e Rosa",
+   "lat": 46.3756,
+   "lon": 9.9125,
+   "z": 3609,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+  },
+  {
+   "art": "huette",
+   "name": "Chamanna da Tschierva",
+   "lat": 46.3958,
+   "lon": 9.8815,
+   "z": 2583,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+  },
+  {
+   "art": "huette",
+   "name": "Chamanna da Boval",
+   "lat": 46.4083,
+   "lon": 9.922,
+   "z": 2495,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Marinelli",
+   "lat": 46.3615,
+   "lon": 9.901,
+   "z": 2813,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIZ_BERNINA_SPALLAGRAT_NORMAL_ROUTE",
+   "name": "Spallagrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. F. Tuckett und F. A. Y. Brown mit Christian Almer und Franz Andermatten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, Stellen III",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang unter dem Felsgrat",
+     "lat": 46.378,
+     "lon": 9.9105,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels der Spalla",
+     "lat": 46.3796,
+     "lon": 9.9092,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Spedla",
+     "lat": 46.3807,
+     "lon": 9.9083,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und breiter Firnhang über dem Rifugio Marco e Rosa",
+     "von_z": 3609,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Felsstufe II bis III",
+     "von_z": 3780,
+     "bis_z": 3920,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Firngrat zur Spedla",
+     "von_z": 3920,
+     "bis_z": 4020,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/160/archive/"
+    },
+    {
+     "name": "Schmaler Grat von der Spedla zum Gipfel",
+     "von_z": 4020,
+     "bis_z": 4048,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piz-bernina/150264",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/160/archive/",
+    "https://de.wikipedia.org/wiki/Piz_Bernina"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "1866. SummitPost druckt 1896, das ist ein Zahlendreher."
+  },
+  {
+   "id": "MM_NEU_PIZ_BERNINA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Spallagrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. F. Tuckett und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang unter dem Felsgrat",
+     "lat": 46.378,
+     "lon": 9.9105,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels der Spalla",
+     "lat": 46.3796,
+     "lon": 9.9092,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Spedla",
+     "lat": 46.3807,
+     "lon": 9.9083,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und breiter Firnhang über dem Rifugio Marco e Rosa",
+     "von_z": 3609,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Felsstufe II bis III",
+     "von_z": 3780,
+     "bis_z": 3920,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Firngrat zur Spedla",
+     "von_z": 3920,
+     "bis_z": 4020,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/160/archive/"
+    },
+    {
+     "name": "Schmaler Grat von der Spedla zum Gipfel",
+     "von_z": 4020,
+     "bis_z": 4048,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piz-bernina/150264"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "Gleiche Linie wie der Spallagrat.",
+   "gleich_wie": "ROUTE_PIZ_BERNINA_SPALLAGRAT_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PIZ_BERNINA_ABSTIEG",
+   "name": "Abstieg über den Spallagrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1866,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. F. Tuckett und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, mit Abseilstellen",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marco e Rosa",
+     "lat": 46.3756,
+     "lon": 9.9125,
+     "z": 3609,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang unter dem Felsgrat",
+     "lat": 46.378,
+     "lon": 9.9105,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels der Spalla",
+     "lat": 46.3796,
+     "lon": 9.9092,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Spedla",
+     "lat": 46.3807,
+     "lon": 9.9083,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und breiter Firnhang über dem Rifugio Marco e Rosa",
+     "von_z": 3609,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Felsstufe II bis III",
+     "von_z": 3780,
+     "bis_z": 3920,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Firngrat zur Spedla",
+     "von_z": 3920,
+     "bis_z": 4020,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/160/archive/"
+    },
+    {
+     "name": "Schmaler Grat von der Spedla zum Gipfel",
+     "von_z": 4020,
+     "bis_z": 4048,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-biancograt_e5a372db-01a2-4c5b-8a9c-6de7949f2ce8",
+    "https://www.summitpost.org/piz-bernina/150264"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert. Am Grat wird heute abgeseilt.",
+   "gleich_wie": "ROUTE_PIZ_BERNINA_SPALLAGRAT_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_PIZ_BERNINA_BIANCOGRAT",
+   "name": "Biancograt",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt mit Hans Grass und Johann Gross",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD+, III bis IV, Eis 40 bis 50 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuorcla Prievlusa",
+     "lat": 46.39722,
+     "lon": 9.90639,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Firnschneide",
+     "lat": 46.3925,
+     "lon": 9.9064,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Firnschneide",
+     "lat": 46.3888,
+     "lon": 9.9069,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piz Alv",
+     "lat": 46.3848,
+     "lon": 9.9078,
+     "z": 3995,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg, Moräne und Firnfeld zur Fuorcla Prievlusa",
+     "von_z": 2583,
+     "bis_z": 3430,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-biancograt_e5a372db-01a2-4c5b-8a9c-6de7949f2ce8"
+    },
+    {
+     "name": "Felsstufe an der Fuorcla Prievlusa",
+     "von_z": 3430,
+     "bis_z": 3550,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/biancograt/329975"
+    },
+    {
+     "name": "Untere Firnschneide",
+     "von_z": 3550,
+     "bis_z": 3790,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Obere Firnschneide zum Piz Alv",
+     "von_z": 3790,
+     "bis_z": 3995,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/biancograt/329975"
+    },
+    {
+     "name": "Felsgrat über die Berninascharte zum Gipfel",
+     "von_z": 3995,
+     "bis_z": 4048,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-biancograt_e5a372db-01a2-4c5b-8a9c-6de7949f2ce8"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piz-bernina/150264",
+    "https://summitpost.org/biancograt/329975",
+    "https://www.alpenverein.de/artikel/klassiker-biancograt_e5a372db-01a2-4c5b-8a9c-6de7949f2ce8"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "12. August 1878. Zwischen Piz Alv und Scharte geht es erst hinab, die Höhe ist hier nicht abgebildet."
+  },
+  {
+   "id": "ROUTE_PIZ_BERNINA_EAST_RIDGE",
+   "name": "Ostgrat (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1850,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Johann Coaz mit Jon und Lorenz Ragut Tscharner",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD bis AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Boval",
+     "lat": 46.4083,
+     "lon": 9.922,
+     "z": 2495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth im Morteratschgletscher",
+     "lat": 46.39,
+     "lon": 9.923,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat beim Sass dal Pos",
+     "lat": 46.3855,
+     "lon": 9.917,
+     "z": 3256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": 46.3835,
+     "lon": 9.9125,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Boval durch das Labyrinth des Morteratschgletschers",
+     "von_z": 2495,
+     "bis_z": 3000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Von Süden zum Ostgrat",
+     "von_z": 3000,
+     "bis_z": 3256,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Ostgrat mit Türmen",
+     "von_z": 3256,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "von_z": 3700,
+     "bis_z": 4048,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Bernina",
+    "https://www.summitpost.org/piz-bernina/150264",
+    "https://en.wikipedia.org/wiki/Piz_Bernina"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "13. September 1850. Grad geschätzt, bis 1914 der übliche Weg."
+  },
+  {
+   "id": "ROUTE_PIZ_BERNINA_NORTHEAST_FACE",
+   "name": "Nordostwand (Gurgel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christian Klucker und Ludwig Norman-Neruda",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt, steile Eisrinne",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Boval",
+     "lat": 46.4083,
+     "lon": 9.922,
+     "z": 2495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß über dem Morteratschgletscher",
+     "lat": 46.3875,
+     "lon": 9.91389,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Die Gurgel",
+     "lat": 46.3842,
+     "lon": 9.9114,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter dem Gipfel",
+     "lat": 46.383,
+     "lon": 9.909,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Morteratschgletscher",
+     "von_z": 2495,
+     "bis_z": 3300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Christian_Klucker"
+    },
+    {
+     "name": "Untere Eisflanke",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=9943"
+    },
+    {
+     "name": "Enge Eisrinne der Gurgel",
+     "von_z": 3650,
+     "bis_z": 3920,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Christian_Klucker"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3920,
+     "bis_z": 4048,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Christian_Klucker"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Christian_Klucker",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=9943"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "18. Juni 1890. Steilheit und Verlauf der Abschnitte geschätzt."
+  },
+  {
+   "id": "MM_NEU_PIZ_BERNINA_WESTWAND",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ben Wainewright mit Hans und Christian Grass",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D, Eis bis 55 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Westwand",
+     "lat": 46.385,
+     "lon": 9.90194,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Felsen",
+     "lat": 46.384,
+     "lon": 9.905,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Piz Alv und Bernina",
+     "lat": 46.3836,
+     "lon": 9.9076,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Tschiervahütte über das Gletscherplateau",
+     "von_z": 2583,
+     "bis_z": 3480,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/piz-bernina-westwand/"
+    },
+    {
+     "name": "Erste steile Meter und gerade Eisflanke",
+     "von_z": 3480,
+     "bis_z": 3750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/piz-bernina-westwand/"
+    },
+    {
+     "name": "Rinne mit leicht kombiniertem Ausstieg",
+     "von_z": 3750,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/piz-bernina-westwand/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4048,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/piz-bernina-westwand/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/piz-bernina-westwand/"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Westwand Gabarrou Heymann 1993 Route Fels SS+",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana"
+   ],
+   "offen": "1880 laut bergsteigen.com."
+  },
+  {
+   "id": "ROUTE_PIZ_BERNINA_WEST_FACE",
+   "name": "Westflanke (Gabarrou und Heymann)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Tobias Heymann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der felsigen Westflanke",
+     "lat": 46.383,
+     "lon": 9.9025,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspfeiler der Westflanke",
+     "lat": 46.3826,
+     "lon": 9.9052,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Tschiervahütte zum Wandfuß",
+     "von_z": 2583,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Unterer Fels",
+     "von_z": 3500,
+     "bis_z": 3780,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Oberer Fels zum Gipfel",
+     "von_z": 3780,
+     "bis_z": 4048,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Bernina"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Westwand Gabarrou Heymann 1993 Route Fels SS+",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana"
+   ],
+   "offen": "17. August 1993. Nur Lage, Jahr, Namen und Grad belegt. Linie angenommen."
+  },
+  {
+   "id": "MM_NEU_PIZ_BERNINA_SCERSCENSCHARTE",
+   "name": "Südrinne zur Scerscenscharte und Westsüdwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1914,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. Corti und B. Sala",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-, Eis 50 Grad, Fels III bis IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südrinne",
+     "lat": 46.377,
+     "lon": 9.905,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breccia dello Scerscen",
+     "lat": 46.3799,
+     "lon": 9.9049,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestgrat",
+     "lat": 46.3803,
+     "lon": 9.907,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Spedla",
+     "lat": 46.3807,
+     "lon": 9.9083,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Rifugio Marinelli über den Scerscengletscher",
+     "von_z": 2813,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Große Rinne zur Scharte",
+     "von_z": 3450,
+     "bis_z": 3820,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Westsüdwestgrat III bis IV",
+     "von_z": 3820,
+     "bis_z": 3960,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Grat zur Spedla",
+     "von_z": 3960,
+     "bis_z": 4020,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    },
+    {
+     "name": "Gipfelkamm von Süden",
+     "von_z": 4020,
+     "bis_z": 4048,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-bernina/150264"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piz-bernina/150264",
+    "https://www.planetmountain.com/it/notizie/alpinismo/bernina-piu-orientale-dei-4000-delle-alpi.html"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Westwand Gabarrou Heymann 1993 Route Fels SS+",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana"
+   ],
+   "offen": "3. September 1914."
+  },
+  {
+   "id": "MM_NEU_PIZ_BERNINA_PORTA_ROSEG_GRAT",
+   "name": "Langer Grat von der Porta da Roseg über den Piz Scerscen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt mit Emile Rey und J. B. Aymonod",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "ZS+",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porta da Roseg",
+     "lat": 46.37361,
+     "lon": 9.889,
+     "z": 3522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spalla von Westen",
+     "lat": 46.3807,
+     "lon": 9.9083,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Bernina",
+     "lat": 46.38239,
+     "lon": 9.90811,
+     "z": 4048,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Porta da Roseg",
+     "von_z": 2813,
+     "bis_z": 3522,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Südwestgrat des Piz Scerscen",
+     "von_z": 3522,
+     "bis_z": 3971,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Nordostgrat mit Scharte bis zur Spalla",
+     "von_z": 3971,
+     "bis_z": 4020,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4020,
+     "bis_z": 4048,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Bernina"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Bernina",
+    "https://de.wikipedia.org/wiki/Piz_Scerscen"
+   ],
+   "gesucht": [
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Ostgrat via La Spedla; Nordostwand Schneider; Westwand Erstbegehung; Sella-Grat Südgrat",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887"
+   ],
+   "offen": "22. September 1887. Höhen geschätzt. Zwischen Scerscen und Bernina liegt eine Scharte auf rund 3882 m."
+  }
+ ],
+ "bemerkung_orte": "Hütten nach Wikipedia, Lage geschätzt.",
+ "bemerkung_fehlend": "SummitPost spricht von mindestens 15 Routen, die übrigen waren nicht beschrieben."
+}
