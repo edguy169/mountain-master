@@ -638,19 +638,22 @@
  "markant": [],
  "recherche_datei": "OBJ_MIDDLE_EAST_WADI_RUM_JEBEL_RUM.json",
  "leichteste_frei": {
+  "Jebel Rum, Ostwand": 5,
   "Jebel Rum, Südostwand 2": 4,
   "e01a146": 5,
-  "e01a192": 6
+  "e01a192": 5
  },
  "leichteste_frei_grund": {
+  "Jebel Rum, Ostwand": "Die Routen „Goldfinger“, „Inferno“, „Inshallah Factor“, „Raid mit the Camel“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
   "Jebel Rum, Südostwand 2": "Die Routen „Rijm Assaf“, „Pillar of Wisdom“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
   "e01a146": "Die Route „El Thalamiyya“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a192": "Die Route „Hammad's Way“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "e01a192": "Die Route „Eye of Rum (früher Eye of Allah)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
+  "e01a011": 5,
   "e01a015": 4,
   "e01a146": 5,
-  "e01a192": 6
+  "e01a192": 5
  },
  "namen": {
   "جبل رم": "",

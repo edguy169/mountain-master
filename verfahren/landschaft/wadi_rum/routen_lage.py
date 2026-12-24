@@ -36,6 +36,17 @@ for r in D['routen']:
         for w in e['punkte']:      # [Nummer des alten Wegpunkts oder null, Breite, Länge]
             p=dict(alt[w[0]]) if w[0] is not None else dict(name='Zwischenpunkt',genau='geschätzt');h=hoehe(w[1],w[2]);p.update(lat=round(w[1],6),lon=round(w[2],6),z=round(h));neu.append(p)
             if w[0] is not None:mitz.append((alt[w[0]]['z'],h))
+    if 'punkte' in e:      # die gerade Linie zwischen zwei Wegpunkten liefe über einer Stufe durch die Luft: Zwischenpunkte am Fuß und an der Kante, wo das Gelände mehr als 15 m abweicht
+        w2=[neu[0]]
+        for p,q in zip(neu,neu[1:]):
+            t=np.linspace(0,1,25);hz=np.array([hoehe(p['lat']+(q['lat']-p['lat'])*x,p['lon']+(q['lon']-p['lon'])*x) for x in t]);ix=[0,24]
+            for _ in range(5):
+                d=np.abs(hz-np.interp(t,t[ix],hz[ix]));k=int(d.argmax())
+                if d[k]<15:break
+                ix=sorted(ix+[k])
+            for k in ix[1:-1]:w2.append(dict(name='Zwischenpunkt',genau='geschätzt',lat=round(p['lat']+(q['lat']-p['lat'])*t[k],6),lon=round(p['lon']+(q['lon']-p['lon'])*t[k],6),z=round(hz[k])))
+            w2.append(q)
+        neu=w2
     r['wegpunkte']=neu;mitz=sorted(mitz+[tuple(x) for x in e.get('hoehen',[])]);a_=np.array(mitz);a_[:,1]=np.maximum.accumulate(a_[:,1]);zs=lambda v:int(round(float(np.interp(v,a_[:,0],a_[:,1]))))
     for a,(v,b) in zip(r['abschnitte'],zalt):a['von_z'],a['bis_z']=zs(v),zs(b)
     r['abschnitte'][-1]['bis_z']=max(r['abschnitte'][-1]['bis_z'],neu[-1]['z']);t=' Lage und Höhen am 24.12.2026 auf das gebaute Gelände gesetzt.'

@@ -136,6 +136,13 @@
      "z": 1095
     },
     {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.574518,
+     "lon": 35.380579,
+     "z": 1157
+    },
+    {
      "name": "Untere Felsen mit Inschriften",
      "lat": 29.575327,
      "lon": 35.381772,
@@ -159,9 +166,30 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
+     "lat": 29.575403,
+     "lon": 35.385902,
+     "z": 1453
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
      "lat": 29.575334,
      "lon": 35.386416,
      "z": 1433
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575296,
+     "lon": 35.386828,
+     "z": 1426
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575193,
+     "lon": 35.387961,
+     "z": 1499
     },
     {
      "name": "Obere Schlucht",
@@ -169,6 +197,13 @@
      "lon": 35.388888,
      "z": 1507,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575186,
+     "lon": 35.389664,
+     "z": 1491
     },
     {
      "name": "Zwischenpunkt",
@@ -515,9 +550,23 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
+     "lat": 29.58031,
+     "lon": 35.380019,
+     "z": 1247
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
      "lat": 29.580674,
      "lon": 35.380453,
      "z": 1295
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.580659,
+     "lon": 35.381291,
+     "z": 1383
     },
     {
      "name": "Zwischenpunkt",
@@ -888,10 +937,24 @@
    "wegpunkte": [
     {
      "name": "Einstieg über Wadi Shellali",
-     "lat": 29.573175,
-     "lon": 35.41103,
-     "z": 1102,
+     "lat": 29.57395,
+     "lon": 35.41058,
+     "z": 1112,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.574172,
+     "lon": 35.410451,
+     "z": 1123
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.574395,
+     "lon": 35.410323,
+     "z": 1302
     },
     {
      "name": "Zwischenpunkt",
@@ -906,6 +969,27 @@
      "lat": 29.575736,
      "lon": 35.40913,
      "z": 1338
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575831,
+     "lon": 35.408874,
+     "z": 1340
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575878,
+     "lon": 35.408746,
+     "z": 1397
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575902,
+     "lon": 35.408682,
+     "z": 1403
     },
     {
      "name": "Grat zum Großen Siq",
@@ -959,6 +1043,20 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
+     "lat": 29.576468,
+     "lon": 35.396092,
+     "z": 1652
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576437,
+     "lon": 35.395924,
+     "z": 1704
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
      "lat": 29.576345,
      "lon": 35.395419,
      "z": 1706
@@ -974,8 +1072,8 @@
    "abschnitte": [
     {
      "name": "1. Seillänge, leichte Rampe zum Stand mit drei Bohrhaken",
-     "von_z": 1102,
-     "bis_z": 1126,
+     "von_z": 1112,
+     "bis_z": 1121,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -990,8 +1088,8 @@
     },
     {
      "name": "2. Länge, leicht zum Haken am Fuß des Pfeilers",
-     "von_z": 1126,
-     "bis_z": 1150,
+     "von_z": 1121,
+     "bis_z": 1130,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -1006,8 +1104,8 @@
     },
     {
      "name": "Abgegriffener Riss zum Überhang mit großem Block, 5.9",
-     "von_z": 1150,
-     "bis_z": 1305,
+     "von_z": 1130,
+     "bis_z": 1290,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -1022,8 +1120,8 @@
     },
     {
      "name": "Um die Ecke und über Patina Griffe zum Standband",
-     "von_z": 1305,
-     "bis_z": 1326,
+     "von_z": 1290,
+     "bis_z": 1318,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -1038,7 +1136,7 @@
     },
     {
      "name": "Grat zum Eingang des Großen Siq",
-     "von_z": 1326,
+     "von_z": 1318,
      "bis_z": 1431,
      "baustein": "Felsgrat",
      "fels": 2,
@@ -1373,6 +1471,27 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
+     "lat": 29.581683,
+     "lon": 35.412847,
+     "z": 1307
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.581778,
+     "lon": 35.412796,
+     "z": 1345
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.58225,
+     "lon": 35.412541,
+     "z": 1388
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
      "lat": 29.582533,
      "lon": 35.412388,
      "z": 1346
@@ -1631,9 +1750,16 @@
     {
      "name": "Eingang zum Wadi Shellali",
      "lat": 29.5717,
-     "lon": 35.4099,
-     "z": 1075,
+     "lon": 35.40935,
+     "z": 1107,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.5717,
+     "lon": 35.409188,
+     "z": 1131
     },
     {
      "name": "Überhang am alten Steinhaufen",
@@ -1645,9 +1771,23 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
+     "lat": 29.571742,
+     "lon": 35.408873,
+     "z": 1348
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
      "lat": 29.5719,
      "lon": 35.4082,
      "z": 1422
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.572542,
+     "lon": 35.407208,
+     "z": 1510
     },
     {
      "name": "Zwischenpunkt",
@@ -1706,6 +1846,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575835,
+     "lon": 35.396441,
+     "z": 1638
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.57568,
+     "lon": 35.396255,
+     "z": 1700
+    },
+    {
      "name": "Gipfel Jebel Rum",
      "lat": 29.57506,
      "lon": 35.39551,
@@ -1716,8 +1870,8 @@
    "abschnitte": [
     {
      "name": "Erste Felsstufe mit Steinmännern der Beduinen",
-     "von_z": 1075,
-     "bis_z": 1135,
+     "von_z": 1107,
+     "bis_z": 1154,
      "baustein": "Steile Wand",
      "fels": 5,
      "eis": 0,
@@ -1732,8 +1886,8 @@
     },
     {
      "name": "Gewundener Weg zur zweiten Stufe",
-     "von_z": 1135,
-     "bis_z": 1195,
+     "von_z": 1154,
+     "bis_z": 1202,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -1748,7 +1902,7 @@
     },
     {
      "name": "Überhängende zweite Stufe mit guten Griffen, alter Steinhaufen",
-     "von_z": 1195,
+     "von_z": 1202,
      "bis_z": 1226,
      "baustein": "Dach und Überhang",
      "fels": 5,
@@ -1977,10 +2131,24 @@
    "wegpunkte": [
     {
      "name": "Schräges Band an der rechten Wand",
-     "lat": 29.5741,
-     "lon": 35.4107,
-     "z": 1113,
+     "lat": 29.57428,
+     "lon": 35.41068,
+     "z": 1125,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.574485,
+     "lon": 35.41066,
+     "z": 1272
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.574553,
+     "lon": 35.410653,
+     "z": 1297
     },
     {
      "name": "Oberkante von Hammads Grat",
@@ -1997,11 +2165,53 @@
      "z": 1355
     },
     {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576488,
+     "lon": 35.409825,
+     "z": 1331
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.57675,
+     "lon": 35.4096,
+     "z": 1330
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576808,
+     "lon": 35.40955,
+     "z": 1350
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576896,
+     "lon": 35.409475,
+     "z": 1450
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576925,
+     "lon": 35.40945,
+     "z": 1462
+    },
+    {
      "name": "Höhle (Auge)",
      "lat": 29.5771,
      "lon": 35.4093,
      "z": 1467,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.577188,
+     "lon": 35.408483,
+     "z": 1449
     },
     {
      "name": "Zwischenpunkt",
@@ -2021,7 +2231,7 @@
    "abschnitte": [
     {
      "name": "1. Seillänge, 45 m Riss mit zwei Haken, Querung auf den Grat",
-     "von_z": 1113,
+     "von_z": 1125,
      "bis_z": 1300,
      "baustein": "Riss",
      "fels": 5,
@@ -3349,38 +3559,38 @@
    "wegpunkte": [
     {
      "name": "Einstieg Inshallah",
-     "lat": 29.5795,
-     "lon": 35.411965,
-     "z": 1049,
+     "lat": 29.57938,
+     "lon": 35.411861,
+     "z": 1045,
      "genau": "geschätzt"
     },
     {
      "name": "Unteres Drittel Inshallah",
-     "lat": 29.5795,
-     "lon": 35.411737,
-     "z": 1169,
+     "lat": 29.57938,
+     "lon": 35.411633,
+     "z": 1168,
      "genau": "geschätzt"
     },
     {
      "name": "Oberes Drittel Inshallah",
-     "lat": 29.5795,
-     "lon": 35.411529,
-     "z": 1284,
+     "lat": 29.57938,
+     "lon": 35.411467,
+     "z": 1280,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg Inshallah",
-     "lat": 29.5795,
-     "lon": 35.411031,
-     "z": 1393,
+     "lat": 29.57938,
+     "lon": 35.411114,
+     "z": 1383,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "1. Seillänge, klarer Riss 6b",
-     "von_z": 1049,
-     "bis_z": 1073,
+     "von_z": 1045,
+     "bis_z": 1070,
      "baustein": "Riss",
      "fels": 7,
      "eis": 0,
@@ -3395,8 +3605,8 @@
     },
     {
      "name": "2. Seillänge, Riss 4+",
-     "von_z": 1073,
-     "bis_z": 1096,
+     "von_z": 1070,
+     "bis_z": 1094,
      "baustein": "Riss",
      "fels": 4,
      "eis": 0,
@@ -3411,8 +3621,8 @@
     },
     {
      "name": "3. Seillänge, Riss 6a",
-     "von_z": 1096,
-     "bis_z": 1120,
+     "von_z": 1094,
+     "bis_z": 1118,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -3427,8 +3637,8 @@
     },
     {
      "name": "4. Seillänge, Riss 6a",
-     "von_z": 1120,
-     "bis_z": 1144,
+     "von_z": 1118,
+     "bis_z": 1143,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -3443,8 +3653,8 @@
     },
     {
      "name": "5. Seillänge, winzige Fingerrisse 6c, schlecht zu sichern",
-     "von_z": 1144,
-     "bis_z": 1168,
+     "von_z": 1143,
+     "bis_z": 1167,
      "baustein": "Riss",
      "fels": 8,
      "eis": 0,
@@ -3459,8 +3669,8 @@
     },
     {
      "name": "6. Seillänge, 6a",
-     "von_z": 1168,
-     "bis_z": 1191,
+     "von_z": 1167,
+     "bis_z": 1189,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
@@ -3475,8 +3685,8 @@
     },
     {
      "name": "7. Seillänge, zum Felsband 5+",
-     "von_z": 1191,
-     "bis_z": 1214,
+     "von_z": 1189,
+     "bis_z": 1211,
      "baustein": "Verschneidung",
      "fels": 5,
      "eis": 0,
@@ -3491,8 +3701,8 @@
     },
     {
      "name": "8. Seillänge, Quergang nach links 5+",
-     "von_z": 1214,
-     "bis_z": 1236,
+     "von_z": 1211,
+     "bis_z": 1233,
      "baustein": "Quergang",
      "fels": 5,
      "eis": 0,
@@ -3507,8 +3717,8 @@
     },
     {
      "name": "9. Seillänge, Quergang nach rechts auf das große Band 6a",
-     "von_z": 1236,
-     "bis_z": 1259,
+     "von_z": 1233,
+     "bis_z": 1255,
      "baustein": "Quergang",
      "fels": 6,
      "eis": 0,
@@ -3523,8 +3733,8 @@
     },
     {
      "name": "10. Seillänge, leicht",
-     "von_z": 1259,
-     "bis_z": 1282,
+     "von_z": 1255,
+     "bis_z": 1277,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -3539,8 +3749,8 @@
     },
     {
      "name": "11. Seillänge, 3",
-     "von_z": 1282,
-     "bis_z": 1304,
+     "von_z": 1277,
+     "bis_z": 1298,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -3555,8 +3765,8 @@
     },
     {
      "name": "12. Seillänge, 3+",
-     "von_z": 1304,
-     "bis_z": 1326,
+     "von_z": 1298,
+     "bis_z": 1320,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -3571,8 +3781,8 @@
     },
     {
      "name": "13. Seillänge, leicht",
-     "von_z": 1326,
-     "bis_z": 1348,
+     "von_z": 1320,
+     "bis_z": 1341,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -3587,8 +3797,8 @@
     },
     {
      "name": "14. Seillänge, Feuerleiter Kamin",
-     "von_z": 1348,
-     "bis_z": 1370,
+     "von_z": 1341,
+     "bis_z": 1362,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -3603,8 +3813,8 @@
     },
     {
      "name": "15. Seillänge, Kamin ins Auge",
-     "von_z": 1370,
-     "bis_z": 1393,
+     "von_z": 1362,
+     "bis_z": 1383,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -6722,9 +6932,16 @@
     {
      "name": "Einstieg unter dem Dark Tower",
      "lat": 29.5846,
-     "lon": 35.4147,
-     "z": 994,
+     "lon": 35.41432,
+     "z": 1008,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.5846,
+     "lon": 35.413985,
+     "z": 1221
     },
     {
      "name": "Mitte Dark Tower",
@@ -6737,8 +6954,43 @@
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
      "lat": 29.5846,
+     "lon": 35.412775,
+     "z": 1243
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.5846,
+     "lon": 35.412688,
+     "z": 1252
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.5846,
      "lon": 35.4126,
      "z": 1291
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.584596,
+     "lon": 35.412521,
+     "z": 1342
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.584592,
+     "lon": 35.412442,
+     "z": 1362
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.584546,
+     "lon": 35.411571,
+     "z": 1359
     },
     {
      "name": "Gipfel des Dark Tower",
@@ -6751,8 +7003,8 @@
    "abschnitte": [
     {
      "name": "1. Seillänge, 50 m Schuppe und Rampe",
-     "von_z": 994,
-     "bis_z": 1060,
+     "von_z": 1008,
+     "bis_z": 1071,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
@@ -6767,8 +7019,8 @@
     },
     {
      "name": "2. Seillänge, 20 m Gehstrecke zur roten Wand",
-     "von_z": 1060,
-     "bis_z": 1069,
+     "von_z": 1071,
+     "bis_z": 1079,
      "baustein": "Weg und Geröll",
      "fels": 2,
      "eis": 0,
@@ -6783,8 +7035,8 @@
     },
     {
      "name": "3. Seillänge, weit gesicherte Platte",
-     "von_z": 1069,
-     "bis_z": 1115,
+     "von_z": 1079,
+     "bis_z": 1123,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
@@ -6799,8 +7051,8 @@
     },
     {
      "name": "4. Seillänge, senkrechter Riss 5+",
-     "von_z": 1115,
-     "bis_z": 1161,
+     "von_z": 1123,
+     "bis_z": 1167,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
@@ -6815,8 +7067,8 @@
     },
     {
      "name": "5. Seillänge, graue Platte hinter dem großen Baum",
-     "von_z": 1161,
-     "bis_z": 1206,
+     "von_z": 1167,
+     "bis_z": 1209,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
@@ -6831,8 +7083,8 @@
     },
     {
      "name": "6. Seillänge, Riss zum Stemmen und Klemmen",
-     "von_z": 1206,
-     "bis_z": 1252,
+     "von_z": 1209,
+     "bis_z": 1253,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
@@ -6847,7 +7099,7 @@
     },
     {
      "name": "7. Seillänge, Riss mit runden Griffen 5+",
-     "von_z": 1252,
+     "von_z": 1253,
      "bis_z": 1313,
      "baustein": "Riss",
      "fels": 5,
@@ -10109,9 +10361,23 @@
     {
      "name": "Zwischenpunkt",
      "genau": "geschätzt",
+     "lat": 29.58031,
+     "lon": 35.380019,
+     "z": 1247
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
      "lat": 29.580674,
      "lon": 35.380453,
      "z": 1295
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.580659,
+     "lon": 35.381291,
+     "z": 1383
     },
     {
      "name": "Zwischenpunkt",
@@ -10517,6 +10783,13 @@
      "z": 1423
     },
     {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.575752,
+     "lon": 35.407948,
+     "z": 1409
+    },
+    {
      "name": "Grat zum Großen Siq",
      "lat": 29.576305,
      "lon": 35.407595,
@@ -10564,6 +10837,20 @@
      "lon": 35.396766,
      "z": 1630,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576468,
+     "lon": 35.396092,
+     "z": 1652
+    },
+    {
+     "name": "Zwischenpunkt",
+     "genau": "geschätzt",
+     "lat": 29.576437,
+     "lon": 35.395924,
+     "z": 1704
     },
     {
      "name": "Zwischenpunkt",
