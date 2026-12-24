@@ -448,11 +448,11 @@
    "name": "Südostgrat über den Pré-de-Bar-Gletscher vom Bivacco Fiorio",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1907,
+   "vor_1963": true,
+   "erstbegeher": "Adrien Sechehaye und L. Berthoud 1907 (Voie Sechehaye)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD, III (SummitPost), über den Pré-de-Bar-Gletscher von Fiorio D, 6 Stunden",
    "grad_uiaa": "Fels III, Eis 40 Grad, geschätzt",
    "wert_fels": 3,
@@ -520,15 +520,21 @@
    "quellen": [
     "https://www.summitpost.org/aiguille-de-triolet/150746",
     "https://www.summitpost.org/show/mountain_link.pl/mountain_id/642",
-    "https://compagniadellacima.it/mont-dolent/?print=pdf"
+    "https://compagniadellacima.it/mont-dolent/?print=pdf",
+    "https://www.wikiwand.com/fr/articles/Aiguille_de_Triolet",
+    "https://m.tellnoo.com/lieu_aiguille-de-triolet_T011:Q404676.html"
    ],
    "gesucht": [
     "Aiguille de Triolet first ascent 1874 Whymper route north face Triolet normal route Dolent",
     "Aiguille de Triolet voie normale Couvercle glacier de Talèfre col de Triolet arête sud-est itinéraire",
     "Col de Triolet 3691 m Talèfre Aiguille de Triolet col coordinates Glacier du Triolet Whymper 1863",
-    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia"
+    "Aiguille de Triolet cresta sud-est prima salita Pré de Bar bivacco Fiorio storia",
+    "angeloelli Aiguille de Triolet 1° ascensione cresta Sud-est Pré de Bar Guyot Adolphe Rey anno",
+    "angeloelli Triolet Sechehaye Pré de Bar versante Est cresta Sud-est prima ascensione Aiguille de Triolet anno Bivacco Fiorio",
+    "Sechehaye Aiguille de Triolet première ascension versant est arête sud-est glacier de Pré de Bar 19"
    ],
-   "offen": "Jahr und Erstbegeher fehlen. SummitPost nennt den Südostgrat ohne Jahr (AD, III, 500 m, Brèche in 2,5 Stunden, Gipfel 3,5 Stunden später) und separat die Route über den Pré-de-Bar-Gletscher mit D und 6 Stunden vom Bivacco Fiorio. Die Brèche liegt bei 3870 minus 500 m, also rund 3370 m, ihre Lage ist aus dem Höhengitter geschätzt. Das Bivacco Fiorio steht bei SummitPost auf 2800 m, bei Compagnia della Cima auf 2735 m, die Lage ist aus dem Gitter geschätzt, Baujahr nicht gefunden."
+   "offen": "SummitPost nennt den Südostgrat ohne Jahr (AD, III, 500 m, Brèche in 2,5 Stunden, Gipfel 3,5 Stunden später) und separat die Route über den Pré-de-Bar-Gletscher mit D und 6 Stunden vom Bivacco Fiorio. Die Brèche liegt bei 3870 minus 500 m, also rund 3370 m, ihre Lage ist aus dem Höhengitter geschätzt. Das Bivacco Fiorio steht bei SummitPost auf 2800 m, bei Compagnia della Cima auf 2735 m, die Lage ist aus dem Gitter geschätzt, Baujahr nicht gefunden. Nachtrag 1963. angeloelli führt Sechehaye vom Pré-de-Bar-Gletscher über Ostseite und Südostgrat, eine Übersicht nennt die Voie Sechehaye mit 1907. Aus beidem zusammen geschlossen. Derselbe Grat wurde schon am 3. September 1898 von der Seite des Triolet-Gletschers begangen (Guyot, Brocherel, Rey).",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "ROUTE_AIGUILLE_DE_TRIOLET_CLASSIC_NORTH_FACE_GR_LOZ_ROCH",
