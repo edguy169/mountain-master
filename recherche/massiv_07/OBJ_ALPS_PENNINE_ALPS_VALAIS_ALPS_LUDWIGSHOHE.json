@@ -44,10 +44,10 @@
    "name": "Normalweg vom Lysjoch (von der Capanna Gnifetti)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1822,
+   "erstbegeher": "Ludwig von Welden mit Gehilfen am 25. August 1822",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ohne Grad, \"no difficulty at all\" (SummitPost), mittelschwer (zermatt.swiss)",
    "grad_uiaa": "I",
    "wert_fels": 0,
@@ -141,16 +141,19 @@
     "https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
     "https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m",
     "https://www.rifugimonterosa.it/en/?p=2896",
-    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999",
+    "https://www.gulliver.it/itinerari/ludwigshohe-via-normale-da-indren/"
    ],
-   "offen": "Normalweg vom Lysjoch (SummitPost: der Gipfel ist von drei Sätteln in wenigen Minuten ohne Schwierigkeit erreichbar, Gletscherausrüstung nötig, vom Nordwesten vom Lisjoch, wo der Normalweg von der Capanna Gnifetti zur Signalkuppe die Grenze quert, vom Nordosten vom Piodejoch (4283 m) und vom Südwesten vom Zurbriggenjoch (4279 m); Bergwelten: der Weg folgt zunächst dem Aufstieg zur Signalkuppe, auf Höhe des Schwarzhorns zweigt man ab und erreicht den Gipfel in 20 Minuten; zermatt.swiss: mittelschwer, Bergführer nötig). Erstbesteigung am 25. August 1822 durch Ludwig von Welden mit Gehilfen für Vermessungsarbeiten (zermatt.swiss, SummitPost, Bergwelten), die Route ist nicht genannt, deshalb Jahr, Begeher und Rang leer. Die ID und die Zuordnung zur Capanna Gnifetti sind angenommen. Höhe 4341 m (Massivliste, SummitPost, zermatt.swiss), rifugimonterosa.it nennt 4342 m. Hütte 3647 m (refuges.info), SummitPost nennt 3611 m. Die Höhe 4000 m des Firnbeckens und alle Neigungen sind geschätzt, ein Grad für diese Route steht in keiner gelesenen Quelle.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Normalweg vom Lysjoch (SummitPost: der Gipfel ist von drei Sätteln in wenigen Minuten ohne Schwierigkeit erreichbar, Gletscherausrüstung nötig, vom Nordwesten vom Lisjoch, wo der Normalweg von der Capanna Gnifetti zur Signalkuppe die Grenze quert, vom Nordosten vom Piodejoch (4283 m) und vom Südwesten vom Zurbriggenjoch (4279 m); Bergwelten: der Weg folgt zunächst dem Aufstieg zur Signalkuppe, auf Höhe des Schwarzhorns zweigt man ab und erreicht den Gipfel in 20 Minuten; zermatt.swiss: mittelschwer, Bergführer nötig). Die ID und die Zuordnung zur Capanna Gnifetti sind angenommen. Höhe 4341 m (Massivliste, SummitPost, zermatt.swiss), rifugimonterosa.it nennt 4342 m. Hütte 3647 m (refuges.info), SummitPost nennt 3611 m. Die Höhe 4000 m des Firnbeckens und alle Neigungen sind geschätzt, ein Grad für diese Route steht in keiner gelesenen Quelle.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Die Erstbesteigung 1822 kam von der italienischen Seite über den Lysgletscher, der Weg vom Lysjoch ist der leichte Normalweg.",
    "gesucht": [
     "Ludwigshöhe 4341 Lysjoch Normalweg Erstbesteigung 1822 Ludwig von Welden Schwarzhorn Corno Nero",
     "Abruf https://www.summitpost.org/view_object.php?object_id=150818",
     "Abruf https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
-    "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m"
+    "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m",
+    "Ludwigshöhe 1822 Welden salita dal Colle del Lys itinerario prima ascensione storia Corno Nero"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_LUDWIGSHOEHE_SUEDOSTWAND_PIODEGLETSCHER",

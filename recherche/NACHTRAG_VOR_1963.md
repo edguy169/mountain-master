@@ -106,7 +106,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti (`MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_HUETTE_GRENZGLETSCHER`)
 - [x] Parrotspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
   - Nordostgrat vom Seserjoch (`MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH`)
-- [ ] Ludwigshöhe, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
+- [x] Ludwigshöhe, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
   - Normalweg vom Lysjoch (von der Capanna Gnifetti) (`ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH`)
 - [ ] Stecknadelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN.json`
   - Über das Nadelhorn zum Stecknadelhorn (von der Mischabelhütte) (`ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN`)
