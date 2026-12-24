@@ -995,12 +995,12 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 208.1 Sentinel Range (7 Ziele, 15 Einträge)
 
 - [x] Vinson Massif (4892 m), 5, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF.json`
-- [ ] Mount Tyree (4852 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_TYREE.json`
-- [ ] Mount Shinn (4661 m), 1, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_SHINN.json`
-- [ ] Mount Epperly (4359 m), 1, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_EPPERLY.json`
-- [ ] Mount Gardner (4587 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_GARDNER.json`
-- [ ] Mount Craddock (4368 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_CRADDOCK.json`
-- [ ] Mount Ostenso (4180 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_OSTENSO.json`
+- [x] Mount Tyree (4852 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_TYREE.json`
+- [x] Mount Shinn (4661 m), 1, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_SHINN.json`
+- [x] Mount Epperly (4359 m), 1, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_EPPERLY.json`
+- [x] Mount Gardner (4587 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_GARDNER.json`
+- [x] Mount Craddock (4368 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_CRADDOCK.json`
+- [x] Mount Ostenso (4180 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_OSTENSO.json`
 
 ### Stück 269.1 Antarctic Peninsula (2 Ziele, 3 Einträge)
 

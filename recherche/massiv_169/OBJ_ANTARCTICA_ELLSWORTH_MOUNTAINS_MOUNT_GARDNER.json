@@ -1,0 +1,929 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_GARDNER",
+ "name": "Mount Gardner",
+ "hoehe": 4587,
+ "lat": -78.405,
+ "lon": -85.965,
+ "offen": "Höhen der Wegpunkte geschätzt.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://su-thermochronology.syr.edu/wp-content/uploads/2021/04/Fitzgerald-and-Stump-1992-ISAES-EWM.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager unter Mount Gardner",
+   "lat": -78.414,
+   "lon": -86.055,
+   "z": 2591,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II unter dem Gardner Gipfel",
+   "lat": -78.396,
+   "lon": -85.984,
+   "z": 4389,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Gardner",
+   "lat": -78.405,
+   "lon": -85.965,
+   "z": 4587,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Gardner"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_GARDNER_NORTHWEST_COULOIR_ORIGINAL_ROUTE",
+   "name": "Nordwestrinne und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "John Evans, Brian Marts",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1200 Meter Rinne 45 Grad, AD+",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter Mount Gardner",
+     "lat": -78.414,
+     "lon": -86.055,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Gardner Rinne",
+     "lat": -78.392,
+     "lon": -86.048,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gardner Rinne, Mitte",
+     "lat": -78.39,
+     "lon": -86.028,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Gardner Rinne aufs Plateau",
+     "lat": -78.388,
+     "lon": -86.008,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Gardner Gipfel",
+     "lat": -78.396,
+     "lon": -85.984,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter knapp unter dem Gardner Gipfel",
+     "lat": -78.402,
+     "lon": -85.968,
+     "z": 4555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Gardner",
+     "lat": -78.405,
+     "lon": -85.965,
+     "z": 4587,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 2591,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinne oben bis aufs Plateau",
+     "von_z": 3450,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Langer Nordgrat bis Lager II",
+     "von_z": 4050,
+     "bis_z": 4389,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4389,
+     "bis_z": 4555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4555,
+     "bis_z": 4587,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://publications.americanalpineclub.org/articles/12200628600"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Gardner 4000 foot gully",
+    "Mount Gardner Antarctica 1966 Evans Marts gully Gardner-Tyree col camp first ascent route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 original route couloir",
+    "Seite geöffnet https://alpinist.com/?p=50271 Gardner Rinne",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history"
+   ],
+   "offen": "Erstbesteigung am 31. Dezember 1966, der Rest der Gruppe am 2. Januar 1967. Am 1. Dezember 1998 wiederholten Anker und Hahn die Linie als West Couloir. Lage der Punkte geschätzt, das Höhenmodell hat hier Lücken.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_GARDNER_GARDNERTYREE_TRAVERSE",
+   "name": "Übergang Gardner zum Sattel vor dem Tyree",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "John Evans, Brian Marts",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "steiles hartes Eis, mit Felshaken gesichert",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter Mount Gardner",
+     "lat": -78.414,
+     "lon": -86.055,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Gardner Rinne",
+     "lat": -78.392,
+     "lon": -86.048,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Gardner Rinne aufs Plateau",
+     "lat": -78.388,
+     "lon": -86.008,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Gardner Gipfel",
+     "lat": -78.396,
+     "lon": -85.984,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter knapp unter dem Gardner Gipfel",
+     "lat": -78.402,
+     "lon": -85.968,
+     "z": 4555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisflanke zum Sattel",
+     "lat": -78.405,
+     "lon": -85.938,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Gardner und Tyree",
+     "lat": -78.4075,
+     "lon": -85.915,
+     "z": 4084,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2591,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gardner Rinne",
+     "von_z": 2900,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Plateau zum Lager II",
+     "von_z": 4050,
+     "bis_z": 4389,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Unter dem Gardner Gipfel vorbei",
+     "von_z": 4389,
+     "bis_z": 4555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Obere Eisflanke",
+     "von_z": 4555,
+     "bis_z": 4300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Steile Felsstufe zum Sattel",
+     "von_z": 4300,
+     "bis_z": 4084,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://alpinist.com/?p=50271"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Traverse in den Sattel",
+    "Seite geöffnet https://alpinist.com/?p=50271 Zelt im Sattel",
+    "Mount Gardner Antarctica 1966 Evans Marts gully Gardner-Tyree col camp first ascent route",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Tyree über den Sattel",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history"
+   ],
+   "offen": "Der Weg führt ab der Gardner Schulter runter in den Sattel (13400 Fuß) und endet dort, weiter geht es als Tyree Nordwestgrat.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GARDNER_SW_WAND_STUMP",
+   "name": "Südwestwand, Alleingang von Mugs Stump",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Mugs Stump",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "etwa 2100 Meter",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südwestwand",
+     "lat": -78.428,
+     "lon": -86.035,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": -78.42,
+     "lon": -86.012,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand, unteres Drittel",
+     "lat": -78.415,
+     "lon": -85.999,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand, Mitte",
+     "lat": -78.411,
+     "lon": -85.988,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand, Ausstieg",
+     "lat": -78.4075,
+     "lon": -85.977,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Gardner",
+     "lat": -78.405,
+     "lon": -85.965,
+     "z": 4587,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2450,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199332900"
+    },
+    {
+     "name": "Unterer Eishang",
+     "von_z": 2800,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199332900"
+    },
+    {
+     "name": "Rippen und Rinnen",
+     "von_z": 3400,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199332900"
+    },
+    {
+     "name": "Obere Steilstufe",
+     "von_z": 3900,
+     "bis_z": 4350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199332900"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 4350,
+     "bis_z": 4587,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199332900"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199332900",
+    "https://publications.americanalpineclub.org/articles/12199021301"
+   ],
+   "gesucht": [
+    "Mugs Stump Mount Tyree west face solo 1989 route description rock bands couloir",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Stump 1989"
+   ],
+   "offen": "Belegt sind die etwa 7000 Fuß hohe Südwestwand, Alleingang an einem Tag 1989. Die Linie ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_GARDNER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordwestrinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "John Evans, Brian Marts",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1200 Meter Rinne 45 Grad, AD+",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter Mount Gardner",
+     "lat": -78.414,
+     "lon": -86.055,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Gardner Rinne",
+     "lat": -78.392,
+     "lon": -86.048,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gardner Rinne, Mitte",
+     "lat": -78.39,
+     "lon": -86.028,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Gardner Rinne aufs Plateau",
+     "lat": -78.388,
+     "lon": -86.008,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Gardner Gipfel",
+     "lat": -78.396,
+     "lon": -85.984,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter knapp unter dem Gardner Gipfel",
+     "lat": -78.402,
+     "lon": -85.968,
+     "z": 4555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Gardner",
+     "lat": -78.405,
+     "lon": -85.965,
+     "z": 4587,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 2591,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinne oben bis aufs Plateau",
+     "von_z": 3450,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Langer Nordgrat bis Lager II",
+     "von_z": 4050,
+     "bis_z": 4389,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4389,
+     "bis_z": 4555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4555,
+     "bis_z": 4587,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://publications.americanalpineclub.org/articles/12200628600"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Gardner 4000 foot gully",
+    "Mount Gardner Antarctica 1966 Evans Marts gully Gardner-Tyree col camp first ascent route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 original route couloir",
+    "Seite geöffnet https://alpinist.com/?p=50271 Gardner Rinne",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history"
+   ],
+   "offen": "Erstbesteigung am 31. Dezember 1966, der Rest der Gruppe am 2. Januar 1967. Am 1. Dezember 1998 wiederholten Anker und Hahn die Linie als West Couloir. Lage der Punkte geschätzt, das Höhenmodell hat hier Lücken.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_GARDNER_NORTHWEST_COULOIR_ORIGINAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GARDNER_ABSTIEG",
+   "name": "Üblicher Abstieg durch die Nordwestrinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "John Evans, Brian Marts",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1200 Meter Rinne 45 Grad, AD+",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter Mount Gardner",
+     "lat": -78.414,
+     "lon": -86.055,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Gardner Rinne",
+     "lat": -78.392,
+     "lon": -86.048,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gardner Rinne, Mitte",
+     "lat": -78.39,
+     "lon": -86.028,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Gardner Rinne aufs Plateau",
+     "lat": -78.388,
+     "lon": -86.008,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Gardner Gipfel",
+     "lat": -78.396,
+     "lon": -85.984,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter knapp unter dem Gardner Gipfel",
+     "lat": -78.402,
+     "lon": -85.968,
+     "z": 4555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Gardner",
+     "lat": -78.405,
+     "lon": -85.965,
+     "z": 4587,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 2591,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinne unten",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinne oben bis aufs Plateau",
+     "von_z": 3450,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Langer Nordgrat bis Lager II",
+     "von_z": 4050,
+     "bis_z": 4389,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4389,
+     "bis_z": 4555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4555,
+     "bis_z": 4587,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://publications.americanalpineclub.org/articles/12200628600"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Gardner 4000 foot gully",
+    "Mount Gardner Antarctica 1966 Evans Marts gully Gardner-Tyree col camp first ascent route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 original route couloir",
+    "Seite geöffnet https://alpinist.com/?p=50271 Gardner Rinne",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history"
+   ],
+   "offen": "Erstbesteigung am 31. Dezember 1966, der Rest der Gruppe am 2. Januar 1967. Am 1. Dezember 1998 wiederholten Anker und Hahn die Linie als West Couloir. Lage der Punkte geschätzt, das Höhenmodell hat hier Lücken.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_GARDNER_NORTHWEST_COULOIR_ORIGINAL_ROUTE"
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_OSTENSO",
+ "name": "Mount Ostenso",
+ "hoehe": 4180,
+ "lat": -78.3264,
+ "lon": -86.104,
+ "offen": "Neuere Angaben nennen 4085 m.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://su-thermochronology.syr.edu/wp-content/uploads/2021/04/Fitzgerald-and-Stump-1992-ISAES-EWM.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Ostenso",
+   "lat": -78.3264,
+   "lon": -86.104,
+   "z": 4180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Ostenso"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_OSTENSO_1967_AMERICAN_EXPEDITION_ROUTE",
+   "name": "Westseite, 6000 Fuß Hang und Rinnensystem",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "John Evans, Dick Wahlstrom, Charles Hollister, Sam Silverstein",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1800 Meter Schneehang und Rinnen",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Nimitz Gletscher unter der Westseite",
+     "lat": -78.323,
+     "lon": -86.235,
+     "z": 2352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Hangs",
+     "lat": -78.3225,
+     "lon": -86.19,
+     "z": 2751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang, Mitte",
+     "lat": -78.323,
+     "lon": -86.162,
+     "z": 2986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem, unten",
+     "lat": -78.324,
+     "lon": -86.14,
+     "z": 3318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem, oben",
+     "lat": -78.3255,
+     "lon": -86.121,
+     "z": 3681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Ostenso",
+     "lat": -78.3264,
+     "lon": -86.104,
+     "z": 4180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Hang",
+     "von_z": 2352,
+     "bis_z": 2751,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Großer Hang",
+     "von_z": 2751,
+     "bis_z": 2986,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Übergang in die Rinnen",
+     "von_z": 2986,
+     "bis_z": 3318,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinnen",
+     "von_z": 3318,
+     "bis_z": 3681,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3681,
+     "bis_z": 4180,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Ostenso 6000 ft slope and gully",
+    "Mount Ostenso Antarctica second ascent new route Sentinel Range",
+    "Seite geöffnet https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/ Ostenso 12 January"
+   ],
+   "offen": "Start am 11. Januar 1967 um 18 Uhr, Gipfel nach Liste am 12. Januar. Welche Flanke genau, ist nicht belegt, die Westseite ist angenommen, weil die Gruppe von dort kam. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_OSTENSO_SENTINEL_HIGH_RANGE_TRAVERSE_VARIANT",
+   "name": "Überschreitung im Hauptkamm (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100"
+   ],
+   "gesucht": [
+    "Mount Ostenso Antarctica second ascent new route Sentinel Range",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 traverse Ostenso",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Ostenso",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Mount Craddock first ascent 1992 Anker Jay Smith west spur; 1990 traverse to Vinson"
+   ],
+   "offen": "Die Daten führen den Eintrag selbst als spekulativ. Eine Route dieser Art ist nirgends beschrieben. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_OSTENSO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "John Evans, Dick Wahlstrom, Charles Hollister, Sam Silverstein",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1800 Meter Schneehang und Rinnen",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Nimitz Gletscher unter der Westseite",
+     "lat": -78.323,
+     "lon": -86.235,
+     "z": 2352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Hangs",
+     "lat": -78.3225,
+     "lon": -86.19,
+     "z": 2751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang, Mitte",
+     "lat": -78.323,
+     "lon": -86.162,
+     "z": 2986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem, unten",
+     "lat": -78.324,
+     "lon": -86.14,
+     "z": 3318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem, oben",
+     "lat": -78.3255,
+     "lon": -86.121,
+     "z": 3681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Ostenso",
+     "lat": -78.3264,
+     "lon": -86.104,
+     "z": 4180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Hang",
+     "von_z": 2352,
+     "bis_z": 2751,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Großer Hang",
+     "von_z": 2751,
+     "bis_z": 2986,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Übergang in die Rinnen",
+     "von_z": 2986,
+     "bis_z": 3318,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinnen",
+     "von_z": 3318,
+     "bis_z": 3681,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3681,
+     "bis_z": 4180,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Ostenso 6000 ft slope and gully",
+    "Mount Ostenso Antarctica second ascent new route Sentinel Range",
+    "Seite geöffnet https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/ Ostenso 12 January"
+   ],
+   "offen": "Start am 11. Januar 1967 um 18 Uhr, Gipfel nach Liste am 12. Januar. Welche Flanke genau, ist nicht belegt, die Westseite ist angenommen, weil die Gruppe von dort kam. Linie geschätzt.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_OSTENSO_1967_AMERICAN_EXPEDITION_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OSTENSO_ABSTIEG",
+   "name": "Üblicher Abstieg über die Westseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "John Evans, Dick Wahlstrom, Charles Hollister, Sam Silverstein",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1800 Meter Schneehang und Rinnen",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Nimitz Gletscher unter der Westseite",
+     "lat": -78.323,
+     "lon": -86.235,
+     "z": 2352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Hangs",
+     "lat": -78.3225,
+     "lon": -86.19,
+     "z": 2751,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang, Mitte",
+     "lat": -78.323,
+     "lon": -86.162,
+     "z": 2986,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem, unten",
+     "lat": -78.324,
+     "lon": -86.14,
+     "z": 3318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem, oben",
+     "lat": -78.3255,
+     "lon": -86.121,
+     "z": 3681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Ostenso",
+     "lat": -78.3264,
+     "lon": -86.104,
+     "z": 4180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Hang",
+     "von_z": 2352,
+     "bis_z": 2751,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Großer Hang",
+     "von_z": 2751,
+     "bis_z": 2986,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Übergang in die Rinnen",
+     "von_z": 2986,
+     "bis_z": 3318,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Rinnen",
+     "von_z": 3318,
+     "bis_z": 3681,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3681,
+     "bis_z": 4180,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Ostenso 6000 ft slope and gully",
+    "Mount Ostenso Antarctica second ascent new route Sentinel Range",
+    "Seite geöffnet https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/ Ostenso 12 January"
+   ],
+   "offen": "Start am 11. Januar 1967 um 18 Uhr, Gipfel nach Liste am 12. Januar. Welche Flanke genau, ist nicht belegt, die Westseite ist angenommen, weil die Gruppe von dort kam. Linie geschätzt.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_OSTENSO_1967_AMERICAN_EXPEDITION_ROUTE"
+  }
+ ]
+}

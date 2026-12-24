@@ -1,0 +1,1195 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_TYREE",
+ "name": "Mount Tyree",
+ "hoehe": 4852,
+ "lat": -78.41167,
+ "lon": -85.86194,
+ "offen": "Wegpunkthöhen geschätzt, das Höhenmodell hat am Tyree Lücken und Messfehler.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://su-thermochronology.syr.edu/wp-content/uploads/2021/04/Fitzgerald-and-Stump-1992-ISAES-EWM.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager unter Mount Gardner",
+   "lat": -78.414,
+   "lon": -86.055,
+   "z": 2591,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II unter dem Gardner Gipfel",
+   "lat": -78.396,
+   "lon": -85.984,
+   "z": 4389,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Tyree",
+   "lat": -78.41167,
+   "lon": -85.86194,
+   "z": 4852,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Tyree"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TYREE_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestgrat über den Mount Gardner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Barry Corbet, John Evans",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.5, steiles Eis, 15 Seillängen",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter Mount Gardner",
+     "lat": -78.414,
+     "lon": -86.055,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Gardner Rinne",
+     "lat": -78.392,
+     "lon": -86.048,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Gardner Rinne aufs Plateau",
+     "lat": -78.388,
+     "lon": -86.008,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Gardner Gipfel",
+     "lat": -78.396,
+     "lon": -85.984,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter knapp unter dem Gardner Gipfel",
+     "lat": -78.402,
+     "lon": -85.968,
+     "z": 4555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Gardner und Tyree",
+     "lat": -78.4075,
+     "lon": -85.915,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerinne links vom Nordwestgrat",
+     "lat": -78.4088,
+     "lon": -85.903,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem ersten Felsturm",
+     "lat": -78.409,
+     "lon": -85.895,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand am Grat",
+     "lat": -78.4103,
+     "lon": -85.88,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unter der Gipfelpyramide",
+     "lat": -78.4122,
+     "lon": -85.868,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tyree",
+     "lat": -78.41167,
+     "lon": -85.86194,
+     "z": 4852,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rinne",
+     "von_z": 2591,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "4000 Fuß Rinne mit Fixseil",
+     "von_z": 2900,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Plateau zum Lager II",
+     "von_z": 4050,
+     "bis_z": 4389,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Unter dem Gardner Gipfel vorbei",
+     "von_z": 4389,
+     "bis_z": 4555,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Abstieg in den Sattel auf hartem Eis",
+     "von_z": 4555,
+     "bis_z": 4084,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Schneerinne links vom Grat",
+     "von_z": 4084,
+     "bis_z": 3900,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Zurück auf den Grat",
+     "von_z": 3900,
+     "bis_z": 4350,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Schneebänder westlich der Gratschneide",
+     "von_z": 4350,
+     "bis_z": 4600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Nach rechts in die Südwand",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    },
+    {
+     "name": "Drei Schneegrate zum Gipfel",
+     "von_z": 4750,
+     "bis_z": 4852,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196725100"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://alpinist.com/?p=50271",
+    "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Erstbesteigung Tyree",
+    "Seite geöffnet https://alpinist.com/?p=50271 Gipfeltag von John Evans",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Nordwestgrat"
+   ],
+   "offen": "Der Weg geht vom Gardner in den Sattel runter. Sattelhöhe 13400 Fuß, Lager II 14400 Fuß und die Rinne sind belegt, die Lage der Punkte ist geschätzt, weil das Höhenmodell hier Lücken hat.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TYREE_GRAND_COULOIR",
+   "name": "Grand Couloir in der Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Antoine de Choudens, Antoine Cayrol",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "2300 Meter Eiscouloir",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Cervellati Gletscher unter dem Nordostgrat",
+     "lat": -78.414,
+     "lon": -85.775,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des felsigen Nordostgrats",
+     "lat": -78.406,
+     "lon": -85.803,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordostgrat mit Lager",
+     "lat": -78.404,
+     "lon": -85.818,
+     "z": 3247,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung ins Grand Couloir",
+     "lat": -78.4075,
+     "lon": -85.832,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir, Mitte",
+     "lat": -78.4095,
+     "lon": -85.846,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir, oben",
+     "lat": -78.4115,
+     "lon": -85.858,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Sattel zwischen Nord und Südgipfel",
+     "lat": -78.4135,
+     "lon": -85.864,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tyree",
+     "lat": -78.41167,
+     "lon": -85.86194,
+     "z": 4852,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Felsiger Nordostgrat zur Scharte",
+     "von_z": 2950,
+     "bis_z": 3247,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Höher am Grat und Querung nach links",
+     "von_z": 3247,
+     "bis_z": 3550,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Unteres Couloir",
+     "von_z": 3550,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 4100,
+     "bis_z": 4550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Ausstieg in den Sattel",
+     "von_z": 4550,
+     "bis_z": 4700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Nordgipfel",
+     "von_z": 4700,
+     "bis_z": 4852,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201219400",
+    "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/",
+    "https://publications.americanalpineclub.org/articles/12200628600"
+   ],
+   "gesucht": [
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Mount Tyree Grand Couloir 1997 Anker Lowe second ascent variation Stangl Kammerlander 2012 northeast ridge description",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Great Couloir"
+   ],
+   "offen": "Am 16. Dezember 1997 zweite Begehung durch Conrad Anker und Alex Lowe mit kleiner Abweichung, 3. Januar 2012 Kammerlander, Miller und Stangl mit Lager in einer Scharte auf 3247 m. Alle späteren Besteigungen nahmen diesen Weg. Linie am Gelände geschätzt."
+  },
+  {
+   "id": "MM_NEU_TYREE_WESTWAND_STUMP",
+   "name": "Westwand, Alleingang von Mugs Stump",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Mugs Stump",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "über 2300 Meter Fels und Eis",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Westwand",
+     "lat": -78.424,
+     "lon": -85.975,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -78.419,
+     "lon": -85.935,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, unteres Rinnensystem",
+     "lat": -78.4165,
+     "lon": -85.915,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, mittlere Felsbänder",
+     "lat": -78.415,
+     "lon": -85.897,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, oberer Teil",
+     "lat": -78.4135,
+     "lon": -85.882,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tyree",
+     "lat": -78.41167,
+     "lon": -85.86194,
+     "z": 4852,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199021301"
+    },
+    {
+     "name": "Untere Eisrinnen",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199021301"
+    },
+    {
+     "name": "Gemischte Stufen",
+     "von_z": 3450,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199021301"
+    },
+    {
+     "name": "Felsbänder unter der Gipfelzone",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199021301"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4500,
+     "bis_z": 4852,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199021301"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199021301",
+    "https://publications.americanalpineclub.org/articles/12199332900",
+    "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/"
+   ],
+   "gesucht": [
+    "Mugs Stump Mount Tyree west face solo 1989 route description rock bands couloir",
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Stump west face"
+   ],
+   "offen": "Belegt sind Alleingang in einem Tag, November 1989, Höhe und Ruf der Wand. Abstieg über den Nordwestgrat in etwa 12 Stunden. Die Linie ist geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_TYREE_SOUTH_FACE",
+   "name": "Südwand (noch unbegangen)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": -78.437,
+     "lon": -85.835,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -78.4265,
+     "lon": -85.853,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand, Mitte",
+     "lat": -78.4195,
+     "lon": -85.859,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand, Gipfelaufbau",
+     "lat": -78.414,
+     "lon": -85.862,
+     "z": 4650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2800,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 3300,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 4000,
+     "bis_z": 4650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/",
+    "https://publications.americanalpineclub.org/articles/12196725100"
+   ],
+   "gesucht": [
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Mount Tyree Grand Couloir 1997 Anker Lowe second ascent variation Stangl Kammerlander 2012 northeast ridge description",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ south face unclimbed",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 1967 nur oben in die Südwand",
+    "Mugs Stump Mount Tyree west face solo 1989 route description rock bands couloir"
+   ],
+   "offen": "Die Daten im Spiel führen die Südwand als 1967 begangen. Das stimmt nicht: 1967 mussten Corbet und Evans nur unter dem Gipfel in die Südwand ausweichen. Laut explorersweb ist die über 2000 Meter hohe Wand unbegangen. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TYREE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Grand Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Antoine de Choudens, Antoine Cayrol",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "2300 Meter Eiscouloir",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Cervellati Gletscher unter dem Nordostgrat",
+     "lat": -78.414,
+     "lon": -85.775,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des felsigen Nordostgrats",
+     "lat": -78.406,
+     "lon": -85.803,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordostgrat mit Lager",
+     "lat": -78.404,
+     "lon": -85.818,
+     "z": 3247,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung ins Grand Couloir",
+     "lat": -78.4075,
+     "lon": -85.832,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir, Mitte",
+     "lat": -78.4095,
+     "lon": -85.846,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir, oben",
+     "lat": -78.4115,
+     "lon": -85.858,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Sattel zwischen Nord und Südgipfel",
+     "lat": -78.4135,
+     "lon": -85.864,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tyree",
+     "lat": -78.41167,
+     "lon": -85.86194,
+     "z": 4852,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Felsiger Nordostgrat zur Scharte",
+     "von_z": 2950,
+     "bis_z": 3247,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Höher am Grat und Querung nach links",
+     "von_z": 3247,
+     "bis_z": 3550,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Unteres Couloir",
+     "von_z": 3550,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 4100,
+     "bis_z": 4550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Ausstieg in den Sattel",
+     "von_z": 4550,
+     "bis_z": 4700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Nordgipfel",
+     "von_z": 4700,
+     "bis_z": 4852,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201219400",
+    "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/",
+    "https://publications.americanalpineclub.org/articles/12200628600"
+   ],
+   "gesucht": [
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Mount Tyree Grand Couloir 1997 Anker Lowe second ascent variation Stangl Kammerlander 2012 northeast ridge description",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Great Couloir"
+   ],
+   "offen": "Am 16. Dezember 1997 zweite Begehung durch Conrad Anker und Alex Lowe mit kleiner Abweichung, 3. Januar 2012 Kammerlander, Miller und Stangl mit Lager in einer Scharte auf 3247 m. Alle späteren Besteigungen nahmen diesen Weg. Linie am Gelände geschätzt.",
+   "gleich_wie": "MM_NEU_TYREE_GRAND_COULOIR"
+  },
+  {
+   "id": "MM_NEU_TYREE_ABSTIEG",
+   "name": "Üblicher Abstieg durch das Grand Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Antoine de Choudens, Antoine Cayrol",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "2300 Meter Eiscouloir",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Cervellati Gletscher unter dem Nordostgrat",
+     "lat": -78.414,
+     "lon": -85.775,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des felsigen Nordostgrats",
+     "lat": -78.406,
+     "lon": -85.803,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordostgrat mit Lager",
+     "lat": -78.404,
+     "lon": -85.818,
+     "z": 3247,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung ins Grand Couloir",
+     "lat": -78.4075,
+     "lon": -85.832,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir, Mitte",
+     "lat": -78.4095,
+     "lon": -85.846,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grand Couloir, oben",
+     "lat": -78.4115,
+     "lon": -85.858,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Sattel zwischen Nord und Südgipfel",
+     "lat": -78.4135,
+     "lon": -85.864,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tyree",
+     "lat": -78.41167,
+     "lon": -85.86194,
+     "z": 4852,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 2600,
+     "bis_z": 2950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Felsiger Nordostgrat zur Scharte",
+     "von_z": 2950,
+     "bis_z": 3247,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Höher am Grat und Querung nach links",
+     "von_z": 3247,
+     "bis_z": 3550,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Unteres Couloir",
+     "von_z": 3550,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 4100,
+     "bis_z": 4550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Ausstieg in den Sattel",
+     "von_z": 4550,
+     "bis_z": 4700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    },
+    {
+     "name": "Nordgipfel",
+     "von_z": 4700,
+     "bis_z": 4852,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201219400"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201219400",
+    "https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/",
+    "https://publications.americanalpineclub.org/articles/12200628600"
+   ],
+   "gesucht": [
+    "Mount Tyree all routes Grand Couloir 1997 Mugs Stump west face history",
+    "Mount Tyree Grand Couloir 1997 Anker Lowe second ascent variation Stangl Kammerlander 2012 northeast ridge description",
+    "Seite geöffnet https://explorersweb.com/mount-tyree-antarcticas-second-highest-peak/ Great Couloir"
+   ],
+   "offen": "Am 16. Dezember 1997 zweite Begehung durch Conrad Anker und Alex Lowe mit kleiner Abweichung, 3. Januar 2012 Kammerlander, Miller und Stangl mit Lager in einer Scharte auf 3247 m. Alle späteren Besteigungen nahmen diesen Weg. Linie am Gelände geschätzt.",
+   "gleich_wie": "MM_NEU_TYREE_GRAND_COULOIR"
+  }
+ ]
+}

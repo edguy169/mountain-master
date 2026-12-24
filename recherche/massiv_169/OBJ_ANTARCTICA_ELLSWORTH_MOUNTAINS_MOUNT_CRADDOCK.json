@@ -1,0 +1,683 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_CRADDOCK",
+ "name": "Mount Craddock",
+ "hoehe": 4368,
+ "lat": -78.6239,
+ "lon": -85.267,
+ "offen": "Der Gipfel liegt laut Höhenmodell bei -78.624, -85.267, die Massivliste hat -78.633, -85.2 (etwa 2 km daneben). Rutford (nördlicher, höherer Punkt des Massivs) ist ein eigener Gipfel und nicht eingetragen.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://su-thermochronology.syr.edu/wp-content/uploads/2021/04/Fitzgerald-and-Stump-1992-ISAES-EWM.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Craddock",
+   "lat": -78.6239,
+   "lon": -85.267,
+   "z": 4368,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://wikipedia.com/wiki/Mount_Craddock"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_CRADDOCK_WEST_SPUR_FIRST_ASCENT_ROUTE",
+   "name": "Westsporn aus dem nördlichen Gletscherbecken",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Conrad Anker, Jay Smith, Duval, Teten",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee und Eis, leichter Fels",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscherbecken nördlich des Westsporns",
+     "lat": -78.601,
+     "lon": -85.425,
+     "z": 2592,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsporns",
+     "lat": -78.604,
+     "lon": -85.385,
+     "z": 3128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsporn, Mitte",
+     "lat": -78.6055,
+     "lon": -85.355,
+     "z": 3633,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsporn, oben",
+     "lat": -78.607,
+     "lon": -85.33,
+     "z": 4172,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südende des Plateaus",
+     "lat": -78.618,
+     "lon": -85.278,
+     "z": 4305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Craddock",
+     "lat": -78.6239,
+     "lon": -85.267,
+     "z": 4368,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherbecken",
+     "von_z": 2592,
+     "bis_z": 3128,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Unterer Sporn",
+     "von_z": 3128,
+     "bis_z": 3633,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Felsige Stufen",
+     "von_z": 3633,
+     "bis_z": 4172,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Oberer Sporn und Plateau",
+     "von_z": 4172,
+     "bis_z": 4305,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4305,
+     "bis_z": 4368,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200628600",
+    "https://publications.americanalpineclub.org/articles/12199914100"
+   ],
+   "gesucht": [
+    "Mount Craddock first ascent 1992 Anker Jay Smith west spur; 1990 traverse to Vinson",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 first climbed Anker Smith 1992",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Craddock",
+    "Seite https://publications.americanalpineclub.org/articles/12199400100 ließ sich nicht öffnen (Weiterleitung gesperrt)",
+    "Seite geöffnet https://alpinist.com/newswire/new-routing-in-antarctica/ Craddock"
+   ],
+   "offen": "Belegt ist die Erstbesteigung im Januar 1992 von Westen aus dem nördlichen Becken. Sporn und Punkte sind geschätzt. Duval und Teten stehen nur in den Daten des Spiels, Vornamen unbekannt."
+  },
+  {
+   "id": "MM_NEU_CRADDOCK_WESTWAND_2005",
+   "name": "Westwand, Route von 2005",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Steve Chaplin, Damien Gildea",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "45 Grad Schnee und Eis, 1000 Meter oben",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager westlich",
+     "lat": -78.628,
+     "lon": -85.4,
+     "z": 2612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -78.627,
+     "lon": -85.37,
+     "z": 2697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der Felsrippe",
+     "lat": -78.6265,
+     "lon": -85.335,
+     "z": 3258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand",
+     "lat": -78.625,
+     "lon": -85.305,
+     "z": 3574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "lat": -78.6243,
+     "lon": -85.282,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Craddock",
+     "lat": -78.6239,
+     "lon": -85.267,
+     "z": 4368,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2612,
+     "bis_z": 2697,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Untere Hänge zur Felsrippe",
+     "von_z": 2697,
+     "bis_z": 3258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Obere Westwand unten",
+     "von_z": 3258,
+     "bis_z": 3574,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Obere Westwand oben",
+     "von_z": 3574,
+     "bis_z": 4200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4200,
+     "bis_z": 4368,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200628600",
+    "https://alpinist.com/newswire/new-routing-in-antarctica/"
+   ],
+   "gesucht": [
+    "Mount Craddock first ascent 1992 Anker Jay Smith west spur; 1990 traverse to Vinson",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 west face 7 December",
+    "Seite geöffnet https://alpinist.com/newswire/new-routing-in-antarctica/ Craddock west face"
+   ],
+   "offen": "Am 7. Dezember 2005, am Tag danach wiederholt von Bugueno und Rada. Zweite Besteigung des Bergs. Belegt: Basislager 1455 m, vorgeschobenes Lager 2041 m, Lager 1 auf 3258 m in einer Felsrippe, oben 1000 m mit 45 Grad, zusammen 2300 m, Grad AD. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_CRADDOCK_CRADDOCKVINSON_LINK_HIGH_GLACIER_TRAVERSE",
+   "name": "Übergang Craddock zum Vinson (nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199914100"
+   ],
+   "gesucht": [
+    "Mount Craddock first ascent 1992 Anker Jay Smith west spur; 1990 traverse to Vinson",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Craddock Vinson link 1990",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 Craddock zweite Besteigung",
+    "Seite geöffnet https://alpinist.com/newswire/new-routing-in-antarctica/ Craddock Massif",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-ellsworth-mountains-sentinel-range-various-first-ascents-and-gps-work/ Craddock Überschreitung"
+   ],
+   "offen": "Die Daten nennen eine Überschreitung von 1990. Weder die angegebene AAJ Übersicht noch andere Quellen nennen sie, und der Craddock wurde laut AAJ erst 1992 bestiegen. Ohne Linie.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_CRADDOCK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Steve Chaplin, Damien Gildea",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "45 Grad Schnee und Eis, 1000 Meter oben",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager westlich",
+     "lat": -78.628,
+     "lon": -85.4,
+     "z": 2612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -78.627,
+     "lon": -85.37,
+     "z": 2697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der Felsrippe",
+     "lat": -78.6265,
+     "lon": -85.335,
+     "z": 3258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand",
+     "lat": -78.625,
+     "lon": -85.305,
+     "z": 3574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "lat": -78.6243,
+     "lon": -85.282,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Craddock",
+     "lat": -78.6239,
+     "lon": -85.267,
+     "z": 4368,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2612,
+     "bis_z": 2697,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Untere Hänge zur Felsrippe",
+     "von_z": 2697,
+     "bis_z": 3258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Obere Westwand unten",
+     "von_z": 3258,
+     "bis_z": 3574,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Obere Westwand oben",
+     "von_z": 3574,
+     "bis_z": 4200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4200,
+     "bis_z": 4368,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200628600",
+    "https://alpinist.com/newswire/new-routing-in-antarctica/"
+   ],
+   "gesucht": [
+    "Mount Craddock first ascent 1992 Anker Jay Smith west spur; 1990 traverse to Vinson",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 west face 7 December",
+    "Seite geöffnet https://alpinist.com/newswire/new-routing-in-antarctica/ Craddock west face"
+   ],
+   "offen": "Am 7. Dezember 2005, am Tag danach wiederholt von Bugueno und Rada. Zweite Besteigung des Bergs. Belegt: Basislager 1455 m, vorgeschobenes Lager 2041 m, Lager 1 auf 3258 m in einer Felsrippe, oben 1000 m mit 45 Grad, zusammen 2300 m, Grad AD. Linie geschätzt.",
+   "gleich_wie": "MM_NEU_CRADDOCK_WESTWAND_2005"
+  },
+  {
+   "id": "MM_NEU_CRADDOCK_ABSTIEG",
+   "name": "Üblicher Abstieg über die Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Steve Chaplin, Damien Gildea",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "45 Grad Schnee und Eis, 1000 Meter oben",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager westlich",
+     "lat": -78.628,
+     "lon": -85.4,
+     "z": 2612,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -78.627,
+     "lon": -85.37,
+     "z": 2697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der Felsrippe",
+     "lat": -78.6265,
+     "lon": -85.335,
+     "z": 3258,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westwand",
+     "lat": -78.625,
+     "lon": -85.305,
+     "z": 3574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "lat": -78.6243,
+     "lon": -85.282,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Craddock",
+     "lat": -78.6239,
+     "lon": -85.267,
+     "z": 4368,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2612,
+     "bis_z": 2697,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Untere Hänge zur Felsrippe",
+     "von_z": 2697,
+     "bis_z": 3258,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Obere Westwand unten",
+     "von_z": 3258,
+     "bis_z": 3574,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Obere Westwand oben",
+     "von_z": 3574,
+     "bis_z": 4200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4200,
+     "bis_z": 4368,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200628600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200628600",
+    "https://alpinist.com/newswire/new-routing-in-antarctica/"
+   ],
+   "gesucht": [
+    "Mount Craddock first ascent 1992 Anker Jay Smith west spur; 1990 traverse to Vinson",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200628600 west face 7 December",
+    "Seite geöffnet https://alpinist.com/newswire/new-routing-in-antarctica/ Craddock west face"
+   ],
+   "offen": "Am 7. Dezember 2005, am Tag danach wiederholt von Bugueno und Rada. Zweite Besteigung des Bergs. Belegt: Basislager 1455 m, vorgeschobenes Lager 2041 m, Lager 1 auf 3258 m in einer Felsrippe, oben 1000 m mit 45 Grad, zusammen 2300 m, Grad AD. Linie geschätzt.",
+   "gleich_wie": "MM_NEU_CRADDOCK_WESTWAND_2005"
+  }
+ ]
+}
