@@ -53,10 +53,23 @@ def nachbauen(Z,x0,y1):
         w=(aussen>bm).astype('f4');s=18.;N=ndi.gaussian_filter(w,s);bo=ndi.gaussian_filter(np.where(w>0,G,0),s)/np.maximum(N,1e-4);weit=N<2e-3
         if weit.any():ix=ndi.distance_transform_edt(weit,return_distances=False,return_indices=True);bo=ndi.gaussian_filter(bo[ix[0],ix[1]],6)
         g=np.clip((aussen-bm*.4)/(bm*.6),0,1);boden=bo*(1-g)+G*g;yy,xx=np.mgrid[0:G.shape[0],0:G.shape[1]];X=(xx+a0)*1.;Y=(b1-yy)*1.;ra=float(f.get('rau_m',1.2));n1=BA.rausch(X/11.,Y/11.,31+nr)-.5;n2=BA.rausch(X/4.5,Y/4.5,77+nr)-.5
-        d=ndi.distance_transform_edt(m)+2*ra*(1.4*n1+.6*n2)*m;fuss=float(np.median(boden[m]));h=float(f['z_oben'])-fuss if f.get('z_oben') else float(f['hoehe_m']);tief=ndi.distance_transform_edt(m);mitte=tief/max(tief.max(),1)
-        oben=fuss+h-float(f.get('kuppe_m',0))*(1-mitte)+ra*1.5*n1;q=float(f.get('oben_m',3));wand=boden+np.maximum(d,0)*math.tan(math.radians(float(f.get('steil_grad',80))));k=np.clip((oben-wand)/q,-1,1);form=np.where(oben-wand>q,wand,np.where(wand-oben>q,oben,(oben+wand)/2-q*(1+k*k)/4))
+        mk,ra0=m,0.
+        if f.get('vorn_grad') is not None:      # Wand am Hang: vorn und seitlich steil, nach hinten eine Rampe zum Gehen (hinten_grad, 28)
+            w_=math.radians(float(f['vorn_grad']));ex,ey=math.sin(w_),math.cos(w_);tt=X*ex+Y*ey;hi=float(tt[m].min());mk=m.copy();[np.logical_or(mk,ndi.shift(m.astype('u1'),(ey*q_,-ex*q_),order=0)>0,out=mk) for q_ in range(4,64,6)];ra0=np.maximum(tt-hi,0)*math.tan(math.radians(float(f.get('hinten_grad',28))))
+        d=ndi.distance_transform_edt(mk)+2*ra*(1.4*n1+.6*n2)*m;fuss=float(np.median(boden[m]));h=float(f['z_oben'])-fuss if f.get('z_oben') else float(f['hoehe_m']);tief=ndi.distance_transform_edt(m);mitte=tief/max(tief.max(),1)
+        oben=fuss+h-float(f.get('kuppe_m',0))*(1-mitte)+ra*1.5*n1;oben=oben if mk is m else np.minimum(oben,boden+ra0);q=float(f.get('oben_m',3));wand=boden+np.maximum(d,0)*math.tan(math.radians(float(f.get('steil_grad',80))));k=np.clip((oben-wand)/q,-1,1);form=np.where(oben-wand>q,wand,np.where(wand-oben>q,oben,(oben+wand)/2-q*(1+k*k)/4))
         neu=np.where(m,np.maximum(form,boden),boden);i0,i1,j0,j1=max(b0,y1-Z.shape[0]),min(b1,y1),max(a0,x0),min(a1,x0+Z.shape[1]);t=Z[y1-i1:y1-i0,j0-x0:j1-x0];A=aussen[b1-i1:b1-i0,j0-a0:j1-a0];n=neu[b1-i1:b1-i0,j0-a0:j1-a0];t[:]=np.where(A<=bm,np.where(A<=0,np.maximum(n,t if f.get('nur_heben') else -1e9),n),t)
     return Z
+def osm_holen(u,**k):
+    """Antwort der Landkarte, mit Wiederholung: der Dienst sagt bei Andrang für kurze Zeit ab"""
+    import time,requests
+    for v in range(8):
+        try:
+            r=requests.get(u,**k)
+            if r.ok and r.content.lstrip()[:1]==b'<' and b'<osm' in r.content[:600]:return r.content
+        except requests.RequestException:pass
+        time.sleep(10*(v+1))
+    raise RuntimeError('Die Landkarte antwortet nicht: '+u)
 def grund(x0,y0,x1,y1):
     """Höhen aus scan_quellen ohne nachgebaute Felsen"""
     Z=np.full((y1-y0,x1-x0),np.nan,'f4')
@@ -176,7 +189,7 @@ def laden_kg(nr):
         import requests,xml.etree.ElementTree as ET
         O=[]
         for f,l in zip(K['felsen'],F):
-            r=f['umkreis_m']+30;e=[TI.transform(x,y) for x in (l[:,0].min()-r,l[:,0].max()+r) for y in (l[:,1].min()-r,l[:,1].max()+r)];X=ET.fromstring(requests.get('https://api.openstreetmap.org/api/0.6/map',params=dict(bbox='%f,%f,%f,%f'%(min(v[0] for v in e),min(v[1] for v in e),max(v[0] for v in e),max(v[1] for v in e))),headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120).content);N={q.get('id'):(float(q.get('lat')),float(q.get('lon'))) for q in X.findall('node')};WY={q.get('id'):[N[a_.get('ref')] for a_ in q.findall('nd') if a_.get('ref') in N] for q in X.findall('way')}
+            r=f['umkreis_m']+30;e=[TI.transform(x,y) for x in (l[:,0].min()-r,l[:,0].max()+r) for y in (l[:,1].min()-r,l[:,1].max()+r)];X=ET.fromstring(osm_holen('https://api.openstreetmap.org/api/0.6/map',params=dict(bbox='%f,%f,%f,%f'%(min(v[0] for v in e),min(v[1] for v in e),max(v[0] for v in e),max(v[1] for v in e))),headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120));N={q.get('id'):(float(q.get('lat')),float(q.get('lon'))) for q in X.findall('node')};WY={q.get('id'):[N[a_.get('ref')] for a_ in q.findall('nd') if a_.get('ref') in N] for q in X.findall('way')}
             def art(t):
                 v=(t.get('landuse'),t.get('natural'));return 'Wald' if v[0]=='forest' or v[1] in('wood','scrub') else 'Wiese' if v[0] in('meadow','grass','farmland','farmyard') or v[1] in('grassland','heath') else 'Fels' if v[1] in('bare_rock','rock') else None
             for q in X.findall('way'):
@@ -187,7 +200,7 @@ def laden_kg(nr):
                 if k_:O.append(dict(art=k_,relation=q.get('id'),linien=[],fels=f['kurz']))
         for o in O:
             if 'relation' in o:      # große Waldflächen sind Relationen, ihre Ränder einzeln holen
-                X=ET.fromstring(requests.get('https://api.openstreetmap.org/api/0.6/relation/%s/full'%o['relation'],headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120).content);N={q.get('id'):(float(q.get('lat')),float(q.get('lon'))) for q in X.findall('node')};WY={q.get('id'):[a_.get('ref') for a_ in q.findall('nd')] for q in X.findall('way')};R=[WY[m.get('ref')] for q in X.findall('relation') if q.get('id')==o['relation'] for m in q.findall('member') if m.get('type')=='way' and m.get('ref') in WY];ring=[]
+                X=ET.fromstring(osm_holen('https://api.openstreetmap.org/api/0.6/relation/%s/full'%o['relation'],headers={'User-Agent':'MountainMasterResearch/1.0'},timeout=120));N={q.get('id'):(float(q.get('lat')),float(q.get('lon'))) for q in X.findall('node')};WY={q.get('id'):[a_.get('ref') for a_ in q.findall('nd')] for q in X.findall('way')};R=[WY[m.get('ref')] for q in X.findall('relation') if q.get('id')==o['relation'] for m in q.findall('member') if m.get('type')=='way' and m.get('ref') in WY];ring=[]
                 while R:      # Stücke zu geschlossenen Ringen verbinden
                     c_=R.pop(0)
                     while c_[0]!=c_[-1]:

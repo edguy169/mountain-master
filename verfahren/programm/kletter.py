@@ -1,6 +1,7 @@
 """Werkzeug für Klettergärten (Felsen aus dem Laserscan). KARTE wie überall (Stück, Schlüssel oder Ordner), FELS ist der Kurzname aus der Konfig (felsen, kurz).
   python3 kletter.py KARTE neu [scan_quellen=["sachsen","copernicus"]]     legt die Konfig an: je Recherchedatei ein Fels mit Nullpunkt, dazu alle Routen unter linien. fuss, oben und bei fehlen noch
   python3 kletter.py KARTE rechnen [FELS] [X,Y] [UMKREIS]     rechnet Umriss, Oberkante, Gipfel und Lage der Routen selbst (klettern_rechnen.py). X,Y in Metern vom Nullpunkt, wenn es der falsche Fels war
+  python3 kletter.py KARTE nachbau [FELS|-] [GRAD|-] [turm|wand]     ohne Laserscan: baut die Felsen aus den Wegpunkten der Recherche nach und rechnet dann wie „rechnen“. GRAD: wohin die Wand schaut
   python3 kletter.py KARTE osm FELS [UMKREIS]                 Felsen, Gipfel, Kletterpunkte und Wege der Landkarte, Koordinaten in Metern vom Nullpunkt
   python3 kletter.py KARTE karte FELS aus.jpg [UMKREIS] [BILDPUNKTE_JE_METER] [X,Y]    Laserscan von oben mit Meternetz vom Nullpunkt, Höhenlinien, Landkarte, Wegpunkten der Recherche (gelb), Fußlinie (rot) und Oberkante (blau)
   python3 kletter.py KARTE netz FELS aus.jpg                  baut nur das Wandnetz und malt es von oben und von vorn mit Feldern. Säulen dürfen sich nicht kreuzen
@@ -211,6 +212,7 @@ if __name__=='__main__':
     import karte as KA;KA.kerne_bauen()
     if b=='neu':anlegen(k,{q.split('=',1)[0]:json.loads(q.split('=',1)[1]) for q in a})
     elif b=='rechnen':import klettern_rechnen as R;R.rechnen(konfig(k),a[0] if a else None,[float(v) for v in a[1].split(',')] if len(a)>1 else None,a[2] if len(a)>2 else None)
+    elif b=='nachbau':import klettern_rechnen as R;K=R.nachbau(konfig(k),*[v if v!='-' else None for v in a]);R.rechnen(K)
     elif b=='osm':osm(konfig(k),a[0],*[float(v) for v in a[1:]])
     elif b=='karte':karte(konfig(k),*a)
     elif b=='netz':netz(konfig(k),*a)

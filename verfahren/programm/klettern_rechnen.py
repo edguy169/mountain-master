@@ -107,3 +107,37 @@ def rechnen(K,nur=None,bei=None,umkreis=None):
     J.setdefault('offen_punkte',[]);t='Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.'
     if t not in J['offen_punkte']:J['offen_punkte'].append(t)
     json.dump(J,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1)
+
+def nachbau(K,nur=None,grad=None,form=None):
+    """Felsen ohne brauchbaren Laserscan aus den Wegpunkten der Recherche nachbauen (Schalter nachbau): die Einstiege geben die Fußlinie, die Höhen der Punkte die Wandhöhe. Einstiege, die über 90 m auseinander liegen, werden eigene Felsen.
+    grad: Richtung, in die die Wand schaut (sonst nach dem Hang). form: turm (frei stehend) oder wand (hinten eine Rampe zum Gehen, dort liegen Fußweg und Abstieg)"""
+    import klettergarten as KG
+    f=konfigdatei(K['_schluessel']);J=json.load(open(f,encoding='utf8'));T_=Transformer.from_crs(4326,J['epsg'],always_xy=True);TI=Transformer.from_crs(J['epsg'],4326,always_xy=True);neu=[];J.setdefault('nachbau',[])
+    for e in J['felsen']:
+        if (nur and e['kurz']!=nur) or (e.get('fuss') and not nur):neu.append(e);continue
+        D=json.load(open(os.path.join(P,'recherche','massiv_%02d'%J['nr'],e['recherche']+'.json'),encoding='utf8'));R={r['id']:r for r in D['routen']};mein=[i for i,l in J['linien'].items() if isinstance(l,dict) and l.get('wand')==e['kurz'] and i in R];S=[]
+        for i in mein:
+            w=[q for q in R[i]['wegpunkte'] if q.get('lon') is not None];S.append((i,np.array(T_.transform(w[0]['lon'],w[0]['lat'])),np.array(T_.transform(w[-1]['lon'],w[-1]['lat'])),(w[-1].get('z') or 0)-(w[0].get('z') or 0),(R[i]['wert_fels'] or 0)<=1)) if w else None
+        klettern=[q for q in S if not q[4]];gehen=[q for q in S if q[4]];gr=[]
+        for q in klettern:
+            nah=[g for g in gr if min(np.hypot(*(q[1]-p[1])) for p in g)<90];gr=[g for g in gr if not any(g is n for n in nah)]+[[q]+[p for g in nah for p in g]]
+        gr.sort(key=len,reverse=True)
+        for k,g in enumerate(gr):
+            p=np.array([q[1] for q in g]);h=float(np.median([q[3] for q in g if q[3]>2] or [R[g[0][0]].get('laenge_m') or 20]));h=max(8,h*1.03);c=p.mean(0);turm=form=='turm'
+            if grad is not None:az=float(grad)
+            else:x0,y0=[int(v)-120 for v in c];Z=ndi.gaussian_filter(np.nan_to_num(KG.grund(x0,y0,x0+240,y0+240)),25);gy,gx=np.gradient(Z);az=math.degrees(math.atan2(-gx[120,120],gy[120,120]))%360
+            vor=np.array([math.sin(math.radians(az)),math.cos(math.radians(az))]);quer=np.array([vor[1],-vor[0]]);u=(p-c)@quer;b=max(np.ptp(u)+16,len(g)*11.+8);um_=(u.min()+u.max())/2;tief=max(10,h*.35) if turm else h/math.tan(math.radians(28))+8;rng=np.random.default_rng(k+int(h))
+            if turm:r_=max(b/3.1/2,6);P_=[c+quer*um_+r_*(1+.12*rng.normal())*np.array([math.cos(w),math.sin(w)]) for w in np.linspace(0,2*math.pi,14,endpoint=False)]
+            else:s=np.linspace(-b/2,b/2,max(5,int(b/9)));P_=[c+quer*(um_+v)+vor*float(rng.normal()*min(2.5,h/10)) for v in s]+[c+quer*(um_+b/2*.9)-vor*tief,c+quer*(um_-b/2*.9)-vor*tief]
+            Q=dict(umriss=[[round(v,7) for v in TI.transform(*q)[::-1]] for q in P_],hoehe_m=round(h,1),steil_grad=82,rau_m=round(min(2.2,.5+h/45),2),oben_m=round(min(3,h/12),1),boden_m=20,name=e['name'])
+            if not turm:Q['vorn_grad']=round(az)
+            J['nachbau']=[q for q in J['nachbau'] if q.get('kurz')!=(e['kurz'] if not k else e['kurz']+'_%d'%(k+1))]+[dict(Q,kurz=e['kurz'] if not k else e['kurz']+'_%d'%(k+1))];x=dict(e,kurz=J['nachbau'][-1]['kurz'],nullpunkt=[round(float(v)) for v in c],mind_hoehe=max(4,min(8,round(h*.5))),laenge_m=400)
+            if k:x['name']=e['name']+', Teil %d'%(k+1)
+            neu.append(x);[J['linien'][q[0]].update(wand=x['kurz'],bei=[]) for q in g]
+            if k==0 and not turm:
+                for q in gehen:
+                    ab=q[2] is not None and (R[q[0]].get('art')=='ABSTIEG' or q[0].endswith('ABSTIEG'));B=[-vor*(tief+14),-vor*tief*.6,-vor*6.];J['linien'][q[0]]=dict(hang=1,bei=[[round(float(v),1) for v in w+quer*(um_+(6 if ab else -6))] for w in (B[::-1] if ab else B)],fels=x['kurz'])
+            print('%s: %s, %d Routen, Höhe %.0f m, Breite %.0f m, schaut nach %.0f Grad'%(x['kurz'],'Turm' if turm else 'Wand',len(g),h,b,az))
+    J['felsen']=neu;t='Die Felsen sind nachgebaut, weil es keine feinen Höhen gibt. Einstiege und Wandhöhe stammen aus der Recherche, Form und Rückseite sind geschätzt.'
+    if t not in J.setdefault('offen_punkte',[]):J['offen_punkte'].append(t)
+    json.dump(J,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);KG.KON.clear();import laden;return laden.konfig(K['_schluessel'])
