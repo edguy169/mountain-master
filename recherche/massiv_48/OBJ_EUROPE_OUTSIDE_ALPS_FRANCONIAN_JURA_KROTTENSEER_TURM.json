@@ -1,0 +1,699 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM",
+ "name": "Krottenseer Turm",
+ "hoehe": 518,
+ "lat": 49.63529,
+ "lon": 11.61465,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Kalk (Frankendolomit)",
+   "fest": "fest",
+   "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Krottenseer Turm",
+   "lat": 49.63529,
+   "lon": 11.61465,
+   "z": 518,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm",
+   "bemerkung": "Höhenraster, im Wald ungenau."
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager am Fels.",
+ "bemerkung_fehlend": "Rund 20 Routen, nicht alle erfasst. Gipfelhöhe aus dem Höhenraster, thecrag nennt 509 m.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_KROTTENSEER_TURM_ALTER_WEG",
+   "name": "Alter Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1920,
+   "erstbegeher": [
+    "DÖAV Sektion Noris Nürnberg"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+ bis 6-",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Band gegenüber der Südwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Standplatz am Turm",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 508,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer rostiger Ring",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Krottenseer Turm",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 518,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Übertritt vom Band auf den Turm und Quergang nach links",
+     "von_z": 505,
+     "bis_z": 508,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+    },
+    {
+     "name": "Wand am großen Ring vorbei zum Gipfel",
+     "von_z": 508,
+     "bis_z": 518,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm",
+    "https://www.frankenjura.com/klettern/poi/836"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. Grad 5+ laut frankenjura.com, 6- laut thecrag. Die Liste daten/routen.json nennt Reinhold Köhler 1920, belegt ist nur DÖAV Noris Nürnberg 1920.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_LEICHTESTER_WEG",
+   "name": "Obere Westwand (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Obere Westwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Obere Westwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Obere Westwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 515,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lochkletterei an der schattigen Bergseite",
+     "von_z": 500,
+     "bis_z": 515,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/836"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/836",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. Jahr und Erstbegeher nicht gefunden.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_HOLZBERGER_GEDENKWEG",
+   "name": "Holzberger Gedenkweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Kurt Albert"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Holzberger Gedenkweg",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Holzberger Gedenkweg",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Holzberger Gedenkweg",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 515,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand an der Talseite",
+     "von_z": 500,
+     "bis_z": 515,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. Jahr und Erstbegeher nur bei thecrag. Eine gleichnamige Route von 1950 steht am Rabenfels, nicht am Turm.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_SUEDWESTKANTE",
+   "name": "Südwestkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Norbert Bätz"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 8-",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestkante",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südwestkante",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwestkante",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwestliche Kante",
+     "von_z": 500,
+     "bis_z": 520,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. Nur Name, Grad und Erstbegeher belegt, Jahr fehlt.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_WESTWAND",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Jakob Käsbauer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 8-/8",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Westwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Westwand",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Vorblock links hinauf, dann an der Kante zum Umlenker",
+     "von_z": 500,
+     "bis_z": 520,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7624"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7624",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. ",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_CHASIN_THE_TRANE",
+   "name": "Chasin' the Trane",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": [
+    "John Bachar"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Chasin the Trane",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Chasin the Trane",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Chasin the Trane",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leicht überhängende, technisch anspruchsvolle Nordseite",
+     "von_z": 500,
+     "bis_z": 520,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7620"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7620",
+    "https://www.mountainproject.com/route/109733804/chasin-the-trane",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm/route/17885809"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. 1981 von John Bachar, damals eine der schwersten Routen der Welt. Länge 20 oder 25 m.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KROTTENSEER_TURM_IRA_TECHNOKRATIE",
+   "name": "Ira Technokratie",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Ernst Hunsicker",
+    "Wolfgang Güllich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9+/10-",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ira Technokratie",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Ira Technokratie",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Ira Technokratie",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leicht überhängende, fingerlastige Westwand",
+     "von_z": 500,
+     "bis_z": 520,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7617"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7617",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. 1984 von unten erstbegangen (Ernst Hunsicker, Haken mit Skyhooks), erste Rotpunktbegehung Wolfgang Güllich. Länge 20 oder 25 m.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_WALLSTREET",
+   "name": "Wallstreet",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Wolfgang Güllich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 11-",
+   "grad_uiaa": "XI-",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Wallstreet",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Wallstreet",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Wallstreet",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rund zehn harte Züge an der Talseite",
+     "von_z": 500,
+     "bis_z": 520,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm",
+    "https://www.frankenjura.com/klettern/poi/795"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Turms belegt, Wegpunkte und Steilheit geschätzt. Wandform nicht belegt. Galt als erste 11- (8c) der Welt.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KROTTENSEER_TURM_ABSTIEG",
+   "name": "Abseilen vom Turm",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Abstieg",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Abstieg",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 509,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Krottenseer Turm",
+     "lat": 49.63529,
+     "lon": 11.61465,
+     "z": 518,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gipfel abseilen",
+     "von_z": 500,
+     "bis_z": 518,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm",
+     "abseilen": true,
+     "hoehe_m": 18
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/krottenseer-turm"
+   ],
+   "offen": "Für diesen Turm nicht eigens beschrieben, üblich ist Abseilen.",
+   "gesucht": [
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern",
+    "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

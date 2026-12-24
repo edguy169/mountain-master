@@ -1,0 +1,466 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF",
+ "name": "Waldkopf",
+ "hoehe": 515,
+ "lat": 49.63477,
+ "lon": 11.60232,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Kalk (Frankendolomit)",
+   "fest": "fest",
+   "quelle": "https://www.frankenjura.com/klettern/poi/779"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Waldkopf",
+   "lat": 49.63477,
+   "lon": 11.60232,
+   "z": 515,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.frankenjura.com/klettern/poi/779",
+   "bemerkung": "Höhe aus dem Höhenraster geschätzt"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager am Fels.",
+ "bemerkung_fehlend": "MaWi's Wampe und Sachsenboulder nicht erfasst (kein Erstbegeher bzw. Boulder). Mountain Project nennt zusätzlich Armstrong (XI-), frankenjura.com führt sie hier nicht. Lage jetzt nach thecrag, in daten/massivliste.json nur ungefähr (49.635, 11.6). Wandhöhe 14 m.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_WALDKOPF_ACTION_DIRECTE",
+   "name": "Action Directe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": [
+    "Wolfgang Güllich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 11 (französisch 9a)",
+   "grad_uiaa": "XI",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Action Directe",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Action Directe",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 508,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Action Directe",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 515,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stark überhängende Kante mit Fingerlöchern, Sprung an ein Zweifingerloch",
+     "von_z": 501,
+     "bis_z": 515,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 135,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7555"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7555",
+    "https://en.wikipedia.org/wiki/Action_Directe_(climb)",
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/waldkopf/route/17885275"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte geschätzt. Eingebohrt von Milan Sykora. Länge 12 bis 15 m. Rund 45 Grad überhängend.",
+   "gesucht": [
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf",
+    "frankenjura.com Waldkopf Slimline Feiste Fäuste Armstrong Erstbegehung Güllich Flitsch Waldkopf Fels",
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WALDKOPF_FEISTE_FAEUSTE",
+   "name": "Feiste Fäuste (Rote Wand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Axel Flitsch"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Feiste Fäuste",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Feiste Fäuste",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Feiste Fäuste",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 513,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Rissverschneidung in Wandmitte",
+     "von_z": 501,
+     "bis_z": 513,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7556"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7556",
+    "https://www.frankenjura.com/klettern/poi/779"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte geschätzt. Steilheit geschätzt.",
+   "gesucht": [
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf",
+    "frankenjura.com Waldkopf Slimline Feiste Fäuste Armstrong Erstbegehung Güllich Flitsch Waldkopf Fels",
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WALDKOPF_LEICHTESTER_WEG",
+   "name": "Feiste Fäuste als leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Axel Flitsch"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Feiste Fäuste",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Feiste Fäuste",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Feiste Fäuste",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 513,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Rissverschneidung in Wandmitte",
+     "von_z": 501,
+     "bis_z": 513,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7556"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7556",
+    "https://www.frankenjura.com/klettern/poi/779"
+   ],
+   "offen": "Am Waldkopf beginnt alles bei UIAA 9, dies ist die leichteste belegte Route.",
+   "gesucht": [
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf",
+    "frankenjura.com Waldkopf Slimline Feiste Fäuste Armstrong Erstbegehung Güllich Flitsch Waldkopf Fels",
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_WALDKOPF_FEISTE_FAEUSTE"
+  },
+  {
+   "id": "MM_NEU_WALDKOPF_TEDDYS_WAMPE",
+   "name": "Teddy's Wampe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Axel Flitsch"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9+",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Teddys Wampe",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Teddys Wampe",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 508,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Teddys Wampe",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 515,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz in der Ecke der Feisten Fäuste, dann rechts durch den Überhang",
+     "von_z": 501,
+     "bis_z": 515,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 115,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7557"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7557",
+    "https://www.frankenjura.com/klettern/poi/779"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte geschätzt. ",
+   "gesucht": [
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf",
+    "frankenjura.com Waldkopf Slimline Feiste Fäuste Armstrong Erstbegehung Güllich Flitsch Waldkopf Fels",
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WALDKOPF_SLIMLINE",
+   "name": "Slimline",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": [
+    "Wolfgang Güllich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 10-",
+   "grad_uiaa": "X-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Slimline",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Slimline",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Slimline",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 514,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stark überhängende Fingerlochkletterei rechts der Verschneidung",
+     "von_z": 501,
+     "bis_z": 514,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7558"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7558",
+    "https://mountainexperience.de/2007/07/frankenjura-waldkopf-lukas-klettert-slimline-10/"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte geschätzt. ",
+   "gesucht": [
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf",
+    "frankenjura.com Waldkopf Slimline Feiste Fäuste Armstrong Erstbegehung Güllich Flitsch Waldkopf Fels",
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WALDKOPF_ABSTIEG",
+   "name": "Ablassen vom Umlenker",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Ablassen oder Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Abstieg",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Abstieg",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umlenker Abstieg",
+     "lat": 49.63477,
+     "lon": 11.60232,
+     "z": 514,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am Seil vom Umlenker zum Wandfuß",
+     "von_z": 501,
+     "bis_z": 514,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7556",
+     "abseilen": true,
+     "hoehe_m": 13
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7556"
+   ],
+   "offen": "Ablassen vom Umlenker, für diesen Fels nicht eigens beschrieben.",
+   "gesucht": [
+    "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf",
+    "frankenjura.com Waldkopf Slimline Feiste Fäuste Armstrong Erstbegehung Güllich Flitsch Waldkopf Fels",
+    "Krottenseer Turm Alter Weg Ira Technokratie Routen Erstbegehung Köhler Klettern"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "ziel": "NEU|Fränkische Schweiz|Weißenstein",
+ "name": "Weißenstein",
+ "hoehe": 431,
+ "lat": 49.63459,
+ "lon": 11.53208,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Kalk und Dolomit (Jura)",
+   "fest": "fest",
+   "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Weißenstein",
+   "lat": 49.63459,
+   "lon": 11.53208,
+   "z": 431,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein",
+   "bemerkung": "Höhe aus dem Höhenraster geschätzt"
+  },
+  {
+   "art": "ort",
+   "name": "Parkbucht an der Straße Höfen nach Neuhaus",
+   "lat": 49.63453,
+   "lon": 11.53165,
+   "z": 401,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.via-ferrata.de/?p=18829"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager am Fels.",
+ "bemerkung_fehlend": "Die Lage in daten/massivliste.json (49.72, 11.42) passt nicht, der Fels steht bei Neuhaus an der Pegnitz (49.6346, 11.5321). Nur 9 von über 50 Routen erfasst, bekannte wie Entsafter (UIAA 8+, Albert 1980) und Wilde 13 (8-, Albert 1980) fehlen wegen der Grenze von zehn. Die ältesten belegten Routen am Fels sind von 1967 und 1968, was vor 1963 dort geklettert wurde, ist offen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_WEISSENSTEIN_LEICHTESTER_WEG",
+   "name": "Zwischenfall (rechter Kamin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Zwischenfall",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Zwischenfall",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Zwischenfall",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 431,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gut gesicherter rechter Kamin im mittleren Teil",
+     "von_z": 416,
+     "bis_z": 431,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein",
+    "https://www.via-ferrata.de/?p=18829"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Jahr und Erstbegeher nicht gefunden.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_BOULDERWANDL",
+   "name": "Boulderwandl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Boulderwandl",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Boulderwandl",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Boulderwandl",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 428,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Kamin mit den Haken des Zwischenfalls",
+     "von_z": 416,
+     "bis_z": 428,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein",
+    "https://www.outdoor-magazin.com/klettern/die-100-besten-routen-im-frankenjura-zum-download/"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Jahr und Erstbegeher nicht gefunden. Ein Kletterblog nennt die Route auch Alte Wand, ein Alter ist daraus nicht belegt.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_EIERUHR",
+   "name": "Eieruhr",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Eieruhr",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Eieruhr",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 421,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Eieruhr",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 426,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leicht überhängende Wand im linken Teil",
+     "von_z": 416,
+     "bis_z": 426,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/9015"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/9015",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Erstbegehung laut frankenjura.com unbekannt, vor 1997.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_ANNELORE",
+   "name": "Annelore",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": [
+    "Dietmar Heidl"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6-",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Annelore",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Annelore",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Annelore",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 431,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandkletterei",
+     "von_z": 416,
+     "bis_z": 431,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein",
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein/route/17883403"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Jahr 1994 nur auf der deutschen thecrag Seite.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_VERLOBUNGSWEG",
+   "name": "Verlobungsweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Norbert Bätz"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Verlobungsweg",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Verlobungsweg",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Verlobungsweg",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 431,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler mit großen Griffen, nach oben steiler",
+     "von_z": 416,
+     "bis_z": 431,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/9044"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/9044",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein",
+    "https://www.mountainproject.com/route/109733561/verlobungsweg"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Widerspruch: thecrag und frankenjura.com nennen Norbert Bätz (thecrag mit 1980), Mountain Project und cruxle.org nennen Wolfgang Güllich. thecrag bezeichnet Güllich ausdrücklich als Fehler eines Kletterführers.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_ERSTE_AFFAERE",
+   "name": "Erste Affäre",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": [
+    "Wolfgang Güllich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Erste Affäre",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Erste Affäre",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Erste Affäre",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 430,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandkletterei",
+     "von_z": 416,
+     "bis_z": 430,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein/route/17884177"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein/route/17884177",
+    "https://www.mountainproject.com/area/107197219/weissenstein"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Wandform nicht belegt.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_PANISCHE_ZEITEN",
+   "name": "Panische Zeiten",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Norbert Sandner"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Panische Zeiten",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Panische Zeiten",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Panische Zeiten",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 431,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leicht überhängend, die Linie quert ins Dach",
+     "von_z": 416,
+     "bis_z": 431,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/9034"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/9034",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein",
+    "https://www.outdoor-magazin.com/klettern/die-100-besten-routen-im-frankenjura-zum-download/"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Freie Erstbegehung 1980, laut Mountain Project und via-ferrata.de durch Kurt Albert, ein Blog nennt beide. Länge 14 oder 15 m.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_DAMPFHAMMER",
+   "name": "Dampfhammer",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Kurt Albert"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 8",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dampfhammer",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Dampfhammer",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Dampfhammer",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 430,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stark überhängende Wand am rechten Teil",
+     "von_z": 416,
+     "bis_z": 430,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/9029"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/9029",
+    "https://www.thecrag.com/climbing/germany/frankenjura/weissenstein/route/17884555"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Jahr widersprüchlich: thecrag 1979 (erste freie Begehung), frankenjura.com 1980. Übernommen ist 1979. Wann die Linie technisch zum ersten Mal begangen wurde, ist nicht belegt.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_KRAMPFHAMMER",
+   "name": "Krampfhammer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Wolfgang Güllich"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 9",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Krampfhammer",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Krampfhammer",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Krampfhammer",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 431,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stark überhängend und fingerlastig mit einer Schlüsselstelle",
+     "von_z": 416,
+     "bis_z": 431,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/9028"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/9028",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/weissenstein"
+   ],
+   "offen": "Lage nur als Punkt des ganzen Felsens belegt, Wegpunkte und Steilheit geschätzt. Länge 14 oder 15 m. Steilheit geschätzt.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSENSTEIN_ABSTIEG",
+   "name": "Ablassen vom Umlenker",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Ablassen oder Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Abstieg",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Abstieg",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umlenker Abstieg",
+     "lat": 49.63459,
+     "lon": 11.53208,
+     "z": 431,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am Seil vom Umlenker zum Wandfuß",
+     "von_z": 416,
+     "bis_z": 431,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein",
+     "abseilen": true,
+     "hoehe_m": 15
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/weissenstein"
+   ],
+   "offen": "Üblich im Klettergarten, für diesen Fels nicht eigens beschrieben.",
+   "gesucht": [
+    "Weißenstein Fels Frankenjura Klettern Routen Trubachtal",
+    "Weißenstein Neuhaus Dampfhammer Kurt Albert 1979 Erstbegehung Krampfhammer Strohdach",
+    "Weißenstein Frankenjura Verlobungsweg Güllich Panische Zeiten Wilde 13 Erstbegeher Jahr",
+    "mountainproject Weißenstein Frankenjura Boulderwandl Annelore Eieruhr FA",
+    "thecrag Weißenstein Verlobungsweg Zwischenfall Eieruhr Annelore first ascent Neuhaus route history",
+    "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
+    "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

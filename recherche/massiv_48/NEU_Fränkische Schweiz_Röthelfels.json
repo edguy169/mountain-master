@@ -1,0 +1,850 @@
+{
+ "ziel": "NEU|Fränkische Schweiz|Röthelfels",
+ "name": "Röthelfels",
+ "hoehe": 575,
+ "lat": 49.74737,
+ "lon": 11.2461,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Kalk und Dolomit (Jura)",
+   "fest": "fest",
+   "quelle": "https://de.wikipedia.org/wiki/R%C3%B6thelfels"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Röthelfels",
+   "lat": 49.74737,
+   "lon": 11.2461,
+   "z": 575,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/R%C3%B6thelfels",
+   "bemerkung": "Oberkante aus dem Höhenraster geschätzt, die Wände sind bis 40 m hoch."
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager am Fels.",
+ "bemerkung_fehlend": "Über 100 Routen, nur 10 erfasst. Alte Linien, die fehlen: R3 Eckpfeiler (1929), R6, R7, R8 und Gerade R4 (Jakl Kilian, 1930), Schwarzer Riss (1931), Eibenkante und Gerade R1 Variante (Cukrowski und Ritzmann, 1955), Rechtsdiagonale (1962). 1989 wegen eines möglichen Wanderfalkenbrutplatzes gesperrt, damals Gründung der IG Klettern.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_ROETHELFELS_LEICHTESTER_WEG",
+   "name": "Daniel Westseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 2",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Daniel Westseite",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Daniel Westseite",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Daniel Westseite",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 565,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westseite des vorgelagerten Turms Daniel",
+     "von_z": 545,
+     "bis_z": 565,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle",
+    "https://www.frankenjura.com/klettern/poi/710"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. Jahr und Erstbegeher nicht gefunden. Am Daniel wurde schon um 1950 geklettert (Interview Erwin Weich), welche Route, ist nicht gesagt.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_R2",
+   "name": "R 2",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": [
+    "Paul Späth",
+    "H. Haas"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg R 2",
+     "lat": 49.74734,
+     "lon": 11.24826,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte R 2",
+     "lat": 49.74734,
+     "lon": 11.24826,
+     "z": 539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg R 2",
+     "lat": 49.74734,
+     "lon": 11.24826,
+     "z": 553,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom rechten Ende des Bandes durch Kaminverschneidung und Schulterriss",
+     "von_z": 525,
+     "bis_z": 553,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/frankenjura/poi/7039"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/frankenjura/poi/7039",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-right"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. Zuerst technisch um 1929 (Späth, laut thecrag mit H. Haas). Länge 25 oder 28 m. Schlecht gesichert.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_PFEILERKOPFWEG",
+   "name": "Pfeilerkopfweg (R 4)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": [
+    "Paul Späth"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pfeilerkopfweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Pfeilerkopfweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Pfeilerkopfweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand zum Pfeilerkopf",
+     "von_z": 545,
+     "bis_z": 580,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. ",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_ZINNENWEG",
+   "name": "Zinnenweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": [
+    "Konrad Oed"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Zinnenweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Zinnenweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Zinnenweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 585,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgesetzter Quergang über die Südwand des Turms",
+     "von_z": 545,
+     "bis_z": 585,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. Erste Länge quert ausgesetzt die Südwand des Turms, die zweite ursprünglich zurück nach links in die Zinnenwand.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "markant": true
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_FREUNDSCHAFTSWEG",
+   "name": "Freundschaftsweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "Wilhelm Niebler",
+    "F. Bauernschmidt",
+    "S. Mostbeck"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Freundschaftsweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Freundschaftsweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Freundschaftsweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 575,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand im Sektor Freundschaft",
+     "von_z": 545,
+     "bis_z": 575,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. ",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_TREUSTEINER_WEG",
+   "name": "Treusteiner Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": [
+    "Hans Merkel"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6, 1935 technisch 6-/A2",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Treusteiner Weg",
+     "lat": 49.74734,
+     "lon": 11.24826,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Treusteiner Weg",
+     "lat": 49.74734,
+     "lon": 11.24826,
+     "z": 539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Treusteiner Weg",
+     "lat": 49.74734,
+     "lon": 11.24826,
+     "z": 554,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geneigte, fingerlastige Kletterei rechts des Daniel",
+     "von_z": 525,
+     "bis_z": 554,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/frankenjura/poi/7037"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/frankenjura/poi/7037",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-right"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. H. Merkel um 1935, damals technisch (6-/a2). thecrag nennt 1935. Heute frei UIAA 6. Länge 28 oder 30 m.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_GERADES_GEIERECK",
+   "name": "Gerades Geiereck (D.C.-Riss)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": [
+    "Dieter Cukrowski"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 6+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gerades Geiereck",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Gerades Geiereck",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 542,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gerades Geiereck",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 555,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Rissverschneidung unter Überhang, oben der linke überhängende Riss",
+     "von_z": 530,
+     "bis_z": 555,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7005"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7005",
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/rothelfels-left"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. Grad 6+ laut frankenjura.com, 6 laut thecrag. Länge 20 oder 25 m.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_HERMANN_BUHL_GEDENKWEG",
+   "name": "Hermann Buhl Gedenkweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Ernst Straßner",
+    "Hugo Walther"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "UIAA 8 bis 8+, technisch 5+/A2",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Buhl Gedenkweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Buhl Gedenkweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Buhl Gedenkweg",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 577,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leicht überhängende, technisch anspruchsvolle Wand",
+     "von_z": 545,
+     "bis_z": 577,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7107"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7107",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. 1956 technisch von Ernst Straßner und Hugo Walther (thecrag), frankenjura.com nennt 1958. Frei durch Kurt Albert vor 1979. Länge 30 oder 35 m.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_WELZENBACH_GEDENKWEG",
+   "name": "Welzenbach Gedenkweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [
+    "F. Sticht"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "UIAA 9+, vor 1940 technisch 5/A1",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Welzenbach",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Welzenbach",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Welzenbach",
+     "lat": 49.74745,
+     "lon": 11.24633,
+     "z": 575,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Risskamin in der Wandmitte",
+     "von_z": 545,
+     "bis_z": 575,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/7110"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/7110",
+    "https://www.thecrag.com/de/klettern/germany/frankenjura/rothelfels-middle"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. F. Sticht vor 1940 technisch (5/a1), Jahr nicht genau. Frei durch Wolfgang Güllich 1981. Länge 25 oder 35 m.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_DEVILS_CRACK",
+   "name": "Devil's Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Kurt Albert"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Devils Crack",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Devils Crack",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 542,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Devils Crack",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 555,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Rissverschneidung unter dem Dach, dann Faustriss",
+     "von_z": 530,
+     "bis_z": 555,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/poi/6995"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/poi/6995",
+    "https://de.wikipedia.org/wiki/R%C3%B6thelfels",
+    "https://www.thecrag.com/en/climbing/germany/frankenjura/rothelfels-left"
+   ],
+   "offen": "Lage nur als Punkt des Sektors belegt, Wegpunkte und Steilheit geschätzt. Schlecht gesichert.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "markant": true
+  },
+  {
+   "id": "MM_NEU_ROETHELFELS_ABSTIEG",
+   "name": "Pfad über das Felsentor",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehgelände",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Sektor Devil's Crack",
+     "lat": 49.74798,
+     "lon": 11.24398,
+     "z": 530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsentor",
+     "lat": 49.7482,
+     "lon": 11.2442,
+     "z": 550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abbruchkante oben",
+     "lat": 49.7486,
+     "lon": 11.2447,
+     "z": 565,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad vom Wandfuß zum Felsentor",
+     "von_z": 530,
+     "bis_z": 550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/druckansicht/fels/697"
+    },
+    {
+     "name": "An der Abbruchkante entlang",
+     "von_z": 550,
+     "bis_z": 565,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.frankenjura.com/klettern/druckansicht/fels/697"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.frankenjura.com/klettern/druckansicht/fels/697"
+   ],
+   "offen": "In Aufstiegsrichtung notiert, abgestiegen wird von oben. Punkte geschätzt.",
+   "gesucht": [
+    "Röthelfels Klettern Frankenjura Routen Erstbegehung",
+    "Röthelfels Klettergeschichte erste Routen 1950er Knirbelweg Erstbegehung Jahr Morschreuth",
+    "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
+    "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ]
+}

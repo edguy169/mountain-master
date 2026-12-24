@@ -180,11 +180,11 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 39.1 Fränkische Schweiz (5 Ziele, 3 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Weißenstein, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Weißenstein.json`
-- [ ] Rodenstein, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Rodenstein.json`
-- [ ] Röthelfels, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Röthelfels.json`
-- [ ] Krottenseer Turm, 2, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM.json`
-- [ ] Waldkopf, 1, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF.json`
+- [x] Weißenstein, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Weißenstein.json`
+- [x] Rodenstein, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Rodenstein.json`
+- [x] Röthelfels, 0, `recherche/massiv_48/NEU_Fränkische Schweiz_Röthelfels.json`
+- [x] Krottenseer Turm, 2, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM.json`
+- [x] Waldkopf, 1, `recherche/massiv_48/OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF.json`
 
 ## Stück 5.2 Tuolumne, The Incredible Hulk (5 Ziele, 16 Einträge)
 
