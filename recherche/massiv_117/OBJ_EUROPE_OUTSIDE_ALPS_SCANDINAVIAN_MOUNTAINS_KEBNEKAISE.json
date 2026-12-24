@@ -1,0 +1,1168 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_KEBNEKAISE",
+ "name": "Kebnekaise",
+ "hoehe": 2097,
+ "lat": 67.90464,
+ "lon": 18.52836,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Amphibolit (umgewandelte Basaltgänge)",
+   "fest": "normal",
+   "quelle": "https://lup.lub.lu.se/record/ba04befc-84b3-484e-89ba-8c102c7bab13"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nordtoppen",
+   "lat": 67.9047,
+   "lon": 18.5282,
+   "z": 2097,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikivoyage.org/wiki/Kebnekaise"
+  },
+  {
+   "art": "gipfel",
+   "name": "Sydtoppen",
+   "lat": 67.9008,
+   "lon": 18.5175,
+   "z": 2096,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikivoyage.org/wiki/Kebnekaise"
+  },
+  {
+   "art": "huette",
+   "name": "Kebnekaise Fjällstation",
+   "lat": 67.86818,
+   "lon": 18.61985,
+   "z": 690,
+   "genau": "belegt",
+   "baujahr": 1907,
+   "lager": null,
+   "quelle": "https://www.swedishlapland.com/stories/naming-a-mountain/"
+  },
+  {
+   "art": "huette",
+   "name": "Singistugorna",
+   "lat": 67.8507,
+   "lon": 18.3162,
+   "z": 715,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikivoyage.org/wiki/Kebnekaise_and_Nikkaluokta"
+  },
+  {
+   "art": "huette",
+   "name": "Alte Gipfelhütte (1880 m)",
+   "lat": 67.893,
+   "lon": 18.514,
+   "z": 1880,
+   "genau": "geschätzt",
+   "baujahr": 1924,
+   "lager": null,
+   "quelle": "https://sullivan.andersnoren.se/a-trip-to-the-north/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KEBNEKAISE_VASTRA_LEDEN_WESTERN_ROUTE",
+   "name": "Västra leden (Björlings led)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1889,
+   "erstbegeher": "Johan Alfred Björling, Axel Otto Hultman",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Class 2 (en.wikipedia.org)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kebnekaise Fjällstation",
+     "lat": 67.86818,
+     "lon": 18.61985,
+     "z": 690,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kitteldalen am Kittelbäcken",
+     "lat": 67.875,
+     "lon": 18.56,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Kitteldalen",
+     "lat": 67.878,
+     "lon": 18.54,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar mit den kleinen Seen",
+     "lat": 67.878,
+     "lon": 18.503,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierranvárri",
+     "lat": 67.8828,
+     "lon": 18.4965,
+     "z": 1711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaffedalen",
+     "lat": 67.8875,
+     "lon": 18.497,
+     "z": 1535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toppstugan",
+     "lat": 67.8983,
+     "lon": 18.5142,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fjällstieg durch das Kitteldalen",
+     "von_z": 690,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2"
+    },
+    {
+     "name": "Blockhang und Schneefelder auf den Vierranvárri",
+     "von_z": 1500,
+     "bis_z": 1711,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2"
+    },
+    {
+     "name": "Rund 200 m hinab in das Kaffedalen",
+     "von_z": 1711,
+     "bis_z": 1535,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2"
+    },
+    {
+     "name": "Steiler Geröllhang zur Toppstugan",
+     "von_z": 1535,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/v-stra-leden-western-route/688033"
+    },
+    {
+     "name": "Firnkuppe der Südspitze",
+     "von_z": 2030,
+     "bis_z": 2096,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kebnekaise/151165"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kebnekaise.se/vandringsleder/",
+    "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2",
+    "https://popularhistoria.se/vardagsliv/turism/kebnekaise/",
+    "https://summitpost.org/v-stra-leden-western-route/688033",
+    "https://en.wikipedia.org/wiki/Kebnekaise"
+   ],
+   "offen": "9. Juli 1889 (manche Quellen 19. Juli). Das Jahr 1883 in der Vorlage gehört zur Route von Rabot auf der Westseite. Der Weg geht vom Vierranvárri rund 200 m runter in das Kaffedalen. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Västra leden Kebnekaise beskrivning Kittelbäcken Vierranvárri Kaffedalen toppstugan sydtoppen första bestigning Rabot 1883 vilken väg",
+    "Björling Hultman 9 juli 1889 Kebnekaise väg över Vierranvárri Västra leden förstabestigning svensk",
+    "Durlings led Kebnekaise historia Durling ny variant Västra leden vilket år"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_KEBNEKAISE_DURLINGS_LED",
+   "name": "Durlings led",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1895,
+   "erstbegeher": "G. Durling, Pehr Abrahamsson",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Singistugorna",
+     "lat": 67.8507,
+     "lon": 18.3162,
+     "z": 715,
+     "genau": "belegt"
+    },
+    {
+     "name": "Brücke über den Siŋŋijohka",
+     "lat": 67.875,
+     "lon": 18.32,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inneres Siŋŋivaggi",
+     "lat": 67.876,
+     "lon": 18.43,
+     "z": 1125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talschluss unter dem Steilhang",
+     "lat": 67.883,
+     "lon": 18.465,
+     "z": 1155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Westweg",
+     "lat": 67.8875,
+     "lon": 18.485,
+     "z": 1485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaffedalen",
+     "lat": 67.8875,
+     "lon": 18.497,
+     "z": 1535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toppstugan",
+     "lat": 67.8983,
+     "lon": 18.5142,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad das Čeakčavággi hinauf zur Brücke",
+     "von_z": 715,
+     "bis_z": 760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Siŋŋivaggi und Seitental bis unter den Hang",
+     "von_z": 760,
+     "bis_z": 1155,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Steilhang der Nordseite zum Westweg",
+     "von_z": 1155,
+     "bis_z": 1485,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "In das Kaffedalen",
+     "von_z": 1485,
+     "bis_z": 1535,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Geröllhang zur Toppstugan",
+     "von_z": 1535,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Firnkuppe der Südspitze",
+     "von_z": 2030,
+     "bis_z": 2096,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kebnekaise/151165"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kebnekaise.se/vandringsleder/",
+    "https://bestigakebnekaise.se/durlings-led/",
+    "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm",
+    "https://summitpost.org/kebnekaise/151165"
+   ],
+   "offen": "8. August 1895. Das Jahr 1930 in der Vorlage passt nicht zu den Quellen. Keine Gradangabe gefunden. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Durlings led Kebnekaise historia Durling ny variant Västra leden vilket år",
+    "G. Durling Pehr Abrahamsson 8 augusti 1895 Kebnekaise Singivagge väg till sydtoppen",
+    "Durlings led Kebnekaise route from Singi via Singivaggi 1895 Durling first ascent of this route"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_KEBNEKAISE_OSTRA_LEDEN_EASTERN_ROUTE",
+   "name": "Östra leden über den Björlings Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1901,
+   "erstbegeher": "Rudolf Berg, Nils Flygare, Georg Rutbäck",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II (scandinavianmountains.com)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kebnekaise Fjällstation",
+     "lat": 67.86818,
+     "lon": 18.61985,
+     "z": 690,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bachquerung unter dem Kaipak",
+     "lat": 67.875,
+     "lon": 18.56,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moräne neben dem Schneefeld",
+     "lat": 67.884,
+     "lon": 18.53,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Björlings Gletscher",
+     "lat": 67.89,
+     "lon": 18.527,
+     "z": 1595,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat am Westrand des Gletschers",
+     "lat": 67.8911,
+     "lon": 18.519,
+     "z": 1745,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutzhütte auf der Hochfläche",
+     "lat": 67.893,
+     "lon": 18.514,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Steinhang zur Moräne",
+     "von_z": 690,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Seitenmoräne",
+     "von_z": 1400,
+     "bis_z": 1530,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Querung des Björlings Gletschers mit Spalten",
+     "von_z": 1530,
+     "bis_z": 1650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Felsgrat und Pfad mit Drahtseilen, breite Rinne",
+     "von_z": 1650,
+     "bis_z": 1880,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Blockgelände zur Toppstugan",
+     "von_z": 1880,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/stra-leden-eastern-route/164416"
+    },
+    {
+     "name": "Firnkuppe der Südspitze",
+     "von_z": 2030,
+     "bis_z": 2096,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kebnekaise/151165"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://kebnekaise.se/vandringsleder/",
+    "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm",
+    "https://summitpost.org/stra-leden-eastern-route/164416"
+   ],
+   "offen": "7. August 1901 nach kebnekaise.se. Andere Quellen nennen eine erste Beschreibung 1919 durch Th. S. Gudjohnsen. Heute Drahtseile. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Östra leden Kebnekaise Björlings glaciär via ferrata Tolpagorni beskrivning när anlades först gången",
+    "Östra leden Kebnekaise historia anlades av STF vilket år vajrar Björlings glaciär första gången användes",
+    "Flygare Berg Rutbäck 7 augusti 1901 Kebnekaise östra väggen första gången Östra leden"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KEBNEKAISE_RABOT",
+   "name": "Westseite über den Rabots Gletscher (Rabot 1883)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1883,
+   "erstbegeher": "Charles Rabot, Jon Larsson, Hans Monsen, Pehr Abrahamsson (Lindgren)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Rabots Gletschers",
+     "lat": 67.908,
+     "lon": 18.465,
+     "z": 1225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken",
+     "lat": 67.905,
+     "lon": 18.495,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllwand unter dem Gipfelkamm",
+     "lat": 67.903,
+     "lon": 18.503,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel zwischen den Gipfeln",
+     "lat": 67.9027,
+     "lon": 18.5225,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Rabots Gletscher",
+     "von_z": 1225,
+     "bis_z": 1460,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://popularhistoria.se/vardagsliv/turism/kebnekaise/"
+    },
+    {
+     "name": "Rund 600 m steile Wand aus losem Gestein",
+     "von_z": 1460,
+     "bis_z": 2060,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://popularhistoria.se/vardagsliv/turism/kebnekaise/"
+    },
+    {
+     "name": "Firnkamm zur Südspitze",
+     "von_z": 2060,
+     "bis_z": 2096,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://popularhistoria.se/vardagsliv/turism/kebnekaise/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://popularhistoria.se/vardagsliv/turism/kebnekaise/",
+    "https://en.wikipedia.org/wiki/Kebnekaise",
+    "https://www.swedishlapland.com/stories/naming-a-mountain/"
+   ],
+   "offen": "Erstbesteigung am 22. August 1883. Keine Gradangabe. Der Sattel wurde um 16 Uhr erreicht, die Südspitze um 19 Uhr. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Rabot 1883 Kebnekaise bestigning Rabots glaciär väg till toppen Jon Larsson beskrivning stegen upp till snökammen"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KEBNEKAISE_NORDTOPPENSYDTOPPEN_RIDGE_TRAVERSE",
+   "name": "Gipfelgrat von der Südspitze zur Nordspitze",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte im Gipfelgrat",
+     "lat": 67.9027,
+     "lon": 18.523,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordtoppen",
+     "lat": 67.9047,
+     "lon": 18.5282,
+     "z": 2097,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinab über den schmalen Firngrat",
+     "von_z": 2096,
+     "bis_z": 2060,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kebnekaise/151165"
+    },
+    {
+     "name": "Grat und Fels zur Nordspitze",
+     "von_z": 2060,
+     "bis_z": 2097,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://kirunalapland.se/en/activities/kebnekaise-guided-tour-north-summit/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/kebnekaise/151165",
+    "https://virtualmountains.co.uk/esc/Sweden/SE_Info.html",
+    "https://kirunalapland.se/en/activities/kebnekaise-guided-tour-north-summit/"
+   ],
+   "offen": "Erste Begehung nicht gefunden, das Jahr 1930 der Vorlage ist nicht belegt. Vom Sydtoppen geht es erst runter in die Scharte. Schmal, auf beiden Seiten tiefe Abbrüche. Höhen geschätzt.",
+   "gesucht": [
+    "Kebnekaise nordtoppen sydtoppen kammen traversering första gången klättring historia Svenonius Enquist nordtoppen 1902",
+    "Kebnekaise nordtoppen första bestigningen 1900-talet vem gick kammen från sydtoppen först Nordtoppen",
+    "Kebnekaise Nordtoppen Sydtoppen ridge traverse first ascent of north summit history"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KEBNEKAISE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über Durlings led",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Singistugorna",
+     "lat": 67.8507,
+     "lon": 18.3162,
+     "z": 715,
+     "genau": "belegt"
+    },
+    {
+     "name": "Brücke über den Siŋŋijohka",
+     "lat": 67.875,
+     "lon": 18.32,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Inneres Siŋŋivaggi",
+     "lat": 67.876,
+     "lon": 18.43,
+     "z": 1125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talschluss unter dem Steilhang",
+     "lat": 67.883,
+     "lon": 18.465,
+     "z": 1155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Westweg",
+     "lat": 67.8875,
+     "lon": 18.485,
+     "z": 1485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaffedalen",
+     "lat": 67.8875,
+     "lon": 18.497,
+     "z": 1535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toppstugan",
+     "lat": 67.8983,
+     "lon": 18.5142,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad das Čeakčavággi hinauf zur Brücke",
+     "von_z": 715,
+     "bis_z": 760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Siŋŋivaggi und Seitental bis unter den Hang",
+     "von_z": 760,
+     "bis_z": 1155,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Steilhang der Nordseite zum Westweg",
+     "von_z": 1155,
+     "bis_z": 1485,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "In das Kaffedalen",
+     "von_z": 1485,
+     "bis_z": 1535,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Geröllhang zur Toppstugan",
+     "von_z": 1535,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.scandinavianmountains.com/areas/20-kebnekaise/mountains/20.01-giebmeg%C3%A1isi/alternative.htm"
+    },
+    {
+     "name": "Firnkuppe der Südspitze",
+     "von_z": 2030,
+     "bis_z": 2096,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kebnekaise/151165"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/kebnekaise/151165",
+    "https://bestigakebnekaise.se/durlings-led/"
+   ],
+   "offen": "summitpost nennt Durlings led den längsten, aber leichtesten Weg. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Durlings led Kebnekaise route from Singi via Singivaggi 1895 Durling first ascent of this route"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_KEBNEKAISE_DURLINGS_LED",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KEBNEKAISE_ABSTIEG",
+   "name": "Abstieg über Västra leden",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Kebnekaise Fjällstation",
+     "lat": 67.86818,
+     "lon": 18.61985,
+     "z": 690,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kitteldalen am Kittelbäcken",
+     "lat": 67.875,
+     "lon": 18.56,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Kitteldalen",
+     "lat": 67.878,
+     "lon": 18.54,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar mit den kleinen Seen",
+     "lat": 67.878,
+     "lon": 18.503,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierranvárri",
+     "lat": 67.8828,
+     "lon": 18.4965,
+     "z": 1711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaffedalen",
+     "lat": 67.8875,
+     "lon": 18.497,
+     "z": 1535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toppstugan",
+     "lat": 67.8983,
+     "lon": 18.5142,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sydtoppen",
+     "lat": 67.9008,
+     "lon": 18.5175,
+     "z": 2096,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fjällstieg durch das Kitteldalen",
+     "von_z": 690,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2"
+    },
+    {
+     "name": "Blockhang und Schneefelder auf den Vierranvárri",
+     "von_z": 1500,
+     "bis_z": 1711,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2"
+    },
+    {
+     "name": "Rund 200 m hinab in das Kaffedalen",
+     "von_z": 1711,
+     "bis_z": 1535,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2"
+    },
+    {
+     "name": "Steiler Geröllhang zur Toppstugan",
+     "von_z": 1535,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/v-stra-leden-western-route/688033"
+    },
+    {
+     "name": "Firnkuppe der Südspitze",
+     "von_z": 2030,
+     "bis_z": 2096,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kebnekaise/151165"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://naturkartan.se/sv/norrbottenslan/vandringsled-bd37-mellan-kebnekaise-fjallstation-och-kebnekaise-toppstuga-2",
+    "https://summitpost.org/v-stra-leden-western-route/688033"
+   ],
+   "offen": "Üblicher Abstieg zur Fjällstation. Im Aufstiegssinn geht es vom Vierranvárri runter ins Kaffedalen, beim Abstieg also wieder hinauf. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Västra leden Kebnekaise beskrivning Kittelbäcken Vierranvárri Kaffedalen toppstugan sydtoppen första bestigning Rabot 1883 vilken väg"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_KEBNEKAISE_VASTRA_LEDEN_WESTERN_ROUTE",
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht aufgenommen: Weg über Halspasset von Tarfala, Nygrens led und Östkammen zur Nordspitze (keine große Wand mit belegtem Verlauf). Der in AJ 1972 genannte Nordpfeiler mit 518 m gehört zum Kaskasapakte, nicht zum Kebnekaise."
+}

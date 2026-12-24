@@ -388,7 +388,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 151.1 Kebnekaise Massif (1 Ziele, 4 Einträge)
 
-- [ ] Kebnekaise (2097 m), 4, `recherche/massiv_117/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_KEBNEKAISE.json`
+- [x] Kebnekaise (2097 m), 4, `recherche/massiv_117/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_KEBNEKAISE.json`
 
 ### Stück 152.1 Nordland Mountains (1 Ziele, 4 Einträge)
 
