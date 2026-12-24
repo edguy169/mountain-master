@@ -1,4 +1,4 @@
-Mountain Master Konzept v447
+Mountain Master Konzept v448
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -18987,39 +18987,46 @@ Windstill            Unter 10       Minus 10 bis 15              Minus 20 bis 27
 
 
                                                                                                        339 / 375
- Wind                    km/h           Gefühlt bei minus 10   Bei minus 20          Bei minus 30
+ Wind                    km/h           Gefühlt bei minus 10   Bei minus 20         Bei minus 30
                                         Grad
 
- Leichter Wind           10 bis 29      Minus 15 bis 20        Minus 27 bis 33       Minus 39 bis 46
+ Leichter Wind           10 bis 29      Minus 15 bis 20        Minus 27 bis 33      Minus 39 bis 46
 
- Kräftiger Wind          30 bis 59      Minus 20 bis 23        Minus 33 bis 36       Minus 46 bis 50
+ Kräftiger Wind          30 bis 59      Minus 20 bis 23        Minus 33 bis 36      Minus 46 bis 50
 
- Sturm                   60 bis 99      Minus 23 bis 25        Minus 36 bis 40       Minus 50 bis 54
+ Sturm                   60 bis 99      Minus 23 bis 25        Minus 36 bis 40      Minus 50 bis 54
 
- Orkan                   Ab 100         Minus 25 und weniger   Minus 40 und          Minus 54 und
-                                                               weniger               weniger
+ Orkan                   Ab 100         Minus 25 und weniger   Minus 40 und         Minus 54 und
+                                                               weniger              weniger
 
 
 
- Probe, zwölf Jahre           Grad am Gipfel       Gute Tage    Ein gutes Fenster dauert
+ Probe, zwölf Jahre           Grad am Gipfel       Gute Tage    Ein gutes Fenster      Schnee im
+                                                                dauert                 Monat
 
- Everest, Mai                 Minus 28             45 %         2,5 Tage
+ Everest, Januar              Minus 34             7%           2,1 Tage               14 cm
 
- Everest, Juli                Minus 27             22 %         1,5 Tage
+ Everest, Mai                 Minus 28             45 %         2,5 Tage               82 cm
 
- K2, Januar                   Minus 42             13 %         1,8 Tage
+ Everest, Juli                Minus 27             25 %         1,5 Tage               232 cm
 
- K2, Juli                     Minus 25             31 %         2,7 Tage
+ K2, Januar                   Minus 42             18 %         1,7 Tage               108 cm
 
- Eiger, Juli                  Minus 2              32 %         2,4 Tage
+ K2, Juli                     Minus 26             44 %         2,4 Tage               91 cm
 
- Cerro Torre, Januar          Minus 5              31 %         1,7 Tage
+ Eiger, Januar                Minus 18             37 %         3,1 Tage               176 cm
 
- El Capitan, Juli             Plus 15              83 %         7,1 Tage
+ Eiger, Juli                  Minus 2              42 %         3 Tage                 141 cm
+
+ Cerro Torre, Januar          Minus 4              23 %         1,8 Tage               102 cm
+
+ El Capitan, Juli             Plus 16              81 %         6,8 Tage               0 cm
 
 Ein guter Tag heißt, es ist den ganzen Tag trocken, klar und ohne Sturm. Die Zonen mit ihren
 Monatswerten und alle Berge stehen in daten/wetter.json, das Programm liegt in
-verfahren/spiel/wetter.py.
+verfahren/spiel/wetter.py. Die Monatswerte für Niederschlag, Sturm und Wind kommen aus weltweiten
+Messdaten der NOAA (1991 bis 2020), gerechnet mit werkzeug/wetterwerte.py. Wie viel mehr oben am
+Berg fällt, ist geschätzt.
 
 Wie oft etwas herunterkommt (P301). Überall, wo das geschätzt wird, gibt es Stufen von 0 bis 10. Sie
 sind die Schätzung der Gefahr aus P101 bis P104 und gelten je Stunde im Feld, genau wie Steinschlag in
@@ -19037,17 +19044,17 @@ P103.
 
  4          1 zu 3.300
 
- 5          1 zu 1.250
 
- 6          1 zu 500
-
- 7          1 zu 200
-
- 8          1%
-
-
-                                                                                                    340 / 375
+                                                                                                   340 / 375
  Stufe     Chance, dass es einen dort trifft
+
+ 5         1 zu 1.250
+
+ 6         1 zu 500
+
+ 7         1 zu 200
+
+ 8         1%
 
  9         2%
 
@@ -19058,12 +19065,12 @@ Was am Berg war, bevor man kommt (P115)
 Kommt jemand an einen Berg, findet er ihn so vor, wie er nach den letzten Monaten aussehen muss.
 Das Spiel holt die Zeit vorher nach.
 
- Wer kommt            Was nachgeholt wird              Danach
+ Wer kommt              Was nachgeholt wird           Danach
 
- Spieler              Die ganze Region                 Alles läuft genau mit, solange er dort ist
+ Spieler                Die ganze Region              Alles läuft genau mit, solange er dort ist
 
- Anderes Team         Nur der Streifen um seine        Das Ergebnis wird mit diesem Zustand gewürfelt
-                      Route                            (P93, P116)
+ Anderes Team           Nur der Streifen um seine     Das Ergebnis wird mit diesem Zustand gewürfelt
+                        Route                         (P93, P116)
 
 Nachgeholt wird Tag für Tag ab dem letzten Stand, höchstens ein Jahr zurück. Was Menschen
 zurückgelassen haben, zählt auch, wenn es älter ist.
@@ -19091,7 +19098,11 @@ Spalten und Fels bleiben, wie sie sind.
 
 Was ein Team vorfindet, zählt bei seinem Ergebnis mit.
 
- Am Berg liegt                  Wirkung
+
+
+
+                                                                                                   341 / 375
+ Am Berg liegt                  Wirkung
 
  Alte Spur                      Schneller, und weniger Gefahr durch Spalten und
                                 Wechten
@@ -19099,10 +19110,6 @@ Was ein Team vorfindet, zählt bei seinem Ergebnis mit.
  Altes Fixseil                  Schneller, aber ein angeschlagenes kann reißen
                                 (P99). Ob man ihm traut, entscheidet die
                                 Risikoeinschätzung
-
-
-                                                                                                    341 / 375
- Am Berg liegt                  Wirkung
 
  Altes Lager oder Depot         Was noch brauchbar ist, kann man benutzen (P118)
 
@@ -19115,26 +19122,26 @@ Gleich viel Detail an jedem Berg
 Die feinen Felder vom El Capitan gibt es an jedem Berg (P27). Nur das, worauf es ankommt, ist ein
 anderes. An der Bigwall sind es die Griffe, am 8.000er ist es der Boden.
 
- Boden                    Was er bewirkt                                      Was hilft
+ Boden                    Was er bewirkt                                     Was hilft
 
- Harter Firn              Schnell und angenehm, aber ein Ausrutscher          Steigeisen
+ Harter Firn              Schnell und angenehm, aber ein Ausrutscher         Steigeisen
                           wird nicht gebremst
 
- Tiefer Neuschnee         Mehrfache Zeit und viel Energie, auch für die       Eine fertige Spur
+ Tiefer Neuschnee         Mehrfache Zeit und viel Energie, auch für die      Eine fertige Spur
                           Besten (§ 17.5A)
 
- Bruchharsch              Man bricht bei jedem Schritt ein                    Früh gehen, wenn er trägt
+ Bruchharsch              Man bricht bei jedem Schritt ein                   Früh gehen, wenn er trägt
 
- Triebschnee              Sieht gut aus und kann abgehen                      Erkennen und umgehen
+ Triebschnee              Sieht gut aus und kann abgehen                     Erkennen und umgehen
 
- Blankeis                 Langsam und rutschig, Sichern nötig                 Können im Eis, gute
-                                                                              Steigeisen
+ Blankeis                 Langsam und rutschig, Sichern nötig                Können im Eis, gute
+                                                                             Steigeisen
 
- Vereister Fels           Griffe sind da, aber nicht zu gebrauchen            Warten oder umgehen
+ Vereister Fels           Griffe sind da, aber nicht zu gebrauchen           Warten oder umgehen
 
- Nasser Fels              Reibung fehlt                                       Warten, bis es trocknet
+ Nasser Fels              Reibung fehlt                                      Warten, bis es trocknet
 
- Schutt und Geröll        Kostet Energie, löst Steine                         Abstand halten
+ Schutt und Geröll        Kostet Energie, löst Steine                        Abstand halten
 
 Der Boden ändert sich mit Wetter, Sonne, Tageszeit und Jahreszeit. Derselbe Hang kann morgens tragen
 und mittags gefährlich sein. Die Tabelle ist ein Vorschlag, Schutt und Bruchharsch sind neu, der Rest
@@ -19148,17 +19155,15 @@ Wann welcher Boden entsteht
 Der alte Stand hatte dafür schon ein Modell, das etwa alle acht Stunden weiterrechnet. Die Zeiten unten
 sind daraus abgeleitet.
 
- Was passiert          Folge                                     Wie lange es bleibt
-
- Regen auf Fels        Nass, die Stelle wird bis zu 1,4 Punkte   Nach einem Schauer bei klarem Wetter
-                       schwerer                                  rund 17 Stunden, nach Dauerregen fast
-                                                                 2 Tage, bei Wolken doppelt so lang
-
 
 
 
                                                                                                     342 / 375
  Was passiert           Folge                                      Wie lange es bleibt
+
+ Regen auf Fels         Nass, die Stelle wird bis zu 1,4 Punkte    Nach einem Schauer bei klarem Wetter
+                        schwerer                                   rund 17 Stunden, nach Dauerregen fast
+                                                                   2 Tage, bei Wolken doppelt so lang
 
  Nasser Fels und        Vereist                                    Rund einen Tag bei klarem Wetter,
  dann Kälte                                                        sonst länger
@@ -19207,14 +19212,15 @@ Boden.
 
  Randkluft            Eis, Kraft                 Schneebrücke bricht          Firnanker, Eisschrauben
 
- Firnhang             Ausdauer, Eis              Lawine, Abrutschen           Pickel, im harten Firn fast
-                                                                              nichts
-
- Firngrat             Eis, Nerven                Wechte, Wind                 Partner auf der anderen Seite
 
 
                                                                                                         343 / 375
  Baustein            Vor allem gefragt          Typische Gefahr              Was einen Sturz hält
+
+ Firnhang            Ausdauer, Eis              Lawine, Abrutschen           Pickel, im harten Firn fast
+                                                                             nichts
+
+ Firngrat            Eis, Nerven                Wechte, Wind                 Partner auf der anderen Seite
 
  Eiswand             Eis, Ausdauer              Abrutschen, Eis von          Eisschrauben
                                                 oben
@@ -19263,32 +19269,32 @@ ausbricht (Vorschlag).
 
  Granit, etwa               Wenige, viel        Durchgehende          Meist fest            Platten werden
  Yosemite, Montblanc,       Reibung             Risse, sehr gut                             sehr glatt
- Fitz Roy
-
- Gneis, etwa                Leisten und         Gut                   Sehr verschieden, Wie Granit
- Matterhorn                 Stufen                                    auf Graten oft lose
-
 
 
                                                                                                         344 / 375
- Gestein                     Griffe                Sichern             Festigkeit            Bei Nässe
+ Gestein                 Griffe                Sichern             Festigkeit          Bei Nässe
 
- Kalk, etwa Eiger,           Viele, Leisten und    Haken in kleinen    Von sehr fest bis     Rutschig
- Verdon                      Löcher                Rissen,             sehr brüchig
-                                                   Sanduhren
+ Fitz Roy
 
- Dolomit, etwa Große         Viele kleine, auch    Haken, viele        Oft brüchig           Trocknet im
- Zinne                       im Steilen            schlechte Stellen                         Steilen schnell
+ Gneis, etwa             Leisten und           Gut                 Sehr verschieden, Wie Granit
+ Matterhorn              Stufen                                    auf Graten oft lose
 
- Sandstein, etwa             Rund, viel            Schlingen und       Trocken fest          Bricht leichter,
- Sächsische Schweiz          Reibung               Ringe                                     besser warten
+ Kalk, etwa Eiger,       Viele, Leisten und    Haken in kleinen    Von sehr fest bis   Rutschig
+ Verdon                  Löcher                Rissen,             sehr brüchig
+                                               Sanduhren
 
- Schiefer                    Scharf oder gar       Schlecht            Blättert ab           Sehr rutschig
-                             keine
+ Dolomit, etwa Große     Viele kleine, auch    Haken, viele        Oft brüchig         Trocknet im
+ Zinne                   im Steilen            schlechte Stellen                       Steilen schnell
 
- Vulkangestein               Sehr verschieden      Oft schlecht        Oft lose, im          Verschieden
-                                                                       Winter durch Eis
-                                                                       gehalten
+ Sandstein, etwa         Rund, viel            Schlingen und       Trocken fest        Bricht leichter,
+ Sächsische Schweiz      Reibung               Ringe                                   besser warten
+
+ Schiefer                Scharf oder gar       Schlecht            Blättert ab         Sehr rutschig
+                         keine
+
+ Vulkangestein           Sehr verschieden      Oft schlecht        Oft lose, im        Verschieden
+                                                                   Winter durch Eis
+                                                                   gehalten
 
 Das Gestein eines Bergs kommt aus freien geologischen Weltkarten. Die sind grob, deshalb wird es an
 bekannten Wänden von Hand geprüft.
@@ -19298,93 +19304,93 @@ Auf echten Routen zählt immer der Klettergrad. Die alten Werte passen nicht zus
 am Matterhorn steht dort bei 6 und der schwerere Mittellegigrat bei 5. Deshalb gilt jetzt eine feste
 Umrechnung (Vorschlag).
 
- Klettergrad (UIAA)          Wert     Beispiel
+ Klettergrad (UIAA)     Wert      Beispiel
 
- I                           1        Gehgelände mit Händen
+ I                      1         Gehgelände mit Händen
 
- II                          2        Leichte Grate
+ II                     2         Leichte Grate
 
- III                         3        Hörnligrat
+ III                    3         Hörnligrat
 
- IV                          4        Mittellegigrat
+ IV                     4         Mittellegigrat
 
- V                           5
+ V                      5
 
- VI                          6        Eiger-Nordwand, Heckmair-Route im Fels
+ VI                     6         Eiger-Nordwand, Heckmair-Route im Fels
 
- VII                         7
+ VII                    7
 
- VIII bis X                  8        Weg durch den Fisch an der Marmolada, Odyssee
-                                      am Eiger
+ VIII bis X             8         Weg durch den Fisch an der Marmolada, Odyssee
+                                  am Eiger
 
- XI                          9        Dawn Wall am El Capitan
+ XI                     9         Dawn Wall am El Capitan
 
- XII                         10       Auf keiner Route, nur in unkletterbaren Bereichen
+ XII                    10        Auf keiner Route, nur in unkletterbaren Bereichen
 
-       •   Vereister oder nasser Fels, schlechte Haken und Müdigkeit kommen im Spiel dazu und stecken
-           nicht im Wert.
-       •   Wo es keine Route gibt, rechnet das Spiel. Bis 45 Grad ist Fels 1 bis 2, bis 60 Grad 3, bis 75 Grad
-           4 bis 5, bis senkrecht 6 bis 7, darüber 8. Große Griffe machen es 1 bis 2 Punkte leichter, fast
 
-                                                                                                         345 / 375
-          keine Griffe 1 bis 3 schwerer. Kommt dabei 9 oder 10 heraus, ist es ein unkletterbarer Bereich.
-          Auf einer echten Route steht eine 9 nur mit Beleg.
-    •     Spiegelglatter Fels ab 70 Grad ist frei immer 9 oder 10, also praktisch unkletterbar. Hoch geht es
-          dort nur mit Bohrhaken (P128). Auf echten Routen zählt der echte Klettergrad.
-    •     Die Griffe stecken schon im Wert (P128). Beim freien Klettern ist eine 8 eine 8, egal warum. Der
-          Spieler sieht deshalb keine eigene Angabe zu Griffen, sondern nur, was er zum Entscheiden
-          braucht, zum Beispiel „Frei 8, mit Haken 6, dünne Risse, Haken halten oft nicht“. Die Griffe
-          bleiben im Hintergrund für Szenentexte und für Kletterer, denen Finger fehlen.
+                                                                                                   345 / 375
+    •    Vereister oder nasser Fels, schlechte Haken und Müdigkeit kommen im Spiel dazu und stecken
+         nicht im Wert.
+    •    Wo es keine Route gibt, rechnet das Spiel. Bis 45 Grad ist Fels 1 bis 2, bis 60 Grad 3, bis 75 Grad
+         4 bis 5, bis senkrecht 6 bis 7, darüber 8. Große Griffe machen es 1 bis 2 Punkte leichter, fast
+         keine Griffe 1 bis 3 schwerer. Kommt dabei 9 oder 10 heraus, ist es ein unkletterbarer Bereich.
+         Auf einer echten Route steht eine 9 nur mit Beleg.
+    •    Spiegelglatter Fels ab 70 Grad ist frei immer 9 oder 10, also praktisch unkletterbar. Hoch geht es
+         dort nur mit Bohrhaken (P128). Auf echten Routen zählt der echte Klettergrad.
+    •    Die Griffe stecken schon im Wert (P128). Beim freien Klettern ist eine 8 eine 8, egal warum. Der
+         Spieler sieht deshalb keine eigene Angabe zu Griffen, sondern nur, was er zum Entscheiden
+         braucht, zum Beispiel „Frei 8, mit Haken 6, dünne Risse, Haken halten oft nicht“. Die Griffe
+         bleiben im Hintergrund für Szenentexte und für Kletterer, denen Finger fehlen.
 
 Im Eis
 
 Für Eis gilt eine eigene Umrechnung nach Steilheit und Eisgrad (Vorschlag).
 
- Steilheit                                                Eisgrad          Wert
+ Steilheit                                               Eisgrad          Wert
 
- Bis 30 Grad                                                               1
+ Bis 30 Grad                                                              1
 
- Bis 40 Grad                                                               2
+ Bis 40 Grad                                                              2
 
- Bis 50 Grad                                                               3
+ Bis 50 Grad                                                              3
 
- Bis 60 Grad                                              WI1 bis WI2      4
+ Bis 60 Grad                                             WI1 bis WI2      4
 
- 60 bis 75 Grad                                           WI3              5
+ 60 bis 75 Grad                                          WI3              5
 
- Um 80 Grad                                               WI4              6
+ Um 80 Grad                                              WI4              6
 
- 85 bis 90 Grad                                           WI5              7
+ 85 bis 90 Grad                                          WI5              7
 
- Lange senkrecht                                          WI6              8
+ Lange senkrecht                                         WI6              8
 
- Überhängend oder morsch, kaum zu sichern                 WI7              9
+ Überhängend oder morsch, kaum zu sichern                WI7              9
 
-    •     Eine 10 gibt es im Eis nicht. Schwerer wird es nur, wenn Fels dazukommt.
-    •     Eis ändert sich, Fels nicht. Dieselbe Rinne kann in einem Jahr eine 4 und im nächsten eine 6 sein
-          oder ganz fehlen.
-    •     Im Eis macht die Ausrüstung viel aus, am Fels kaum. Bis um 1970 schlug man in steiles Eis
-          Stufen. Mit gebogenen Hauen hält der Pickel auch im Senkrechten, und die Zeit des
-          Stufenschlagens ist vorbei.
-    •     Eishaken von 1963 halten einen Sturz nur in rund 60 % der Fälle, spätere Eisschrauben 95 %
-          (Testwerte).
-    •     Die alten Eiswerte sind oft zu hoch. Die Matterhorn-Nordwand steht unten mit 60 Grad bei 6
-          statt 4, der Flaschenhals am K2 bei 8. Dort ist vor allem die Gefahr groß, nicht die Schwierigkeit.
+    •    Eine 10 gibt es im Eis nicht. Schwerer wird es nur, wenn Fels dazukommt.
+    •    Eis ändert sich, Fels nicht. Dieselbe Rinne kann in einem Jahr eine 4 und im nächsten eine 6 sein
+         oder ganz fehlen.
+    •    Im Eis macht die Ausrüstung viel aus, am Fels kaum. Bis um 1970 schlug man in steiles Eis
+         Stufen. Mit gebogenen Hauen hält der Pickel auch im Senkrechten, und die Zeit des
+         Stufenschlagens ist vorbei.
+    •    Eishaken von 1963 halten einen Sturz nur in rund 60 % der Fälle, spätere Eisschrauben 95 %
+         (Testwerte).
+    •    Die alten Eiswerte sind oft zu hoch. Die Matterhorn-Nordwand steht unten mit 60 Grad bei 6
+         statt 4, der Flaschenhals am K2 bei 8. Dort ist vor allem die Gefahr groß, nicht die Schwierigkeit.
 
 Im Mixed
 
 Mixed-Grade geben beide Werte für das schwerste Feld der Route vor (P97). Der feste Punkt ist M6 an
 der Eiger-Nordwand, der Rest ist geschätzt.
 
- Mixed-Grad         Fels    Eis
-
- Bis M3             3       4
-
- M4                 4       5
 
 
-                                                                                                      346 / 375
+
+                                                                                                     346 / 375
  Mixed-Grad       Fels     Eis
+
+ Bis M3           3        4
+
+ M4               4        5
 
  M5               5        5
 
@@ -19435,16 +19441,16 @@ Grenze für Versuche.
 
  10 an einer 9           50 %                 83 %             98 %                    1%
 
- 8 an einer 10           0,1 %                Nie              Nie                     Über 30 %
-
- 9 an einer 10           0,5 %                Nie              Nie                     31 %
-
 
                                                                                                      347 / 375
- Können und Wert           Chance je        Oben an           Oben mit zehn           Tot in zehn Tagen
-                           Versuch          einem Tag         Tagen in der Wand
+ Können und Wert          Chance je         Oben an           Oben mit zehn           Tot in zehn Tagen
+                          Versuch           einem Tag         Tagen in der Wand
 
- 10 an einer 10            3%               Nie               2%                      29 %
+ 8 an einer 10            0,1 %             Nie               Nie                     Über 30 %
+
+ 9 an einer 10            0,5 %             Nie               Nie                     31 %
+
+ 10 an einer 10           3%                Nie               2%                      29 %
 
 Nach etwa 17 Versuchen an einem Tag ist die Energie weg. Wer zehn Tage lang weitermacht, verletzt
 sich an einer 10 meistens schwer. Gerechnet ist das für jemanden, der nie von selbst aufgibt.
@@ -19461,15 +19467,15 @@ In den Alpen hält vor allem die Gefahr die Leute fern. Rund um Eiger, Mönch un
 groben Raster nur 0,1 % der Fläche zu glatt, im Yosemite 1,6 %. Wie gefährlich ein Bereich ist, hat vier
 Stufen (Testwerte). Sie gelten nur für diese Proben, im Spiel kommt die Gefahr aus P101 bis P104.
 
- Stufe             Getroffen je Stunde      Tot nach drei Stunden
+ Stufe            Getroffen je Stunde      Tot nach drei Stunden
 
- Sicher            0,002 %                  Unter 0,01 %
+ Sicher           0,002 %                  Unter 0,01 %
 
- Ruhig             0,03 %                   Unter 0,1 %
+ Ruhig            0,03 %                   Unter 0,1 %
 
- Gefährdet         0,5 %                    Rund 0,6 %
+ Gefährdet        0,5 %                    Rund 0,6 %
 
- Schusslinie       5%                       Rund 6 %
+ Schusslinie      5%                       Rund 6 %
 
 Sicher sind leichte, viel begangene Wege bei guten Verhältnissen, ohne Steinschlag- oder Lawinenhang
 darüber. Mit Ruhig als niedrigster Stufe würde ein Bergführer mit 100 leichten Touren im Jahr zu fast 5
@@ -19492,13 +19498,11 @@ an sicheren Plätzen.
 
  Wert 9 in der Schusslinie, Können 9              16                16 %                           40 %
 
-    •     Die Tageszeit verschiebt die Stufe. Dieselbe Rinne kann um 4 Uhr ruhig und um 14 Uhr eine
-          Schusslinie sein.
-
-
 
                                                                                                     348 / 375
-    •   Andere Kletterer meiden solche Bereiche, wenn sie die Gefahr erkennen. Wer schlecht
+    •   Die Tageszeit verschiebt die Stufe. Dieselbe Rinne kann um 4 Uhr ruhig und um 14 Uhr eine
+        Schusslinie sein.
+    •   Andere Kletterer meiden solche Bereiche, wenn sie die Gefahr erkennen. Wer schlecht
         einschätzt, geht hinein.
     •   Mit Bohrhaken kommt man auch durch glatten Fels. Das gab es schon damals, an der Dawn
         Wall 1970 und am Cerro Torre. Es dauert rund vier Tage je 100 m und braucht sehr viel Material.
@@ -19548,13 +19552,13 @@ sieht eine schwere Wand ohne Steine anders aus als eine leichte mit Steinen.
  Wechten                Linie am Grat mit kleinen Bögen zur überhängenden
                         Seite, nur wenn sie erkannt sind (P114)
 
- Wie gefährlich         Je dichter das Muster, desto gefährlicher, in drei
-                        Stufen
-
 
 
                                                                                                   349 / 375
  Was                     Darstellung
+
+ Wie gefährlich          Je dichter das Muster, desto gefährlicher, in drei
+                         Stufen
 
  Mehrere Gefahren        Die Muster liegen übereinander
 
@@ -19602,13 +19606,13 @@ sieht aber nur, was sein Kletterer weiß oder glaubt. Je kräftiger die Farbe, d
         enger und stimmt öfter. Die Mitte der Spanne ist der geschätzte Wert, die Breite ist der
         doppelte Fehler aus P221, auf ganze Punkte gerundet, also vom Bild meist 2 bis 3 Punkte breit
         und mit dem Fernglas 1. Die Farbe kommt von der Mitte.
-    •   Erzählen. Beschreibt jemand seine Route, ist das eine Meinung und kein sicheres Wissen. Wie
-        gut sie ist, hängt daran, wie gut er selbst ist und ob er ehrlich ist.
 
 
 
                                                                                                      350 / 375
-   •   Gefahr zählt getrennt. Man kann ein Feld genau kennen und den Serac darüber trotzdem nicht
+   •   Erzählen. Beschreibt jemand seine Route, ist das eine Meinung und kein sicheres Wissen. Wie
+       gut sie ist, hängt daran, wie gut er selbst ist und ob er ehrlich ist.
+   •   Gefahr zählt getrennt. Man kann ein Feld genau kennen und den Serac darüber trotzdem nicht
        bemerkt haben (P104). Woher das Wissen kommt und wie daraus eine Route wird, steht in
        P168.
    •   Fels vergisst man nicht. Was man über Schnee und Lawinen weiß, gilt dagegen nur, bis es
@@ -19656,7 +19660,6 @@ seinem Zustand in Worten. Oben stehen Ort, Datum, Uhrzeit, Höhe und Wetter.
        nachgezeichnet.
 
 Die Werte stehen in daten/ansicht_am_berg.json.
-
 
 
 
