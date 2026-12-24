@@ -1,0 +1,36 @@
+# Auftrag Eichen am Everest, Kraft und Erholung (S4e, wartet auf FIX-6)
+
+**Entscheidung des Auftraggebers (24.12.2026).** Eingestellt werden Kraft und Erholung **für alle**, nicht nur für die Hochträger. Alle benutzen dasselbe System, es gibt keine eigene Regel für Hochträger. An den Tagen im Planer wird nicht gedreht, bis das System stimmt. Verglichen wird mit echten Expeditionen.
+
+## Was gemessen ist
+
+Ein Lauf mit 12 Kletterern und 20 Hochträgern, Können 8 (`everest --zahl 1 --leute 12 --lang`), jeder dritte Tag:
+
+- Der Weg geht schnell genug, das oberste Lager (7.903 m) steht am Tag 31.
+- An Tag 18 fehlen oben 1.995 kg, an Tag 54 noch 1.765 kg. Was hinaufkommt, wird fast ganz verbraucht.
+- Ab Tag 31 ruhen 51 % im Basislager und 14 % am Berg, nur 11 % tragen eine Last.
+- Die Obergrenze der Energie fällt im Schnitt auf 86 (Auszehrung, P60).
+- Basislager bis Lager 1 mit Last: Kletterer brauchen 25 bis 37 Energie, solide Hochträger 46 bis 75, einfache 140 bis 144. Letztere können also nie tragen. Sie haben Ausdauer 2,5.
+
+## Wie es in echt war
+
+| Expedition | Beleg | Quelle |
+|---|---|---|
+| 1953 | Basislager 12. April, Lager 3 (6.150 m) 22. April, Lager 4 (6.460 m) 1. Mai, Südsattel 21. Mai, Gipfel 29. Mai. 12 Kletterer, 28 Hochträger. 19 Sherpas trugen bis zum Südsattel, 7 davon zweimal | Wikipedia, Himalayan Journal 50/11 |
+| 1962 (Indien) | Lasten zu 40 Pfund (18 kg), so viel trägt ein Sherpa oder ein Mitglied am Berg. Drei Gruppen, eine legt den Weg, eine trägt, eine ruht im Basislager, Wechsel alle vier Tage | Himalayan Journal 24/4 |
+| 1963 | Basislager 21. März, Lager 1 28. bis 30. März, Lager 2 31. März bis 2. April, Südsattel erreicht 16. April, erste sechs Lasten dort 22. April, zehn weitere am 24., Gipfel 1. Mai. 19 Sherpas am Sattel, viele zweimal, 10 weiter bis Lager 6 (8.400 m) | Himalayan Journal 24/5, Himalayan Database |
+| 1965 (Indien) | Basislager 22. März, Südsattel 12. April. Dutzende Mitglieder und Sherpas trugen jeden Tag durch den Eisbruch | Alpine Journal 1966 |
+| 1972 (Südwestwand) | Lager 2 nach 4 an einem Tag, aber nur jeden zweiten Tag. Von 4 nach 5 schafften die meisten höchstens zwei Lasten hintereinander, wenige drei oder vier, dann Ruhe in Lager 2 | Himalayan Journal 32/2 |
+| 1975 (Südwestwand) | Basislager 23. August, Gipfel 24. September | Himalayan Database |
+
+Weitere Tagesabläufe dürfen dazu, zuerst Himalayan Journal, Alpine Journal, American Alpine Journal und Himalayan Database. Nur Zahlen übernehmen, keine Texte.
+
+## Zu tun
+
+1. **Messen, wo die Kraft hingeht.** Je Person und Tag für alle im Team: Energie vorher und nachher, was sie gekostet hat (Weg, Last, Schnee, Höhe, Nacht), was die Ruhe bringt, wie die Obergrenze fällt. Dann sagen, welcher Teil von den echten Abläufen abweicht.
+2. **Einstellen für alle.** Zielbild: Bis rund 7.000 m trägt einer mit passender Ausdauer an zwei von drei Tagen, darüber jeden zweiten Tag und höchstens zwei bis drei Mal hintereinander, dann Ruhe weiter unten. Ungefähr ein Drittel des Teams ruht, nicht zwei Drittel.
+3. **Getrennt davon die Werte der einfachen Hochträger prüfen.** Das ist nicht das System, sondern ihr Können: Mindestens Kraft 3 und Höhe 3, aber Ausdauer oft nur 2,5. Wer von Beruf Lasten trägt, braucht auch eine Mindestausdauer. Vorschlag mit Zahlen in den Bericht, noch nicht ändern.
+4. **Ziel.** Je 30 Expeditionen: 19 und 37 Leute mit Können 8 rund 80 %, 12 und 20 mit Können 8 rund die Hälfte, kleine Teams nur mit Elite-Können und selten. Erster Gipfel meist Tag 40 bis 55. Tote wie bisher, eher weniger als mehr.
+5. **Nichts anderes kaputt machen.** Weil es für alle gilt, vorher und nachher auf demselben Stand: je 1.000 Touren The Nose, Eiger-Nordwand, Westflanke, dazu die Abenteuer mit den längsten Wegen und die Vergleichszeiten aus dem Konzept (Messner und Habeler am Eiger und ab Südsattel).
+
+Bericht `spiel/BERICHT_EICHEN_EVEREST.md`.
