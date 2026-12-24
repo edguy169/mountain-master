@@ -1,0 +1,839 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_OLD_MAN_OF_HOY",
+ "name": "Old Man of Hoy",
+ "hoehe": 137,
+ "lat": 58.88652,
+ "lon": -3.43083,
+ "gestein": [
+  {
+   "was": "ganzer Felsturm, sandig, mit brütenden Eissturmvögeln",
+   "gestein": "Devonsandstein",
+   "fest": "brüchig",
+   "quelle": "https://wikishire.co.uk/wiki/Old_Man_of_Hoy"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Old Man of Hoy",
+   "lat": 58.88652,
+   "lon": -3.43083,
+   "z": 137,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Aussichtspunkt gegenüber",
+   "lat": 58.88615,
+   "lon": -3.42552,
+   "z": 110,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.northlinkferries.co.uk/?p=21356"
+  },
+  {
+   "art": "ort",
+   "name": "Rackwick",
+   "lat": 58.87654,
+   "lon": -3.3932,
+   "z": 15,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_OLD_MAN_OF_HOY_ORIGINAL_ROUTE",
+   "name": "Original Route (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Chris Bonington, Rusty Baillie, Tom Patey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E1 5b (britisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf den Blöcken an der Ostseite",
+     "lat": 58.88652,
+     "lon": -3.43055,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galerie",
+     "lat": 58.8865,
+     "lon": -3.43068,
+     "z": 25,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieckige Nische über dem großen Riss",
+     "lat": 58.88655,
+     "lon": -3.4307,
+     "z": 59,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüner Absatz",
+     "lat": 58.88653,
+     "lon": -3.43072,
+     "z": 82,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der letzten Ecke",
+     "lat": 58.88652,
+     "lon": -3.43075,
+     "z": 117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Old Man of Hoy",
+     "lat": 58.88652,
+     "lon": -3.43083,
+     "z": 137,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Aufstieg auf die Galerie (4b)",
+     "von_z": 5,
+     "bis_z": 25,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Abklettern, Quergang und großer Eckriss durch die Überhänge (5b, Schlüsselstelle)",
+     "von_z": 25,
+     "bis_z": 59,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Dritte Seillänge (4b)",
+     "von_z": 59,
+     "bis_z": 82,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Wand rechts und gerade hinauf zur letzten Ecke (4b)",
+     "von_z": 82,
+     "bis_z": 117,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Letzte Eckverschneidung (4b)",
+     "von_z": 117,
+     "bis_z": 137,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=69",
+    "https://www.ukclimbing.com/logbook/c.php?i=1",
+    "https://climbing-history.org/climb/2649/east-face-route",
+    "https://www.northlinkferries.co.uk/?p=21356"
+   ],
+   "gesucht": [
+    "Old Man of Hoy Original Route 5 pitches description E1 1966 Bonington Baillie Patey crack overhang topo",
+    "Old Man of Hoy 1967 televised climb Joe Brown McNaught-Davis new route south face",
+    "Old Man of Hoy South Face route Dougal Haston Pete Crew 1967 broadcast route up the south-east arete"
+   ],
+   "offen": "Erstbegehung abgeschlossen am 18.7.1966, mit Hakenhilfe im großen Riss. Unterwegs ein kurzes Stück runter. Höhen nach den Seillängen geschätzt."
+  },
+  {
+   "id": "ROUTE_OLD_MAN_OF_HOY_BROWN_MCNAUGHT_DAVIS_ROUTE",
+   "name": "Brown–McNaught-Davis Route (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Joe Brown, Ian McNaught-Davis",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E2 5b (britisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Ostseite wie die Originalroute",
+     "lat": 58.88649,
+     "lon": -3.43058,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der ersten Seillänge",
+     "lat": 58.88642,
+     "lon": -3.4307,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwandrinne",
+     "lat": 58.8864,
+     "lon": -3.43083,
+     "z": 47,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Dach",
+     "lat": 58.8864,
+     "lon": -3.43087,
+     "z": 60,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": 58.88641,
+     "lon": -3.43082,
+     "z": 93,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der letzten Ecke",
+     "lat": 58.8865,
+     "lon": -3.43076,
+     "z": 117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Old Man of Hoy",
+     "lat": 58.88652,
+     "lon": -3.43083,
+     "z": 137,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Seillänge wie die Originalroute (4b)",
+     "von_z": 5,
+     "bis_z": 20,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Zweite Seillänge in der Südwand (5b)",
+     "von_z": 20,
+     "bis_z": 47,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Kurze schwere Seillänge (5b)",
+     "von_z": 47,
+     "bis_z": 60,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Lange Seillänge (4c)",
+     "von_z": 60,
+     "bis_z": 93,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Quergang nach rechts zum Fuß der letzten Ecke (4c)",
+     "von_z": 93,
+     "bis_z": 117,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Letzte Ecke wie die Originalroute (4b)",
+     "von_z": 117,
+     "bis_z": 137,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=69",
+    "https://www.ukclimbing.com/logbook/c.php?i=99975",
+    "https://gripped.com/?p=6127"
+   ],
+   "gesucht": [
+    "\"South Face\" E2 5b Old Man of Hoy Joe Brown route pitches fulmars traverse final corner report",
+    "Old Man of Hoy 1967 televised climb Joe Brown McNaught-Davis new route south face",
+    "Old Man of Hoy South Face route Dougal Haston Pete Crew 1967 broadcast route up the south-east arete"
+   ],
+   "offen": "Am 8. und 9.7.1967 für die Fernsehübertragung erstbegangen. Höhen nach den Seillängen geschätzt."
+  },
+  {
+   "id": "ROUTE_OLD_MAN_OF_HOY_CREW_HASTON_ROUTE",
+   "name": "Crew–Haston Route (Südostkante)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dougal Haston, Pete Crew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4 (Hakenklettern), heute frei E5 6a (britisch)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der Südostkante",
+     "lat": 58.88641,
+     "lon": -3.43058,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der ersten Seillänge",
+     "lat": 58.8864,
+     "lon": -3.43066,
+     "z": 25,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostkante, unterer Aufschwung",
+     "lat": 58.88641,
+     "lon": -3.43069,
+     "z": 61,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostkante, Mitte",
+     "lat": 58.88643,
+     "lon": -3.43071,
+     "z": 84,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostkante, oben",
+     "lat": 58.88646,
+     "lon": -3.43074,
+     "z": 109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Old Man of Hoy",
+     "lat": 58.88652,
+     "lon": -3.43083,
+     "z": 137,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Seillänge zur Kante",
+     "von_z": 5,
+     "bis_z": 25,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Überhängende Kante, lange schwere Seillänge (frei 6a)",
+     "von_z": 25,
+     "bis_z": 61,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Kante (frei 5c)",
+     "von_z": 61,
+     "bis_z": 84,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Kante (frei 5c)",
+     "von_z": 84,
+     "bis_z": 109,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Ausstiegsseillänge (frei 5c bis 6a)",
+     "von_z": 109,
+     "bis_z": 137,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=69",
+    "https://gripped.com/?p=6127",
+    "https://www.planetmountain.com/en/news/climbing/the-old-man-of-hoy-and-sir-chris-bonington.html"
+   ],
+   "gesucht": [
+    "Old Man of Hoy South Face route Dougal Haston Pete Crew 1967 broadcast route up the south-east arete",
+    "\"Fistful of Dollars\" Old Man of Hoy South East Arete E5 6a Hamilton Whillance aid route A4",
+    "Old Man of Hoy 1967 televised climb Joe Brown McNaught-Davis new route south face"
+   ],
+   "offen": "Am 8. und 9.7.1967 mit Haken erstbegangen, 1984 frei als A Fistful of Dollars. Verlauf der Seillängen nach der freien Begehung, Linie und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_OLD_MAN_OF_HOY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Originalroute)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Chris Bonington, Rusty Baillie, Tom Patey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E1 5b (britisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg auf den Blöcken an der Ostseite",
+     "lat": 58.88652,
+     "lon": -3.43055,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Galerie",
+     "lat": 58.8865,
+     "lon": -3.43068,
+     "z": 25,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieckige Nische über dem großen Riss",
+     "lat": 58.88655,
+     "lon": -3.4307,
+     "z": 59,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüner Absatz",
+     "lat": 58.88653,
+     "lon": -3.43072,
+     "z": 82,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der letzten Ecke",
+     "lat": 58.88652,
+     "lon": -3.43075,
+     "z": 117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Old Man of Hoy",
+     "lat": 58.88652,
+     "lon": -3.43083,
+     "z": 137,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Aufstieg auf die Galerie (4b)",
+     "von_z": 5,
+     "bis_z": 25,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Abklettern, Quergang und großer Eckriss durch die Überhänge (5b, Schlüsselstelle)",
+     "von_z": 25,
+     "bis_z": 59,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Dritte Seillänge (4b)",
+     "von_z": 59,
+     "bis_z": 82,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Wand rechts und gerade hinauf zur letzten Ecke (4b)",
+     "von_z": 82,
+     "bis_z": 117,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    },
+    {
+     "name": "Letzte Eckverschneidung (4b)",
+     "von_z": 117,
+     "bis_z": 137,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=69"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=69",
+    "https://www.ukclimbing.com/logbook/c.php?i=1"
+   ],
+   "gesucht": [
+    "Old Man of Hoy Original Route 5 pitches description E1 1966 Bonington Baillie Patey crack overhang topo",
+    "Old Man of Hoy 1967 televised climb Joe Brown McNaught-Davis new route south face",
+    "Old Man of Hoy South Face route Dougal Haston Pete Crew 1967 broadcast route up the south-east arete"
+   ],
+   "offen": "Gleiche Linie wie die Originalroute. Unterwegs ein kurzes Stück runter.",
+   "gleich_wie": "ROUTE_OLD_MAN_OF_HOY_ORIGINAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OLD_MAN_OF_HOY_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen über die Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "I",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Turms an der Ostseite",
+     "lat": 58.88652,
+     "lon": -3.43052,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der zweiten Seillänge",
+     "lat": 58.88655,
+     "lon": -3.4307,
+     "z": 59,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüner Absatz",
+     "lat": 58.88653,
+     "lon": -3.43072,
+     "z": 82,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der letzten Ecke",
+     "lat": 58.88652,
+     "lon": -3.43075,
+     "z": 117,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Old Man of Hoy",
+     "lat": 58.88652,
+     "lon": -3.43083,
+     "z": 137,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Letzte, frei hängende Abseilfahrt bis zum Boden (rund 60 m)",
+     "von_z": 5,
+     "bis_z": 59,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/c.php?i=1",
+     "abseilen": true,
+     "hoehe_m": 60
+    },
+    {
+     "name": "Abseilfahrt zum Stand über der zweiten Seillänge",
+     "von_z": 59,
+     "bis_z": 82,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/c.php?i=1",
+     "abseilen": true,
+     "hoehe_m": 25
+    },
+    {
+     "name": "Abseilfahrt zum grünen Absatz",
+     "von_z": 82,
+     "bis_z": 117,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/c.php?i=1",
+     "abseilen": true,
+     "hoehe_m": 35
+    },
+    {
+     "name": "Erste Abseilfahrt vom Gipfel",
+     "von_z": 117,
+     "bis_z": 137,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/c.php?i=1",
+     "abseilen": true,
+     "hoehe_m": 20
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/c.php?i=1",
+    "https://www.ukclimbing.com/articles/page.php?id=69"
+   ],
+   "gesucht": [
+    "Old Man of Hoy 1967 televised climb Joe Brown McNaught-Davis new route south face",
+    "\"South Face\" E2 5b Old Man of Hoy Joe Brown route pitches fulmars traverse final corner report"
+   ],
+   "offen": "Vier Abseilfahrten, die letzte frei in der Luft. Längen der oberen drei geschätzt. Zwei 60 m Seile nötig."
+  }
+ ]
+}
