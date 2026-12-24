@@ -642,7 +642,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [ ] Mount Baker (3286 m), 5, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_BAKER.json`
 - [ ] Mount Shuksan (2783 m), 5, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_SHUKSAN.json`
-- [ ] Mount Slesse (2439 m), 5, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_NORTH_CASCADES_MOUNT_SLESSE.json`
+- [x] Mount Slesse (2439 m), 5, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_NORTH_CASCADES_MOUNT_SLESSE.json`
 
 ### Stück 165.1 Squamish / Sea-to-Sky (1 Ziele, 10 Einträge)
 
