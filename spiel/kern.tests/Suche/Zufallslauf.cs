@@ -24,13 +24,13 @@ public sealed class Zufallslauf : IDisposable
     private void Sag(string s) => _aus?.WriteLine("  " + s);
     private T Eins<T>(IReadOnlyList<T> l) => l[_r.Next(l.Count)];
     private bool Selten(int n) => _r.Next(n) == 0;
-    private bool Laedt(int n) => _l.Next(n) == 0 && _laedt;
+    private bool Laedt(int n) => _l.Next(n) == 0;
     private static readonly BindingFlags Innen = BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.Instance;
 
     /// <summary>Speichert, lädt in einen neuen Kern und macht dort weiter. Noch einmal gespeichert muss es dasselbe sein.</summary>
     private void Lade()
     {
-        string a = JsonSerializer.Serialize(_k.Speicherstand()); var neu = KletterHilfe.Neu(1); neu.Uebernehme(JsonSerializer.Deserialize<Spielstand>(a)!); string b = JsonSerializer.Serialize(neu.Speicherstand()); Geladen++; Gleich(a, b, "geladen und wieder gespeichert"); _k.Dispose(); _k = neu;
+        string a = JsonSerializer.Serialize(_k.Speicherstand()); if (!_laedt) return; var neu = KletterHilfe.Neu(1); neu.Uebernehme(JsonSerializer.Deserialize<Spielstand>(a)!); string b = JsonSerializer.Serialize(neu.Speicherstand()); Geladen++; Gleich(a, b, "geladen und wieder gespeichert"); _k.Dispose(); _k = neu;
     }
     private static void Gleich(string a, string b, string was) { if (a == b) return; int i = 0; while (i < Math.Min(a.Length, b.Length) && a[i] == b[i]) i++; string S(string s) => s[Math.Max(0, i - 120)..Math.Min(s.Length, i + 120)]; throw new PruefungFehlt($"{was} ist nicht dasselbe: …{S(a)}… und …{S(b)}…"); }
 
