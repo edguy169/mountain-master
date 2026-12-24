@@ -1,0 +1,169 @@
+{
+ "ziel": "ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE",
+ "name": "Jostedalsbreen Traverse",
+ "start": {
+  "name": "Erdal bei Stryn",
+  "lat": 61.87,
+  "lon": 7.13
+ },
+ "ende": {
+  "name": "Fjærland (Øygarden)",
+  "lat": 61.43,
+  "lon": 6.8
+ },
+ "laenge_km": 65.0,
+ "wegpunkte": [
+  {
+   "name": "Erdal bei Stryn",
+   "lat": 61.87,
+   "lon": 7.13,
+   "z": 50,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Rand des Gletschers im Norden",
+   "lat": 61.82,
+   "lon": 7.15,
+   "z": 1500,
+   "km": 9.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Plateau westlich der Lodalskåpa",
+   "lat": 61.77,
+   "lon": 7.12,
+   "z": 1800,
+   "km": 16.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Plateau am Høgste Breakulen",
+   "lat": 61.67,
+   "lon": 7.0,
+   "z": 1900,
+   "km": 30.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Mittleres Südplateau",
+   "lat": 61.58,
+   "lon": 6.9,
+   "z": 1650,
+   "km": 44.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Flatbreen und Flatbrehytta",
+   "lat": 61.45,
+   "lon": 6.84,
+   "z": 1000,
+   "km": 59.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Fjærland (Øygarden)",
+   "lat": 61.43,
+   "lon": 6.8,
+   "z": 50,
+   "km": 65.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Aufstieg aus Erdal",
+   "von_km": 0.0,
+   "bis_km": 9.0,
+   "boden": "Geröll",
+   "hoehe_von": 50,
+   "hoehe_bis": 1500,
+   "gefahren": [
+    "steile Hänge",
+    "Lawinen",
+    "Nässe"
+   ]
+  },
+  {
+   "name": "Nördliches Plateau",
+   "von_km": 9.0,
+   "bis_km": 30.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1500,
+   "hoehe_bis": 1900,
+   "gefahren": [
+    "Spalten",
+    "Whiteout",
+    "Sturm"
+   ]
+  },
+  {
+   "name": "Südliches Plateau",
+   "von_km": 30.0,
+   "bis_km": 52.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1900,
+   "hoehe_bis": 1500,
+   "gefahren": [
+    "Spalten",
+    "Whiteout",
+    "Wechten"
+   ]
+  },
+  {
+   "name": "Abstieg über Flatbreen",
+   "von_km": 52.0,
+   "bis_km": 59.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1500,
+   "hoehe_bis": 1000,
+   "gefahren": [
+    "Spalten",
+    "Eisbruch",
+    "Eisschlag"
+   ]
+  },
+  {
+   "name": "Von der Hütte nach Fjærland",
+   "von_km": 59.0,
+   "bis_km": 65.0,
+   "boden": "Fels",
+   "hoehe_von": 1000,
+   "hoehe_bis": 50,
+   "gefahren": [
+    "steiler Pfad",
+    "Nässe"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "April bis Mai auf Ski, im Sommer auch zu Fuß",
+  "temperatur": "geschätzt, auf dem Plateau minus 10 bis plus 5 Grad",
+  "wind": "oft starker West und Südwestwind, Nebel und Sturm (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1798,
+   "wer": "Ola Sjurson Sva (auch Ola Bøyasva) auf Ski, eine zweite Quelle nennt 1788",
+   "quelle": "https://florus.no/expeditions/crossing-jostedalsbreen-the-jostedal-glacier/"
+  }
+ ],
+ "stand_1963": "Lange vor 1963 gequert. Ola Sjurson Sva ging um 1790 auf Ski über den Gletscher, rund hundert Jahre später folgte Kristian Bing.",
+ "anreise": {
+  "wie": "Mit Bahn oder Schiff nach Westnorwegen, mit Bus nach Stryn und Erdal, zurück ab Fjærland mit dem Schiff über den Sognefjord (Straße nach Fjærland erst 1986, geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Keine Erlaubnis für die Überquerung, seit 1991 Nationalpark mit den üblichen Regeln (Jahr nicht nachgeprüft)"
+ },
+ "stationen": [],
+ "varianten": "Ost West Querung des Gletschers. Start auch in Fåbergstølen im Jostedal oder auf der Strynseite, Richtung meist von Nord nach Süd.",
+ "quellen": [
+  "https://florus.no/expeditions/crossing-jostedalsbreen-the-jostedal-glacier/",
+  "http://www.tinderangel.no/jostedalsbreen-pa-langs/",
+  "https://www.alltrails.com/trail/norway/vestland/josten-pa-langs",
+  "https://www.lifeinnorway.net/jostedalsbreen-glacier/",
+  "https://www.westcoastpeaks.com/Peaks/hbreakulen.html",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Koordinaten, Höhen, Abschnitte geschätzt. Länge 65 km, Quellen nennen rund 60 bis 68 km. Keine Rekorde für schnellster, Winter oder allein gefunden. Baujahre der Hütten nicht gefunden, daher keine eingetragen."
+}

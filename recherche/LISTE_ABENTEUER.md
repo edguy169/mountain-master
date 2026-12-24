@@ -16,7 +16,7 @@ Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei E
 - [ ] Grand Canyon Rim-to-Rim-to-Rim, 2, `recherche/abenteuer/ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM.json`.
 - [x] Greenland East-West Crossing, 1, `recherche/abenteuer/ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING.json`.
 - [x] Greenland Longitudinal Crossing, 1, `recherche/abenteuer/ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING.json`.
-- [ ] Jostedalsbreen Traverse, 2, `recherche/abenteuer/ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE.json`.
+- [x] Jostedalsbreen Traverse, 2, `recherche/abenteuer/ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE.json`.
 - [x] Northern Patagonian Icefield Crossing, 2, `recherche/abenteuer/ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING.json`.
 - [ ] Antarctica Transcontinental Crossing, 2, `recherche/abenteuer/ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING.json`. Die Varianten allein oder ohne Unterstützung sind Stile auf derselben Route, keine eigenen Abenteuer. Ihre Einträge aus `daten/routen.json` gehören hierher, vor allem für die Rekorde.
 - [ ] Gobi Longitudinal Crossing, 1, `recherche/abenteuer/ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING.json`.
