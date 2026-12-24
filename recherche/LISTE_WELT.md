@@ -1211,7 +1211,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 292.1 Namcha Barwa Himal (1 Ziele, 2 Einträge)
 
-- [ ] Namcha Barwa (7782 m), 2, `recherche/massiv_238/OBJ_HIMALAYA_TIBET_HIMALAYA_NAMCHA_BARWA.json`
+- [x] Namcha Barwa (7782 m), 2, `recherche/massiv_238/OBJ_HIMALAYA_TIBET_HIMALAYA_NAMCHA_BARWA.json`
 
 ### Stück 255.1 Altai, Khüiten Peak (1 Ziele, 2 Einträge)
 

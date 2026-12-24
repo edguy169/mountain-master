@@ -1,0 +1,957 @@
+{
+ "ziel": "OBJ_HIMALAYA_TIBET_HIMALAYA_NAMCHA_BARWA",
+ "name": "Namcha Barwa",
+ "hoehe": 7782,
+ "lat": 29.63056,
+ "lon": 95.05528,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1991 und 1992",
+   "lat": 29.58108,
+   "lon": 94.9698,
+   "z": 3520,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 am Nai Peng",
+   "lat": 29.61777,
+   "lon": 95.05157,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Nai Peng und Namcha Barwa",
+   "lat": 29.62319,
+   "lon": 95.053,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+  },
+  {
+   "art": "markant",
+   "name": "Felsband",
+   "lat": 29.627,
+   "lon": 95.0545,
+   "z": 7350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-namcha-barwa-attempt-and-tragedy/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Namcha Barwa",
+   "lat": 29.63056,
+   "lon": 95.05528,
+   "z": 7782,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Namcha_Barwa"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NAMCHA_BARWA_SOUTH_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südsüdwestgrat über den Nai Peng (Erstbesteigung 1992)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Japanisch-chinesische Expedition, 30. Oktober (Kazuo Yamamoto, Hiroshi Aota, Atsushi Yamamoto, Jiabu, Chirenduoji, Biamba Zaxi, Toichiro Mitani, Masanori Sato, Sang Zhu, Dao Qimi, Da Qiong)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3520 m)",
+     "lat": 29.58111,
+     "lon": 94.96972,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4350 m)",
+     "lat": 29.57917,
+     "lon": 95.00417,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (4800 m)",
+     "lat": 29.58917,
+     "lon": 95.04056,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5600 m)",
+     "lat": 29.60222,
+     "lon": 95.04444,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6200 m)",
+     "lat": 29.60806,
+     "lon": 95.04667,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Nai Peng (6900 m)",
+     "lat": 29.61806,
+     "lon": 95.05111,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 im Sattel (6700 m)",
+     "lat": 29.62222,
+     "lon": 95.05306,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband (7350 m)",
+     "lat": 29.62722,
+     "lon": 95.05167,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Namcha Barwa",
+     "lat": 29.63056,
+     "lon": 95.05528,
+     "z": 7782,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Tal",
+     "von_z": 3520,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4350,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Steile Südwestflanke des Nai Peng",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198533405/Asia-China-Namcha-Barwa-and-Nai-Peng"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Über die Schulter des Nai Peng",
+     "von_z": 6200,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6900,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    },
+    {
+     "name": "Grat zum Felsband",
+     "von_z": 6700,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-namcha-barwa-attempt-and-tragedy/"
+    },
+    {
+     "name": "Felsband, darüber tiefer Schnee zum Gipfel",
+     "von_z": 7350,
+     "bis_z": 7782,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/",
+    "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa",
+    "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-namcha-barwa-attempt-and-tragedy/",
+    "https://en.wikipedia.org/wiki/Namcha_Barwa"
+   ],
+   "offen": "Zwischen Lager 5 und Lager 6 geht es vom Nai Peng runter in den Sattel. 1991 starb Hiroshi Onishi in einer Lawine, die Gruppe kam bis über das Felsband auf 7460 m. Lage der Lager geschätzt. Das Höhenmodell ist am Gipfel lückenhaft und liegt dort weit unter der wahren Höhe.",
+   "gesucht": [
+    "Namcha Barwa 1992 first ascent Japanese-Chinese south ridge camps Nai Peng AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/ (1992)",
+    "Seite geöffnet https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa (Gipfeltag)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-southeastern-china-namcha-barwa-attempt-and-tragedy/ (1991)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NAMCHA_BARWA_NORTHEAST_RIDGE_FACE_ATTEMPT_LINES",
+   "name": "Nordostgrat und Nordostseite (kein Versuch belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Kein Versuch belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nie begangen",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostseite",
+     "lat": 29.67278,
+     "lon": 95.08278,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordostgrat",
+     "lat": 29.65722,
+     "lon": 95.07889,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel am Grat",
+     "lat": 29.64278,
+     "lon": 95.07056,
+     "z": 6839,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Namcha Barwa",
+     "lat": 29.63056,
+     "lon": 95.05528,
+     "z": 7782,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Flanke",
+     "von_z": 4252,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Namcha_Barwa"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5500,
+     "bis_z": 6839,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Namcha_Barwa"
+    },
+    {
+     "name": "Langer Gratabschnitt zum Gipfel",
+     "von_z": 6839,
+     "bis_z": 7782,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Namcha_Barwa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Namcha_Barwa",
+    "https://explorersweb.com/?p=72019"
+   ],
+   "offen": "In den geöffneten Quellen steht kein Versuch über Nordostgrat oder Nordostwand. Linie nur geschätzt, zwischen Vorgipfel und Gipfel geht es runter und wieder hinauf.",
+   "gesucht": [
+    "Namcha Barwa northeast ridge north face attempt Chinese 1983 reconnaissance west ridge Gyala Peri side",
+    "Namcha Barwa northeast ridge attempt OR west face climbers since 1992 permit closed no second ascent",
+    "Seite geöffnet https://explorersweb.com/?p=72019 (Verlauf der Versuche)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Namcha_Barwa (Geschichte)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_NAMCHA_BARWA_WNW_RIDGE_1990",
+   "name": "Westnordwestgrat (Erkundung 1990)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Japanisch-chinesische Erkundung unter Tsuneo Shigehiro",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westseite Basis",
+     "lat": 29.61306,
+     "lon": 94.98167,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat (4800 m)",
+     "lat": 29.62778,
+     "lon": 95.02528,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat (6000 m)",
+     "lat": 29.62583,
+     "lon": 95.04,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Namcha Barwa",
+     "lat": 29.63056,
+     "lon": 95.05528,
+     "z": 7782,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3660,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    },
+    {
+     "name": "Westnordwestgrat",
+     "von_z": 4800,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    },
+    {
+     "name": "Oberer Teil (nie begangen)",
+     "von_z": 6000,
+     "bis_z": 7782,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+   ],
+   "offen": "Wegen unsicherem Schnee und vieler Lawinen aufgegeben. Erreichte Höhe nicht genannt, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa (Westnordwestgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NAMCHA_BARWA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südsüdwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Erstbesteigung",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3520 m)",
+     "lat": 29.58111,
+     "lon": 94.96972,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4350 m)",
+     "lat": 29.57917,
+     "lon": 95.00417,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (4800 m)",
+     "lat": 29.58917,
+     "lon": 95.04056,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5600 m)",
+     "lat": 29.60222,
+     "lon": 95.04444,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6200 m)",
+     "lat": 29.60806,
+     "lon": 95.04667,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Nai Peng (6900 m)",
+     "lat": 29.61806,
+     "lon": 95.05111,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 im Sattel (6700 m)",
+     "lat": 29.62222,
+     "lon": 95.05306,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband (7350 m)",
+     "lat": 29.62722,
+     "lon": 95.05167,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Namcha Barwa",
+     "lat": 29.63056,
+     "lon": 95.05528,
+     "z": 7782,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Tal",
+     "von_z": 3520,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4350,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Steile Südwestflanke des Nai Peng",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198533405/Asia-China-Namcha-Barwa-and-Nai-Peng"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Über die Schulter des Nai Peng",
+     "von_z": 6200,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6900,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    },
+    {
+     "name": "Grat zum Felsband",
+     "von_z": 6700,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-namcha-barwa-attempt-and-tragedy/"
+    },
+    {
+     "name": "Felsband, darüber tiefer Schnee zum Gipfel",
+     "von_z": 7350,
+     "bis_z": 7782,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Namcha_Barwa",
+    "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+   ],
+   "offen": "Einzige je begangene Route. Zwischen Lager 5 und Lager 6 geht es runter.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Namcha_Barwa (leichtester Weg)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_NAMCHA_BARWA_SOUTH_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_NAMCHA_BARWA_ABSTIEG",
+   "name": "Abstieg über den Südsüdwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Japanisch-chinesische Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3520 m)",
+     "lat": 29.58111,
+     "lon": 94.96972,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4350 m)",
+     "lat": 29.57917,
+     "lon": 95.00417,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (4800 m)",
+     "lat": 29.58917,
+     "lon": 95.04056,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5600 m)",
+     "lat": 29.60222,
+     "lon": 95.04444,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6200 m)",
+     "lat": 29.60806,
+     "lon": 95.04667,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Nai Peng (6900 m)",
+     "lat": 29.61806,
+     "lon": 95.05111,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 im Sattel (6700 m)",
+     "lat": 29.62222,
+     "lon": 95.05306,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband (7350 m)",
+     "lat": 29.62722,
+     "lon": 95.05167,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Namcha Barwa",
+     "lat": 29.63056,
+     "lon": 95.05528,
+     "z": 7782,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ins Tal",
+     "von_z": 3520,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4350,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Südwestflanke abseilen",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/",
+     "abseilen": true,
+     "hoehe_m": 800
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Schulter des Nai Peng",
+     "von_z": 6200,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/"
+    },
+    {
+     "name": "Gegenanstieg aus dem Sattel",
+     "von_z": 6900,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+    },
+    {
+     "name": "Grat unter dem Felsband",
+     "von_z": 6700,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-southeastern-china-namcha-barwa-attempt-and-tragedy/"
+    },
+    {
+     "name": "Felsband abseilen",
+     "von_z": 7350,
+     "bis_z": 7782,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa",
+     "abseilen": true,
+     "hoehe_m": 200
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/",
+    "https://himalayanclub.org/hj/50/12/the-first-ascent-of-namcha-barwa"
+   ],
+   "offen": "Wie im Aufstieg, an den Fixseilen. Vom Sattel zum Nai Peng geht es wieder hinauf und davor runter.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-tibet-namcha-barwa/ (Fixseile)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
