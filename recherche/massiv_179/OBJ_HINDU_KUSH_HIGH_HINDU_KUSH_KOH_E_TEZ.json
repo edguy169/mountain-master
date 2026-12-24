@@ -1,0 +1,770 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_E_TEZ",
+ "name": "Koh-e-Tez",
+ "hoehe": 7015,
+ "lat": 36.6634,
+ "lon": 72.209,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Koh-e-Tez",
+   "lat": 36.6634,
+   "lon": 72.209,
+   "z": 7015,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.6634,
+   "lon": 72.209,
+   "z": 7015,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Tal Urgend-i-Bala",
+   "lat": 36.7,
+   "lon": 72.15694,
+   "z": 4650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 über dem Gletscher",
+   "lat": 36.67639,
+   "lon": 72.19139,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 unter dem Sattel",
+   "lat": 36.66389,
+   "lon": 72.19694,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Shoghordok An",
+   "lat": 36.65556,
+   "lon": 72.2025,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+  },
+  {
+   "art": "lager",
+   "name": "Oberstes Lager am Westgrat",
+   "lat": 36.6625,
+   "lon": 72.20806,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Nordgrats",
+   "lat": 36.69194,
+   "lon": 72.19389,
+   "z": 5290,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat, unterer Teil",
+   "lat": 36.68167,
+   "lon": 72.19944,
+   "z": 5750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat, Steilaufschwung",
+   "lat": 36.67611,
+   "lon": 72.20389,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat, oberer Teil",
+   "lat": 36.67194,
+   "lon": 72.20639,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KOH_E_TEZ_WEST_RIDGE_FIRST_ASCENT_LINE",
+   "name": "Westgrat über den Sattel Shoghordok An (Erstbesteigung 1962)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Jerzy Krajski, Kazimierz Olech, Adam Pąchalski, am selben Tag Marian Bała allein (Polen)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Tal Urgend-i-Bala",
+     "lat": 36.7,
+     "lon": 72.15694,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Gletscher",
+     "lat": 36.67639,
+     "lon": 72.19139,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter dem Sattel",
+     "lat": 36.66389,
+     "lon": 72.19694,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Shoghordok An",
+     "lat": 36.65556,
+     "lon": 72.2025,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberstes Lager am Westgrat",
+     "lat": 36.6625,
+     "lon": 72.20806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.6634,
+     "lon": 72.209,
+     "z": 7015,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 4650,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Spaltenzone zum zweiten Lager",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "In den Sattel",
+     "von_z": 6400,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 7015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://drytooling.pl/baza/gory/6498-kohe-tez",
+    "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+   ],
+   "offen": "Verlauf belegt, Grad und Werte geschätzt, Lagerpunkte nach Höhe auf das Gelände gelegt. 1976 und 1977 wiederholt; für 1976 (Kukuczka, Baranek, Cholewa, Natkaniec) heißt es nur, sie kamen von Südosten. Die 1977 gemeldete Nordwand gehört laut AAJ zum P 6920, nicht zum Tez.",
+   "gesucht": [
+    "Kohe Tez 1962 Polish expedition west ridge first ascent Shoghordok saddle Urgend glacier",
+    "Wyprawa 1962 Hindukusz Kohe Tez 7015 pierwsze wejście Olech Krajski Pachalski Biel przełęcz Szoghordok grań zachodnia",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Westgrat 1962)",
+    "Seite geöffnet https://drytooling.pl/baza/gory/6498-kohe-tez (Lager 1962)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Westgrat 1977)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_E_TEZ_NORDGRAT_1972",
+   "name": "Nordgrat (1972)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Alicja Bednarz, Ryszard Kozioł, Wojciech Kurtyka (Polen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Tal Urgend-i-Bala",
+     "lat": 36.7,
+     "lon": 72.15694,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 36.69194,
+     "lon": 72.19389,
+     "z": 5290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, unterer Teil",
+     "lat": 36.68167,
+     "lon": 72.19944,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, Steilaufschwung",
+     "lat": 36.67611,
+     "lon": 72.20389,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, oberer Teil",
+     "lat": 36.67194,
+     "lon": 72.20639,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.6634,
+     "lon": 72.209,
+     "z": 7015,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4650,
+     "bis_z": 5290,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 5290,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Felsaufschwung",
+     "von_z": 5750,
+     "bis_z": 6100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 6100,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Gipfelgrat von Norden",
+     "von_z": 6500,
+     "bis_z": 7015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://drytooling.pl/baza/gory/6498-kohe-tez",
+    "https://wspinanie.pl/2009/10/historia-polskiego-wspinania-hindukusz-cz-ii/",
+    "https://en.wikipedia.org/wiki/Voytek_Kurtyka"
+   ],
+   "offen": "Belegt sind nur Nordgrat, Datum 25.8.1972 und die Namen. Wegpunkte, Abschnitte, Grad und Werte sind nach dem Gelände geschätzt.",
+   "gesucht": [
+    "Kurtyka 1972 Kohe Tez północna grań nowa droga Bednarz Kozioł Hindukusz",
+    "\"Kurtyka\" 1972 \"Kohe Tez\" północna grań Bednarz Kozioł Poznań OR Kraków Hindukusz sierpień 1972",
+    "American Alpine Journal 1973 Polish 1972 Kohe Tez north ridge Kurtyka Akher Chagh northwest face Hindu Kush expedition Koziol",
+    "Seite geöffnet https://drytooling.pl/baza/gory/6498-kohe-tez (Nordgrat 1972)",
+    "Seite geöffnet https://wspinanie.pl/2009/10/historia-polskiego-wspinania-hindukusz-cz-ii/ (Nordgrat 1972)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_E_TEZ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat über den Sattel Shoghordok An (Erstbesteigung 1962)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Jerzy Krajski, Kazimierz Olech, Adam Pąchalski, am selben Tag Marian Bała allein (Polen)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Tal Urgend-i-Bala",
+     "lat": 36.7,
+     "lon": 72.15694,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Gletscher",
+     "lat": 36.67639,
+     "lon": 72.19139,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter dem Sattel",
+     "lat": 36.66389,
+     "lon": 72.19694,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Shoghordok An",
+     "lat": 36.65556,
+     "lon": 72.2025,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberstes Lager am Westgrat",
+     "lat": 36.6625,
+     "lon": 72.20806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.6634,
+     "lon": 72.209,
+     "z": 7015,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 4650,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Spaltenzone zum zweiten Lager",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "In den Sattel",
+     "von_z": 6400,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 7015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://drytooling.pl/baza/gory/6498-kohe-tez",
+    "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Verlauf belegt, Grad und Werte geschätzt, Lagerpunkte nach Höhe auf das Gelände gelegt. 1976 und 1977 wiederholt; für 1976 (Kukuczka, Baranek, Cholewa, Natkaniec) heißt es nur, sie kamen von Südosten. Die 1977 gemeldete Nordwand gehört laut AAJ zum P 6920, nicht zum Tez.",
+   "gesucht": [
+    "Kohe Tez 1962 Polish expedition west ridge first ascent Shoghordok saddle Urgend glacier",
+    "Wyprawa 1962 Hindukusz Kohe Tez 7015 pierwsze wejście Olech Krajski Pachalski Biel przełęcz Szoghordok grań zachodnia",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Westgrat 1962)",
+    "Seite geöffnet https://drytooling.pl/baza/gory/6498-kohe-tez (Lager 1962)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Westgrat 1977)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_E_TEZ_WEST_RIDGE_FIRST_ASCENT_LINE"
+  },
+  {
+   "id": "MM_NEU_KOH_E_TEZ_ABSTIEG",
+   "name": "Üblicher Abstieg: Westgrat über den Sattel Shoghordok An (Erstbesteigung 1962)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Jerzy Krajski, Kazimierz Olech, Adam Pąchalski, am selben Tag Marian Bała allein (Polen)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Tal Urgend-i-Bala",
+     "lat": 36.7,
+     "lon": 72.15694,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Gletscher",
+     "lat": 36.67639,
+     "lon": 72.19139,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter dem Sattel",
+     "lat": 36.66389,
+     "lon": 72.19694,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Shoghordok An",
+     "lat": 36.65556,
+     "lon": 72.2025,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberstes Lager am Westgrat",
+     "lat": 36.6625,
+     "lon": 72.20806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.6634,
+     "lon": 72.209,
+     "z": 7015,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 4650,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "Spaltenzone zum zweiten Lager",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/6498-kohe-tez"
+    },
+    {
+     "name": "In den Sattel",
+     "von_z": 6400,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 7015,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://drytooling.pl/baza/gory/6498-kohe-tez",
+    "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks",
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Verlauf belegt, Grad und Werte geschätzt, Lagerpunkte nach Höhe auf das Gelände gelegt. 1976 und 1977 wiederholt; für 1976 (Kukuczka, Baranek, Cholewa, Natkaniec) heißt es nur, sie kamen von Südosten. Die 1977 gemeldete Nordwand gehört laut AAJ zum P 6920, nicht zum Tez.",
+   "gesucht": [
+    "Kohe Tez 1962 Polish expedition west ridge first ascent Shoghordok saddle Urgend glacier",
+    "Wyprawa 1962 Hindukusz Kohe Tez 7015 pierwsze wejście Olech Krajski Pachalski Biel przełęcz Szoghordok grań zachodnia",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Westgrat 1962)",
+    "Seite geöffnet https://drytooling.pl/baza/gory/6498-kohe-tez (Lager 1962)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Westgrat 1977)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_E_TEZ_WEST_RIDGE_FIRST_ASCENT_LINE"
+  }
+ ]
+}
