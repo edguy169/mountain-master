@@ -1,0 +1,985 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_GORYU_DAKE",
+ "name": "Goryū-dake",
+ "hoehe": 2814,
+ "lat": 36.65833,
+ "lon": 137.75278,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Verschweißter Tuff (溶結凝灰岩)",
+   "fest": null,
+   "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+  },
+  {
+   "was": "Flanken",
+   "gestein": "Biotitgranit",
+   "fest": null,
+   "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Goryū-dake",
+   "lat": 36.65833,
+   "lon": 137.75278,
+   "z": 2814,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+  },
+  {
+   "art": "huette",
+   "name": "Goryu Sanso",
+   "lat": 36.6668,
+   "lon": 137.7528,
+   "z": 2490,
+   "genau": "geschätzt",
+   "baujahr": 1951,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+  },
+  {
+   "art": "huette",
+   "name": "Karamatsu Gipfelhütte",
+   "lat": 36.6868,
+   "lon": 137.7582,
+   "z": 2620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_GORYU_DAKE_TOMI",
+   "name": "Über den Tomi Rücken (遠見尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tomi Station Alps Daira",
+     "lat": 36.6668,
+     "lon": 137.8085,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomi Jizo Kopf",
+     "lat": 36.6665,
+     "lon": 137.801,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomi Ko Tomi",
+     "lat": 36.6657,
+     "lon": 137.7885,
+     "z": 1576,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomi O Tomi",
+     "lat": 36.6673,
+     "lon": 137.7725,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomi Nishi Tomi",
+     "lat": 36.667,
+     "lon": 137.764,
+     "z": 2268,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomi Berghütte Goryu",
+     "lat": 36.6668,
+     "lon": 137.7528,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65833,
+     "lon": 137.75278,
+     "z": 2814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skihang",
+     "von_z": 1345,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Auf und ab am Rücken bis Ko Tomi",
+     "von_z": 1400,
+     "bis_z": 1576,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Bewaldeter Rücken",
+     "von_z": 1576,
+     "bis_z": 1815,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Offener Kamm",
+     "von_z": 1815,
+     "bis_z": 2268,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Querung unter dem Shiratake",
+     "von_z": 2268,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Ketten und Blockwerk zum Gipfel",
+     "von_z": 2490,
+     "bis_z": 2814,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/五竜岳",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4351"
+   ],
+   "offen": "Laut Quelle der kürzeste Weg, heute mit Seilbahn, früher von unten. Alter nicht gefunden, vor_1963 angenommen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/五竜岳 (遠見尾根)",
+    "Treffer der Websuche https://www.yamakei-online.com/yama-ya/detail.php?id=4351 (遠見尾根 五竜山荘)",
+    "Treffer der Websuche https://www.yamakei-online.com/yama-ya/detail.php?id=935 (遠見尾根 雪山)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_GORYU_DAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Tomi Rücken)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Station Alps Daira",
+     "lat": 36.6668,
+     "lon": 137.8085,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Jizo Kopf",
+     "lat": 36.6665,
+     "lon": 137.801,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Ko Tomi",
+     "lat": 36.6657,
+     "lon": 137.7885,
+     "z": 1576,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht O Tomi",
+     "lat": 36.6673,
+     "lon": 137.7725,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Nishi Tomi",
+     "lat": 36.667,
+     "lon": 137.764,
+     "z": 2268,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Berghütte Goryu",
+     "lat": 36.6668,
+     "lon": 137.7528,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65833,
+     "lon": 137.75278,
+     "z": 2814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skihang",
+     "von_z": 1345,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Auf und ab am Rücken bis Ko Tomi",
+     "von_z": 1400,
+     "bis_z": 1576,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Bewaldeter Rücken",
+     "von_z": 1576,
+     "bis_z": 1815,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Offener Kamm",
+     "von_z": 1815,
+     "bis_z": 2268,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Querung unter dem Shiratake",
+     "von_z": 2268,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Ketten und Blockwerk zum Gipfel",
+     "von_z": 2490,
+     "bis_z": 2814,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/五竜岳"
+   ],
+   "offen": "Gleiche Linie wie über den Tomi Rücken. Als leichtester eingeschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/五竜岳 (五竜岳 最短コース)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_GORYU_DAKE_TOMI"
+  },
+  {
+   "id": "MM_NEU_GORYU_DAKE_ABSTIEG",
+   "name": "Abstieg über den Tomi Rücken",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Station Alps Daira",
+     "lat": 36.6668,
+     "lon": 137.8085,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Jizo Kopf",
+     "lat": 36.6665,
+     "lon": 137.801,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Ko Tomi",
+     "lat": 36.6657,
+     "lon": 137.7885,
+     "z": 1576,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg O Tomi",
+     "lat": 36.6673,
+     "lon": 137.7725,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Nishi Tomi",
+     "lat": 36.667,
+     "lon": 137.764,
+     "z": 2268,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Berghütte Goryu",
+     "lat": 36.6668,
+     "lon": 137.7528,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65833,
+     "lon": 137.75278,
+     "z": 2814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skihang",
+     "von_z": 1345,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Auf und ab am Rücken bis Ko Tomi",
+     "von_z": 1400,
+     "bis_z": 1576,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Bewaldeter Rücken",
+     "von_z": 1576,
+     "bis_z": 1815,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Offener Kamm",
+     "von_z": 1815,
+     "bis_z": 2268,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Querung unter dem Shiratake",
+     "von_z": 2268,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Ketten und Blockwerk zum Gipfel",
+     "von_z": 2490,
+     "bis_z": 2814,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/五竜岳"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/五竜岳 (遠見尾根 下山)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_GORYU_DAKE_TOMI"
+  },
+  {
+   "id": "ROUTE_MX_GORYU_DAKE_1908_HISTORIC_ASCENT_TRAVERSE",
+   "name": "Gratweg von Norden, Begehung 1908 (後立山縦走)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1908,
+   "erstbegeher": [
+    "三枝威之助"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nordgrat Hütte am Karamatsu",
+     "lat": 36.6868,
+     "lon": 137.7582,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Sattel Daikoku",
+     "lat": 36.678,
+     "lon": 137.7528,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Berghütte Goryu",
+     "lat": 36.6668,
+     "lon": 137.7528,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65833,
+     "lon": 137.75278,
+     "z": 2814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratweg über den Daikoku, Ketten",
+     "von_z": 2620,
+     "bis_z": 2118,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Kamm über den Shiratake",
+     "von_z": 2118,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2490,
+     "bis_z": 2814,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/五竜岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=121656"
+   ],
+   "offen": "Im Juli 1908 kam 三枝威之助 auf dem langen Grat vom Shirouma zum Kashimayari, erste belegte Besteigung. Hier nur der Teil ab der Hütte am Karamatsu. Der Grat geht runter und wieder hinauf. 1931 im März erste Schneebegehung von Toyama her durch 堀田弥一, Weg nicht belegt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/五竜岳 (三枝威之助 1908 縦走)",
+    "Websuche: 三枝威之助 1908年 白馬岳 鹿島槍 後立山縦走 五竜岳 記録",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=121656 (唐松岳から五竜岳)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_GORYU_DAKE_HAPPO",
+   "name": "Über den Happo Grat und Karamatsu (八方尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Happo Happo Teichhütte",
+     "lat": 36.6975,
+     "lon": 137.797,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Happo Kamm Maruyama",
+     "lat": 36.6925,
+     "lon": 137.775,
+     "z": 2238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Happo Hütte Karamatsu",
+     "lat": 36.6868,
+     "lon": 137.7582,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Happo Sattel Daikoku",
+     "lat": 36.678,
+     "lon": 137.7528,
+     "z": 2118,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Happo Berghütte Goryu",
+     "lat": 36.6668,
+     "lon": 137.7528,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65833,
+     "lon": 137.75278,
+     "z": 2814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Rücken an den Teichen",
+     "von_z": 1815,
+     "bis_z": 2238,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Steilerer Kamm",
+     "von_z": 2238,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Gratweg über den Daikoku, Ketten",
+     "von_z": 2620,
+     "bis_z": 2118,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Kamm über den Shiratake",
+     "von_z": 2118,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2490,
+     "bis_z": 2814,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/五竜岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=121656"
+   ],
+   "offen": "Alter nicht gefunden, vor_1963 angenommen. Der Weg geht hinter dem Karamatsu runter und wieder hinauf. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/五竜岳 (八方尾根 唐松岳 五竜岳)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=121656 (八方尾根から五竜岳)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_GORYU_DAKE_YATSUMINE",
+   "name": "Von Süden über die Yatsumine Scharte (八峰キレット)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kiretto Kiretto Hütte",
+     "lat": 36.6382,
+     "lon": 137.7485,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Kuchinosawa Sattel",
+     "lat": 36.6455,
+     "lon": 137.751,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Nordgratkopf",
+     "lat": 36.65,
+     "lon": 137.752,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Zacke G vier",
+     "lat": 36.655,
+     "lon": 137.7525,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65833,
+     "lon": 137.75278,
+     "z": 2814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ketten aus der Scharte",
+     "von_z": 2470,
+     "bis_z": 2480,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Zackengrat",
+     "von_z": 2480,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Aufschwung zu den Zacken",
+     "von_z": 2560,
+     "bis_z": 2680,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    },
+    {
+     "name": "Felsstufen zum Gipfel",
+     "von_z": 2680,
+     "bis_z": 2814,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/五竜岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/五竜岳"
+   ],
+   "offen": "Gratweg vom Kashimayari her, laut Quelle der schwerste Teil der Kette. Alter nicht gefunden, vor_1963 angenommen. Höhen und Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/五竜岳 (八峰キレット 五竜岳)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=320372 (五竜岳から鹿島槍ヶ岳 縦走)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Die Winterrouten der Ostwand (z. B. G2 Mittelgrat) sind nicht belegt: die Suche dazu brachte keinen Bericht."
+}

@@ -1,0 +1,1124 @@
+{
+ "ziel": "NEU|Hida-Gebirge|Shirouma-dake",
+ "name": "Shirouma-dake",
+ "hoehe": 2932,
+ "lat": 36.75861,
+ "lon": 137.75861,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Shirouma-dake",
+   "lat": 36.75861,
+   "lon": 137.75861,
+   "z": 2932,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+  },
+  {
+   "art": "huette",
+   "name": "Hakuba Sanso",
+   "lat": 36.7562,
+   "lon": 137.7593,
+   "z": 2771,
+   "genau": "geschätzt",
+   "baujahr": 1907,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+  },
+  {
+   "art": "huette",
+   "name": "Hütte Hakubajiri",
+   "lat": 36.7512,
+   "lon": 137.7925,
+   "z": 1468,
+   "genau": "geschätzt",
+   "baujahr": 1908,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+  },
+  {
+   "art": "huette",
+   "name": "Gipfelunterkunft (頂上宿舎)",
+   "lat": 36.753,
+   "lon": 137.7615,
+   "z": 2450,
+   "genau": "geschätzt",
+   "baujahr": 1932,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_DAISEKKEI",
+   "name": "Über das große Schneefeld (白馬大雪渓)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1898,
+   "erstbegeher": [
+    "河野齢蔵",
+    "岡田邦松",
+    "吉沢秀吉"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Schneefeld",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schneefeld Sarukura",
+     "lat": 36.7389,
+     "lon": 137.8145,
+     "z": 1097,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld Schneefeldhütte Hakubajiri",
+     "lat": 36.7512,
+     "lon": 137.7925,
+     "z": 1468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld Rücken Negibira",
+     "lat": 36.7578,
+     "lon": 137.774,
+     "z": 2096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld obere Hütte",
+     "lat": 36.753,
+     "lon": 137.7615,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld Hütte Hakuba Sanso",
+     "lat": 36.7562,
+     "lon": 137.7593,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forstweg und Steig",
+     "von_z": 1097,
+     "bis_z": 1468,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Langes Schneefeld",
+     "von_z": 1468,
+     "bis_z": 2096,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Steile Hänge über Negibira",
+     "von_z": 2096,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Weg zur Gipfelhütte",
+     "von_z": 2450,
+     "bis_z": 2771,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Breiter Rücken zum Gipfel",
+     "von_z": 2771,
+     "bis_z": 2932,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/白馬岳",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=736"
+   ],
+   "offen": "1898 von 河野齢蔵, 岡田邦松 und 吉沢秀吉 auf diesem Weg begangen. Punkte nach Gelände geschätzt. Steinschlag auf dem Schneefeld.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/白馬岳 (白馬大雪渓)",
+    "Treffer der Websuche https://www.yamakei-online.com/yama-ya/detail.php?id=736 (白馬大雪渓)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=197401 (大雪渓から白馬岳)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über das Schneefeld)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Leicht Sarukura",
+     "lat": 36.7389,
+     "lon": 137.8145,
+     "z": 1097,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Schneefeldhütte Hakubajiri",
+     "lat": 36.7512,
+     "lon": 137.7925,
+     "z": 1468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Rücken Negibira",
+     "lat": 36.7578,
+     "lon": 137.774,
+     "z": 2096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht obere Hütte",
+     "lat": 36.753,
+     "lon": 137.7615,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Hütte Hakuba Sanso",
+     "lat": 36.7562,
+     "lon": 137.7593,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forstweg und Steig",
+     "von_z": 1097,
+     "bis_z": 1468,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Langes Schneefeld",
+     "von_z": 1468,
+     "bis_z": 2096,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Steile Hänge über Negibira",
+     "von_z": 2096,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Weg zur Gipfelhütte",
+     "von_z": 2450,
+     "bis_z": 2771,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Breiter Rücken zum Gipfel",
+     "von_z": 2771,
+     "bis_z": 2932,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/白馬岳"
+   ],
+   "offen": "Gleiche Linie wie der Weg über das Schneefeld, laut Quelle der meistbegangene. Die Einschätzung als leichtester ist angenommen.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/白馬岳 (猿倉から白馬岳)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_SHIROUMA_DAKE_DAISEKKEI"
+  },
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_ABSTIEG",
+   "name": "Abstieg über das große Schneefeld",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Sarukura",
+     "lat": 36.7389,
+     "lon": 137.8145,
+     "z": 1097,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Schneefeldhütte Hakubajiri",
+     "lat": 36.7512,
+     "lon": 137.7925,
+     "z": 1468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Rücken Negibira",
+     "lat": 36.7578,
+     "lon": 137.774,
+     "z": 2096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg obere Hütte",
+     "lat": 36.753,
+     "lon": 137.7615,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Hütte Hakuba Sanso",
+     "lat": 36.7562,
+     "lon": 137.7593,
+     "z": 2771,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forstweg und Steig",
+     "von_z": 1097,
+     "bis_z": 1468,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Langes Schneefeld",
+     "von_z": 1468,
+     "bis_z": 2096,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Steile Hänge über Negibira",
+     "von_z": 2096,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Weg zur Gipfelhütte",
+     "von_z": 2450,
+     "bis_z": 2771,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Breiter Rücken zum Gipfel",
+     "von_z": 2771,
+     "bis_z": 2932,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/白馬岳"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/白馬岳 (大雪渓下山)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_SHIROUMA_DAKE_DAISEKKEI"
+  },
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_RENGE",
+   "name": "Von Renge Onsen über den Oike See (蓮華温泉ルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "erstbegeher": [
+    "Walter Weston"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Renge Bad Renge",
+     "lat": 36.801,
+     "lon": 137.7975,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Renge See Hakuba Oike",
+     "lat": 36.7895,
+     "lon": 137.807,
+     "z": 2262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Renge Gipfel Korenge",
+     "lat": 36.7725,
+     "lon": 137.779,
+     "z": 2688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Renge Dreiländereck",
+     "lat": 36.7662,
+     "lon": 137.7615,
+     "z": 2739,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zum See",
+     "von_z": 1887,
+     "bis_z": 2262,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Rücken über Korenge",
+     "von_z": 2262,
+     "bis_z": 2688,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Kamm zum Dreiländereck",
+     "von_z": 2688,
+     "bis_z": 2739,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Gratweg zum Gipfel",
+     "von_z": 2739,
+     "bis_z": 2932,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/白馬岳"
+   ],
+   "offen": "1894 stieg Walter Weston von der Minenstraße bei Renge Onsen auf, genauer Weg nicht belegt. 1921 erste Winterbegehung mit Ski durch 笹川速雄 von hier. Der Weg fällt am Kamm kurz ab (runter). Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/白馬岳 (蓮華温泉 白馬大池 小蓮華山)",
+    "Treffer der Websuche https://yamap.com/activities/41935441 (蓮華温泉から白馬岳)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_TSUGAIKE",
+   "name": "Von Tsugaike über Norikura (栂池ルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tsugaike Moor Tsugaike",
+     "lat": 36.7925,
+     "lon": 137.85,
+     "z": 1752,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tsugaike Ebene Tengupara",
+     "lat": 36.7922,
+     "lon": 137.833,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tsugaike Gipfel Norikura",
+     "lat": 36.7895,
+     "lon": 137.817,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tsugaike See Oike",
+     "lat": 36.7895,
+     "lon": 137.807,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tsugaike Korenge",
+     "lat": 36.7725,
+     "lon": 137.779,
+     "z": 2688,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tsugaike Sankoku Sattelhöhe",
+     "lat": 36.7662,
+     "lon": 137.7615,
+     "z": 2739,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moorwiesen und Wald",
+     "von_z": 1752,
+     "bis_z": 1890,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Blockfeld am Norikura",
+     "von_z": 1890,
+     "bis_z": 2080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Kurz hinunter zum See",
+     "von_z": 2080,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Langer Rücken",
+     "von_z": 2400,
+     "bis_z": 2688,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Kamm",
+     "von_z": 2688,
+     "bis_z": 2739,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Gratweg zum Gipfel",
+     "von_z": 2739,
+     "bis_z": 2932,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/白馬岳"
+   ],
+   "offen": "Oberer Teil wie von Renge Onsen. Der Weg geht am See kurz runter. Alter des Wegs nicht gefunden, vor_1963 angenommen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/白馬岳 (栂池自然公園ルート)",
+    "Treffer der Websuche https://yamap.com/activities/39449376/images/537715060 (栂池から白馬岳)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_SHIMIZU",
+   "name": "Von Westen über den Shozu Grat (清水尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Shimizu Talgrund bei Keyakidaira",
+     "lat": 36.6962,
+     "lon": 137.6872,
+     "z": 834,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shimizu Rücken über Babadani",
+     "lat": 36.713,
+     "lon": 137.705,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shimizu Grat beim Berg Kaerazu",
+     "lat": 36.733,
+     "lon": 137.718,
+     "z": 1758,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shimizu Kuppe Shozu",
+     "lat": 36.752,
+     "lon": 137.732,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shimizu Asahi Kuppe",
+     "lat": 36.758,
+     "lon": 137.748,
+     "z": 2664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr langer steiler Waldrücken",
+     "von_z": 834,
+     "bis_z": 1610,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Offener Kamm",
+     "von_z": 1610,
+     "bis_z": 1758,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Weiter am Shozu vorbei",
+     "von_z": 1758,
+     "bis_z": 2270,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2270,
+     "bis_z": 2664,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/白馬岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/白馬岳",
+    "https://yamahack.com/5885"
+   ],
+   "offen": "Von Keyakidaira über das Bad Babadani. Baujahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/白馬岳 (清水尾根)",
+    "Treffer der Websuche https://yamahack.com/5885 (清水尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_SHIROUMA_DAKE_SHURYO",
+   "name": "Hauptgrat im Schnee (白馬岳主稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Schneegrat, ohne Gradangabe",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hauptgrat Hakubajiri Zustieg",
+     "lat": 36.7512,
+     "lon": 137.7925,
+     "z": 1468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat achter Kopf",
+     "lat": 36.7565,
+     "lon": 137.7815,
+     "z": 1653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat fünfter Kopf",
+     "lat": 36.7585,
+     "lon": 137.772,
+     "z": 2081,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat zweiter Kopf",
+     "lat": 36.7593,
+     "lon": 137.764,
+     "z": 2577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgrat Fuß der Gipfelwand",
+     "lat": 36.759,
+     "lon": 137.7593,
+     "z": 2872,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.75861,
+     "lon": 137.75861,
+     "z": 2932,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Aufschwung zum achten Kopf",
+     "von_z": 1468,
+     "bis_z": 1653,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/30969541"
+    },
+    {
+     "name": "Scharfer Schneegrat über die Köpfe",
+     "von_z": 1653,
+     "bis_z": 2081,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/30969541"
+    },
+    {
+     "name": "Messergrat und fast senkrechter Aufschwung zum zweiten Kopf",
+     "von_z": 2081,
+     "bis_z": 2577,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/30969541"
+    },
+    {
+     "name": "Wächte mit kurzer Stufe",
+     "von_z": 2577,
+     "bis_z": 2872,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/30969541"
+    },
+    {
+     "name": "Schneewand unter dem Gipfel, 60 m",
+     "von_z": 2872,
+     "bis_z": 2932,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/30969541"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/30969541",
+    "https://ja.wikipedia.org/wiki/白馬岳"
+   ],
+   "offen": "Klassischer Schneegrat im Frühjahr, endet mit einer 60 m Schneewand und dem Durchbruch durch die Wächte. Jahr und Erstbegeher nicht gefunden. Punkte und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamap.com/activities/30969541 (白馬岳主稜)",
+    "Websuche: 白馬岳主稜 残雪期 猿倉 8峰 山頂直下雪壁 記録"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Der Ostgrat zum Nachbarberg Shakushi (杓子尾根) führt nicht auf diesen Gipfel und fehlt deshalb. Weitere Winterrinnen der Ostseite sind nicht gefunden."
+}
