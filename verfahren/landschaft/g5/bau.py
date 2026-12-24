@@ -75,7 +75,7 @@ class Massiv:
         # Gletscher, Firn und Moraene (Gletscherumrisse aus dem Randolph Glacier Inventory, Firn ueber der Schneegrenze)
         s.eis=s.raster(np.load(s.A+'eis.npy',mmap_mode='r')).astype(bool) if os.path.exists(s.A+'eis.npy') else np.zeros(z.shape,bool);sg=K.get('schneegrenze',9999);t_=np.load(s.A+'turm.npz') if os.path.exists(s.A+'turm.npz') else None;s.turm_eis=s.raster(t_['eis']) if t_ is not None else np.zeros(z.shape,bool);s.pilz=s.raster(t_['pilz']) if t_ is not None else np.zeros(z.shape,bool);s.turm=s.raster(t_['fuss']) if t_ is not None else np.zeros(z.shape,bool)
         if s.eis.any() or (z>sg).any():
-            fels_im_eis=s.eis&(s.steil>60)&(hell<.3)&~s.turm_eis;bo[s.eis&(z<sg)&~fels_im_eis]=5;bo[s.eis&(z>=sg)&~fels_im_eis]=4;bo[(~s.eis)&(hell>.45)&(z>sg-200)&(s.steil<55)]=4
+            fels_im_eis=s.eis&(s.steil>60)&(hell<.3)&~s.turm_eis;bo[s.eis&(z<sg)&~fels_im_eis]=5;bo[s.eis&(z>=sg)&~fels_im_eis]=4;bo[(~s.eis)&(hell>.45)&(z>sg-200)&(s.steil<55)&(s.bild[...,2]>.92*s.bild[...,0] if s.bild is not None else True)]=4      # Schnee ist weiß oder bläulich, heller Granit in der Sonne gelblich (Badile)
             nahe=cv2.dilate(s.eis.astype('u1'),np.ones((2*int(150/res)+1,)*2,'u1'))>0;bo[(~s.eis)&(bo<=1)&(s.steil<35)&nahe&(z<sg+100)]=6;bo=cv2.medianBlur(bo,5)
         # Gefahren des ganzen Stuecks (gefahren.py) als Ausschnitt
         s.gf={}
@@ -672,6 +672,7 @@ class Massiv:
                     if r.get('verlauf')=='gelaende' and max(af,ae)<4 and F['steil'][f]>60:continue      # ein Weg ueber das Gelaende macht keine steile Wand leicht: ohne belegten Grad zaehlt die Schaetzung aus der Steilheit
                     if F['art'][f]!=2:      # Gehfeld in einem Abschnitt ab 3: der Wert des Abschnitts muss im Feld stehen (Nachtrag 17.12.2026)
                         if max(af,ae)<3 or F['art'][f]==3 or f in ortf or F['h_lager'][f]==1:continue
+                        if af<3 and (F['art'][f]==0 or (F['steil'][f]<30 and F['boden'][f] not in (4,5) and not F['gletscher'][f])):continue      # ein Eisabschnitt macht aus einem Wanderweg oder flachem Geröll im Zustieg kein Kletterfeld
                         F['art'][f]=2;s.geh_zu_klettern+=1
                         if F['boden'][f]==8:F['boden'][f]=0
                     e=(int(ae==0 and (F['gletscher'][f]>0 or F['boden'][f] in (4,5))),max(af,ae),rang.get(r.get('wichtig','C'),2),n_,a);fw[f]=min(fw.get(f,e),e,key=lambda e:e[:4])      # auf Gletscher und Firn zaehlt zuerst ein Abschnitt, der Eis nennt
@@ -1216,8 +1217,13 @@ class Massiv:
             az=(np.degrees(np.arctan2(-w['nor'][:,0],w['nor'][:,1]))%360)[None,:]+0*w['Z'];si=np.bincount(l,np.sin(np.radians(az[g])),nn);co=np.bincount(l,np.cos(np.radians(az[g])),nn);F['richtung'][sl]=np.round((np.degrees(np.arctan2(si,co))%360)/2)%180
             F['grat'][sl]=mit(w['grat'])>.5;F['gestein'][sl]=np.round(mit(w['gest']));F['fest'][sl]=np.round(mit(w['fest']));sm=mit(w['sm']);fo=mit(w['form']);stm=F['steil'][sl].astype('f4');stl=F['steil_leicht'][sl].astype('f4')
             v=mit(w['riss']);gf=np.select([v<.2,v<.52,v<.8],[2,3,4],5);gf=np.where(fo>2,np.maximum(gf-1,1),gf);gf=np.where(stl<52,2,gf);tief=fo>max(2.5,float(np.percentile(fo,85))) if nn else fo>2.5;gf=np.where(tief,np.minimum(gf,3),gf).astype('u1');      # Verschneidung ist nur, was deutlich tiefer liegt als der Rest der Wand: mindestens 2,5 m und das tiefste Siebtel der Felder
+            kalk=np.zeros(nn,bool);ka=[k_ for k_,q_ in enumerate(s.K['gestein'].get('gebiete') or [],1) if q_.get('bankung')]
+            if ka and s.nordgestein() is not None:      # Kalk und Dolomit: waagerechte Bankung statt senkrechter Risse (dolomit.py aus der Musterkarte Dolomiten), nur in den Gebieten mit bankung
+                kalk=mit(np.isin(s.nordgestein()[np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1)],ka))>.5
+                if kalk.any():
+                    import dolomit;saat_=int(s.K['nr']);bank=mit(rausch(w['Z']/24,w['sm']/260+w['wi'],saat_+17));gf=np.where(kalk,dolomit.griffe(stm,stl,bank,v,tief,F['steil_schwer'][sl].astype('f4')-stl),gf).astype('u1')
             F['art'][sl]=2;F['boden'][sl]=0;F['griffe'][sl]=gf;F['fels'][sl]=wert_fels(stm,gf)
-            F['baustein'][sl]=np.select([stm<55,tief,gf<=2,stm<70],[10,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(stm<=55)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
+            F['baustein'][sl]=np.select([stm<55,kalk&tief&(fo>5),tief,gf<=2,stm<70],[10,14,15,13,12],16);F['lager'][sl]=np.where((stl<45)&(stm<=55)&(F['flaeche'][sl]>120),2,np.where(stl<52,1,0))
             ry=np.clip(np.round(np.nan_to_num(w['Y'])/res).astype(int),0,s.ny-1);rx=np.clip(np.round(np.nan_to_num(w['X'])/res).astype(int),0,s.nx-1);rw=s.R[ry,rx];rl=mit(rw);F['stein'][sl]=rl;F['gefahr_stein'][sl]=np.digitize(rl,STEIN)
             s.eis_und_gefahr(F,off,nn,l,g,lambda n_:(s.eis if n_=='eis' else s.pilz if n_=='pilz' else s.nordgestein() if n_=='nordgestein' else s.gf[n_])[ry,rx] if not (n_=='nordgestein' and s.nordgestein() is None) else None,True)
             # echte Routen: Werte der Recherche auf die Felder der Kette
