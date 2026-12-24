@@ -70,3 +70,23 @@ FIX-3 und Schritt 4c sind angenommen, S6.3 kann beginnen.
 Was S4a noch nicht liefert (Entscheidungen, Fragen), bleibt mit Beispielwerten stehen und wird mit S5.1 angeschlossen. Bericht in `spiel/BERICHT_S6.md` ergänzen, danach warten.
 
 Frage aus FIX-3: Am Anfang steht „Tod endgültig“, wie vorgeschlagen.
+
+## Abnahme S6.3 (24.12.2026)
+
+Angenommen, 406 Prüfungen und alle Proben grün. Fragen: Spielstände bleibt einer, „West Germany“ und „East Germany“ bis 1990 ja, Fragen 1, 3 und 4 zu S6.3 so lassen, englische Routennamen kommen mit den Karten. Die Gesichter zur Auswahl macht der Betreuer mit dem Auftraggeber neu.
+
+## Nachtrag S6.4, die Seiten an das Spiel hängen (24.12.2026)
+
+Die Beispielwerte verschwinden Seite für Seite, dafür kommen die echten Werte aus dem Kern (`ISeitenwerte`). Am Ende spielt man eine ganze Tour vom Start bis zum Bericht.
+
+1. **Vor der Tour.** Ort, Zeit, Route, eigene Linie, Team, neuer Kletterer, weitere Teams, Packliste, Modus. Losgehen startet die echte Tour (S4a).
+2. **Routen dürfen in der Wand enden (P340).** Der Knopf „Not at the top yet“ sperrt nicht mehr. Stattdessen steht dort, dass die Route in der Wand endet, es keinen Gipfel gibt und man abseilt. Der Wert zeigt die Länge mit, eine neue Route mit 354 m am El Capitan ist nicht 630 wert.
+3. **Am Berg.** Szenen, Entscheidungen, Gespräche und „Only danger“ und „Skip to the end“ aus S5a, sobald sie da sind. Bis dahin die Ereignisse aus S4a in einfacher Form.
+4. **Expedition und Basislager** aus S4e, dazu Fernglas, Beobachten und Erkunden als Aktion für den Spieler.
+5. **Notfall** aus S4c, **andere Teams** auf Karte und Liste aus S4d.
+6. **Bericht** aus S4b mit dem, was wirklich passiert ist.
+7. **Everest** mit der echten Karte `massiv_01_everest`, das Standbild fällt weg. Karten kommen aus dem Kartenprojekt (`werkzeug/karten_holen.sh`). Sobald das läuft, sagt der Bericht Bescheid, dann verschwindet `massive/` aus diesem Projekt.
+8. **Laden.** Der Eiger braucht als erste Gegend 8,3 Sekunden, erlaubt sind 5. Messen, woran es liegt, und verbessern.
+9. **Probe.** Ein Programm spielt über die Oberfläche 200 ganze Touren mit zufälligen Entscheidungen, mit Speichern und Laden mittendrin. Kein Abbruch, keine Sackgasse, kein Beispielwert mehr.
+
+Reihenfolge nach dem, was in den Paketen schon fertig ist. Fehlt etwas aus S4c, S4d, S4e oder S5a, mit dem nächsten Punkt weitermachen und später zurückkommen. Fremde Ordner nur aufrufen, kleine Anschlüsse sofort hochladen.
