@@ -12,32 +12,27 @@
  "grenzen": null,
  "epsg": 32647,
  "hoehen": [
-  "nasa_hma",
   "copernicus"
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
- "schneegrenze": 5300,
+ "baumgrenze": 4000,
+ "schneegrenze": 4900,
  "hauptwind_grad": 270,
- "grenze_ring": {
-  "kern_m": 1500,
-  "schliessen_m": 3000,
-  "weit_m": 3000
- },
  "gestein": {
-  "standard": "Gneis",
-  "fest": 1,
+  "standard": "Kalk",
+  "fest": 2,
   "flaechen": []
  },
  "gipfel": [
   {
    "name": "Yulong Xueshan",
-   "lat": 27.09833,
-   "lon": 100.175,
+   "lat": 27.098545,
+   "lon": 100.175849,
    "z": 5596,
    "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_YULONG_XUESHAN",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 82 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -46,13 +41,257 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
+ "gras_bis": 4600,
+ "grenze_punkte": [
+  {
+   "name": "Jinsha Nord",
+   "lat": 27.12297,
+   "lon": 100.06245,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal Nord",
+   "lat": 27.11431,
+   "lon": 100.12996,
+   "art": "tal"
+  },
+  {
+   "name": "Nordscharte",
+   "lat": 27.11977,
+   "lon": 100.17945,
+   "art": "pass"
+  },
+  {
+   "name": "Osttal Nord",
+   "lat": 27.12178,
+   "lon": 100.20873,
+   "art": "tal"
+  },
+  {
+   "name": "Ganhaizi Nord",
+   "lat": 27.11976,
+   "lon": 100.23393,
+   "art": "tal"
+  },
+  {
+   "name": "Ganhaizi Süd",
+   "lat": 27.06563,
+   "lon": 100.23031,
+   "art": "tal"
+  },
+  {
+   "name": "Osttal Süd",
+   "lat": 27.06772,
+   "lon": 100.19706,
+   "art": "tal"
+  },
+  {
+   "name": "Südscharte",
+   "lat": 27.07156,
+   "lon": 100.16947,
+   "art": "pass"
+  },
+  {
+   "name": "Westtal Süd",
+   "lat": 27.06641,
+   "lon": 100.13755,
+   "art": "tal"
+  },
+  {
+   "name": "Jinsha Süd",
+   "lat": 27.05519,
+   "lon": 100.0719,
+   "art": "tal"
+  },
+  {
+   "name": "Jinsha Mitte",
+   "lat": 27.09136,
+   "lon": 100.06417,
+   "art": "tal"
+  }
  ],
- "hma_kacheln": [
-  690
- ],
- "luecke_glatt": []
+ "wegpunkte_berichtigt": {
+  "Vorgeschobenes Lager": [
+   27.1052,
+   100.1992,
+   4500
+  ],
+  "Gletscherlager (4877 m)": [
+   27.101715,
+   100.185363,
+   4877
+  ],
+  "Gletscherlager 1987": [
+   27.101715,
+   100.185363,
+   4877
+  ],
+  "Ausstieg auf den Nordgrat (5486 m)": [
+   27.1002,
+   100.1764,
+   5486
+  ],
+  "Sattel am Fuß des Nordgrats": [
+   27.1067,
+   100.1764,
+   5200
+  ],
+  "Höchster Punkt 1986 (etwa 5446 m)": [
+   27.1005,
+   100.1768,
+   5446
+  ],
+  "Fuß der Felsrinne": [
+   27.100719,
+   100.185756,
+   4950
+  ],
+  "Oberes Ende der Rinne": [
+   27.099,
+   100.1808,
+   5300
+  ]
+ },
+ "wegpunkte_neu": {
+  "ROUTE_YULONG_XUESHAN_SHANZIDOU_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager",
+     27.1052,
+     100.1992,
+     4513
+    ],
+    [
+     "Gletscher",
+     27.1043,
+     100.1915,
+     4699
+    ],
+    [
+     "Gletscherlager (4877 m)",
+     27.1019,
+     100.1856,
+     4860
+    ],
+    [
+     "Rinnen",
+     27.101,
+     100.18,
+     5263
+    ],
+    [
+     "Ausstieg auf den Nordgrat (5486 m)",
+     27.1002,
+     100.1764,
+     5474
+    ],
+    [
+     "Gipfel Shanzidou",
+     27.09859,
+     100.1759,
+     5592
+    ]
+   ],
+   "enden": [
+    4860,
+    5474
+   ]
+  },
+  "ROUTE_YULONG_XUESHAN_TECHNICAL_FACE_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager",
+     27.1052,
+     100.1992,
+     4513
+    ],
+    [
+     "Gletscherzunge",
+     27.1055,
+     100.193,
+     4655
+    ],
+    [
+     "Gletscher Mitte",
+     27.1058,
+     100.185,
+     4824
+    ],
+    [
+     "Unter dem Sattel",
+     27.1066,
+     100.18,
+     4968
+    ],
+    [
+     "Sattel am Fuß des Nordgrats",
+     27.1067,
+     100.1764,
+     5205
+    ],
+    [
+     "Grat 1",
+     27.104,
+     100.17676,
+     5291
+    ],
+    [
+     "Grat 2",
+     27.1018,
+     100.17724,
+     5376
+    ],
+    [
+     "Höchster Punkt 1986 (etwa 5446 m)",
+     27.1005,
+     100.1768,
+     5439
+    ]
+   ],
+   "enden": [
+    5205
+   ]
+  },
+  "MM_NEU_YULONG_XUESHAN_ROCK_GULLY_ATTEMPT": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager",
+     27.1052,
+     100.1992,
+     4513
+    ],
+    [
+     "Geröll am Gletscherrand",
+     27.103,
+     100.1935,
+     4649
+    ],
+    [
+     "Fuß der Felsrinne",
+     27.100719,
+     100.185756,
+     4953
+    ],
+    [
+     "Oberes Ende der Rinne",
+     27.099,
+     100.1808,
+     5312
+    ]
+   ],
+   "enden": [
+    4953
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Höhenlinien, Gletscherumriss und Beschreibung der Recherche. Ostseite mit dem Gletscher, Nordgrat vom Sattel zum Gipfel",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gestein Kalk nach der Recherche (Gipfelbereich), Festigkeit mittel ist geschätzt, eine geologische Karte wurde nicht benutzt.",
+  "Baumgrenze 4.000 m, Gras bis 4.600 m und Schneegrenze 4.900 m sind für 27 Grad Nord geschätzt.",
+  "Der Gipfel ist in den Höhen (Copernicus, 30 m) um 153 m zu niedrig und wurde auf 5.596 m gehoben. Die NASA hat am Berg nichts gemessen. Die Landkarte hat den Gipfel 85 m neben der gesetzten Stelle.",
+  "Grenze von Hand. Im Westen im Tal des Jangtse, im Osten am Fuß bei Ganhaizi, im Norden und Süden über die tiefsten Scharten des Kamms (rund 4.880 m und 4.550 m). Die Kette geht dort weiter, die Nachbargipfel im Norden und Süden gehören nicht zum Stück.",
+  "Alle Lagen der Routen sind nach Höhenlinien und Gletscherumriss geschätzt. Die Felsrinne ist nur erwähnt, ihre Linie ist angenommen (aus dem Gletscherbecken auf den Ostgrat)."
+ ]
 }
