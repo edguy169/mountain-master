@@ -63,10 +63,10 @@
    "erstbegeher": "Paul Grohmann mit Georg Samer und Gainer Jackl (10. September 1867)",
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
-   "grad_original": "II+",
-   "grad_uiaa": "II",
+   "grad_original": "III-",
+   "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -78,17 +78,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Riepenkar",
+     "name": "Abzweig unter dem Riepenkopf",
      "lat": 47.046,
      "lon": 11.672,
      "z": 2860,
      "genau": "geschätzt"
     },
     {
-     "name": "Schneegupf",
-     "lat": 47.051,
-     "lon": 11.663,
-     "z": 3250,
+     "name": "Ende der Felswand mit Eisenstiften",
+     "lat": 47.048,
+     "lon": 11.668,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand links vom markanten Turm",
+     "lat": 47.0522,
+     "lon": 11.6605,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Steilstufe",
+     "lat": 47.0524,
+     "lon": 11.6601,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
@@ -96,69 +110,103 @@
      "lat": 47.05316,
      "lon": 11.65799,
      "z": 3476,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig und Blöcke",
+     "name": "Markierter Wanderweg",
      "von_z": 2389,
      "bis_z": 2860,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Olperer"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     },
     {
-     "name": "Blockgelände und Firnfeld",
+     "name": "Blöcke und Felswand mit Eisenstiften",
      "von_z": 2860,
-     "bis_z": 3250,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Olperer"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     },
     {
-     "name": "Ausgesetzter Riepengrat",
-     "von_z": 3250,
-     "bis_z": 3476,
-     "baustein": "Felsgrat",
+     "name": "Schneegupf über Schnee oder am rechten Rand",
+     "von_z": 3050,
+     "bis_z": 3330,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
+    },
+    {
+     "name": "Zickzackrampe und steile Wand mit Bohrhaken",
+     "von_z": 3330,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Olperer"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/",
+     "laenge_m": 15
+    },
+    {
+     "name": "Leichterer oberer Grat mit einer glatten Stelle",
+     "von_z": 3350,
+     "bis_z": 3476,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/",
     "https://de.wikipedia.org/wiki/Olperer",
     "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Das Drahtseil an der Steilstufe wurde 2024 entfernt. Höhen über 2860 und Lage geschätzt",
    "gesucht": [
-    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege",
-    "Olperer Nordwand Eiswand Erstbegehung Südwestgrat Geraer Hütte Zsigmondy Nordgrat 1881",
-    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit"
+    "Olperer Südostgrat Riepengrat Olpererhütte Schneegupf Kletterstellen Beschreibung",
+    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit",
+    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -175,7 +223,7 @@
    "grad_original": "II+",
    "grad_uiaa": "II",
    "wert_fels": 3,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -187,17 +235,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Riepenkar",
+     "name": "Abzweig unter dem Riepenkopf",
      "lat": 47.046,
      "lon": 11.672,
      "z": 2860,
      "genau": "geschätzt"
     },
     {
-     "name": "Schneegupf",
-     "lat": 47.051,
-     "lon": 11.663,
-     "z": 3250,
+     "name": "Ende der Felswand mit Eisenstiften",
+     "lat": 47.048,
+     "lon": 11.668,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand links vom markanten Turm",
+     "lat": 47.0522,
+     "lon": 11.6605,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Steilstufe",
+     "lat": 47.0524,
+     "lon": 11.6601,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
@@ -205,72 +267,108 @@
      "lat": 47.05316,
      "lon": 11.65799,
      "z": 3476,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig und Blöcke",
+     "name": "Markierter Wanderweg",
      "von_z": 2389,
      "bis_z": 2860,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Olperer"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     },
     {
-     "name": "Blockgelände und Firnfeld",
+     "name": "Blöcke und Felswand mit Eisenstiften",
      "von_z": 2860,
-     "bis_z": 3250,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Olperer"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     },
     {
-     "name": "Ausgesetzter Riepengrat",
-     "von_z": 3250,
-     "bis_z": 3476,
-     "baustein": "Felsgrat",
+     "name": "Schneegupf über Schnee oder am rechten Rand",
+     "von_z": 3050,
+     "bis_z": 3330,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
+    },
+    {
+     "name": "Zickzackrampe und steile Wand mit Bohrhaken",
+     "von_z": 3330,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Olperer"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/",
+     "laenge_m": 15
+    },
+    {
+     "name": "Leichterer oberer Grat mit einer glatten Stelle",
+     "von_z": 3350,
+     "bis_z": 3476,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Olperer",
-    "https://en.wikipedia.org/wiki/Olperer"
+    "https://en.wikipedia.org/wiki/Olperer",
+    "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/",
+    "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
    "gesucht": [
-    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege",
-    "Olperer Nordwand Eiswand Erstbegehung Südwestgrat Geraer Hütte Zsigmondy Nordgrat 1881",
-    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit"
+    "Olperer Südostgrat Riepengrat Olpererhütte Schneegupf Kletterstellen Beschreibung",
+    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit",
+    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege"
    ],
    "vor_1963": true,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_OLPERER_RIEPENGRAT_SUDOSTGRAT"
   },
   {
    "id": "MM_NEU_OLPERER_ABSTIEG",
@@ -284,7 +382,7 @@
    "grad_original": "II+",
    "grad_uiaa": "II",
    "wert_fels": 3,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -296,17 +394,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Riepenkar",
+     "name": "Abzweig unter dem Riepenkopf",
      "lat": 47.046,
      "lon": 11.672,
      "z": 2860,
      "genau": "geschätzt"
     },
     {
-     "name": "Schneegupf",
-     "lat": 47.051,
-     "lon": 11.663,
-     "z": 3250,
+     "name": "Ende der Felswand mit Eisenstiften",
+     "lat": 47.048,
+     "lon": 11.668,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand links vom markanten Turm",
+     "lat": 47.0522,
+     "lon": 11.6605,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Steilstufe",
+     "lat": 47.0524,
+     "lon": 11.6601,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
@@ -314,69 +426,104 @@
      "lat": 47.05316,
      "lon": 11.65799,
      "z": 3476,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig und Blöcke",
+     "name": "Markierter Wanderweg",
      "von_z": 2389,
      "bis_z": 2860,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     },
     {
-     "name": "Blockgelände und Firnfeld",
+     "name": "Blöcke und Felswand mit Eisenstiften",
      "von_z": 2860,
-     "bis_z": 3250,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     },
     {
-     "name": "Ausgesetzter Riepengrat",
-     "von_z": 3250,
-     "bis_z": 3476,
-     "baustein": "Felsgrat",
+     "name": "Schneegupf über Schnee oder am rechten Rand",
+     "von_z": 3050,
+     "bis_z": 3330,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
+    },
+    {
+     "name": "Zickzackrampe und steile Wand mit Bohrhaken",
+     "von_z": 3330,
+     "bis_z": 3350,
+     "baustein": "Steile Wand",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/",
+     "laenge_m": 15
+    },
+    {
+     "name": "Leichterer oberer Grat mit einer glatten Stelle",
+     "von_z": 3350,
+     "bis_z": 3476,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d",
-    "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/"
+    "https://www.bergsteigen.com/touren/klettern/riepengrat-suedostgrat-olperer/",
+    "https://de.wikipedia.org/wiki/Olperer",
+    "https://en.wikipedia.org/wiki/Olperer"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege",
-    "Olperer Nordwand Eiswand Erstbegehung Südwestgrat Geraer Hütte Zsigmondy Nordgrat 1881",
-    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit"
+    "Olperer Südostgrat Riepengrat Olpererhütte Schneegupf Kletterstellen Beschreibung",
+    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit",
+    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_OLPERER_LEICHTESTER_WEG"
@@ -392,7 +539,7 @@
    "frei_bis_1962": true,
    "grad_original": "III-",
    "grad_uiaa": "III",
-   "wert_fels": 4,
+   "wert_fels": 3,
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
@@ -405,7 +552,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Olpererferner",
+     "name": "Beginn des Olpererferners",
      "lat": 47.058,
      "lon": 11.645,
      "z": 2900,
@@ -415,14 +562,21 @@
      "name": "Wildlahnerscharte",
      "lat": 47.0575,
      "lon": 11.6565,
-     "z": 3220,
+     "z": 3230,
      "genau": "geschätzt"
     },
     {
-     "name": "Schlüsselstelle am Nordgrat",
+     "name": "Fuß der Schlüsselstelle",
      "lat": 47.055,
      "lon": 11.6575,
-     "z": 3350,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Schlüsselstelle",
+     "lat": 47.0547,
+     "lon": 11.6576,
+     "z": 3405,
      "genau": "geschätzt"
     },
     {
@@ -430,85 +584,102 @@
      "lat": 47.05316,
      "lon": 11.65799,
      "z": 3476,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Weglos über Wiesen und Moräne",
      "von_z": 2324,
      "bis_z": 2900,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
     },
     {
-     "name": "Gletscher",
+     "name": "Gletscher und Firnflanke zur Scharte",
      "von_z": 2900,
-     "bis_z": 3220,
-     "baustein": "Flacher Gletscher",
-     "fels": 1,
+     "bis_z": 3230,
+     "baustein": "Firnhang",
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "steil_grad": 40,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
     },
     {
-     "name": "Grat unten",
-     "von_z": 3220,
-     "bis_z": 3350,
+     "name": "Granitgrat mit Trittbügeln, ein Aufschwung rechts umgangen",
+     "von_z": 3230,
+     "bis_z": 3390,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
-    },
-    {
-     "name": "Kleiner Überhang und Gipfelgrat",
-     "von_z": 3350,
-     "bis_z": 3476,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 3,
-     "fest": "normal",
+     "haken": 4,
+     "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
+    },
+    {
+     "name": "Leicht überhängender Aufschwung mit Stahlbügeln",
+     "von_z": 3390,
+     "bis_z": 3405,
+     "baustein": "Dach und Überhang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d"
+    },
+    {
+     "name": "Klemmblock rechts und Blockgelände",
+     "von_z": 3405,
+     "bis_z": 3476,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bergsteigen.com/touren/klettern/olperer-ueberschreitung"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpenverein.de/artikel/klassiker-olperer-nordgrat_e7a5852f-47cd-4eaa-b5fc-39b71155771d",
+    "https://bergsteigen.com/touren/klettern/olperer-ueberschreitung",
     "https://www.bergsteigen.com/touren/klettern/olperer-nordgrat/"
    ],
-   "offen": "Jahr nach Alpenvereinsbericht, erste Begehung im Abstieg. Punkte geschätzt",
+   "offen": "Jahr nach Alpenvereinsbericht, erste Begehung im Abstieg. Ohne die Stahlbügel wäre es nach Quelle deutlich schwerer. Lage der Punkte geschätzt",
    "gesucht": [
-    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege",
-    "Olperer Nordwand Eiswand Erstbegehung Südwestgrat Geraer Hütte Zsigmondy Nordgrat 1881",
-    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit"
+    "Olperer Nordgrat Geraer Hütte Wildlahnerscharte Schlüsselstelle Überhang Seillängen",
+    "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit",
+    "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
