@@ -85,8 +85,26 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
- "leichteste_frei_grund": {},
+ "leichteste_frei": {
+  "Mont Pelvoux, Westwand": 3,
+  "Barre des Écrins, Südostwand": 5,
+  "Dôme de Neige des Écrins, Südwestwand 2": 3,
+  "Barre des Écrins, Nordwand 3": 4,
+  "e06a122": 5,
+  "La Meije, Südwestwand 2": 5,
+  "e07a061": 4,
+  "e07a076": 4
+ },
+ "leichteste_frei_grund": {
+  "Mont Pelvoux, Westwand": "Die Route „Nordgrat de la Momie“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Barre des Écrins, Südostwand": "Die Routen „Couloir Coolidge, direkte Nordwand“, „Kleine Überschreitung von der Brèche des Écrins“, „Barre Noire Couloir und Ostgrat“, „Arête Rouge“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "Dôme de Neige des Écrins, Südwestwand 2": "Die Routen „Kleine Überschreitung über die Südseite der Brèche Lory“, „Normalweg über Nordhang und Westgrat“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "Barre des Écrins, Nordwand 3": "Die Route „Barre Noire Couloir und Ostgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a122": "Die Route „Visite Obligatoire“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "La Meije, Südwestwand 2": "Die Routen „Überschreitung der Grate von Ost nach West“, „Nordwand der Meije Orientale, Voie Biju-Duval“, „Nordwand der Grate (Face N des Arêtes)“, „Südwand, Voie Mayer-Dibona“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e07a061": "Die Route „Südwand, Voie Mayer-Dibona“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e07a076": "Die Route „Nordwand der Grate (Face N des Arêtes)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
  "kasten_rand": [
   0.13,
   0.16,
@@ -95,6 +113,65 @@
  ],
  "grenze_prom": 400,
  "hoehen_hinweis": "Höhen: IGN (LiDAR HD, RGE ALTI), Licence Ouverte Etalab 2.0",
+ "wegpunkte_grund": "Die Lage der Wegpunkte ist nach dem Höhenmodell, den Namen der Landkarte und der Beschreibung neu gesetzt, die geschätzten Koordinaten der Recherche lagen teils mehrere hundert Meter daneben.",
+ "orte_korrektur": {
+  "Balmes de François Blanc": {
+   "lat": 44.915845,
+   "lon": 6.380614,
+   "z": 2445
+  },
+  "Refuge du Soreiller": {
+   "lat": 44.960558,
+   "lon": 6.243786,
+   "z": 2719
+  },
+  "Refuge du Sélé": {
+   "lat": 44.873428,
+   "lon": 6.39044,
+   "z": 2511
+  },
+  "Refuge Temple Écrins": {
+   "lat": 44.904388,
+   "lon": 6.332519,
+   "z": 2410
+  },
+  "Refuge des Écrins": {
+   "lat": 44.947348,
+   "lon": 6.383173,
+   "z": 3170
+  },
+  "Refuge de la Pilatte": {
+   "lat": 44.870003,
+   "lon": 6.331868,
+   "z": 2577
+  },
+  "Refuge du Pelvoux": {
+   "lat": 44.882666,
+   "lon": 6.405545,
+   "z": 2700
+  },
+  "Refuge du Promontoire": {
+   "lat": 44.998485,
+   "lon": 6.303388,
+   "z": 3092
+  },
+  "Refuge de l'Aigle": {
+   "lat": 45.011246,
+   "lon": 6.324616,
+   "z": 3440
+  }
+ },
+ "leichteste_frei_netz": {
+  "e02a027": 3,
+  "e04a000": 5,
+  "e04a019": 3,
+  "e04a052": 4,
+  "e06a122": 5,
+  "e07a000": 5,
+  "e07a061": 4,
+  "e07a076": 4
+ },
+ "stein_nur_beschrieben": true,
  "wegpunkte_neu": {
   "MM_NEU_AIGUILLE_DIBONA_ARETE_NORD": {
    "punkte": [
@@ -666,9 +743,9 @@
    "punkte": [
     [
      "Glacier Noir unter der Ailefroide",
-     44.896179,
-     6.363143,
-     2920
+     44.894943,
+     6.364213,
+     2924
     ],
     [
      "Randkluft Nordwand Fourastier",
@@ -794,9 +871,9 @@
    "punkte": [
     [
      "Glacier Noir unter der Ailefroide",
-     44.896179,
-     6.363143,
-     2920
+     44.894719,
+     6.362323,
+     2967
     ],
     [
      "Punkt auf 3111 m",
@@ -3014,10 +3091,16 @@
      3966
     ],
     [
-     "Punkt auf 3913 m",
-     45.004033,
-     6.313405,
-     3913
+     "Punkt auf 3917 m",
+     45.003949,
+     6.314069,
+     3917
+    ],
+    [
+     "Punkt auf 3902 m",
+     45.004144,
+     6.313527,
+     3902
     ],
     [
      "Punkt auf 3929 m",
@@ -3054,7 +3137,7 @@
     3833,
     3921,
     3966,
-    3913,
+    3917,
     3898,
     3870,
     3910
@@ -4064,54 +4147,6 @@
    "enden": [
     3391
    ]
-  }
- },
- "wegpunkte_grund": "Die Lage der Wegpunkte ist nach dem Höhenmodell, den Namen der Landkarte und der Beschreibung neu gesetzt, die geschätzten Koordinaten der Recherche lagen teils mehrere hundert Meter daneben.",
- "orte_korrektur": {
-  "Balmes de François Blanc": {
-   "lat": 44.915845,
-   "lon": 6.380614,
-   "z": 2445
-  },
-  "Refuge du Soreiller": {
-   "lat": 44.960558,
-   "lon": 6.243786,
-   "z": 2719
-  },
-  "Refuge du Sélé": {
-   "lat": 44.873428,
-   "lon": 6.39044,
-   "z": 2511
-  },
-  "Refuge Temple Écrins": {
-   "lat": 44.904388,
-   "lon": 6.332519,
-   "z": 2410
-  },
-  "Refuge des Écrins": {
-   "lat": 44.947348,
-   "lon": 6.383173,
-   "z": 3170
-  },
-  "Refuge de la Pilatte": {
-   "lat": 44.870003,
-   "lon": 6.331868,
-   "z": 2577
-  },
-  "Refuge du Pelvoux": {
-   "lat": 44.882666,
-   "lon": 6.405545,
-   "z": 2700
-  },
-  "Refuge du Promontoire": {
-   "lat": 44.998485,
-   "lon": 6.303388,
-   "z": 3092
-  },
-  "Refuge de l'Aigle": {
-   "lat": 45.011246,
-   "lon": 6.324616,
-   "z": 3440
   }
  }
 }

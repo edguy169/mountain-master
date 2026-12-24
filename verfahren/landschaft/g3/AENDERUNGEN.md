@@ -25,3 +25,7 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). Nicht kop
 | `routenbericht.py` (neu) | Je Route Felder, Länge, Höhe und Gefahren auf einen Blick | Gefahren gegen die Wirklichkeit prüfen | ja |
 | `nachbar_eintragen.py` (neu) | Trägt im fertigen Nachbarn die Felder des neuen Stücks in `rand.bin` und `rand.json` ein, sonst ändert sich dort nichts | der Eiger kennt jetzt die Blüemlisalp | ja |
 | `veroeffentlichen.py` (neu) | Legt eine fertige Karte ins Kartenprojekt, nur wenn beide Prüfungen ja sagen | | ja |
+| `laden.py`, `bau.py` | `stein_nur_beschrieben` in der Konfig (Écrins und Gran Paradiso). Steinschlag aus der Recherche zählt nur, wo der Fels brüchig heißt oder die Stelle eine Rinne ist (Stufe 2, bei sehr brüchigem Fels 3), sonst gilt die Rechnung aus dem Gelände. Beschriebene Lawinenstellen und Eisbrüche Stufe 2, Lawinenkegel 3 | dort steht bei fast jedem Felsabschnitt „Steinschlag, markant“ als Vorgabe. Der Normalweg der Meije und die Dibona lagen damit von unten bis oben in der höchsten Stufe | ja, für alle Recherchen mit dieser Vorgabe |
+| `quellen.py`, `loecher` | Einzelne Fehlstellen der Laserdaten in ebener Umgebung werden gefüllt | im Stausee Chambon stand ein 245 m tiefes Loch | ja |
+| `nebengipfel.py` | Der Name gilt bis 250 m Entfernung, wenn die Höhe auf 10 m passt. Reine Zahlen sind kein Name | der Ciarforon hieß „Punkt 3.643“ | ja |
+| `bilder.py`, `strahl.c` (neu) | Übersicht, Ansicht in 3D und Wand von vorn mit Routen aus den gespeicherten Daten | Bilder für den Bericht | ja |

@@ -47,3 +47,17 @@ def hoehen(K,B,ziel,form,res):
         a=QUELLE[n](B,K['epsg'],ziel,form,res);print(n,'deckt',round(float(np.isfinite(a).mean())*100,1),'%',flush=True);z=a if z is None else verbinden(z,a,res,n)
         if not np.isnan(z).any():break
     return z
+def loecher(z,tief=30.):
+    """Einzelne Fehlstellen der Laserdaten in ebener Umgebung fuellen (ein Echo tief unter dem Spiegel eines Sees). Nur wo der Ring darum auf 3 m eben ist, echte Schluchten bleiben"""
+    from scipy import ndimage as ndi
+    n=0
+    for i in range(0,z.shape[0],1500):
+        a0=max(0,i-20);a=np.array(z[a0:i+1520]);tr=ndi.grey_closing(a,(9,9))-a;l,_=ndi.label(tr>3,np.ones((3,3)))
+        for k,s in enumerate(ndi.find_objects(l),1):
+            m=l[s]==k
+            if tr[s][m].max()<tief or max(m.shape)>9:continue
+            y0,x0=max(0,s[0].start-3),max(0,s[1].start-3);b=a[y0:s[0].stop+3,x0:s[1].stop+3];r=l[y0:s[0].stop+3,x0:s[1].stop+3]!=k
+            if b[r].max()-b[r].min()>3:continue
+            b[~r]=np.median(b[r]);n+=1;print('Loch gefuellt bei Zeile',a0+s[0].start,'Spalte',s[1].start,'Hoehe jetzt',round(float(np.median(b[r]))),flush=True)
+        z[a0:i+1520]=a
+    return n

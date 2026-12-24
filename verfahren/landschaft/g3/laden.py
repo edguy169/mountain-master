@@ -30,6 +30,15 @@ def berichtigt(K,L):
                 else:
                     p=next(p for p in r['wegpunkte'] if p['name']==k['name']);p.update({a:k[a] for a in ('lat','lon','z') if a in k});p['genau']='geschätzt'
                 r['offen']=((r.get('offen') or '')+' '+k['grund']).strip()
+            if K.get('stein_nur_beschrieben'):      # die Recherche setzt Steinschlag ueberall als Vorgabe: hoch nur, wo der Fels bruechig heisst oder die Stelle eine Rinne ist, sonst zaehlt die Rechnung aus dem Gelaende
+                import re
+                for a in r['abschnitte']:
+                    if a.get('gefahr')=='stein':
+                        if a.get('fest')=='sehr brüchig' or re.search('teinschlag|schlechtem Fels|morsch',a['name']):a['gefahr_stufe']=3
+                        elif a.get('fest')=='brüchig' or re.search('brüchig|lose|Schutt|Couloir|Rinne|chlucht',a['name']):a['gefahr_stufe']=2
+                        else:a['gefahr']=None
+                    elif a.get('gefahr')=='lawine':a['gefahr_stufe']=3 if 'Lawinenkegel' in a['name'] else 2
+                    elif a.get('gefahr')=='serac':a['gefahr_stufe']=2
             for k in K.get('abschnitt_korrektur',{}).get(r['id'],[]):
                 a=next(a for a in r['abschnitte'] if a['name']==k['name']);a.update({q:v for q,v in k.items() if q not in ('name','grund')});r['offen']=((r.get('offen') or '')+' '+k['grund']).strip()
             for q,v in K.get('routen_korrektur',{}).get(r['id'],{}).items():
@@ -107,7 +116,7 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
             N=nachbar.lesen(sn,list(ziel)[:6],form,K['epsg'],('gebiet','z'))
             if N is None:continue
             g=N['gebiet']&np.isfinite(N['z']);d_=np.abs(z[g]-N['z'][g]);rd=g&ndi.binary_dilation(~N['gebiet'],iterations=2)&(np.load(A+'dom.npy')>0);print('Höhen des Nachbarn',sn,'übernommen, Punkte',int(g.sum()),'Unterschied vorher im Mittel und höchstens',round(float(d_.mean()),2),round(float(d_.max()),2),'am Rand',round(float(np.abs(z[rd]-N['z'][rd]).mean()),2) if rd.any() else None,flush=True);z[g]=N['z'][g]
-        np.save(A+'z.npy',z.astype('f4'));print('Höhen',z.shape,float(z.min()),float(z.max()),flush=True);del z
+        import quellen;quellen.loecher(z);np.save(A+'z.npy',z.astype('f4'));print('Höhen',z.shape,float(z.min()),float(z.max()),flush=True);del z
     if 'eis' in was and K.get('rgi') and not os.path.exists(A+'eis.npy'):
         e=d.gletscher(*B,K['epsg'],ziel,form,K['rgi']);np.save(A+'eis.npy',e);print('Gletscher km²',round(float(e.sum())*res*res/1e6,1),flush=True)
     if 'bild' in was and not os.path.exists(A+'bild.npy'):

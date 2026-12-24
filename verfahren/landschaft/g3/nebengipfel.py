@@ -23,7 +23,7 @@ def finden(z,res,gebiet,namen,haupt):
         if kand:hz[max(kand,key=lambda q:zz.ravel()[q])]=i_
         else:      # kein eigener Gipfel im Raster (Hoechster des Ausschnitts oder flache Kuppe): die Zelle selbst
             hz[min(h-1,int(y/res)//k)*w+min(w-1,int(x/res)//k)]=i_
-    frei=list(namen);ha=np.array([[x,y] for x,y,_,_ in haupt]) if haupt else np.zeros((0,2))
+    frei=[n_ for n_ in namen if not str(n_[2]).replace('.','').strip().isdigit()];ha=np.array([[x,y] for x,y,_,_ in haupt]) if haupt else np.zeros((0,2))
     zh={i_:float(zz.ravel()[q]) for q,i_ in hz.items()};hh=np.array([zh.get(i_,0.) for _,_,i_,_ in haupt])
     for q in c.tolist():
         if q in hz:continue
@@ -34,6 +34,12 @@ def finden(z,res,gebiet,namen,haupt):
         if frei:
             d=[(nx_-x)**2+(ny_-y)**2 for nx_,ny_,_,_ in frei];m=int(np.argmin(d))
             if d[m]<=NAME_M**2:nm=frei.pop(m)
+            else:      # flache Kuppen: der Name steht bis 250 m daneben, wenn die Hoehe der Landkarte auf 10 m passt
+                def passt(n_):
+                    try:return abs(float(str(n_[3]).replace(',','.'))-float(z[i,j]))<=10
+                    except (TypeError,ValueError):return False
+                w=[k for k in np.argsort(d)[:5] if d[k]<=250**2 and passt(frei[k])]
+                if w:nm=frei.pop(int(w[0]))
         if nm is None and pr[q]<OHNE_NAME:continue
         von=None
         if len(ha):von=haupt[int(np.argmin((ha[:,0]-x)**2+(ha[:,1]-y)**2))][2]      # gehoert zum naechstgelegenen Ziel

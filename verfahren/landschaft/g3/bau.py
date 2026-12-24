@@ -667,12 +667,15 @@ class Massiv:
                 b=int(F['baustein'][f]);F['fels'][f]=wf;F['eis'][f]=we;eisb=F['boden'][f] in (4,5)
                 if a.get('fest') in FEST:F['fest'][f]=FEST.index(a['fest']);F['h_fest'][f]=1
                 if a.get('gefahr')=='lawine':      # bekannte Lawinenstelle (REGELN Abschnitt 4 und 8, Punkt 4): mindestens ein Hang von oben, markant schon bei ruhiger Lage
-                    lv=3 if a.get('markant') else 2
+                    lv=a.get('gefahr_stufe') or (3 if a.get('markant') else 2)
                     for q in range(1 if lv==3 else 2,5):F['law_%d'%q][f]=max(int(F['law_%d'%q][f]),1)
                     if F['gefahr_law'][f]<lv:F['gefahr_law'][f]=lv
                 if a.get('gefahr')=='stein':      # markante Stelle mit Steinschlag (REGELN Abschnitt 4)
-                    lv=3 if a.get('markant') else 2
+                    lv=a.get('gefahr_stufe') or (3 if a.get('markant') else 2)
                     if F['gefahr_stein'][f]<lv:F['gefahr_stein'][f]=lv;F['stein'][f]=max(float(F['stein'][f]),STEIN[lv-1]*1.05)
+                if a.get('gefahr')=='serac' and a.get('gefahr_stufe'):      # beschriebene Stelle unter Eisbruechen, die Rechnung sieht kleine Seracs nicht
+                    lv=a['gefahr_stufe']
+                    if F['gefahr_serac'][f]<lv:F['gefahr_serac'][f]=lv;F['serac'][f]=max(float(F['serac'][f]),SERAC[lv-1]*1.05)
                 if we>0 and wf==0:      # reines Eis
                     if b not in (1,2,3,4,5,6,7,8,9):b=6 if st>=50 else 4
                     if b in (1,2,3,4,5,6) and not eisb:F['boden'][f]=4

@@ -18,9 +18,9 @@ ROUTEN={
 'AILEFROIDE_SUEDSEITE':['SEL',(22200,22150),(21300,22040),(20750,22000,'Mulde unter der Südwand'),(20340,21700),(20330,21620,'Flacher Punkt am Sporn'),(20380,21480,'Geröllzone am Sporn'),(20440,21320,'Fuss des Schneebuckels'),(20470,21190),(20440,21070),'OCC'],
 'AILEFROIDE_DEVIES_GERVASUTTI':['TEM',(18900,19500),(19300,20250),(19760,20600,'Fuss des Pfeilers'),(20060,20790,'Pfeilerbrèche'),'OCC'],
 'AILEFROIDE_ARETE_DE_COSTE_ROUGE':[(21000,19700,'Glacier Noir unter der Ailefroide',),(20591,19870,'Col de Coste Rouge',1),(20588,20048),(20620,20260,'Coste Rouge Grat',1),(20590,20480),(20611,20640),(20672,20600,'Ailefroide Zentralspitze',1),(20611,20671),(20560,20780),(20391,20957,'Gipfel Ailefroide',1)],
-'AILEFROIDE_NORDWAND_FOURASTIER':[(21000,19700,'Glacier Noir unter der Ailefroide'),(21130,20110,'Randkluft Nordwand Fourastier'),(21150,20330,'Mixedband Fourastier'),(21060,20500),(20980,20560),(20926,20598,'Pointe Fourastier')],
+'AILEFROIDE_NORDWAND_FOURASTIER':[(21080,19840,'Glacier Noir unter der Ailefroide'),(21130,20110,'Randkluft Nordwand Fourastier'),(21150,20330,'Mixedband Fourastier'),(21060,20500),(20980,20560),(20926,20598,'Pointe Fourastier')],
 'AILEFROIDE_TRAVERSE_DER_GRATE':['SEL',(22200,22150),(21300,22040),(20900,21500),(21150,20950),(21413,20615,'Ailefroide Ostspitze',1),(21200,20630,'Brèche zwischen Ost und Zentralspitze',1),(20926,20598,'Pointe Fourastier'),(20672,20600,'Ailefroide Zentralspitze',1),(20611,20671),(20560,20780),(20391,20957,'Gipfel Ailefroide',1)],
-'AILEFROIDE_NORDOST_HAENGEGLETSCHER':[(21000,19700,'Glacier Noir unter der Ailefroide'),(20870,20130),(20800,20270,'Unter dem Hängegletscher'),(20760,20430,'Hängegletscher Ailefroide'),'CEN'],
+'AILEFROIDE_NORDOST_HAENGEGLETSCHER':[(20930,19860,'Glacier Noir unter der Ailefroide'),(20870,20130),(20800,20270,'Unter dem Hängegletscher'),(20760,20430,'Hängegletscher Ailefroide'),'CEN'],
 # Dome de Neige
 'DOME_DE_NEIGE_DES_ECRINS_VERSANT_NORD':['ECR',(21900,14700),(21400,15250),(21150,15650,'Einstieg in den Lawinenhang'),(20880,15980),(20890,16250),(20780,16500,'Unter Punkt 3791'),(20600,16610),'LOR',(20410,16590),'DOM'],
 'DOME_DE_NEIGE_DES_ECRINS_SUEDSEITE_BRECHE_LORY':['TEM',(19300,18000),(19800,17620),(20020,17200),(20230,16960),(20400,16860,'Südfuss der Brèche Lory'),(20460,16740),'LOR',(20410,16590),'DOM'],
@@ -62,7 +62,7 @@ ROUTEN={
 'LA_BARRETASSE':['BALM',*GN,(20900,17580,'Einstieg La Barretasse'),(20775,17280),(20765,17120,'Wandmitte La Barretasse'),(20785,16950,'Ausstiegsrampe'),'BAR'],
 # La Meije
 'PROMONTOIRE_NORMAL_TO_GRAND_PIC':['PRO',(16685,8070,'Brèche du Crapaud'),(16690,7980),(16695,7850),(16705,7750,'Pyramide Duhamel'),(16770,7690),(16815,7655,'Glacier Carré'),(16860,7580),(16925,7515,'Brèche du Glacier Carré'),(17000,7500),(17040,7480),'MEI'],
-'TRAVERSE_EAST_TO_WEST':['AIG',(18100,7150),(17850,7330),(17620,7520,'Randkluft unter dem Doigt de Dieu',1),(17570,7590,1),(17542,7607,'Doigt de Dieu',1),(17470,7590,1),(17330,7532),(17250,7505,1),(17162,7463,'Brèche Zsigmondy',1),(17125,7468,1),(17081,7489,'Gipfel La Meije (Grand Pic)',1)],
+'TRAVERSE_EAST_TO_WEST':['AIG',(18100,7150),(17850,7330),(17620,7520,'Randkluft unter dem Doigt de Dieu',1),(17570,7590,1),(17542,7607,'Doigt de Dieu',1),(17522,7601,1),(17480,7578),(17330,7532),(17250,7505,1),(17162,7463,'Brèche Zsigmondy',1),(17125,7468,1),(17081,7489,'Gipfel La Meije (Grand Pic)',1)],
 'WEST_RIDGE_AR_TE_DE_LA_BR_CHE':['PRO',(16480,8000),(16430,7750),(16369,7565,'Brèche de la Meije'),(16480,7525),(16575,7542,"Petit Doigt de l'Épaule"),(16680,7605,'Fuss des Grand Doigt'),(16790,7560),(16900,7515),(17000,7490),'MEI'],
 'COULOIR_GRAVELOTTE':[(17410,7250,'Randkluft unter dem Couloir Gravelotte'),(17330,7310),(17240,7380),(17160,7430,'Ende des Eises'),'MEI'],
 'DIRECT_WINTER_LINE':wand('Nordwand, Direkte Winterlinie',(16850,7215),(16920,7370),'MEI'),
