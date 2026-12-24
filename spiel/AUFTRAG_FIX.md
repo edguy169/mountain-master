@@ -59,3 +59,4 @@ RED-C hat 60 Stellen im Code absichtlich verdreht, 27 davon bemerkte keine Prüf
 - Nur `spiel/kern.tests/` und wo nötig die betroffene Stelle im Kern. Nicht anfassen: `kern/Entscheiden/`, `kern/Leiten/` (S4a), `kern/Seiten/` (S6).
 - Rote Prüfungen zu Zahlen von Yosemite gehören zu Schritt 4d, die Pflichtliste mit `expedition` zu S4a. Beide nicht anfassen.
 - Jede Prüfung kurz, nur die eigenen laufen lassen, ein Gesamtlauf am Ende. Bericht `spiel/BERICHT_FIX4.md`, Zeile in `STAND.md`.
+- **Sand (entschieden 24.12.2026).** Der Boden „Sand“ kommt als zehnter Eintrag hinten an die Liste (`FORMAT.md`, `verfahren/bau.py`, Kern). Im Kern kostet er 6 Energie je Stunde und dauert 1,5-mal so lang wie ein guter Weg, wie Bruchharsch. Dazu eine Prüfung, und Karten ohne Sand müssen unverändert laden. Dafür darf `kern/Bewegung/` geändert werden.
