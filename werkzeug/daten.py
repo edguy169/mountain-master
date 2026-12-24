@@ -108,7 +108,7 @@ def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None
             b=[]
             for c in('red','green','blue'):
                 try:b.append(band(x,c))
-                except rasterio.errors.RasterioIOError:b.append(None);break      # einzelne Aufnahmen fehlen im Speicher, dann gilt die naechste
+                except (rasterio.errors.RasterioIOError,KeyError):b.append(None);break      # einzelne Aufnahmen fehlen im Speicher, dann gilt die naechste
             if any(y is None for y in b):continue
             if (b[0]>0).mean()<.02:
                 leer+=1
