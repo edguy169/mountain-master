@@ -14,6 +14,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\kern\kern.csproj" />
+    <!-- Das Protokoll des Fensters braucht kein Windows und wird hier mitgeprüft -->
+    <Compile Include="..\fenster\Protokoll.cs" LinkBase="Fenster" />
   </ItemGroup>
 
   <ItemGroup>

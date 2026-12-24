@@ -15,6 +15,7 @@ try
         case "proben": return Proben();
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
+        case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab
         case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
         default:
             Console.WriteLine("Befehle: tests [--filter TEXT] | proben [--python PFAD] | alles | bruecke-stdio | bruecke-liste   (dazu --repo PFAD)");

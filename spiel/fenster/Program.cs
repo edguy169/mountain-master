@@ -12,11 +12,15 @@ internal static class Program
         string wurzel = Wurzel(args);
         string datenOrdner = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MountainMaster");
         var log = new Protokoll(Path.Combine(wurzel, "spiel", "windows_lauf.txt"));
+        log.FangeAbstuerzeAb();
+        // Fehler im Fenster landen damit bei UnhandledException und nicht in einem Dialog, das Protokoll wird vorher geschrieben
+        Application.SetUnhandledExceptionMode(UnhandledExceptionMode.ThrowException);
         log.Zeile($"Fenster gestartet, {RuntimeInformation.OSDescription}, {RuntimeInformation.FrameworkDescription}");
         log.Zeile($"Hauptordner {wurzel}");
         using var kern = new Spielkern(wurzel, null, null, datenOrdner);
         string oberflaeche = Path.Combine(wurzel, "spiel", "oberflaeche");
         Application.Run(new Hauptfenster(kern, log, oberflaeche, datenOrdner));
+        log.Schreibe();
         return 0;
     }
 

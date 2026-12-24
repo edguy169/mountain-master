@@ -52,6 +52,7 @@ public sealed class Hauptfenster : Form
             await _web.EnsureCoreWebView2Async(env);
             var cw = _web.CoreWebView2;
             _log.Zeile($"WebView2 {cw.Environment.BrowserVersionString}");
+            cw.ProcessFailed += (_, e) => _log.Zeile($"ROT  Die Anzeige (WebView2) ist ausgefallen, {e.ProcessFailedKind}, {e.Reason}");
             cw.Settings.IsZoomControlEnabled = false;
             cw.Settings.IsStatusBarEnabled = false;
             cw.Settings.AreDefaultContextMenusEnabled = false;
