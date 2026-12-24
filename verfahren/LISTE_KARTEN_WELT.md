@@ -47,7 +47,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 109.1 Ecuadorian Andes, Chimborazo | 2 | 219 | Copernicus 30 m |
 | [x] | 111.1 Ecuadorian Andes, Antisana | 1 | 113 | Copernicus 30 m |
 | [x] | 112.1 Ecuadorian Andes, Cayambe | 1 | 113 | Copernicus 30 m |
-| [ ] | 113.1 Ecuadorian Andes, El Altar - El Obispo | 1 | 113 | Copernicus 30 m |
+| [x] | 113.1 Ecuadorian Andes, El Altar - El Obispo | 1 | 113 | Copernicus 30 m |
 | [ ] | 114.1 Ecuadorian Andes, Sangay | 1 | 113 | Copernicus 30 m |
 | [ ] | 115.1 Ecuadorian Andes, Illiniza Sur | 2 | 133 | Copernicus 30 m |
 | [ ] | 116.1 Ecuadorian Andes, Rucu Pichincha | 1 | 113 | Copernicus 30 m |
