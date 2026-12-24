@@ -15,6 +15,9 @@ Kopie des Programms aus `verfahren/landschaft/khumbu/` vom 24.12.2026. Aufruf `s
 | `bau.py` | `abschnitt_korrektur` in der Konfig | Schwerste Stelle nach der Vergleichstabelle im Konzept (Cassin, West Buttress) | ja |
 | `laden.py`, `konfig` | Lagen von Hand stehen in der Wegdatei `massiv_SCHLUESSEL_wege.json` | Nachtrag vom 24.12.2026 | ja |
 | `bau.py`, `recherche` | Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo er eigens beschrieben ist | Nachtrag vom 24.12.2026 | ja |
+| `hoehen_putzen.py`, `spitzen_kappe` | Zwei Nadeln an Moose's Tooth auf ihre bekannte Höhe gekappt und wenigstens so breit wie ein Kegel mit 58 Grad | Das Radar schoss bis 220 m darüber hinaus, das dünne Ende ging im Wandnetz verloren | ja |
+| `bau.py` | Abseilstelle ohne eigenes Feld wird ein gewöhnlicher Abschnitt | aus G1 übernommen | ja |
+| `stueck.py` | Wegpunkte einer Route aus mehreren Einheiten kommen einmal und in der richtigen Reihenfolge | Sie standen mehrfach und durcheinander da. Khumbu (9 Routen) und Mont Blanc (4 Routen) haben den Fehler noch | ja, wichtig |
 | `nebengipfel.py` | Name bis 300 m neben dem Gipfel, wenn die Höhe passt | Die Landkarte setzt Gipfel in Alaska bis 250 m daneben | ja |
 | `fertig.py` (neu) | Prüft beide Karten noch einmal, schreibt `offen.md` und kopiert ins Kartenprojekt | | ja |
 | `pruefen.py` (neu) | Ruft die gemeinsamen Prüfungen aus `verfahren/` auf und sucht die Karte nach dem Ordner | Gleiche Nummer 14 | ja |

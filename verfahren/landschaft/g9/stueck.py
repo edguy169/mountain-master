@@ -360,7 +360,13 @@ def zusammen(nr,nur=None):
         luecke=np.maximum(F['zmin'][Q[:,0]],F['zmin'][Q[:,1]])-np.minimum(F['zmax'][Q[:,0]],F['zmax'][Q[:,1]]);print('Paare ueber Grenzen der Einheiten mit Luecke ueber 15 m, weggelassen',int((luecke>15).sum()),flush=True);Q=Q[luecke<=15]
     dq=[F[k][Q[:,1]].astype('f8')-F[k][Q[:,0]] for k in 'xyz']
     P=np.concatenate(PP+[Q]);Pl=np.concatenate(PL+[np.clip(np.sqrt(dq[0]**2+dq[1]**2+dq[2]**2),1,65535).astype('u2')]);Pdz=np.concatenate(PZ+[np.clip(np.round(dq[2]),-32768,32767).astype('i2')]);print('Paare ueber Grenzen der Einheiten',len(Q),flush=True)
-    routen,raus,verschoben=routen_verbinden(routen,P,F,raus,verschoben);json.dump(dict(raus=raus,verschoben=verschoben),open(A+'routen_bericht.json','w'),ensure_ascii=False,indent=1)
+    routen,raus,verschoben=routen_verbinden(routen,P,F,raus,verschoben)
+    RW={r['id']:[p['name'] for p in r['wegpunkte']] for D_ in B.recherche(K) for r in D_['routen']}      # G9: Routen aus mehreren Einheiten hatten ihre Wegpunkte mehrfach und durcheinander, jetzt in der Reihenfolge der Recherche
+    for r in routen:
+        w_={}
+        for p in r['wegpunkte']:w_.setdefault(p['name'],p)
+        if len(w_)<len(r['wegpunkte']) and r['id'] in RW:r['wegpunkte']=[w_[n_] for n_ in RW[r['id']] if n_ in w_]
+    json.dump(dict(raus=raus,verschoben=verschoben),open(A+'routen_bericht.json','w'),ensure_ascii=False,indent=1)
     # 3. Rand des Stuecks (P312): Felder an der Grenze, das Nachbarstueck und (sobald es gebaut ist) das Nachbarfeld
     st=str(K['stueck']);KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));SK={s['nr']:s for g_ in KA['gebiete'] for s in g_['stuecke']};nb=[n_['stueck'] for n_ in SK[st].get('nachbarn',[])]
     rf=[];drin=dom==1

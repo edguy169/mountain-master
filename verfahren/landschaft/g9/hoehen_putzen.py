@@ -65,6 +65,9 @@ def nachformen(nr):
         for (i0,j0,z0),(i1,j1,z1) in zip(P,P[1:]):
             l=(i1-i0)**2+(j1-j0)**2+1e-9;u=np.clip(((ii-i0)*(i1-i0)+(jj-j0)*(j1-j0))/l,0,1);d=np.hypot(ii-i0-u*(i1-i0),jj-j0-u*(j1-j0))*res;neu=np.maximum(neu,z0+(z1-z0)*u-d*t-np.maximum(0,d-60)*1.2)      # ab 60 m neben dem Kamm gilt wieder das gemessene Gelände
         S=z[r0:r1,c0:c1];m=neu>S;print('Kamm',g['name'],'angehoben',int(m.sum()),'Punkte, höchstens %.0f m'%float((neu-S)[m].max() if m.any() else 0),flush=True);S[m]=neu[m]
+    for la,lo,r_,h_ in K.get('spitzen_kappe',[]):      # Nadeln, an denen das Radar über den Gipfel hinausschießt: die obersten 120 m werden auf die bekannte Höhe zusammengedrückt
+        i,j=(int(round(q)) for q in rc(la,lo));r=int(r_/res);S=z[i-r:i+r+1,j-r:j+r+1];o=float(S.max())
+        if o>h_:b=h_-120;m=S>b;S[m]=b+(S[m]-b)*120/(o-b);p_,q_=np.unravel_index(S.argmax(),S.shape);yy,xx=np.mgrid[:S.shape[0],:S.shape[1]];S[:]=np.maximum(S,h_-np.hypot(yy-p_,xx-q_)*res*1.6);print('Spitze gekappt von %.0f auf %.0f m'%(o,h_),flush=True)      # dazu mindestens so breit wie ein Kegel mit 58 Grad, sonst geht die Spitze im Wandnetz verloren
     for g in K['gipfel']:
         i,j=rc(g['lat'],g['lon']);i,j=int(round(i)),int(round(j));r=int(g.get('suche_m',300)/res);S=z[i-r:i+r+1,j-r:j+r+1]
         yy,xx=np.mgrid[-r:r+1,-r:r+1];w=S-np.where(np.hypot(yy,xx)>r,1e9,0);p,q=np.unravel_index(w.argmax(),w.shape);fehlt=g['z']-float(S[p,q])

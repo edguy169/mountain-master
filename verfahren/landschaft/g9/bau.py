@@ -831,7 +831,7 @@ class Massiv:
             jn=[]
             for j_,a in enumerate(r['abschnitte']):
                 st_=[l for l in lauf if l[0]==j_];jn+=[j_]*max(len(st_),1)
-                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1,**(dict(abseilen=True,hoehe_m=int(a.get('hoehe_m') or 0)) if a.get('abseilen') else {})))
+                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1))      # Abseilstelle ohne eigenes Feld (oft nur 10 m) ist ein gewöhnlicher Abschnitt ohne Feld (aus G1)
                 for _,m_,v_,b_ in st_:
                     if m_:
                         fu,fo=ket[v_],ket[b_];un=[round(float(F['x'][fu]),1),round(float(F['y'][fu]),1),round(float(F['zmin'][fu]),1)];ob_=[round(float(F['x'][fo]),1),round(float(F['y'][fo]),1),round(float(F['zmax'][fo]),1)]
