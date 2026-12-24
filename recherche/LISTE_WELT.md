@@ -1046,7 +1046,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 221.1 Central Hindu Kush, Koh-e-Ka-Safed (11 Ziele, 17 Einträge)
 
-- [ ] Koh-e-Ka-Safed (6192 m), 3, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED.json`
+- [x] Koh-e-Ka-Safed (6192 m), 3, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED.json`
 - [x] Koh-i-Chrebek (6290 m), 2, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_CHREBEK.json`
 - [x] Koh-i-Tundy Shagai Shah (6121 m), 2, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_TUNDY_SHAGAI_SHAH.json`
 - [x] Koh-i-Parshui (6010 m), 2, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_PARSHUI.json`
