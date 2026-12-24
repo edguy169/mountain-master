@@ -75,9 +75,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Pass",
+     "name": "Wiesen und Wald am linken Ufer der Gresse",
      "von_z": 1240,
-     "bis_z": 1925,
+     "bis_z": 1710,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -88,51 +88,83 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     },
     {
-     "name": "Unterer Rücken",
-     "von_z": 1925,
-     "bis_z": 2150,
+     "name": "Kehren im Geröll zum Pas de la Ville",
+     "von_z": 1710,
+     "bis_z": 1925,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 18,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     },
     {
-     "name": "Gipfelrücken",
-     "von_z": 2150,
-     "bis_z": 2341,
+     "name": "Westflanke oberhalb von Felsstufen",
+     "von_z": 1925,
+     "bis_z": 2060,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
+    },
+    {
+     "name": "Steile Blockrinne in Kehren",
+     "von_z": 2060,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
+    },
+    {
+     "name": "Grasmulde und Steinmänner über Punkt 2268 zum Gipfel",
+     "von_z": 2200,
+     "bis_z": 2341,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors",
+    "https://www.sentier-nature.com/montagne/public/topos-salvant/vercors-sud/27-traversee-grand-veymont.pdf",
     "https://tracesgps.com/randonnee-grand-veymont/",
     "https://www.bivouak.net/topos/sommet-137-grand-veymont.html",
     "https://en.wikipedia.org/wiki/Grand_Veymont"
    ],
    "gesucht": [
-    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
-    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
-    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+    "Grand Veymont Pas de la Ville randonnée depuis Gresse description itinéraire altitude"
    ],
    "offen": "Normalweg, ohne Kletterei.",
    "gleich_wie": "MM_NEU_GRAND_VEYMONT_PAS_DE_LA_VILLE"
@@ -186,9 +218,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Pass",
+     "name": "Wiesen und Wald am linken Ufer der Gresse",
      "von_z": 1240,
-     "bis_z": 1925,
+     "bis_z": 1710,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -199,51 +231,83 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     },
     {
-     "name": "Unterer Rücken",
-     "von_z": 1925,
-     "bis_z": 2150,
+     "name": "Kehren im Geröll zum Pas de la Ville",
+     "von_z": 1710,
+     "bis_z": 1925,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 18,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     },
     {
-     "name": "Gipfelrücken",
-     "von_z": 2150,
-     "bis_z": 2341,
+     "name": "Westflanke oberhalb von Felsstufen",
+     "von_z": 1925,
+     "bis_z": 2060,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
+    },
+    {
+     "name": "Steile Blockrinne in Kehren",
+     "von_z": 2060,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
+    },
+    {
+     "name": "Grasmulde und Steinmänner über Punkt 2268 zum Gipfel",
+     "von_z": 2200,
+     "bis_z": 2341,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors",
+    "https://www.sentier-nature.com/montagne/public/topos-salvant/vercors-sud/27-traversee-grand-veymont.pdf",
     "https://tracesgps.com/randonnee-grand-veymont/",
     "https://www.bivouak.net/topos/sommet-137-grand-veymont.html",
     "https://en.wikipedia.org/wiki/Grand_Veymont"
    ],
    "gesucht": [
-    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
-    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
-    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+    "Grand Veymont Pas de la Ville randonnée depuis Gresse description itinéraire altitude"
    ],
    "offen": "In Aufstiegsrichtung gespeichert.",
    "gleich_wie": "MM_NEU_GRAND_VEYMONT_PAS_DE_LA_VILLE"
@@ -297,9 +361,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Pass",
+     "name": "Wiesen und Wald am linken Ufer der Gresse",
      "von_z": 1240,
-     "bis_z": 1925,
+     "bis_z": 1710,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -310,51 +374,83 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     },
     {
-     "name": "Unterer Rücken",
-     "von_z": 1925,
-     "bis_z": 2150,
+     "name": "Kehren im Geröll zum Pas de la Ville",
+     "von_z": 1710,
+     "bis_z": 1925,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 18,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     },
     {
-     "name": "Gipfelrücken",
-     "von_z": 2150,
-     "bis_z": 2341,
+     "name": "Westflanke oberhalb von Felsstufen",
+     "von_z": 1925,
+     "bis_z": 2060,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://tracesgps.com/randonnee-grand-veymont/"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
+    },
+    {
+     "name": "Steile Blockrinne in Kehren",
+     "von_z": 2060,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
+    },
+    {
+     "name": "Grasmulde und Steinmänner über Punkt 2268 zum Gipfel",
+     "von_z": 2200,
+     "bis_z": 2341,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-le-Pas-de-la-Ville-de-Gresse-en-Vercors",
+    "https://www.sentier-nature.com/montagne/public/topos-salvant/vercors-sud/27-traversee-grand-veymont.pdf",
     "https://tracesgps.com/randonnee-grand-veymont/",
     "https://www.bivouak.net/topos/sommet-137-grand-veymont.html",
     "https://en.wikipedia.org/wiki/Grand_Veymont"
    ],
    "gesucht": [
-    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
-    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
-    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+    "Grand Veymont Pas de la Ville randonnée depuis Gresse description itinéraire altitude"
    ],
    "offen": "Normalweg, ohne Kletterei."
   },
@@ -460,11 +556,9 @@
     "https://www.camptocamp.org/routes/785496/fr/le-grand-veymont-face-e"
    ],
    "gesucht": [
-    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
-    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
-    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+    "Grand Veymont face est voie \"La Directe\" 1952 escalade longueurs"
    ],
-   "offen": "Nur der Name ist belegt. September 1952."
+   "offen": "Nur der Name ist belegt. September 1952. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_GRAND_VEYMONT_OSTWAND_PAS_DE_LA_VILLE",
@@ -568,11 +662,9 @@
     "https://www.camptocamp.org/routes/785496/fr/le-grand-veymont-face-e"
    ],
    "gesucht": [
-    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
-    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
-    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+    "Grand Veymont face est voie Gevril Guyot Nafzger escalade"
    ],
-   "offen": "Nur der Name ist belegt. Kurz vor der Directe eröffnet. Endet auf dem Kamm."
+   "offen": "Nur der Name ist belegt. Kurz vor der Directe eröffnet. Endet auf dem Kamm. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_GRAND_VEYMONT_GRAT_PETIT_VEYMONT",
@@ -623,25 +715,42 @@
    ],
    "abschnitte": [
     {
-     "name": "Aufstieg zum Petit Veymont",
+     "name": "Über die Crête des Alleyrons",
      "von_z": 1240,
-     "bis_z": 2120,
+     "bis_z": 1900,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-l-arete-nord-est-du-Petit-Veymont"
+    },
+    {
+     "name": "Nordostgrat des Petit Veymont, rund 50 m mit Bohrhaken",
+     "von_z": 1900,
+     "bis_z": 1950,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://ygaillard.wixsite.com/yvesgaillard-guide/escalade"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-l-arete-nord-est-du-Petit-Veymont",
+     "laenge_m": 50
     },
     {
-     "name": "Abstieg in die Scharte",
-     "von_z": 2120,
-     "bis_z": 1950,
+     "name": "Ausgesetzte Schneide zum Petit Veymont",
+     "von_z": 1950,
+     "bis_z": 2120,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
@@ -652,36 +761,68 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://ygaillard.wixsite.com/yvesgaillard-guide/escalade"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-l-arete-nord-est-du-Petit-Veymont"
     },
     {
-     "name": "Südrücken",
-     "von_z": 1950,
-     "bis_z": 2341,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "name": "Zwei Querungen, erst links, dann rechts, hinunter in die Scharte",
+     "von_z": 2120,
+     "bis_z": 1950,
+     "baustein": "Quergang",
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://ygaillard.wixsite.com/yvesgaillard-guide/escalade"
+     "quelle": "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-l-arete-nord-est-du-Petit-Veymont"
+    },
+    {
+     "name": "Steiler unterer Buckel des Südgrats, weglos",
+     "von_z": 1950,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sentier-nature.com/montagne/public/topos-salvant/vercors-sud/27-traversee-grand-veymont.pdf"
+    },
+    {
+     "name": "Flacherer Südgrat zum Gipfel",
+     "von_z": 2200,
+     "bis_z": 2341,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sentier-nature.com/montagne/public/topos-salvant/vercors-sud/27-traversee-grand-veymont.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.altituderando.com/Le-Grand-Veymont-2341m-par-l-arete-nord-est-du-Petit-Veymont",
+    "https://www.sentier-nature.com/montagne/public/topos-salvant/vercors-sud/27-traversee-grand-veymont.pdf",
     "https://ygaillard.wixsite.com/yvesgaillard-guide/escalade",
     "https://www.bivouak.net/topos/sommet-137-grand-veymont.html"
    ],
    "gesucht": [
-    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
-    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
-    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz"
+    "arête sud Grand Veymont par le Petit Veymont pas des Chattons escalade rappel topo"
    ],
-   "offen": "Leichte Kletterei mit kurzem Abseilen. Der Grat geht zum Pas des Chattons runter."
+   "offen": "Leichte Kletterei. Der Grat geht vom Petit Veymont in die Scharte runter. Höhen geschätzt."
   }
  ],
  "bemerkung_orte": "Lage geschätzt.",
