@@ -1,0 +1,191 @@
+# Nachtrag: gab es die Route schon vor 1963?
+
+Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch `vor_1963` steht auf `null`. Das Spiel beginnt im Januar 1963 und muss wissen, welche Routen es da schon gibt. Regeln in `FORMAT_RECHERCHE.md` („Jahr nicht gleich leer lassen“). Routen, von denen nur der Name belegt ist, stehen nicht hier, sie werden nicht gebaut.
+
+## C (4 Routen)
+
+- [ ] Kesselkogel, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_KESSELKOGEL.json`
+  - Westanstieg, Klettersteig ab dem Grasleitenpass (`ROUTE_KESSELKOGEL_WEST_FACE_VIA_FERRATA_FROM_PASSO_PRINCIPE`)
+  - Überschreitung West nach Ost über beide Klettersteige (`ROUTE_KESSELKOGEL_WESTEAST_KESSELKOGEL_TRAVERSE`)
+- [ ] Cima della Vezzana, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA.json`
+  - Ostroute durch die Valle Strut mit der Ferrata Gabitta d'Ignoti (`ROUTE_CIMA_DELLA_VEZZANA_VAL_STRUT_EAST_ROUTE`)
+- [ ] Piz Boè, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_PIZ_BOE.json`
+  - Via Attrezzata Cesare Piazzetta durch die Südwand (`ROUTE_PIZ_BO_PIAZZETTA_VIA_FERRATA_SOUTH_FACE`)
+
+## D2 (15 Routen)
+
+- [ ] Aiguille de Tré-la-Tête, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE.json`
+  - Südwestgrat vom Col de Trélatête zum Zentralgipfel und weiter zum höchsten Punkt (`ROUTE_AIGUILLE_DE_TR_LA_T_TE_SOUTHWEST_RIDGE`)
+  - Tré-la-Tête Überschreitung vom Bivacco Rainetto über den Ostgipfel zum höchsten Punkt und über den Südwestgrat zum Col de Trélatête und zur Elisabetta-Hütte (Aufstieg wie Normalweg) (`ROUTE_AIGUILLE_DE_TR_LA_T_TE_TR_LA_T_TE_TRAVERSE`)
+- [ ] Aiguille de Triolet, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET.json`
+  - Südostgrat über den Pré-de-Bar-Gletscher vom Bivacco Fiorio (`ROUTE_AIGUILLE_DE_TRIOLET_SOUTHEAST_RIDGE`)
+- [ ] Aiguille des Glaciers, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GLACIERS.json`
+  - Südroute über den Glacier des Glaciers von der Italienischen Seite (`MM_NEU_AIGUILLE_DES_GLACIERS_SUED_UEBER_GLACIER_DES_GLACIERS`)
+  - Nordgrat (in der Quelle ohne Nordostgrat, nächste belegte Linie) (`ROUTE_AIGUILLE_DES_GLACIERS_NORTHEAST_RIDGE`)
+  - Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand) (`ROUTE_AIGUILLE_DES_GLACIERS_NORTH_FACE`)
+- [ ] Aiguille du Tour, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR.json`
+  - Couloir de la Table vom Refuge Albert Premier zum Col Purtscheller und zum Gipfel (`ROUTE_AIGUILLE_DU_TOUR_COULOIR_DE_LA_TABLE`)
+- [ ] Aiguille de Bionnassay, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY.json`
+  - Überschreitung Bionnassay bis Mont Blanc (Aufstieg über den Südgrat) (`ROUTE_AIGUILLE_DE_BIONNASSAY_BIONNASSAYMONT_BLANC_TRAVERSE`)
+- [ ] Mont Vélan, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN.json`
+  - Normalweg Nordostflanke von der Cabane du Vélan über den Col de la Gouille (`ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE`)
+- [ ] Dômes de Miage, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE.json`
+  - Vollständige Überschreitung der Dômes, Ostende von der Durier-Hütte zum Hauptdom (`ROUTE_DOMES_DE_MIAGE_COMPLETE_DOMES_DE_MIAGE_TRAVERSE_TO_REFUGE_DURIER`)
+- [ ] Dôme du Goûter, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER.json`
+  - Italienische Normalroute von der Gonella-Hütte über den Piton des Italiens (`MM_NEU_DOME_DU_GOUTER_ITALIENISCHE_NORMALROUTE`)
+- [ ] Grande Rocheuse, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE.json`
+  - Jardin-Grat (Ostgrat) über die Aiguille du Jardin zur Grande Rocheuse (`ROUTE_GRANDE_ROCHEUSE_AIGUILLE_VERTEGRANDE_ROCHEUSE_TRAVERSE`)
+- [ ] Aiguille du Jardin, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN.json`
+  - Couloir Sud (Couloir Armand Charlet) vom Gletscher de Talèfre (`MM_NEU_AIGUILLE_DU_JARDIN_COULOIR_ARMAND_CHARLET`)
+- [ ] Combin de Valsorey, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
+  - Meitin-Grat (Westgrat) von der Cabane de Valsorey (`MM_NEU_COMBIN_DE_VALSOREY_MEITIN_GRAT`)
+- [ ] Combin de la Tsessette, `recherche/massiv_07/NEU_Walliser Alpen_Combin de la Tsessette.json`
+  - Überschreitung Valsorey, Grafeneire, Tsessette von der Cabane de Valsorey (`MM_NEU_COMBIN_DE_LA_TSESSETTE_UEBERSCHREITUNG_VON_DER_VALSOREY_HUETTE`)
+
+## E (48 Routen)
+
+- [ ] Blüemlisalphorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BLUEMLISALPHORN.json`
+  - Nordwand (`ROUTE_BLUEEMLISALPHORN_NORTH_FACE`)
+- [ ] Doldenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_DOLDENHORN.json`
+  - Ostgrat vom Fründenjoch (`ROUTE_DOLDENHORN_EAST_RIDGE`)
+- [ ] Altels, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALTELS.json`
+  - Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat) (`ROUTE_ALTELS_SOUTHEAST_RIDGE_FROM_BALMHORN`)
+- [ ] Rinderhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_RINDERHORN.json`
+  - Ostgrat vom Zackenpass (`ROUTE_RINDERHORN_EAST_RIDGE`)
+- [ ] Wildhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDHORN.json`
+  - Normalweg von Süden ab Cabane des Audannes (Col des Eaux Froides und Glacier de Téné) (`ROUTE_WILDHORN_NORMAL_ROUTE_FROM_CABANE_DES_AUDANNES`)
+  - Von der Geltenhütte über den Col du Brochet und den Südgrat (`MM_NEU_WILDHORN_GELTENHUETTE_COL_DU_BROCHET`)
+- [ ] Wildstrubel, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDSTRUBEL.json`
+  - Von der Lämmerenhütte über den Wildstrubelgletscher zum Westgipfel (`ROUTE_WILDSTRUBEL_NORMAL_ROUTE_FROM_L_MMERENH_TTE`)
+  - Überschreitung von der Engstligenalp über den Strubelgletscher und das Strubeljoch zum Westgipfel (Abstieg nach Lenk) (`ROUTE_WILDSTRUBEL_WILDSTRUBEL_TRAVERSE_FROM_ENGSTLIGENALP_TO_LENK`)
+  - Von der Wildstrubelhütte über den Gletscher der Plaine Morte und den Südwestgrat (`MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT`)
+  - Nordcouloir von der Fluhseehütte (Abstieg zur Lämmerenhütte) (`MM_NEU_WILDSTRUBEL_NORDCOULOIR_FLUHSEE`)
+- [ ] Breithorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
+  - Halbe Überschreitung, Ostgrat zum Mittelgipfel (`ROUTE_BREITHORN_HALF_TRAVERSE`)
+  - Triftjigrat von der Gandegghütte (`ROUTE_BREITHORN_TRIFTJIGRAT`)
+  - Younggrat (Klein Triftjigrat) zum Östlichen Breithorn (`ROUTE_BREITHORN_YOUNG_CHLI_TRIFTJIGRAT`)
+  - Vollständige Überschreitung von Ost nach West vom Bivacco Rossi e Volante (`ROUTE_BREITHORN_COMPLETE_EAST_TO_WEST_BREITHORN_TRAVERSE`)
+- [ ] Castor, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR.json`
+  - WNW-Flanke über das Zwillingsjoch (Normalroute von Klein Matterhorn) (`ROUTE_CASTOR_WNW_FLANK_NORMAL_ROUTE_VIA_ZWILLINGSJOCH`)
+  - Nordwestgrat (Grenzgrat) über das Zwillingsjoch (`ROUTE_CASTOR_NORTHWEST_RIDGE`)
+- [ ] Pollux, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX.json`
+  - Südwestgrat (Normalroute) von der Bergstation Klein Matterhorn (`ROUTE_POLLUX_SOUTHWEST_RIDGE_NORMAL_ROUTE`)
+  - Westflanke vom Schwarztor (`ROUTE_POLLUX_WEST_FACE`)
+- [ ] Dufourspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA.json`
+  - Silbersattel-Zentralcouloir (Nordrinne zum Gipfel) (`ROUTE_DUFOURSPITZE_MONTE_ROSA_SILBERSATTEL_CENTRAL_COULOIR`)
+- [ ] Täschhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`
+  - Mischabelgrat (Südsüdostgrat) vom Mischabeljoch-Biwak (`ROUTE_TAESCHHORN_MISCHABELGRAT`)
+- [ ] Dom, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM.json`
+  - Nordflanke (Normalweg) von der Domhütte (`ROUTE_DOM_NORTH_FLANK_NORMAL_ROUTE`)
+- [ ] Dent d'Hérens, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS.json`
+  - Westgrat (Tiefmattengrat) vom Rifugio Aosta (`ROUTE_DENT_D_HERENS_WEST_RIDGE`)
+- [ ] Besso, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO.json`
+  - Voie des Dames, Südflanke und Südostgrat (`ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE`)
+- [ ] Lenzspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE.json`
+  - Südgrat von der Domhütte (Normalweg) (`ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE`)
+- [ ] Alphubel, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
+  - Ostflanke von der Längflue über den Feegletscher (`ROUTE_ALPHUBEL_EAST_SIDE_VIA_FEEGLETSCHER`)
+  - Westgrat (Rotgrat) von der Täschhütte (`ROUTE_ALPHUBEL_ROTGRAT`)
+- [ ] Ober Gabelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN.json`
+  - Nordwand (`ROUTE_OBER_GABELHORN_NORTH_FACE`)
+- [ ] Grand Cornier, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER.json`
+  - Nordwestgrat (Normalweg) von der Cabane de Moiry (`ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE`)
+  - Südwestgrat vom Biwak am Col de la Dent Blanche (`ROUTE_GRAND_CORNIER_SOUTHWEST_RIDGE`)
+- [ ] Mont Blanc de Cheilon, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON.json`
+  - Ostgrat (Überschreitung vom Col de la Serpentine) (`ROUTE_MONT_BLANC_DE_CHEILON_EAST_RIDGE`)
+  - Nordwand (`ROUTE_MONT_BLANC_DE_CHEILON_NORTH_FACE`)
+- [ ] Rimpfischhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN.json`
+  - Nordgrat vom Allalinpass (mit Grand Gendarme) (`ROUTE_RIMPFISCHHORN_NORTH_RIDGE_ALLALINPASS_TRAVERSE`)
+  - Westflanke (Normalweg) von der Britanniahütte über den Allalinpass (`MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE`)
+- [ ] Pigne d'Arolla, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PIGNE_D_AROLLA.json`
+  - Aufstieg von der Cabane des Dix über den Col du Brenay (Zustieg über den Pas de Chèvres) (`ROUTE_PIGNE_D_AROLLA_NORTH_RIDGE_PAS_DE_CH_VRES_ROUTE`)
+- [ ] L'Évêque, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE.json`
+  - Nordseite und Nordostgrat von der Cabane des Vignettes (Normalweg) (`ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES`)
+  - Südwestgrat vom Col de l'Évêque (`ROUTE_L_V_QUE_SOUTHWEST_RIDGE`)
+- [ ] Zumsteinspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`
+  - Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti (`MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_HUETTE_GRENZGLETSCHER`)
+- [ ] Parrotspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
+  - Nordostgrat vom Seserjoch (`MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH`)
+- [ ] Ludwigshöhe, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
+  - Normalweg vom Lysjoch (von der Capanna Gnifetti) (`ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH`)
+- [ ] Stecknadelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN.json`
+  - Über das Nadelhorn zum Stecknadelhorn (von der Mischabelhütte) (`ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN`)
+  - Nadelgrat-Verbindung vom Hohbärghorn über das Hohbärgjoch zum Stecknadelhorn (`MM_NEU_STECKNADELHORN_NADELGRAT_VOM_HOHBAERGHORN`)
+- [ ] Hohberghorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
+  - Aufstieg von der Bordierhütte über das Dirrujoch zum Hohbärghorn (`ROUTE_HOHBERGHORN_NADELGRAT_TRAVERSE_VIA_HOHBERGHORN`)
+  - Nordwand von den Mischabelhütten über das Windjoch (`MM_NEU_HOHBERGHORN_NORDWAND_MISCHABELHUETTEN`)
+- [ ] Dürrenhorn / Dirruhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
+  - Nadelgrat-Nordende über Galenjoch, Chli Dirruhorn und Selle (`ROUTE_DURRENHORN_DIRRUHORN_NADELGRAT_TRAVERSE_VIA_DURRENHORN`)
+  - Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn (`MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR`)
+- [ ] Östliches Breithorn, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
+  - Younggrat (Klein Triftjigrat) von der Gandegghütte (`MM_NEU_BREITHORN_OESTLICHES_BREITHORN_YOUNGGRAT`)
+- [ ] Punta Giordani, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
+  - Von der Capanna Città di Mantova über den Indrengletscher zum Sattel (`MM_NEU_PUNTA_GIORDANI_VON_MANTOVA_UEBER_INDRENGLETSCHER`)
+- [ ] Weissmies, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES.json`
+  - Südsüdostgrat von der Almagellerhütte über den Zwischbergenpass (`ROUTE_WEISSMIES_SOUTH_RIDGE`)
+
+## G (10 Routen)
+
+- [ ] Denali North Peak, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI_NORTH_PEAK.json`
+  - Überschreitung vom Südgipfel über den Denali Pass zum North Peak (`ROUTE_DENALI_NORTH_PEAK_DENALI_NORTH_PEAK_TRAVERSE_FROM_SOUTH_SUMMIT`)
+- [ ] Mount Silverthrone, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_SILVERTHRONE.json`
+  - Südwestgrat vom Nordarm des Ruth-Gletschers (`ROUTE_MOUNT_SILVERTHRONE_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE`)
+  - Westwand direkt (Laron 2011) (`MM_NEU_MOUNT_SILVERTHRONE_WEST_FACE_DIRECT`)
+  - Südseite über den südlichen Eisbruch (Skiaufstieg Hackett) (`MM_NEU_MOUNT_SILVERTHRONE_SOUTH_ICEFALL_ROUTE`)
+- [ ] Mount Crosson, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON.json`
+  - Südostgrat über die Ostflanke vom Kahiltna-Gletscher (`ROUTE_MOUNT_CROSSON_SOUTHEAST_RIDGE`)
+- [ ] Mount Deborah, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DEBORAH.json`
+  - Westwand, heutiger Normalweg (`MM_NEU_MOUNT_DEBORAH_WEST_FACE`)
+- [ ] Mount Hayes, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HAYES.json`
+  - Westgrat (Begehung in den 1970ern vom Turkey-Gletscher) (`ROUTE_MOUNT_HAYES_WEST_RIDGE`)
+  - Südpfeiler vom Susitna-Gletscher zum Südgipfel und über den Verbindungsgrat (`ROUTE_MOUNT_HAYES_SOUTH_FACE`)
+- [ ] Mount Moffit, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT.json`
+  - Westgrat (Südwestgrat, keine Begehung belegt) (`ROUTE_MOUNT_MOFFIT_WEST_RIDGE`)
+  - Südseite (keine Begehung belegt) (`ROUTE_MOUNT_MOFFIT_SOUTH_FACE`)
+
+## Nacharbeit 3.2 (27 Routen)
+
+- [ ] Bietschhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN.json`
+  - Südostgrat (`ROUTE_BIETSCHHORN_SOUTHEAST_RIDGE`)
+- [ ] Aletschhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN.json`
+  - Westnordwestgrat über das Sattelhorn von der Hollandiahütte (`ROUTE_ALETSCHHORN_WEST_NORTHWEST_RIDGE`)
+  - Südsüdostgrat von der Oberaletschhütte (Überschreitung mit Abstieg über den Südwestgrat) (`ROUTE_ALETSCHHORN_SOUTHEAST_RIDGE`)
+- [ ] Finsteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
+  - Nordwestgrat vom Agassizjoch (Agassizgrat) (`ROUTE_FINSTERAARHORN_INTEGRAL_NORTHWEST_RIDGE_AGASSIZGRAT`)
+  - Südostgrat von der Oberaarjochhütte (Gemschlicke) (`ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE`)
+- [ ] Schreckhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN.json`
+  - Südpfeiler (Lage nach dem Raster und SummitPost) (`ROUTE_SCHRECKHORN_SOUTH_PILLAR`)
+  - Direkte Nordwand (Lage nach dem Raster und dem SAC-Bericht) (`ROUTE_SCHRECKHORN_DIRECT_NORTH_FACE`)
+- [ ] Wetterhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WETTERHORN.json`
+  - Von der Dossenhütte über Wellhornsattel und Wettersattel (`ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE`)
+- [ ] Grünhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GRUNHORN.json`
+  - Normalweg von der Konkordiahütte über das Grünegghorn und den Südwestgrat (`ROUTE_GRUNHORN_FROM_KONKORDIAHUTTE_SOUTHWEST_ROUTE`)
+  - Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster) (`ROUTE_GRUNHORN_SOUTHEAST_RIDGE`)
+- [ ] Lauteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN.json`
+  - Südwand-Rinne und Südostgrat vom Aarbiwak (Normalweg) (`ROUTE_LAUTERAARHORN_SOUTH_FACE_COULOIR_AND_SOUTHEAST_SOUTH_RIDGE`)
+  - Südwand, Felsen am Westrand der Rinne und Südostgrat (`MM_NEU_LAUTERAARHORN_SUEDWAND_FELSEN_WESTRAND_DER_RINNE`)
+- [ ] Mittelhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_MITTELHORN.json`
+  - Westgrat vom Wettersattel (von der Glecksteinhütte) (`ROUTE_MITTELHORN_NORTHWEST_FLANK_AND_WEST_RIDGE_FROM_WETTERSATTEL`)
+- [ ] Agassizhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN.json`
+  - Südostroute über das Agassizjoch (von der Finsteraarhornhütte) (`ROUTE_AGASSIZHORN_SOUTHEAST_ROUTE_VIA_AGASSIZJOCH`)
+- [ ] Gross Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN.json`
+  - Südostgrat über den Fieschersattel (Normalweg, von der Mönchsjochhütte) (`ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE`)
+  - Nordwestgrat (Walchergrat) über das Walcherhorn (von der Mönchsjochhütte) (`ROUTE_GROSS_FIESCHERHORN_NORTHWEST_RIDGE_WALCHERGRAT`)
+- [ ] Gross Wannenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN.json`
+  - Südostgrat über das Kleine Wannenhorn (Lage nur nach dem Raster, von der Finsteraarhornhütte) (`ROUTE_GROSS_WANNENHORN_SOUTH_RIDGE`)
+  - Nordwand (Lage nur nach dem Raster, von der Finsteraarhornhütte) (`ROUTE_GROSS_WANNENHORN_NORTH_FACE`)
+- [ ] Nesthorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_NESTHORN.json`
+  - Westgrat von der Baltschiederklause (über die Baltschiederlicka und den Gredetschgletscher) (`ROUTE_NESTHORN_WEST_RIDGE`)
+- [ ] Trugberg, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_TRUGBERG.json`
+  - Nordwestgrat vom Obers Mönchsjoch (von der Mönchsjochhütte) (`ROUTE_TRUGBERG_NORTH_RIDGE`)
+  - Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte) (`MM_NEU_TRUGBERG_NORTHEAST_FACE`)
+- [ ] Gletscherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN.json`
+  - Südostgrat (von der Konkordiahütte) (`ROUTE_GLETSCHERHORN_FROM_KONKORDIAH_TTE_NORTHEAST_SOUTHEAST_FLANKS`)
+- [ ] Hinteres Fiescherhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN.json`
+  - Von Norden über den Nordgrat (von der Finsteraarhornhütte) (`ROUTE_HINTERES_FIESCHERHORN_NORTH_ROUTE_FROM_FINSTERAARHORNHUTTE`)
+- [ ] Rosenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ROSENHORN.json`
+  - Normalweg von Rosenlaui über die Dossenhütte (`ROUTE_ROSENHORN_NORMAL_ROUTE_FROM_ROSENLAUI_DOSSENH_TTE`)
+  - Von der Glecksteinhütte über die Rosenegg (Normalweg von Süden) (`MM_NEU_ROSENHORN_GLECKSTEIN_ROSENEGG`)
+  - Westgrat (von der Glecksteinhütte) (`MM_NEU_ROSENHORN_WEST_RIDGE`)
+- [ ] Äbeni Flue / Ebnefluh, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH.json`
+  - Nordostflanke von der Konkordiahütte (`ROUTE_BENI_FLUE_EBNEFLUH_FROM_KONKORDIAH_TTE_SOUTH_SIDE`)
