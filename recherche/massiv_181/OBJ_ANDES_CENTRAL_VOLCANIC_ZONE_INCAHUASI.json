@@ -1,0 +1,1737 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI",
+ "name": "Incahuasi",
+ "hoehe": 6621,
+ "lat": -27.03347,
+ "lon": -68.29671,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "vulkanisches Gestein",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager El Escorial",
+   "lat": -26.98194,
+   "lon": -68.25556,
+   "z": 4401,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Argentino",
+   "lat": -26.99,
+   "lon": -68.29694,
+   "z": 4847,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Chileno",
+   "lat": -26.99889,
+   "lon": -68.32611,
+   "z": 4929,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Col",
+   "lat": -27.03333,
+   "lon": -68.27167,
+   "z": 5676,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Campamento Balcón",
+   "lat": -27.02056,
+   "lon": -68.28111,
+   "z": 5756,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 Ruta Vasca",
+   "lat": -27.01861,
+   "lon": -68.325,
+   "z": 5443,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_INCAHUASI_STANDARD_HIGH_ANDES_NORMAL_ROUTE",
+   "name": "Ruta del Col (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "O. Agüero, R. Bulacios, D. Lucero, R. Perea",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Escorial",
+     "lat": -26.98194,
+     "lon": -68.25556,
+     "z": 4401,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager am Col",
+     "lat": -27.03333,
+     "lon": -68.27167,
+     "z": 5676,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des großen Schneefelds",
+     "lat": -27.03083,
+     "lon": -68.275,
+     "z": 5751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochfläche vom Col",
+     "lat": -27.03111,
+     "lon": -68.28306,
+     "z": 6237,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Anmarsch zum Col",
+     "von_z": 4401,
+     "bis_z": 5676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Col zum Schneefeld",
+     "von_z": 5676,
+     "bis_z": 5751,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Großes Schneefeld",
+     "von_z": 5751,
+     "bis_z": 6237,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Hochfläche zum höchsten Punkt",
+     "von_z": 6237,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Ruta del Col",
+    "Incahuasi ruta del col primera ascension 1989 Aguero Bulacios",
+    "Incahuasi normal route north ridge summitpost",
+    "Volcan Incahuasi normal route col camp"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf",
+    "https://summitpost.org/normal-north-ridge/164840"
+   ],
+   "offen": "Januar 1989. Lagerkoordinaten aus der Quelle, die Höhenangabe 5250 m für die Hochfläche passt nicht zu den Koordinaten (Gelände etwa 6240 m).",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_ARQUEOLOGICA",
+   "name": "Ruta Arqueológica (Inkaweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Inka (1480 bis 1533), neuzeitlich A. Delclaud, J. C. Calvel",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Escorial",
+     "lat": -26.98194,
+     "lon": -68.25556,
+     "z": 4401,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Inkapfad",
+     "lat": -27.003,
+     "lon": -68.27,
+     "z": 4902,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Campamento Balcón",
+     "lat": -27.02056,
+     "lon": -68.28111,
+     "z": 5756,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Nordosthang",
+     "lat": -27.027,
+     "lon": -68.289,
+     "z": 6376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch",
+     "von_z": 4401,
+     "bis_z": 4902,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Inkapfad zum Balcón",
+     "von_z": 4902,
+     "bis_z": 5756,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Nordosthang",
+     "von_z": 5756,
+     "bis_z": 6376,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6376,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Inkaweg",
+    "Incahuasi Inca route archaeological ascent Delclaud Calvel 1988",
+    "Incahuasi ruta arqueologica inca campamento balcon",
+    "Volcan Incahuasi Inca ruins summit route",
+    "Incahuasi santuario de altura camino inca cumbre"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+   ],
+   "offen": "Die Inka bauten den Weg zwischen 1480 und 1533, erste neuzeitliche Begehung Februar 1988. Punkte zwischen den Lagern geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_ARQUEOLOGICA_INFERIOR",
+   "name": "Ruta Arqueológica, Variante Inferior",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "M. Brandán, D. Soraire",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Escorial",
+     "lat": -26.98194,
+     "lon": -68.25556,
+     "z": 4401,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zustieg zur unteren Variante",
+     "lat": -27.008,
+     "lon": -68.278,
+     "z": 5114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Variante Mitte",
+     "lat": -27.02,
+     "lon": -68.287,
+     "z": 5958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Variante oben",
+     "lat": -27.028,
+     "lon": -68.291,
+     "z": 6428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch",
+     "von_z": 4401,
+     "bis_z": 5114,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 5114,
+     "bis_z": 5958,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Mittlerer Hang",
+     "von_z": 5958,
+     "bis_z": 6428,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6428,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Variante Inferior",
+    "Incahuasi Variante Inferior Brandan Soraire 1990",
+    "Incahuasi 1990 Soraire northeast variant",
+    "Brandan Soraire Incahuasi noviembre",
+    "Incahuasi variante inferior ruta arqueologica"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+   ],
+   "offen": "November 1990. Verlauf geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_FILO_NORTE",
+   "name": "Filo Norte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "J. Suárez, A. Giménez, M. Sarmiento",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Argentino",
+     "lat": -26.99,
+     "lon": -68.29694,
+     "z": 4847,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1 am Schneefleck Nord",
+     "lat": -27.0095,
+     "lon": -68.2968,
+     "z": 5512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Norte Mitte",
+     "lat": -27.018,
+     "lon": -68.297,
+     "z": 5980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Norte oben",
+     "lat": -27.027,
+     "lon": -68.297,
+     "z": 6420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Lager 1",
+     "von_z": 4847,
+     "bis_z": 5512,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5512,
+     "bis_z": 5980,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 5980,
+     "bis_z": 6420,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 6420,
+     "bis_z": 6621,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Filo Norte",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/ Nordroute Suarez",
+    "Incahuasi north route Jaime Suarez 1996",
+    "Incahuasi filo norte 1997"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/",
+    "https://summitpost.org/normal-north-ridge/164840"
+   ],
+   "offen": "März 1997 nach Estilo Andino. Die AAJ nennt für Suárez eine Nordroute schon 1996.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_SUEDROUTE_PENCK",
+   "name": "Ruta Sur (Penck)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Walther Penck",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ojo de las Lozas Süd",
+     "lat": -27.075,
+     "lon": -68.29,
+     "z": 5074,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 der Südroute",
+     "lat": -27.052,
+     "lon": -68.293,
+     "z": 5735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang oben",
+     "lat": -27.042,
+     "lon": -68.2955,
+     "z": 6341,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Lager 1",
+     "von_z": 5074,
+     "bis_z": 5735,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Südhang",
+     "von_z": 5735,
+     "bis_z": 6341,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Gipfelanstieg",
+     "von_z": 6341,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Ruta Sur",
+    "Walther Penck 1913 Incahuasi south route first ascent",
+    "Incahuasi primera ascension 1913 Penck",
+    "Penck Incahuasi December 1913 Puna"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+   ],
+   "offen": "20. Dezember 1913. Lager 1 bei 5400 m ohne Koordinaten, Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_PELADAS_SURESTE",
+   "name": "Ruta de las Peladas (Südost)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "G. Almaraz, E. Namur, N. Pantaleón",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ojo de las Lozas Südost",
+     "lat": -27.06,
+     "lon": -68.255,
+     "z": 4914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Lager Südost",
+     "lat": -27.03667,
+     "lon": -68.27361,
+     "z": 5722,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochfläche Südost",
+     "lat": -27.03667,
+     "lon": -68.28417,
+     "z": 6268,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über Las Peladas",
+     "von_z": 4914,
+     "bis_z": 5722,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Südostflanke zur Hochfläche",
+     "von_z": 5722,
+     "bis_z": 6268,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 6268,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Ruta de las Peladas",
+    "Incahuasi ruta de las Peladas 2008 Almaraz Namur Pantaleon",
+    "Incahuasi southeast route 2008",
+    "Almaraz Namur Incahuasi abril 2008",
+    "Incahuasi sureste Ojo de las Lozas"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+   ],
+   "offen": "April 2008. Lager mit Koordinaten aus der Quelle, Basislager geschätzt."
+  },
+  {
+   "id": "ROUTE_INCAHUASI_HIGH_RIDGE_SUMMIT_TRAVERSE",
+   "name": "Filo Noroeste (Grenzgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Johan Reinhard",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chileno",
+     "lat": -26.99889,
+     "lon": -68.32611,
+     "z": 4929,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager am Schneefleck Nordwest",
+     "lat": -27.012,
+     "lon": -68.316,
+     "z": 5333,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Internationaler Grat",
+     "lat": -27.023,
+     "lon": -68.305,
+     "z": 6096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfelkrater",
+     "lat": -27.029,
+     "lon": -68.3,
+     "z": 6344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Lager",
+     "von_z": 4929,
+     "bis_z": 5333,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Grenzgrat unten",
+     "von_z": 5333,
+     "bis_z": 6096,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Grenzgrat oben",
+     "von_z": 6096,
+     "bis_z": 6344,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 6344,
+     "bis_z": 6621,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Filo Noroeste",
+    "Incahuasi filo noroeste internacional Reinhard 1985",
+    "Johan Reinhard 1985 Incahuasi ridge",
+    "Incahuasi northwest ridge route",
+    "Reinhard Incahuasi March 1985 ascent"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+   ],
+   "offen": "März 1985. Der alte Name (Gratüberschreitung) wurde diesem Gratweg zugeordnet. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_LADERA_OESTE",
+   "name": "Ladera Oeste",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "M. Kelsey",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chileno",
+     "lat": -26.99889,
+     "lon": -68.32611,
+     "z": 4929,
+     "genau": "belegt"
+    },
+    {
+     "name": "Biwak Westhang",
+     "lat": -27.027,
+     "lon": -68.315,
+     "z": 5746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhang oben",
+     "lat": -27.031,
+     "lon": -68.305,
+     "z": 6190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch",
+     "von_z": 4929,
+     "bis_z": 5746,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Westhang",
+     "von_z": 5746,
+     "bis_z": 6190,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6190,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Ladera Oeste",
+    "Incahuasi ladera oeste Kelsey 1973",
+    "Michael Kelsey 1973 Incahuasi west slope",
+    "Incahuasi west side ascent January 1973",
+    "Incahuasi cara oeste primera"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+   ],
+   "offen": "Januar 1973. Biwak bei 5700 m, Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_FILO_OESTE_VASCA",
+   "name": "Filo Oeste (Ruta Vasca)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Jabi Txikon, Arkaitz Ibarra",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chileno",
+     "lat": -26.99889,
+     "lon": -68.32611,
+     "z": 4929,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 1 Ruta Vasca",
+     "lat": -27.01861,
+     "lon": -68.325,
+     "z": 5443,
+     "genau": "belegt"
+    },
+    {
+     "name": "Filo Oeste unten",
+     "lat": -27.027,
+     "lon": -68.318,
+     "z": 5676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Oeste oben",
+     "lat": -27.0325,
+     "lon": -68.306,
+     "z": 6178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg nach Lager 1",
+     "von_z": 4929,
+     "bis_z": 5443,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Fuß des Grats",
+     "von_z": 5443,
+     "bis_z": 5676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Steiler Grat mit Schnee",
+     "von_z": 5676,
+     "bis_z": 6178,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6178,
+     "bis_z": 6621,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Ruta Vasca",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf Ruta Vasca",
+    "Incahuasi Txikon Ibarra 2012 south ridge ruta vasca",
+    "Incahuasi filo oeste Txikon"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+   ],
+   "offen": "Februar 2012. Das AJ 2013 spricht von einem steilen Südgrat am 17. Februar, Estilo Andino vom Westgrat."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_NORDOSTWAND",
+   "name": "Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Diego Cavassa",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 Nordostwand",
+     "lat": -26.997,
+     "lon": -68.27,
+     "z": 4911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 Nordostwand",
+     "lat": -27.01,
+     "lon": -68.28,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile felsige Nordostwand",
+     "lat": -27.022,
+     "lon": -68.287,
+     "z": 6045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Nordostwand",
+     "lat": -27.0295,
+     "lon": -68.2925,
+     "z": 6468,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwischen den Lagern",
+     "von_z": 4911,
+     "bis_z": 5350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5350,
+     "bis_z": 6045,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+    },
+    {
+     "name": "Steile felsige Wand",
+     "von_z": 6045,
+     "bis_z": 6468,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6468,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/ Nordostwand",
+    "Incahuasi northeast face 2018 Cavassa new route",
+    "Diego Cavassa Incahuasi 2018 cara noreste",
+    "Cavassa Weber Incahuasi enero 2018",
+    "Incahuasi NE face grade"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+   ],
+   "offen": "Januar 2018, links vom Normalweg. Lagerhöhen 4911 und 5350 m belegt, Lagen geschätzt. Keine Schwierigkeit angegeben."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_NORDWESTFLANKE",
+   "name": "Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grade II, Class 3",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lagergrube an der Ruta 31",
+     "lat": -27.01,
+     "lon": -68.36,
+     "z": 4918,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Berges Nordwest",
+     "lat": -27.018,
+     "lon": -68.324,
+     "z": 5445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld Nordwest",
+     "lat": -27.0245,
+     "lon": -68.3125,
+     "z": 5754,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der unteren Caldera",
+     "lat": -27.0295,
+     "lon": -68.304,
+     "z": 6232,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jeepspur",
+     "von_z": 4918,
+     "bis_z": 5445,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-face/1073505"
+    },
+    {
+     "name": "Geröllrinnen und Stufen",
+     "von_z": 5445,
+     "bis_z": 5754,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-face/1073505"
+    },
+    {
+     "name": "Schneefeld zur Caldera",
+     "von_z": 5754,
+     "bis_z": 6232,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-face/1073505"
+    },
+    {
+     "name": "Kurze Kletterstelle am Gipfel",
+     "von_z": 6232,
+     "bis_z": 6621,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/northwest-face/1073505"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/northwest-face/1073505 Nordwestflanke",
+    "Incahuasi northwest face first ascent year",
+    "Incahuasi northwest face Chile Ruta 31 route",
+    "Incahuasi cara noroeste ascenso desde Chile",
+    "Volcan Incahuasi scree gullies route calvmoes"
+   ],
+   "quellen": [
+    "https://summitpost.org/northwest-face/1073505"
+   ],
+   "offen": "Beschrieben auf SummitPost, ohne Jahr und Erstbegeher. Grade II, Class 3, bis etwa 35 Grad. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ruta del Col)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Escorial",
+     "lat": -26.98194,
+     "lon": -68.25556,
+     "z": 4401,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager am Col",
+     "lat": -27.03333,
+     "lon": -68.27167,
+     "z": 5676,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des großen Schneefelds",
+     "lat": -27.03083,
+     "lon": -68.275,
+     "z": 5751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochfläche vom Col",
+     "lat": -27.03111,
+     "lon": -68.28306,
+     "z": 6237,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Anmarsch zum Col",
+     "von_z": 4401,
+     "bis_z": 5676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Col zum Schneefeld",
+     "von_z": 5676,
+     "bis_z": 5751,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Großes Schneefeld",
+     "von_z": 5751,
+     "bis_z": 6237,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Hochfläche zum höchsten Punkt",
+     "von_z": 6237,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Incahuasi easiest route col",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf leichtester Weg",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/ leichtester Weg",
+    "Incahuasi ruta mas facil"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf",
+    "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+   ],
+   "offen": "Gleiche Linie wie die Ruta del Col.",
+   "gleich_wie": "ROUTE_INCAHUASI_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_ABSTIEG",
+   "name": "Abstieg über die Ruta del Col",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Escorial",
+     "lat": -26.98194,
+     "lon": -68.25556,
+     "z": 4401,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager am Col",
+     "lat": -27.03333,
+     "lon": -68.27167,
+     "z": 5676,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des großen Schneefelds",
+     "lat": -27.03083,
+     "lon": -68.275,
+     "z": 5751,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochfläche vom Col",
+     "lat": -27.03111,
+     "lon": -68.28306,
+     "z": 6237,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Incahuasi",
+     "lat": -27.03347,
+     "lon": -68.29671,
+     "z": 6621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Anmarsch zum Col",
+     "von_z": 4401,
+     "bis_z": 5676,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Col zum Schneefeld",
+     "von_z": 5676,
+     "bis_z": 5751,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Großes Schneefeld",
+     "von_z": 5751,
+     "bis_z": 6237,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    },
+    {
+     "name": "Hochfläche zum höchsten Punkt",
+     "von_z": 6237,
+     "bis_z": 6621,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Incahuasi descent route scree",
+    "Seite geöffnet https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf Abstieg",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf Abstieg",
+    "Incahuasi descenso ruta del col"
+   ],
+   "quellen": [
+    "https://estiloandino.com/_files/ugd/711a69_7b142843fe4147418adac0fbb4fc2993.pdf",
+    "https://americanalpineclub.org/publications/aaj/volcan-incahuasi-new-route-and-other-ascents/"
+   ],
+   "offen": "Gleiche Linie wie die Ruta del Col.",
+   "gleich_wie": "ROUTE_INCAHUASI_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  }
+ ]
+}
