@@ -66,10 +66,10 @@
    "name": "Mischabelgrat (Südsüdostgrat) vom Mischabeljoch-Biwak",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1876,
+   "erstbegeher": "J. Jackson mit Christian und Ulrich Almer im August 1876",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD, III (SummitPost, Wikipedia)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -162,16 +162,20 @@
     "https://summitpost.org/t-schhorn/150704",
     "https://zermatt.swiss/Media/Attraktionen/Taeschhorn",
     "https://www.bergwelten.com/a/bergportrait-taeschhorn-4-491-m",
-    "https://www.bergwelten.com/t/b/39060"
+    "https://www.bergwelten.com/t/b/39060",
+    "https://www.thomascrauwels.ch/en/blog/taschhorn-portrait-du-roi-du-massif-des-mischabels/",
+    "https://www.weltderberge.de/alpen/taesch.htm"
    ],
-   "offen": "Südsüdostgrat (Mischabelgrat), Normalweg vom Mischabeljoch-Biwak. Wikipedia: leichteste Route, AD; Bergwelten und zermatt.swiss: anspruchsvoller Normalweg; SummitPost (nach Waeber): AD, G 6, UIAA III, rund 5 Stunden vom Biwak, ein anderer Auszug AD, III, 4 bis 5 Stunden, Abstieg zum Mischabeljoch 3,5 bis 4 Stunden. Einen Versuch am Südostgrat machten 1876 J. Jackson mit Christian und Ulrich Almer (SummitPost), die erste vollständige Begehung ist in keiner gelesenen Quelle genannt, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1898). Wegen der Länge und Härte wird der Berg selten bestiegen (zermatt.swiss). Alle Zwischenpunkte und Zwischenhöhen sind geschätzt, nur Biwak (3851 m) und Gipfel sind in den Quellen. Die Lage des Mischabeljoch-Biwaks (3851 m bei SummitPost, an anderer Stelle 3861 m) ist geschätzt, keine gelesene Quelle nennt Koordinaten. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Südsüdostgrat (Mischabelgrat), Normalweg vom Mischabeljoch-Biwak. Wikipedia: leichteste Route, AD; Bergwelten und zermatt.swiss: anspruchsvoller Normalweg; SummitPost (nach Waeber): AD, G 6, UIAA III, rund 5 Stunden vom Biwak, ein anderer Auszug AD, III, 4 bis 5 Stunden, Abstieg zum Mischabeljoch 3,5 bis 4 Stunden. Wegen der Länge und Härte wird der Berg selten bestiegen (zermatt.swiss). Alle Zwischenpunkte und Zwischenhöhen sind geschätzt, nur Biwak (3851 m) und Gipfel sind in den Quellen. Die Lage des Mischabeljoch-Biwaks (3851 m bei SummitPost, an anderer Stelle 3861 m) ist geschätzt, keine gelesene Quelle nennt Koordinaten. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. thomascrauwels und weltderberge nennen für 1876 die Begehung des Grats bis zum Gipfel durch J. Jackson mit den Almers. SummitPost spricht nur von einem Versuch, deshalb wahrscheinlich.",
    "gesucht": [
     "Täschhorn Teufelsgrat Mischabelgrat Kinflanke Erstbesteigung 1862 Domhütte Mischabelhütte Route Täschhorn Dom Traverse",
     "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
     "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
-    "Abruf https://summitpost.org/t-schhorn/150704"
+    "Abruf https://summitpost.org/t-schhorn/150704",
+    "Täschhorn Südostgrat Mischabelgrat erste Begehung 1876 1887 Mischabeljoch Erstbegeher Aufstieg"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "ROUTE_TAESCHHORN_KINFLANKE",

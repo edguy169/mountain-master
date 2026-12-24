@@ -73,7 +73,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Westflanke vom Schwarztor (`ROUTE_POLLUX_WEST_FACE`)
 - [ ] Dufourspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA.json`
   - Silbersattel-Zentralcouloir (Nordrinne zum Gipfel) (`ROUTE_DUFOURSPITZE_MONTE_ROSA_SILBERSATTEL_CENTRAL_COULOIR`)
-- [ ] Täschhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`
+- [x] Täschhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN.json`
   - Mischabelgrat (Südsüdostgrat) vom Mischabeljoch-Biwak (`ROUTE_TAESCHHORN_MISCHABELGRAT`)
 - [ ] Dom, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM.json`
   - Nordflanke (Normalweg) von der Domhütte (`ROUTE_DOM_NORTH_FLANK_NORMAL_ROUTE`)
