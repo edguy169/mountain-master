@@ -45,7 +45,7 @@ public sealed partial class Spielkern
     /// selbst umgestellt hat. Die Gegend der Route muss betreten sein.
     /// </summary>
     public List<Kletterer> Zufallsteam(string route, int anzahl, int jahr = Startregeln.ErstesJahr, Vorlagenstufe? stufe = null, bool frei = false) =>
-        Teams.Gewuerfelt(Anlage, Kartei, Wuerfel, Anspruch(route, frei), anzahl, jahr, stufe);
+        Teams.Gewuerfelt(Anlage, Kartei, Wuerfel, Anspruch(route, frei), anzahl, jahr, stufe, Gelaende!.Route(route) is { Felder.Length: > 1 } ? v => Passt(route, v, jahr, frei) : null);
 
     /// <summary>Was die Route von einem Team verlangt.</summary>
     public Anspruch Anspruch(string route, bool frei = false)

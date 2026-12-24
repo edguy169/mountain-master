@@ -39,6 +39,8 @@ public sealed class Entscheidungsregeln
     public double KeineRettung { get; }
     /// <summary>Darunter reicht es für den Rückweg sicher nicht.</summary>
     public double RueckwegSicherNicht { get; }
+    /// <summary>Ab dieser Chance ist ein Risiko überhaupt zu spüren.</summary>
+    public double KleinsteChance => _chance[^1].Ab;
     public double VermisstNachStunden { get; }
 
     private readonly double[] _ziel, _rettung, _rettungAbzugZiel, _rettungAbzugNaehe, _rettungGering, _wetter, _verletzung, _kaelte, _hoehe, _andere, _faktorVerletzung;

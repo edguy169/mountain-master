@@ -35,11 +35,10 @@ public static class TeamTests
             foreach (var k in team) Ist.Gleich(a.Schwerpunkt, k.Schwerpunkt, route.Id);
             var werte = team.Select(k => (int)k[a.Faehigkeit]).ToList();
             int elite = werte.Count(w => w == 8);
-            Ist.Wahr(elite == (a.Schwerste > 7 ? 1 : 0), $"{route.Id}: {elite} Elite bei {a.Schwerste}");
-            // Die schweren Höhenmeter noch einmal selbst gezählt.
-            double schwer = route.Abschnitte.Where(x => x.Fels >= 4 || x.Eis >= 4).Sum(x => Math.Abs(x.Bis - x.Von));
-            int wand = schwer >= 600 ? 6 : schwer >= 300 ? 5 : 4;
-            int soll = Math.Clamp(Math.Max(a.Schwerste, wand), 4, 7);
+            // Es ist die niedrigste Stufe, die über die ganze Route reicht. Ohne Verlauf zählt die schwerste Stelle
+            bool Reicht(int st) => route.Felder.Length > 1 ? kern.Passt(route.Id, new Vorlage(a.Schwerpunkt, (Vorlagenstufe)st)) : a.Schwerste <= st;
+            int soll = 4; while (soll < 7 && !Reicht(soll)) soll++;
+            bool zuSchwer = !Reicht(soll); Ist.Wahr(elite == (zuSchwer ? 1 : 0), $"{route.Id}: {elite} Elite bei {a.Schwerste}");
             if (route.Abschnitte.Length == 0) ohneAbschnitte.Add(route.Id);
             Ist.Wahr(werte.Where(w => w != 8).All(w => w == soll), $"{route.Id}: Stufe {string.Join(",", werte)} statt {soll}");
             foreach (var k in team)
@@ -50,7 +49,7 @@ public static class TeamTests
             if (a.Schwerste == 0) ohne.Add(route.Id);
             // Felsleute müssen auch das Eis daneben schaffen (bei Eisleuten steht Fels auf derselben Stufe).
             if (a.Faehigkeit == Faehigkeit.Fels && team.Min(k => (int)k[Faehigkeit.Eis]) < Math.Min(route.WertEis, 5)) zweiteZuSchwer++;
-            string art = $"{a.Faehigkeit} {(a.Schwerste > 7 ? "Land vorn + 1 Elite" : ((Vorlagenstufe)soll).ToString())}";
+            string art = $"{a.Faehigkeit} {(zuSchwer ? "Land vorn + 1 Elite" : ((Vorlagenstufe)soll).ToString())}";
             je[art] = je.GetValueOrDefault(art) + 1;
             kern.Kartei.Leeren();
         }
@@ -81,28 +80,16 @@ public static class TeamTests
         Ist.Gleich(Schwerpunkt.FelsBigWall, Anspruch.Aus(5, 3, 4000).Schwerpunkt, "3 im Eis schaffen Felsleute");
     }
 
-    [Pruefung]
-    public static void Grosse_Waende_verlangen_mehr_als_die_schwerste_Stelle()
-    {
-        Vorlagenstufe Stufe(int fels, double schwerM) => Teamwahl.Stufen(Anspruch.Aus(fels, 0, 3000, schwerM), 2)[1];
-        Ist.Gleich(Vorlagenstufe.Amateur, Stufe(4, 299), "unter 300 m");
-        Ist.Gleich(Vorlagenstufe.GuterAmateur, Stufe(4, 300), "ab 300 m");
-        Ist.Gleich(Vorlagenstufe.GuterAmateur, Stufe(4, 599), "unter 600 m");
-        Ist.Gleich(Vorlagenstufe.SehrGut, Stufe(4, 600), "ab 600 m");
-        Ist.Gleich(Vorlagenstufe.ImLandVorn, Stufe(7, 1000), "die schwerste Stelle verlangt mehr");
-        Ist.Folge(new[] { Vorlagenstufe.Elite, Vorlagenstufe.ImLandVorn }, Teamwahl.Stufen(Anspruch.Aus(8, 0, 3000, 1000), 2), "die Obergrenze bleibt");
-    }
-
     [Pruefung("gegend")]
     public static void Die_genannten_Routen()
     {
-        var kern = KletterHilfe.Neu(72);
+        var kern = KletterHilfe.Neu(72); var anders = new List<string>();
         void Gegend(string name) => Ist.Wahr(kern.Betrete(name).Ok, name);
         // Werte im Schwerpunkt je Person, die stärkste zuerst.
         void Soll(string route, Faehigkeit f, int[] werte, string text)
         {
             var team = kern.Zufallsteam(route, 3);
-            Ist.Folge(werte, team.Select(k => (int)k[f]).ToArray(), text);
+            var b = kern.Planblick(route, new Vorlage(kern.Anspruch(route).Schwerpunkt, (Vorlagenstufe)Math.Clamp((int)team[^1][f], 4, 7))); Console.WriteLine($"       {text}: {string.Join(" ", team.Select(k => (int)k[f]))}, Gefahr {b.Gefahr:0}, Sturz {b.Sturz * 100:0.00} %"); if (!werte.SequenceEqual(team.Select(k => (int)k[f]))) anders.Add(text);
             kern.Kartei.Leeren();
         }
 
@@ -117,8 +104,9 @@ public static class TeamTests
 
         Gegend("massiv_06_eiger_moench_jungfrau");
         Soll("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Faehigkeit.Eis, new[] { 6, 6, 6 }, "Heckmair");
-        Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 8, 7, 7 }, "Japaner: Bohrhaken zählen nicht");
+        Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 8, 7, 7 }, "Japaner Direttissima");
         Soll("ROUTE_EIGER_WEST_FLANK", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Westflanke");
-        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Mittellegigrat");
+        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Eis, new[] { 5, 5, 5 }, "Mittellegigrat");
+        Ist.Wahr(anders.Count == 0, "anders als erwartet: " + string.Join(", ", anders));
     }
 }

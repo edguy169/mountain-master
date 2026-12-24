@@ -204,17 +204,42 @@ public sealed class Gefahrenlage
         var e = Echt(f, tag, uhr, new[] { wer.Wer.Nummer }, beginn);
         var u = karte.Gefahr(f) == Wissensstufe.Grau ? Gefahrenart.Alle : karte.Uebersehen(f);
         var w = _v.Um(f, tag, uhr);
-        bool lawine = (u & Gefahrenart.Lawine) == 0, wechte = SiehtWechte(wer, f, tag, w.SchlechteSicht);
+        bool lawine = (u & Gefahrenart.Lawine) == 0, wechte = (e.Wechte > 0 || e.WechteMittel > 0 || e.WechteGross > 0) && SiehtWechte(wer, f, tag, w.SchlechteSicht);
         return e with
         {
             Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
-            Spalte = karte.Gefahr(f) == Wissensstufe.Grau ? 0 : SpalteJe100(f, w, tag, uhr, wer.Koennen(Faehigkeit.Risiko), false), Wechte = wechte ? e.Wechte * R.WechteErkannt : 0,
+            Spalte = karte.Gefahr(f) == Wissensstufe.Grau || Spalten(f) == 0 ? 0 : SpalteJe100(f, w, tag, uhr, wer.Koennen(Faehigkeit.Risiko), false), Wechte = wechte ? e.Wechte * R.WechteErkannt : 0,
             WechteMittel = wechte ? e.WechteMittel : 0, WechteGross = wechte ? e.WechteGross : 0,
+        };
+    }
+
+    /// <summary>Dasselbe für Leute, die miteinander reden: Erkennt es einer, wissen es alle (P170).</summary>
+    public Gefahrenwerte Gesehen(int f, DateOnly tag, double uhr, IReadOnlyList<Geher> leute, Func<int, EigeneKarte> karte, IReadOnlyList<int> nummern, double? beginn = null)
+    {
+        var e = Echt(f, tag, uhr, nummern, beginn); var u = Gefahrenart.Alle; bool wechte = false, spalten = false, gibtWechte = e.Wechte > 0 || e.WechteMittel > 0 || e.WechteGross > 0; double risiko = 0; var w = _v.Um(f, tag, uhr);
+        for (int i = 0; i < leute.Count; i++)
+        {
+            var k = karte(i); bool grau = k.Gefahr(f) == Wissensstufe.Grau; if (!grau) { u &= k.Uebersehen(f); spalten = true; }
+            wechte = wechte || gibtWechte && SiehtWechte(leute[i], f, tag, w.SchlechteSicht); risiko = Math.Max(risiko, leute[i].Koennen(Faehigkeit.Risiko));
+        }
+        bool lawine = (u & Gefahrenart.Lawine) == 0;
+        return e with
+        {
+            Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
+            Spalte = !spalten || Spalten(f) == 0 ? 0 : SpalteJe100(f, w, tag, uhr, risiko, false), Wechte = wechte ? e.Wechte * R.WechteErkannt : 0, WechteMittel = wechte ? e.WechteMittel : 0, WechteGross = wechte ? e.WechteGross : 0,
         };
     }
 
     /// <summary>Hat er die Wechte heute an diesem Feld erkannt? Aus der Nähe zählt die Risikoeinschätzung, bei schlechter Sicht nur halb so oft. Einmal je Kletterer, Stelle und Tag.</summary>
     public bool SiehtWechte(Geher wer, int feld, DateOnly tag, bool schlechteSicht) =>
-        new FesterWurf($"{_welt.Wetter.Saat}|wechte sehen|{wer.Wer.Nummer}|{Wetter.TagNr(tag)}")[feld] < SiehtChance(wer.Koennen(Faehigkeit.Risiko), schlechteSicht);
+        WechteSehen(wer.Wer.Nummer, Wetter.TagNr(tag))[feld] < SiehtChance(wer.Koennen(Faehigkeit.Risiko), schlechteSicht);
+    // Der Anfang des Wurfs gilt für einen Kletterer den ganzen Tag, ihn jedes Mal neu zu bauen ist teuer
+    private FesterWurf WechteSehen(int wer, int tag)
+    {
+        if (_wechteSehen.TryGetValue((wer, tag), out var w)) return w;
+        if (_wechteSehen.Count > 2000) _wechteSehen.Clear();
+        return _wechteSehen[(wer, tag)] = new FesterWurf($"{_welt.Wetter.Saat}|wechte sehen|{wer}|{tag}");
+    }
+    private readonly Dictionary<(int, int), FesterWurf> _wechteSehen = new();
     public double SiehtChance(double risiko, bool schlechteSicht) => _welt.Regeln.Erkennt(risiko) * (schlechteSicht ? R.SchlechteSicht : 1);
 }

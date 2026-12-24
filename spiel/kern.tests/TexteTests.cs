@@ -243,7 +243,9 @@ public static class TexteTests
     {
         var (kern, _) = Neu(Ort.Wurzel());
         var verwendet = Verwendete();
-        var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k)).OrderBy(k => k).ToList();
+        // Die Ereignisse am Berg haben viele Fassungen und eine eigene Datei (S5T)
+        using var berg = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(Ort.Wurzel(), "spiel", "texte", "berg.en.json")));
+        var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k) && !berg.RootElement.TryGetProperty(k, out _)).OrderBy(k => k).ToList();
         Ist.Wahr(fehlt.Count == 0, "Schlüssel im Code ohne englischen Text: " + string.Join(", ", fehlt));
         var unbenutzt = kern.Texte.Schluessel.Where(k => !verwendet.Contains(k)).OrderBy(k => k).ToList();
         Ist.Wahr(unbenutzt.Count == 0, "Texte, die niemand braucht: " + string.Join(", ", unbenutzt));

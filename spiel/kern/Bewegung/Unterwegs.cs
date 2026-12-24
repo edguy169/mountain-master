@@ -201,7 +201,25 @@ public sealed partial class Unterwegs
     /// <param name="karte">Die Karte dessen, der schätzt. Ohne Angabe zählt, was wirklich da ist.</param>
     /// <param name="hoechstens">So oft würde er es versuchen.</param>
     /// <param name="vorderster">Wer beim Gehen vorn ist, wie bei <see cref="Versuche"/>.</param>
-    public Aussicht Frage(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf = null, EigeneKarte? karte = null, int hoechstens = 5, int vorderster = 0)
+    public Aussicht Frage(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf = null, EigeneKarte? karte = null, int hoechstens = 5, int vorderster = 0) =>
+        Frage(leute, st, wie, tag, uhr, lauf, karte is null ? null : new Blickende(leute, _ => karte, false), hoechstens, vorderster);
+
+    /// <summary>
+    /// Dasselbe für eine Gruppe, die miteinander redet: Erkennt einer eine Gefahr, wissen es alle (P170).
+    /// </summary>
+    /// <param name="karten">Die Karten der Leute, in derselben Reihenfolge.</param>
+    public Aussicht FrageGemeinsam(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, IReadOnlyList<EigeneKarte> karten, int hoechstens = 5, int vorderster = 0) =>
+        Frage(leute, st, wie, tag, uhr, lauf, new Blickende(leute, i => karten[i], true), hoechstens, vorderster);
+
+    /// <summary>Nur das Klettern selbst, ohne das, was von außen kommt. Damit vergleicht man schnell mehrere Arten, eine Stelle anzugehen.</summary>
+    public Aussicht FrageNurKlettern(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, int hoechstens = 5) =>
+        Frage(leute, st, wie, tag, uhr, lauf, Niemand, hoechstens, 0);
+    private static readonly Blickende Niemand = new(Array.Empty<Geher>(), _ => throw new InvalidOperationException(), false);
+
+    /// <summary>Wer hinschaut und was er weiß.</summary>
+    private sealed record Blickende(IReadOnlyList<Geher> Leute, Func<int, EigeneKarte> Karte, bool Alle);
+
+    private Aussicht Frage(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, Blickende? karte, int hoechstens, int vorderster)
     {
         if (leute.Count == 0) return Aussicht.Nein(Hindernis.KannNichtMehr);
         // Noch nicht gewürfelt, ob sie die leichteste Linie finden: Dann zählt beides, so oft es vorkommt
@@ -213,7 +231,7 @@ public sealed partial class Unterwegs
         return new Aussicht(Hindernis.Keins, M(a.Stunden, b.Stunden), M(a.Klappt, b.Klappt), M(a.AmEnde, b.AmEnde), M(a.Fehlversuche, b.Fehlversuche), a.JeKletterer.Zip(b.JeKletterer, (x, y) => x.Gemischt(y, v)).ToArray());
     }
 
-    private Aussicht FrageAuf(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, EigeneKarte? karte, int hoechstens, int vorderster)
+    private Aussicht FrageAuf(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, Blickende? karte, int hoechstens, int vorderster)
     {
         double stunden, klappt = 1, ende = 1, fehl = 0; int vorn = vorderster % leute.Count;
         var sturz = new Sturzausgang[leute.Count]; double[] seil = new double[leute.Count], seilTot = new double[leute.Count];
@@ -246,7 +264,7 @@ public sealed partial class Unterwegs
             stunden = einzeln ? DauerEinzeln(je, ganz, hoechstens) : ende * ganz + fehl * _r.FehlversuchStunden;
         }
         var droht = new Bedrohung[leute.Count];
-        var ge = Drohen(leute, st, wie, tag, uhr, stunden, karte, vorn, !st.Klettern ? 1 : wie.AmFixseil ? 0 : ende);
+        var ge = ReferenceEquals(karte, Niemand) ? new Bedrohung[leute.Count] : Drohen(leute, st, wie, tag, uhr, stunden, karte, vorn, !st.Klettern ? 1 : wie.AmFixseil ? 0 : ende);
         for (int i = 0; i < droht.Length; i++)
         {
             double sch = Math.Min(1, sturz[i].Schlimm);
@@ -277,10 +295,14 @@ public sealed partial class Unterwegs
         return t;
     }
 
+    /// <summary>Was an einer Stelle von außen droht, wenn man so lange dort bleibt, ohne sich zu bewegen. Karten wie bei <see cref="FrageGemeinsam"/>.</summary>
+    public IReadOnlyList<Bedrohung> Droht(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double stunden, IReadOnlyList<EigeneKarte>? karten = null) =>
+        Drohen(leute, st, wie, tag, uhr, stunden, karten is null ? null : new Blickende(leute, i => karten[i], true), 0, 0);
+
     /// <summary>Die Gefahren einer Stelle für jeden, der dabei ist, Stunde für Stunde wie beim Würfeln.</summary>
     /// <param name="vorn">Wer vorn geht. Er tritt in die Spalten und auf die Wechten.</param>
     /// <param name="hinueber">So oft kommen sie wirklich hinüber. Wer scheitert, löst nichts aus.</param>
-    private Bedrohung[] Drohen(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double stunden, EigeneKarte? karte, int vorn, double hinueber)
+    private Bedrohung[] Drohen(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double stunden, Blickende? karte, int vorn, double hinueber)
     {
         var r = new Bedrohung[leute.Count]; var g = Gefahren.R; double ab = uhr, beginn = Kletternde.Zeit(tag, uhr); var nummern = leute.Select(l => l.Wer.Nummer).ToArray(); int glied = -1, amSeil = AmSeil(leute, wie), helfer = leute.Count - 1;
         bool aus = !wie.AmFixseil && st.Klettern && Art(leute, wie) == Seilart.OhneSeil;      // aus der Wand geworfen
@@ -297,10 +319,10 @@ public sealed partial class Unterwegs
             for (double t = ab; ;)
             {
                 double ende = Math.Min(bis, Math.Floor(t + 1e-9) + 1), dt = ende - t; bool erst = t == ab;
-                Gefahrenwerte echt = karte is null ? Gefahren.Echt(f, tag, t, nummern, beginn) : default;
+                Gefahrenwerte alle = karte is null ? Gefahren.Echt(f, tag, t, nummern, beginn) : karte.Alle ? Gefahren.Gesehen(f, tag, t, karte.Leute, karte.Karte, nummern, beginn) : default;
                 for (int i = 0; i < r.Length; i++)
                 {
-                    var e = karte is null ? echt : Gefahren.Gesehen(f, tag, t, leute[i], karte, beginn);
+                    var e = karte is { Alle: false } ? Gefahren.Gesehen(f, tag, t, leute[i], karte.Karte(i), beginn) : alle;
                     // Einzeln trifft eine Lawine von oben nur einen von ihnen, und die anderen können graben
                     bool einzeln = wie.Einzeln && helfer > 0;
                     double lawTot = einzeln ? Treffer.LawineTot(wand, helfer, Treffer.Suchgeraet(leute[i], leute.Where((_, j) => j != i), null)) : Treffer.LawineTot(wand, 0, null);

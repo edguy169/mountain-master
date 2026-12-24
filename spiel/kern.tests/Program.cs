@@ -19,6 +19,8 @@ try
         case "tour": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (t.Name.Contains(args[1])) { var e = MountainMaster.Tests.Bewegung.Probetouren.Lauf(t, int.Parse(Option("--nr") ?? "0"), !args.Contains("--ruhig"), null, true, Console.Out); Console.WriteLine($"{e.Ende} {e.Gesamt:0.0} h"); } return 0;
         case "blick": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (args.Length > 1 && t.Name.Contains(args[1])) MountainMaster.Tests.Bewegung.Probetouren.Blick(t, Console.Out); return 0;
         case "touren": MountainMaster.Tests.Bewegung.Probetouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), !args.Contains("--ruhig"), Console.Out, Option("--stufe") is string st ? (Vorlagenstufe)int.Parse(st) : null, Option("--nur") ?? "", !args.Contains("--leer")); return 0;   // Vergleich aus dem Auftrag S3
+        case "umkehr": MountainMaster.Tests.Entscheiden.Umkehrtouren.ErstAnders = args.Contains("--erst"); if (Option("--nr") is string un) { foreach (var f in MountainMaster.Tests.Entscheiden.Umkehrtouren.Alle) if (f.Tour.Name.Contains(Option("--nur") ?? "")) { var e = MountainMaster.Tests.Entscheiden.Umkehrtouren.Lauf(f, int.Parse(un), int.Parse(Option("--stufe") ?? f.Passend.ToString()), Console.Out); Console.WriteLine($"{e.Stand} {e.Stunden:0.0} h"); } } else MountainMaster.Tests.Entscheiden.Umkehrtouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), Console.Out, Option("--nur") ?? "", Option("--stufe") is string us ? int.Parse(us) : null); return 0;   // mit Umkehren, Auftrag S4.1
+        case "stufen": MountainMaster.Tests.Entscheiden.Umkehrtouren.Stufen(Console.Out, Option("--nur") ?? ""); return 0;   // P334, Auftrag S4.1
         case "linien": MountainMaster.Tests.Linien.Linienversuch.Zeige(args[1], Console.Out); return 0;   // zum Ansehen, S4.3
         case "wert": MountainMaster.Tests.Wert.TourwertungTests.Tabelle(args[1], int.Parse(args[2]), Console.Out); return 0;   // zum Ansehen, S4.5
         case "blindprobe": MountainMaster.Tests.Linien.Blindprobe.Lauf(Console.Out, Option("--schreib")); return 0;   // P136, Auftrag S4
@@ -30,7 +32,7 @@ try
 }
 catch (Exception e)
 {
-    Console.WriteLine("FEHLER: " + e.Message);
+    Console.WriteLine("FEHLER: " + e.Message); if (args.Contains("--spur")) Console.WriteLine(e);
     return 2;
 }
 

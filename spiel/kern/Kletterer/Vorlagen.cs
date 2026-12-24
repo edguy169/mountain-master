@@ -36,8 +36,8 @@ public static class Teams
     public static double Frauenanteil(int jahr) => jahr >= 2020 ? .20 : jahr >= 1990 ? .15 : jahr >= 1980 ? .10 : .05;
 
     /// <summary>Das Team zur Route (P334): Leute aus Vorlagen, Stufe nach <see cref="Teamwahl"/>. Die Figur des Spielers zählt nicht mit.</summary>
-    public static List<Kletterer> Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, Anspruch anspruch, int anzahl, int jahr = Startregeln.ErstesJahr, Vorlagenstufe? stufe = null) =>
-        Teamwahl.Stufen(anspruch, anzahl, stufe).Select(s => AusVorlage(anlage, kartei, r, new Vorlage(anspruch.Schwerpunkt, s), jahr)).ToList();
+    public static List<Kletterer> Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, Anspruch anspruch, int anzahl, int jahr = Startregeln.ErstesJahr, Vorlagenstufe? stufe = null, Func<Vorlage, bool>? passt = null) =>
+        Teamwahl.Stufen(anspruch, anzahl, stufe, passt).Select(s => AusVorlage(anlage, kartei, r, new Vorlage(anspruch.Schwerpunkt, s), jahr)).ToList();
 
     /// <summary>
     /// Kletterer der Welt ohne Bezug zu einer Route: wie mit den Zufallsknöpfen, das Land aber nach den Anteilen (P82).

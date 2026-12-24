@@ -1,14 +1,11 @@
 namespace MountainMaster.Kern;
 
 /// <summary>
-/// Was eine Route von einem Team verlangt (P334): die schwerste Stelle und die Fähigkeit, die dort zählt, dazu wie viele
-/// Höhenmeter der Route schwer sind (<see cref="SchwerM"/>, für die großen Wände).
+/// Was eine Route von einem Team verlangt (P334): die schwerste Stelle und die Fähigkeit, die dort zählt. Wie gut die Leute
+/// sein müssen, rechnet <see cref="Spielkern.Passt"/> über die ganze Route.
 /// </summary>
-public sealed record Anspruch(Faehigkeit Faehigkeit, int Schwerste, double SchwerM = 0)
+public sealed record Anspruch(Faehigkeit Faehigkeit, int Schwerste)
 {
-    /// <summary>Ab diesem Wert in Fels oder Eis zählen die Höhenmeter eines Abschnitts als schwer (Übergang bis S4.1).</summary>
-    public const int SchwerAbWert = 4;
-
     /// <summary>
     /// ANNAHME: Ein "hoher Berg", an dem die Höhe zählt, beginnt bei 7.000 m wie bei Vereinen und Stiftungen.
     /// Offene Frage im Bericht S2.
@@ -34,8 +31,8 @@ public sealed record Anspruch(Faehigkeit Faehigkeit, int Schwerste, double Schwe
     /// <see cref="Vorlage.Abstand"/> darunter) zu schwach wären, kommen Leute für Eis und Mixed, die beides auf der
     /// Stufe können. Offene Frage im Bericht S2.
     /// </summary>
-    public static Anspruch Aus(int fels, int eis, double gipfelM, double schwerM = 0) =>
-        new(gipfelM >= HoherBergAbM ? Faehigkeit.Hoehe : IstGemischt(fels, eis) ? Faehigkeit.Eis : Faehigkeit.Fels, Math.Max(fels, eis), schwerM);
+    public static Anspruch Aus(int fels, int eis, double gipfelM) =>
+        new(gipfelM >= HoherBergAbM ? Faehigkeit.Hoehe : IstGemischt(fels, eis) ? Faehigkeit.Eis : Faehigkeit.Fels, Math.Max(fels, eis));
 
     private static bool IstGemischt(int fels, int eis) => eis > 0 && eis > fels - Vorlage.Abstand;
 
@@ -48,33 +45,22 @@ public sealed record Anspruch(Faehigkeit Faehigkeit, int Schwerste, double Schwe
         int fels = route.WertFels;
         if (!frei && route.Abschnitte.Any(a => a.Haken > 0))
             fels = route.Abschnitte.Max(a => a.Haken is > 0 and < 4 ? Math.Min(a.Fels, WertMitHaken[a.Haken]) : a.Fels);
-        double schwer = route.Abschnitte.Where(a => a.Fels >= SchwerAbWert || a.Eis >= SchwerAbWert).Sum(a => Math.Abs(a.Bis - a.Von));
-        return Aus(fels, route.WertEis, gipfelM, schwer);
+        return Aus(fels, route.WertEis, gipfelM);
     }
 }
 
 /// <summary>Welche Stufe die Leute eines gewürfelten Teams haben (P334).</summary>
 public static class Teamwahl
 {
-    /// <summary>
-    /// Die eine Stelle für S4.1: Ist jemand nach dieser Vorlage der Route gewachsen? Bis das Entscheiden am Berg
-    /// gebaut ist (P170), zählen die schwerste Stelle und, als Übergang, die Länge der schweren Abschnitte.
-    /// </summary>
-    public static bool Gewachsen(Vorlage vorlage, Anspruch anspruch) =>
-        vorlage.Werte()[(int)anspruch.Faehigkeit] >= anspruch.Schwerste && vorlage.Stufe >= MindestensNachWand(anspruch.SchwerM);
-
-    /// <summary>
-    /// ÜBERGANG bis S4.1 genau rechnet (Nachtrag S2.6): Ab 300 m schweren Höhenmetern mindestens guter Amateur, ab 600 m
-    /// (dort beginnen die großen Wände) mindestens sehr gut.
-    /// </summary>
-    public static Vorlagenstufe MindestensNachWand(double schwerM) =>
-        schwerM >= 600 ? Vorlagenstufe.SehrGut : schwerM >= 300 ? Vorlagenstufe.GuterAmateur : Vorlagenstufe.Amateur;
+    /// <summary>Hat eine Route keinen Verlauf in der Karte, zählt nur ihre schwerste Stelle.</summary>
+    public static bool Gewachsen(Vorlage vorlage, Anspruch anspruch) => vorlage.Werte()[(int)anspruch.Faehigkeit] >= anspruch.Schwerste;
 
     /// <summary>
     /// Die Stufe je Person. Die niedrigste, die reicht, höchstens "im Land vorn". Reicht das nicht, ist genau einer
     /// Elite. Hat der Spieler selbst eine Stufe gewählt, gilt seine für alle.
     /// </summary>
-    public static Vorlagenstufe[] Stufen(Anspruch anspruch, int anzahl, Vorlagenstufe? gewaehlt = null)
+    /// <param name="passt">Fühlen sich Leute nach dieser Vorlage auf der ganzen Route noch wohl? Ohne Angabe zählt die schwerste Stelle.</param>
+    public static Vorlagenstufe[] Stufen(Anspruch anspruch, int anzahl, Vorlagenstufe? gewaehlt = null, Func<Vorlage, bool>? passt = null)
     {
         var stufen = new Vorlagenstufe[anzahl];
         if (gewaehlt is { } g)
@@ -83,7 +69,7 @@ public static class Teamwahl
             return stufen;
         }
         for (var s = Vorlagenstufe.Amateur; s <= Vorlagenstufe.ImLandVorn; s++)
-            if (Gewachsen(new Vorlage(anspruch.Schwerpunkt, s), anspruch))
+            if (new Vorlage(anspruch.Schwerpunkt, s) is var v && (passt?.Invoke(v) ?? Gewachsen(v, anspruch)))
             {
                 Array.Fill(stufen, s);
                 return stufen;

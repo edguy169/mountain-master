@@ -69,10 +69,16 @@ public sealed class Ausstattung
         set { if (value is null) _teile.Remove(teil); else _teile[teil] = value; }
     }
     public bool Hat(string teil) => this[teil] is not null;
+    /// <summary>Alles, auch Kaputtes, für den Spielstand.</summary>
+    public IEnumerable<(string Teil, Geraet Geraet)> Alle => _teile.OrderBy(t => t.Key, StringComparer.Ordinal).Select(t => (t.Key, t.Value));
 
     private readonly HashSet<string> _verloren = new(StringComparer.Ordinal);
     /// <summary>Es ist heruntergefallen und fehlt für den Rest der Tour (P125).</summary>
     public void Verliere(string teil) { if (_teile.Remove(teil)) _verloren.Add(teil); }
+    /// <summary>Aus dem Spielstand: Das war schon verloren.</summary>
+    internal void MerkeVerloren(string teil) => _verloren.Add(teil);
+    /// <summary>Ändert sich, sobald etwas dazukommt, fehlt oder schlechter wird.</summary>
+    internal int Stempel { get { int h = _verloren.Count * 7919; foreach (var (t, g) in _teile) h += t.GetHashCode(StringComparison.Ordinal) * ((int)g.Zustand + 1); return h; } }
     /// <summary>Was unterwegs verloren ging.</summary>
     public IReadOnlyCollection<string> Verloren => _verloren;
     /// <summary>Hatte er es dabei, und es ist kaputt oder verloren?</summary>

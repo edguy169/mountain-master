@@ -1,0 +1,231 @@
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Gefahren;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Entscheiden;
+
+// Hier passiert, was beschlossen ist: gehen, klettern, abseilen, schlafen. Alles Gewürfelte steckt in Unterwegs, hier wird es eingetragen und erlebt.
+public sealed partial class Bergtour
+{
+    /// <summary>Die schwerste Stelle, die auf diesem Stück noch geklettert wird, null wenn sie nur gehen.</summary>
+    private static Stelle? NaechsteKletterei(Berggruppe g)
+    {
+        Stelle? s = null; for (int i = g.Stelle; i < g.Weg.Stellen.Count; i++) { var x = g.Weg.Stellen[i]; if (i == g.Stelle && !x.Klettern) return null; if (!x.Klettern) break; if (s is null || x.Wert > s.Wert) s = x; if (x.Ort >= 0) break; }
+        return s;
+    }
+
+    /// <summary>Wechselt das Gelände, wird neu gemischt (P309): im Fels zu zweit oder zu dritt, sonst gehen alle zusammen, über den Gletscher an Seilen zu drei bis sechs.</summary>
+    private List<List<Mitglied>> Teile(Berggruppe g, List<Mitglied> leute, Stelle? klettern)
+    {
+        if (klettern is null) { bool eis = _g.Gletscher[g.Feld] != 0; if (leute.Count <= 6 || !eis) return new() { leute.ToList() }; return _u.Seilschaften.Einteilen(leute, Seilgelaende.Gletscher, l => l.Koerper.Koennen(Faehigkeit.Risiko), Naehe, -99)!; }
+        if (leute.Count <= 3) return new() { leute.ToList() };
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); double S(Mitglied l) => _u.Rechnung.Summe(l.Geher, klettern, tag, uhr, g.Abwaerts).Summe;
+        return _u.Seilschaften.Einteilen(leute, Seilgelaende.Fels, S, Naehe) ?? _u.Seilschaften.Einteilen(leute, Seilgelaende.Fels, S, Naehe, -99)!;
+        static double Naehe(Mitglied a, Mitglied b) => a.Mag?.Invoke(b.Nummer) ?? 50;
+    }
+
+    /// <summary>Alle Seile versuchen die nächste Stelle. Sie klettern nebeneinander, es dauert so lange wie das langsamste.</summary>
+    private void Gehe(Berggruppe g, List<Mitglied> leute)
+    {
+        var st = g.Weg.Stellen[g.Stelle]; bool vorherKlettern = g.Seile.Count > 0 && g.Kletterten;
+        if (g.Seile.Count == 0 || vorherKlettern != st.Klettern || g.Seile.Sum(s => s.Leute.Count(l => l.Lebt)) != leute.Count)
+        {
+            var alt = g.Seile.ToArray(); g.Seile.Clear(); foreach (var t in Teile(g, leute, NaechsteKletterei(g))) { var s = new Seilschaft(); s.Leute.AddRange(t); foreach (var a in alt) if (a.Leute.Contains(t[0]) && vorherKlettern == st.Klettern) { s.Lauf = a.Lauf; s.Drueber = a.Drueber && t.All(a.Leute.Contains); s.Fehlversuche = a.Fehlversuche; } g.Seile.Add(s); }
+            if (vorherKlettern != st.Klettern) Melde(g, st.Klettern ? "berg.wird_steiler" : "berg.wird_leichter");
+        }
+        g.Kletterten = st.Klettern; var beginn = g.Jetzt; var (tag, uhr) = Vorausschau.Zeit(beginn); double dauer = 0; bool halt = false; int feld = g.Feld; var danach = new List<Action>();
+        foreach (var seil in g.Seile)
+        {
+            if (seil.Drueber) continue;
+            var l = seil.Leute.Where(x => x.Lebt).ToArray(); if (l.Length == 0) { seil.Drueber = true; continue; }
+            var technik = seil.Lauf.Fortschritt > 0 ? Technik.Haken : g.Technik; var b = V.Stelle(l, st, technik, beginn, g.Abwaerts, seil.Lauf, g.Nachziehen, g.Neuland);
+            if (b is null) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
+            var wie = b.Wie; if (wie.MitHaken && HaengtBis(g, l, b) is double h) wie = wie with { HoechstensStunden = h };
+            var koerper = l.Select(x => x.Geher).ToArray();
+            var e = b.Abseilen ? _u.SeileAb(koerper, st, tag, uhr, _w) : _u.Versuche(koerper, st, wie, tag, uhr, _w, seil.Lauf, g.Stelle);
+            if (e.Ausgang == Ausgang.NichtMoeglich) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
+            double stunden = e.Stunden; dauer = Math.Max(dauer, stunden);
+            Schreibe(g, st, l, wie, b.Abseilen, e, stunden); Trage(g, l, e.Stuecke, danach);
+            if (e.Haken > 0) g.Haken += e.Haken;
+            switch (e.Ausgang)
+            {
+                case Ausgang.Geschafft:
+                    seil.Drueber = true; g.Zusammengebrochen = 0; if (e.SeilKlemmt) { Melde(g, "berg.seil_klemmt"); dauer += SeilHolen; }
+                    foreach (var x in l) if (x.Karte is { } ka) { g.KartenNeu = true; ka.Geklettert(st.Glieder.Select(y => y.Feld)); } if (b.Draussen >= GefaehrlichAb || b.Sturz >= GefaehrlichAb) foreach (var x in l) danach.Add(() => Erlebe(g, x, Erlebnis.GefaehrlicheStelle)); break;
+                case Ausgang.Teilweise: break;
+                case Ausgang.Fehlversuch or Ausgang.Sturz: seil.Fehlversuche++; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.Gescheitert; if (e.Wer is { } wer) Melde(g, "berg.gescheitert", new[] { wer.Wer.Nummer }); break;
+                default: halt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; break;
+            }
+        }
+        Vor(g, dauer);
+        foreach (var d in danach) d();
+        foreach (var s in g.Seile) if (!s.Drueber && s.Leute.All(l => !l.Lebt)) s.Drueber = true;
+        if (halt || g.Seile.Any(s => !s.Drueber)) return;
+        // Beim Gehen verfehlt man den Weg nur bei Nacht, Nebel oder Sturm (beim Klettern steckt das schon in der Stelle). Bis sie es merken, laufen sie umsonst. ANNAHME: Danach stehen sie wieder vor derselben Stelle
+        if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal)))
+        { g.Verirrt = true; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf(); } return; }
+        g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
+        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
+    }
+
+    /// <summary>ANNAHME: Klemmt das Seil beim Abseilen, kostet es eine halbe Stunde, es freizubekommen (P125 nennt nur, dass man noch einmal hinaufklettert oder es abschneidet).</summary>
+    private const double SeilHolen = .5;
+    /// <summary>ANNAHME: So viel muss mindestens drohen, damit eine Stelle danach als gefährlich zählt (P54). Das ist die zweite Stufe aus P170.</summary>
+    private const double GefaehrlichAb = .003;
+
+    /// <summary>Mit Haken können sie mittendrin aufhören: wenn es dunkel wird oder die Kraft auf 10 gefallen wäre. null heißt, die Zeit reicht für die ganze Stelle.</summary>
+    private double? HaengtBis(Berggruppe g, IReadOnlyList<Mitglied> l, Stellenblick b)
+    {
+        var (_, dunkel) = V.Hell(g.Jetzt); double h = g.Jetzt < dunkel ? (dunkel - g.Jetzt).TotalHours : 24; for (int i = 0; i < l.Count; i++) if (b.Energie[i] > 0) h = Math.Min(h, Math.Max(.5, (l[i].Koerper.Energie - 10) / (b.Energie[i] / Math.Max(.01, b.Stunden))));
+        return h < b.Stunden ? Math.Max(.5, h) : null;
+    }
+
+    private void Schreibe(Berggruppe g, Stelle st, IReadOnlyList<Mitglied> l, Vorgehen wie, bool abseilen, Ergebnis e, double stunden)
+    {
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); bool da = e.Ausgang == Ausgang.Geschafft; double hoch = 0; foreach (var s in e.Stuecke) hoch = Math.Max(hoch, Math.Max(s.HoeheVon, s.HoeheBis));
+        Verlauf.Stuecke.Add(new Tourstueck
+        {
+            Leute = l.Select(x => x.Nummer).ToArray(), Tag = tag, Uhr = uhr, Stunden = stunden, Felder = st.Glieder.Select(x => x.Feld).ToArray(), Linie = st.Linie, Abwaerts = g.Abwaerts, Seil = wie.Seil, Wert = st.Wert, HoechsterPunkt = hoch, Geschafft = da,
+            Art = abseilen ? Fortbewegung.Abseilen : !st.Klettern ? Fortbewegung.Gehen : wie.AmFixseil ? Fortbewegung.AmFixseil : wie.MitHaken ? Fortbewegung.MitHaken : Fortbewegung.Frei, MitFlasche = l.Where(x => x.Koerper.Flasche).Select(x => x.Nummer).ToArray(),
+            Haken = e.Haken, FixseilGelegt = e.FixseilStuecke, Fehlversuche = e.Ausgang is Ausgang.Fehlversuch or Ausgang.Sturz ? 1 : 0,
+        });
+    }
+
+    // ---- Eintragen und erleben -----------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Was passiert ist, geht in die Körper. Was es mit den Köpfen macht, kommt danach, wenn die Zeit vergangen ist.</summary>
+    private void Trage(Berggruppe g, IReadOnlyList<Mitglied> leute, IReadOnlyList<Stueck> stuecke, List<Action> danach)
+    {
+        foreach (var s in stuecke)
+        {
+            Mitglied? m = null; foreach (var l in leute) if (l.Nummer == s.Kletterer) m = l; if (m is null || !m.Lebt) continue;
+            var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2); var helm = m.Geher.Ausstattung[Bewegung.Teil.Helm]; int vorher = Verletzt(m.Koerper);
+            _k.Bewege(m.Koerper, s, Umgebung.Aus(_welt.Wetter, _welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), _w, Meldungen, helm is not null, helm?.Angeschlagen ?? false);
+            Nutzt?.Invoke(m.Geher, leute.Select(l => l.Geher).ToArray(), s);
+            if (s.Verloren is { } weg) { Melde(g, "berg.teil_verloren", new[] { m.Nummer }, new object[] { weg }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Ausruestung; }
+            Unfaelle(g, m, s.Unfaelle, vorher, danach);
+        }
+    }
+
+    private static int Verletzt(Koerper k) { int s = 0; foreach (var l in k.Leiden) if (Koerperregeln.IstVerletzung(l.Art)) s = Math.Max(s, (int)l.Stufe); return s; }
+
+    private void Unfaelle(Berggruppe g, Mitglied m, IReadOnlyList<Unfall> unfaelle, int vorher, List<Action> danach)
+    {
+        foreach (var u in unfaelle)
+        {
+            string? was = u.Ursache switch
+            {
+                Unfallursache.Sturz => u.Folge == Unfallfolge.Tot && !u.Gehalten ? "berg.absturz" : u.Folge == Unfallfolge.Heil ? "berg.beinahe" : "berg.sturz", Unfallursache.Steinschlag => u.Folge == Unfallfolge.Heil ? "berg.steinschlag" : "berg.stein_trifft",
+                Unfallursache.Eisschlag => u.Folge == Unfallfolge.Heil ? "berg.eisschlag" : "berg.eis_trifft", Unfallursache.Lawine => "berg.lawine_trifft", Unfallursache.Spalte => "berg.in_der_spalte", _ => "berg.blitz",
+            };
+            Melde(g, was, was is "berg.steinschlag" or "berg.eisschlag" ? null : new[] { m.Nummer });
+            if (u.Ursache is Unfallursache.Lawine or Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Spalte) foreach (var l in g.Leute) if (l.Karte is { } ka) { g.KartenNeu = true; ka.Passiert(g.Naechste.Glieder.Select(x => x.Feld).ToArray(), Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt)), u.Ursache switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac }, _welt.Regeln); }
+            // Beinahe-Unfall: jeder gehaltene Sturz und alles, was auf dem eigenen Feld herunterkommt und einen nicht verletzt (P170)
+            if (u.Folge == Unfallfolge.Heil && m.Lebt) danach.Add(() => Erlebe(g, m, Erlebnis.BeinaheAbgestuerzt));
+            if (u.InDerSpalte && m.Lebt) danach.Add(() => AusDerSpalte(g, m, u));
+        }
+        Pruefe(g, m, vorher, danach);
+    }
+
+    /// <summary>Ist er tot oder schwerer verletzt als vorher, steht es im Verlauf, und die anderen erleben es mit.</summary>
+    private void Pruefe(Berggruppe g, Mitglied m, int vorher, List<Action>? danach)
+    {
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); int jetzt = Verletzt(m.Koerper);
+        void Dann(Action a) { if (danach is null) a(); else danach.Add(a); }
+        if (!m.Lebt)
+        {
+            if (Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot)) return;
+            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache)); Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null;
+            Dann(() => { foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.TodDaneben, 0, m); });
+        }
+        else if (jetzt > vorher)
+        {
+            Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, (Vorfallart)(jetzt - 1), g.Feld, tag, uhr)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; var art = m.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe)!.Art;
+            Melde(g, jetzt == 1 ? "berg.verletzt_leicht" : "berg.verletzt_schwer", new[] { m.Nummer }, new object[] { art });
+            Dann(() => { if (m.Lebt) Erlebe(g, m, Erlebnis.SelbstVerletzt, jetzt); if (jetzt >= 3) foreach (var l in g.Lebende.ToArray()) if (!ReferenceEquals(l, m)) Erlebe(g, l, Erlebnis.AndererSchwerVerletzt, 0, m); });
+        }
+    }
+
+    private void Erlebe(Berggruppe g, Mitglied m, Erlebnis was, int stufe = 0, Mitglied? wer = null)
+    {
+        if (!m.Lebt) return;
+        double fuehrung = 0; if (g.Fuehrer is { Lebt: true } f && !ReferenceEquals(f, m)) fuehrung = f.Koerper.Koennen(Faehigkeit.Fuehrung);
+        var w = Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, was, g.Jetzt, _w, stufe, wer is null ? Entscheiden.Naehe.Fremder : m.Naehe(wer.Nummer), fuehrung);
+        if (w.Reaktion != Reaktion.Nichts) Melde(g, w.Reaktion == Reaktion.Schock ? "berg.schock" : "berg.schreck", new[] { m.Nummer });
+        if (w.Panik == Stufe.Keine) return;
+        Melde(g, w.Panik >= Stufe.Schwer ? "berg.panik_rennt" : "berg.panik", new[] { m.Nummer }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper;
+        // Wer selbst ruhig ist, kümmert sich um ihn (P129)
+        Mitglied? hilft = null; foreach (var l in g.Lebende) if (!ReferenceEquals(l, m) && l.Gemuet.InPanik(g.Jetzt) == Stufe.Keine && (hilft is null || l.Koerper.Koennen(Faehigkeit.Fuehrung) > hilft.Koerper.Koennen(Faehigkeit.Fuehrung))) hilft = l;
+        if (hilft is not null) { Gemuet.Beruhigt(m.Koerper, m.Gemuet, hilft.Koerper.Koennen(Faehigkeit.Fuehrung), g.Jetzt); Melde(g, "berg.beruhigt", new[] { hilft.Nummer, m.Nummer }); }
+    }
+
+    /// <summary>Aus der Spalte kommen (P113): Sind genug da, ziehen sie ihn, zu zweit zieht der Partner, sonst sucht er selbst einen Ausgang und klettert.</summary>
+    private void AusDerSpalte(Berggruppe g, Mitglied m, Unfall u)
+    {
+        var helfer = g.Lebende.Where(l => !ReferenceEquals(l, m) && l.Koerper.Gehen.Kann == Kann.Selbst).ToArray(); var folge = u.Folge; bool seil = helfer.Length > 0 && Ausstattung.Beste(g.Lebende.Select(l => l.Geher).ToArray(), Bewegung.Teil.Seil) is not null; int wand = _bergung.WirfWand(_w);
+        bool Versuch(Spaltenweg weg, int nr = 0)
+        {
+            if (!m.Lebt || _bergung.Aussicht(weg, m.Geher, helfer.Length > 0 ? helfer.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Kraft))!.Geher : null, u.HoeheM, folge, wand, nr) is not var (c, h)) return false;
+            Ruhe(g, h, false); return m.Lebt && _w.Random() < c;
+        }
+        bool raus = seil && (helfer.Length >= 2 ? Versuch(Spaltenweg.MehrereZiehen) : Versuch(Spaltenweg.PartnerZieht) || Versuch(Spaltenweg.PartnerZieht) || Versuch(Spaltenweg.PartnerZieht));
+        if (!raus && u.Gehalten) raus = Versuch(Spaltenweg.SelbstAmSeil);
+        if (!raus) raus = Versuch(Spaltenweg.Ausgang);
+        for (int i = 0; i < 4 && !raus && m.Lebt && folge < Unfallfolge.Schwer; i++)
+        {
+            if (raus = Versuch(Spaltenweg.Hinausklettern, i)) break;
+            var zurueck = _bergung.WirfZurueck(u.HoeheM, _w); int vorher = Verletzt(m.Koerper); if (zurueck > Unfallfolge.Heil) _k.Verunglueckt(m.Koerper, new Unfall(Unfallursache.Spalte, zurueck, u.HoeheM, false), _w, Meldungen, m.Geher.Ausstattung.Hat(Bewegung.Teil.Helm)); if (zurueck > folge) folge = zurueck; Pruefe(g, m, vorher, null);
+        }
+        if (raus) Melde(g, "berg.aus_der_spalte", new[] { m.Nummer }); else if (m.Lebt) Hilfe(g, m);
+    }
+
+    // ---- Rasten, schlafen, Tage -------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Sie bleiben, wo sie sind. In der Nacht wird geschlafen, höchstens acht Stunden, davor und am Tag gerastet.</summary>
+    private void Ruhe(Berggruppe g, double stunden, bool lager)
+    {
+        while (stunden > .01)
+        {
+            var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;
+            var (was, plaetze, bauen, nass) = V.Nachtlager(leute, feld, g.Zelt, g.Jetzt); if (!lager) for (int i = 0; i < plaetze.Length; i++) plaetze[i] = plaetze[i] with { Schlafsack = Schlafsack.Keiner };
+            var (hellVon, dunkel) = V.Hell(g.Jetzt); bool nachts = g.Jetzt >= dunkel || g.Jetzt < hellVon; double bis = nachts ? ((g.Jetzt >= dunkel ? V.Hell(g.Jetzt.AddDays(1)).Von : hellVon) - g.Jetzt).TotalHours : (dunkel - g.Jetzt).TotalHours;
+            double h = Math.Min(stunden, Math.Max(.05, bis)); bool schlaf = lager && h >= 3 && (nachts || stunden <= 12); if (!schlaf) h = Math.Min(h, 4); else if (h > 8.5) h -= 8;       // erst wach, dann acht Stunden Schlaf bis zum Morgen
+            if (schlaf && Math.Min(stunden, Math.Max(.05, bis)) > 8.5) schlaf = false;
+            if (lager && bauen > 0 && !g.Gebaut) { g.Gebaut = true; h = Math.Min(stunden, bauen); foreach (var l in leute) _k.Arbeite(l.Koerper, h, Um(feld, g.Jetzt), _w, Meldungen); Vor(g, h); stunden -= h; continue; }
+            var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>();
+            for (int i = 0; i < leute.Count; i++)
+            {
+                var l = leute[i]; int vorher = Verletzt(l.Koerper); foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(l.Koerper, x, _w, Meldungen, l.Geher.Ausstattung.Hat(Bewegung.Teil.Helm));
+                if (l.Lebt) { if (schlaf) _k.Schlafe(l.Koerper, h, plaetze[i], u, _w, Meldungen); else _k.Raste(l.Koerper, h, plaetze[i], u, _w, Meldungen); }
+                if (schlaf) NutztNachts?.Invoke(l.Geher, was, tag);
+                if (was is Unterkunft.Huette or Unterkunft.Zelt) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt);
+                Unfaelle(g, l, e.Stuecke[i].Unfaelle, vorher, danach);
+            }
+            if (lager && h >= 2) { var ende = g.Jetzt.AddHours(h); Verlauf.Rasten.Add(new Tourrast(leute.Select(l => l.Nummer).ToArray(), feld, tag, uhr, DateOnly.FromDateTime(ende), ende.TimeOfDay.TotalHours, feld == Verlauf.Ausgangspunkt, was is not (Unterkunft.Huette or Unterkunft.Zelt))); }
+            Vor(g, h); foreach (var d in danach) d(); stunden -= h;
+            if (danach.Count > 0 && g.NeuEntscheiden) break;                      // es ist etwas passiert, sie reden neu
+        }
+        g.Gebaut = false; g.NachtFuer = -1;
+    }
+    private Umgebung Um(int feld, DateTime wann, bool nass = false) { var (d, h) = Vorausschau.Zeit(wann); return Umgebung.Aus(_welt.Wetter, _welt.Zone, _g.Z[feld], d, h, nass); }
+
+    /// <summary>Die Uhr geht weiter. Um sechs Uhr früh ist der Tag davor zu Ende: Hunger, Heilung, Anpassung, Verfassung.</summary>
+    private void Vor(Berggruppe g, double stunden)
+    {
+        g.Jetzt = g.Jetzt.AddHours(stunden);
+        while (g.Jetzt >= g.TagFertig.AddDays(2).ToDateTime(new TimeOnly(6, 0)))
+        {
+            g.TagFertig = g.TagFertig.AddDays(1); double hoehe = _g.Z[g.Feld]; bool sturm = V.Lage(g.Feld, g.Jetzt).Sturm, allein = g.Lebende.Count() == 1;
+            double teilt = g.Lebende.Select(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)).DefaultIfEmpty(0).Max();        // wer es am besten kann, teilt ein
+            foreach (var l in g.Lebende.ToArray())
+            {
+                // Reicht es nicht bis einen Tag nach dem geplanten Ende, gibt es halbe Rationen (P170)
+                double isst = V.L.RationJeTag(l.Rationen, 1, (g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) / 10, teilt); if (isst is > 0 and < 1 && !g.HalbeRationen) { g.HalbeRationen = true; Melde(g, "berg.halbe_rationen"); }
+                double ab = Math.Min(l.Rationen, V.L.Verbrauch(1, 1, isst, teilt)); if (l.Rationen <= 0) isst = 0; l.Rationen -= ab; int vorher = Verletzt(l.Koerper);
+                // ANNAHME: Solange er Gas und Essen hat, hat er auch Wasser
+                _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < 2500, Bergtag: true), _w, Meldungen); Gemuet.Tag(l.Koerper, l.Gemuet, l.Wesen, allein, sturm && g.OhneFortschritt > 0); Pruefe(g, l, vorher, null);
+            }
+        }
+    }
+}

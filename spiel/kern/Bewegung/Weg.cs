@@ -92,6 +92,22 @@ public sealed class Weg
         return new Weg(g, Glieder(g, felder, LaengeMal(g, route)), regeln.Etappen, steht, abseilen, route.Id) { Route = route };
     }
 
+    private Weg(Weg w)
+    {
+        // Dieselben Stellen in umgekehrter Reihenfolge, damit man beim Umkehren von jeder Stelle aus weiß, wo man weitergeht
+        Gelaende = w.Gelaende; Route = w.Route; LaengeM = w.LaengeM; Aufstieg = w.Abstieg; Abstieg = w.Aufstieg; int n = w.Stellen.Count; var s = new Stelle[n];
+        for (int i = 0; i < n; i++)
+        {
+            var x = w.Stellen[n - 1 - i]; var g = new Glied[x.Glieder.Length]; for (int k = 0; k < g.Length; k++) g[k] = x.Glieder[^(k + 1)] with { Hoehenmeter = -x.Glieder[^(k + 1)].Hoehenmeter };
+            s[i] = new Stelle { Nr = i, Glieder = g, LaengeM = x.LaengeM, Hoehenmeter = -x.Hoehenmeter, Wert = x.Wert, Gefahr = x.Gefahr, Ort = i < n - 1 ? w.Stellen[n - 2 - i].Ort : -1, Minuten = x.Minuten, Linie = x.Linie };
+        }
+        Stellen = s; Etappen = Array.Empty<Etappe>();
+    }
+
+    /// <summary>Derselbe Weg zurück. Wer vor Stelle i steht, geht hier bei Stelle Anzahl minus i weiter. Etappen hat er keine.</summary>
+    public Weg Zurueck() => _zurueck ??= new Weg(this);
+    private Weg? _zurueck;
+
     private static double LaengeMal(Gelaende g, Route route)
     {
         double summe = 0;

@@ -141,16 +141,18 @@ public sealed class Entscheidung
     /// <param name="moeglich">Je Person dieselben Möglichkeiten in derselben Reihenfolge, aus ihrer Sicht.</param>
     /// <param name="spieler">Was der Spieler gewählt hat. Führt er, gilt seine Wahl als Plan.</param>
     /// <param name="letztesWort">Falsch, wenn der Führer nur die Punkte bekommt und abgestimmt wird (P182).</param>
+    /// <param name="vorab">Je Person, was sie sowieso will, etwa weil sie sich an die ausgemachte Umkehrzeit hält (P177).</param>
     /// <param name="rolle">Wessen Rolle zu dieser Lage passt.</param>
     /// <param name="wissen">Je Person, wie viel der Strecke sie kennt.</param>
     public Beschluss Einigen(IReadOnlyList<Person> gruppe, IReadOnlyList<IReadOnlyList<Moeglichkeit>> moeglich, IReadOnlyList<double> grenzen, Lagenart lage, Person? fuehrer = null, Gruppenart art = Gruppenart.Freunde, Person? rolle = null,
-        IReadOnlyList<double>? wissen = null, bool auftrag = false, bool eis = false, bool abstieg = false, (Person Wer, int Nr)? spieler = null, bool letztesWort = true)
+        IReadOnlyList<double>? wissen = null, bool auftrag = false, bool eis = false, bool abstieg = false, (Person Wer, int Nr)? spieler = null, bool letztesWort = true, IReadOnlyList<int?>? vorab = null)
     {
         int n = gruppe.Count, plan = -1; var w = new Wunsch[n]; var st = new double[n]; var punkte = new Dictionary<int, double>(); bool umgestimmt = false;
         for (int i = 0; i < n; i++)
         {
             var p = gruppe[i];
             if (spieler is { } s && ReferenceEquals(s.Wer, p)) w[i] = new(s.Nr, Wunschart.Spieler, 0);
+            else if (vorab?[i] is int schon) w[i] = new(schon, Wunschart.Gern, Gefahr(p, moeglich[i][schon], gruppe));
             else
             {
                 w[i] = Will(p, moeglich[i], grenzen[i], gruppe, abstieg);

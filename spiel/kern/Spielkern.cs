@@ -95,6 +95,7 @@ public sealed partial class Spielkern : IDisposable
         SpeichereBewegung(stand);
         SpeichereLager(stand);
         SpeichereLinien(stand);
+        SpeichereTour(stand);
         SpeichereSeiten(stand);
         return Spielstand.Von(Wuerfel, stand);
     }
@@ -120,6 +121,7 @@ public sealed partial class Spielkern : IDisposable
             LadeLinien(s.Stand);
             LadeKletterer(s.Stand);
             LadeKoerper(s.Stand);
+            LadeTour(s.Stand, wuerfel);
             LadeSeiten(s.Stand);
             Wuerfel = wuerfel;
         }
@@ -134,7 +136,7 @@ public sealed partial class Spielkern : IDisposable
         _laedt = false;
         if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
-    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, "werte" };
+    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, "werte" };
 
     /// <summary>Solange geladen wird, bleibt die alte Gegend offen. Vielleicht wird sie noch gebraucht.</summary>
     private bool _laedt;

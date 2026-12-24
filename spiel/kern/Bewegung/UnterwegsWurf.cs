@@ -348,8 +348,16 @@ public sealed partial class Unterwegs
 
     // ---- Stücke -----------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wie die Stücke aussähen, wenn alles glattgeht. Damit schätzt man, was ein Weg an Energie kostet. Ändert nichts.</summary>
+    public IReadOnlyList<Stueck> Vorschau(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double stunden, bool abseilen = false)
+    {
+        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var a = new Lauf(leute, tag, uhr, Ohne);
+        return Fertig(a, st, wie, stunden, Ausgang.Geschafft, null, null, null, 0, abseilen ? Stueckart.Abseilen : st.Klettern ? Stueckart.Klettern : null, true).Stuecke;
+    }
+    private static readonly Zufall Ohne = new(0);
+
     /// <summary>Macht aus dem, was passiert ist, für jeden ein Stück.</summary>
-    private Ergebnis Fertig(Lauf a, Stelle st, Vorgehen wie, double stunden, Ausgang aus, Versuchsplan? plan, HashSet<int>? gescheitert, Spurstand[]? spur, int vorn, Stueckart? art = null)
+    private Ergebnis Fertig(Lauf a, Stelle st, Vorgehen wie, double stunden, Ausgang aus, Versuchsplan? plan, HashSet<int>? gescheitert, Spurstand[]? spur, int vorn, Stueckart? art = null, bool vorschau = false)
     {
         if (a.Halt is double halt) { stunden = halt + a.Dazu; aus = Ausgang.Unfall; }
         bool da = aus is Ausgang.Geschafft or Ausgang.Teilweise; int von = st.FeldVon, bis = da ? st.FeldBis : a.Halt is null ? von : a.HaltFeld;
@@ -370,20 +378,20 @@ public sealed partial class Unterwegs
         var r = new Stueck[a.Leute.Count]; var stuetzt = plan is null && art is null ? Stuetzen(a.Leute, st) : null;
         for (int i = 0; i < r.Length; i++)
         {
-            var g = a.Leute[i]; var k = plan?.Leute[i]; bool gesichert = plan is not null && !wie.AmFixseil && Art(a.Leute, wie) == Seilart.Gesichert;
-            double last = k?.LastAnteil ?? Rechnung.LastAnteil(g, st, a.Tag, a.Uhr); if (stuetzt?[i] == 2) last = Math.Max(1, last);
+            var g = a.Leute[i]; var k = plan?.Leute[i]; bool gesichert = (plan is not null || vorschau && st.Klettern && art == Stueckart.Klettern) && !wie.AmFixseil && Art(a.Leute, wie) == Seilart.Gesichert;
+            double last = k?.LastAnteil ?? (vorschau && wie.Nachziehen ? 0 : Rechnung.LastAnteil(g, st, a.Tag, a.Uhr)); if (stuetzt?[i] == 2) last = Math.Max(1, last);
             var was = art ?? (st.Klettern ? wie.FixseilLegen && !k!.Vorn && Traegt(i) ? Stueckart.Sichern : Stueckart.Klettern : haupt > Schneestufe.Keiner && !inSpur ? Stueckart.Spuren : Stueckart.Gehen);
             r[i] = new Stueck
             {
                 Kletterer = g.Wer.Nummer, Tag = a.Tag, Uhr = a.Uhr, Stunden = stunden, FeldVon = von, FeldBis = bis, HoeheVon = hVon, HoeheBis = hBis, Art = was, LaengeM = weg, Wert = st.Wert,
                 Boden = (Untergrund)Array.IndexOf(boden, boden.Max()), Schnee = haupt, FertigeSpur = inSpur, Gangart = wie.Gangart, PlatzInReihe = was == Stueckart.Spuren ? Math.Min(4, (i - vorn + r.Length) % r.Length + 1) : 0,
-                LastKg = wie.Nachziehen && plan is not null ? 0 : g.LastKg, LastAnteil = last, Gesichert = gesichert, MitHaken = wie.MitHaken && plan is not null, AmFixseil = wie.AmFixseil && plan is not null,
-                Ziehen = gesichert && wie.Ziehen && r.Length > 1 && !Rechnung.Quergang(k!.Punkte.Feld) ? k.Vorn ? Ziehen.Zieht : Ziehen.WirdGezogen : Ziehen.Nein,
+                LastKg = wie.Nachziehen && (plan is not null || vorschau) ? 0 : g.LastKg, LastAnteil = last, Gesichert = gesichert, MitHaken = wie.MitHaken && (plan is not null || vorschau), AmFixseil = wie.AmFixseil && (plan is not null || vorschau),
+                Ziehen = gesichert && k is not null && wie.Ziehen && r.Length > 1 && !Rechnung.Quergang(k!.Punkte.Feld) ? k.Vorn ? Ziehen.Zieht : Ziehen.WirdGezogen : Ziehen.Nein,
                 StehtStunden = was is Stueckart.Warten or Stueckart.Sichern ? stunden : gesichert || was == Stueckart.Abseilen ? stunden * _r.StehtAmStand(r.Length) : 0,
                 Fehlversuche = gescheitert?.Contains(i) == true ? 1 : 0, Unfaelle = a.Unfaelle[i], Verloren = a.Verloren[i], WirdGestuetzt = stuetzt?[i] == 1, Stuetzt = stuetzt?[i] == 2,
             };
         }
-        if (da && art is null)
+        if (da && art is null && !vorschau)
         {
             var (tag, uhr) = Verhaeltnisse.Zeit(a.Tag, a.Uhr + stunden);
             foreach (var g in st.Glieder) if (Rechnung.AufSchnee(g.Feld, a.Tag, schnee.Stufe(g.Feld))) _welt.Spuren.Tritt(g.Feld, tag, uhr);

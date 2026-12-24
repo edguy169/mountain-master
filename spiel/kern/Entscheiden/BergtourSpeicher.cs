@@ -1,0 +1,89 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Leiten;
+
+namespace MountainMaster.Kern.Entscheiden;
+
+// Die laufende Tour im Spielstand: nur der Stand von jetzt. Körper, Karten, Haken und Würfel speichert der Kern an ihren eigenen Stellen.
+// Wartet gerade eine Frage auf den Spieler, steht sie nicht im Stand. Beim nächsten Schritt nach dem Laden kommt sie genauso wieder, denn beim Entscheiden wird nicht gewürfelt.
+public sealed partial class Bergtour
+{
+    private static JsonArray Feld<T>(IEnumerable<T> x) => new(x.Select(y => (JsonNode?)JsonValue.Create(y)).ToArray());
+    private static double[] Zahlen(JsonNode? x) => x!.AsArray().Select(y => y!.GetValue<double>()).ToArray();
+    private static int[] Nummern(JsonNode? x) => x!.AsArray().Select(y => y!.GetValue<int>()).ToArray();
+
+    public JsonObject Speichern() => new()
+    {
+        ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["erst_anders"] = ErstEinenAnderenWeg, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? Frage!.Lage : null)).ToArray()),
+    };
+
+    private static JsonObject Speichern(Mitglied l)
+    {
+        var o = new JsonObject { ["nr"] = l.Nummer, ["ziel"] = (int)l.Ziel, ["essen"] = l.Rationen, ["last"] = l.Geher.LastKg, ["ausruestung"] = new JsonArray(l.Geher.Ausstattung.Alle.Select(x => (JsonNode?)new JsonArray(x.Teil, x.Geraet.Modell.Id, (int)x.Geraet.Zustand, x.Geraet.Gekauft, x.Geraet.BenutztAm)).ToArray()) };
+        if (l.Geher.Ausstattung.Verloren.Count > 0) o["verloren"] = Feld(l.Geher.Ausstattung.Verloren.OrderBy(x => x, StringComparer.Ordinal));
+        if (l.Geher.Geuebt.Count > 0) o["geuebt"] = new JsonObject(l.Geher.Geuebt.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)new JsonArray(x.Value.Tage, x.Value.Geklettert, x.Value.VonAnderen))));
+        if (l.Gemuet.Speichern() is { Count: > 0 } g) o["gemuet"] = g;
+        if (l.Spieler) o["spieler"] = true; if (l.Flaschenplan != 0) { o["flasche"] = (int)l.Flaschenplan; o["flasche_ab"] = l.FlascheAbM; } if (l.Familie != 1) o["familie"] = l.Familie; if (l.NachScheitern) o["gescheitert"] = true; if (l.Karte is null) o["weiss_alles"] = true; if (l.Geher.KenntWeg) o["kennt_weg"] = true; if (l.Geher.Eingeuebt != 0) o["eingeuebt"] = l.Geher.Eingeuebt; if (l.Geher.Zuletzt is { } z) o["seil"] = (int)z;
+        return o;
+    }
+
+    private Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle)
+    {
+        int nr = o["nr"]!.GetValue<int>(); var a = new Ausstattung(); foreach (var x in o["ausruestung"]!.AsArray()) a[x![0]!.GetValue<string>()] = new Geraet(_welt.Ausruestung.Modell(x[1]!.GetValue<string>()), (Geraetezustand)x[2]!.GetValue<int>()) { Gekauft = x[3]?.GetValue<int>(), BenutztAm = x[4]!.GetValue<int>() }; if (o["verloren"] is JsonArray ve) foreach (var x in ve) a.MerkeVerloren(x!.GetValue<string>());
+        var g = geher(nr, a); g.LastKg = o["last"]!.GetValue<double>(); g.KenntWeg = o["kennt_weg"] is not null; g.Eingeuebt = o["eingeuebt"]?.GetValue<double>() ?? 0; if (o["geuebt"] is JsonObject ue) foreach (var (route, x) in ue) g.Geuebt[route] = new Einuebung(x![0]!.GetValue<double>(), x[1]!.GetValue<bool>(), x[2]!.GetValue<bool>()); g.Zuletzt = o["seil"] is { } s ? (Seilart)s.GetValue<int>() : null;
+        return new Mitglied(g, Wesenszuege.Von(g.Wer, alle))
+        {
+            Blick = Welt.Blick.Von(g.Wer, alle), Karte = o["weiss_alles"] is null ? _welt.Karte(nr) : null, Gemuet = o["gemuet"] is JsonObject ge ? Entscheiden.Gemuet.Laden(ge) : new Gemuet(), Ziel = (Zielgewicht)o["ziel"]!.GetValue<int>(), Rationen = o["essen"]!.GetValue<double>(),
+            Spieler = o["spieler"] is not null, Flaschenplan = (Flaschenplan)(o["flasche"]?.GetValue<int>() ?? 0), FlascheAbM = o["flasche_ab"]?.GetValue<double>() ?? 7000, Familie = o["familie"]?.GetValue<double>() ?? 1, NachScheitern = o["gescheitert"] is not null,
+        };
+    }
+
+    // Eine Route aus der Karte steht nur mit ihrer Kennung da, eine eigene Linie mit ihren Feldern
+    private static JsonNode Speichern(Weg w) => w.Route is { } r ? JsonValue.Create(r.Id) : new JsonObject { ["linie"] = w.Stellen[0].Linie, ["felder"] = Feld(w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) };
+    private Weg LadeWeg(JsonNode n, bool ab) => n is JsonObject o ? Weg.Ueber(_g, Nummern(o["felder"]), _u.Regeln, _welt.Jahr.Steht, o["linie"]?.GetValue<string>())
+        : Weg.Auf(_g, _g.Route(n.GetValue<string>()) ?? throw new InvalidDataException("Route " + n), _u.Regeln, ab, _welt.Jahr.Steht);
+
+    private static JsonObject Speichern(Streckenplan p) => new() { ["wer"] = Feld(p.Wer), ["h"] = Feld(p.StundenAb), ["e"] = new JsonArray(p.EnergieAb.Select(e => (JsonNode?)Feld(e)).ToArray()) };
+    private static Streckenplan LadePlan(JsonNode? n, Weg w) => new() { Weg = w, Wer = Nummern(n!["wer"]), StundenAb = Zahlen(n["h"]), EnergieAb = n["e"]!.AsArray().Select(Zahlen).ToArray() };
+
+    /// <param name="offen">Worüber diese Gruppe gerade redet, während der Spieler überlegt.</param>
+    private static JsonObject Speichern(Berggruppe g, Lagenart? offen)
+    {
+        var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() };
+        var o = new JsonObject
+        {
+            ["leute"] = new JsonArray(g.Leute.Select(l => (JsonNode?)Speichern(l)).ToArray()), ["art"] = (int)g.Art, ["auf"] = Speichern(g.Auf), ["ab"] = Speichern(g.Ab), ["weg"] = Array.FindIndex(wege, w => ReferenceEquals(w, g.Weg)), ["stelle"] = g.Stelle, ["jetzt"] = g.Jetzt, ["beginn"] = g.Beginn, ["technik"] = (int)g.Technik, ["stand"] = (int)g.Stand,
+            ["merker"] = Feld(new[] { g.Abwaerts, g.Umgekehrt, g.Zelt, g.Frei, g.Neuland, g.Nachziehen, g.Auftrag, g.NeuEntscheiden || offen is not null, g.UmkehrGefragt, g.Kletterten, g.KartenNeu, g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen, g.Gipfeltag }), ["zahlen"] = Feld(new[] { (int)(offen ?? g.Anlass), (int)g.LetztesWetter, g.LetzterKoerper, g.GefragtAn, g.TagFertig.DayNumber, g.Warten, g.Zusammengebrochen, g.OhneFortschritt - (offen is null ? 0 : 1), g.NachtFuer }), ["haken"] = g.Haken,
+            ["dunkel_gefragt"] = g.DunkelGefragt, ["gut"] = g.Gut, ["nacht"] = Feld(g.NachtBringt), ["plan"] = new JsonArray(Speichern(g.PlanAuf!), Speichern(g.PlanAb!), Speichern(g.PlanZurueck!)),
+            ["schlafplatz"] = new JsonArray(wege.Select(w => (JsonNode?)string.Concat(Enumerable.Range(0, w.Stellen.Count).Select(i => g.Schlafplatz.TryGetValue((w, i), out bool ja) ? ja ? '1' : '0' : '-'))).ToArray()),
+            ["seile"] = new JsonArray(g.Seile.Select(s => (JsonNode?)new JsonObject { ["wer"] = Feld(s.Leute.Select(l => l.Nummer)), ["drueber"] = s.Drueber, ["fehl"] = s.Fehlversuche, ["oben"] = Feld(s.Leute.Where(l => s.Lauf.IstOben(l.Geher)).Select(l => l.Nummer)), ["verfehlt"] = s.Lauf.Verfehlt, ["versuche"] = s.Lauf.Versuche, ["fortschritt"] = s.Lauf.Fortschritt, ["ueber_boden"] = s.Lauf.UeberBoden }).ToArray()),
+        };
+        if (g.Fuehrer is { } f) o["fuehrer"] = f.Nummer; if (g.Umkehrzeit is { } u) o["umkehrzeit"] = u; if (g.ObenUm is { } ob) o["oben_um"] = ob; if (g.Hilflos is { } h) o["hilflos"] = h;
+        return o;
+    }
+
+    /// <summary>Stellt eine Tour wieder her. Körper, Karten und der Berg müssen schon geladen sein.</summary>
+    /// <param name="geher">Baut jemanden aus der Kartei mit dieser Ausrüstung.</param>
+    public static Bergtour Laden(JsonObject o, Vorausschau v, Entscheidung e, Gemuetsregeln gemuet, Leiterregeln leiten, Zufall wurf, Func<int, Ausstattung, Geher> geher, Eigenschaften alle)
+    {
+        var t = new Bergtour(v, e, gemuet, leiten, Tourverlauf.Laden(o["verlauf"]!.AsObject()), wurf) { Spielweise = (Spielweise)o["spielweise"]!.GetValue<int>(), Rivale = o["rivale"]!.GetValue<bool>(), Zuschauer = o["zuschauer"]!.GetValue<bool>(), ErstEinenAnderenWeg = o["erst_anders"]!.GetValue<bool>() };
+        foreach (var x in o["gruppen"]!.AsArray())
+        {
+            var m = x!["merker"]!.AsArray().Select(y => y!.GetValue<bool>()).ToArray(); var z = Nummern(x["zahlen"]);
+            var g = new Berggruppe { Auf = t.LadeWeg(x["auf"]!, false), Ab = t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14] };
+            g.Nr = t.Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => t.LadeMitglied(y!.AsObject(), geher, alle))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
+            var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
+            (g.Abwaerts, g.Umgekehrt, g.NeuEntscheiden, g.UmkehrGefragt, g.Kletterten, g.KartenNeu) = (m[0], m[1], m[7], m[8], m[9], m[10]); (g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen) = (m[11], m[12], m[13]); g.Anlass = (Lagenart)z[0]; g.LetztesWetter = (Bergwetter)z[1]; (g.LetzterKoerper, g.GefragtAn, g.TagFertig, g.Warten, g.Zusammengebrochen, g.OhneFortschritt, g.NachtFuer) = (z[2], z[3], DateOnly.FromDayNumber(z[4]), z[5], z[6], z[7], z[8]);
+            g.Haken = x["haken"]!.GetValue<double>(); g.DunkelGefragt = x["dunkel_gefragt"]!.GetValue<DateTime>(); g.Gut = x["gut"]!.GetValue<DateTime>(); g.NachtBringt = Zahlen(x["nacht"]); g.NachtWeg = g.Weg; var p = x["plan"]!; g.PlanAuf = LadePlan(p[0], g.Auf); g.PlanAb = LadePlan(p[1], g.Ab); g.PlanZurueck = LadePlan(p[2], wege[2]);
+            for (int w = 0; w < 3; w++) { string s = x["schlafplatz"]![w]!.GetValue<string>(); for (int i = 0; i < s.Length; i++) if (s[i] != '-') g.Schlafplatz[(wege[w], i)] = s[i] == '1'; }
+            foreach (var y in x["seile"]!.AsArray())
+            {
+                var s = new Seilschaft { Drueber = y!["drueber"]!.GetValue<bool>(), Fehlversuche = y["fehl"]!.GetValue<int>(), Lauf = new Stellenlauf { UeberBoden = y["ueber_boden"]!.GetValue<double>(), Verfehlt = y["verfehlt"]?.GetValue<bool>(), Versuche = y["versuche"]!.GetValue<int>(), Fortschritt = y["fortschritt"]!.GetValue<double>() } };
+                s.Leute.AddRange(Nummern(y["wer"]).Select(Wer)); foreach (int nr in Nummern(y["oben"])) s.Lauf.Oben.Add(Wer(nr).Geher); g.Seile.Add(s);
+            }
+            if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); t.Gruppen.Add(g);
+        }
+        return t;
+    }
+}
