@@ -1,0 +1,1131 @@
+{
+ "ziel": "NEU|Grigna und Resegone|Grigna Settentrionale",
+ "name": "Grigna Settentrionale",
+ "hoehe": 2409,
+ "lat": 45.9534,
+ "lon": 9.38768,
+ "gestein": [
+  {
+   "was": "Kalk, stellenweise brüchig",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/grigne/152376"
+  }
+ ],
+ "orte": [
+  {
+   "art": "startort",
+   "name": "Vo di Moncodeno",
+   "lat": 45.977,
+   "lon": 9.385,
+   "z": 1436,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=3414"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Via della Ganda)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vo di Moncodeno",
+     "lat": 45.977,
+     "lon": 9.385,
+     "z": 1436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Bogani",
+     "lat": 45.965,
+     "lon": 9.385,
+     "z": 1816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Conca di Moncodeno",
+     "lat": 45.958,
+     "lon": 9.386,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grigna Settentrionale",
+     "lat": 45.9534,
+     "lon": 9.38768,
+     "z": 2409,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1436,
+     "bis_z": 1816,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grigne/152376"
+    },
+    {
+     "name": "Geröllkessel",
+     "von_z": 1816,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grigne/152376"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 2150,
+     "bis_z": 2409,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grigne/152376"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/grigne/152376",
+    "https://www.vienormali.it/mobile/cima-scheda.asp?cod=275",
+    "https://www.lucalorenzetti.com/grigna-settentrionale/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Normalweg von Norden."
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_ABSTIEG",
+   "name": "Abstieg über die Via della Ganda",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vo di Moncodeno",
+     "lat": 45.977,
+     "lon": 9.385,
+     "z": 1436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Bogani",
+     "lat": 45.965,
+     "lon": 9.385,
+     "z": 1816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Conca di Moncodeno",
+     "lat": 45.958,
+     "lon": 9.386,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grigna Settentrionale",
+     "lat": 45.9534,
+     "lon": 9.38768,
+     "z": 2409,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1436,
+     "bis_z": 1816,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grigne/152376"
+    },
+    {
+     "name": "Geröllkessel",
+     "von_z": 1816,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grigne/152376"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 2150,
+     "bis_z": 2409,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grigne/152376"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/grigne/152376",
+    "https://www.vienormali.it/mobile/cima-scheda.asp?cod=275",
+    "https://www.lucalorenzetti.com/grigna-settentrionale/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_GRIGNA_SETTENTRIONALE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_CRESTA_DI_PIANCAFORMIA",
+   "name": "Cresta di Piancaformia",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kramer Dürer",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "F+",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vo di Moncodeno",
+     "lat": 45.977,
+     "lon": 9.385,
+     "z": 1436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bocchetta di Prada",
+     "lat": 45.97,
+     "lon": 9.375,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Piancaformia",
+     "lat": 45.961,
+     "lon": 9.38,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grigna Settentrionale",
+     "lat": 45.9534,
+     "lon": 9.38768,
+     "z": 2409,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Bocchetta",
+     "von_z": 1436,
+     "bis_z": 1620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 1620,
+     "bis_z": 2050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Felsiger Gipfelgrat",
+     "von_z": 2050,
+     "bis_z": 2409,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/",
+    "https://www.gulliver.it/itinerari/grigna-settentrionale-o-grignone-cresta-piancaformia/",
+    "https://www.summitpost.org/grigne/152376"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Schöner Nordwestgrat."
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_SASSO_CAVALLO_CARUGATI",
+   "name": "Sasso Cavallo, Carugati und Ripamonti",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1910,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gino Carugati und Giorgio Ripamonti",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD (geschätzt)",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Elisa",
+     "lat": 45.945,
+     "lon": 9.374,
+     "z": 1515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Carugati",
+     "lat": 45.9445,
+     "lon": 9.366999999999999,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Carugati",
+     "lat": 45.947,
+     "lon": 9.366999999999999,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sasso Cavallo",
+     "lat": 45.949,
+     "lon": 9.37,
+     "z": 1923,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter den Sasso Cavallo",
+     "von_z": 1515,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Linker Wandrand unten",
+     "von_z": 1550,
+     "bis_z": 1730,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Linker Wandrand oben",
+     "von_z": 1730,
+     "bis_z": 1923,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/",
+    "https://www.summitpost.org/grigne/152376"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Nur der Name ist belegt. 400 m am linken Wandrand.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_SASSO_CAVALLO_CASSIN",
+   "name": "Sasso Cavallo Südostwand, Via Cassin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Riccardo Cassin und Mario Dell'Oro",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "VI-, A2",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Elisa",
+     "lat": 45.945,
+     "lon": 9.374,
+     "z": 1515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Cassin",
+     "lat": 45.9445,
+     "lon": 9.37,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Cassin",
+     "lat": 45.947,
+     "lon": 9.37,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sasso Cavallo",
+     "lat": 45.949,
+     "lon": 9.37,
+     "z": 1923,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter den Sasso Cavallo",
+     "von_z": 1515,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Platten und Risse",
+     "von_z": 1550,
+     "bis_z": 1730,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Gelbe Überhänge",
+     "von_z": 1730,
+     "bis_z": 1923,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/",
+    "https://www.lucalorenzetti.com/grigna-settentrionale/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "1932. Mit künstlichen Stellen.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_SASSO_CAVALLO_OPPIO",
+   "name": "Sasso Cavallo, Via Oppio",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Nino Oppio und Oreste Dell'Era",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "VI, A2",
+   "grad_uiaa": 7,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Elisa",
+     "lat": 45.945,
+     "lon": 9.374,
+     "z": 1515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Oppio",
+     "lat": 45.9445,
+     "lon": 9.371799999999999,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Oppio",
+     "lat": 45.947,
+     "lon": 9.371799999999999,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sasso Cavallo",
+     "lat": 45.949,
+     "lon": 9.37,
+     "z": 1923,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter den Sasso Cavallo",
+     "von_z": 1515,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Lange Verschneidungen",
+     "von_z": 1550,
+     "bis_z": 1730,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 1730,
+     "bis_z": 1923,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/",
+    "https://www.lucalorenzetti.com/grigna-settentrionale/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "1938. 450 m, anhaltend schwer.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_SASSO_CAVALLO_VIA_DEI_CORVI",
+   "name": "Sasso Cavallo, Via dei Corvi",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Giuseppe Alippi, Benigno Balatti, Gianfranco Tantardini und Ezio Molteni",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, A3",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Elisa",
+     "lat": 45.945,
+     "lon": 9.374,
+     "z": 1515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Corvi",
+     "lat": 45.9445,
+     "lon": 9.368799999999998,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Corvi",
+     "lat": 45.947,
+     "lon": 9.368799999999998,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sasso Cavallo",
+     "lat": 45.949,
+     "lon": 9.37,
+     "z": 1923,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter den Sasso Cavallo",
+     "von_z": 1515,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1550,
+     "bis_z": 1730,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Dächer",
+     "von_z": 1730,
+     "bis_z": 1923,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "1974. Grad nach den künstlichen Stellen.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_PIZZO_DELLA_PIEVE_FASANA",
+   "name": "Pizzo della Pieve Nordostwand, Fasana und Bramani",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Eugenio Fasana und Vitale Bramani",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD (geschätzt)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Alpe Cova Westfuss",
+     "lat": 45.962,
+     "lon": 9.408,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Pieve Wand",
+     "lat": 45.959,
+     "lon": 9.402,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Pieve Wand",
+     "lat": 45.957,
+     "lon": 9.4,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pizzo della Pieve",
+     "lat": 45.956,
+     "lon": 9.398,
+     "z": 2257,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1350,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Untere Pieve Wand",
+     "von_z": 1550,
+     "bis_z": 1900,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Obere Pieve Wand",
+     "von_z": 1900,
+     "bis_z": 2257,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/",
+    "https://www.summitpost.org/grigne/152376"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Nur der Name ist belegt. Wand bis rund 800 m.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_PIZZO_D_EGHEN_CASSIN",
+   "name": "Pizzo d'Eghen Nordwestwand, Cassin und Comi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Riccardo Cassin und Pino Comi",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "VI (geschätzt)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vo di Moncodeno",
+     "lat": 45.977,
+     "lon": 9.385,
+     "z": 1436,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Pizzo d Eghen",
+     "lat": 45.97,
+     "lon": 9.365,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Kamin Eghen",
+     "lat": 45.9685,
+     "lon": 9.367,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pizzo d Eghen",
+     "lat": 45.967,
+     "lon": 9.369,
+     "z": 1860,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Eghen",
+     "von_z": 1436,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Unterer Kamin",
+     "von_z": 1450,
+     "bis_z": 1650,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Oberer Kamin",
+     "von_z": 1650,
+     "bis_z": 1860,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Nur der Name ist belegt. Kaminroute.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GRIGNA_SETTENTRIONALE_SASSO_DEI_CARBONARI_PANZERI",
+   "name": "Sasso dei Carbonari, Via Panzeri",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Vittorio Panzeri, Gigi Vitali und Bruno Citterio",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "VI (geschätzt)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Elisa",
+     "lat": 45.945,
+     "lon": 9.374,
+     "z": 1515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Carbonari Wand",
+     "lat": 45.948,
+     "lon": 9.377,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Carbonari Wand",
+     "lat": 45.951,
+     "lon": 9.376,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sasso dei Carbonari",
+     "lat": 45.953,
+     "lon": 9.375,
+     "z": 2160,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Carbonari",
+     "von_z": 1515,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 1650,
+     "bis_z": 1900,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 1900,
+     "bis_z": 2160,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/182005/le-grigne/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.montagna.tv/182005/le-grigne/",
+    "https://www.summitpost.org/grigne/152376"
+   ],
+   "gesucht": [
+    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
+    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
+    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+   ],
+   "offen": "Nur der Name ist belegt. Südwand, rund 500 m.",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Neuere Sportrouten am Sasso Cavallo und Winterrinnen der Westseite nicht aufgenommen."
+}
