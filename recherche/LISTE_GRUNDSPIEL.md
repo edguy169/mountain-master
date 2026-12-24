@@ -78,7 +78,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 18.1 Stubaier Alpen, Wildspitze (7 Ziele, 9 Einträge)
 
-- [ ] Wilder Freiger (3418 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Wilder Freiger.json`
+- [x] Wilder Freiger (3418 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Wilder Freiger.json`
 - [ ] Pflerscher Tribulaun (3097 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Pflerscher Tribulaun.json`
 - [ ] Schlicker Seespitze (2804 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Schlicker Seespitze.json`
 - [ ] Wildspitze (3768 m), 3, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE.json`
