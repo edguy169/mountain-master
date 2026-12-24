@@ -691,3 +691,434 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K645 | Schneehöhle | S3-N2 | Klappt mit Überleben 2 zu 60, 5 zu 85 %, ab 8 immer; misslingt sie, ist die Zeit weg | Stimmt | Nachgerechnet mit eigenem Programm, Teil Lager, `spiel/kern/Lager` |
 | K646 | P64 | S3-N3 | Das Glück der Tour ändert auch, wie schnell man sich anpasst | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K647 | Firn | S1.5-3 | Schneegrenze je Höhenstufe und Monat, darüber harter Firn | Offen | Nur gelesen, dabei kein Fehler gesehen |
+
+# Runde 2, Regeln für S4 und S5
+
+Geprüfter Stand `b38cdf39`, Konzept v450. Erst wurde das Konzept gelesen und diese Liste geschrieben, danach der Code geöffnet. Die Regeln ab K648 teilen die groben Blöcke der ersten Runde (Zeilen „Kommt noch“ mit S4 und S5) in einzelne Regeln auf. Die Spalte Ergebnis oben in der ersten Liste haben die Bauchats selbst weitergeführt, das gilt hier nicht als Beweis. Wo Runde 2 nachgeprüft hat, steht dort „R2“ im Beleg.
+
+Nicht aufgenommen sind Geld, Genehmigung, Verträge, Sponsoren, Bilder kaufen, Beruf, Familie, Kader und Halbrente (nur Karriere) sowie Abenteuer (S8) und die Oberfläche (S6).
+
+| Ergebnis | Runde 1 (K001 bis K647) | Runde 2 (ab K648) |
+|---|---|---|
+| Stimmt | 444 | 0 |
+| Halb | 11 | 0 |
+| Falsch | 8 | 0 |
+| Fehlt | 5 | 0 |
+| Vergessen | 5 | 0 |
+| Widerspruch | 1 | 0 |
+| Offen | 41 | 0 |
+| Kommt noch | 132 | 0 |
+| Noch nicht geprüft | 0 | 410 |
+
+| Nr. | P | Zeile | Regel und Sollwert | Paket | Ergebnis | Beleg |
+|---|---|---|---|---|---|---|
+| K648 | §21.1 | 3189 | Gescheiterter Versuch, neuer Versuch und Wiederholung werden unterschieden | S4.5 | Noch nicht geprüft |  |
+| K649 | §20.3 | 3187 | Schnell: knapp gut genug macht mehr Fehler, mit Reserve schneller aus der Gefahr | S4.1 | Noch nicht geprüft |  |
+| K650 | P29, P243 | 3213 | Zur Belagerung gehören Hochträger und drei Leute immer im Basislager, von sich aus kein Vorteil | S4.2 | Noch nicht geprüft |  |
+| K651 | P126 | 3222 | Frei an: niemand zieht sich hoch, Haken zum Sichern immer erlaubt | S4.1 | Noch nicht geprüft |  |
+| K652 | P126, P170 | 3229 | Frei aus: Haken und Leiter erst erlaubt, wo die Chance frei bei 50 % oder weniger liegt, dann entscheidet der Charakter | S4.1 | Noch nicht geprüft |  |
+| K653 | P126 | 3234 | Allein ohne Seil: Schalter immer an, vor dem Start herausnehmen macht normales Allein | S4.1 | Noch nicht geprüft |  |
+| K654 | P126 | 3238 | Notfallentscheidung nur bei Schalter an, höchstens einmal je Stelle, wenn sie nicht klappt oder bei Sturm, Dunkelheit, schwerer Verletzung, Energie unter 20 | S4.1 | Noch nicht geprüft |  |
+| K655 | P126 | 3242 | Auswahl: noch einmal probieren (frei, rund 25 Minuten und Energie), hochziehen, umkehren | S4.1 | Noch nicht geprüft |  |
+| K656 | P126 | 3250 | Nach dem Hochziehen ist frei für den Rest der Tour aus, keine zweite Frage | S4.1 | Noch nicht geprüft |  |
+| K657 | P126 | 3252 | Hochziehen braucht einen Haken, steckend oder dabei; allein ohne Seil nur steckend, Wert 3, danach normales Allein | S4.1 | Noch nicht geprüft |  |
+| K658 | P126 | 3255 | Andere ziehen sich in Gefahr erst hoch, wenn alles andere über der Grenze liegt; klappt nur die Stelle nicht, noch einmal oder umdrehen | S4.1 | Noch nicht geprüft |  |
+| K659 | P126 | 3261 | Schalter aus und niemand zog sich hoch: Tour zählt trotzdem als frei | S4.5 | Noch nicht geprüft |  |
+| K660 | §23 | 3265 | Rollen erst ab vier Leuten, einer darf mehrere haben, allein keine; Rolle macht weder stärker noch trägt man mehr | S4.2 | Noch nicht geprüft |  |
+| K661 | P171 | 3288 | Rollen: der Beste je Fähigkeit, bei Gleichstand mehr Vertrauen; zwei Fähigkeiten 60 und 40 %; Stellvertreter und Verbindung Führung, Kletterchef Fels/Eis und Risiko, Seilchef Fels/Eis und Überleben, Materialchef und Arzt Überleben | S4.2 | Noch nicht geprüft |  |
+| K662 | P171 | 3291 | Fällt jemand aus, rückt der Nächstbeste nach; der Leiter kann Rollen jederzeit ändern | S4.2 | Noch nicht geprüft |  |
+| K663 | §26 | 3299 | Jede Gruppe weiß nur, was sie wissen kann, ohne Funk erfährt man es erst, wenn jemand kommt | S4.2 | Noch nicht geprüft |  |
+| K664 | P67 | 3305 | Planen lassen oder selbst einteilen, wer leitet, kann jederzeit wechseln | S4.2 | Noch nicht geprüft |  |
+| K665 | P67 | 3326 | Jede Gruppe hat einen Führer, der unterwegs entscheidet; wer, wohin und Last kommt vom Leiter | S4.2 | Noch nicht geprüft |  |
+| K666 | P182 | 3336 | Vorschlag mit Begründung, umstellen in groben Schritten: Uhrzeit je Stunde, Reserve drei Stufen, Lager drei Stufen, Umkehrzeit eine Stunde, Akklimatisieren eine Runde; keine Punkte sichtbar | S4.2 | Noch nicht geprüft |  |
+| K667 | P182 | 3351 | Nach dem Losgehen gefragt wird nur, wenn es etwas ausmacht | S4.2 | Noch nicht geprüft |  |
+| K668 | P182 | 3359 | Ohne Chef plant, wer vorschlug; keine Lust, Führung unter 3 oder verantwortungslos, dann der mit der besten Führung | S4.2 | Noch nicht geprüft |  |
+| K669 | P182 | 3373 | Einigen beim Planen: Orientierung und Risiko je 40, Überleben 20 %, Planer +7 | S4.2 | Noch nicht geprüft |  |
+| K670 | P182 | 3379 | Keine Einigung: wer sich nach P170 weigern würde, sagt ab | S4.2 | Noch nicht geprüft |  |
+| K671 | P182 | 3383 | Aufgaben ohne Chef: Route Orientierung, Wetter Risikoeinschätzung, Packen Überleben, zu zweit zusammen | S4.2 | Noch nicht geprüft |  |
+| K672 | P182 | 3388 | Anführer ab vier: 10 je Punkt Führung plus Vertrauen der anderen, Abstand 15; am Berg +7; bei fünf Freunden knapp jede dritte Gruppe | S4.2 | Noch nicht geprüft |  |
+| K673 | P183 | 3400 | Gipfel und Route haben eigene Gewichte, für die Grenze am Berg zählt das höhere | S4.2 | Noch nicht geprüft |  |
+| K674 | P183 | 3405 | Routenwechsel: Gipfel zwei Stufen wichtiger ja, eine Stufe nur notfalls, gleich erst wenn gar nichts geht, Training auch anderer Gipfel | S4.2 | Noch nicht geprüft |  |
+| K675 | P183 | 3421 | Klappt der Plan nicht, zuerst früher los, mehr Reserve, mehr Leute, dann erst die Route | S4.2 | Noch nicht geprüft |  |
+| K676 | P183, P286 | 3427 | Wer da ist, sucht dort weiter: Suche nach P286, Grenze P170 mit dem Gewicht des neuen Ziels | S4.2 | Noch nicht geprüft |  |
+| K677 | P183 | 3436 | Verfassung unter 40 geht heim, nur zum Spaß klettern ab 60 | S4.2 | Noch nicht geprüft |  |
+| K678 | P183, P136 | 3442 | Erst ab 30 % neuen Feldern zählt ein Umweg als Wechsel | S4.3 | Noch nicht geprüft |  |
+| K679 | P183 | 3447 | Der Spieler wählt Gipfel, Route, beides oder egal | S4.2 | Noch nicht geprüft |  |
+| K680 | P68 | 3454 | Planen nur der Leiter; Mitglied bekommt Auftrag, darf ablehnen, ohne Grund wie egoistisch gehandelt | S4.2 | Noch nicht geprüft |  |
+| K681 | P68 | 3458 | Irrtum des Leiters bei Tagen: Führung 2, 4, 6, 8, 10 meist bis 35, 25, 15, 8, 3 %, in beide Richtungen | S4.2 | Noch nicht geprüft |  |
+| K682 | P68 | 3461 | Reserve mutig 10, normal 30, vorsichtig 50 %; Sture überall die halbe, auch Aufbruch, Umkehrzeit, Sauerstoff | S4.2 | Noch nicht geprüft |  |
+| K683 | P68, P98 | 3466 | Müde trotzdem losgeschickt: Führung 2, 4, 6, 8, 10 mit 25, 18, 10, 5, 2 % | S4.2 | Noch nicht geprüft |  |
+| K684 | P68 | 3470 | Wer selbst einteilt, sieht Essen und Müdigkeit und bestimmt die Reserve | S4.2 | Noch nicht geprüft |  |
+| K685 | P68 | 3475 | Hohes Lager für sechs Tage, Essen zu früh aus: Führung 2 48/31/20, 6 44/20/8, 10 39/16/5 % | S4.2 | Noch nicht geprüft |  |
+| K686 | P68 | 3488 | Aufträge: Lasten, Lager, unterstützen, Weg, Seile, anpassen, trainieren, klettern, Gipfel, Rückzug, hinunterbringen | S4.2 | Noch nicht geprüft |  |
+| K687 | P68 | 3503 | Wer zurück ist, braucht Pause, der Leiter nimmt Ausgeruhte, wenn genug da sind; Sturm sichert Lager, Wind unten, gutes Wetter Lasten vor | S4.2 | Noch nicht geprüft |  |
+| K688 | P163 | 3519 | Seile legt nur, wer nach allen Abzügen mindestens einen Punkt besser ist, auch Hochträger | S4.2 | Noch nicht geprüft |  |
+| K689 | P99 | 3552 | Ausbessern dauert halb so lang wie neu legen | S4.2 | Noch nicht geprüft |  |
+| K690 | P98 | 3740 | Lagerinhalt: darunter Zelte für höchstens 10 und je 2 Tage; groß 55 % des Teams, 15 Tage, 40 kg; darüber ein Viertel (2 bis 6), 3 Tage, 15 kg, 2 Flaschen; letztes Gipfelgruppe und Helfer, 3 Tage, 10 kg, 3 Flaschen je Gipfelmann und 4 für Helfer | S4.2 | Noch nicht geprüft |  |
+| K691 | P98 | 3754 | Schlafplatz 4 kg, Tag Essen und Gas 1 kg, dazu Reserve; jedes Lager bekommt auch, was weiter hinauf muss | S4.2 | Noch nicht geprüft |  |
+| K692 | P98 | 3758 | Leute einteilen: Weg vier Starke in zwei Seilschaften, Trupps bis 7 Hochträger, Führer Kletterer oder Hochträger ab Führung 5, erste Gipfelgruppe geschont, zweite, Helfer, Reserve | S4.2 | Noch nicht geprüft |  |
+| K693 | P98 | 3784 | Teamgröße 2 bis 3 alle alles, 4 bis 7 eine Seilschaft vor und ein bis zwei Gipfelgruppen, ab 8 alles und mindestens zwei | S4.2 | Noch nicht geprüft |  |
+| K694 | P309 | 3796 | Niemand geht am Berg allein, außer gesund, bei Tag, guter Sicht, bekanntem Weg ohne Spalten oder mit Fixseil; der Spieler darf sich mit Warnung allein losschicken; gilt nicht für Alleintouren | S4.2 | Noch nicht geprüft |  |
+| K695 | P309 | 3799 | Fällt aus einer Zweierseilschaft einer aus, bleibt der andere oder geht als Dritter mit | S4.2 | Noch nicht geprüft |  |
+| K696 | P98 | 3805 | Gutes Wetter alle, Wind Tragen nur unter 6.800 m, Sturm alle im Zelt | S4.2 | Noch nicht geprüft |  |
+| K697 | P98 | 3808 | Pause unten nach jeder fünften Last ein Tag, über 6.800 m nach jeder zwei Tage | S4.2 | Noch nicht geprüft |  |
+| K698 | P98 | 3810 | Niemand trägt höher, als er angepasst ist; bei Ausfall rechnet der Planer mit dem, was oben liegt | S4.2 | Noch nicht geprüft |  |
+| K699 | P98 | 3814 | Zum Gipfel erst, wenn alle Lager voll sind und gutes Wetter erwartet wird | S4.2 | Noch nicht geprüft |  |
+| K700 | P98 | 3816 | Gemeinsame Ruhe nach 10 Arbeitstagen und vor dem steilen Teil: 1963 2 und 3, 1970 1 und 1, 1980 nur Müde | S4.2 | Noch nicht geprüft |  |
+| K701 | P98 | 3827 | Probe Dauer: Everest 4 84, 8+4 55, 12+20 41, 19+37 40; K2 11+10 55; 7.000er 4 23; 6.500er 2 20 Tage | S4.7 | Noch nicht geprüft |  |
+| K702 | P78 | 3860 | Expeditionsmodus vom ersten Anmarschtag bis zum Rückmarsch, im Kalender; Gruppe unterwegs rechnet in Stunden | S4.7 | Noch nicht geprüft |  |
+| K703 | P78 | 3866 | Tag im Basislager: Lage ansehen, Gruppen losschicken, selbst etwas tun; andere Gruppen nur, so weit der Funk reicht | S4.7 | Noch nicht geprüft |  |
+| K704 | P78 | 3874 | Neun Tätigkeiten: ausruhen, trainieren, kleine Tour, Fernglas, reden, versorgen, flicken, Buch, andere Teams | S4.7 | Noch nicht geprüft |  |
+| K705 | P78 | 3899 | Weiter bis etwas passiert hält bei gutem Wetter, Gruppe zurück, Auftrag, krank, Notruf, Essen knapp | S4.7 | Noch nicht geprüft |  |
+| K706 | P78, P119 | 3904 | Man kann sich für eine Gruppe oder den Gipfel melden, Zustimmung nach Vertrauen und Können | S4.7 | Noch nicht geprüft |  |
+| K707 | P78 | 3906 | Kleine Touren: Basislager ist Hütte oder Zeltplatz; Tagestour ohne diese Ebene | S4.7 | Noch nicht geprüft |  |
+| K708 | P78 | 3909 | Der Leiter kann jeden Tag Schluss machen oder ein zweites Ziel angehen, ein Mitglied heimgehen; ohne Grund egoistisch | S4.7 | Noch nicht geprüft |  |
+| K709 | P119 | 3917 | Ausruhen mit Nacht rund 70 Energie, Verfassung +1,7; Trainieren halber Tag, über 5.000 m nichts | S4.7 | Noch nicht geprüft |  |
+| K710 | P119 | 3936 | Flicken: ein Teil eine Stufe besser, auch Zelt oder Seil, kaputt bleibt kaputt | S4.7 | Noch nicht geprüft |  |
+| K711 | P119 | 3943 | Reden Vertrauen und Sympathie +1, höchstens einmal je Woche und Person | S4.7 | Noch nicht geprüft |  |
+| K712 | P119 | 3946 | Mut machen +1 bis Führung 4, +2 bis 7, +3 ab 8, einmal je Woche und Person | S4.7 | Noch nicht geprüft |  |
+| K713 | P119 | 3949 | Streit klären gelingt ab Vertrauen 40, sonst nach einer Woche wieder | S4.7 | Noch nicht geprüft |  |
+| K714 | P119 | 3914 | Reden, Mut machen, Streit klären kann niemand befehlen | S4.7 | Noch nicht geprüft |  |
+| K715 | P119 | 3979 | Reihenfolge der Aufträge: Kranke, oben gebraucht, Gipfelleute und Müde ruhen, flicken, Fernglas bei unbekannter Route oder Schnee, Akklimatisierungsrunde, frei; höchstens einer am Tag | S4.7 | Noch nicht geprüft |  |
+| K716 | P119 | 3990 | Freie: flicken, solange etwas angeschlagen ist, sonst ruhen; Gesellige reden oder besuchen | S4.7 | Noch nicht geprüft |  |
+| K717 | P119 | 3994 | Ablehnen ohne Folgen bei krank oder wenig Energie; andere drücken sich, wenn undiszipliniert oder unabhängig und Vertrauen unter 50 | S4.7 | Noch nicht geprüft |  |
+| K718 | P119 | 3997 | Lagerarbeit bringt beim Leiter nur +1 Vertrauen je Woche | S4.7 | Noch nicht geprüft |  |
+| K719 | P119 | 4000 | Dauerliste für ruhige Tage | S4.7 | Noch nicht geprüft |  |
+| K720 | P173 | 4009 | Runden: 900 m über Basislager 1 bis 2 Nächte und 3 Tage unten; 900 m darüber 2 und 4; rund 7.300 m 1 und 5 | S4.7 | Noch nicht geprüft |  |
+| K721 | P173 | 4019 | Nie über rund 7.300 m und nie im letzten Lager zum Anpassen schlafen | S4.7 | Noch nicht geprüft |  |
+| K722 | P173 | 4023 | Everest Höhe 5: vier Lager drei Runden, zwei Lager vier; 7.000er ein bis zwei, 6.000er meist keine | S4.7 | Noch nicht geprüft |  |
+| K723 | P173 | 4027 | So viele Runden, wie der Einzelne braucht, sonst letzte wiederholt; Höhe 8 am Everest kaum welche; Arbeit oben zählt mit | S4.7 | Noch nicht geprüft |  |
+| K724 | P173 | 4034 | Kopfweh heißt runter und Runde noch einmal; wer alles leicht wegsteckt, darf eine auslassen | S4.7 | Noch nicht geprüft |  |
+| K725 | P173 | 4036 | Mit Flasche wird geplant, als gäbe es keine | S4.7 | Noch nicht geprüft |  |
+| K726 | P173 | 4044 | Ernsthaft höhenkrank beim Gipfelgang: Höhe 3 60/38/20, 4 21/7/fast nie, 5 fast nie, 6 nie | S4.7 | Noch nicht geprüft |  |
+| K727 | P175 | 4068 | Kranke: ab 24 nicht höher, nach einer Nacht nicht besser runter; ab 46 runter; ab 72 oder Ödem sofort, nie allein, auch nachts | S4.7 | Noch nicht geprüft |  |
+| K728 | P175 | 4107 | Trainieren bis 5.000 m, ab 70 Energie, gesund, ohne Aufgabe | S4.7 | Noch nicht geprüft |  |
+| K729 | P175 | 4109 | Grenze des Leiters 40; waghalsig 56, vorsichtig 31; egoistisch, verantwortungslos ein Viertel mehr; mitfühlend, verantwortungsbewusst 15 % weniger; Arzt 2 je Überleben über 5 und 1 je 5 Vertrauen über 50; über Nacht nicht besser 10 weniger; ab 72 jeder | S4.7 | Noch nicht geprüft |  |
+| K730 | P175 | 4117 | Verschweigen ab 30: Gipfel 5/20/30; ehrgeizig, stolz 15; wetteifernd, verantwortungslos 10; misstrauisch 5; ohne Ehrgeiz, bescheiden, verantwortungsbewusst -15; ängstlich, vorsichtig -10; -1 je 5 Vertrauen über 50; -1 je 2 Punkte über 24 | S4.7 | Noch nicht geprüft |  |
+| K731 | P175 | 4137 | Bei großem Projekt verschweigen 15 % aller und 46 % der Ehrgeizigen und Stolzen | S4.7 | Noch nicht geprüft |  |
+| K732 | P175 | 4138 | Auffallen: Arzt 10 % je Überleben und Tag, Zeltnachbar 5 %; Freunde erst ab 36, Konfliktscheue nie; Vertrauen des Leiters -5 | S4.7 | Noch nicht geprüft |  |
+| K733 | P175 | 4102 | Der Spieler darf schweigen und sieht seine Anzeichen immer; ab 46 sieht es jeder | S4.7 | Noch nicht geprüft |  |
+| K734 | P175 | 4141 | Gespräche des Leiters je Tag 1, ab Führung 5 zwei, ab 8 drei, gesellig +1, verschlossen -1; erst Streit (Sympathie unter 35), dann Verfassung unter 50, dann Vertrauen unter 40; merkt es mit 10 % je Führung | S4.7 | Noch nicht geprüft |  |
+| K735 | P176 | 4153 | Reserve 10, 30, 50 % gleich für Essen, Brennstoff, Seile, Zelte, Sauerstoff | S4.2 | Noch nicht geprüft |  |
+| K736 | P176 | 4159 | Sauerstoff: Steigen 3 Teile je Stunde, Nacht 8, Flasche 16; zwei Gipfelleute und zwei Helfer am Everest 21, knapp 18, Spielraum 25; wer ohne geht, eine für den Notfall | S4.2 | Noch nicht geprüft |  |
+| K737 | P176 | 4180 | Wird es knapp: Flaschen zuerst Kranke und Verletzte, dann Gipfelleute, dann Helfer | S4.2 | Noch nicht geprüft |  |
+| K738 | P176 | 4190 | Aufbruch: ankommen mit Reserve bis 13 Uhr, gefährliche Stellen bis 9 Uhr; frühestens 19, spätestens 7 Uhr; Undisziplinierte 30 Minuten später; passt es nicht, ein Lager dazwischen | S4.2 | Noch nicht geprüft |  |
+| K739 | P176 | 4242 | Eisbruch 5 Stunden, 4 gefährlich: 4:30, 3:30, 3 Uhr; Gipfeltag 12 Stunden: 23:30, 21, 19 Uhr | S4.2 | Noch nicht geprüft |  |
+| K740 | P176 | 4195 | Funk morgens und abends, bis zu vier Versuche; zwei verpasste Meldungen überfällig; am Treffpunkt nach 3 Stunden; ohne Funk vereinbarter Tag | S4.2 | Noch nicht geprüft |  |
+| K741 | P176 | 4234 | Gruppenführer: schwerste Stelle selbst können; 10 je Führung, Vertrauen der Gruppe, halb das des Leiters, Streit -20, verantwortungslos -15, geborener Anführer +10 | S4.2 | Noch nicht geprüft |  |
+| K742 | P176 | 4250 | Depot unter 30 Energie, beim Umkehren oder wenn man nur ohne Last vor Dunkelheit ankommt | S4.2 | Noch nicht geprüft |  |
+| K743 | P176 | 4211 | Seile prüfen nach Sturm, Lawine, viel Neuschnee, sonst wöchentlich; nach zehn Wochen 1963 mit Prüfen 3 % nicht gut | S4.2 | Noch nicht geprüft |  |
+| K744 | P176 | 4254 | Hochträger weigern sich unter -10; einer bleibt unten, Last bleibt liegen; ab der Hälfte alle unten; dann anderer Weg, doppelter Lohn (8 Punkte), lassen | S4.2 | Noch nicht geprüft |  |
+| K745 | P176 | 4262 | Aufgaben je Tag 2 plus eine halbe je Führung; abgeben ab Vertrauen 55, kontrollierend 75, gelassen 45; Rest nächster Tag; Kontrollierende reden mit 10 % rein | S4.2 | Noch nicht geprüft |  |
+| K746 | P236 | 4267 | Gipfel: nur Obergrenze Energie ab 70, höchstens leicht verletzt, keine Stelle mehr als 2 zu schwer; erst Versprochene, dann Leiter bei großem Projekt, dann Beste; egoistisch oder verantwortungslos Freunde | S4.2 | Noch nicht geprüft |  |
+| K747 | P236 | 4288 | Beste: Mittel aus Höhe, Ausdauer, Können für die schwerste Stelle mal 10 mal Obergrenze; einer muss die schwerste Stelle vorsteigen können | S4.2 | Noch nicht geprüft |  |
+| K748 | P237 | 4297 | Gipfelgruppe: steil ab Wert 3 oder unbekannt ohne Fixseil 2 (3 nur Rest), mit Fixseil 4, Grat und Firn 8, leichter Schnee ohne Grenze; enger Lagerplatz 2; Plan höchstens ein Zehntel länger; ab 8 Leuten 2 Helfer | S4.2 | Noch nicht geprüft |  |
+| K749 | P237 | 4353 | Mit 6 und 2 Hochträgern 50 Tage zu zweit, 56 zu viert; im Alpinstil gehen alle zusammen | S4.2 | Noch nicht geprüft |  |
+| K750 | P177 | 4378 | Losgehen so, dass der Gipfeltag ins gute Wetter fällt; waghalsig 1 guter Tag, normal davor auch, vorsichtig dazu Abstieg; geduldig +1, ungeduldig -1; bei 4 Tagen Luft reicht der Gipfeltag; letzter Tag außer Sturm | S4.2 | Noch nicht geprüft |  |
+| K751 | P177 | 4386 | Gewartet wird im Basislager, länger auch tiefer im Tal | S4.7 | Noch nicht geprüft |  |
+| K752 | P177 | 4439 | Umkehrzeit Dunkelheit minus Abstieg mit Reserve; Everest 5 Stunden: normal 12, waghalsig 13, vorsichtig 11 Uhr | S4.2 | Noch nicht geprüft |  |
+| K753 | P177 | 4392 | Zweiter Versuch: ausgeruhtes Team sofort, wer oben war 4 Tage unten; Obergrenze ab 70, höchstens leicht verletzt, mindestens zwei außer allein | S4.2 | Noch nicht geprüft |  |
+| K754 | P177 | 4396, 4444 | Freie Hand ab Vertrauen 60 und Risikoeinschätzung 6, kontrollierend 75, gelassen 50; sonst über Funk fragen, nach vier Versuchen selbst entscheiden | S4.2 | Noch nicht geprüft |  |
+| K755 | P177 | 4406 | Wetter kippt: bis 6.500 m mehrere Tage, bis 7.500 m 1 bis 2 Tage, rund 8.000 m eine Nacht mehr (mit Sauerstoff zwei), darüber gar nicht; ist der Abstieg gefährlicher, bleibt man | S4.2 | Noch nicht geprüft |  |
+| K756 | P177 | 4446 | Umkehrzeit halten: bindet 28, Vertrauen 1 je 5 über 50, diszipliniert/verantwortungsbewusst je 10 (Gegenteil -10), treu 5, stur/unabhängig/egoistisch je -8; zieht 12 oder 20, 2 Stunden 8, 1 Stunde 15, ehrgeizig 6, Rivale 6 | S4.2 | Noch nicht geprüft |  |
+| K757 | P177, P297 | 4449 | Leiter oben: ohne Zeile Vertrauen; ohne Leiter jeder für sich; Leiter Freund (Sympathie ab 58) und treu hält immer | S4.2 | Noch nicht geprüft |  |
+| K758 | P177 | 4466 | Umkehrzeit eingehalten: großes Projekt 74 und 48 %, Lebenstraum 45 und 21 % | S4.2 | Noch nicht geprüft |  |
+| K759 | P177 | 4468 | Kommt es heraus wie gebrochenes Wort, ging es gut nur 5 Vertrauen | S4.2 | Noch nicht geprüft |  |
+| K760 | P178 | 4511 | Auswege vom ehrgeizigsten zum kleinsten: wie geplant oder reparieren, weniger Lager, andere Route, Nachschub, ein Gipfelteam, Schluss; auf eigener Karte | S4.2 | Noch nicht geprüft |  |
+| K761 | P178 | 4517 | Der erste, der sich ausgeht und unter der Grenze liegt; Sture halbe Reserve, Starre ohne andere Route; danach das Team fragen | S4.2 | Noch nicht geprüft |  |
+| K762 | P178 | 4521 | Lager zerstört, 22/15/10 Tage Bedarf: normal 40 repariert, 25 weniger Lager, 18 schneller Versuch, 12 Schluss; vorsichtig 18 Schluss; waghalsig 25 meist alles, 18 weniger, 12 schnell | S4.2 | Noch nicht geprüft |  |
+| K763 | P178 | 4533 | Selbst zahlen bis 10, 40, 80 % des Ersparten, sonst Hochträger heim, sonst Schluss | S4.2, Geld | Noch nicht geprüft |  |
+| K764 | P178 | 4540 | Überfällig nach zwei Meldungen, ohne Funk einen Tag nach Verabredung | S4.4 | Noch nicht geprüft |  |
+| K765 | P178 | 4547 | Durchhalten Tabelle: 7+Essen/6/5; 5+Essen/4/3; 4/2/1; 2/1/0,5 Tage | S4.4 | Noch nicht geprüft |  |
+| K766 | P178 | 4542 | Schwer Verletzte höchstens Biwakzeug, sehr schwer ohne alles; Ödem höchstens 2 Tage, mit Flasche bleibt es stehen | S4.4 | Noch nicht geprüft |  |
+| K767 | P178 | 4557 | Suchen nie allein, wer sich den Weg traut; ohne Aussicht nur Engste unter halber Grenze, ein einzelner Enger darf einen Freund mitnehmen | S4.4 | Noch nicht geprüft |  |
+| K768 | P178 | 4562 | Rettung von außen: zu wenig Helfer, dauert länger als er durchhält, über 8.000 m ohne Mithilfe; Funk sofort, Bote doppelt so schnell wie Anmarsch | S4.4 | Noch nicht geprüft |  |
+| K769 | P178 | 4565 | Nach Todesfall 3 Tage Pause, enge Freunde 5 | S4.2 | Noch nicht geprüft |  |
+| K770 | P178 | 4568 | Abzüge: Route 12, Fehler 5, Krankheit 3, weitere Tote je 2,5 höchstens 40, zweites Unglück in drei Wochen 14 und 10 Tage; Bekannter 4, Team 8, Freund 20, eng 40; mitfühlend 1,4, treu 1,2, abgebrüht 0,6, gefühlskalt 0,5 | S4.2 | Noch nicht geprüft |  |
+| K771 | P178 | 4585 | Bis -10 weiter, bis -20 unten, darunter heim; Hochträger +8, mit mehr Lohn noch 8; mehr als die Hälfte der Hochträger weg, alle hören auf; Leiter muss wollen und zwei Kletterer übrig | S4.2 | Noch nicht geprüft |  |
+| K772 | P178 | 4588 | Leiter tot: Stellvertreter, sonst beste Führung | S4.2 | Noch nicht geprüft |  |
+| K773 | P178 | 4592 | Probe weiter: 1963 USA 99, Japan 1970 88, Kanada 1982 70, Frankreich 1974 20 %, 2014 nie | S4.2 | Noch nicht geprüft |  |
+| K774 | P178 | 4634 | Eigene Faust: jemand vorne oder Enttäuschung mit ehrgeizig, wetteifernd, egoistisch, unabhängig; Energie ab 60, nicht höhenkrank; Teamspieler, Treue, Verantwortungsbewusste nur für ganz Enge | S4.2 | Noch nicht geprüft |  |
+| K775 | P178 | 4641 | Punkte: ohne Auftrag -42, allein -10, Vertrauen und Pflicht dagegen, nicht ausgewählt 8, Bruder oder enger Freund 54, Rivale 18, Freund 14 | S4.2 | Noch nicht geprüft |  |
+| K776 | P178 | 4627 | Danach: Gipfel zählt, Leiter -5 Vertrauen, wem der Gipfel entging wie gebrochenes Wort | S4.2 | Noch nicht geprüft |  |
+| K777 | P178 | 4661 | Jede neunte große Expedition ohne Enge; bei Bruder vorne zwei von drei | S4.2 | Noch nicht geprüft |  |
+| K778 | P180 | 4672 | Andere Expedition: Absprache außer Rivalen; wer am wenigsten Zeit hat zuerst, andere je einen Tag später | S4.6 | Noch nicht geprüft |  |
+| K779 | P180 | 4684 | Erlaubnis ab Summe 0: Grund 5, 1 je 2 Sympathie über 50, Seile 15, Material 10, Wissen 5, gesellig/Teamspieler je 5, misstrauisch -5, egoistisch -15, selbe Erstbesteigung -40; in Not nie fragen | S4.6 | Noch nicht geprüft |  |
+| K780 | P180 | 4703 | Fremde rund 85 % ja; mit Sympathie 35 ein Viertel, mit Seilelegen 85 % | S4.6 | Noch nicht geprüft |  |
+| K781 | P181 | 4713 | Zweites Ziel: mindestens zwei wollen, Obergrenze ab 70, Tage samt Reserve | S4.7 | Noch nicht geprüft |  |
+| K782 | P181 | 4717 | Unter 40 Vertrauen nicht in einer Gruppe, unter 30 nicht über das Basislager, unter 20 heim | S4.7 | Noch nicht geprüft |  |
+| K783 | P181 | 4719 | Allein heim höchstens 2 Gehtage, Überleben ab 6 bis 4; sonst Begleitung; Essen für den Weg; krank wartet | S4.7 | Noch nicht geprüft |  |
+| K784 | P181 | 4723 | Abbauen von oben nach unten, je 15 kg ab 50 Energie, Weg unter der Grenze eines normalen Ziels; Rest gehört dem Finder | S4.7 | Noch nicht geprüft |  |
+| K785 | P184 | 4741 | Rückmarsch ein Fünftel weniger Gehtage, Everest 1963 18 statt 22; keine Höhenpausen; Regenzeit mehr kaputte Wege | S4.7 | Noch nicht geprüft |  |
+| K786 | P184 | 4743 | Träger einer je 30 kg, je Getragenem 6 dazu | S4.7 | Noch nicht geprüft |  |
+| K787 | P184 | 4745 | Verletzte, die gehen, halb so langsam dazu, getragen doppelt so lang; nie allein | S4.7 | Noch nicht geprüft |  |
+| K788 | P184 | 4748 | Packen 2 Tage, Träger zum ausgemachten Tag, wer früher fertig ist, funkt oder schickt Boten | S4.7 | Noch nicht geprüft |  |
+| K789 | P192 | 4754 | Allein zurück ins leere Lager: die anderen sind 3 Tage Pause (enge Freunde 5) plus 2 Tage Packen noch da | S4.4 | Noch nicht geprüft |  |
+| K790 | P192 | 4759 | Im leeren Lager liegt, was zurückblieb; andere Expedition hilft | S4.4 | Noch nicht geprüft |  |
+| K791 | P192 | 4765 | Allein losgehen ohne die Grenze von 4 Gehtagen; gesund ein Drittel schneller, verletzt halb so langsam dazu, kriechend ein Fünftel der Etappe | S4.4 | Noch nicht geprüft |  |
+| K792 | P192 | 4769 | Erstes Dorf meist 3 Gehtage, Nanga Parbat 1, K2 7, Antarktis keins; dort Essen und Leute | S4.4 | Noch nicht geprüft |  |
+| K793 | P192 | 4773 | Bote doppelt so schnell; sobald die Nachricht da ist, ist die Trauer vorbei | S4.4 | Noch nicht geprüft |  |
+| K794 | P192 | 4778 | Unter 4.000 m je Punkt Überleben über 2 ein Zehntel Tagesration, im Winter nichts; Hunger ab 20 tödlich | S4.4 | Noch nicht geprüft |  |
+| K795 | P192 | 4782 | Ohne Essen bis zum Dorf: Everest gesund 2, verletzt 4 bis 5, kriechend 15 Tage | S4.4 | Noch nicht geprüft |  |
+| K796 | P119, P236 | 4833 | Leiter sagt Ja: besser um mehr als 5 50 % / ja / ja, gleich nein / 50 % / ja, schlechter nein / nein / 25 % (Vertrauen unter 40, bis 70, darüber) | S4.7 | Noch nicht geprüft |  |
+| K797 | P119 | 4845 | Er nennt den Grund, neu gewürfelt erst bei einer Änderung | S4.7 | Noch nicht geprüft |  |
+| K798 | P171 | 4850 | Beobachten am Anfang, nach Schneefall, vor Gefahrenzonen; der Beste, der frei ist; bis 5, 15, 30 % unbekannt, höchstens 14 Tage | S4.7 | Noch nicht geprüft |  |
+| K799 | P171 | 4861 | Erkundungstour: zwei Leute, höchstens drei Tage zum besten Aussichtsplatz | S4.3 | Noch nicht geprüft |  |
+| K800 | P171 | 4864 | Route ändern, wenn zu gefährlich, nicht weitergeht oder Lager zerstört; reicht es nicht, kleineres Ziel | S4.2 | Noch nicht geprüft |  |
+| K801 | P120 | 4872 | Arzt: Beruf Arzt wie Überleben 9; ohne Rolle macht es der Beste; merkt es mit 10 % je Punkt und Tag; heilt 5 % schneller je Punkt; Dauerschäden 2,2 % weniger je Punkt | S4.7 | Noch nicht geprüft |  |
+| K802 | P163 | 4936 | Hochträger gehen nie mit zum Gipfel | S4.2, S4.8 | Noch nicht geprüft |  |
+| K803 | P163 | 4909 | Hochträger vier Stufen mit Punkten 20/30/40, 20/30/40/50, 40/50/65/80, 50/65/80/100 (Anteile Tabelle) und Mindestwerten 3, 4, 5, 6 für Höhe und Kraft | S4.8 | Noch nicht geprüft |  |
+| K804 | P165 | 4973 | Hochträger aus dem Land des Zugangs, Spitzenleute im Himalaya immer Sherpas aus Nepal | S4.8 | Noch nicht geprüft |  |
+| K805 | P164 | 4976 | Sehr gute und Spitze je Region und Jahr begrenzt (Himalaya 1963 60 und 15), einfache und solide immer genug | S4.8 | Noch nicht geprüft |  |
+| K806 | §39 | 5004 | Überschreitung ist eine Tour, nichts wird zurückgesetzt; Vorgipfel zählt nicht als Hauptgipfel, steht in der Chronik | S4.5 | Noch nicht geprüft |  |
+| K807 | P215 | 5024 | Nebengipfel ohne Einordnung Wert 5, ab 7.000 m 25; Szene 10, ab 7.000 m 50, ab 8.000 m 70; Preise nur an den 14 Hauptgipfeln | S4.5 | Noch nicht geprüft |  |
+| K808 | §66 | 5031 | Abstieg: andere Route, Abseilen, einfacher Weg; vorgeschlagen der sicherste bekannte, Ruhm zählt nicht | S4.3 | Noch nicht geprüft |  |
+| K809 | §66.7 | 5036 | Wechsel unterwegs braucht einen Grund; Notabstieg geht immer | S4.3 | Noch nicht geprüft |  |
+| K810 | P333 | 5501 | Linie ziehen wird Kette anliegender Felder, Lücken füllt der Kletterer mit seinem Wissen und markiert sie | S4.3 | Noch nicht geprüft |  |
+| K811 | P333 | 5504 | Schwerste und gefährlichste Stellen markiert, je bis zu zwei Umwege in bekannten Feldern mit Meinung, ein Klick übernimmt | S4.3 | Noch nicht geprüft |  |
+| K812 | P136 | 5507 | Unbekanntes ist als unbekannt markiert; der Kletterer schlägt zwei oder drei Linien vor, auch neue; dass der Vorschlag gut ist, sagt das Spiel nicht | S4.3 | Noch nicht geprüft |  |
+| K813 | P168 | 5567 | Trifft Lawine oder Serac jemanden, kennt danach jeder die Stelle | S4.6 | Noch nicht geprüft |  |
+| K814 | P168 | 5581 | Linie durch alles, was nicht grau ist; Lücken nennt er; gescheiterter Versuch macht bis zum Umkehrpunkt bekannt | S4.3 | Noch nicht geprüft |  |
+| K815 | P168 | 5591 | Andere gehen nur bei höchstens 5, 15, 30 % unbekannt los | S4.6 | Noch nicht geprüft |  |
+| K816 | P238 | 5762 | Erzählen: Sympathie 50 alles, wetteifernd oder egoistisch ab 68, darunter nur Lebensgefahr; eigenes Ziel dort nur Lebensgefahr; gefühlskalt mit eigenem Ziel nichts | S4.6 | Noch nicht geprüft |  |
+| K817 | P238 | 5786 | Schätzungen: 4 bis 7 und 5 bis 8 gibt 5 bis 7; 4 bis 7 und 6 bis 7 gibt 6 bis 7; Grau und 5 bis 8 gibt 5 bis 8; 3 bis 5 und 7 bis 8 gibt 7 bis 8 ab Vertrauen 50; nie enger als ziemlich sicher | S4.6 | Noch nicht geprüft |  |
+| K818 | P179 | 5894 | Entschieden wird auf der eigenen Karte; Umweg nur, wenn bekannt oder sichtbar | S4.1 | Noch nicht geprüft |  |
+| K819 | P179 | 5913 | Lager, Seile, Schnee, Leute: jeder kennt nur seinen letzten Stand; Neues durch Funk, Bote, Fernglas oder selbst | S4.2 | Noch nicht geprüft |  |
+| K820 | P179 | 5916 | Kennt einer einen Umweg, erklärt er ihn, die anderen schätzen ihn eine Stufe unsicherer | S4.1 | Noch nicht geprüft |  |
+| K821 | P179 | 5919 | Zu viel Grau auf der anderen Route heißt erkunden, 3 Tage mehr | S4.2 | Noch nicht geprüft |  |
+| K822 | P179 | 5923 | Gefährlicher nach einer Lawine 2 Stufen fünf Tage, Steinschlag 2 Stufen zwei Wochen, Serac 3 und Spalte 2 für immer, nur für Wissende | S4.1 | Noch nicht geprüft |  |
+| K823 | P179 | 5932 | Vermisste in vier Stunden gefunden: heute gesehen 84, Plan und Meldung 80, Richtung ein Tag 34, drei Tage 4, nichts 3 % | S4.4 | Noch nicht geprüft |  |
+| K824 | P167 | 5955 | Szene nur mit Grund, keine festen Haltepunkte; angezeigt werden volle Stunden, gegen 6 Uhr | S5.1 | Noch nicht geprüft |  |
+| K825 | P167 | 5966 | Mehrere gleich schwere Stellen hintereinander: einmal fragen, erst wieder, wenn schwerer oder etwas schiefgeht | S5.1 | Noch nicht geprüft |  |
+| K826 | P167 | 5971 | Gründe: es passiert etwas, wirklich etwas zu entscheiden, ein Ort der zählt (Lager, Hütte, Gipfel) | S5.1 | Noch nicht geprüft |  |
+| K827 | P167 | 5986 | Warnung, wenn irgendjemand die Gefahr erkennt, erreicht und es eine andere Möglichkeit gibt: Gruppe, Basislager oder Lager über Funk, anderes Team in Rufweite oder Funk | S5.1 | Noch nicht geprüft |  |
+| K828 | P167 | 6003 | Ohne andere Möglichkeit höchstens ein Nebensatz; kommt der Stein, immer eine Szene | S5.1 | Noch nicht geprüft |  |
+| K829 | P167 | 6009 | Leichte beherrschte Route vielleicht ganz ohne Entscheidung, an der Grenze an jeder Schlüsselstelle | S5.1 | Noch nicht geprüft |  |
+| K830 | P36 | 6026 | Drei Einstellungen: selbst, frag bei Gefahr (hält ab Schritt 2 aus P170), ganz überspringen; umschalten jederzeit | S5.1 | Noch nicht geprüft |  |
+| K831 | P36 | 6038 | Überspringen ist weder sicherer noch gefährlicher; gefragt auch bei Verletzung, Hilfe oder nicht mehr schaffbarem Plan | S5.1 | Noch nicht geprüft |  |
+| K832 | P36 | 6050 | Voreingestellt leichte Touren frag bei Gefahr, sonst selbst spielen | S5.1 | Noch nicht geprüft |  |
+| K833 | P36 | 6053 | Danach kurzer Bericht, was war und warum er so entschied | S5.1 | Noch nicht geprüft |  |
+| K834 | P39 | 6078 | Nur was im Spiel wirklich ist, steht im Text; man liest nur, was der Kletterer bemerkt | S5.1, S5.2 | Noch nicht geprüft |  |
+| K835 | P39 | 6081 | Höchstens vier Sätze je Szene, das Wichtigste zuerst | S5.1 | Noch nicht geprüft |  |
+| K836 | P39 | 6083 | Ganze Sätze, kein Satz kurz hintereinander zweimal, Texte auf Englisch | S5.2 | Noch nicht geprüft |  |
+| K837 | P39 | 6086 | Auswahl nur, was geht, mit geschätzter Dauer; jede Möglichkeit bedeutet etwas anderes; im Abstieg kein Knopf Umkehren | S5.1 | Noch nicht geprüft |  |
+| K838 | §40 | 6089 | Schöne, ruhige und lustige Momente hängen an einer Lage und ändern nur die Stimmung | S5.2 | Noch nicht geprüft |  |
+| K839 | §42 | 6096 | Markante Stellen ergänzen den normalen Text mit ein oder zwei Sätzen | S5.2 | Noch nicht geprüft |  |
+| K840 | P258 | 6105 | Liste mit allen Lagen (`daten/ereignisliste.json`), Umfang Richtung 1.000 Sätze | S5.2 | Noch nicht geprüft |  |
+| K841 | Verirren | 6157 | Verirren nach Orientierung, Sicht, Gelände, Müdigkeit, Kenntnis; nachts 1,42-mal, schnell 1,22-mal | S4.4 | Noch nicht geprüft |  |
+| K842 | P118 | 6183 | Lager im Sturm: hinausgehen und sichern oder abwarten | S5.1 | Noch nicht geprüft |  |
+| K843 | P124 | 6712 | Zeit fürs Sichern geteilt durch Gefahrwert waghalsig 1,4, vorsichtig 0,77, dazu ehrgeizig, abenteuerlustig, stur; Tempo ebenso | S4.1 | Noch nicht geprüft |  |
+| K844 | P124 | 6720 | Bohrhaken nur, wo sonst nichts geht und er weiter will | S4.1 | Noch nicht geprüft |  |
+| K845 | P124 | 6723 | Vor gefährlichen Stellen sagt der Vorsteiger Bescheid, wenn er es erkennt: weiter, Haken, anderer Weg, umkehren | S5.1 | Noch nicht geprüft |  |
+| K846 | P44 | 7530 | Ziehen +1, Vorderer 4, Zweiter 2 Energie, beide 20 Minuten; nicht im Quergang | S4.1 | Noch nicht geprüft |  |
+| K847 | P45 | 7535 | Abklettern: der Schwächere zuerst, der Bessere zuletzt; wer vorgeht, je Stelle neu | S4.1 | Noch nicht geprüft |  |
+| K848 | P45 | 7541 | Tempo und Umkehr hängen am Langsameren und Müderen | S4.1 | Noch nicht geprüft |  |
+| K849 | P339 | 7352 | Sand: 6 Energie je Stunde, 1,5-mal so lang wie ein guter Weg, fester Wüstenboden wie Geröll oder Weg | FIX | Noch nicht geprüft |  |
+| K850 | P337 | 7836 | Haken lässt nur zurück, wer selbst setzt und wo nichts steckt: rund alle 2 m, Verlust je 100 m 5, ab 1970 3, ab 1980 2 | FIX | Noch nicht geprüft |  |
+| K851 | P337 | 7839 | Bohrhaken nur die erste Seilschaft an glatten Stellen | FIX | Noch nicht geprüft |  |
+| K852 | P337 | 7840 | Reihenfolge: glatte Stellen, Standplätze, schwerste Stellen, Rest | FIX | Noch nicht geprüft |  |
+| K853 | P337 | 7842 | Bis 28 Jahre gut, bis 56 angeschlagen (0,6-mal so oft) und mit eigenen Haken ersetzt, älter zählen sie nicht | FIX | Noch nicht geprüft |  |
+| K854 | P337 | 7846 | Bohrhaken auf beliebten Routen nach 28 Jahren ersetzt, sonst nur mit Bohrzeug | FIX | Noch nicht geprüft |  |
+| K855 | P337 | 7848 | Zahl der Seilschaften aus Andrang, Bekanntheit, Schwierigkeit; echte Zahlen gehen vor; jede Tour im Spiel zählt mit | FIX | Noch nicht geprüft |  |
+| K856 | P337 | 7854 | Probe: Nose 1960 6,5 Tage, Salathé 1961 rund 10, 1962 5 Tage | S7.1 | Noch nicht geprüft |  |
+| K857 | P338 | 8202 | Durchnässt nach zwei Stunden Regen; trocknen Sonne 5/4/3, Hütte 7,5/6/4,5, Zelt 15/12/9 Stunden bei Überleben 2/5/8, draußen bei Frost oder Regen gar nicht | FIX | Noch nicht geprüft |  |
+| K858 | P338 | 8215 | Schneehöhle 60, 85, 100 %; Essen und Gas reichen mit Überleben 5 10 %, mit 8 20 % länger | FIX | Noch nicht geprüft |  |
+| K859 | §9.4 | 8353 | Rückweg schätzt jeder beim Gipfelgang selbst, Irrtum wie P68 mit Überleben, Sture halbe Reserve; andere drehen um, der Spieler sieht die Einschätzung | S4.1 | Noch nicht geprüft |  |
+| K860 | P54 | 8365 | Verfassung unter 40 ein Viertel länger, unter 20 einen Punkt schlechter, unter 10 will nur runter | S4.1 | Noch nicht geprüft |  |
+| K861 | P54 | 8376 | Verlust ist das Produkt aus Grundwert, Nähe, Charakter, Nerven, Erschöpfung, Leiter | S4.1 | Noch nicht geprüft |  |
+| K862 | P54 | 8382 | Grundwerte: Tod daneben 30, Tod gehört 15, Rettung gescheitert 15, zurückgelassen 10, fast gestorben 10, schwer verletzt 3,5, selbst 0,5/3/7/14, beinahe abgestürzt 8, gefährliche Stelle 1, Ziel nicht 1,5/5/10, allein 2 je Tag, Sturm 2 je Tag ab dem dritten | S4.1 | Noch nicht geprüft |  |
+| K863 | P54 | 8418 | Gut: Ziel 1,5/5/10, zurück 2,5, gerettet 5, Ruhetag 1,7, volles Lager ab fünf 0,5 | S4.1 | Noch nicht geprüft |  |
+| K864 | P54 | 8435 | Charakter von 1 aus, zwischen -0,5 und 2, unter 0 wird es ein Plus ohne Nerven und Erschöpfung (Tabelle 6 Zeilen mit Kleinstwerten) | S4.1 | Noch nicht geprüft |  |
+| K865 | P54 | 8462 | Volles Lager: gesellig +1, verschlossen und unabhängig je -1 am Tag | S4.1 | Noch nicht geprüft |  |
+| K866 | P54 | 8469 | Nähe 0,75/1/1,2/1,45; Nerven 2 1,5, 4 1,2, 5 1, 6 0,84, 8 0,52, 10 0,2; Energie 1/1,05/1,15/1,3/1,5/1,75 | S4.1 | Noch nicht geprüft |  |
+| K867 | P54 | 8483 | Leiter 10 % je Punkt über 5, höchstens 45 % | S4.1 | Noch nicht geprüft |  |
+| K868 | P54 | 8486 | Trauer höchstens 80, Deckel 100 minus Trauer, sinkt 10 im Monat, verschlossen 15, gesellig 20, ehrgeizig 5 und 10 nach Tour, 25 nach großem Projekt | S4.1 | Noch nicht geprüft |  |
+| K869 | P54 | 8503 | Probe 1: 46/74/98, gesellig 0/38/76, gesellig geduldig 20/55/87, verschlossen 96/100/100, unabhängig 100 | S4.1 | Noch nicht geprüft |  |
+| K870 | P54 | 8517 | Probe 2: 20/38, abgebrüht 5/23, mitfühlend 30/58 | S4.1 | Noch nicht geprüft |  |
+| K871 | P129 | 8540 | Schreck 15 Minuten; Schock eine Stunde, danach runter bis zum Morgen; Panik 1, 2, 3 Stunden | S4.1 | Noch nicht geprüft |  |
+| K872 | P129 | 8552 | Reaktion je Anlass und Charakter (Tabelle 5 mal 3), furchtlos erschrickt beim eigenen Beinahe-Absturz nicht | S4.1 | Noch nicht geprüft |  |
+| K873 | P129 | 8568 | Schreck und Schock warten, bis nichts Dringendes mehr ist, Panik nicht | S4.1 | Noch nicht geprüft |  |
+| K874 | P129 | 8573 | Im Schock Abzüge der mittleren Panik; andere gehen an dem Tag nicht mehr hoch, den eigenen darf man schicken | S4.1 | Noch nicht geprüft |  |
+| K875 | P129 | 8578 | In Panik auch für den eigenen kein Weiter nach oben, runter nur geführt oder danach | S4.1 | Noch nicht geprüft |  |
+| K876 | P129 | 8584 | Beruhigen halbiert, ab Führung 7 ein Viertel, am sicheren Platz sofort vorbei | S4.1 | Noch nicht geprüft |  |
+| K877 | P129 | 8587 | Panik: ab 40 nach Schock 5 % leicht, 20 bis 39 15 % leicht, 10 bis 19 30 % mittel, unter 10 50 % schwer; neigt zu Panik eine Zeile tiefer, ruhig unter Druck nie | S4.1 | Noch nicht geprüft |  |
+| K878 | P7 | 8607 | Keine Zielwerte für Gipfel oder Tote | S4.1 | Noch nicht geprüft |  |
+| K879 | §13 | 8652 | Gefahren auch ohne Zuschauer, wer zusammen dort ist, erlebt dasselbe, jede Stunde zählt | S4.6 | Noch nicht geprüft |  |
+| K880 | §13 | 8631 | Nach einem Tod ist nachvollziehbar, wie es dazu kam | S5.1 | Noch nicht geprüft |  |
+| K881 | P13 | 9702 | Funk Handgerät zu Handgerät oder nächstem Lager mit Station, Basislager verständigt Nachbargruppen und Rettung | S4.4 | Noch nicht geprüft |  |
+| K882 | P72 | 9716 | Reihenfolge der Hilfe: selbst, Begleitung (einer oder zwei), tragen mit genug Leuten, außen | S4.4 | Noch nicht geprüft |  |
+| K883 | P72 | 9728 | Tragen: gehen 1 bis 2 halb; flach 6 halb; Schnee 4 300 m/h; steil 3 150 m/h; über 7.000 m zwei mehr und halb; über 8.000 m nur mit Mithilfe, 50 m/h | S4.4 | Noch nicht geprüft |  |
+| K884 | P72 | 9742 | Beispiel Südsattel: 1.500 m, 75 m je Stunde, fünf Leute rund zwei Tage | S4.4 | Noch nicht geprüft |  |
+| K885 | P151 | 9747 | Stufen: zu Fuß selber Tag bis Fuß; selten 1 bis 3 Tage; schnell selber Tag am Seil; Bergrettung 6 Leute in 1 bis 3 Stunden, ab 1970 Hubschrauber am Seil | S4.4 | Noch nicht geprüft |  |
+| K886 | P151 | 9769 | Region und Jahr, Tabelle 10 Zeilen mal 6 Jahre | S4.4 | Noch nicht geprüft |  |
+| K887 | P151, P80 | 9802 | Hubschrauber 4.200 m 1963 bis 7.000 m ab 2010, nur bei Tag, nie bei Sturm, Schneefall, Nebel | S4.4 | Noch nicht geprüft |  |
+| K888 | P151 | 9806 | Retter sind ein normales Team mit 40 oder 50 Punkten, Leiter 50 oder 65, können umkehren und verunglücken | S4.4 | Noch nicht geprüft |  |
+| K889 | P91 | 10354 | Hobbyleute: 2, 3, 4 mit 25, 45, 30 %; Fähigkeiten halb gleich, je Viertel 1 darunter oder darüber, höchstens 4; ab 3 15 % eine 5, 7 % zwei, 3 % eine 6 | S4.6 | Noch nicht geprüft |  |
+| K890 | P91 | 10362 | Schnitt eine 3, höchstens 4,2; jeder Sechste eine 5, jeder Fünfzigste eine 6 | S4.6 | Noch nicht geprüft |  |
+| K891 | P91 | 10333 | Hobbyleute gehen nur bekannte Routen, die zu ihrem Können passen | S4.6 | Noch nicht geprüft |  |
+| K892 | P93, P116 | 10371 | Genau gerechnet nur im Stück des Spielers und den Nachbarn, sonst Ergebnis je Etappe mit denselben Chancen | S4.6 | Noch nicht geprüft |  |
+| K893 | P116 | 10404 | Gemeinsame Uhr je Gebiet, morgens planen, dann nach Uhrzeit, abends steht fest | S4.6 | Noch nicht geprüft |  |
+| K894 | P116 | 10412 | Geht etwas schief: wer kann rechtzeitig, merkt es, will helfen; wer hilft, bricht den Plan ab | S4.6 | Noch nicht geprüft |  |
+| K895 | P116 | 10421 | Wirkungen: Spur, Seile, Lager benutzbar; ausgelöste Lawine trifft die darunter; mehr Steinschlag durch Kletterer oben; Engstelle wartet; Erstbesteigung dem Ersten | S4.6 | Noch nicht geprüft |  |
+| K896 | P116 | 10437 | Hilfe je Notfall: verschüttet nur dabei, Spalte oder schwer ein paar Stunden, vermisst über Tage | S4.6 | Noch nicht geprüft |  |
+| K897 | P328, P80 | 10665 | Hobbygruppen am schönen Tag 1963 und 2020: Wallis 31/68, Mont Blanc 25/55, Berner Alpen 19/42, Dolomiten 15/32, Sierra 6/17, Himalaya 0/0 | S4.6 | Noch nicht geprüft |  |
+| K898 | P80 | 10689 | Gewicht Bergwert mal Schwere (bis 3 1, 4 0,6, 5 0,2, 6 0,03, darüber 0) mal Zustieg (2 h 1, 4 h 0,5, 8 h 0,2, weiter 0,05) | S4.6 | Noch nicht geprüft |  |
+| K899 | P80 | 10696 | Wetter 1,2, 0,55, 0,2, Sturm niemand; nur passende Jahreszeit; über 6.000 m nie | S4.6 | Noch nicht geprüft |  |
+| K900 | P166 | 15469 | Firmen: Everest Süd und Nord Frühjahr ab 1995, fertige Seile und Spur bis oben in der Saison | S4.6 | Noch nicht geprüft |  |
+| K901 | P166 | 15486 | Teams Süd 2/3/7/12, Nord 2/3/3/3; Kunden 8/8/10/10; ausländische Führer 3/2/1/1; nepalesische 7/8/12/15 (1995, 2000, 2010, 2020) | S4.6 | Noch nicht geprüft |  |
+| K902 | P166 | 15503 | Seile und Spur darf jeder benutzen, zählt wie fremde Fixseile; außerhalb der Saison ist der Berg wie immer; Stau an Engstellen | S4.6 | Noch nicht geprüft |  |
+| K903 | P94 | 10585 | Schwere Tage: passendes Paar 20 % wächst zusammen, sonst 5 %; Streit 1 %, Gegensatz 6 bis 23 % (Tabelle 10 Zeilen) | S4.7 | Noch nicht geprüft |  |
+| K904 | P94 | 10649 | Zusammengewachsen +6 und +9; weiterer Streit derselben zwei auf derselben Tour zählt doppelt | S4.7 | Noch nicht geprüft |  |
+| K905 | P130 | 10842 | Vertrauen und Sympathie beginnen bei 50, Vertrauen höchstens 30 über Sympathie; Freund 57/58, enger 67/68, bester 77/78 | S4.7 | Noch nicht geprüft |  |
+| K906 | P130 | 10952 | Beziehungstabelle 1: +4/+5, +8/+9, +28/+27, +6/+9, +7/+3, -11/-10, -7/-10, -7/-14, -20/-24, +2/+8, -17/-14, -28/-27 | S4.7 | Noch nicht geprüft |  |
+| K907 | P130 | 10983 | Beziehungstabelle 2 (Berg und Camp, 17 Zeilen) | S4.7 | Noch nicht geprüft |  |
+| K908 | P130 | 11023 | Ziehen, Last abnehmen, Sauerstoff teilen, Kranke pflegen zählen wie geholfen | S4.4, FIX-5 | Noch nicht geprüft |  |
+| K909 | P130 | 11028 | Nur dabei 55 %, nur gehört 30 % und nur, wenn er dem Betroffenen nahesteht | S4.7 | Noch nicht geprüft |  |
+| K910 | P298 | 13338 | Einladung: Vertrauen ab 40 und ein Grund | Karriere | Noch nicht geprüft |  |
+| K911 | P297 | 18177 | Vertrauensvoll 60, misstrauisch 40 bei Fremden | S4.1 | Noch nicht geprüft |  |
+| K912 | P297 | 18188 | Treu: gebrochenes Wort zählt doppelt, bricht einem Freund nie das Wort | S4.2 | Noch nicht geprüft |  |
+| K913 | P297 | 18193 | Streitlustig: schwerer Streit zählt für beide anderthalbmal | S4.7 | Noch nicht geprüft |  |
+| K914 | P297 | 18204 | Unsicher nach gescheiterter Tour 10 % weniger, bescheiden 10 % weniger, wenn andere zusehen | S4.1 | Noch nicht geprüft |  |
+| K915 | P297 | 18207 | Abgebrüht verliert bei Mitfühlenden 5 Sympathie, wenn jemand stirbt | S4.7 | Noch nicht geprüft |  |
+| K916 | P297 | 18210 | Stolz entschuldigt sich nur bei engen Freunden, bescheiden immer | S4.7 | Noch nicht geprüft |  |
+| K917 | P297 | 18220 | Kein gebrochenes Wort bei Krankheit, Not oder zu großer Gefahr | S4.2 | Noch nicht geprüft |  |
+| K918 | P195 | 18358 | Block im Kopf: ohne Flasche 1963 bis 8.517 m, frei VI+, kein Achttausender im Winter, Alpinstil bis 7.760 m; nur Visionäre oder Vertrauen ab 60 zum Leiter; Spieler zählt als visionär | S4.1 | Noch nicht geprüft |  |
+| K919 | P305 | 10898 | Können anderer: Spanne 3, nach 1 bis 2 Touren 1, ab 3 genau; stolz +1, bescheiden -1; am Berg zählt das echte | S4.2 | Noch nicht geprüft |  |
+| K920 | P170 | 14773 | Ablauf in sieben Schritten; nur Bemerktes wird entschieden | S4.1 | Noch nicht geprüft |  |
+| K921 | P170 | 14782 | Neue Stelle nur, wenn schwerer und weniger als 3 Punkte besser; Können Fels/Eis 60, Risiko 40 % | S4.1 | Noch nicht geprüft |  |
+| K922 | P170 | 14790 | Gescheitert nach jedem Fehlversuch: noch einmal, anderer vor, rasten, Haken, Umweg, umkehren | S4.1 | Noch nicht geprüft |  |
+| K923 | P170 | 14794 | Gefahr voraus: durch, warten, Umweg, umkehren; Risiko 70, Überleben 30 % | S4.1 | Noch nicht geprüft |  |
+| K924 | P170 | 14808 | Wetter oder Dunkelheit: weiter, warten, biwakieren, umkehren; je 50 % | S4.1 | Noch nicht geprüft |  |
+| K925 | P170 | 14812 | Körper: Energie unter 45 und 25, Kälte, Höhe, Hunger, Verletzung; Überleben 50, Höhe 30, Risiko 20 % | S4.1 | Noch nicht geprüft |  |
+| K926 | P170 | 14821 | Ausrüstung kaputt: flicken, ohne weiter, umkehren; Überleben 70, Risiko 30 % | S4.1 | Noch nicht geprüft |  |
+| K927 | P170 | 14826 | Verirrt: Weg suchen, warten, zurück; Orientierung 70, Risiko 30 % | S4.1, S4.4 | Noch nicht geprüft |  |
+| K928 | P170 | 14829 | Not oder vermisst: Überleben 50, Risiko 30, Nerven 20 % | S4.4 | Noch nicht geprüft |  |
+| K929 | P170 | 14839 | Gipfel: gleich runter, kurz, bis eine Stunde; 50/30/20 % | S4.1 | Noch nicht geprüft |  |
+| K930 | P170 | 14846 | Abstieg vor jeder schweren Stelle: abklettern, abseilen, leichterer Weg, biwakieren | S4.1 | Noch nicht geprüft |  |
+| K931 | P170 | 14850 | Voraus nur mit eigenem Wissen; Stück bis zum nächsten Platz; Umweg höchstens dreimal so lang | S4.1 | Noch nicht geprüft |  |
+| K932 | P170 | 14867 | Gefahr: am Berg 8; Chance 0,05/0,3/1/5 % gleich 10/25/45/70; Vorsichtige, Ängstliche, Verantwortungsbewusste +10 ohne Rettung | S4.1 | Noch nicht geprüft |  |
+| K933 | P170 | 14876 | Stelle 5,5 je fehlendem Punkt; Fehlversuch 12; Wetter 7/9/16/20 | S4.1 | Noch nicht geprüft |  |
+| K934 | P170 | 14883 | Reserve ab 1,5 0, ab 1,25 10, ab 1 25, darunter 40; Rückweg unbekannt 1,6-fache Zeit; Nacht 15 | S4.1 | Noch nicht geprüft |  |
+| K935 | P170 | 14893 | Verletzung 4/12/24; Kälte 8/20/36; Höhe 8/16/25; Schlechtester 3/6/11; Vorräte 6 und 5 | S4.1 | Noch nicht geprüft |  |
+| K936 | P170 | 14909 | Aufschläge Energie unter 70/45/25/10 4/7/16/26 %, Verfassung unter 65/40/20 2/5/11 %, Verletzung 4/10/30 % | S4.1 | Noch nicht geprüft |  |
+| K937 | P170 | 14912 | Optimisten Wetter, Nacht, Rückweg 15 % milder, Pessimisten 15 % schlimmer | S4.1 | Noch nicht geprüft |  |
+| K938 | P170 | 14918 | Erkannte Gefahr zählt voll, nicht erkannte gar nicht; erkennt sie einer, wissen es alle | S4.1 | Noch nicht geprüft |  |
+| K939 | P170 | 14923 | Grenze 25, 40, 55, 70 | S4.1 | Noch nicht geprüft |  |
+| K940 | P170 | 14935 | Mal: waghalsig 1,4, vorsichtig 0,77, ehrgeizig 1,28, ohne Ehrgeiz 0,78 ab großem Projekt, abenteuerlustig 1,3 neu, stur 1,25 ab halber Gehzeit, wetteifernd 1,2 Rivale oder Rekord, stolz 1,1 andere in Sicht; höchstens 95 | S4.1 | Noch nicht geprüft |  |
+| K941 | P170 | 14957 | Wille Schritt 1: das Schnellste mindestens 10 unter der Grenze, auch Warten; entschlossen 5, unentschlossen 15 | S4.1 | Noch nicht geprüft |  |
+| K942 | P170 | 14960 | Schritt 2 Ungefährlichstes zum Ziel ohne Warten, 3 warten, 4 Ungefährlichstes von allem, erst hier Haken gegen Plan oder Flasche | S4.1 | Noch nicht geprüft |  |
+| K943 | P170 | 14966 | Abstieg: kein Umkehren, schnellster wohler Weg, sonst ungefährlichster; Gipfel gleich hinunter | S4.1 | Noch nicht geprüft |  |
+| K944 | P170 | 14970 | Ungeduldige warten erst zuletzt, Starre denken an Umweg und Haken erst, wenn der Plan nicht passt | S4.1 | Noch nicht geprüft |  |
+| K945 | P170 | 14975 | Niemand freiwillig nach oben im Sturm, schwer verletzt, im Schock, Verfassung unter 10, Reserve unter 0,9, Stelle 3 zu schwer, was er nie macht | S4.1 | Noch nicht geprüft |  |
+| K946 | P170 | 14979 | Beinahe-Unfall: Schreck, Verfassung, kennt die Gefahr | S4.1 | Noch nicht geprüft |  |
+| K947 | P170 | 14986 | Stimme: Können 42, Führung 22, Wissen 13, Vertrauen 10, Auftrag 20, Freunde 7, Rolle 6 | S4.1 | Noch nicht geprüft |  |
+| K948 | P170 | 15008 | Energie unter 50/30/15 82/62/35 %, Verfassung noch einmal | S4.1 | Noch nicht geprüft |  |
+| K949 | P170 | 15011 | Führer umstimmen nur mit mehr Gewicht, je Weiterem +5 höchstens 10, stur +10, selbstsicher/kontrollierend/starr +5, gelassen -5, unsicher -10 | S4.1 | Noch nicht geprüft |  |
+| K950 | P170 | 15016 | Führer denkt für alle, egoistische und verantwortungslose nur für sich | S4.1 | Noch nicht geprüft |  |
+| K951 | P170 | 15019 | Beispiel Anna 84 und 71, Carl 61 | S4.1 | Noch nicht geprüft |  |
+| K952 | P170 | 15024 | Mitmachen: Grenze minus Gefahr, Vertrauen 1 je 5, Führung 2 je Punkt, geborener Anführer +5, Auftrag 5/10/0, unsicher +5, selbstsicher -5, unabhängig -5 | S4.1 | Noch nicht geprüft |  |
+| K953 | P170 | 15044 | 0 geht mit, bis -10 murrt, bis -20 widerspricht (Konfliktscheue murren), darunter weigert | S4.1 | Noch nicht geprüft |  |
+| K954 | P170 | 15055 | Allein weiter nur mindestens 10 unter der Grenze samt Punkten; Teamspieler und Treue nie | S4.1 | Noch nicht geprüft |  |
+| K955 | P170, P309 | 15064 | Seilschaften: Fels 2 bis 3 (zu dritt 1,3-mal), Grat 2 bis 4, Gletscher 3 bis 6; einer kann vorsteigen; nach Gelände neu gemischt | S4.2 | Noch nicht geprüft |  |
+| K956 | P309 | 15089 | Fixseile: zwei vorn, ab vier zwei Seilschaften im Wechsel, 1,3 gilt nicht; Beispiel 40 kg zu zweit 1,7, zu dritt 1,2, zu viert 1 | S4.2 | Noch nicht geprüft |  |
+| K957 | P170 | 15105 | Teilen: Weigerung, Verletzter mit einem oder zweien, Zeit knapp, Hilfe holen durch Schnellste, Weg eine Stunde ansehen | S4.2, S4.4 | Noch nicht geprüft |  |
+| K958 | P170 | 15127 | Teilen nur mit Vorsteiger je Teil, Verletzter nie allein außer Hütte oder Lager bis mittel, unter 72, ohne Ödem | S4.4 | Noch nicht geprüft |  |
+| K959 | P170 | 15134 | Treffpunkt: 3 Stunden später vermisst; im Lager zwei Meldungen oder ein Tag | S4.4 | Noch nicht geprüft |  |
+| K960 | P341 | 15138 | Weigert sich einer und teilen geht nicht, erst suchen, wobei alle mitmachen (Pause, Biwak, Haken), dann umkehren | S4.1 | Noch nicht geprüft |  |
+| K961 | P170 | 15144 | Nur der Spieler darf trotzdem allein weiter; kommt der andere nicht sicher hinunter, ist er zurückgelassen | S4.4 | Noch nicht geprüft |  |
+| K962 | P342 | 15147 | Alle zwei Wochen rechnet der Leiter nach, ob die Zeit für den Gipfel reicht, sonst kleineres Ziel oder Abbruch | S4.7 | Noch nicht geprüft |  |
+| K963 | P170 | 15153 | Zusammenschließen ab 5 Punkten weniger Gefahr, gesellig und Teamspieler 5 weniger, unabhängig 5 mehr; beide müssen wollen | S4.6 | Noch nicht geprüft |  |
+| K964 | P170 | 15161 | Nein bei unter 80 % Tempo, Schwächster 2 zu schlecht, Vertrauen unter 30 (misstrauisch 40); langsame vordere lässt vorbei | S4.6 | Noch nicht geprüft |  |
+| K965 | P170 | 15169 | Lose oder fest (Seil oder Rettung, Führer mit mehr Gewicht); namenlose nur lose; endet am nächsten Lager | S4.6 | Noch nicht geprüft |  |
+| K966 | P285 | 15182 | Konkurrenten nach Ziel; Grundwert 5, Sympathie, Wichtigkeit 0/-5/-12/-20, zu schwer 20, 80 % 15, -10, Rivale -15, Eigenschaften | S4.6 | Noch nicht geprüft |  |
+| K967 | P285 | 15238 | Beide Ja: 1/0, 38/4, 81/67, 98/94, 4/1 % | S4.6 | Noch nicht geprüft |  |
+| K968 | P286 | 15257 | Ziel weg: anders, eigenes anderes Ziel, Freund oder Spaß ab 60, heim unter 40 | S4.2 | Noch nicht geprüft |  |
+| K969 | P170 | 15278 | Aussicht gut, gering bei halbem Weg, keine darunter; Irrtum nach Überleben | S4.4 | Noch nicht geprüft |  |
+| K970 | P170 | 15282 | Hilfe: runterbringen, versorgen, rufen; rufen macht jeder | S4.4 | Noch nicht geprüft |  |
+| K971 | P170 | 15289 | Grenze: Fremder 50, Bekannter 60, Team 85, Freund 90, eng 100; Projekt -5, Traum -10 bei Fremden; geringe Aussicht -15 und -10 | S4.4 | Noch nicht geprüft |  |
+| K972 | P170 | 15300 | Treue und Aufopfernde bis 100 für Eigene, egoistisch und gefühlskalt 0,8; Fremde 1,35, 1,2, 0,65, zusammen 0,5 bis 1,5 | S4.4 | Noch nicht geprüft |  |
+| K973 | P170 | 15312 | Keine Aussicht: Eigene bleiben unter halber Grenze, andere gehen, Gehen ist nicht zurückgelassen; der Spieler entscheidet selbst | S4.4 | Noch nicht geprüft |  |
+| K974 | P170 | 15318 | Suchen in 4 Stunden: 8 plus 4,5 Orientierung, 2,5 Überleben, 5,5 je Stunde, 12/8/4; Felder 200/160/60/80/40; Wind -5, Schnee -10, Sturm -20; 1,5 bis 94 % | S4.4 | Noch nicht geprüft |  |
+| K975 | P170 | 15325 | Verirren: Orientierung 5 5 %, je Punkt weniger ein Drittel mehr, mehr ein Viertel weniger, Nacht 1,42, schnell 1,22; bekannte Route bei guter Sicht nie | S4.4 | Noch nicht geprüft |  |
+| K976 | P170 | 15330 | Zurückfinden 18 plus 6,5 Orientierung, 2,5 je Stunde, 3,5 Gegend; 4 bis 96 %; Wind -8, Schnee und Nebel -20, Sturm -30, Nacht -12 | S4.4 | Noch nicht geprüft |  |
+| K977 | P170 | 15337 | Halbe Rationen, wenn Vorräte nicht bis einen Tag nach dem geplanten Ende reichen | S4.1 | Noch nicht geprüft |  |
+| K978 | P170 | 15338 | Flasche nach Plan (nie, Notfall, Gipfeltag, ab Lager), gegen den Plan nur Schritt 4 | S4.1 | Noch nicht geprüft |  |
+| K979 | P170 | 15341 | Atemgerät je Tag 2 % bis 1979, danach 1 %, flicken 10 % je Überleben | S4.4 | Noch nicht geprüft |  |
+| K980 | P170 | 15345 | Der Spieler sieht keine Punkte; führt er, ist seine Wahl der Plan; führt er nicht, eine Stimme; er darf alles | S4.1 | Noch nicht geprüft |  |
+| K981 | P170 | 15363 | Proben: zehn Lagen mal drei Charaktere | S4.1 | Noch nicht geprüft |  |
+| K982 | P170 | 15391 | Everest 8.500 m: 15 Uhr gehen 54 von 100 weiter, mit Schnee und Wind einer, um 11 und 13 Uhr fast alle | S4.1 | Noch nicht geprüft |  |
+| K983 | P170 | 15394 | Viererteams bei schlechtem Wetter rund 30 % uneinig; guter Expeditionsführer setzt sich zu 83 % durch, unter Freunden rund 30 %; Trennung 7 und 18 % | S4.1 | Noch nicht geprüft |  |
+| K984 | P308 | 16653 | Verschwunden: keine Zeugen und Suche ohne Fund; Todesart verschwunden, letzter Ort, ob oben offen, Wertung nur höchster gesehener Punkt | S4.4 | Noch nicht geprüft |  |
+| K985 | P308 | 16665 | Finden bis 20 m 50 %, bis 100 m 20 %, bei Nacht, Nebel, Sturm bis 5 m 20 %; unter Neuschnee nie; weit weg auf der Route 50, daneben 0,5 % | S4.4 | Noch nicht geprüft |  |
+| K986 | P308 | 16670 | Erschöpft oder erfroren 90 % auf der Route, abgestürzt 20 %; Lawine und Spalte erst nach 40 bis 90 Jahren | S4.4 | Noch nicht geprüft |  |
+| K987 | P308 | 16673 | Beim Finden immer die Ursache, in der Hälfte wie weit; Chronik wird berichtigt | S4.4 | Noch nicht geprüft |  |
+| K988 | P317 | 16836 | Bergwert Tabelle 100/100, 50/100, 100/70, 50/70, 25/70, 25/50, 25/40, 10/20, 5/10 | S4.5 | Noch nicht geprüft |  |
+| K989 | P127, P332 | 16878 | Stufen dazu: Höhe 1/1/2/3, Gefahr 1/2/3 ab 1/3/6 %, Winter 1 oder 2, mehrere gescheitert 1; je Gruppe höchste; fremde Fixseile eine weniger | S4.5 | Noch nicht geprüft |  |
+| K990 | P127 | 16904 | Gefahr gerechnet mit einem, der die Gefahren kennt und ausweicht; ohne Seil zählt der Absturz | S4.5 | Noch nicht geprüft |  |
+| K991 | P127 | 16916 | Faktor 0,2/0,5/1/2/3/5/7/10/15/23, weiter mal 1,5 | S4.5 | Noch nicht geprüft |  |
+| K992 | P340 | 16940 | Länge: Höhenmeter durch 500, höchstens 1; Beispiele 630, 186, 67, 26 | S4.5 | Noch nicht geprüft |  |
+| K993 | P340 | 16955 | Erster auf dem Gipfel bekommt vollen Wert, egal wie kurz | S4.5 | Noch nicht geprüft |  |
+| K994 | P340 | 16957 | Routen in der Wand zählen als Route ohne Gipfel, am Ende abseilen; Ende steht vorher fest und muss abseilbar sein; umkehren ist Versuch | S4.3, S4.5 | Noch nicht geprüft |  |
+| K995 | P340 | 16968 | Verlängern bringt neue Meter, mindestens die Wiederholung der kurzen; Preis für schwersten Grad nur bis oben | S4.5 | Noch nicht geprüft |  |
+| K996 | P340 | 16972 | Teil einer längeren zählt nur die lange; Verbinden ist leichtere Variante | S4.5 | Noch nicht geprüft |  |
+| K997 | P340 | 16975 | Andere nehmen kurze Routen, wenn die Wand zu schwer ist oder nur ein Tag bleibt | S4.6 | Noch nicht geprüft |  |
+| K998 | P127 | 16979 | Rekorde, Tabelle zehn Zeilen | S4.5 | Noch nicht geprüft |  |
+| K999 | P127 | 17003 | Rekorde multiplizieren sich, Berg oder Route nur der höhere; später Winter und Überschreitung 1,1, ohne Sauerstoff 1,5 | S4.5 | Noch nicht geprüft |  |
+| K1000 | P318 | 17013 | Achttausender unter 50 Leuten 2, bis 199 1,5, danach keiner; nicht mit Berg- oder Routenrekord; nur 14 Hauptgipfel; zählt Menschen | S4.5 | Noch nicht geprüft |  |
+| K1001 | P193 | 17046 | Direttissima 1,5 obendrauf; höchstens ein Zehntel der Wandhöhe Abweichung, ab 300 m, einmal je Wand, höchstens 3 Bohrhaken je 100 m ohne Stände | S4.5 | Noch nicht geprüft |  |
+| K1002 | P316 | 17085 | Überschreitung: jeder Gipfel einzeln, Summe, dann 2/1,5/1,1; Lhotse 4.300 plus 5.000 | S4.5 | Noch nicht geprüft |  |
+| K1003 | P316 | 17113 | Zählt ab zwei Gipfeln ohne Abstieg ins Lager; einzelner Berg ab 7.000 m, wenn Abstieg höchstens 30 % gleiche Felder | S4.5 | Noch nicht geprüft |  |
+| K1004 | P316 | 17122 | Neu, wenn mindestens die Hälfte der Verbindungen neu ist; in den Alpen gelten Nachbarn bis 6 als gemacht | S4.5 | Noch nicht geprüft |  |
+| K1005 | P316 | 17138 | Ruhm bei Überschreitung: Berg mal Rekorde summiert, mal 2 oder 1,5 | S4.5 | Noch nicht geprüft |  |
+| K1006 | P126 | 17145 | Rang: Belagerung ab 13 Hochträger oder fremde Fixseile, unterstützt 1,05, selbstständig 1,1, Alpinstil 1,25, allein und ohne Seil 1,5; Rang 2 bis 4 erst ab 6.000 m | S4.5 | Noch nicht geprüft |  |
+| K1007 | P126 | 17169 | Es zählt, was passiert ist; Rekord für Rang ab 3, nicht an Unbestiegenen; Berg 2/1,5, Route 1,5/1,1 | S4.5 | Noch nicht geprüft |  |
+| K1008 | P47 | 17199 | Frei voller Wert, mit Haken Hakenwert, Bohrhaken 4; schwerste Stelle bestimmt die Stufe; ganz frei nur ohne Hochziehen; Fixseile zählen nicht | S4.5 | Noch nicht geprüft |  |
+| K1009 | P47 | 17222 | Erste freie Begehung 1,25 im Jahr 1963, je erste freie ab Grad 7 weltweit +0,05, höchstens 2, Berg 0,25 mehr, Sachsen 2 | S4.5 | Noch nicht geprüft |  |
+| K1010 | P127 | 17243 | Beispieltabelle rund 25 Rechnungen (20, 70, 200, 210, 420, 500, 2.918, 6.890, 8.438, 17.200, 22.590, 26.050) | S4.5 | Noch nicht geprüft |  |
+| K1011 | P189 | 17333 | Anteile 100, 80, 40, 25, 10 %; ohne Chef jeder oben voll; hochgeführter Leiter wie Teilnehmer; beste Rolle | S4.5 | Noch nicht geprüft |  |
+| K1012 | P190 | 17390 | Höchster Punkt 3/10/25 %, unter zwei Dritteln nur, wenn schon jemand dran war und man höher kommt; ohne Preise | S4.5 | Noch nicht geprüft |  |
+| K1013 | P190 | 17415 | An Achttausendern auch für Winter und ohne Sauerstoff, nur der höchste (550 und 260) | S4.5 | Noch nicht geprüft |  |
+| K1014 | P127 | 17424 | Große Preise 40.000, 10.000, 25.000, 15.000, 5.000, 1.500 mit allen Bedingungen | S4.5 | Noch nicht geprüft |  |
+| K1015 | P127 | 17470 | Große Wand mindestens 300 m mit Stellen ab 8; Weltgrenze allein, allein im Winter, frei, ab 8, unter 7.000 m; Preise vor 1963 vergeben | S4.5 | Noch nicht geprüft |  |
+| K1016 | P191 | 17667 | Ruhm (Berg mal Rekorde plus ein Zehntel Preise) mal Vermarktung, nur Schlagzeile 0,1; ohne Rekord keiner, Drama 2 | S4.5 | Noch nicht geprüft |  |
+| K1017 | P191 | 17732 | Erste Frau, erster aus dem Land (Everest, nur Ruhm mal 5) | S4.5 | Noch nicht geprüft |  |
+| K1018 | P191 | 17742 | Für tot gehalten und zurück feste 300 | S4.5 | Noch nicht geprüft |  |
+| K1019 | P136 | 18623 | Ab 30 % neuen Feldern neue Route, darunter Variante, nichts neu Wiederholung | S4.3 | Noch nicht geprüft |  |
+| K1020 | P41 | 19560 | Kein Weg leichter als die leichteste echte Route der Wand | S4.3 | Noch nicht geprüft |  |
+| K1021 | P136 | 20054 | Neue Linien folgen einer Form, haben Biwakplätze, nicht leichter als die leichteste echte, nicht ohne Grund unter Seracs; verschiedene Kletterer finden Verschiedenes | S4.3 | Noch nicht geprüft |  |
+| K1022 | P174 | 3704 | Drei Pläne: 4, 6, 9 Stunden je Etappe; genommen der mit den meisten Lagern, der höchstens ein Zehntel länger dauert; mutig wenige, vorsichtig ein Viertel mehr Zeit | S4.2 | Noch nicht geprüft |  |
+| K1023 | P98 | 3688 | Lager: höchster guter Platz, den der Langsamste mit halber Last in 6 Stunden schafft; unter 60 % bis 9 Stunden; enger Platz oder Stufe; höchstens 16 Stunden am Gipfeltag | S4.2 | Noch nicht geprüft |  |
+| K1024 | P174 | 3722 | Everest Tage nach Lagerzahl, Tabelle 4 mal 5 (60/62/80/101/132 und so weiter) | S4.7 | Noch nicht geprüft |  |
+| K1025 | P98 | 3736 | Großes Lager ist der letzte gute Platz, bevor Felder ab Wert 3 kommen | S4.2 | Noch nicht geprüft |  |
+| K1026 | P99 | 3586 | Wer den Seilschaden merkt: trotzdem, selbst klettern, flicken, umkehren; andere erfahren es über Funk oder im Lager | S4.1 | Noch nicht geprüft |  |
+| K1027 | P323 | 20006 | Tour beginnt am Ausgangspunkt, auch umplanen und anderer Berg im Gebiet | S4.3, S4.7 | Noch nicht geprüft |  |
+| K1028 | P334 | 20037 | Gewürfeltes Team: niedrigste Stufe, auf der sich die Leute wohlfühlen (P170), höchstens im Land vorn, sonst einer Elite; höchstens 1 unter der schwersten Stelle; Spieler nicht mitgezählt | S4.1 | Noch nicht geprüft |  |
+| K1029 | P323 | 20046 | Tour endet am Ausgangspunkt oder wenn alle tot sind, dann Bericht | S5.1 | Noch nicht geprüft |  |
+| K1030 | P328 | 20048 | Weitere Teams selbst anlegen, sie entscheiden nach denselben Regeln | S4.6 | Noch nicht geprüft |  |
+| K1031 | P325 | 20949 | Tagebuch je Szene: Uhrzeit, Ort, Möglichkeit, Ergebnis und Linie | S5.1 | Noch nicht geprüft |  |
+| K1032 | P325 | 20956 | Bericht: Linie, Ausgang, Dauer, Gipfel, Verletzungen und Erfrierungen, Neues | S5.1 | Noch nicht geprüft |  |
+| K1033 | P325, P22 | 20975 | Endgültiger Tod: speichern nach jeder Entscheidung, jedem Tag, beim Beenden | S4.8 | Noch nicht geprüft |  |
+| K1034 | Abnahme S4b | AUFTRAG_S4 | Verlängern, Preis nur bis oben, Ziellinie beim Losgehen gesetzt, Umplanen ändert sie nicht | S4.5 | Noch nicht geprüft |  |
+| K1035 | Abnahme S4b | AUFTRAG_S4 | Bei Überschreitungen zählt die Länge nur für den ersten Gipfel | S4.5 | Noch nicht geprüft |  |
+| K1036 | Abnahme S4b | AUFTRAG_S4 | Gelände aus der gröbsten Stufe mit 20 m oder feiner, Klettergärten die feinste | S4.5 | Noch nicht geprüft |  |
+| K1037 | Auftrag S4a | AUFTRAG_S4 | Haken bleiben auch beim Sichern stecken (10, 6, 4 %) | S4.1 | Noch nicht geprüft |  |
+| K1038 | Auftrag S4a, P98 | AUFTRAG_S4 | Im Seil, in der Hängematte oder im Portaledge übernachten, Fortschritt bleibt | S4.1 | Noch nicht geprüft |  |
+| K1039 | Nachtrag S4.4b | AUFTRAG_S4_2 | Nachts rechtzeitig wach 50, leichter Schlaf 60, tiefer 39 %, Lawine und Zelt | S4.4 | Noch nicht geprüft |  |
+| K1040 | Nachtrag S4.4b | AUFTRAG_S4_2 | Rückweg zum Ausgangspunkt kostet Zeit und Kraft und ist ein Ereignis | S4.4 | Noch nicht geprüft |  |
+| K1041 | Nachtrag S4.4b | AUFTRAG_S4_2 | Fernglas hilft in jeder Suchrunde | S4.4 | Noch nicht geprüft |  |
+| K1042 | Nachtrag S4e | AUFTRAG_S4_2 | Gut zusammengearbeitet einmal je Woche ab drei Tagen im selben Trupp | S4.7 | Noch nicht geprüft |  |
+| K1043 | Nachtrag S4e | AUFTRAG_S4_2 | Schwere Tage auf jeder Tour | S4.7 | Noch nicht geprüft |  |
+| K1044 | Nachtrag S4e | AUFTRAG_S4_2 | In Lagern `RechneTagMitNotfall`, grobe Gruppen werden überfällig und gesucht, Gruppen haben Funk und Medizin | S4.7 | Noch nicht geprüft |  |
+| K1045 | Nachtrag S4.6b | AUFTRAG_S4_2 | Losgetretene Steine: Verantwortungslose und Stolze reden sich heraus, andere geben es zu | S4.6 | Noch nicht geprüft |  |
+| K1046 | Nachtrag S4.4c | AUFTRAG_S4_2 | Schmerztabletten ab mittel verletzt eine am Tag, Aufputschmittel nur waghalsig mit wenig Energie nah am Ziel, Spieler wählt | S4.4 | Noch nicht geprüft |  |
+| K1047 | Nachtrag S4.4c | AUFTRAG_S4_2 | Schneebrille kann mit abreißen, mit Warnung | S4.4 | Noch nicht geprüft |  |
+| K1048 | Nachtrag S4.4c | AUFTRAG_S4_2 | Einer rennt davon gibt es nicht mehr | S4.4 | Noch nicht geprüft |  |
+| K1049 | Nachtrag S4.4c | AUFTRAG_S4_2 | Last abnehmen: der Stärkste die halbe Last, wenn er ihn mag oder führt, zählt wie geholfen | S4.4 | Noch nicht geprüft |  |
+| K1050 | Nachtrag S4d | AUFTRAG_S4_2 | Andere Teams klettern kurze Routen, seilen ab, auch nach Laden | S4.6 | Noch nicht geprüft |  |
+| K1051 | FIX K13 | AUFTRAG_FIX | Eisschrauben im weichen Eis 0,6-mal, Blankeis statt Firn -1 | FIX-1 | Noch nicht geprüft |  |
+| K1052 | FIX K20 | AUFTRAG_FIX | Essen und Gas mit Überleben 5 10, 8 20, 2 0 % länger | FIX-2 | Noch nicht geprüft |  |
+| K1053 | FIX K2 | AUFTRAG_FIX | Allein mit Seil sichert sich selbst und darf mit Haken klettern | FIX-1 | Noch nicht geprüft |  |
+| K1054 | FIX K3 | AUFTRAG_FIX | Angepasst an den Ausgangspunkt | FIX-2 | Noch nicht geprüft |  |
+| K1055 | FIX K4 | AUFTRAG_FIX | Hochträger als Leute mit vier Stufen, Ausrüstung auf der Packliste | FIX-2 | Noch nicht geprüft |  |
+| K1056 | FIX K7, K8 | AUFTRAG_FIX | Gefahren zerstören Lager und Seile ohne Leute; leerer Hang bleibt ruhig bis Neuschnee | FIX-1 | Noch nicht geprüft |  |
+| K1057 | S3.7-2 | AUFTRAG_S3 | In brüchigem Fels doppelt so viel Steinschlag, solange jemand darüber klettert | S3.7 | Noch nicht geprüft |  |
