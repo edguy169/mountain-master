@@ -689,3 +689,38 @@ SUCHEN_4 = {
 for _r in NEU:
     for _q in SUCHEN_4.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_5 = {
+ "Squeeze Play": [
+  "Squeeze Play El Capitan aid route pitches southwest face"
+ ],
+ "Son of Heart": [
+  "Son of Heart El Capitan 1970 Rick Sylvester Claude Wreford-Brown route line"
+ ],
+ "Sunkist": [
+  "Sunkist El Capitan 1978 Dale Bard route description pitches"
+ ],
+ "El Corazón": [
+  "El Corazon El Capitan Huber free route pitch list Beak Flake"
+ ],
+ "Atlantic Ocean Wall": [
+  "Atlantic Ocean Wall El Cap second ascent trip report A5 pitches"
+ ],
+ "Aurora": [
+  "Aurora El Capitan 1981 Peter Mayfield Greg Child route pitches",
+  "Aurora El Cap aid route trip report southeast face Tangerine Trip side"
+ ],
+ "Lost in America": [
+  "Lost in America El Capitan 1985 Randy Leavitt route pitches",
+  "Lost in America El Cap trip report A5 North America Wall side"
+ ],
+ "The Shortest Straw": [
+  "The Shortest Straw El Capitan route pitches topo first ascent",
+  "Shortest Straw El Cap aid trip report Ribbon side West Buttress"
+ ],
+ "Genesis": [
+  "Genesis El Capitan free route Leo Houlding pitches Dawn Wall side"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_5.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
