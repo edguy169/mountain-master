@@ -1,0 +1,1150 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_GOODE",
+ "name": "Mount Goode",
+ "hoehe": 2804,
+ "lat": 48.48309,
+ "lon": -120.91117,
+ "gestein": [
+  {
+   "was": "Nordostpfeiler",
+   "gestein": "Skagit Gneis",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/northeast-buttress/159406"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Goode",
+   "lat": 48.48309,
+   "lon": -120.91117,
+   "z": 2779,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+  },
+  {
+   "art": "biwak",
+   "name": "Biwak unter dem Goode Glacier",
+   "lat": 48.493,
+   "lon": -120.899,
+   "z": 1489,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountaineers.org/activities/routes-places/north-cascades-national-park-cross-country-zones/goode-mountain-northeast-buttress"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_GOODE_SOUTHWEST_COULOIR_FIRST_ASCENT_ROUTE",
+   "name": "Southwest Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Wolf Bauer, Philip Dickert, Joe Halwax, Jack Hossack, George MacGowan",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Class 4, oben bis niedrig 5",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Park Creek Weg",
+     "lat": 48.4656,
+     "lon": -120.92181,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf der Südseite",
+     "lat": 48.47662,
+     "lon": -120.91579,
+     "z": 2252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Morsche Rippe unter der Rinne",
+     "lat": 48.47921,
+     "lon": -120.91421,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarze Stufen",
+     "lat": 48.48153,
+     "lon": -120.91162,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Versteckte Seitenrinne",
+     "lat": 48.4819,
+     "lon": -120.91116,
+     "z": 2681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Tooth Notch",
+     "lat": 48.48255,
+     "lon": -120.9106,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostpfeiler",
+     "lat": 48.48319,
+     "lon": -120.91088,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Goode",
+     "lat": 48.48309,
+     "lon": -120.91117,
+     "z": 2779,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad zum Hochlager",
+     "von_z": 1600,
+     "bis_z": 2252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Moräne und Firnrest zur Rippe",
+     "von_z": 2252,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Rampen durch die Wandstufe in die breite Rinne",
+     "von_z": 2400,
+     "bis_z": 2580,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Schwarze Felsstufen links",
+     "von_z": 2580,
+     "bis_z": 2681,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Plattige Querung in die versteckte Rinne",
+     "von_z": 2681,
+     "bis_z": 2719,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Sandiges Band und loser Fels auf der Nordostseite",
+     "von_z": 2719,
+     "bis_z": 2770,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Niedriger fünfter Grad zum höchsten Punkt",
+     "von_z": 2770,
+     "bis_z": 2779,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Goode_Mountain",
+    "https://www.summitpost.org/a-great-climb-of-goode-mountain/877105",
+    "https://www.ncmountainguides.com/node/1294"
+   ],
+   "gesucht": [
+    "Mount Goode southwest couloir first ascent 1936 Wolf Bauer route description Park Creek Pass",
+    "Seite geöffnet: https://www.summitpost.org/a-great-climb-of-goode-mountain/877105 (Southwest Couloir)",
+    "Seite geöffnet: https://www.ncmountainguides.com/node/1294 (Southwest Couloir)"
+   ],
+   "offen": "Erstbegehung 5.7.1936. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_GOODE_NORTHEAST_BUTTRESS",
+   "name": "Northeast Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Fred Beckey, Tom Stewart",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grade III bis IV, 5.5, etwa 850 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Weg am North Fork Bridge Creek",
+     "lat": 48.50046,
+     "lon": -120.88863,
+     "z": 1004,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Goode Glacier",
+     "lat": 48.48912,
+     "lon": -120.90069,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 48.48606,
+     "lon": -120.90553,
+     "z": 2070,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grathöhe am unteren Pfeiler",
+     "lat": 48.48551,
+     "lon": -120.90764,
+     "z": 2302,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amphitheater im Pfeiler",
+     "lat": 48.48468,
+     "lon": -120.90921,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weißer Turm",
+     "lat": 48.48394,
+     "lon": -120.90977,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Goode",
+     "lat": 48.48309,
+     "lon": -120.91117,
+     "z": 2779,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Gebüsch zum Gletscher",
+     "von_z": 1004,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110103763/northeast-buttress"
+    },
+    {
+     "name": "Goode Glacier, links halten",
+     "von_z": 1750,
+     "bis_z": 2070,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110103763/northeast-buttress"
+    },
+    {
+     "name": "Zwei Längen auf die Kante, dann 200 m Class 3 bis 4",
+     "von_z": 2070,
+     "bis_z": 2302,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110103763/northeast-buttress"
+    },
+    {
+     "name": "Gratkante bis ins Amphitheater, Stelle 5.4",
+     "von_z": 2302,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110103763/northeast-buttress"
+    },
+    {
+     "name": "Rechte Kante, drei Längen",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110103763/northeast-buttress"
+    },
+    {
+     "name": "Am Weißen Turm vorbei zum Gipfel",
+     "von_z": 2650,
+     "bis_z": 2779,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110103763/northeast-buttress"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/110103763/northeast-buttress",
+    "https://summitpost.org/northeast-buttress/159406",
+    "https://www.mountaineers.org/activities/routes-places/north-cascades-national-park-cross-country-zones/goode-mountain-northeast-buttress"
+   ],
+   "gesucht": [
+    "Mount Goode northeast buttress 1966 Beckey first ascent Goode Glacier route pitches",
+    "Seite geöffnet: https://summitpost.org/northeast-buttress/159406 (Northeast Buttress)",
+    "Seite geöffnet: https://mountaineers.org/activities/routes-places/north-cascades-national-park-cross-country-zones/goode-mountain-northeast-buttress (Northeast Buttress und Abstieg)"
+   ],
+   "offen": "6.8.1966. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_GOODE_NORTHWEST_BUTTRESS",
+   "name": "Northwest Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Weg am North Fork Bridge Creek",
+     "lat": 48.50046,
+     "lon": -120.88863,
+     "z": 1004,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Goode Glacier",
+     "lat": 48.48912,
+     "lon": -120.90069,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestseite",
+     "lat": 48.48819,
+     "lon": -120.91264,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestpfeilers",
+     "lat": 48.48681,
+     "lon": -120.91403,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Nordwestpfeilers",
+     "lat": 48.48523,
+     "lon": -120.91208,
+     "z": 2551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Goode",
+     "lat": 48.48309,
+     "lon": -120.91117,
+     "z": 2779,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 1004,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Querung nach Westen",
+     "von_z": 1750,
+     "bis_z": 2150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Hinauf unter die Nordwestseite",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Unterer Pfeiler, grob geschätzt",
+     "von_z": 2350,
+     "bis_z": 2551,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 2551,
+     "bis_z": 2779,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Goode_Mountain",
+    "https://www.mountainproject.com/area/110103756/mt-goode?print=1"
+   ],
+   "gesucht": [
+    "Mount Goode northwest buttress 1970 first ascent Cascades route",
+    "\"Goode\" \"northwest buttress\" Cascades first ascent 1970 American Alpine Journal",
+    "Mount Goode north face northwest side new route 1970 Washington climbers"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr aus dem alten Bestand ohne gefundene Quelle. Linie und Werte grob geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GOODE_NORTH_SIDE_1954",
+   "name": "Nordseite aus der Northwest Notch",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": "Fred Beckey, William Fix, Jim Henry, John Parrott, Don Claunch",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad genannt, zwei Haken",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Weg am North Fork Bridge Creek",
+     "lat": 48.50046,
+     "lon": -120.88863,
+     "z": 1004,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Goode Glacier",
+     "lat": 48.48912,
+     "lon": -120.90069,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwestseite",
+     "lat": 48.48819,
+     "lon": -120.91264,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Northwest Notch",
+     "lat": 48.4856,
+     "lon": -120.91394,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand über der Scharte",
+     "lat": 48.48458,
+     "lon": -120.91208,
+     "z": 2652,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Goode",
+     "lat": 48.48347,
+     "lon": -120.91144,
+     "z": 2769,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Goode",
+     "lat": 48.48309,
+     "lon": -120.91117,
+     "z": 2779,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 1004,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+    },
+    {
+     "name": "Querung nach Westen",
+     "von_z": 1750,
+     "bis_z": 2150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+    },
+    {
+     "name": "Firnrinne zur Scharte",
+     "von_z": 2150,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+    },
+    {
+     "name": "Steiler zerklüfteter Granit",
+     "von_z": 2500,
+     "bis_z": 2652,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+    },
+    {
+     "name": "Über den Nordgipfel",
+     "von_z": 2652,
+     "bis_z": 2769,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+    },
+    {
+     "name": "Kurzer Grat zum höchsten Punkt",
+     "von_z": 2769,
+     "bis_z": 2779,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195417100/North-America-United-States-Washington-Cascades-New-Climbs"
+   ],
+   "gesucht": [
+    "Mount Goode north face northwest side new route 1970 Washington climbers"
+   ],
+   "offen": "Jahr aus dem Erscheinen des Berichts (AAJ 1955) erschlossen. Grade geschätzt, Punkte geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GOODE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Southwest Couloir)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Wolf Bauer, Philip Dickert, Joe Halwax, Jack Hossack, George MacGowan",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Class 4, oben bis niedrig 5",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Park Creek Weg",
+     "lat": 48.4656,
+     "lon": -120.92181,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf der Südseite",
+     "lat": 48.47662,
+     "lon": -120.91579,
+     "z": 2252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Morsche Rippe unter der Rinne",
+     "lat": 48.47921,
+     "lon": -120.91421,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarze Stufen",
+     "lat": 48.48153,
+     "lon": -120.91162,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Versteckte Seitenrinne",
+     "lat": 48.4819,
+     "lon": -120.91116,
+     "z": 2681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Tooth Notch",
+     "lat": 48.48255,
+     "lon": -120.9106,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostpfeiler",
+     "lat": 48.48319,
+     "lon": -120.91088,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Goode",
+     "lat": 48.48309,
+     "lon": -120.91117,
+     "z": 2779,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad zum Hochlager",
+     "von_z": 1600,
+     "bis_z": 2252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Moräne und Firnrest zur Rippe",
+     "von_z": 2252,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Rampen durch die Wandstufe in die breite Rinne",
+     "von_z": 2400,
+     "bis_z": 2580,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Schwarze Felsstufen links",
+     "von_z": 2580,
+     "bis_z": 2681,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Plattige Querung in die versteckte Rinne",
+     "von_z": 2681,
+     "bis_z": 2719,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Sandiges Band und loser Fels auf der Nordostseite",
+     "von_z": 2719,
+     "bis_z": 2770,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Niedriger fünfter Grad zum höchsten Punkt",
+     "von_z": 2770,
+     "bis_z": 2779,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Goode_Mountain",
+    "https://www.summitpost.org/a-great-climb-of-goode-mountain/877105",
+    "https://www.ncmountainguides.com/node/1294"
+   ],
+   "gesucht": [],
+   "offen": "Laut Quelle leichtester Weg",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_GOODE_SOUTHWEST_COULOIR_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GOODE_ABSTIEG",
+   "name": "Üblicher Abstieg (Southwest Couloir)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Wolf Bauer, Philip Dickert, Joe Halwax, Jack Hossack, George MacGowan",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Class 4, oben bis niedrig 5",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Park Creek Weg",
+     "lat": 48.4656,
+     "lon": -120.92181,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf der Südseite",
+     "lat": 48.47662,
+     "lon": -120.91579,
+     "z": 2252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Morsche Rippe unter der Rinne",
+     "lat": 48.47921,
+     "lon": -120.91421,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarze Stufen",
+     "lat": 48.48153,
+     "lon": -120.91162,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Versteckte Seitenrinne",
+     "lat": 48.4819,
+     "lon": -120.91116,
+     "z": 2681,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Tooth Notch",
+     "lat": 48.48255,
+     "lon": -120.9106,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostpfeiler",
+     "lat": 48.48319,
+     "lon": -120.91088,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Goode",
+     "lat": 48.48309,
+     "lon": -120.91117,
+     "z": 2779,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Pfad zum Hochlager",
+     "von_z": 1600,
+     "bis_z": 2252,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Moräne und Firnrest zur Rippe",
+     "von_z": 2252,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Rampen durch die Wandstufe in die breite Rinne",
+     "von_z": 2400,
+     "bis_z": 2580,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Schwarze Felsstufen links",
+     "von_z": 2580,
+     "bis_z": 2681,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Plattige Querung in die versteckte Rinne",
+     "von_z": 2681,
+     "bis_z": 2719,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Sandiges Band und loser Fels auf der Nordostseite",
+     "von_z": 2719,
+     "bis_z": 2770,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    },
+    {
+     "name": "Niedriger fünfter Grad zum höchsten Punkt",
+     "von_z": 2770,
+     "bis_z": 2779,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Goode_Mountain"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Goode_Mountain",
+    "https://www.summitpost.org/a-great-climb-of-goode-mountain/877105",
+    "https://www.ncmountainguides.com/node/1294"
+   ],
+   "gesucht": [],
+   "offen": "Abseilen zur Scharte und durch die Rinne hinunter",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_GOODE_SOUTHWEST_COULOIR_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
