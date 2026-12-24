@@ -178,6 +178,17 @@ public sealed partial class Unterwegs
     /// <param name="hoechstens">So oft würde er es versuchen.</param>
     public Aussicht Frage(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf = null, EigeneKarte? karte = null, int hoechstens = 5)
     {
+        // Noch nicht gewürfelt, ob sie die leichteste Linie finden: Dann zählt beides, so oft es vorkommt
+        double v = st.Klettern && lauf?.Verfehlt is null ? VerfehltChance(leute, _v.Um(st.FeldVon, tag, uhr), wie.Gangart) : 0;
+        if (v <= 0) return FrageAuf(leute, st, wie, tag, uhr, lauf, karte, hoechstens);
+        Aussicht a = FrageAuf(leute, st, wie, tag, uhr, Stellenlauf.Mit(lauf, false), karte, hoechstens), b = FrageAuf(leute, st, wie, tag, uhr, Stellenlauf.Mit(lauf, true), karte, hoechstens);
+        if (a.Hindernis != Hindernis.Keins || b.Hindernis != Hindernis.Keins) return a;
+        double M(double x, double y) => (1 - v) * x + v * y;
+        return new Aussicht(Hindernis.Keins, M(a.Stunden, b.Stunden), M(a.Klappt, b.Klappt), M(a.AmEnde, b.AmEnde), M(a.Fehlversuche, b.Fehlversuche), a.JeKletterer.Zip(b.JeKletterer, (x, y) => x.Gemischt(y, v)).ToArray());
+    }
+
+    private Aussicht FrageAuf(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Stellenlauf? lauf, EigeneKarte? karte, int hoechstens)
+    {
         double stunden, klappt = 1, ende = 1, fehl = 0;
         var sturz = new Sturzausgang[leute.Count]; double[] seil = new double[leute.Count], seilTot = new double[leute.Count];
         if (!st.Klettern) stunden = Gehzeit(leute, st, wie, tag, uhr, null, out _) ;

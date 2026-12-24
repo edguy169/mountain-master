@@ -62,6 +62,12 @@ public sealed class Stellenlauf
     public int Versuche { get; internal set; }
     /// <summary>So viele Höhenmeter liegt die Stelle über dem letzten Platz, an dem man stehen bleibt. Zählt nur ohne Seil.</summary>
     public double UeberBoden { get; init; } = 1000;
+    internal static Stellenlauf Mit(Stellenlauf? l, bool verfehlt)
+    {
+        var n = new Stellenlauf { UeberBoden = l?.UeberBoden ?? 1000, Verfehlt = verfehlt, Versuche = l?.Versuche ?? 0 };
+        if (l is not null) n.Oben.UnionWith(l.Oben);
+        return n;
+    }
 }
 
 public enum Ausgang : byte
@@ -94,6 +100,12 @@ public readonly record struct Bedrohung(double Sturz, double Stein, double Lawin
 {
     /// <summary>Alles zusammen.</summary>
     public double Schlimm => 1 - (1 - Sturz) * (1 - Stein) * (1 - Lawine) * (1 - Serac) * (1 - Spalte) * (1 - Wechte) * (1 - Fixseil) * (1 - Blitz);
+    /// <summary>Die eine oder mit Chance v die andere Aussicht.</summary>
+    internal Bedrohung Gemischt(Bedrohung b, double v)
+    {
+        double M(double x, double y) => (1 - v) * x + v * y;
+        return new(M(Sturz, b.Sturz), M(Stein, b.Stein), M(Lawine, b.Lawine), M(Serac, b.Serac), M(Spalte, b.Spalte), M(Wechte, b.Wechte), M(Fixseil, b.Fixseil), M(Blitz, b.Blitz), M(Tot, b.Tot));
+    }
     /// <summary>Zwei Stellen hintereinander.</summary>
     public Bedrohung Dann(Bedrohung b)
     {

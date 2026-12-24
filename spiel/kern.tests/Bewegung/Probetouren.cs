@@ -32,6 +32,7 @@ public static class Probetouren
     }
 
     /// <summary>Alle Gefahren von außen aus, es bleiben eigene Fehler, Stürze und ausbrechende Griffe (Vergleich nach S3.1).</summary>
+    public static Gefahrenregeln OhneGefahren => new(Ruhig.Value);
     private static readonly Lazy<JsonElement> Ruhig = new(() =>
     {
         var o = JsonNode.Parse(JahrTests.Daten["gefahren"].GetRawText())!;
