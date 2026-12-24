@@ -128,7 +128,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 25.1 Bernina und Bergell (11 Ziele, 55 Einträge)
 
-- [ ] Piz Badile (3308 m), 23, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE.json`
+- [x] Piz Badile (3308 m), 23, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE.json`
 - [ ] Piz Bernina (4048 m), 5, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA.json`
 - [ ] Piz Palü (3899 m), 6, `recherche/massiv_29/OBJ_ALPS_BERNINA_RANGE_PIZ_PALU.json`
 - [ ] Piz Cengalo (3369 m), 5, `recherche/massiv_30/OBJ_ALPS_BREGAGLIA_RANGE_PIZ_CENGALO.json`
