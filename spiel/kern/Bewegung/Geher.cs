@@ -93,6 +93,9 @@ public sealed class Geher
     /// </summary>
     public double Wagemut { get; set; } = 1;
 
+    /// <summary>So sind sie zuletzt geklettert. Wer die Sicherung wechselt, verliert 5 Minuten.</summary>
+    public Seilart? Zuletzt { get; set; }
+
     public Geher(Kletterer wer, Koerper koerper, Ausstattung? ausstattung = null) { Wer = wer; Koerper = koerper; Ausstattung = ausstattung ?? new Ausstattung(); }
 
     /// <summary>Setzt den Wagemut nach dem Charakter, der immer gilt.</summary>

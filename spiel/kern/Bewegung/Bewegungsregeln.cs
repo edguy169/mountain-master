@@ -246,7 +246,7 @@ public sealed class Kurve
 /// <summary>Was beim Klettern an Punkten dazukommt und abgeht.</summary>
 public sealed class Punktwerte
 {
-    public readonly double Sturm, Dunkel, DunkelBekannt, EinuebenBis6, EinuebenMax, Nass, Vereist, VereistOhneEisen, Bruechig, KlammeFinger, GrosseKaelte, EisWeich, EisDuenn, NeuschneeAufEis, GuteStufen, SchneeWeich, SteigeisenAb, LastSchwer, OhneSteigeisen, OhnePickel, Angeschlagen;
+    public readonly double Sturm, Dunkel, DunkelBekannt, EinuebenBis6, EinuebenMax, Nass, Vereist, VereistOhneEisen, Bruechig, KlammeFinger, GrosseKaelte, EisWeich, EisDuenn, NeuschneeAufEis, GuteStufen, SchneeWeich, Bruchharsch, BruchharschStunden, SteigeisenAb, LastSchwer, OhneSteigeisen, OhnePickel, Angeschlagen;
     private readonly Tabelle _eisKalt;
     private readonly double _eisKaltAb;
     private readonly double[] _eisOhne;
@@ -255,7 +255,7 @@ public sealed class Punktwerte
         double Z(string n) => Bewegungsregeln.Z(d, n);
         Sturm = Z("sturm"); Dunkel = Z("dunkel"); DunkelBekannt = Z("dunkel_bekannt_oder_firn"); EinuebenBis6 = Z("einueben_bis_grad_6"); EinuebenMax = Z("einueben_hoechstens"); Nass = Z("fels_nass");
         Vereist = Z("fels_vereist"); VereistOhneEisen = Z("fels_vereist_ohne_eisen"); Bruechig = Z("fels_bruechig"); KlammeFinger = Z("klamme_finger"); GrosseKaelte = Z("grosse_kaelte_grad"); EisWeich = Z("eis_weich"); EisDuenn = Z("eis_duenn");
-        NeuschneeAufEis = Z("neuschnee_auf_eis"); GuteStufen = Z("gute_stufen"); SchneeWeich = Z("schnee_weich"); SteigeisenAb = Z("steigeisen_ab_grad"); LastSchwer = lastSchwer; OhneSteigeisen = Z("ohne_steigeisen"); OhnePickel = Z("ohne_pickel"); Angeschlagen = Z("angeschlagen");
+        NeuschneeAufEis = Z("neuschnee_auf_eis"); GuteStufen = Z("gute_stufen"); SchneeWeich = Z("schnee_weich"); Bruchharsch = Z("bruchharsch"); BruchharschStunden = Z("bruchharsch_stunden"); SteigeisenAb = Z("steigeisen_ab_grad"); LastSchwer = lastSchwer; OhneSteigeisen = Z("ohne_steigeisen"); OhnePickel = Z("ohne_pickel"); Angeschlagen = Z("angeschlagen");
         var e = d.GetProperty("eis_sehr_kalt").EnumerateArray().Select(x => (X: x[0].GetDouble(), Y: x[1].GetDouble())).OrderBy(x => x.X).ToArray();
         _eisKalt = new Tabelle(e.Select(x => x.X).ToArray(), e.Select(x => x.Y).ToArray()); _eisKaltAb = e[^1].X; _eisOhne = Bewegungsregeln.L(d, "eis_ohne_geraete_ab_5");
     }

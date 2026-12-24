@@ -29,6 +29,8 @@ public sealed class Route
     public required bool OhneLinie { get; init; }
     /// <summary>Kennung der Route, deren Felder dieser Eintrag teilt.</summary>
     public required string? GleichWie { get; init; }
+    /// <summary>Bekanntheit A bis C.</summary>
+    public string Wichtig { get; init; } = "C";
     public required int? RangBis1962 { get; init; }
     public required bool? FreiBis1962 { get; init; }
     /// <summary>Die Kette der Felder vom Einstieg bis zum Ende.</summary>

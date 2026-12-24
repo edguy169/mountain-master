@@ -234,7 +234,7 @@ public sealed class Massiv : IDisposable
         LeichtesterWeg = Route.IstLeichtesterWeg(Text(e, "art"), Text(e, "name"), Text(e, "offen")),
         Grad = Text(e, "grad_uiaa"), WertFels = Zahl(e, "wert_fels") ?? 0, WertEis = Zahl(e, "wert_eis") ?? 0, Stufe = Text(e, "stufe") ?? "C", Wand = Text(e, "wand"),
         LaengeM = Komma(e, "laenge_m") ?? 0, Hoehenmeter = Komma(e, "hoehenmeter") ?? 0, OhneLinie = JaNein(e, "ohne_linie") ?? felder.Length == 0, GleichWie = Text(e, "gleich_wie"),
-        RangBis1962 = Zahl(e, "rang_bis_1962"), FreiBis1962 = JaNein(e, "frei_bis_1962"),
+        Wichtig = Text(e, "wichtig") ?? "C", RangBis1962 = Zahl(e, "rang_bis_1962"), FreiBis1962 = JaNein(e, "frei_bis_1962"),
         Abschnitte = Liste(e, "abschnitte").Select(a => new Abschnitt(Text(a, "name") ?? "", Komma(a, "von") ?? 0, Komma(a, "bis") ?? 0, Text(a, "baustein") ?? "",
             Zahl(a, "fels") ?? 0, Zahl(a, "eis") ?? 0, Zahl(a, "haken") ?? 0, JaNein(a, "markant") ?? false, Zahl(a, "felder_von") ?? 0, Zahl(a, "felder_bis") ?? -1,
             JaNein(a, "abseilen") ?? false, Komma(a, "hoehe_m") ?? 0)).ToArray(),

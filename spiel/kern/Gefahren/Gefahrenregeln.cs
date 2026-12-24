@@ -37,6 +37,10 @@ public sealed class Gefahrenregeln
     public double NachmittagBis { get; }
     public double SteinTot { get; }
     public double SteinLeichtFaellt { get; }
+    public double ObenMal { get; }
+    public double ObenM { get; }
+    public double ObenSeitlichM { get; }
+    public double ObenSeitlichJeM { get; }
     public double UeberlebtSchwer { get; }
     // Spalten
     private readonly double[] _spalte, _vermieden, _seilHaelt;
@@ -69,6 +73,7 @@ public sealed class Gefahrenregeln
         SuchgeraetFaelltAus = Z(l, "suchgeraet_angeschlagen_faellt_aus");
         var s = d.GetProperty("serac"); Voll = Z(s, "voll"); VollTot = Z(s, "voll_tot"); _rand = new(s.GetProperty("rand_tot"));
         s = d.GetProperty("stein"); SteinKarte = Z(s, "karte_mal"); SteinGefroren = Z(s, "gefroren_mal"); SteinNachmittag = Z(s, "nachmittag_mal"); (NachmittagVon, NachmittagBis) = (L(s, "nachmittag")[0], L(s, "nachmittag")[1]); SteinTot = Z(s, "tot"); SteinLeichtFaellt = Z(s, "ohne_seil_leicht_faellt");
+        var o = s.GetProperty("von_oben"); ObenMal = Z(o, "mal"); ObenM = Z(o, "hoechstens_m"); ObenSeitlichM = Z(o, "seitlich_m"); ObenSeitlichJeM = Z(o, "seitlich_je_m");
         UeberlebtSchwer = Z(d, "ueberlebt_schwer");
         s = d.GetProperty("spalten"); _spalte = L(s, "je_100_m"); _vermieden = L(s, "hoechstens_vermieden"); SpalteGefroren = Z(s, "gefroren_mal"); SpalteWeich = Z(s, "weich_mal"); SpalteSpur = Z(s, "in_der_spur_mal"); SchlechteSicht = Z(s, "schlechte_sicht_erkennt_mal");
         _seilHaelt = new[] { Z(s.GetProperty("seil_haelt"), "2"), Z(s.GetProperty("seil_haelt"), "3"), Z(s.GetProperty("seil_haelt"), "4") }; SeilTiefe = Z(s, "seil_tiefe_m"); PartnerMit = Z(s, "reisst_partner_mit");

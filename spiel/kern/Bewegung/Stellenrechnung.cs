@@ -50,11 +50,16 @@ public sealed class Stellenrechnung
     /// <summary>Risse im Fels: 1 gute, 2 dünne, 3 kaum, 4 nur Bohrhaken. Sagt die Karte nichts, entscheidet der Baustein (Annahme).</summary>
     public int Risse(int f) => G.Haken[f] > 0 ? G.Haken[f] : _rissForm[G.Baustein[f]];
 
+    /// <summary>Welche Haken in den Routen schon stecken (P337). Ohne Angabe keine.</summary>
+    public Steckend? Stecken { get; init; }
+    /// <summary>Welcher Teil eines Felds schon steckt und wie gut das hält, 0 wenn nichts.</summary>
+    public (double Anteil, double Haelt) Steckt(int f, bool eigene, bool neuBohren = false) => Stecken?.Brauchbar(f, eigene, neuBohren) ?? (0, 0);
+
     /// <summary>Geht man hier auf Firn, Eis oder Schnee?</summary>
     public bool AufSchnee(int f, DateOnly tag, Schneestufe tief) => IstFirn(f) || IstEis(f) || G.Gletscher[f] != 0 || tief > Schneestufe.Keiner || V.FesterSchnee(f, tag);
 
-    public Untergrund Boden(int f, DateOnly tag) =>
-        V.FesterSchnee(f, tag) || IstFirn(f) ? Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : Untergrund.Fest;
+    public Untergrund Boden(int f, DateOnly tag, double uhr) =>
+        V.FesterSchnee(f, tag) || IstFirn(f) ? V.Bruchharsch(f, tag, uhr) ? Untergrund.Bruchharsch : Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : Untergrund.Fest;
 
     // ---- Summe ------------------------------------------------------------------------------------------------------------------------------
 
@@ -102,7 +107,7 @@ public sealed class Stellenrechnung
         s += p.EisKalt(w.Grad);
         if (_duennForm[G.Baustein[f]]) s += p.EisDuenn;
         var schnee = V.Schnee(tag, uhr);
-        if (IstFirn(f)) { if (schnee.Weich(f)) s += p.SchneeWeich; }
+        if (IstFirn(f)) { if (schnee.Weich(f)) s += p.SchneeWeich; else if (schnee.Stufe(f) == Schneestufe.Keiner && V.Bruchharsch(f, tag, uhr)) s += p.Bruchharsch; }
         else
         {
             if (w.Grad > 0) s += p.EisWeich;
@@ -121,14 +126,14 @@ public sealed class Stellenrechnung
     }
 
     /// <summary>Die Summe beim Klettern mit Haken: 55 % Fels, 30 % Risikoeinschätzung, 15 % Ausdauer gegen den Wert mit Haken.</summary>
-    /// <param name="stecken">Die Haken stecken schon.</param>
-    public Punktstand MitHaken(Geher wer, Stelle st, DateOnly tag, double uhr, bool stecken = false)
+    /// <param name="eigene">Haben sie selbst Haken dabei? Dann nutzen sie angeschlagene nicht.</param>
+    public Punktstand MitHaken(Geher wer, Stelle st, DateOnly tag, double uhr, bool eigene = true, bool neuBohren = false)
     {
         var h = R.Haken; var p = R.Punkte;
         var b = new Punktstand(double.PositiveInfinity, st.FeldVon, double.NaN, double.NaN);
         foreach (var g in st.Glieder)
         {
-            int f = g.Feld, wert = h.Wert(stecken ? 0 : Risse(f));
+            int f = g.Feld, wert = h.Wert(Steckt(f, eigene, neuBohren).Anteil >= 1 - 1e-9 ? 0 : Risse(f));       // leicht ist es erst, wenn überall einer steckt
             if (G.Fels[f] < 3) continue;
             var w = V.Um(f, tag, uhr);
             double s = h.Fels * wer.Koennen(Faehigkeit.Fels, wert) + h.Risiko * wer.Koennen(Faehigkeit.Risiko, wert) + h.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer, wert) - wert - wer.Koerper.Stellenabzug(G.Z[f]);
@@ -143,7 +148,8 @@ public sealed class Stellenrechnung
 
     /// <summary>Darf und kann man hier mit Haken klettern? Fels ab Wert 3, Seil, Felssicherung und Trittleitern dabei. Ob man es tut, entscheidet S4.</summary>
     public bool HakenMoeglich(IReadOnlyList<Geher> leute, Stelle st) =>
-        st.Glieder.Any(g => G.Fels[g.Feld] >= 3) && Ausstattung.Beste(leute, Teil.Seil) is not null && Ausstattung.Beste(leute, Teil.Felssicherung) is not null && Ausstattung.Beste(leute, Teil.Trittleitern) is not null;
+        st.Glieder.Any(g => G.Fels[g.Feld] >= 3) && Ausstattung.Beste(leute, Teil.Seil) is not null && Ausstattung.Beste(leute, Teil.Trittleitern) is not null
+        && (Ausstattung.Beste(leute, Teil.Felssicherung) is not null || st.Glieder.All(g => G.Fels[g.Feld] < 3 || Steckt(g.Feld, false).Anteil >= 1 - 1e-9));
 
     /// <summary>Ohne den Schalter Frei greift jeder zu Haken, sobald es frei nur noch zu 50 % oder seltener klappt (P126).</summary>
     public bool HakenErlaubt(Punktstand frei, Gangart g = Gangart.Normal) => R.Klappt(frei.Summe, g) <= R.Haken.ErlaubtBis;
@@ -177,7 +183,7 @@ public sealed class Stellenrechnung
             var g = st.Glieder[i]; int f = g.Feld;
             var (tief, fertig) = Tiefe(schnee.Stufe(f), spur?[i] ?? Spurstand.Keine);
             double m = R.GehMischung(au, ei, ori, AufSchnee(f, tag, tief));
-            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag), tief, fertig) * R.GangartZeit(gang, m) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0);
+            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag, uhr), tief, fertig) * R.GangartZeit(gang, m) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0);
         }
         return t * la * wer.Koerper.Gehen.Zeit;
     }
@@ -207,10 +213,15 @@ public sealed class Stellenrechnung
     }
 
     /// <summary>Stunden mit Haken, gesichert, samt Setzen. Neues Material ist schneller (P139).</summary>
-    public double HakenStunden(Geher wer, Stelle st, Punktstand s, Geraet sicherung, Geraet leitern, bool stecken = false, bool neueLinie = false)
+    public double HakenStunden(Geher wer, Stelle st, Punktstand s, Geraet? sicherung, Geraet leitern, bool neueLinie = false, bool neuBohren = false)
     {
         double je = 0; int f = s.Feld;
-        foreach (var g in st.Glieder) je += g.LaengeM / st.LaengeM * R.Haken.Stunden(stecken ? 0 : Risse(g.Feld), sicherung.Werte.HakenDauer);
+        foreach (var g in st.Glieder)
+        {
+            // Jeder Meter zählt für sich: Wo einer steckt, hängt man ihn ein, sonst schlägt man selbst
+            double steckt = Steckt(g.Feld, sicherung is not null, neuBohren).Anteil;
+            je += g.LaengeM / st.LaengeM * (steckt * R.Haken.Stunden(0, 1) + (1 - steckt) * R.Haken.Stunden(Risse(g.Feld), sicherung?.Werte.HakenDauer ?? 1));
+        }
         return je * st.LaengeM / 100 * R.SummeZeit(s.Summe) * (leitern.Angeschlagen ? R.LeiternAltZeit : 1) * (neueLinie ? R.Haken.NeueLinie : 1) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * wer.Koerper.Klettern.Zeit;
     }
 

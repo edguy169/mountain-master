@@ -35,7 +35,7 @@ public static class SicherungTests
             }
         // Dasselbe mit einem echten Vorsteiger an einem echten Feld
         var g = u.Rechnung.G; int f = Feld(g, i => g.Fels[i] is >= 5 and <= 8 && g.Eis[i] == 0 && g.Haken[i] == 1 && g.Fest[i] == 0); var leute = new[] { Mensch(6, u.Welt.Jahr), Mensch(5, u.Welt.Jahr) }; var tag = new DateOnly(1963, 10, 1);
-        Zwischensicherung Legt(double summe, Gangart gang = Gangart.Normal, int stecken = 0) => u.Sicherung.Legt(leute, leute[0], new Punktstand(summe, f, summe, double.NaN), tag, 10, gang, null, stecken);
+        Zwischensicherung Legt(double summe, Gangart gang = Gangart.Normal) => u.Sicherung.Legt(leute, leute[0], new Punktstand(summe, f, summe, double.NaN), tag, 10, gang, null);
         Ist.Gleich(6, Legt(1).Teile, "normal 30 Minuten, sechs Haken"); Ist.Gleich(3, Legt(2).Teile, "leicht 15 Minuten"); Ist.Gleich(12, Legt(0).Teile, "schwer 60 Minuten"); Ist.Gleich(8, Legt(1, Gangart.Schnell).Teile * 2, "schnell zählt wie waghalsig, 21 Minuten");
         Ist.Gleich(7, Legt(1, Gangart.Vorsichtig).Teile, "vorsichtig 39 Minuten"); Nahe(-.25, Legt(2).StundenDazu, 1e-9, "eine Viertelstunde gespart"); Nahe(.5, Legt(0).StundenDazu, 1e-9, "eine halbe Stunde mehr"); Nahe(.70, Legt(1).Haelt, 1e-9, "Haken in guten Rissen");
         Ist.Wahr(u.Sicherung.Faellt(Legt(0), Seil(u, 1963), 5).TotGesamt < u.Sicherung.Faellt(Legt(2), Seil(u, 1963), 5).TotGesamt, "wer mehr legt, stürzt sicherer");
@@ -56,6 +56,7 @@ public static class SicherungTests
         foreach (var (wie, wieviel) in new[] { (new Vorgehen { Seil = Seilart.Gesichert }, 30000), (new Vorgehen { Seil = Seilart.Gleichzeitig }, 30000), (new Vorgehen { Seil = Seilart.OhneSeil }, 30000), (new Vorgehen { Seil = Seilart.Gesichert, Gangart = Gangart.Schnell }, 30000) })
         {
             var leute = wie.Seil == Seilart.OhneSeil ? beide[..1] : beide; int n = leute.Length;      // ohne Seil geht jeder für sich
+            foreach (var l in leute) l.Zuletzt = null;
             var a = u.Frage(leute, st, wie, tag, uhr, null, null, 200); Ist.Gleich(Hindernis.Keins, a.Hindernis, "es geht");
             int[] schlimm = new int[2], tot = new int[2]; double stunden = 0;
             for (int i = 0; i < wieviel; i++)

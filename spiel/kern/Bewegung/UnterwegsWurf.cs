@@ -76,13 +76,13 @@ public sealed partial class Unterwegs
             a.Puffer.Clear();
             Gefahren.Einschlaege(f, a.Tag, a.Uhr + ab, h, a.Nummern, a.Puffer);
             foreach (var (nach, was, wen) in a.Puffer) { Einschlag(a, f, was, wen, ab + nach, wie, ohneSeil && klettern, st); if (a.Halt is not null) return; }
-            if (vorn >= 0) Tritt(a, st, wie, f, m, ab + h * a.Wurf.Random(), vorn, spur?[k] == Spurstand.Gut, ohneSeil);
+            if (vorn >= 0) Tritt(a, st, wie, f, k, m, ab + h * a.Wurf.Random(), vorn, spur?[k] == Spurstand.Gut, ohneSeil);
             ab += h;
         }
     }
 
     /// <summary>Was man selbst auslöst: eine Lawine, eine Spalte, die Wechte unter einem.</summary>
-    private void Tritt(Lauf a, Stelle st, Vorgehen wie, int f, double m, double nach, int vorn, bool spur, bool ohneSeil)
+    private void Tritt(Lauf a, Stelle st, Vorgehen wie, int f, int glied, double m, double nach, int vorn, bool spur, bool ohneSeil)
     {
         double uhr = a.Uhr + nach;
         double loest = Gefahren.LoestAus(f, a.Tag, uhr, m * 100, wie.Gangart == Gangart.Schnell);
@@ -92,10 +92,10 @@ public sealed partial class Unterwegs
             if (!wie.Einzeln) { if (a.Wurf.Random() < loest) { Lawine(a, st, f, Enumerable.Range(0, a.Leute.Count).ToArray(), nach); return; } }
             else for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i] && a.Wurf.Random() < loest) { Lawine(a, st, f, new[] { i }, nach); return; }
         }
-        if (_g.Spalten[f] > 0)
+        if (Gefahren.Spalten(f) > 0)
         {
             var w = _v.Um(f, a.Tag, uhr); var (d, h) = Verhaeltnisse.Zeit(a.Tag, uhr);
-            if (a.Wurf.Random() < Gefahren.SpalteJe100(f, w, d, h, a.Leute[vorn].Koennen(Faehigkeit.Risiko), spur) * m) { InDieSpalte(a, wie, f, vorn, nach); return; }
+            if (a.Wurf.Random() < Gefahren.SpalteJe100(f, w, d, h, a.Leute[vorn].Koennen(Faehigkeit.Risiko), spur) * Gefahren.SpaltenM(st, glied)) { InDieSpalte(a, wie, f, vorn, nach); return; }
         }
         if (_g.Wechte[f] > 0)
         {
@@ -182,6 +182,7 @@ public sealed partial class Unterwegs
         var plan = Plane(leute, st, wie, tag, uhr, lauf);
         if (!plan.Geht) return Nein(plan.Hindernis);
         lauf.Versuche++;
+        if (!wie.AmFixseil) foreach (var l in leute) l.Zuletzt = leute.Count < 2 ? Seilart.OhneSeil : wie.MitHaken || wie.FixseilLegen ? Seilart.Gesichert : wie.Seil;
         // Erst der Vorsteiger, dann die anderen. Beim Abklettern geht der Schwächere zuerst
         var reihe = Enumerable.Range(0, leute.Count).Where(i => !lauf.Oben.Contains(leute[i])).OrderBy(i => plan.Leute[i].Vorn == wie.Abwaerts).ThenBy(i => i).ToArray();
         int? wer = null; bool stuerzt = false;
@@ -197,6 +198,7 @@ public sealed partial class Unterwegs
             if (!einzeln) break;
         }
         double t = scheitert.Count == 0 ? plan.Stunden : einzeln && scheitert.Count < reihe.Length ? Math.Max(plan.Stunden, _r.FehlversuchStunden) : _r.FehlversuchStunden;
+        Gefahren.Kletternde.Klettert(leute, st.Glieder.Where(g => _g.Fels[g.Feld] > 0 && Rechnung.Festigkeit(g.Feld, tag) >= 2).Select(g => g.Feld).ToArray(), tag, uhr, t);
         var a = new Lauf(leute, tag, uhr, wurf);
         if (scheitert.Count == 0) Durchlauf(a, st, wie, t, wie.AmFixseil ? -1 : Math.Max(0, Array.FindIndex(plan.Leute.ToArray(), k => k.Vorn)), null); else Durchlauf(a, An(st, plan.Leute[scheitert[0].I].Punkte.Feld), wie, t, -1, null);
         if (a.Halt is not null) return Fertig(a, st, wie, t, Ausgang.Unfall, plan, null, null, 0);
@@ -216,11 +218,12 @@ public sealed partial class Unterwegs
         var aus = scheitert.Count == 0 ? Ausgang.Geschafft : stuerzt ? Ausgang.Sturz : Ausgang.Fehlversuch;
         var erg = Fertig(a, st, wie, t, aus, plan, scheitert.Select(x => x.I).ToHashSet(), null, 0);
         if (aus != Ausgang.Geschafft) return erg with { Wer = leute[wer!.Value] };
+        if (wie.MitHaken) Rechnung.Stecken?.Setzt(st, plan.HakenVerbraucht - plan.Bohrhaken, plan.Bohrhaken);
         return erg with { Haken = plan.HakenVerbraucht, FixseilStuecke = wie.FixseilLegen ? Fixseile.Lege(st, tag) : 0 };
     }
 
     /// <summary>Dieselbe Stelle, aber nur an diesem Feld. Wer scheitert, ist dort und nicht überall.</summary>
-    private static Stelle An(Stelle st, int feld) => new() { Nr = st.Nr, Glieder = new[] { new Glied(feld, 1, 0) }, LaengeM = 1, Hoehenmeter = st.Hoehenmeter, Wert = st.Wert, Gefahr = st.Gefahr, Ort = -1, Minuten = st.Minuten };
+    private static Stelle An(Stelle st, int feld) => new() { Nr = st.Nr, Glieder = new[] { new Glied(feld, 1, 0) }, LaengeM = 1, Hoehenmeter = st.Hoehenmeter, Wert = st.Wert, Gefahr = st.Gefahr, Ort = -1, Minuten = st.Minuten, Linie = st.Linie };
 
     /// <summary>Würfelt, wie ein Sturz ausgeht. Gibt wahr, wenn nichts gehalten hat.</summary>
     private static bool Faellt(Lauf a, int i, Sturzausgang s, double meter, double nach)
@@ -240,6 +243,7 @@ public sealed partial class Unterwegs
     /// <summary>Dauer, Haken und Chance auf einen tödlichen Fehler je Person beim Abseilen über eine Stelle (P125).</summary>
     public (double Stunden, double Haken, double[] Fehler, double Klemmt) FrageAbseilen(IReadOnlyList<Geher> leute, Stelle st, DateOnly tag, double uhr, bool standSteckt = false)
     {
+        standSteckt |= Rechnung.Stecken?.StandSteckt(st) == true;
         var a = _r.Abseilen; double n = st.LaengeM / _r.Sichern.SeillaengeM; var w = _v.Um(st.FeldVon, tag, uhr); bool bruch = st.Glieder.Any(g => _g.Fels[g.Feld] > 0 && Rechnung.Festigkeit(g.Feld, tag) >= 2);
         var fehler = leute.Select(l => 1 - Math.Pow(1 - a.Fehler * (l.Koerper.Energie < a.WenigEnergie ? a.WenigEnergieMal : 1) * (w.Dunkel ? a.DunkelMal : 1) * (w.Sturm ? a.SturmMal : 1), n)).ToArray();
         return (n * (a.StundenZuZweit + a.StundenJeWeiterer * Math.Max(0, leute.Count - 2)), standSteckt ? 0 : n, fehler, 1 - Math.Pow(1 - (w.Sturm || bruch ? a.KlemmtSchlecht : a.Klemmt), n));
@@ -286,7 +290,7 @@ public sealed partial class Unterwegs
             int f = st.Glieder[i].Feld; double l = Math.Max(1, st.Glieder[i].LaengeM);
             var (tief, spurDa) = Stellenrechnung.Tiefe(schnee.Stufe(f), spur?[i] ?? Spurstand.Keine);
             if (st.Klettern && !(Rechnung.IstFirn(f) || Rechnung.IstEis(f))) tief = Schneestufe.Keiner;       // im steilen Fels hält kein Schnee auf
-            tiefe[(int)tief] += l; boden[(int)Rechnung.Boden(f, a.Tag)] += l;
+            tiefe[(int)tief] += l; boden[(int)Rechnung.Boden(f, a.Tag, a.Uhr)] += l;
             if (tief > Schneestufe.Keiner) { imSchnee += l; if (spurDa) fertig += l; }
         }
         var haupt = (Schneestufe)Array.IndexOf(tiefe, tiefe.Max()); bool inSpur = imSchnee > 0 && fertig * 2 >= imSchnee;

@@ -29,7 +29,7 @@ public sealed class Verhaeltnisse
 
     public WeltAmBerg Welt { get; }
     private readonly Nassregeln _nass;
-    private readonly double _festBis;
+    private readonly double _festBis, _harsch;
     private readonly Dictionary<(int Stufe, int Schritt), (Wetterschritt W, double Nass, bool Vereist)> _wetter = new();
     private readonly Dictionary<(int Stufe, int Schritt), Wetterschritt> _roh = new();
     private readonly double[] _grenze;
@@ -39,7 +39,7 @@ public sealed class Verhaeltnisse
 
     public Verhaeltnisse(WeltAmBerg welt, Bewegungsregeln regeln, JsonElement wetter)
     {
-        Welt = welt; _nass = regeln.Nass; _festBis = regeln.FesterSchneeBisGrad;
+        Welt = welt; _nass = regeln.Nass; _festBis = regeln.FesterSchneeBisGrad; _harsch = regeln.Punkte.BruchharschStunden;
         _grenze = Schneegrenzen(welt.Gelaende.Schneegrenze, welt.Wetter.Zone(welt.Zone).Breite, wetter.GetProperty("temperatur"));
     }
 
@@ -63,6 +63,17 @@ public sealed class Verhaeltnisse
     {
         var g = Welt.Gelaende;
         return g.Z[feld] >= _grenze[tag.Month - 1] && Math.Max(g.Fels[feld], g.Eis[feld]) < 3 && g.Steil[feld] <= _festBis && g.Art[feld] != Gelaende.Wasser;
+    }
+
+    /// <summary>
+    /// Harter Firn wird in der Sonne erst Bruchharsch, dann weich (Tagesgang). Wann er weich ist, sagt der Schnee aus S1, davor liegt eine Stunde Bruchharsch.
+    /// </summary>
+    public bool Bruchharsch(int feld, DateOnly tag, double uhr)
+    {
+        (tag, uhr) = Zeit(tag, uhr);
+        if (Schnee(tag, uhr).Weich(feld)) return false;
+        var k = Welt.Schnee.Klasse(feld); var (d, h) = Zeit(tag, uhr + _harsch);
+        return Welt.Schnee.Weich(k.Hoehenstufe, k.Richtung, Wetter.TagNr(d), h);
     }
 
     // ---- Wetter ---------------------------------------------------------------------------------------------------------------------------

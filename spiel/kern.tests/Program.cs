@@ -18,7 +18,7 @@ try
         case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab
         case "tour": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (t.Name.Contains(args[1])) { var e = MountainMaster.Tests.Bewegung.Probetouren.Lauf(t, int.Parse(Option("--nr") ?? "0"), !args.Contains("--ruhig"), null, true, Console.Out); Console.WriteLine($"{e.Ende} {e.Gesamt:0.0} h"); } return 0;
         case "blick": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (args.Length > 1 && t.Name.Contains(args[1])) MountainMaster.Tests.Bewegung.Probetouren.Blick(t, Console.Out); return 0;
-        case "touren": MountainMaster.Tests.Bewegung.Probetouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), !args.Contains("--ruhig"), Console.Out, Option("--stufe") is string st ? (Vorlagenstufe)int.Parse(st) : null); return 0;   // Vergleich aus dem Auftrag S3
+        case "touren": MountainMaster.Tests.Bewegung.Probetouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), !args.Contains("--ruhig"), Console.Out, Option("--stufe") is string st ? (Vorlagenstufe)int.Parse(st) : null, Option("--nur") ?? "", !args.Contains("--leer")); return 0;   // Vergleich aus dem Auftrag S3
         case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
         default:
             Console.WriteLine("Befehle: tests [--filter TEXT] | proben [--filter TEXT] [--python PFAD] | alles | touren [--zahl N] [--ruhig] [--stufe 4 bis 8] | bruecke-stdio | bruecke-liste   (dazu --repo PFAD)");

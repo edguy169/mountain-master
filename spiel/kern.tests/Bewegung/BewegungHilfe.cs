@@ -20,6 +20,13 @@ internal static class BewegungHilfe
     public static WeltAmBerg Welt(string gegend, int jahr, long saat) => new(JahrTests.Daten, Probenhilfe.Gelaende(gegend), jahr, saat);
     public static Unterwegs Unterwegs(string gegend, int jahr, long saat = 1) => Kern.Bewegung.Unterwegs.Baue(JahrTests.Daten, Welt(gegend, jahr, saat));
 
+    /// <summary>Dasselbe, aber in den Routen steckt noch nichts.</summary>
+    public static Unterwegs OhneHaken(string gegend, int jahr, long saat = 1)
+    {
+        var welt = Welt(gegend, jahr, saat); var s = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"]));
+        return new Unterwegs(new Gefahrenlage(s, Gefahren), s, JahrTests.Daten["entscheiden_am_berg"]);
+    }
+
     private static int _nummer;
     /// <summary>Jemand mit überall demselben Können, einzelne Werte lassen sich ändern.</summary>
     public static Geher Mensch(int koennen, Weltjahr? jahr = null, params (Faehigkeit F, int Wert)[] sonst)

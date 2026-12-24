@@ -20,6 +20,8 @@ public sealed class Stelle
     public required int Gefahr { get; init; }
     /// <summary>Der Platz, an dem sie endet, -1 wenn keiner.</summary>
     public required int Ort { get; init; }
+    /// <summary>Die Route oder die selbst gemalte Linie, zu der sie gehört. Ohne Angabe wird nicht gezählt, was dort stecken bleibt.</summary>
+    public string? Linie { get; init; }
     /// <summary>Hier wird im Abstieg üblicherweise abgeseilt.</summary>
     public bool Abseilen { get; init; }
     /// <summary>Minuten für einen Bergsteiger mit 5, gleich für alle. Danach werden nur Etappen eingeteilt.</summary>
@@ -47,7 +49,7 @@ public sealed class Weg
     public double Aufstieg { get; }
     public double Abstieg { get; }
 
-    private Weg(Gelaende g, IReadOnlyList<Glied> glieder, Etappenregeln r, Func<int, bool>? steht, IReadOnlyList<bool>? abseilen)
+    private Weg(Gelaende g, IReadOnlyList<Glied> glieder, Etappenregeln r, Func<int, bool>? steht, IReadOnlyList<bool>? abseilen, string? linie)
     {
         Gelaende = g;
         var roh = new Rohglied[glieder.Count];
@@ -63,7 +65,7 @@ public sealed class Weg
         for (int i = 0; i < stellen.Length; i++)
         {
             var t = teile[i];
-            stellen[i] = new Stelle { Nr = i, Glieder = glieder.Skip(ab).Take(t.Glieder).ToArray(), LaengeM = t.LaengeM, Hoehenmeter = t.Hoehenmeter, Wert = t.Wert, Gefahr = t.Gefahr, Ort = t.Ort, Minuten = t.Minuten, Abseilen = roh[ab].Abseilen };
+            stellen[i] = new Stelle { Nr = i, Glieder = glieder.Skip(ab).Take(t.Glieder).ToArray(), LaengeM = t.LaengeM, Hoehenmeter = t.Hoehenmeter, Wert = t.Wert, Gefahr = t.Gefahr, Ort = t.Ort, Minuten = t.Minuten, Abseilen = roh[ab].Abseilen, Linie = linie };
             ab += t.Glieder;
         }
         Stellen = stellen;
@@ -73,10 +75,11 @@ public sealed class Weg
 
     /// <summary>Ein Weg über diese Felder, jedes muss Nachbar des vorigen sein.</summary>
     /// <param name="steht">Gibt es diesen Ort in dem Jahr schon? Ohne Angabe zählen alle.</param>
-    public static Weg Ueber(Gelaende g, IReadOnlyList<int> felder, Bewegungsregeln regeln, Func<int, bool>? steht = null)
+    /// <param name="linie">Kennung einer neuen Linie, damit man sich merkt, welche Haken dort stecken bleiben.</param>
+    public static Weg Ueber(Gelaende g, IReadOnlyList<int> felder, Bewegungsregeln regeln, Func<int, bool>? steht = null, string? linie = null)
     {
         for (int i = 1; i < felder.Count; i++) if (!g.SindNachbarn(felder[i - 1], felder[i])) throw new ArgumentException($"Feld {felder[i]} liegt nicht neben Feld {felder[i - 1]}", nameof(felder));
-        return new Weg(g, Glieder(g, felder, 1), regeln.Etappen, steht, null);
+        return new Weg(g, Glieder(g, felder, 1), regeln.Etappen, steht, null, linie);
     }
 
     /// <summary>Eine Route aus der Karte, hinauf oder hinunter.</summary>
@@ -86,10 +89,17 @@ public sealed class Weg
         var felder = (int[])route.Felder.Clone();
         var abseilen = Enumerable.Range(0, felder.Length).Select(i => g.AbschnittAn(route.Nr, i)?.Abseilen ?? false).ToArray();
         if (abwaerts) { Array.Reverse(felder); Array.Reverse(abseilen); }
-        double summe = 0;
-        for (int i = 1; i < felder.Length; i++) summe += Weit(g, felder[i - 1], felder[i]);
-        return new Weg(g, Glieder(g, felder, route.LaengeM > 0 ? route.LaengeM / Math.Max(1, summe) : 1), regeln.Etappen, steht, abseilen) { Route = route };
+        return new Weg(g, Glieder(g, felder, LaengeMal(g, route)), regeln.Etappen, steht, abseilen, route.Id) { Route = route };
     }
+
+    private static double LaengeMal(Gelaende g, Route route)
+    {
+        double summe = 0;
+        for (int i = 1; i < route.Felder.Length; i++) summe += Weit(g, route.Felder[i - 1], route.Felder[i]);
+        return route.LaengeM > 0 ? route.LaengeM / Math.Max(1, summe) : 1;
+    }
+    /// <summary>Die Glieder einer Route von unten nach oben.</summary>
+    public static Glied[] Glieder(Gelaende g, Route route) => Glieder(g, route.Felder, LaengeMal(g, route));
 
     private static double Weit(Gelaende g, int a, int b)
     {

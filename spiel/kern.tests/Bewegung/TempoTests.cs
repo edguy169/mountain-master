@@ -11,7 +11,7 @@ public static class TempoTests
     /// <summary>Lauter Seilschaften zu zweit am selben Tag am selben Berg, zwei Drittel an der Westflanke, ein Drittel in der Nordwand, jede mit Wetter, Gefahren und Körper.</summary>
     private static void Tag(Unterwegs u, int leute)
     {
-        for (int i = 0; i < leute / 2; i++) Probetouren.Lauf(Probetouren.Alle[i % 3 == 0 ? 1 : 2], 50000 + i, true, null, true, null, u, new DateOnly(1966, 8, 10), 24);
+        for (int i = 0; i < leute / 2; i++) Probetouren.Lauf(Probetouren.Alle[i % 3 == 0 ? 1 : 2], 50000 + i, true, null, true, null, true, u, new DateOnly(1966, 8, 10), 24);
     }
 
     [Pruefung("gegend")]

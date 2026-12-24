@@ -25,8 +25,8 @@ public sealed record Vorgehen
     public bool NeueLinie { get; init; }
     /// <summary>Wer vorsteigt, Platz in der Seilschaft. Ohne Angabe der Beste an dieser Stelle.</summary>
     public int? Vorn { get; init; }
-    /// <summary>Teile je Seillänge, die in der Route schon stecken. ANNAHME: Ohne Angabe keine, die Karte sagt dazu nichts.</summary>
-    public int Stecken { get; init; }
+    /// <summary>Alte Bohrhaken durch neue ersetzen, dafür braucht man Bohrzeug. Sonst hängt man die alten ein.</summary>
+    public bool NeuBohren { get; init; }
     /// <summary>So schwer kommt dem Vorsteiger die Stelle vor, als Summe. Wer sich irrt, sichert zu wenig (P124). Ohne Angabe schätzt er richtig.</summary>
     public double? Gefuehlt { get; init; }
 }
@@ -45,7 +45,8 @@ public sealed record Kletterplan(Geher Wer, bool Vorn, bool Wuerfelt, Punktstand
 
 /// <summary>Ein Versuch an einer Stelle, fertig durchgerechnet und noch nicht gewürfelt. Fragen und Würfeln gehen vom selben Plan aus, deshalb passen Chance und Ergebnis immer zusammen.</summary>
 /// <param name="Stunden">So lange dauert es, wenn es klappt.</param>
-public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht)
+/// <param name="HakenVerbraucht">So viele Haken bleiben stecken, die Bohrhaken mitgezählt.</param>
+public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht, double Bohrhaken = 0)
 {
     public bool Geht => Hindernis == Hindernis.Keins;
     internal static Versuchsplan Nein(Hindernis h) => new(h, 0, Array.Empty<Kletterplan>(), 0);

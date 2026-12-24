@@ -29,18 +29,18 @@ public sealed partial class Spielkern
         return new Geher(k, Koerper(nummer), ausstattung) { LastKg = lastKg }.NachCharakter(Blick.Von(k, Eigenschaften).Zuege, Unterwegs.Regeln);
     }
 
-    // Fixseile und losgetretene Wechten gehören zum Berg. Alles andere ergibt sich aus Welt und Wetter.
+    // Fixseile, losgetretene Wechten und die Haken der echten Touren gehören zum Berg. Alles andere ergibt sich aus Welt und Wetter.
     private void SpeichereBewegung(JsonObject stand)
     {
         if (Welt is null || _unterwegs is null || !ReferenceEquals(_unterwegs.Welt, Welt)) return;
-        stand[BewegungImStand] = new JsonObject { ["fixseile"] = _unterwegs.Fixseile.Speichern(), ["wechten"] = _unterwegs.Gefahren.Wechten.Speichern() };
+        stand[BewegungImStand] = new JsonObject { ["fixseile"] = _unterwegs.Fixseile.Speichern(), ["wechten"] = _unterwegs.Gefahren.Wechten.Speichern(), ["haken"] = _unterwegs.Rechnung.Stecken!.Speichern(), ["klettern"] = _unterwegs.Gefahren.Kletternde.Speichern() };
     }
 
     private void LadeBewegung(JsonObject stand)
     {
         _unterwegs = null;
         if (Welt is null || stand[BewegungImStand] is not JsonObject o) return;      // ältere Spielstände haben noch nichts davon
-        try { Unterwegs.Fixseile.Laden(o["fixseile"]!.AsObject()); Unterwegs.Gefahren.Wechten.Laden(o["wechten"]!.AsArray()); }
+        try { Unterwegs.Fixseile.Laden(o["fixseile"]!.AsObject()); Unterwegs.Gefahren.Wechten.Laden(o["wechten"]!.AsArray()); if (o["haken"] is JsonObject h) Unterwegs.Rechnung.Stecken!.Laden(h); if (o["klettern"] is JsonArray l) Unterwegs.Gefahren.Kletternde.Laden(l); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

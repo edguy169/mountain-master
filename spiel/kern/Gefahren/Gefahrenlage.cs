@@ -25,6 +25,8 @@ public sealed class Gefahrenlage
 {
     public Gefahrenregeln R { get; }
     public Wechten Wechten { get; }
+    /// <summary>Wer gerade wo klettert und Steine lostreten kann.</summary>
+    public Kletternde Kletternde { get; }
     private readonly Stellenrechnung _s;
     private readonly Verhaeltnisse _v;
     private readonly Gelaende _g;
@@ -34,7 +36,7 @@ public sealed class Gefahrenlage
 
     public Gefahrenlage(Stellenrechnung s, Gefahrenregeln r)
     {
-        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r);
+        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r); Kletternde = new Kletternde(_g, r);
         _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr");
         _gipfel = new bool[_g.N];
         foreach (int o in _g.Gipfel) if (_g.Orte[o].Feld >= 0) _gipfel[_g.Orte[o].Feld] = true;
@@ -42,13 +44,14 @@ public sealed class Gefahrenlage
 
     // ---- Was wirklich da ist ---------------------------------------------------------------------------------------------------------------
 
-    public Gefahrenwerte Echt(int f, DateOnly tag, double uhr)
+    /// <param name="wer">Wer dort ist. Steine von oben kommen nur von anderen.</param>
+    public Gefahrenwerte Echt(int f, DateOnly tag, double uhr, IReadOnlyList<int>? wer = null)
     {
         var w = _v.Um(f, tag, uhr); (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
         var (mittel, gross) = _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? Wechten.BrichtJeTag(f, tag, uhr) : default;
         int haengt = _g.Wechte[f] > 0 ? Wechten.Haengt(f, tag) : 0;
         return new Gefahrenwerte(
-            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] / 24, Stein(f, w, uhr), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
+            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] / 24, Stein(f, w, tag, uhr, wer), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
             w.Gewitter && (_g.Grat[f] != 0 || _gipfel[f]) ? _s.R.BlitzJeStunde : 0,
             LoestAus(f, tag, uhr, 100, false), SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false));
     }
@@ -78,14 +81,26 @@ public sealed class Gefahrenlage
         return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) : 0;
     }
 
-    private double Stein(int f, Wetterlage w, double uhr) => Math.Min(1, _g.Stein[f] * R.SteinKarte * (w.Gefroren ? R.SteinGefroren : uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.SteinNachmittag : 1));
+    private double Stein(int f, Wetterlage w, DateOnly tag, double uhr, IReadOnlyList<int>? wer) => _g.Stein[f] <= 0 ? 0 :
+        Math.Min(1, _g.Stein[f] * R.SteinKarte * (w.Gefroren ? R.SteinGefroren : uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.SteinNachmittag : 1) * (Kletternde.Ueber(f, tag, uhr, wer) ? R.ObenMal : 1));
+
+    /// <summary>Spalten im Feld, 0 keine bis 3 sehr viele. Die Randkluft zählt wie wenige.</summary>
+    public int Spalten(int f) => Math.Max((int)_g.Spalten[f], _g.Randkluft[f] != 0 ? 1 : 0);
+    /// <summary>Hundert Meter, die für Spalten zählen. Über die Randkluft geht man nur einmal, das zählt wie eine ganze Stelle.</summary>
+    public double SpaltenM(Stelle st, int glied)
+    {
+        int f = st.Glieder[glied].Feld; double m = st.Glieder[glied].LaengeM / 100;
+        if (_g.Randkluft[f] == 0) return m;
+        return glied > 0 && _g.Randkluft[st.Glieder[glied - 1].Feld] != 0 ? _g.Spalten[f] > 0 ? m : 0 : Math.Max(1, m);
+    }
 
     /// <summary>Chance je 100 m, dass der Vorderste in eine Spalte fällt. Risikoeinschätzung 0 heißt ohne jedes Können.</summary>
     public double SpalteJe100(int f, Wetterlage w, DateOnly tag, double uhr, double risiko, bool spur)
     {
-        if (_g.Spalten[f] == 0) return 0;
+        int stufe = Spalten(f);
+        if (stufe == 0) return 0;
         double erkennt = risiko <= 0 ? 0 : _welt.Regeln.Erkennt(risiko) * (w.Dunkel || w.Nebel ? R.SchlechteSicht : 1);
-        return R.Spalte(_g.Spalten[f], erkennt) * (_v.Schnee(tag, uhr).Weich(f) ? R.SpalteWeich : w.Gefroren ? R.SpalteGefroren : 1) * (spur ? R.SpalteSpur : 1);
+        return R.Spalte(stufe, erkennt) * (_v.Schnee(tag, uhr).Weich(f) ? R.SpalteWeich : w.Gefroren ? R.SpalteGefroren : 1) * (spur ? R.SpalteSpur : 1);
     }
 
     // ---- Feste Würfe -------------------------------------------------------------------------------------------------------------------------
@@ -101,7 +116,7 @@ public sealed class Gefahrenlage
         for (double von = uhr; von < bis - 1e-12;)
         {
             double voll = Math.Floor(von), ende = Math.Min(bis, voll + 1);
-            var e = Echt(f, tag, von);
+            var e = Echt(f, tag, von, kletterer);
             if (e.JeStunde > 0)
             {
                 var (d, h) = Verhaeltnisse.Zeit(tag, voll);
@@ -134,7 +149,7 @@ public sealed class Gefahrenlage
     /// </summary>
     public Gefahrenwerte Gesehen(int f, DateOnly tag, double uhr, Geher wer, EigeneKarte karte)
     {
-        var e = Echt(f, tag, uhr);
+        var e = Echt(f, tag, uhr, new[] { wer.Wer.Nummer });
         var u = karte.Gefahr(f) == Wissensstufe.Grau ? Gefahrenart.Alle : karte.Uebersehen(f);
         var w = _v.Um(f, tag, uhr);
         bool lawine = (u & Gefahrenart.Lawine) == 0, wechte = SiehtWechte(wer, f, tag, w.SchlechteSicht);

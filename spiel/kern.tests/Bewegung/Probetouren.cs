@@ -23,6 +23,7 @@ public static class Probetouren
         new("The Nose 1975 zu zweit", Ort.Yosemite, "ROUTE_EL_CAPITAN_THE_NOSE", "MM_NEU_EL_CAPITAN_EAST_LEDGES", 1975, Schwerpunkt.FelsBigWall, Vorlagenstufe.SehrGut, (5, 9), 6, 10, true),
         new("Eiger-Nordwand 1966 zu zweit", Ort.Eiger, "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", "MM_NEU_EIGER_ABSTIEG", 1966, Schwerpunkt.EisMixed, Vorlagenstufe.SehrGut, (7, 8), 3, 24, false),
         new("Eiger-Westflanke 1966 zu zweit", Ort.Eiger, "MM_NEU_EIGER_ABSTIEG", "MM_NEU_EIGER_ABSTIEG", 1966, Schwerpunkt.EisMixed, Vorlagenstufe.Amateur, (7, 8), 4, 24, false),
+        new("The Nose 1963 zu zweit", Ort.Yosemite, "ROUTE_EL_CAPITAN_THE_NOSE", "MM_NEU_EL_CAPITAN_EAST_LEDGES", 1963, Schwerpunkt.FelsBigWall, Vorlagenstufe.SehrGut, (5, 9), 6, 10, true),
     };
 
     public sealed class Ergebnis_
@@ -41,10 +42,10 @@ public static class Probetouren
         return JsonSerializer.SerializeToElement(o);
     });
 
-    public static Ergebnis_ Lauf(Tour t, int nr, bool gefahren, Vorlagenstufe? stufe = null, bool haken = true, TextWriter? spur = null, Unterwegs? gemeinsam = null, DateOnly? abTag = null, double hoechstens = double.PositiveInfinity)
+    public static Ergebnis_ Lauf(Tour t, int nr, bool gefahren, Vorlagenstufe? stufe = null, bool haken = true, TextWriter? spur = null, bool steckende = true, Unterwegs? gemeinsam = null, DateOnly? abTag = null, double hoechstens = double.PositiveInfinity)
     {
         var welt = gemeinsam?.Welt ?? BewegungHilfe.Welt(t.Gegend, t.Jahr, 7000 + nr); var r = BewegungHilfe.Regeln; var w = new Zufall($"tour|{t.Name}|{nr}|{gefahren}");
-        var rechnung = gemeinsam?.Rechnung ?? new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"]));
+        var rechnung = gemeinsam?.Rechnung ?? (steckende ? Unterwegs.Rechne(JahrTests.Daten, welt, r) : new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"])));
         var u = gemeinsam ?? new Unterwegs(new Gefahrenlage(rechnung, gefahren ? BewegungHilfe.Gefahren : new Gefahrenregeln(Ruhig.Value)), rechnung, JahrTests.Daten["entscheiden_am_berg"]);
         var g = welt.Gelaende; var k = KoerperHilfe.Regeln;
         var werte = new Vorlage(t.Wer, stufe ?? t.Stufe).Werte();
@@ -200,15 +201,15 @@ public static class Probetouren
         return e;
     }
 
-    public static string Tabelle(int zahl, bool gefahren, TextWriter aus, Vorlagenstufe? stufe = null)
+    public static string Tabelle(int zahl, bool gefahren, TextWriter aus, Vorlagenstufe? stufe = null, string nur = "", bool steckende = true)
     {
-        foreach (var t in Alle)
+        foreach (var t in Alle.Where(t => t.Name.Contains(nur)))
         {
             var uhr = Stopwatch.StartNew(); var l = new Ergebnis_[zahl];
-            Parallel.For(0, zahl, i => l[i] = Lauf(t, i, gefahren, stufe));
+            Parallel.For(0, zahl, i => l[i] = Lauf(t, i, gefahren, stufe, true, null, steckende));
             var oben = l.Where(e => e.Oben).ToArray();
             double M(Func<Ergebnis_, double> f, IEnumerable<Ergebnis_>? von = null) { var x = (von ?? oben).Select(f).OrderBy(y => y).ToArray(); return x.Length == 0 ? 0 : x[x.Length / 2]; }
-            aus.WriteLine($"{t.Name} ({(int)(stufe ?? t.Stufe)}, {(gefahren ? "mit" : "ohne")} Gefahren von außen), {zahl} Touren in {uhr.Elapsed.TotalSeconds:0} s");
+            aus.WriteLine($"{t.Name} ({(int)(stufe ?? t.Stufe)}, {(gefahren ? "mit" : "ohne")} Gefahren von außen{(steckende ? "" : ", nichts steckt")}), {zahl} Touren in {uhr.Elapsed.TotalSeconds:0} s");
             aus.WriteLine($"   oben {oben.Length}, wieder unten {l.Count(e => e.Fertig)}, Tote {l.Sum(e => e.Tote)} in {l.Count(e => e.Tote > 0)} Touren, schwer verletzt {l.Sum(e => e.Schwer)}, leicht {l.Sum(e => e.Leicht)}");
             aus.WriteLine($"   hinauf {M(e => e.Auf):0.0} h samt Biwaks, reine Zeit unterwegs {M(e => e.Reine):0.0} h (Mitte), 10 bis 90 %: {oben.OrderBy(e => e.Auf).ElementAtOrDefault(oben.Length / 10)?.Auf:0.0} bis {oben.OrderBy(e => e.Auf).ElementAtOrDefault(oben.Length * 9 / 10)?.Auf:0.0} h, Biwaks auf dem ganzen Weg {M(e => e.Biwaks)}, Pausen {M(e => e.Pausen)}, hinunter {M(e => e.Ab, l.Where(e => e.Fertig)):0.0} h, mit Haken {M(e => e.HakenStunden):0.0} h");
             aus.WriteLine($"   Fehlversuche je Tour {l.Average(e => e.Fehlversuche):0.0}, Stürze je Tour {l.Average(e => e.Stuerze):0.00}, Meter ohne Seil {M(e => e.Arten.GetValueOrDefault(Seilart.OhneSeil)):0}, gleichzeitig {M(e => e.Arten.GetValueOrDefault(Seilart.Gleichzeitig)):0}, gesichert {M(e => e.Arten.GetValueOrDefault(Seilart.Gesichert)):0}");

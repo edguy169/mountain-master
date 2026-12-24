@@ -152,19 +152,19 @@ public static class BewegungTests
         Nahe(g.Schneegrenze, Enumerable.Range(1, 12).Max(v.Schneegrenze), 40, "im Sommer die Schneegrenze der Karte");
         Ist.Wahr(v.Schneegrenze(1) < v.Schneegrenze(4) && v.Schneegrenze(4) < v.Schneegrenze(7), "im Winter tiefer");
         int f = Feld(g, i => u.Rechnung.G.Boeden[g.Boden[i]] == "Geröll" && g.Z[i] is > 2300 and < 2700 && g.Fels[i] == 0 && g.Steil[i] < 40);
-        Ist.Gleich(Untergrund.Schutt, u.Rechnung.Boden(f, new DateOnly(1966, 8, 1)), "im August Schutt"); Ist.Gleich(Untergrund.Fest, u.Rechnung.Boden(f, new DateOnly(1966, 2, 1)), "im Februar harter Firn");
+        Ist.Gleich(Untergrund.Schutt, u.Rechnung.Boden(f, new DateOnly(1966, 8, 1), 3), "im August Schutt"); Ist.Gleich(Untergrund.Fest, u.Rechnung.Boden(f, new DateOnly(1966, 2, 1), 3), "im Februar harter Firn");
     }
 
     [Pruefung("gegend")]
     public static void Klettern_mit_Haken_am_El_Capitan()
     {
-        var u = Unterwegs(Ort.Yosemite, 1963); var s = u.Rechnung; var g = s.G; var j = u.Welt.Jahr;
+        var u = OhneHaken(Ort.Yosemite, 1963); var s = u.Rechnung; var g = s.G; var j = u.Welt.Jahr;
         int gut = Feld(g, i => g.Fels[i] == 8 && g.Haken[i] == 1 && g.Fest[i] == 0), glatt = Feld(g, i => g.Fels[i] >= 9 && g.Haken[i] == 4 && g.Fest[i] == 0);
         var (tag, uhr) = Zeit(s.V, gut, Neutral, 1963, 4, 11); var leute = new[] { Mensch(6, j), Mensch(6, j) };
         var frei = s.Summe(leute[0], gut, tag, uhr); var mit = s.MitHaken(leute[0], An(g, gut), tag, uhr);
         Nahe(-2, frei.Summe, 1e-9, "frei zwei Punkte zu schwer"); Nahe(2, mit.Summe, 1e-9, "mit Haken Wert 4"); Ist.Wahr(s.HakenErlaubt(frei) && !s.HakenErlaubt(frei with { Summe = 0 }), "Haken nimmt man, wenn es frei nur zu 50 % klappt");
-        double Std(int f, int jahr, bool stecken = false) => s.HakenStunden(leute[0], An(g, f), new Punktstand(1, f, 1, double.NaN), new Geraet(u.Welt.Ausruestung.Modell("fels_" + jahr)), leute[0].Ausstattung[Teil.Trittleitern]!, stecken);
-        Nahe(6, Std(gut, 1963), 1e-9, "gute Risse 6 Stunden"); Nahe(6 * .85, Std(gut, 1970), 1e-9, "Klemmkeile 15 % kürzer"); Nahe(6 * .65, Std(gut, 1980), 1e-9, "Klemmgeräte 35 %"); Nahe(2, Std(gut, 2000, true), 1e-9, "wo Haken stecken, 2 Stunden");
+        double Std(int f, int jahr) => s.HakenStunden(leute[0], An(g, f), new Punktstand(1, f, 1, double.NaN), new Geraet(u.Welt.Ausruestung.Modell("fels_" + jahr)), leute[0].Ausstattung[Teil.Trittleitern]!);
+        Nahe(6, Std(gut, 1963), 1e-9, "gute Risse 6 Stunden"); Nahe(6 * .85, Std(gut, 1970), 1e-9, "Klemmkeile 15 % kürzer"); Nahe(6 * .65, Std(gut, 1980), 1e-9, "Klemmgeräte 35 %");
         Nahe(37, Std(glatt, 1963), 1e-9, "nur Bohrhaken 37 Stunden");
         var ohne = leute.Select(l => { var m = Mensch(6, j); m.Ausstattung[Teil.Trittleitern] = null; return m; }).ToArray();
         Ist.Gleich(Hindernis.KeineHaken, u.Plane(ohne, An(g, gut), new Vorgehen { MitHaken = true }, tag, uhr).Hindernis, "ohne Trittleitern geht es nur frei");
