@@ -1,0 +1,2068 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_KHAN_TENGRI",
+ "name": "Khan Tengri",
+ "hoehe": 7010,
+ "lat": 42.21083,
+ "lon": 80.175,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Marmor",
+   "fest": "brüchig",
+   "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Khan Tengri",
+   "lat": 42.21083,
+   "lon": 80.175,
+   "z": 7010,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://Www.Wikipedia.org/wiki/Khan_Tengri"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+   "lat": 42.155,
+   "lon": 80.085,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpfederation.ru/mountainroute/4135/"
+  },
+  {
+   "art": "scharte",
+   "name": "Westsattel (5900 m)",
+   "lat": 42.20833,
+   "lon": 80.14611,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+   "lat": 42.23944,
+   "lon": 80.15,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64781139"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KHAN_TENGRI_WEST_RIDGE_NORMAL_ROUTE_FROM_SOUTH",
+   "name": "Klassischer Weg von Süden über die Westrippe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Michail Pogrebezki und Gefährten (Ukraine)",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Semjonow-Gletscher (4300 m)",
+     "lat": 42.17917,
+     "lon": 80.14,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im Semjonow-Kessel (5200 m)",
+     "lat": 42.19611,
+     "lon": 80.15278,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (5900 m)",
+     "lat": 42.20833,
+     "lon": 80.14611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6400 m",
+     "lat": 42.20972,
+     "lon": 80.16778,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6750 m",
+     "lat": 42.21111,
+     "lon": 80.17139,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Westsattel: Semjonow-Gletscher",
+     "von_z": 4000,
+     "bis_z": 5900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Westrippe vom Sattel",
+     "von_z": 5900,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Felsstufen",
+     "von_z": 6400,
+     "bis_z": 6750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6750,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpfederation.ru/mountainroute/4135/",
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+   ],
+   "offen": "Erstbesteigung. Russische Gesamtnote, UIAA geschätzt. Heute durchgehend mit Fixseilen. Gefahr durch Eisschlag und Lawinen im Gletscher.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "ROUTE_KHAN_TENGRI_NORTH_ROUTE",
+   "name": "Von Norden über die Tschapajew-Schulter",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "B. Solomatow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostrippe zur Tschapajew-Schulter (5200 m)",
+     "lat": 42.22194,
+     "lon": 80.13833,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschapajew-Schulter (6100 m)",
+     "lat": 42.20611,
+     "lon": 80.1425,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (5900 m)",
+     "lat": 42.20833,
+     "lon": 80.14611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6400 m",
+     "lat": 42.20972,
+     "lon": 80.16778,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6750 m",
+     "lat": 42.21111,
+     "lon": 80.17139,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Rippe",
+     "von_z": 4000,
+     "bis_z": 5200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Nordostrippe zur Schulter",
+     "von_z": 5200,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Abstieg in den Westsattel",
+     "von_z": 6100,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    },
+    {
+     "name": "Westrippe",
+     "von_z": 5900,
+     "bis_z": 6750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6750,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+   ],
+   "offen": "Geht vor dem Gipfelaufbau runter in den Westsattel. Russische Gesamtnote, UIAA geschätzt. Ohne Fixseile eher 5B.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "ROUTE_KHAN_TENGRI_MARBLE_RIB_ROMANOV_ROUTE",
+   "name": "Marmorrippe (Romanow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "B. Romanow und Mannschaft (Trud Moskau)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A bis 6B (russisch)",
+   "grad_uiaa": "VI A1",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Marmorrippe (4900 m)",
+     "lat": 42.19278,
+     "lon": 80.17083,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marmorrippe auf 5700 m",
+     "lat": 42.2,
+     "lon": 80.17333,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marmorgürtel (6400 m)",
+     "lat": 42.20556,
+     "lon": 80.175,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Fuß",
+     "von_z": 4000,
+     "bis_z": 4900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
+    },
+    {
+     "name": "Untere Rippe",
+     "von_z": 4900,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
+    },
+    {
+     "name": "Mittlere Rippe",
+     "von_z": 5700,
+     "bis_z": 6400,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
+    },
+    {
+     "name": "Marmorgürtel und Gipfelaufbau",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64780963",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8",
+    "https://summitx.info/en/objects/ranges/12449297/materials?page=5"
+   ],
+   "offen": "Auch Südrippe genannt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "ROUTE_KHAN_TENGRI_SOUTHWEST_FACE_UKRAINIAN_ROUTE",
+   "name": "Südwestwand der Ukrainer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "ukrainische Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI A1",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand (4900 m)",
+     "lat": 42.1925,
+     "lon": 80.16,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand auf 5800 m",
+     "lat": 42.19944,
+     "lon": 80.16917,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand auf 6500 m",
+     "lat": 42.20667,
+     "lon": 80.17139,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 4900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 4900,
+     "bis_z": 5800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 5800,
+     "bis_z": 6500,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Ausstieg am Marmorband",
+     "von_z": 6500,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+   ],
+   "offen": "2010 als Zmeyka wiederholt. Russische Gesamtnote, UIAA geschätzt. Verlauf in der Wand geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "ROUTE_KHAN_TENGRI_SOUTHWEST_BUTTRESS_SVIRIDENKO_ROUTE",
+   "name": "Südwestpfeiler (Swiridenko)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "W. Swiridenko und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+ A2",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestpfeilers (4600 m)",
+     "lat": 42.18972,
+     "lon": 80.16389,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestpfeiler auf 5500 m",
+     "lat": 42.19639,
+     "lon": 80.16778,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestpfeiler auf 6400 m",
+     "lat": 42.20611,
+     "lon": 80.17,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeiler",
+     "von_z": 4000,
+     "bis_z": 4600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 4600,
+     "bis_z": 5500,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Steilstück",
+     "von_z": 5500,
+     "bis_z": 6400,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://www.alpfederation.ru/blog/stranitsy-istorii/spisok-voskhoditelei-na-pik-khan-tengri-6995-m/"
+   ],
+   "offen": "Rund 3000 m. Russische Gesamtnote, UIAA geschätzt. Verlauf geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "ROUTE_KHAN_TENGRI_SOUTH_FACE_SHAMALO_KORABELNIKOV_ROUTE",
+   "name": "Zentrale Südwestwand (Schamalo und Korabelnikow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Schamalo und Korabelnikow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+ A2",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand (4900 m)",
+     "lat": 42.1925,
+     "lon": 80.16,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand auf 5800 m",
+     "lat": 42.19944,
+     "lon": 80.16917,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand auf 6500 m",
+     "lat": 42.20667,
+     "lon": 80.17139,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter die Wand",
+     "von_z": 4000,
+     "bis_z": 4900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Eis- und Felsrinnen",
+     "von_z": 4900,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Zentrale Bastion",
+     "von_z": 5800,
+     "bis_z": 6500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6500,
+     "bis_z": 7010,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountain.ru/eng/climb/2000/5013/shamalo_korabelnikov.shtml",
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+   ],
+   "offen": "Zweierseilschaft. Russische Gesamtnote, UIAA geschätzt. Verlauf geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_NORDRIPPE_KUSMIN",
+   "name": "Nordrippe (Kusmin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "K. Kusmin und Mannschaft, erste Besteigung von Norden",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordrippe (4800 m)",
+     "lat": 42.22972,
+     "lon": 80.17556,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 5900 m",
+     "lat": 42.21833,
+     "lon": 80.17222,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 6500 m",
+     "lat": 42.215,
+     "lon": 80.17222,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nördlicher Gletscher zum Fuß",
+     "von_z": 4000,
+     "bis_z": 4800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    },
+    {
+     "name": "Untere Nordrippe",
+     "von_z": 4800,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    },
+    {
+     "name": "Felsige Nordrippe",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6500,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://summitx.info/en/articles/64781139",
+    "https://Www.Wikipedia.org/wiki/Khan_Tengri"
+   ],
+   "offen": "Russische Gesamtnote, UIAA geschätzt. Verlauf geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_NORDRIPPE_STUDENIN",
+   "name": "Nordrippe, Variante Studenin",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "erstbegeher": "B. Studenin und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordrippe (4800 m)",
+     "lat": 42.22972,
+     "lon": 80.17556,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 5900 m",
+     "lat": 42.21833,
+     "lon": 80.17222,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 6500 m",
+     "lat": 42.215,
+     "lon": 80.17222,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+    },
+    {
+     "name": "Eisflanke zur Rippe",
+     "von_z": 4800,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+    },
+    {
+     "name": "Rippe",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+    },
+    {
+     "name": "Gipfelgrat hinauf",
+     "von_z": 6500,
+     "bis_z": 7010,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+   ],
+   "offen": "Nur der Name ist belegt. Russische Gesamtnote, UIAA geschätzt. Verlauf und Abschnitte frei geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_NORDWAND_OSTPFEILER_CHUDJAKOW",
+   "name": "Östlicher Pfeiler der Nordwand (Chudjakow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": "O. Chudjakow und Mannschaft (Lokomotiv)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI A1",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des östlichen Nordwandpfeilers (4800 m)",
+     "lat": 42.23361,
+     "lon": 80.18611,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostpfeiler der Nordwand (6000 m)",
+     "lat": 42.21944,
+     "lon": 80.18333,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe auf 6500 m",
+     "lat": 42.215,
+     "lon": 80.17222,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeiler",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5000,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 6000,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    },
+    {
+     "name": "Über die Kusmin-Rippe zum Gipfel",
+     "von_z": 6500,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781139"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+   ],
+   "offen": "Nur der Name ist belegt. Russische Gesamtnote, UIAA geschätzt. Verlauf und Abschnitte frei geschätzt. Mündet laut Bericht bei 6400 m in die Kusmin-Route.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_NORDWAND_MYSLOWSKI",
+   "name": "Mitte der Nordwand (Myslowski)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": "Eduard Myslowski und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+ A2",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4400 m)",
+     "lat": 42.22889,
+     "lon": 80.16583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 5600 m",
+     "lat": 42.22111,
+     "lon": 80.17278,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 6400 m",
+     "lat": 42.21528,
+     "lon": 80.17944,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4145/"
+    },
+    {
+     "name": "Eisiger Wandsockel",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4145/"
+    },
+    {
+     "name": "Felsriegel",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4145/"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4145/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+   ],
+   "offen": "Nur der Name ist belegt. Russische Gesamtnote, UIAA geschätzt. Verlauf und Abschnitte frei geschätzt. Name, Jahr und Grad im Register des russischen Verbands.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_NORDWAND_STUDENIN",
+   "name": "Mitte der Nordwand (Studenin)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": "Boris Studenin und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+ A2",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4400 m)",
+     "lat": 42.22889,
+     "lon": 80.16583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 5600 m",
+     "lat": 42.22111,
+     "lon": 80.17278,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 6400 m",
+     "lat": 42.21528,
+     "lon": 80.17944,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Eisrinnen in der Wand",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Steile Wandmitte",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+   ],
+   "offen": "Nur der Name ist belegt. Russische Gesamtnote, UIAA geschätzt. Verlauf und Abschnitte frei geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_NORDWAND_GORBENKO",
+   "name": "Linker Pfeiler der Nordwandmitte (Gorbenko)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "M. Gorbenko und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+ A2",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4400 m)",
+     "lat": 42.22889,
+     "lon": 80.16583,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 5600 m",
+     "lat": 42.22111,
+     "lon": 80.17278,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 6400 m",
+     "lat": 42.21528,
+     "lon": 80.17944,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Pfeilersockel",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6400,
+     "bis_z": 7010,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+   ],
+   "offen": "Nur der Name ist belegt. Russische Gesamtnote, UIAA geschätzt. Verlauf und Abschnitte frei geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_OSTWAND_SCHUSTOW",
+   "name": "Mitte der Ostwand (Schustikow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "N. Schustikow (Liste: Schustow) und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B bis 6A (russisch)",
+   "grad_uiaa": "VI A1",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am nördlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.23944,
+     "lon": 80.15,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand (5300 m)",
+     "lat": 42.20389,
+     "lon": 80.19444,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand auf 6200 m",
+     "lat": 42.20694,
+     "lon": 80.18417,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weiter Zustieg unter die Ostwand",
+     "von_z": 4000,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12449297/materials?page=3"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5300,
+     "bis_z": 6200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12449297/materials?page=3"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 6200,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/ranges/12449297/materials?page=3"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8"
+   ],
+   "offen": "Nur der Name ist belegt. Russische Gesamtnote, UIAA geschätzt. Verlauf und Abschnitte frei geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: von Süden über die Westrippe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Michail Pogrebezki und Gefährten (Ukraine)",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Semjonow-Gletscher (4300 m)",
+     "lat": 42.17917,
+     "lon": 80.14,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im Semjonow-Kessel (5200 m)",
+     "lat": 42.19611,
+     "lon": 80.15278,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (5900 m)",
+     "lat": 42.20833,
+     "lon": 80.14611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6400 m",
+     "lat": 42.20972,
+     "lon": 80.16778,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6750 m",
+     "lat": 42.21111,
+     "lon": 80.17139,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Westsattel: Semjonow-Gletscher",
+     "von_z": 4000,
+     "bis_z": 5900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Westrippe vom Sattel",
+     "von_z": 5900,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Felsstufen",
+     "von_z": 6400,
+     "bis_z": 6750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6750,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpfederation.ru/mountainroute/4135/",
+    "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+   ],
+   "offen": "Gilt als einfachster Weg, 5A. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ],
+   "gleich_wie": "ROUTE_KHAN_TENGRI_WEST_RIDGE_NORMAL_ROUTE_FROM_SOUTH"
+  },
+  {
+   "id": "MM_NEU_KHAN_TENGRI_ABSTIEG",
+   "name": "Abstieg: Westrippe und Semjonow-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Linie des Aufstiegs",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen an Fixseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Semjonow-Gletscher (4300 m)",
+     "lat": 42.17917,
+     "lon": 80.14,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im Semjonow-Kessel (5200 m)",
+     "lat": 42.19611,
+     "lon": 80.15278,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (5900 m)",
+     "lat": 42.20833,
+     "lon": 80.14611,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6400 m",
+     "lat": 42.20972,
+     "lon": 80.16778,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe auf 6750 m",
+     "lat": 42.21111,
+     "lon": 80.17139,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khan Tengri",
+     "lat": 42.21083,
+     "lon": 80.175,
+     "z": 7010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zurück zum Basislager",
+     "von_z": 4000,
+     "bis_z": 5900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+    },
+    {
+     "name": "Abseilen über die Westrippe",
+     "von_z": 5900,
+     "bis_z": 6750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html",
+     "abseilen": true,
+     "hoehe_m": 600
+    },
+    {
+     "name": "Gipfelhang hinab",
+     "von_z": 6750,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpfederation.ru/mountainroute/4135/",
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+   ],
+   "offen": "Abseilhöhe geschätzt.",
+   "gesucht": [
+    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
+    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+   ]
+  }
+ ]
+}
