@@ -282,5 +282,26 @@
    "lon": 9.913106,
    "grund": "Lage der Hütte nach OpenStreetMap"
   }
- ]
+ ],
+ "leichteste_frei": {
+  "Piz Bernina, Westwand": 3,
+  "e01a033": 3,
+  "e01a044": 5,
+  "e06a064": 2,
+  "e15a035": 4
+ },
+ "leichteste_frei_grund": {
+  "Piz Bernina, Westwand": "Die Route „Westwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a033": "Die Routen „Südsüdostgrat“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a044": "Die Route „Mittleres Nordcouloir“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a064": "Die Routen „Nordwand, Via degli Inglesi“, „Südwestseite, Canalone Schenatti“, „Südwand, Diretta“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 2. (aus den echten Routen, stueck.py wandwerte)",
+  "e15a035": "Die Route „Südostwand (Molteni)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a025": 3,
+  "e01a033": 3,
+  "e01a044": 5,
+  "e06a064": 2,
+  "e15a035": 4
+ }
 }

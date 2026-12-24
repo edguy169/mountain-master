@@ -195,50 +195,50 @@
  "gipfel": [
   {
    "name": "Ortler",
-   "lat": 46.50889,
-   "lon": 10.545,
+   "lat": 46.5091,
+   "lon": 10.54493,
    "z": 3905,
    "id": "OBJ_ALPS_ORTLER_ALPS_ORTLER"
   },
   {
    "name": "Königspitze",
-   "lat": 46.47861,
-   "lon": 10.56833,
+   "lat": 46.4787,
+   "lon": 10.56849,
    "z": 3851,
    "id": "OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE"
   },
   {
    "name": "Monte Cevedale",
-   "lat": 46.44806,
-   "lon": 10.62083,
+   "lat": 46.44365,
+   "lon": 10.61659,
    "z": 3769,
    "id": "OBJ_ALPS_ORTLER_ALPS_MONTE_CEVEDALE"
   },
   {
    "name": "Monte Zebrù",
-   "lat": 46.49333,
-   "lon": 10.54806,
+   "lat": 46.49232,
+   "lon": 10.5502,
    "z": 3735,
    "id": "OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU"
   },
   {
    "name": "Thurwieserspitze",
-   "lat": 46.49583,
-   "lon": 10.52444,
+   "lat": 46.49539,
+   "lon": 10.52508,
    "z": 3652,
    "id": "OBJ_ALPS_ORTLER_ALPS_THURWIESERSPITZE"
   },
   {
    "name": "Cima Presanella",
-   "lat": 46.22,
-   "lon": 10.66389,
+   "lat": 46.21993,
+   "lon": 10.66412,
    "z": 3558,
    "id": "OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA"
   },
   {
    "name": "Crozzon di Brenta",
-   "lat": 46.1595,
-   "lon": 10.8704,
+   "lat": 46.16162,
+   "lon": 10.86986,
    "z": 3135,
    "id": "OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA"
   },
@@ -403,5 +403,9 @@
    "Campanile Basso",
    "Crozzon di Brenta"
   ]
+ ],
+ "gipfel_hinweis": "Lage der Gipfel nach OpenStreetMap, in der Liste lagen Cevedale, Crozzon, Zebrù und Thurwieserspitze 60 bis 600 m daneben",
+ "wegpunkte_genau": [
+  "OBJ_ALPS_BRENTA_DOLOMITES_CAMPANILE_BASSO"
  ]
 }

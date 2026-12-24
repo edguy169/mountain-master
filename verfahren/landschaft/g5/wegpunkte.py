@@ -63,7 +63,7 @@ def rechnen(nr):
         zg=kg[D['ziel']]
         for r in D['routen']:
             p=r['wegpunkte'][-1]
-            if abs(p['z']-D['hoehe'])<=12 and abs(p['lat']-D['lat'])<2e-3 and abs(p['lon']-D['lon'])<3e-3:fest[(p['name'],p['z'])]=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12)
+            if abs(p['z']-D['hoehe'])<=12 and min(abs(p['lat']-D['lat'])+abs(p['lon']-D['lon']),abs(p['lat']-zg['lat'])+abs(p['lon']-zg['lon']))<5e-3:fest[(p['name'],p['z'])]=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12)
     for D in RE:
         for p in [p for r in D['routen'] for p in r['wegpunkte']]+D.get('orte',[]):
             k=(p['name'],p['z'])
@@ -80,6 +80,7 @@ def rechnen(nr):
         i,j=G.ij(p['lat'],p['lon']);return c if math.hypot(i-c[0],j-c[1])*G.r<=450 else None
     ordn=sorted([(({'A':0,'B':1,'C':2}[r['stufe']],0 if r.get('linie_art')=='grat' else 1),D,r) for D in RE for r in D['routen']],key=lambda q:q[0])
     for _,D,r in ordn:
+        if D['ziel'] in G.K.get('wegpunkte_genau',[]):continue      # Recherche liegt schon auf wenige Meter genau auf dem Gelände (Campanile Basso)
         wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[holen(p) for p in wp]
         # Wendepunkte (zwischendurch mehr als 40 m bergab) brauchen einen Platz, sonst findet der Weg sie nicht: nächste Stelle mit ihrer Höhe, auf Graten auf dem Grat
         def nahe(p,grat,weit=80):
@@ -91,6 +92,10 @@ def rechnen(nr):
         for i in range(n):
             wende=0<i<n-1 and ((zs[i]-zs[i-1]>40 and zs[i]-zs[i+1]>40) or (zs[i-1]-zs[i]>40 and zs[i+1]-zs[i]>40))
             if cells[i] is None and (i in(0,n-1) or wende):cells[i]=nahe(wp[i],i>0 and gratroute)
+            # Einstieg einer Wandroute: bleibt auf der Seite des Berges, die die Recherche nennt (höchstens 250 m daneben), sonst läuft der Weg von der Hütte geradewegs durch die falsche Wand
+            if cells[i] is None and 0<i<n-1 and not gratroute and r.get('linie_art') in('wand','pfeiler','rinne') and not any(cells[q] is not None for q in range(1,i)) and any(max(ab['fels'] or 0,ab.get('eis') or 0)>=3 and abs(ab['von_z']-zs[i])<=70 for ab in r['abschnitte']):
+                c=nahe(wp[i],False,25)
+                if abs(float(G.z[c])-zs[i])<=30:cells[i]=c;gesetzt.setdefault((wp[i]['name'],wp[i]['z']),c)
             # Wo ein Abschnitt auf dem Grat beginnt oder endet, liegt der Punkt auf dem Grat (höchstens 200 m neben der Recherche), sonst läuft der Zustieg im flachen Gelände daneben hoch und quert erst oben hinüber
             if cells[i] is None and gratroute and any(ab['baustein'] in GRAT and min(abs(ab['von_z']-zs[i]),abs(ab['bis_z']-zs[i]))<=70 for ab in r['abschnitte']):
                 c=nahe(wp[i],True,20)
