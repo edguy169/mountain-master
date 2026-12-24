@@ -1,0 +1,1585 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MOUNT_GROSVENOR",
+ "name": "Mount Grosvenor (Riwuqie Feng)",
+ "hoehe": 6376,
+ "lat": 29.76319,
+ "lon": 101.87097,
+ "gestein": [
+  {
+   "was": "Westwand und Westgrat",
+   "gestein": "Granit (Zuordnung aus dem Massiv geschätzt)",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+  },
+  {
+   "was": "Ostwand",
+   "gestein": "geschlossener Fels, Art nicht genannt",
+   "fest": "fest",
+   "quelle": "https://www.summitx.info/en/articles/64804494"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Grosvenor (Riwuqie Feng)",
+   "lat": 29.76319,
+   "lon": 101.87097,
+   "z": 6376,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Westtal (Riwuqie)",
+   "lat": 29.786,
+   "lon": 101.7593,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager vor der Westwand",
+   "lat": 29.765,
+   "lon": 101.848,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://alpinist.com/?p=53215"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Grosvenor und Jiazi",
+   "lat": 29.76236,
+   "lon": 101.88125,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak am Südwestgrat (2003)",
+   "lat": 29.76042,
+   "lon": 101.86452,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak auf der Schneeschulter (2003)",
+   "lat": 29.7611,
+   "lon": 101.8685,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+  },
+  {
+   "art": "lager",
+   "name": "Zeltplatz unter der Ostwand (2011)",
+   "lat": 29.761,
+   "lon": 101.877,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitx.info/en/articles/64804494"
+  },
+  {
+   "art": "lager",
+   "name": "Zeltplattform am Ostgrat",
+   "lat": 29.762,
+   "lon": 101.875,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+  }
+ ],
+ "bemerkung_orte": "Höhen der Lager aus den Berichten, Lagen aus dem Höhengitter geschätzt. Das Gitter zeigt den Gipfel nur mit 6299 m.",
+ "bemerkung_fehlend": "Versuche einer französischen und einer slowenischen Seilschaft in der Westwand sowie der Koreaner 2009 sind ohne eigene Linienbeschreibung. Die Nordostwand ist noch undurchstiegen.",
+ "routen": [
+  {
+   "id": "ROUTE_MX_MOUNT_GROSVENOR_NORTH_FACE_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Schrägrinne und Südwestgrat (Erstbesteigung 2003)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": "Julie-Ann Clyma, Roger Payne",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scottish VI (Wand), UIAA III-IV (Grat)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Materialdepot unter der Westwand",
+     "lat": 29.76708,
+     "lon": 101.83847,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager vor der Wand",
+     "lat": 29.765,
+     "lon": 101.848,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Schrägrinne",
+     "lat": 29.7625,
+     "lon": 101.86,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf brüchiger Leiste am Grat",
+     "lat": 29.76042,
+     "lon": 101.86452,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf windiger Schneeschulter",
+     "lat": 29.7611,
+     "lon": 101.8685,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Flacher Gletscher unter die Westseite",
+     "von_z": 4545,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Gletscherbecken bis zur Randkluft",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Schrägrinne mit dünnem Eis und blankem Fels",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Grat mit sehr losem Fels",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Firn- und Eisgrat zum Gipfel",
+     "von_z": 6100,
+     "bis_z": 6376,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/",
+    "https://alpinist.com/?p=57868",
+    "https://thebmc.co.uk/americans-and-russians-add-fine-routes-to-chinas-mt-grosvenor"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Belegt: Basislager rund 4200 m, Randkluft um 5300 m, Biwaks bei 5850 und 6100 m, Gipfel am 5. November, Fels sehr brüchig. Die Berichte nennen Nordwand und Westgrat oder rechte Westwand und Südwestgrat, gemeint ist dieselbe Linie. Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_ZENTRALCOULOIR",
+   "name": "Westwand: Zentralcouloir (2010)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Kyle Dempster, Bruce Normand",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4+",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Materialdepot unter der Westwand",
+     "lat": 29.76708,
+     "lon": 101.83847,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg ins Zentralcouloir",
+     "lat": 29.7645,
+     "lon": 101.8605,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Engstelle auf halber Höhe",
+     "lat": 29.76398,
+     "lon": 101.86469,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im oberen Couloir",
+     "lat": 29.76385,
+     "lon": 101.86574,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Steilstufe",
+     "lat": 29.76345,
+     "lon": 101.86888,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+    },
+    {
+     "name": "Schutt, Schnee und flaches Eis zum Wandfuß",
+     "von_z": 4545,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53801"
+    },
+    {
+     "name": "Unteres Couloir, ohne Seil gestiegen",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+    },
+    {
+     "name": "Engstelle mit dünnem Eis",
+     "von_z": 5700,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+    },
+    {
+     "name": "Oberes Couloir mit Stufen bis 85 Grad",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6300,
+     "bis_z": 6376,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/hard-british-new-routes-in-china"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://thebmc.co.uk/hard-british-new-routes-in-china",
+    "https://alpinist.com/?p=53801"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Belegt: Depot 5000 m, Schlüsselstelle um 5700 m, Stufen bis 85 Grad bei 5900 und 6300 m, Gipfel um 18 Uhr, in einem Zug. Lagen geschätzt. Abstieg über den Nordostgrat und die Nordwand mit 15 Abseilstellen",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_BLACK_WOLVES",
+   "name": "Westwand rechts: Black Wolves and Blue Poppies (2011)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "erstbegeher": "Christopher Gibisch, Jeff Shapiro",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4+ AI6 M5+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M5+",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Materialdepot unter der Westwand",
+     "lat": 29.76708,
+     "lon": 101.83847,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager vor der Wand",
+     "lat": 29.765,
+     "lon": 101.848,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts vom Zentralcouloir",
+     "lat": 29.763,
+     "lon": 101.861,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgürtel in Wandmitte",
+     "lat": 29.763,
+     "lon": 101.8645,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak",
+     "lat": 29.7629,
+     "lon": 101.8665,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter einem Überhangblock",
+     "lat": 29.7633,
+     "lon": 101.8697,
+     "z": 6306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    },
+    {
+     "name": "Flacher Gletscher unter die Westseite",
+     "von_z": 4545,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    },
+    {
+     "name": "Firn und Eis gleichzeitig gestiegen",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    },
+    {
+     "name": "Felsgürtel mit schmalem Eisstreifen",
+     "von_z": 5500,
+     "bis_z": 5950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    },
+    {
+     "name": "Senkrechter morscher Firn, kaum zu sichern",
+     "von_z": 5950,
+     "bis_z": 6200,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    },
+    {
+     "name": "Letzte lange Eisseillänge bis unter den Gipfel",
+     "von_z": 6200,
+     "bis_z": 6306,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    },
+    {
+     "name": "Kurzer Gipfelgrat",
+     "von_z": 6306,
+     "bis_z": 6376,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=53215"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=53215",
+    "https://thebmc.co.uk/americans-and-russians-add-fine-routes-to-chinas-mt-grosvenor"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Rund 1300 m. Hochlager 5100 m und Grade belegt, Gipfel am 27. Oktober. Lage der Linie rechts neben dem Couloir nach BMC, alle Zwischenhöhen geschätzt. Abstieg über die Ostwand mit 12 Abseilstellen",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_TCHEU_CTE_PANTHERE",
+   "name": "Westwand links: Tcheu c'te Panthère (2019)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Etienne Journet, Pierrick Fine, Jordi Noguère",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, AI5+ bis 6",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Materialdepot unter der Westwand",
+     "lat": 29.76708,
+     "lon": 101.83847,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager vor der Wand",
+     "lat": 29.765,
+     "lon": 101.848,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg links vom Zentralcouloir",
+     "lat": 29.766,
+     "lon": 101.8618,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus den steilen Rinnen",
+     "lat": 29.7661,
+     "lon": 101.8643,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm des Nordnordwestgrats",
+     "lat": 29.7655,
+     "lon": 101.866,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplattform am oberen Grat",
+     "lat": 29.7643,
+     "lon": 101.868,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    },
+    {
+     "name": "Flacher Gletscher unter die Westseite",
+     "von_z": 4545,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    },
+    {
+     "name": "Gletscher an den linken Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    },
+    {
+     "name": "Vier Seillängen Steileis in engen Rinnen",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    },
+    {
+     "name": "Leichteres Gelände und drei steile Längen zum Grat",
+     "von_z": 5550,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    },
+    {
+     "name": "Zwei Mixedlängen am Grat",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    },
+    {
+     "name": "Langer Schneegrat zum Gipfel",
+     "von_z": 6050,
+     "bis_z": 6376,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-grosvenor-west-face-tcheu-cte-panthere/"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Rund 1300 m, Grad belegt. Zwischenhöhen und Lagen geschätzt. Abstieg über den Südwestgrat, rund 14 Abseilstellen durch die Westflanke",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_OSTWAND_RUSSEN",
+   "name": "Ostwand (Russen 2011)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Dmitri Paramonow, Denis Schuschko",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6A",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher westlich unter dem Sattel",
+     "lat": 29.77,
+     "lon": 101.875,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Grosvenor und Jiazi",
+     "lat": 29.76236,
+     "lon": 101.88125,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplatz unter der Ostwand",
+     "lat": 29.761,
+     "lon": 101.877,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz der Steilwand",
+     "lat": 29.7605,
+     "lon": 101.8745,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der steilen Wandlängen",
+     "lat": 29.7615,
+     "lon": 101.8735,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelrinne",
+     "lat": 29.7626,
+     "lon": 101.8724,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Gletscher bis unter den Sattel",
+     "von_z": 4545,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Querung zum Wandfuß",
+     "von_z": 5700,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Vorbau mit Überhang",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Steilste Wandzone aus geschlossenem Fels mit dünnem Eis",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Eisfelder und Stufen",
+     "von_z": 6050,
+     "bis_z": 6250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    },
+    {
+     "name": "Gipfelrinne von 120 m",
+     "von_z": 6250,
+     "bis_z": 6376,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitx.info/en/articles/64804494"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitx.info/en/articles/64804494",
+    "https://thebmc.co.uk/americans-and-russians-add-fine-routes-to-chinas-mt-grosvenor",
+    "https://publications.americanalpineclub.org/articles/12201234201"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Belegt: Start 5300 m, Zelt bei 5800 m, Wandsteilheit 65 bis 80 Grad, ein Überhang von 15 m, Gipfelrinne 75 bis 80 Grad, Rückzug auf der Linie. Aufteilung der Schwierigkeiten und alle Lagen geschätzt. Am Gipfel biwakiert",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_NORDOSTGRAT",
+   "name": "Versuch Nordostgrat (2011, bis 6100 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "russisches Team um Wladimir Belousow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher westlich unter dem Sattel",
+     "lat": 29.77,
+     "lon": 101.875,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 29.767,
+     "lon": 101.8759,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Nordostgrat",
+     "lat": 29.76375,
+     "lon": 101.8735,
+     "z": 6100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201234201"
+    },
+    {
+     "name": "Gletscher an den Gratfuß",
+     "von_z": 4545,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201234201"
+    },
+    {
+     "name": "Grat aus Firn mit Felsstellen",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201234201"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201234201",
+    "https://thebmc.co.uk/hard-british-new-routes-in-china"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Belegt ist nur, dass zur Akklimatisation bis 6100 m am Nordostgrat gestiegen wurde. Verlauf und Schwierigkeit geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_LEICHTESTER_WEG",
+   "name": "Leichtester bekannter Weg: Schrägrinne und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": "Julie-Ann Clyma, Roger Payne",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scottish VI, UIAA III-IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Materialdepot unter der Westwand",
+     "lat": 29.76708,
+     "lon": 101.83847,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager vor der Wand",
+     "lat": 29.765,
+     "lon": 101.848,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Schrägrinne",
+     "lat": 29.7625,
+     "lon": 101.86,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf brüchiger Leiste am Grat",
+     "lat": 29.76042,
+     "lon": 101.86452,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf windiger Schneeschulter",
+     "lat": 29.7611,
+     "lon": 101.8685,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Flacher Gletscher unter die Westseite",
+     "von_z": 4545,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Gletscherbecken bis zur Randkluft",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Schrägrinne mit dünnem Eis und blankem Fels",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Grat mit sehr losem Fels",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Firn- und Eisgrat zum Gipfel",
+     "von_z": 6100,
+     "bis_z": 6376,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/",
+    "https://alpinist.com/?p=53215"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Gleiche Linie wie die Erstbesteigung. Einen wirklich leichten Weg gibt es laut Begehern nicht",
+   "gleich_wie": "ROUTE_MX_MOUNT_GROSVENOR_NORTH_FACE_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_GROSVENOR_ABSTIEG",
+   "name": "Abstieg über den Ostgrat zum Jiazi-Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Julie-Ann Clyma, Roger Payne",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal (Riwuqie)",
+     "lat": 29.786,
+     "lon": 101.7593,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden vor dem oberen Gletscher",
+     "lat": 29.7746,
+     "lon": 101.827,
+     "z": 4545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher westlich unter dem Sattel",
+     "lat": 29.77,
+     "lon": 101.875,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Grosvenor und Jiazi",
+     "lat": 29.76236,
+     "lon": 101.88125,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplattform am Ostgrat",
+     "lat": 29.762,
+     "lon": 101.875,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Grosvenor",
+     "lat": 29.76319,
+     "lon": 101.87097,
+     "z": 6376,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne talaufwärts",
+     "von_z": 4300,
+     "bis_z": 4545,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Gletscher unter Jiazi-Westwand",
+     "von_z": 4545,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Rinne zwischen Grosvenor und Jiazi",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Südflanke des Ostgrats aus gutem Schnee und Eis",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    },
+    {
+     "name": "Oberster Grat zum Gipfel",
+     "von_z": 6200,
+     "bis_z": 6376,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/60/16/alpine-style-in-the-alps-of-tibet/",
+    "https://thebmc.co.uk/americans-and-russians-add-fine-routes-to-chinas-mt-grosvenor"
+   ],
+   "gesucht": [
+    "Mount Grosvenor 6376m Minya Konka climbing routes first ascent 2003 east face 2011 northeast ridge",
+    "贡嘎 格罗斯维纳峰 6376 攀登 路线 爱德嘉 嘉子峰",
+    "Grosvenor west face central couloir 2010 Dempster Normand Black Wolves Blue Poppies Clyma Payne"
+   ],
+   "offen": "Abstieg 2003 mit 12 Abseilstellen und drei weiteren in einer Eisrinne. Punkte und Abschnitte in Aufstiegsrichtung. 2019 wurde stattdessen über den Südwestgrat abgestiegen",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  }
+ ]
+}
