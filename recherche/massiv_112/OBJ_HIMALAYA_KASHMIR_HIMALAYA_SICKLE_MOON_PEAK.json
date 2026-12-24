@@ -1,0 +1,693 @@
+{
+ "ziel": "OBJ_HIMALAYA_KASHMIR_HIMALAYA_SICKLE_MOON_PEAK",
+ "name": "Sickle Moon Peak",
+ "hoehe": 6574,
+ "lat": 33.60667,
+ "lon": 76.13111,
+ "gestein": [
+  {
+   "was": "Vorgipfel und Grat",
+   "gestein": "Fels, Gesteinsart nicht genannt",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Sickle Moon",
+   "lat": 33.60667,
+   "lon": 76.13111,
+   "z": 6574,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sickle_Moon_Peak"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 4084 m auf dem Brammah-Gletscher",
+   "lat": 33.56,
+   "lon": 76.12333,
+   "z": 4084,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf 4700 m am Wandfuß",
+   "lat": 33.57583,
+   "lon": 76.13667,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf 5400 m im Eisbruch",
+   "lat": 33.58472,
+   "lon": 76.13944,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel am Fuß des Südostgrats (5820 m)",
+   "lat": 33.59389,
+   "lon": 76.14056,
+   "z": 5820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/"
+  },
+  {
+   "art": "lager",
+   "name": "Plateau auf 6350 m unter dem Gipfel",
+   "lat": 33.6045,
+   "lon": 76.134,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SICKLE_MOON_PEAK_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Südwand und Südostgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Armeeteam der indischen High Altitude Warfare School unter D. N. Tankha, 1975. Auf der hier gezeigten Linie: französisches Team unter Jean-François Grandidier, 2. August 1986",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Zahlengrad, Hänge 50 bis 70 Grad",
+   "grad_uiaa": "Eis bis 70 Grad, brüchiger Fels",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4084 m auf dem Brammah-Gletscher",
+     "lat": 33.56,
+     "lon": 76.12333,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf 4700 m am Wandfuß",
+     "lat": 33.57583,
+     "lon": 76.13667,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf 5400 m im Eisbruch",
+     "lat": 33.58472,
+     "lon": 76.13944,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Südostgrats (5820 m)",
+     "lat": 33.59389,
+     "lon": 76.14056,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf 6230 m",
+     "lat": 33.601,
+     "lon": 76.137,
+     "z": 6230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau auf 6350 m unter dem Gipfel",
+     "lat": 33.6045,
+     "lon": 76.134,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sickle Moon",
+     "lat": 33.60667,
+     "lon": 76.13111,
+     "z": 6574,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4084,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Eisbruch mit Fixseil, Eishänge 50 bis 60 Grad",
+     "von_z": 4700,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Oberer Gletscher zum Sattel",
+     "von_z": 5400,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Grathang 60 bis 70 Grad, Grat unterhalb der Schneide umgangen",
+     "von_z": 5820,
+     "bis_z": 6350,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Vorgipfel mit faulem Fels umgehen und Gipfelhang",
+     "von_z": 6350,
+     "bis_z": 6574,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/",
+    "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/",
+    "https://mef.org.uk/uploads/uploads/MEF-86-33.pdf",
+    "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf",
+    "https://www.harishkapadia.com/climbs-explorations/other-himachal-pradesh/the-mountains-of-the-middle-kingdoms/"
+   ],
+   "offen": "Der Weg der Erstbesteiger von 1975 ist nicht beschrieben, gezeigt ist die belegte Linie der Franzosen von 1986 (Lagerhöhen belegt). Wikipedia nennt ohne Beleg den Nordgrat als leichtesten Weg. Japaner kamen 1975 auf rund 6520 m, zwei Tote durch Steinschlag.",
+   "gesucht": [
+    "Sickle Moon Peak 6574 m first ascent 1975 High Altitude Warfare School north face 1986 south face southeast ridge routes",
+    "Sickle Moon 1975 Indian High Altitude Warfare School first ascent route north ridge Himalayan Journal; 1986 French expedition Sickle Moon",
+    "Sickle Moon Kishtwar first ascent 1975 Indian army southeast OR north ridge Kiar nullah HAWS expedition summit"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_SICKLE_MOON_PEAK_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad bekannt",
+   "grad_uiaa": "geschätzt Eis bis 60 Grad",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager im Kiar Nullah auf der Nordseite",
+     "lat": 33.645,
+     "lon": 76.13611,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 33.61694,
+     "lon": 76.13389,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand",
+     "lat": 33.61083,
+     "lon": 76.13167,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den oberen Grat",
+     "lat": 33.608,
+     "lon": 76.1312,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sickle Moon",
+     "lat": 33.60667,
+     "lon": 76.13111,
+     "z": 6574,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg über den Nordgletscher",
+     "von_z": 4100,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 4900,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf"
+    },
+    {
+     "name": "Obere Nordwand mit Felsen",
+     "von_z": 5800,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6400,
+     "bis_z": 6574,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf",
+    "https://mef.org.uk/uploads/uploads/MEF-86-33.pdf"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Begehung 1965, wie im alten Bestand, ist nicht möglich: der Berg wurde erst 1975 erstmals bestiegen, und die britische Fahrt von 1965 versuchte Brammah und Sickle Moon ohne belegte Nordwand. Linie und Grade sind ganz geschätzt.",
+   "gesucht": [
+    "Sickle Moon Peak 6574 m first ascent 1975 High Altitude Warfare School north face 1986 south face southeast ridge routes",
+    "Sickle Moon 1975 Indian High Altitude Warfare School first ascent route north ridge Himalayan Journal; 1986 French expedition Sickle Moon",
+    "Sickle Moon Kishtwar first ascent 1975 Indian army southeast OR north ridge Kiar nullah HAWS expedition summit"
+   ]
+  },
+  {
+   "id": "MM_NEU_SICKLE_MOON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwand und Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Armeeteam der indischen High Altitude Warfare School unter D. N. Tankha, 1975. Auf der hier gezeigten Linie: französisches Team unter Jean-François Grandidier, 2. August 1986",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Zahlengrad, Hänge 50 bis 70 Grad",
+   "grad_uiaa": "Eis bis 70 Grad, brüchiger Fels",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4084 m auf dem Brammah-Gletscher",
+     "lat": 33.56,
+     "lon": 76.12333,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf 4700 m am Wandfuß",
+     "lat": 33.57583,
+     "lon": 76.13667,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf 5400 m im Eisbruch",
+     "lat": 33.58472,
+     "lon": 76.13944,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Südostgrats (5820 m)",
+     "lat": 33.59389,
+     "lon": 76.14056,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf 6230 m",
+     "lat": 33.601,
+     "lon": 76.137,
+     "z": 6230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau auf 6350 m unter dem Gipfel",
+     "lat": 33.6045,
+     "lon": 76.134,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sickle Moon",
+     "lat": 33.60667,
+     "lon": 76.13111,
+     "z": 6574,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4084,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Eisbruch mit Fixseil, Eishänge 50 bis 60 Grad",
+     "von_z": 4700,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Oberer Gletscher zum Sattel",
+     "von_z": 5400,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Grathang 60 bis 70 Grad, Grat unterhalb der Schneide umgangen",
+     "von_z": 5820,
+     "bis_z": 6350,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Vorgipfel mit faulem Fels umgehen und Gipfelhang",
+     "von_z": 6350,
+     "bis_z": 6574,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/",
+    "https://www.himalayanclub.org/hj/43/21/expeditions-and-notes-43/",
+    "https://mef.org.uk/uploads/uploads/MEF-86-33.pdf",
+    "https://jactokai.jp/wp-content/uploads/2026/03/18%E5%B9%B4%E8%A1%A8.pdf",
+    "https://www.harishkapadia.com/climbs-explorations/other-himachal-pradesh/the-mountains-of-the-middle-kingdoms/"
+   ],
+   "offen": "Belegte Linie von 1986. Ob der Nordgrat leichter ist, ist nicht belegt.",
+   "gesucht": [
+    "Sickle Moon Peak 6574 m first ascent 1975 High Altitude Warfare School north face 1986 south face southeast ridge routes",
+    "Sickle Moon 1975 Indian High Altitude Warfare School first ascent route north ridge Himalayan Journal; 1986 French expedition Sickle Moon",
+    "Sickle Moon Kishtwar first ascent 1975 Indian army southeast OR north ridge Kiar nullah HAWS expedition summit"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_SICKLE_MOON_PEAK_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SICKLE_MOON_ABSTIEG",
+   "name": "Abstieg: Rinne links des Südostgrats",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "französisches Team, August 1986",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4084 m auf dem Brammah-Gletscher",
+     "lat": 33.56,
+     "lon": 76.12333,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf 4700 m am Wandfuß",
+     "lat": 33.57583,
+     "lon": 76.13667,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf 5400 m im Eisbruch",
+     "lat": 33.58472,
+     "lon": 76.13944,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Südostgrats (5820 m)",
+     "lat": 33.59389,
+     "lon": 76.14056,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf 6230 m",
+     "lat": 33.601,
+     "lon": 76.137,
+     "z": 6230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau auf 6350 m unter dem Gipfel",
+     "lat": 33.6045,
+     "lon": 76.134,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sickle Moon",
+     "lat": 33.60667,
+     "lon": 76.13111,
+     "z": 6574,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinab ins Basislager",
+     "von_z": 4084,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Eisbruch hinab",
+     "von_z": 4700,
+     "bis_z": 5820,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    },
+    {
+     "name": "Abseilen durch die große Rinne neben dem Grat",
+     "von_z": 5820,
+     "bis_z": 6350,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/",
+     "abseilen": true,
+     "hoehe_m": 530
+    },
+    {
+     "name": "Gipfelhang und Vorgipfel zurück aufs Plateau",
+     "von_z": 6350,
+     "bis_z": 6574,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-jammu-sickle-moon-south-face-and-southeast-ridge-brammah-massif-kishtwar/"
+   ],
+   "offen": "Abseilstrecke von 6350 auf 5820 m belegt, der Rest wie im Aufstieg geschätzt. Abstieg dauerte drei Tage.",
+   "gesucht": [
+    "Sickle Moon Peak 6574 m first ascent 1975 High Altitude Warfare School north face 1986 south face southeast ridge routes",
+    "Sickle Moon 1975 Indian High Altitude Warfare School first ascent route north ridge Himalayan Journal; 1986 French expedition Sickle Moon",
+    "Sickle Moon Kishtwar first ascent 1975 Indian army southeast OR north ridge Kiar nullah HAWS expedition summit"
+   ]
+  }
+ ]
+}

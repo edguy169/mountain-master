@@ -204,7 +204,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Brammah I (6416 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_BRAMMAH_I.json`
 - [x] Arjuna (6230 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_ARJUNA.json`
 - [x] Kishtwar Shivling (5935 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_KISHTWAR_SHIVLING.json`
-- [ ] Sickle Moon Peak (6574 m), 2, `recherche/massiv_112/OBJ_HIMALAYA_KASHMIR_HIMALAYA_SICKLE_MOON_PEAK.json`
+- [x] Sickle Moon Peak (6574 m), 2, `recherche/massiv_112/OBJ_HIMALAYA_KASHMIR_HIMALAYA_SICKLE_MOON_PEAK.json`
 
 ### Stück 144.1 Kashmir Himalaya, Nun (2 Ziele, 4 Einträge)
 
