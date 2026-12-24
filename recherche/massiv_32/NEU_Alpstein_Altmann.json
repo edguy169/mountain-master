@@ -55,7 +55,21 @@
      "name": "Altmannsattel",
      "lat": 47.24,
      "lon": 9.3695,
-     "z": 2367,
+     "z": 2368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze Rinne",
+     "lat": 47.2395,
+     "lon": 9.3712,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schlussgrats",
+     "lat": 47.2393,
+     "lon": 9.3714,
+     "z": 2420,
      "genau": "geschätzt"
     },
     {
@@ -68,49 +82,82 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg durch die Fliswand zum Altmannsattel",
+     "name": "Durch die Fliswand auf Bändern, Stufen und Eisenstiften zum Altmannsattel",
      "von_z": 2124,
-     "bis_z": 2367,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
+     "bis_z": 2368,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+     "quelle": "https://www.bergwelten.com/t/w/26222"
     },
     {
-     "name": "Gipfelaufbau mit Eisenstiften, ausgesetzt",
-     "von_z": 2367,
-     "bis_z": 2435,
-     "baustein": "Leichter Fels",
+     "name": "Gestufte Felsen zu einer kurzen Rinne und durch diese (I)",
+     "von_z": 2368,
+     "bis_z": 2395,
+     "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+     "quelle": "https://www.tourentipp.com/portal/touren/1940/pdf/get"
+    },
+    {
+     "name": "Abgespeckte Felsen mit kurzen Kletterstellen auf den Gipfelgrat",
+     "von_z": 2395,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1940/pdf/get"
+    },
+    {
+     "name": "Kurze luftige Gratstelle (Schlüsselstelle) zum Gipfelkreuz",
+     "von_z": 2420,
+     "bis_z": 2435,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1940/pdf/get"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.tourentipp.com/portal/touren/1940/pdf/get",
+    "https://www.bergwelten.com/t/w/26222",
+    "https://summitpost.org/altmann/150806",
     "https://de.wikipedia.org/wiki/Altmann_(Berg)",
     "https://www.bergrausch.ch/altmann"
    ],
    "gesucht": [
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
-    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
-    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+    "Altmann Normalweg Rotsteinpass Fliswand Altmannsattel Schaffhauser Kamin Gipfel Beschreibung"
    ],
-   "offen": "Speckiger Fels, nass gefährlich. Juli 1825 Erstbesteigung, die Linie ist angenommen."
+   "offen": "Juli 1825 Erstbesteigung, die Linie ist angenommen. Speckiger Fels, nass gefährlich."
   },
   {
    "id": "MM_NEU_ALTMANN_ABSTIEG",
@@ -141,7 +188,21 @@
      "name": "Altmannsattel",
      "lat": 47.24,
      "lon": 9.3695,
-     "z": 2367,
+     "z": 2368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze Rinne",
+     "lat": 47.2395,
+     "lon": 9.3712,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schlussgrats",
+     "lat": 47.2393,
+     "lon": 9.3714,
+     "z": 2420,
      "genau": "geschätzt"
     },
     {
@@ -154,49 +215,81 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg durch die Fliswand zum Altmannsattel",
+     "name": "Durch die Fliswand auf Bändern, Stufen und Eisenstiften zum Altmannsattel",
      "von_z": 2124,
-     "bis_z": 2367,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
+     "bis_z": 2368,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+     "quelle": "https://www.bergwelten.com/t/w/26222"
     },
     {
-     "name": "Gipfelaufbau mit Eisenstiften, ausgesetzt",
-     "von_z": 2367,
-     "bis_z": 2435,
-     "baustein": "Leichter Fels",
+     "name": "Gestufte Felsen zu einer kurzen Rinne und durch diese (I)",
+     "von_z": 2368,
+     "bis_z": 2395,
+     "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+     "quelle": "https://www.tourentipp.com/portal/touren/1940/pdf/get"
+    },
+    {
+     "name": "Abgespeckte Felsen mit kurzen Kletterstellen auf den Gipfelgrat",
+     "von_z": 2395,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1940/pdf/get"
+    },
+    {
+     "name": "Kurze luftige Gratstelle (Schlüsselstelle) zum Gipfelkreuz",
+     "von_z": 2420,
+     "bis_z": 2435,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1940/pdf/get"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.tourentipp.com/portal/touren/1940/pdf/get",
+    "https://www.bergwelten.com/t/w/26222",
     "https://de.wikipedia.org/wiki/Altmann_(Berg)",
     "https://www.bergrausch.ch/altmann"
    ],
    "gesucht": [
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
-    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
-    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+    "Altmann Normalweg Rotsteinpass Fliswand Altmannsattel Schaffhauser Kamin Gipfel Beschreibung"
    ],
-   "offen": "In Aufstiegsrichtung gespeichert. Juli 1825 Erstbesteigung, die Linie ist angenommen.",
+   "offen": "In Aufstiegsrichtung gespeichert.",
    "gleich_wie": "MM_NEU_ALTMANN_LEICHTESTER_WEG"
   },
   {
@@ -277,45 +370,62 @@
    "quellen": [
     "https://www.bergrausch.ch/altmann",
     "https://www.gipfelbuch.ch/routen/2144",
-    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/3381879162"
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/3381879162",
+    "https://summitpost.org/altmann/150806",
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507223467/nodes"
    ],
    "gesucht": [
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
-    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
-    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+    "Altmann Ostgrat Alpstein Kletterroute Seillängen Topo Tourenbericht",
+    "Altmann Ostgrat 3b Alpstein Seillängen Einstieg Tourenbericht Kletterei Ostgrat Altmann"
    ],
-   "offen": "Sieben Seillängen, etwa 300 m."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. Sieben Seillängen, etwa 300 m, Stände mit Ringen. Summitpost nennt als Erstbegehung 1907 (Güttler, Oppe).",
+   "laenge_m": 300,
+   "seillaengen": 7
   },
   {
    "id": "MM_NEU_ALTMANN_WESTGRAT",
    "name": "Westgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1919,
    "jahr_genau": "wahrscheinlich",
    "erstbegeher": "unbekannt",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "4c",
    "grad_uiaa": 5,
-   "wert_fels": 5,
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
    "wegpunkte": [
     {
-     "name": "Einstieg Westgrat",
-     "lat": 47.2385,
-     "lon": 9.369,
-     "z": 2150,
+     "name": "Höhle am Einstieg Westgrat",
+     "lat": 47.2391,
+     "lon": 9.3698,
+     "z": 2255,
      "genau": "geschätzt"
     },
     {
-     "name": "Grosser Kamin im Grat",
+     "name": "Beginn des Westgrats",
      "lat": 47.2392,
-     "lon": 9.37,
-     "z": 2300,
+     "lon": 9.3703,
+     "z": 2315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Lücke im Grat",
+     "lat": 47.2392,
+     "lon": 9.3708,
+     "z": 2362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Platz im Grat",
+     "lat": 47.2393,
+     "lon": 9.3712,
+     "z": 2402,
      "genau": "geschätzt"
     },
     {
@@ -328,56 +438,141 @@
    ],
    "abschnitte": [
     {
-     "name": "Einstieg und Rampen",
-     "von_z": 2150,
-     "bis_z": 2300,
-     "baustein": "Verschneidung",
-     "fels": 5,
+     "name": "1. Seillänge: aus der Höhle durch eine Kluft, kurze Wandstufe (Schlüsselstelle)",
+     "von_z": 2255,
+     "bis_z": 2285,
+     "baustein": "Steile Wand",
+     "fels": 4,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/westgrat/636024",
+     "laenge_m": 30
+    },
+    {
+     "name": "2. Seillänge: gerade den Pfeiler hinauf",
+     "von_z": 2285,
+     "bis_z": 2315,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.hikr.org/tour/post71743.html"
+     "quelle": "https://summitpost.org/westgrat/636024",
+     "laenge_m": 30
     },
     {
-     "name": "Breiter oberer Grat",
-     "von_z": 2300,
+     "name": "3. Seillänge: ausgesetzter Schritt rechts auf den Westgrat",
+     "von_z": 2315,
+     "bis_z": 2332,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/westgrat/636024",
+     "laenge_m": 20
+    },
+    {
+     "name": "4. Seillänge: Gratkletterei an Bohrhaken",
+     "von_z": 2332,
+     "bis_z": 2362,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/westgrat/636024",
+     "laenge_m": 30
+    },
+    {
+     "name": "5. Seillänge: Schritt über eine kleine Lücke",
+     "von_z": 2362,
+     "bis_z": 2375,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/westgrat/636024",
+     "laenge_m": 15
+    },
+    {
+     "name": "6. Seillänge: mässiger Grat zu kleinem flachem Platz",
+     "von_z": 2375,
+     "bis_z": 2402,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/westgrat/636024"
+    },
+    {
+     "name": "7. Seillänge: ausgesetzte Messerschneide und kurzer Gipfelgrat",
+     "von_z": 2402,
      "bis_z": 2435,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 3,
-     "haken": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.hikr.org/tour/post71743.html"
+     "quelle": "https://summitpost.org/westgrat/636024"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/westgrat/636024",
     "https://www.hikr.org/tour/post71743.html",
     "https://www.outdooractive.com/en/climbingspot/crag/altmann/227281444/"
    ],
    "gesucht": [
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
-    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
-    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+    "Altmann Westgrat 4c Seillängen Kamin Alpstein Bericht"
    ],
-   "offen": "400 m Kletterlänge. Jahr unbekannt, die neue Linie ist saniert."
+   "offen": "Sieben Seillängen. Höhen geschätzt. Eine andere Quelle nannte 400 m Kletterlänge, die Längen bei Summitpost ergeben deutlich weniger.",
+   "seillaengen": 7
   },
   {
    "id": "MM_NEU_ALTMANN_SCHAFFHAUSERKAMIN",
    "name": "Südwand, Schaffhauserkamin",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1890,
    "jahr_genau": "wahrscheinlich",
    "erstbegeher": "unbekannt",
    "rang_bis_1962": 2,
@@ -449,14 +644,15 @@
    "stufe": "A",
    "quellen": [
     "https://www.hikr.org/tour/post126907.html",
-    "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+    "https://de.wikipedia.org/wiki/Altmann_(Berg)",
+    "https://summitpost.org/altmann/150806",
+    "https://www.bergrausch.ch/altmann",
+    "https://www.gipfelbuch.ch/routen/2144"
    ],
    "gesucht": [
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
-    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
-    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+    "Altmann Südwand Schaffhauserkamin Beschreibung Band Kamin Seillängen"
    ],
-   "offen": "Alter Kletterweg, Jahr unbekannt."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. Kamin in der Südwandschlucht, rot markiert, unten eine kurze Abseilstelle. Erstbegehung 1890 Feurer und Stocker."
   },
   {
    "id": "MM_NEU_ALTMANN_ALTE_SUEDWAND",
@@ -558,14 +754,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.hikr.org/tour/post4474.html",
-    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507223467"
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507223467",
+    "https://summitpost.org/altmann/150806",
+    "https://www.bergrausch.ch/altmann",
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507223467/nodes"
    ],
    "gesucht": [
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
-    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
-    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+    "Altmann alte Südwand Südkamin Kletterroute Alpstein Bericht"
    ],
-   "offen": "Jahr und Erstbegeher unbekannt. Grad geschätzt."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. Zugang aus dem Südkamin, dann Risse, Verschneidungen und Platten. Summitpost nennt unter Alte Südwand eine Route im VI. Grad von 1966 (Breitenmoser, Bruggmann), das passt nicht zur alten Linie der Liste."
   },
   {
    "id": "MM_NEU_ALTMANN_LINKE_SUEDWAND",
