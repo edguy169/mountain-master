@@ -1487,7 +1487,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Nevado Tres Cruces Sur (6748 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR.json`
 - [x] Incahuasi (6621 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI.json`
 - [x] Cerro El Muerto (6488 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_EL_MUERTO.json`
-- [ ] Cerro San Francisco (6018 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO.json`
+- [x] Cerro San Francisco (6018 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO.json`
 
 ### Stück 224.1 Central Volcanic Zone, Llullaillaco (1 Ziele, 2 Einträge)
 

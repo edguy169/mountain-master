@@ -1,0 +1,939 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO",
+ "name": "Cerro San Francisco",
+ "hoehe": 6018,
+ "lat": -26.91952,
+ "lon": -68.26351,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit, im Westen Dazit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Nevado_San_Francisco"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lagerplatz C1",
+   "lat": -26.90083,
+   "lon": -68.28,
+   "z": 5191,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Paso de San Francisco",
+   "lat": -26.87361,
+   "lon": -68.29917,
+   "z": 4748,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Oberes Ende der Diagonale",
+   "lat": -26.90472,
+   "lon": -68.26667,
+   "z": 5640,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_SAN_FRANCISCO_STANDARD_HIGH_ANDES_NORMAL_ROUTE",
+   "name": "Normalweg von Las Grutas über die Diagonale",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Walther Penck",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad, Gehgelände",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Bergfuß",
+     "lat": -26.88333,
+     "lon": -68.29583,
+     "z": 4760,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz C1",
+     "lat": -26.90083,
+     "lon": -68.28,
+     "z": 5191,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Diagonale",
+     "lat": -26.9025,
+     "lon": -68.276,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Diagonale",
+     "lat": -26.90472,
+     "lon": -68.26667,
+     "z": 5640,
+     "genau": "belegt"
+    },
+    {
+     "name": "Krater unter der letzten Stufe",
+     "lat": -26.913,
+     "lon": -68.265,
+     "z": 5829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro San Francisco",
+     "lat": -26.91952,
+     "lon": -68.26351,
+     "z": 6018,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rodung und Pfad zum Lager",
+     "von_z": 4760,
+     "bis_z": 5191,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Große Blöcke",
+     "von_z": 5191,
+     "bis_z": 5270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Diagonale",
+     "von_z": 5270,
+     "bis_z": 5640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Zum Krater",
+     "von_z": 5640,
+     "bis_z": 5829,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Letzte Stufe und Gipfelplateau",
+     "von_z": 5829,
+     "bis_z": 6018,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf Normalweg",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Nevado_San_Francisco Normalweg",
+    "Nevado San Francisco first ascent 1913 Penck route",
+    "Volcan San Francisco ruta normal Las Grutas"
+   ],
+   "quellen": [
+    "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf",
+    "https://en.wikipedia.org/wiki/Nevado_San_Francisco"
+   ],
+   "offen": "16. Dezember 1913 Erstbesteigung durch Penck. Sein Weg ist nicht belegt, hier steht der heutige Normalweg mit den Koordinaten von Estilo Andino."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO_NORDROUTE",
+   "name": "Nordroute vom Paso de San Francisco",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Paso de San Francisco",
+     "lat": -26.87361,
+     "lon": -68.29917,
+     "z": 4748,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erste Anhöhe",
+     "lat": -26.889,
+     "lon": -68.29,
+     "z": 4958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräger Aufstieg am Nordhang",
+     "lat": -26.901,
+     "lon": -68.274,
+     "z": 5293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zickzack bei 5650 m",
+     "lat": -26.906,
+     "lon": -68.2665,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke mit Blick zum höchsten Punkt",
+     "lat": -26.9125,
+     "lon": -68.2645,
+     "z": 5808,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro San Francisco",
+     "lat": -26.91952,
+     "lon": -68.26351,
+     "z": 6018,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über die Anhöhe",
+     "von_z": 4748,
+     "bis_z": 4958,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-route/178020"
+    },
+    {
+     "name": "Nordhang unten",
+     "von_z": 4958,
+     "bis_z": 5293,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-route/178020"
+    },
+    {
+     "name": "Nordhang schräg hoch",
+     "von_z": 5293,
+     "bis_z": 5650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-route/178020"
+    },
+    {
+     "name": "Zickzack zur Senke",
+     "von_z": 5650,
+     "bis_z": 5808,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-route/178020"
+    },
+    {
+     "name": "Loser Schutt zum höchsten Punkt",
+     "von_z": 5808,
+     "bis_z": 6018,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-route/178020"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/north-route/178020 Nordroute",
+    "Seite geöffnet https://summitpost.org/mountain/155181 Nordroute",
+    "Cerro San Francisco north route from pass first ascent",
+    "Volcan San Francisco cara norte Magnani primera",
+    "San Francisco 6018 north slope route year"
+   ],
+   "quellen": [
+    "https://summitpost.org/north-route/178020",
+    "https://summitpost.org/mountain/155181"
+   ],
+   "offen": "Ohne Jahr und Erstbegeher. Verlauf nach SummitPost, Punkte geschätzt. Liegt nahe beim Normalweg."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO_SUEDWAND",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Marcelo Scanu",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steil, ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Süden",
+     "lat": -26.94,
+     "lon": -68.265,
+     "z": 5074,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -26.93,
+     "lon": -68.265,
+     "z": 5483,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unten",
+     "lat": -26.927,
+     "lon": -68.2645,
+     "z": 5664,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand oben",
+     "lat": -26.923,
+     "lon": -68.264,
+     "z": 5890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro San Francisco",
+     "lat": -26.91952,
+     "lon": -68.26351,
+     "z": 6018,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Wandfuß",
+     "von_z": 5074,
+     "bis_z": 5483,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Steiler Firn unten",
+     "von_z": 5483,
+     "bis_z": 5664,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Steiler Firn Mitte",
+     "von_z": 5664,
+     "bis_z": 5890,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5890,
+     "bis_z": 6018,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf Südwand",
+    "Nevado San Francisco south face solo Marcelo Scanu",
+    "Marcelo Scanu solitario cara sur volcán San Francisco año",
+    "AAJ Argentina Nevado San Francisco south face Scanu 2000 2001",
+    "Txikon San Francisco cara sur 2012"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+   ],
+   "offen": "Scanu allein, mehr als zehn Jahre vor 2012, genaues Jahr nicht gefunden. 2012 zweite Begehung durch Txikon, Nogueras oder Ibarra. Verlauf und Neigung geschätzt."
+  },
+  {
+   "id": "ROUTE_CERRO_SAN_FRANCISCO_HIGH_RIDGE_SUMMIT_TRAVERSE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Westen",
+     "lat": -26.92,
+     "lon": -68.29,
+     "z": 5146,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unten",
+     "lat": -26.92,
+     "lon": -68.28,
+     "z": 5316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Mitte",
+     "lat": -26.9197,
+     "lon": -68.274,
+     "z": 5434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": -26.9195,
+     "lon": -68.2685,
+     "z": 5753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro San Francisco",
+     "lat": -26.91952,
+     "lon": -68.26351,
+     "z": 6018,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Grat",
+     "von_z": 5146,
+     "bis_z": 5316,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5316,
+     "bis_z": 5434,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    },
+    {
+     "name": "Mittlerer Westgrat",
+     "von_z": 5434,
+     "bis_z": 5753,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    },
+    {
+     "name": "Gratende",
+     "von_z": 5753,
+     "bis_z": 6018,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/chile-2022-a-month-alone/1071349"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/chile-2022-a-month-alone/1071349 Westgrat",
+    "San Francisco volcano west ridge first ascent",
+    "Nevado San Francisco ridge traverse summit",
+    "Volcan San Francisco arista oeste",
+    "San Francisco 6018 west ridge 2022 solo"
+   ],
+   "quellen": [
+    "https://summitpost.org/chile-2022-a-month-alone/1071349"
+   ],
+   "offen": "Nur belegt, dass ein Alleingänger 2022 den Westgrat ging. Erstbegehung unbekannt. Der alte Name (Gratüberschreitung) wurde diesem Grat zugeordnet. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Bergfuß",
+     "lat": -26.88333,
+     "lon": -68.29583,
+     "z": 4760,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz C1",
+     "lat": -26.90083,
+     "lon": -68.28,
+     "z": 5191,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Diagonale",
+     "lat": -26.9025,
+     "lon": -68.276,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Diagonale",
+     "lat": -26.90472,
+     "lon": -68.26667,
+     "z": 5640,
+     "genau": "belegt"
+    },
+    {
+     "name": "Krater unter der letzten Stufe",
+     "lat": -26.913,
+     "lon": -68.265,
+     "z": 5829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro San Francisco",
+     "lat": -26.91952,
+     "lon": -68.26351,
+     "z": 6018,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rodung und Pfad zum Lager",
+     "von_z": 4760,
+     "bis_z": 5191,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Große Blöcke",
+     "von_z": 5191,
+     "bis_z": 5270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Diagonale",
+     "von_z": 5270,
+     "bis_z": 5640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Zum Krater",
+     "von_z": 5640,
+     "bis_z": 5829,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Letzte Stufe und Gipfelplateau",
+     "von_z": 5829,
+     "bis_z": 6018,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Volcan San Francisco easiest route Las Grutas",
+    "Seite geöffnet https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf leichtester Weg",
+    "Seite geöffnet https://summitpost.org/mountain/155181 leichtester Weg",
+    "San Francisco primer seismil ruta facil"
+   ],
+   "quellen": [
+    "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf",
+    "https://summitpost.org/mountain/155181"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_CERRO_SAN_FRANCISCO_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Bergfuß",
+     "lat": -26.88333,
+     "lon": -68.29583,
+     "z": 4760,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz C1",
+     "lat": -26.90083,
+     "lon": -68.28,
+     "z": 5191,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Diagonale",
+     "lat": -26.9025,
+     "lon": -68.276,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Diagonale",
+     "lat": -26.90472,
+     "lon": -68.26667,
+     "z": 5640,
+     "genau": "belegt"
+    },
+    {
+     "name": "Krater unter der letzten Stufe",
+     "lat": -26.913,
+     "lon": -68.265,
+     "z": 5829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro San Francisco",
+     "lat": -26.91952,
+     "lon": -68.26351,
+     "z": 6018,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rodung und Pfad zum Lager",
+     "von_z": 4760,
+     "bis_z": 5191,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Große Blöcke",
+     "von_z": 5191,
+     "bis_z": 5270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Diagonale",
+     "von_z": 5270,
+     "bis_z": 5640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Zum Krater",
+     "von_z": 5640,
+     "bis_z": 5829,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    },
+    {
+     "name": "Letzte Stufe und Gipfelplateau",
+     "von_z": 5829,
+     "bis_z": 6018,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Volcan San Francisco descenso",
+    "Seite geöffnet https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf Abstieg",
+    "Seite geöffnet https://summitpost.org/north-route/178020 Abstieg",
+    "San Francisco volcano descent scree"
+   ],
+   "quellen": [
+    "https://www.estiloandino.com/_files/ugd/711a69_153f36999ffc41eeaedbce7af4792791.pdf",
+    "https://summitpost.org/mountain/155181"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_CERRO_SAN_FRANCISCO_STANDARD_HIGH_ANDES_NORMAL_ROUTE"
+  }
+ ]
+}
