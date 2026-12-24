@@ -314,10 +314,10 @@
    "name": "Südostgrat (von der Konkordiahütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1893,
+   "erstbegeher": "Hubert Cecil Bowen, Charles E. Freeman, Heinrich und Simon Zurflüh",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "Schwierige Hochtour (SAC nach mountainfieldguide, ohne Buchstabengrad)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -496,9 +496,11 @@
    "quellen": [
     "https://mountainfieldguide.com/gletscherhorn/",
     "https://www.bergwelten.com/h/konkordiahuette",
-    "https://en.wikipedia.org/wiki/Gletscherhorn"
+    "https://en.wikipedia.org/wiki/Gletscherhorn",
+    "https://whympr.com/fr/summit/2075-gletscherhorn-alpes-bernoises-suisse",
+    "https://www.sac-cas.ch/de/die-alpen/mittaghorn-und-gletscherhorn-4496/"
    ],
-   "offen": "Belegt sind der Name und eine grobe Einstufung. mountainfieldguide nennt den Südostgrat als zweiten klassischen Normalweg, er trenne den Gletscherhornfirn vom Kranzbergfirn und gelte als schwierige Hochtour; ein Jahr und Begeher der ersten Begehung stehen in keiner gelesenen Quelle. Der Platzhalter in daten/routen.json lautet „From Konkordiahütte / Northeast-Southeast Flanks“ mit Jahr 1867, „Ulrich Frei“, „gewürfelt“; er ist nicht belegt, ich ordne ihn dem Südostgrat von der Konkordiahütte zu, weil der Name die Konkordiahütte und die Südostseite nennt (die Nordostflanke habe ich nicht gefunden). Die Konkordiahütte steht seit 1877 am heutigen Standort (Bergwelten, 2850 m). Die Linie ist nach dem Raster geschätzt (Grat im Raster südlich des Gipfels von rund 3300 m bis 3850 m), ebenso Neigungen, Fels- und Eisanteile und der Grad III. Die beiden obersten Punkte weichen vom Raster um 17 und 50 m ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen.",
+   "offen": "Belegt sind der Name und eine grobe Einstufung. mountainfieldguide nennt den Südostgrat als zweiten klassischen Normalweg, er trenne den Gletscherhornfirn vom Kranzbergfirn und gelte als schwierige Hochtour. Der Platzhalter in daten/routen.json lautet „From Konkordiahütte / Northeast-Southeast Flanks“ mit Jahr 1867, „Ulrich Frei“, „gewürfelt“; er ist nicht belegt, ich ordne ihn dem Südostgrat von der Konkordiahütte zu, weil der Name die Konkordiahütte und die Südostseite nennt (die Nordostflanke habe ich nicht gefunden). Die Konkordiahütte steht seit 1877 am heutigen Standort (Bergwelten, 2850 m). Die Linie ist nach dem Raster geschätzt (Grat im Raster südlich des Gipfels von rund 3300 m bis 3850 m), ebenso Neigungen, Fels- und Eisanteile und der Grad III. Die beiden obersten Punkte weichen vom Raster um 17 und 50 m ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate der Massivliste und von Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den schmalen Gipfelaufbau etwa 90 bis 130 m zu niedrig (höchste Zelle 3891 m gegen 3982 m am Gipfelpunkt). Die hikr-Seite zum Gletscherhorn (http://www.hikr.org/dir/Gletscherhorn_2098/) ließ sich nicht abrufen, SummitPost hat zum Gletscherhorn nur Bilder in den Suchergebnissen. Nachtrag 1963. whympr nennt für den Südostgrat den 20. August 1893, auch Die Alpen nennen 1893.",
    "gesucht": [
     "Gletscherhorn 3982 Erstbesteigung Route Normalweg Rottalhütte Schwierigkeit",
     "Gletscherhorn Nordwestwand Welzenbach 1932 Gletscherhorn Nordwand Erstbegehung Route",
@@ -510,10 +512,11 @@
     "hikr Gletscherhorn Hollandiahütte Westgrat ZS Gletscherhorn Südostgrat Konkordiahütte Tourenbericht",
     "Abruf https://mountainfieldguide.com/gletscherhorn/",
     "Treffer https://www.bergwelten.com/h/konkordiahuette",
-    "Treffer https://en.wikipedia.org/wiki/Gletscherhorn"
+    "Treffer https://en.wikipedia.org/wiki/Gletscherhorn",
+    "Gletscherhorn Südostgrat erste Begehung Jahr"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_GLETSCHERHORN_NORTHWEST_FACE_WELZENBACH",
