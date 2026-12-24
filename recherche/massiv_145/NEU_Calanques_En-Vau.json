@@ -1,0 +1,1265 @@
+{
+ "ziel": "NEU_Calanques_En-Vau",
+ "name": "En-Vau",
+ "hoehe": 140,
+ "lat": 43.203,
+ "lon": 5.499,
+ "gestein": [
+  {
+   "was": "Felsen der Bucht",
+   "gestein": "Kalk, stellenweise speckig",
+   "fest": "fest",
+   "quelle": "https://www.gulliver.it/?p=792636"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Plateau über En-Vau",
+   "lat": 43.2042,
+   "lon": 5.495,
+   "z": 125,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "Höhenmodell",
+   "bemerkung": "Kein einzelner Gipfel, Höhe aus dem Höhenmodell."
+  },
+  {
+   "art": "markant",
+   "name": "Strand von En-Vau",
+   "lat": 43.2023,
+   "lon": 5.4987,
+   "z": 2,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/?p=735456"
+  }
+ ],
+ "bemerkung_orte": "Zustieg etwa eine Stunde.",
+ "bemerkung_fehlend": "Erfasst sind 10 Routen. Nicht erfasst sind zum Beispiel der Traverso Gary Hemming über dem Wasser, Plasma und Pilier de la Sirène.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_ENVAU_SAPHIR",
+   "name": "La Saphir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": [
+    "J. Bouisson",
+    "P. Guérin",
+    "M. Samuel",
+    "F. Soleil"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5b",
+   "grad_uiaa": "VI-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg La Saphir",
+     "lat": 43.2025,
+     "lon": 5.4989,
+     "z": 12,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Saphir",
+     "lat": 43.203,
+     "lon": 5.49945,
+     "z": 72,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Saphir",
+     "lat": 43.2035,
+     "lon": 5.5,
+     "z": 132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr polierte erste Länge",
+     "von_z": 12,
+     "bis_z": 34,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-saphir-en-vau.html"
+    },
+    {
+     "name": "Grat in zwei Längen",
+     "von_z": 34,
+     "bis_z": 76,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 5,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-saphir-en-vau.html"
+    },
+    {
+     "name": "Kurze Stufe",
+     "von_z": 76,
+     "bis_z": 90,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-saphir-en-vau.html"
+    },
+    {
+     "name": "Wand zum Ausstieg",
+     "von_z": 90,
+     "bis_z": 110,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-saphir-en-vau.html"
+    },
+    {
+     "name": "Leichter Grat",
+     "von_z": 110,
+     "bis_z": 132,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 5,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-saphir-en-vau.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/la-saphir-en-vau.html",
+    "https://www.gulliver.it/?p=332508"
+   ],
+   "offen": "Länge 170 m laut Quelle. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://planetmountain.com/en/routes/la-saphir-en-vau.html La Saphir"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENVAU_LA_CALANQUE",
+   "name": "La Calanque",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Roger Reynaud",
+    "Roger Roulet"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5c",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg La Calanque",
+     "lat": 43.2014,
+     "lon": 5.499,
+     "z": 30,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Calanque",
+     "lat": 43.2011,
+     "lon": 5.49865,
+     "z": 79,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg La Calanque",
+     "lat": 43.2008,
+     "lon": 5.4983,
+     "z": 128,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Speckige Kaminverschneidung",
+     "von_z": 30,
+     "bis_z": 51,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-calanque-en-vau.html"
+    },
+    {
+     "name": "Luftiger Quergang nach links",
+     "von_z": 51,
+     "bis_z": 64,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-calanque-en-vau.html"
+    },
+    {
+     "name": "Pfeiler und Platte",
+     "von_z": 64,
+     "bis_z": 86,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-calanque-en-vau.html"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 86,
+     "bis_z": 107,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-calanque-en-vau.html"
+    },
+    {
+     "name": "Senkrechte Wand und Ausstieg",
+     "von_z": 107,
+     "bis_z": 128,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/la-calanque-en-vau.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/la-calanque-en-vau.html",
+    "https://www.gulliver.it/?p=735456"
+   ],
+   "offen": "Planetmountain nennt 5c und 140 m, Gulliver 5b und 100 m. Zustieg über die Passerelle vom Strand. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://planetmountain.com/en/routes/la-calanque-en-vau.html La Calanque",
+    "Seite geöffnet https://www.gulliver.it/?p=735456 La Calanque"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENVAU_SANS_SOUCIS",
+   "name": "Les Sans Soucis Intégral",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "erstbegeher": [
+    "Paul Guérin",
+    "Gaston Rébuffat"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5c",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Les Sans Soucis Intégral",
+     "lat": 43.2019,
+     "lon": 5.4976,
+     "z": 40,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Les Sans Soucis Intégral",
+     "lat": 43.20165,
+     "lon": 5.49725,
+     "z": 82,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Les Sans Soucis Intégral",
+     "lat": 43.2014,
+     "lon": 5.4969,
+     "z": 125,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Polierte Verschneidung und rissige Wand",
+     "von_z": 40,
+     "bis_z": 63,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    },
+    {
+     "name": "Heikler Start, dann Stufen",
+     "von_z": 63,
+     "bis_z": 82,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    },
+    {
+     "name": "Ausgesetzter Quergang nach rechts",
+     "von_z": 82,
+     "bis_z": 104,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    },
+    {
+     "name": "Senkrechte Wand und leichter Ausstieg",
+     "von_z": 104,
+     "bis_z": 125,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=792636"
+   ],
+   "offen": "1994 von Allinne und Clarac neu eingebohrt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "En Vau Les Sans Soucis intégral voie 4 traversée longueurs description",
+    "Seite geöffnet https://www.gulliver.it/?p=792636 Les Sans Soucis"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ENVAU_SUPER_SIRENE",
+   "name": "Super Sirène",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a+ (andere Quellen 6b)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Super Sirène",
+     "lat": 43.2027,
+     "lon": 5.4992,
+     "z": 15,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Super Sirène",
+     "lat": 43.20295,
+     "lon": 5.4995,
+     "z": 60,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Super Sirène",
+     "lat": 43.2032,
+     "lon": 5.4998,
+     "z": 105,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler rechts einer Verschneidung",
+     "von_z": 15,
+     "bis_z": 42,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=174513"
+    },
+    {
+     "name": "Speckiger Riss zum Band",
+     "von_z": 42,
+     "bis_z": 73,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=174513"
+    },
+    {
+     "name": "Quergang nach rechts und zurück zum Pfeiler",
+     "von_z": 73,
+     "bis_z": 96,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=174513"
+    },
+    {
+     "name": "Kurzer Ausstieg",
+     "von_z": 96,
+     "bis_z": 105,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=174513"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=174513",
+    "https://www.mountainproject.com/area/115417335/la-sirene"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Die Seite nennt Gaston Rébuffat nur in der Geschichte. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "En Vau Super Sirène 6b voie description longueurs ouvreurs",
+    "Seite geöffnet https://www.gulliver.it/?p=174513 Super Sirène"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ENVAU_EPERON_DES_AMERICAINS",
+   "name": "Éperon des Américains",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b+",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Éperon des Américains",
+     "lat": 43.201,
+     "lon": 5.4999,
+     "z": 2,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Éperon des Américains",
+     "lat": 43.20065,
+     "lon": 5.4995,
+     "z": 56,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Éperon des Américains",
+     "lat": 43.2003,
+     "lon": 5.4991,
+     "z": 110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Meer zum Band",
+     "von_z": 2,
+     "bis_z": 24,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=167481"
+    },
+    {
+     "name": "Kräftiger Zug aus leichtem Überhang",
+     "von_z": 24,
+     "bis_z": 45,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 98,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=167481"
+    },
+    {
+     "name": "Feiner Riss rechts der Terrasse",
+     "von_z": 45,
+     "bis_z": 67,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=167481"
+    },
+    {
+     "name": "Quergang nach links entlang eines Risses",
+     "von_z": 67,
+     "bis_z": 88,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=167481"
+    },
+    {
+     "name": "Aus der dunklen Nische hinaus",
+     "von_z": 88,
+     "bis_z": 110,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=167481"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=167481"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Länge etwa 200 m. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "En Vau Eperon des Américains voie Hemming 6c description",
+    "Seite geöffnet https://www.gulliver.it/?p=167481 Eperon des Américains"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ENVAU_TRAVERSEE_RAMOND",
+   "name": "Traversée Ramond",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5b",
+   "grad_uiaa": "VI-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Traversée Ramond",
+     "lat": 43.2013,
+     "lon": 5.4974,
+     "z": 60,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Traversée Ramond",
+     "lat": 43.20075,
+     "lon": 5.498,
+     "z": 77,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Traversée Ramond",
+     "lat": 43.2002,
+     "lon": 5.4986,
+     "z": 95,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach dem Abseilen am Band queren",
+     "von_z": 60,
+     "bis_z": 70,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=363334"
+    },
+    {
+     "name": "Stufen und Quergang zum berühmten Dach",
+     "von_z": 70,
+     "bis_z": 81,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=363334"
+    },
+    {
+     "name": "Zwei senkrechte Längen zum Grat zurück",
+     "von_z": 81,
+     "bis_z": 95,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=363334"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=363334"
+   ],
+   "offen": "Quergang am Plateau von Castelvieil, beginnt mit 25 m Abseilen durch den Trou du Canon. Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.gulliver.it/?p=363334 Traversée Ramond"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ENVAU_INTEGRALE_DU_POUCE",
+   "name": "Intégrale du Pouce",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Intégrale du Pouce",
+     "lat": 43.2033,
+     "lon": 5.4975,
+     "z": 40,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Intégrale du Pouce",
+     "lat": 43.2035,
+     "lon": 5.4978,
+     "z": 72,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Intégrale du Pouce",
+     "lat": 43.2037,
+     "lon": 5.4981,
+     "z": 105,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im Grat, zwei Längen",
+     "von_z": 40,
+     "bis_z": 76,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=242290"
+    },
+    {
+     "name": "Leichtere dritte Länge",
+     "von_z": 76,
+     "bis_z": 91,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=242290"
+    },
+    {
+     "name": "Schritt über die Lücke zur anderen Wand",
+     "von_z": 91,
+     "bis_z": 105,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=242290"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=242290",
+    "https://thetopo.com/crags/la-calanque-den-vau/routes/le-pouce-integral"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Länge 70 m, die letzten Grade je nach Quelle 4c bis 5b. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "En Vau Intégrale du Pouce voie d'escalade longueurs description"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ENVAU_SIRENE_LIAUTARD",
+   "name": "Sirène Liautard",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5a (Gulliver: 4)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sirène Liautard",
+     "lat": 43.2029,
+     "lon": 5.4989,
+     "z": 15,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Sirène Liautard",
+     "lat": 43.20315,
+     "lon": 5.4992,
+     "z": 57,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Sirène Liautard",
+     "lat": 43.2034,
+     "lon": 5.4995,
+     "z": 100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand im Sektor Sirène, Verlauf nicht belegt",
+     "von_z": 15,
+     "bis_z": 100,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/sormiou-20022/la_diagonale_exit_variant-688048"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/sormiou-20022/la_diagonale_exit_variant-688048",
+    "https://www.gulliver.it/?p=332508"
+   ],
+   "offen": "Verlauf nicht belegt, nur Sektor und Grad bekannt. Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "En Vau Sirène Liautard voie escalade longueurs première ascension Liautard"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ENVAU_DIRECTE_DE_DROITE",
+   "name": "Directe de Droite de la Diagonale (Petite Aiguille)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "erstbegeher": [
+    "Pierre Morizot"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (5.10c)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Directe de Droite de la Diagonale (Petite Aiguille)",
+     "lat": 43.2023,
+     "lon": 5.4986,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Directe de Droite de la Diagonale (Petite Aiguille)",
+     "lat": 43.20234,
+     "lon": 5.49866,
+     "z": 22,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Directe de Droite de la Diagonale (Petite Aiguille)",
+     "lat": 43.20238,
+     "lon": 5.49872,
+     "z": 34,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Polierte Südwand mit kleinen Griffen",
+     "von_z": 10,
+     "bis_z": 24,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/directe-de-droite-de-la-diagnole/106941104"
+    },
+    {
+     "name": "Obere Hälfte der Directe de Gauche",
+     "von_z": 24,
+     "bis_z": 34,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/directe-de-droite-de-la-diagnole/106941104"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/directe-de-droite-de-la-diagnole/106941104"
+   ],
+   "offen": "21 m laut Quelle. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/v/directe-de-droite-de-la-diagnole/106941104 Directe de Droite de la Diagonale"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ENVAU_ROUTE_DAVID",
+   "name": "Petite Aiguille, Route von Louis David",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1913,
+   "erstbegeher": [
+    "Louis David (senior)"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Petite Aiguille, Route von Louis David",
+     "lat": 43.20245,
+     "lon": 5.49855,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Petite Aiguille, Route von Louis David",
+     "lat": 43.20242,
+     "lon": 5.49863,
+     "z": 23,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Petite Aiguille, Route von Louis David",
+     "lat": 43.2024,
+     "lon": 5.4987,
+     "z": 36,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Route mit großen Griffen",
+     "von_z": 10,
+     "bis_z": 36,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110104703"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/110104703"
+   ],
+   "offen": "Routenname und Grad nennt die Seite nicht. 30 m laut Quelle, Wandseite nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/110104703 Route von Louis David an der Petite Aiguille"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ENVAU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Pfad vom Talgrund aufs Plateau)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Strand von En-Vau",
+     "lat": 43.2023,
+     "lon": 5.4987,
+     "z": 2,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talgrund",
+     "lat": 43.2035,
+     "lon": 5.4966,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau",
+     "lat": 43.2042,
+     "lon": 5.495,
+     "z": 125,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg vom Strand",
+     "von_z": 2,
+     "bis_z": 28,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    },
+    {
+     "name": "Steiler Pfad aufs Plateau",
+     "von_z": 28,
+     "bis_z": 125,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/?p=792636"
+   ],
+   "offen": "Verlauf geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ENVAU_ABSTIEG",
+   "name": "Abstieg über den Pfad ins Tal",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Strand von En-Vau",
+     "lat": 43.2023,
+     "lon": 5.4987,
+     "z": 2,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talgrund",
+     "lat": 43.2035,
+     "lon": 5.4966,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau",
+     "lat": 43.2042,
+     "lon": 5.495,
+     "z": 125,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg vom Strand",
+     "von_z": 2,
+     "bis_z": 28,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    },
+    {
+     "name": "Steiler Pfad aufs Plateau",
+     "von_z": 28,
+     "bis_z": 125,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=792636"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.gulliver.it/?p=792636"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_ENVAU_LEICHTESTER_WEG"
+  }
+ ]
+}
