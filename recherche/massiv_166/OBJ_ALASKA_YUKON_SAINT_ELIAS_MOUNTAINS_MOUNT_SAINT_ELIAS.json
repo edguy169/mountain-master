@@ -1,0 +1,1936 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_SAINT_ELIAS",
+ "name": "Mount Saint Elias",
+ "hoehe": 5489,
+ "lat": 60.29345,
+ "lon": -140.93074,
+ "gestein": [
+  {
+   "was": "Unterer Südwestgrat mit losem Schiefer",
+   "gestein": "Schiefer",
+   "fest": "sehr brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+  },
+  {
+   "was": "Gestein am Weg zum Russell-Sattel",
+   "gestein": "Diorit",
+   "fest": "fest",
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Saint Elias",
+   "lat": 60.29345,
+   "lon": -140.93074,
+   "z": 5489,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Saint_Elias"
+  },
+  {
+   "art": "scharte",
+   "name": "Russell-Sattel",
+   "lat": 60.31395,
+   "lon": -140.90574,
+   "z": 3750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Haydon-Sattel",
+   "lat": 60.2688,
+   "lon": -140.97209,
+   "z": 2956,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1897 auf dem Russell-Sattel",
+   "lat": 60.31395,
+   "lon": -140.90574,
+   "z": 3750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Columbus-Gletscher unter dem Nordwestgrat",
+   "lat": 60.35995,
+   "lon": -140.99,
+   "z": 2155,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SAINT_ELIAS_ABRUZZI_RIDGE",
+   "name": "Abruzzengrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1897,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Luigi Amedeo von Savoyen, Umberto Cagni, Francesco Gonella, Vittorio Sella, Filippo De Filippi, Joseph Petigax, Antoine Maquignaz",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 2 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Newton-Gletscher",
+     "lat": 60.305,
+     "lon": -140.86,
+     "z": 2617,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Newton-Becken",
+     "lat": 60.309,
+     "lon": -140.885,
+     "z": 2826,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter dem Russell-Sattel",
+     "lat": 60.312,
+     "lon": -140.897,
+     "z": 3177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Russell-Sattel (12.300 Fuß)",
+     "lat": 60.31395,
+     "lon": -140.90574,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Gipfelgrat (rund 14.000 Fuß)",
+     "lat": 60.30745,
+     "lon": -140.91774,
+     "z": 4302,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rast unter einem Eisturm (16.400 Fuß)",
+     "lat": 60.29945,
+     "lon": -140.92774,
+     "z": 5004,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Newton-Gletscher",
+     "von_z": 2617,
+     "bis_z": 2826,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    },
+    {
+     "name": "Gletscherbrüche zum Talschluss",
+     "von_z": 2826,
+     "bis_z": 3177,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    },
+    {
+     "name": "Steilhang zum Sattel",
+     "von_z": 3177,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    },
+    {
+     "name": "Breiter Grat vom Sattel",
+     "von_z": 3750,
+     "bis_z": 4302,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    },
+    {
+     "name": "Langer Hang mit hartem Altschnee und Pulver",
+     "von_z": 4302,
+     "bis_z": 5004,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    },
+    {
+     "name": "Gipfelhang und Gipfelgrat",
+     "von_z": 5004,
+     "bis_z": 5489,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf",
+    "https://home.nps.gov/wrst/planyourvisit/first-ascent-of-mount-saint-elias.htm",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf (Abruzzi Ridge 1897)",
+    "Seite geöffnet https://home.nps.gov/wrst/planyourvisit/first-ascent-of-mount-saint-elias.htm (Abruzzi Route 1897)",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Abruzzi_Ridge_(Mount_Saint_Elias) (Abruzzi Ridge)"
+   ],
+   "offen": "Erstbesteigung am 31.7.1897, nicht 1946 wie in der Spielliste. Führer und Gefährten nach dem Bericht im Alpine Journal, weitere Führer (Croux, Botta, Pelissier) waren mit oben. Lage der Punkte am Höhenraster geschätzt. Wegen Eisschlag heute kaum begangen."
+  },
+  {
+   "id": "ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGE",
+   "name": "Südwestgrat (Harvard-Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Dee Molenaar, Cornelius Molenaar, Andrew Kauffman, Elizabeth Kauffman, Maynard Miller, William Latady, Benjamin Ferris",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Fels bis 4. Klasse (US), sehr lose",
+   "grad_uiaa": "Fels III, Eis 4",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 7 am Fuß des Felsgrats (gut 3.000 Fuß)",
+     "lat": 60.234,
+     "lon": -141.042,
+     "z": 1507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 8 auf dem Felsgrat (7.300 Fuß)",
+     "lat": 60.24,
+     "lon": -141.03,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 9 am Haydon-Grat (rund 10.000 Fuß)",
+     "lat": 60.268,
+     "lon": -141.012,
+     "z": 3157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon Peak",
+     "lat": 60.2608,
+     "lon": -140.98809,
+     "z": 3613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon-Sattel",
+     "lat": 60.2688,
+     "lon": -140.97209,
+     "z": 2956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 10 über der Eiswand (13.400 Fuß)",
+     "lat": 60.2795,
+     "lon": -140.951,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 11 (rund 15.500 Fuß)",
+     "lat": 60.2857,
+     "lon": -140.938,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Loser Schiefergrat, leichte Kletterei",
+     "von_z": 1507,
+     "bis_z": 2225,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Haydon-Grat zur Schulter",
+     "von_z": 2225,
+     "bis_z": 3157,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Kar-Rand auf den Haydon Peak",
+     "von_z": 3157,
+     "bis_z": 3613,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Hinab in den Haydon-Sattel",
+     "von_z": 3613,
+     "bis_z": 2956,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Blankeiswand über dem Sattel, Fixseil, Randklüfte",
+     "von_z": 2956,
+     "bis_z": 4085,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Firnflanke zum obersten Lager",
+     "von_z": 4085,
+     "bis_z": 4725,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4725,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/yahtsetesha/",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias",
+    "https://publications.americanalpineclub.org/articles/12198518202"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/yahtsetesha/ (Southwest Ridge 1946)",
+    "Mount St. Elias 1946 Harvard route southwest ridge camps elevations Tyndall Glacier \"Milk Bowl\"",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Saint_Elias (Southwest Ridge)"
+   ],
+   "offen": "Gipfel am 16.7.1946 nach elf Lagern mit Abwürfen aus der Luft. Lagerhöhen nach dem Bericht von 1947, Lage der Punkte am Höhenraster geschätzt. Vom Haydon Peak geht es runter in den Sattel. 1996 erste Winterbesteigung mit der Variante Milk Bowl, die unten den losen Fels umgeht."
+  },
+  {
+   "id": "ROUTE_MOUNT_SAINT_ELIAS_RUSSELL_COL_NORTH_ROUTE",
+   "name": "Nordseite über Mount Newton und Russell-Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Shiro Nishimae, Takaaki Yamane",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 4 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager nördlich des Mount Newton (7.000 Fuß)",
+     "lat": 60.3636,
+     "lon": -140.83,
+     "z": 2109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (9.000 Fuß)",
+     "lat": 60.343,
+     "lon": -140.867,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über der Eisstufe (10.500 Fuß)",
+     "lat": 60.3352,
+     "lon": -140.8772,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Newton-Grat (13.000 Fuß)",
+     "lat": 60.3272,
+     "lon": -140.869,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Newton (Schulter)",
+     "lat": 60.3246,
+     "lon": -140.87,
+     "z": 4156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Russell-Sattel (12.300 Fuß)",
+     "lat": 60.31395,
+     "lon": -140.90574,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Gipfelgrat (rund 14.000 Fuß)",
+     "lat": 60.30745,
+     "lon": -140.91774,
+     "z": 4302,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisbruch unter der Newton-Nordseite",
+     "von_z": 2109,
+     "bis_z": 2743,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    },
+    {
+     "name": "Eisgrat mit überhängender Eiswand",
+     "von_z": 2743,
+     "bis_z": 3200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    },
+    {
+     "name": "Eisklippe und Grat auf den Newton-Rücken",
+     "von_z": 3200,
+     "bis_z": 3962,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    },
+    {
+     "name": "Newton-Rücken",
+     "von_z": 3962,
+     "bis_z": 4156,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    },
+    {
+     "name": "Abstieg in den Russell-Sattel",
+     "von_z": 4156,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    },
+    {
+     "name": "Breiter Grat vom Sattel",
+     "von_z": 3750,
+     "bis_z": 4302,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    },
+    {
+     "name": "Gipfelhang auf dem Abruzzenweg",
+     "von_z": 4302,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196530300/All-Japan-Mt-St-Elias-Expedition-1964 (Russell Col, Nordseite 1964)",
+    "Mount St. Elias traverse up south ridge down Russell Col Newton Glacier traverse expedition",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal"
+   ],
+   "offen": "Gipfel am 17.7.1964. Der Weg führt über die Schulter des Mount Newton und dann runter in den Russell-Sattel. Lagerhöhen aus dem AAJ, Lage der Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGERUSSELL_COL_TRAVERSE",
+   "name": "Überschreitung Südgrat zum Russell-Sattel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 7 am Fuß des Felsgrats (gut 3.000 Fuß)",
+     "lat": 60.234,
+     "lon": -141.042,
+     "z": 1507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 8 auf dem Felsgrat (7.300 Fuß)",
+     "lat": 60.24,
+     "lon": -141.03,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 9 am Haydon-Grat (rund 10.000 Fuß)",
+     "lat": 60.268,
+     "lon": -141.012,
+     "z": 3157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon Peak",
+     "lat": 60.2608,
+     "lon": -140.98809,
+     "z": 3613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon-Sattel",
+     "lat": 60.2688,
+     "lon": -140.97209,
+     "z": 2956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 10 über der Eiswand (13.400 Fuß)",
+     "lat": 60.2795,
+     "lon": -140.951,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 11 (rund 15.500 Fuß)",
+     "lat": 60.2857,
+     "lon": -140.938,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (Überschreitung)",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abstieg auf dem Gipfelgrat (16.400 Fuß)",
+     "lat": 60.29945,
+     "lon": -140.92774,
+     "z": 5004,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Russell-Sattel (12.300 Fuß)",
+     "lat": 60.31395,
+     "lon": -140.90574,
+     "z": 3750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schiefergrat vom Tyndall-Gletscher",
+     "von_z": 1507,
+     "bis_z": 2225,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Haydon-Grat und Haydon Peak",
+     "von_z": 2225,
+     "bis_z": 3613,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Abstieg in den Haydon-Sattel",
+     "von_z": 3613,
+     "bis_z": 2956,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Eiswand und Firnflanke",
+     "von_z": 2956,
+     "bis_z": 4725,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4725,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Abstieg vom Gipfel",
+     "von_z": 5489,
+     "bis_z": 5004,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    },
+    {
+     "name": "Abstieg zum Russell-Sattel",
+     "von_z": 5004,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1898_files/AJ%201898%20Vol%2019%20116-128%20De%20Filippi%20Mt%20St%20Elias.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/yahtsetesha/",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias"
+   ],
+   "gesucht": [
+    "Mount St. Elias traverse up south ridge down Russell Col Newton Glacier traverse expedition",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal",
+    "Mount St. Elias 1946 Harvard route southwest ridge camps elevations Tyndall Glacier \"Milk Bowl\""
+   ],
+   "offen": "Nur der Name ist belegt. Er stammt aus der Spielliste, eine Begehung wurde nicht gefunden. Gedacht als Aufstieg über den Südwestgrat, über den Gipfel und runter in den Russell-Sattel.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_SAINT_ELIAS_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Boyd Everett, Gordon Benner, Joseph Davidson, Dennis Eberl, Leon Story, William Van de Graaff",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 60 bis 70 Grad",
+   "grad_uiaa": "Fels IV, Eis 5",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf dem Columbus-Gletscher (7.000 Fuß)",
+     "lat": 60.35995,
+     "lon": -140.99,
+     "z": 2155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Grat",
+     "lat": 60.3515,
+     "lon": -140.973,
+     "z": 3274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Sattel (12.000 Fuß)",
+     "lat": 60.34145,
+     "lon": -140.966,
+     "z": 3728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über der großen Flanke (13.500 Fuß)",
+     "lat": 60.33645,
+     "lon": -140.972,
+     "z": 3998,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 (rund 15.000 Fuß)",
+     "lat": 60.32896,
+     "lon": -140.984,
+     "z": 4530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochplateau (16.500 Fuß)",
+     "lat": 60.31645,
+     "lon": -140.983,
+     "z": 5032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat vom Gletscher",
+     "von_z": 2155,
+     "bis_z": 3274,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+    },
+    {
+     "name": "Randkluft mit 15 m Eis um 60 bis 70 Grad",
+     "von_z": 3274,
+     "bis_z": 3728,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+    },
+    {
+     "name": "Hauptflanke, 450 m um 50 Grad, fauler Fels und Blankeis",
+     "von_z": 3728,
+     "bis_z": 3998,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+    },
+    {
+     "name": "Plateau und steile Stelle mit Wechten und Gratzacken",
+     "von_z": 3998,
+     "bis_z": 4530,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 4530,
+     "bis_z": 5032,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+    },
+    {
+     "name": "Langer Gipfelgrat",
+     "von_z": 5032,
+     "bis_z": 5489,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/northwest-ridge-of-mount-st-elias/ (Northwest Ridge 1965)",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Saint_Elias (Northwest Ridge 1965)"
+   ],
+   "offen": "Gipfel am 30.7.1965 mit Fixseilen. Lagerhöhen aus dem AAJ, Lage der Punkte am Höhenraster geschätzt."
+  },
+  {
+   "id": "MM_NEU_SAINT_ELIAS_SOUTH_FACE",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Andrew Politz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis rund 65 Grad",
+   "grad_uiaa": "Eis 5",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Libbey-Gletscher unter der Südwand",
+     "lat": 60.256,
+     "lon": -140.905,
+     "z": 2132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandpfeiler",
+     "lat": 60.268,
+     "lon": -140.915,
+     "z": 3033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle am Ausstieg der großen Rinne (11.500 Fuß)",
+     "lat": 60.276,
+     "lon": -140.922,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Südostgrat (14.400 Fuß)",
+     "lat": 60.2875,
+     "lon": -140.91,
+     "z": 4390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messerscharfer Südostgrat",
+     "lat": 60.2918,
+     "lon": -140.916,
+     "z": 5047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zerrissener Wandfuß und flacher Pfeiler",
+     "von_z": 2132,
+     "bis_z": 3033,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/"
+    },
+    {
+     "name": "Große Rinne durch das 900 m hohe Felsband, oben rund 65 Grad hartes Eis",
+     "von_z": 3033,
+     "bis_z": 3505,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/"
+    },
+    {
+     "name": "Eisquergang und steile Rampe an einer Eisklippe vorbei",
+     "von_z": 3505,
+     "bis_z": 4390,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/"
+    },
+    {
+     "name": "Schmaler Grat mit 40 bis 50 Grad steilen Seiten",
+     "von_z": 4390,
+     "bis_z": 5047,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/"
+    },
+    {
+     "name": "Gipfelflanke, die letzten 300 m",
+     "von_z": 5047,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-face-of-st-elias/ (South Face 1984)",
+    "Mount St. Elias south face 1984 Politz Gove Libbey Glacier first ascent",
+    "St. Elias south face route Politz summit May 1984 frostbite rescue",
+    "Walter Gove Andrew Politz St. Elias south face 1984 climb Libbey Glacier southeast ridge American Mountaineering",
+    "Andy Politz mountaineer first ascent south face Mount St. Elias 1984 biography"
+   ],
+   "offen": "Gipfel am 25.5.1984. Walter Gove stieg mit, erreichte den Gipfel aber nicht. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_SAINT_ELIAS_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Malcolm Moore, Craig McKibben, Gary Ullin, Chuck Bailey, John Neal, Mike Vensel, Kurt Wehbring",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Ostgrats am Newton-Gletscher",
+     "lat": 60.301,
+     "lon": -140.855,
+     "z": 2606,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager am Ende des Ostgrats (9.000 Fuß)",
+     "lat": 60.29745,
+     "lon": -140.85474,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Ostgrat",
+     "lat": 60.29645,
+     "lon": -140.86874,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in einer Schneehöhle (12.000 Fuß)",
+     "lat": 60.29495,
+     "lon": -140.88074,
+     "z": 3658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (15.000 Fuß)",
+     "lat": 60.29245,
+     "lon": -140.90274,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grat",
+     "von_z": 2606,
+     "bis_z": 2743,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf"
+    },
+    {
+     "name": "Messerscharfer Grat mit doppelt überhängenden Wechten",
+     "von_z": 2743,
+     "bis_z": 3200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf"
+    },
+    {
+     "name": "Steile Grattürme und Randklüfte",
+     "von_z": 3200,
+     "bis_z": 3658,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf"
+    },
+    {
+     "name": "Oberer Grat mit schmalen Wechten",
+     "von_z": 3658,
+     "bis_z": 4572,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf"
+    },
+    {
+     "name": "Eisfelder und Gipfelgrat",
+     "von_z": 4572,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-east-ridge/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1973.pdf (East Ridge 1972)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-east-ridge/ (East Ridge 1984)",
+    "Mount St. Elias east ridge 1984 Sharp Thomas Jewell Northanger Newton Glacier",
+    "St. Elias east ridge climb attempt Newton Glacier Gove 1970 east ridge",
+    "\"East Ridge of St. Elias\" Malcolm Moore 1972 first ascent"
+   ],
+   "offen": "Gipfel am 15. und 18.6.1972 in zwei Gruppen, Fixseile blieben am schmalen Grat. 1970 und 1971 waren Versuche auf rund 4.270 m gescheitert. 1984 wiederholt ohne Fixseil. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_SAINT_ELIAS_MIRA_FACE",
+   "name": "Nordwestpfeiler mit Mira Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": false,
+   "erstbegeher": "Miroslav Šmíd, Ruedi Homberger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis bis 55 Grad",
+   "grad_uiaa": "Eis 4",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Columbus-Eisfeld am Westende (7.000 Fuß)",
+     "lat": 60.356,
+     "lon": -141.022,
+     "z": 2197,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordhang über dem Gletscher",
+     "lat": 60.342,
+     "lon": -141.006,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Vermesser-Höhepunkt (13.500 Fuß)",
+     "lat": 60.312,
+     "lon": -140.996,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Mira-Wand auf den Grat",
+     "lat": 60.308,
+     "lon": -140.959,
+     "z": 5231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Gipfelgrat",
+     "lat": 60.2985,
+     "lon": -140.939,
+     "z": 5084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhang von Norden",
+     "von_z": 2197,
+     "bis_z": 3355,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/"
+    },
+    {
+     "name": "Nordseitiger Aufstieg der Vermesser von 1916",
+     "von_z": 3355,
+     "bis_z": 4115,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/"
+    },
+    {
+     "name": "Mira Face, 1.000 m steile Wand mit rund 55 Grad und enger Stelle im Felsband",
+     "von_z": 4115,
+     "bis_z": 5231,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/"
+    },
+    {
+     "name": "Grat, rund 3 km",
+     "von_z": 5231,
+     "bis_z": 5084,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/"
+    },
+    {
+     "name": "Letzter Gipfelhang",
+     "von_z": 5084,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1994_files/AJ%201994%20274-276%20North%20America.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-st-elias-mountains-mt-st-elias-mira-face-second-ascent-and-first-ski-descent-of-mountain/ (Mira Face)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/ (Northwest Buttress Smid Homberger)",
+    "Miroslav Smid Ruedi Homberger St. Elias 1990 south face first ascent solo variant",
+    "Mount St. Elias Mira Face Smid first ascent 1985 Czech south face American Alpine Journal"
+   ],
+   "offen": "Belegt sind die freie Alleinbegehung zu zweit am Nordwestpfeiler und dass Šmíd die Wand als Erster stieg. Jahr 1993 aus der Jahresübersicht, der Bericht von 2001 nennt fälschlich 1995. Linie geschätzt. Kurz vor dem Gipfel geht es runter."
+  },
+  {
+   "id": "MM_NEU_SAINT_ELIAS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Dee Molenaar, Cornelius Molenaar, Andrew Kauffman, Elizabeth Kauffman, Maynard Miller, William Latady, Benjamin Ferris",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Fels bis 4. Klasse (US), sehr lose",
+   "grad_uiaa": "Fels III, Eis 4",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 7 am Fuß des Felsgrats (gut 3.000 Fuß)",
+     "lat": 60.234,
+     "lon": -141.042,
+     "z": 1507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 8 auf dem Felsgrat (7.300 Fuß)",
+     "lat": 60.24,
+     "lon": -141.03,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 9 am Haydon-Grat (rund 10.000 Fuß)",
+     "lat": 60.268,
+     "lon": -141.012,
+     "z": 3157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon Peak",
+     "lat": 60.2608,
+     "lon": -140.98809,
+     "z": 3613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon-Sattel",
+     "lat": 60.2688,
+     "lon": -140.97209,
+     "z": 2956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 10 über der Eiswand (13.400 Fuß)",
+     "lat": 60.2795,
+     "lon": -140.951,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 11 (rund 15.500 Fuß)",
+     "lat": 60.2857,
+     "lon": -140.938,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Loser Schiefergrat, leichte Kletterei",
+     "von_z": 1507,
+     "bis_z": 2225,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Haydon-Grat zur Schulter",
+     "von_z": 2225,
+     "bis_z": 3157,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Kar-Rand auf den Haydon Peak",
+     "von_z": 3157,
+     "bis_z": 3613,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Hinab in den Haydon-Sattel",
+     "von_z": 3613,
+     "bis_z": 2956,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Blankeiswand über dem Sattel, Fixseil, Randklüfte",
+     "von_z": 2956,
+     "bis_z": 4085,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Firnflanke zum obersten Lager",
+     "von_z": 4085,
+     "bis_z": 4725,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4725,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/yahtsetesha/",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias",
+    "https://publications.americanalpineclub.org/articles/12198518202"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/yahtsetesha/ (Southwest Ridge 1946)",
+    "Mount St. Elias 1946 Harvard route southwest ridge camps elevations Tyndall Glacier \"Milk Bowl\"",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Saint_Elias (Southwest Ridge)"
+   ],
+   "offen": "Dieselbe Linie wie die Harvard-Route. Einen leichten Weg hat der Berg nicht, dieser wird heute am meisten begangen. Vom Haydon Peak geht es runter in den Sattel.",
+   "gleich_wie": "ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGE"
+  },
+  {
+   "id": "MM_NEU_SAINT_ELIAS_ABSTIEG",
+   "name": "Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Dee Molenaar, Cornelius Molenaar, Andrew Kauffman, Elizabeth Kauffman, Maynard Miller, William Latady, Benjamin Ferris",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Fels bis 4. Klasse (US), sehr lose",
+   "grad_uiaa": "Fels III, Eis 4",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 7 am Fuß des Felsgrats (gut 3.000 Fuß)",
+     "lat": 60.234,
+     "lon": -141.042,
+     "z": 1507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 8 auf dem Felsgrat (7.300 Fuß)",
+     "lat": 60.24,
+     "lon": -141.03,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 9 am Haydon-Grat (rund 10.000 Fuß)",
+     "lat": 60.268,
+     "lon": -141.012,
+     "z": 3157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon Peak",
+     "lat": 60.2608,
+     "lon": -140.98809,
+     "z": 3613,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Haydon-Sattel",
+     "lat": 60.2688,
+     "lon": -140.97209,
+     "z": 2956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 10 über der Eiswand (13.400 Fuß)",
+     "lat": 60.2795,
+     "lon": -140.951,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 11 (rund 15.500 Fuß)",
+     "lat": 60.2857,
+     "lon": -140.938,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Saint Elias",
+     "lat": 60.29345,
+     "lon": -140.93074,
+     "z": 5489,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Loser Schiefergrat, leichte Kletterei",
+     "von_z": 1507,
+     "bis_z": 2225,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Haydon-Grat zur Schulter",
+     "von_z": 2225,
+     "bis_z": 3157,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Kar-Rand auf den Haydon Peak",
+     "von_z": 3157,
+     "bis_z": 3613,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Hinab in den Haydon-Sattel",
+     "von_z": 3613,
+     "bis_z": 2956,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Blankeiswand über dem Sattel, Fixseil, Randklüfte",
+     "von_z": 2956,
+     "bis_z": 4085,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Firnflanke zum obersten Lager",
+     "von_z": 4085,
+     "bis_z": 4725,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4725,
+     "bis_z": 5489,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/yahtsetesha/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/yahtsetesha/",
+    "https://en.wikipedia.org/wiki/Mount_Saint_Elias",
+    "https://publications.americanalpineclub.org/articles/12198518202"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/yahtsetesha/ (Southwest Ridge 1946)",
+    "Mount St. Elias 1946 Harvard route southwest ridge camps elevations Tyndall Glacier \"Milk Bowl\"",
+    "Mount Saint Elias routes Abruzzi ridge southwest ridge south ridge east ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Saint_Elias (Southwest Ridge)"
+   ],
+   "offen": "Auf der Aufstiegslinie zurück, mit Gegenanstieg über den Haydon Peak. In Aufstiegsrichtung beschrieben, vom Haydon Peak geht es runter in den Sattel.",
+   "gleich_wie": "ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGE"
+  }
+ ]
+}

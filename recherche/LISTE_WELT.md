@@ -1263,7 +1263,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 202.1 Saint Elias Mountains, Mount Saint Elias (1 Ziele, 5 Einträge)
 
-- [ ] Mount Saint Elias (5489 m), 5, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_SAINT_ELIAS.json`
+- [x] Mount Saint Elias (5489 m), 5, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_SAINT_ELIAS.json`
 
 ### Stück 206.1 Saint Elias Mountains, Mount Vancouver (1 Ziele, 3 Einträge)
 
