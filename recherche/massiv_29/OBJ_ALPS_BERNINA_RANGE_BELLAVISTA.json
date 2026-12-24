@@ -62,14 +62,14 @@
      "name": "Nordostgipfel",
      "lat": 46.3752,
      "lon": 9.9375,
-     "z": 3798,
+     "z": 3804,
      "genau": "geschätzt"
     },
     {
      "name": "Mittelgipfel",
      "lat": 46.3744,
      "lon": 9.935,
-     "z": 3885,
+     "z": 3893,
      "genau": "geschätzt"
     },
     {
@@ -82,13 +82,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Firnterrasse zur Fuorcla Bellavista",
+     "name": "Vom Rifugio Marco e Rosa über die Bellavista Terrasse zur Fuorcla Bellavista",
      "von_z": 3609,
      "bis_z": 3688,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -98,10 +98,10 @@
      "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
     },
     {
-     "name": "Aufschwung zum ersten Gipfel",
+     "name": "Dicht am Grat auf den ersten Gipfel (3804)",
      "von_z": 3688,
-     "bis_z": 3798,
-     "baustein": "Firnhang",
+     "bis_z": 3804,
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
      "steil_grad": 35,
@@ -109,53 +109,55 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "spalten",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+     "quelle": "https://www.gulliver.it/?p=310145"
     },
     {
-     "name": "Schmaler Firngrat",
-     "von_z": 3798,
-     "bis_z": 3885,
+     "name": "Schmaler, ausgesetzter Firngrat mit leichtem Auf und Ab zu den Gipfeln 3893 und 3892",
+     "von_z": 3804,
+     "bis_z": 3893,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+     "quelle": "https://www.gulliver.it/?p=310145"
     },
     {
-     "name": "Felsgrat mit losem Gestein zum Hauptgipfel",
-     "von_z": 3885,
+     "name": "Mischgelände, I mit ein paar Metern II, dann leichte Felsen oder Schnee zum Hauptgipfel",
+     "von_z": 3893,
      "bis_z": 3922,
-     "baustein": "Felsgrat",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 2,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.lucalorenzetti.com/piz-bellavista/"
+     "quelle": "https://www.gulliver.it/?p=310145"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=310145",
+    "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/2006/09/10/178125/",
+    "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/",
     "https://en.wikipedia.org/wiki/Bellavista_(mountain)",
     "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/",
     "https://www.lucalorenzetti.com/piz-bellavista/"
    ],
    "gesucht": [
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
-    "Bellavista Bernina parete sud via; Nordwand Bellavista Erstbegehung; traversata Belleviste cresta difficoltà",
-    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà"
+    "Bellavista Überschreitung Fuorcla Bellavista Nordostgrat Gipfel Marco e Rosa Tourenbericht",
+    "Monte Bellavista traversata delle quattro cime relazione forcola Bellavista cresta nord-est"
    ],
    "offen": "10. September 1868 erste Überschreitung aller vier Gipfel."
   },
@@ -195,14 +197,14 @@
      "name": "Nordostgipfel",
      "lat": 46.3752,
      "lon": 9.9375,
-     "z": 3798,
+     "z": 3804,
      "genau": "geschätzt"
     },
     {
      "name": "Mittelgipfel",
      "lat": 46.3744,
      "lon": 9.935,
-     "z": 3885,
+     "z": 3893,
      "genau": "geschätzt"
     },
     {
@@ -215,13 +217,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Firnterrasse zur Fuorcla Bellavista",
+     "name": "Vom Rifugio Marco e Rosa über die Bellavista Terrasse zur Fuorcla Bellavista",
      "von_z": 3609,
      "bis_z": 3688,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -231,10 +233,10 @@
      "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
     },
     {
-     "name": "Aufschwung zum ersten Gipfel",
+     "name": "Dicht am Grat auf den ersten Gipfel (3804)",
      "von_z": 3688,
-     "bis_z": 3798,
-     "baustein": "Firnhang",
+     "bis_z": 3804,
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
      "steil_grad": 35,
@@ -242,41 +244,41 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "spalten",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+     "quelle": "https://www.gulliver.it/?p=310145"
     },
     {
-     "name": "Schmaler Firngrat",
-     "von_z": 3798,
-     "bis_z": 3885,
+     "name": "Schmaler, ausgesetzter Firngrat mit leichtem Auf und Ab zu den Gipfeln 3893 und 3892",
+     "von_z": 3804,
+     "bis_z": 3893,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/bellavista-monte-per-la-forcola-bellavista-e-la-cresta-ne/"
+     "quelle": "https://www.gulliver.it/?p=310145"
     },
     {
-     "name": "Felsgrat mit losem Gestein zum Hauptgipfel",
-     "von_z": 3885,
+     "name": "Mischgelände, I mit ein paar Metern II, dann leichte Felsen oder Schnee zum Hauptgipfel",
+     "von_z": 3893,
      "bis_z": 3922,
-     "baustein": "Felsgrat",
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 2,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.lucalorenzetti.com/piz-bellavista/"
+     "quelle": "https://www.gulliver.it/?p=310145"
     }
    ],
    "stufe": "A",
@@ -306,7 +308,7 @@
    "grad_original": "PD",
    "grad_uiaa": 1,
    "wert_fels": 0,
-   "wert_eis": 1,
+   "wert_eis": 2,
    "mixed": false,
    "linie_art": "gletscher",
    "vor_1963": true,
@@ -335,13 +337,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Westliche Terrasse",
+     "name": "Ostwärts Richtung Fuorcla Crast' Agüzza",
      "von_z": 3609,
-     "bis_z": 3650,
+     "bis_z": 3625,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 25,
+     "eis": 2,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -351,18 +353,18 @@
      "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
     },
     {
-     "name": "Östliche Terrasse zur Fuorcla",
-     "von_z": 3650,
+     "name": "Leicht steigend unter den Bellavista Gipfeln über die grosse Terrasse, Spalten und Eisschlag",
+     "von_z": 3625,
      "bis_z": 3688,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 25,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "spalten",
+     "gefahr": "eis",
      "alle_tage": null,
      "quelle": "https://www.bergtour-online.de/bergtouren/bergtourenalpin/hochtouren/schwere-hochtouren/piz-palue-ueberschreitung/"
     }
@@ -373,9 +375,9 @@
     "https://en.wikipedia.org/wiki/Bellavista_(mountain)"
    ],
    "gesucht": [
-    "Bellavista Terrasse Überschreitung Piz Bellavista Routen Nordwand Erstbegehung 1868",
-    "Bellavista Bernina parete sud via; Nordwand Bellavista Erstbegehung; traversata Belleviste cresta difficoltà",
-    "Piz Zupò Freshfield 1871 cresta nord normale italiana Forcola Nord Marco e Rosa difficoltà"
+    "Terrazza Bellavista traverso rifugio Marco e Rosa forcola Bellavista relazione",
+    "Bellavista Überschreitung Fuorcla Bellavista Nordostgrat Gipfel Marco e Rosa Tourenbericht",
+    "Monte Bellavista traversata delle quattro cime relazione forcola Bellavista cresta nord-est"
    ],
    "offen": "Führt unter den Gipfeln durch und endet an der Fuorcla. Jahr 1930 aus der Liste, nicht bestätigt, die Linie wurde sicher früher begangen.",
    "endet_unter_gipfel": true
