@@ -31,6 +31,6 @@ Alle Einträge aus `daten/routen.json`, dazu leichtester Weg und Abstieg und all
 
 Die Liste stammt aus `massive/massiv_06_eiger_moench_jungfrau/offen.md`. Die Dateien liegen schon in `recherche/massiv_06/`, dort ergänzen.
 
-- [ ] Drei Routen, deren Wegpunkte nicht zum Gelände passen: Eiger Nordostwand (Lauper-Route), Mönch Nordwestbollwerk (Nollen), Mönch Nordwand (Lauper-Route, Nordwandrippe). Die Linie fällt im Modell zwischendurch rund 500 m ab. Einstieg auf der richtigen Seite suchen, Höhen passend zum Ort, jeden Wegpunkt am Höhenraster prüfen.
+- [x] Drei Routen, deren Wegpunkte nicht zum Gelände passen: Eiger Nordostwand (Lauper-Route), Mönch Nordwestbollwerk (Nollen), Mönch Nordwand (Lauper-Route, Nordwandrippe). Die Linie fällt im Modell zwischendurch rund 500 m ab. Einstieg auf der richtigen Seite suchen, Höhen passend zum Ort, jeden Wegpunkt am Höhenraster prüfen.
 - [ ] Neun Routen, von denen nur der Name belegt ist: Eiger Toni-Hiebeler-Gedächtnisroute, Russische Direttissima (Krasnojarsk), Rotstock-Klettersteig; Jungfrau Guggi-Route, Ostwand Route Rubi, Nordwestrippe (Fischer-Rippe); Mönch Nordwand Siegrist-Steck (Mönchexpress), Nordwand Renshaw-Wilkinson (Winter), Nordwestwand Hutton-Inäbnit-Rubi (1934). Verlauf mit Wegpunkten, Grad, Jahr und Erstbegehern suchen. Findet sich kein Verlauf, so vermerken.
-- [ ] Ortslagen nachprüfen: Station Eismeer, Mittellegihütte und Nollen liegen laut Bau neben ihrer Höhe. Koordinaten verbessern.
+- [x] Ortslagen nachprüfen: Station Eismeer, Mittellegihütte und Nollen liegen laut Bau neben ihrer Höhe. Koordinaten verbessern.
