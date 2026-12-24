@@ -917,7 +917,8 @@
  "kachel_rand_km": 0.12,
  "linien": {
   "MM_NEU_RODENSTEIN_LEICHTESTER_WEG": [
-   "Schlaifhausener Kante:*"
+   "Schlaifhausener Kante:*",
+   "Frankenschnellweg:-1"
   ],
   "MM_NEU_RODENSTEIN_WINTERLEITENWEG": [
    "Winterleitenweg:*"
@@ -939,14 +940,15 @@
    "Alter Zinnenweg:*"
   ],
   "MM_NEU_RODENSTEIN_FRANKENSCHNELLWEG": [
-   "Frankenschnellweg:L"
+   "Frankenschnellweg:*"
   ],
   "MM_NEU_RODENSTEIN_SEKUNDANT": [
    "Frankenschnellweg:0",
    "Alter Zinnenweg:-1"
   ],
   "MM_NEU_RODENSTEIN_ABSTIEG": [
-   "Schlaifhausener Kante:0",
+   "Alter Zinnenweg:0",
+   "Alter Zinnenweg:1",
    "Frankenschnellweg:-1"
   ],
   "MM_NEU_ROETHELFELS_LEICHTESTER_WEG": [
@@ -1020,8 +1022,7 @@
    "Süd:*"
   ],
   "MM_NEU_KROTTENSEER_TURM_HOLZBERGER_GEDENKWEG": [
-   "Ost:0",
-   "Süd:-1"
+   "Ost:0"
   ],
   "MM_NEU_KROTTENSEER_TURM_SUEDWESTKANTE": [
    "Süd:0",
