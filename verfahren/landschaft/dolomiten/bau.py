@@ -431,6 +431,7 @@ class Massiv:
             t=0.;aus_=[]
             for k,a in enumerate(ab):
                 if k==len(ab)-1:aus_.append(len(zs)-1.);break
+                if a.get('ende_wp') is not None and a['ende_wp']>t:t=float(a['ende_wp']);aus_.append(t);continue      # aus lage.py
                 b=float(a['bis_z']);w=next((float(i) for i in range(int(t)+1,len(zs)) if abs(zs[i]-b)<=5),None)
                 if w is None:w=next((i+(b-zs[i])/(zs[i+1]-zs[i]) for i in range(int(t),len(zs)-1) if (zs[i]-b)*(zs[i+1]-b)<0 and i+(b-zs[i])/(zs[i+1]-zs[i])>=t),None)
                 t=t if w is None else w;aus_.append(t)
@@ -538,7 +539,7 @@ class Massiv:
                 if ab_>soll_ab+250:s.geraten=getattr(s,'geraten',[])+[(r['name'],round(ab_),round(soll_ab))]
                 r0=r
                 for S in T:
-                    r=dict(r0);r['_wp']=[w for w in wp if eigen(w[0],w[1])] or wp[:1];r['_wpn']=[p for w,p in zip(wp,wpn) if eigen(w[0],w[1])] or wpn[:1];r['_korr']=korr;r['_wpweg']=weg_;r['_t']=(float(S['tk'][0]),float(S['tk'][-1]),n_wp-1);r['_teile']=len(T)
+                    r=dict(r0);r['_wp']=[w for w in wp if eigen(w[0],w[1])] or wp[:1];r['_wpn']=[p for w,p in zip(wp,wpn) if eigen(w[0],w[1])] or wpn[:1];r['_korr']=korr;r['_wpweg']=weg_;r['_t']=(float(S['tk'][0]),float(S['tk'][-1]),n_wp-1);r['_teile']=len(T);r['_teilstueck']=len(T)>1 or not all(eigen(w[0],w[1]) for w in wp)
                     k2=S['ket'];tk=S['tk'];lin=S['lin'];net=S['net'];tl=S['tl']
                     if gel:      # ein Weg ueber das Gelaende endet am Rand einer Wand, nicht auf ihrem obersten Feld (der Gipfelpunkt liegt oft unter dem Wandnetz)
                         while len(k2)>2 and F['wand'][k2[-1]]>0 and F['steil'][k2[-1]]>60:k2.pop();tk.pop()
@@ -595,6 +596,8 @@ class Massiv:
                                 sek=np.array(sek).copy();sek[q_]=s0_[tr];break
                             if not ((q_+d_<len(ket) and sw_[q_+d_]) or (q_-d_>=0 and sw_[q_-d_])):break
                     # Abseilen hat nichts mit der Kletterschwierigkeit zu tun (Nachtrag 2): Abseilstelle ist jeder Abschnitt mit abseilen aus der Recherche und auf Wegen ueber das Gelaende jedes Feld ueber 60 Grad ohne belegten Klettergrad
+                    le=[j_ for j_ in range(len(ab)) if not hart(j_) and not ab[j_].get('abseilen')]      # bleibt ein Wanderweg in einem schweren Abschnitt übrig (Gipfelplateau, Zustieg), gehört er zum nächsten leichten. Als Kletterfeld hätte er keine Form
+                    if le and any(F['art'][f]==0 and hart(j_) for f,j_ in zip(ket,sek)):sek=np.array([min(le,key=lambda i_:abs(i_-int(j_))) if F['art'][f]==0 and hart(j_) else j_ for f,j_ in zip(ket,sek)],dtype=np.asarray(sek).dtype)
                     r['_abm']=np.array([bool(ab[j_].get('abseilen')) or (gel and F['steil'][f]>60 and max(ab[j_].get('fels') or 0,ab[j_].get('eis') or 0)<4) for f,j_ in zip(ket,sek)])
                     r['_ganz']=not suchen or not(len(T)>1 or not eigen(wp[0][0],wp[0][1]) or not eigen(wp[-1][0],wp[-1][1]))
                     r['_fremd']=() if eigen(wp[-1][0],wp[-1][1]) and not any(not eigen(w[0],w[1]) for w in wp) else (tuple((p['lat'],p['lon']) for w,p in zip(wp,wpn) if not eigen(w[0],w[1])) if eigen(wp[-1][0],wp[-1][1]) else None)      # Wegpunkte in anderen Einheiten: sind auch die gleich, sind es am Ende zwei gleiche Routen
@@ -779,6 +782,8 @@ class Massiv:
                 if ket_ and not any(F['art'][f]==2 for f in ket_) and int(r.get('wert_fels') or 0)<=1 and int(r.get('wert_eis') or 0)<=1 and (r['_wert'],r['_werteis'])!=(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0)):
                     r['offen']=(r.get('offen') or '')+' Im Modell durchgehend Gehgelände, der Wert ist deshalb der des Geländes (%d statt %s).'%(r['_wert'],r.get('wert_fels') or 0);r['wert_fels']=r['_wert'];r['wert_eis']=r['_werteis']
             s.routen_warn=[(r['name'],int(r.get('wert_fels') or 0),r['_wert'],int(r.get('wert_eis') or 0),r['_werteis']) for D,r,ket,lin,net,sek,tk,tl in alle if (int(r.get('wert_fels') or 0) and r['_wert']!=int(r.get('wert_fels') or 0)) or (int(r.get('wert_eis') or 0) and r['_werteis']!=int(r.get('wert_eis') or 0))]
+            for D,r,ket,lin,net,sek,tk,tl in alle:      # Teilstück einer Route, das in dieser Einheit nur Zustieg ist (höchstens 2): mehrere Routen dürfen denselben Weg gehen, der Wert ist der des Wegs. Die ganze Route setzt stueck.py zusammen
+                if r.get('_teilstueck') and max(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0))<=2:r['wert_fels']=min(int(r.get('wert_fels') or 0),r['_wert']);r['wert_eis']=min(int(r.get('wert_eis') or 0),r['_werteis'])
             weg=[q for q in alle if q[1]['_wert']<int(q[1].get('wert_fels') or 0) or q[1]['_werteis']<int(q[1].get('wert_eis') or 0)]
             if not weg or runde==59:break
             weg.sort(key=guete,reverse=True)
@@ -1024,7 +1029,7 @@ class Massiv:
             m_=lab==f;ii,jj=np.nonzero(m_)
             if not len(ii) or F['steil'][f]>45 or f in ort:continue
             sl=(slice(max(ii.min()-1,0),ii.max()+2),slice(max(jj.min()-1,0),jj.max()+2));mm_=m_[sl];rd=cv2.dilate(mm_.astype('u1'),cv2.getStructuringElement(cv2.MORPH_CROSS,(3,3))).astype(bool)&~mm_
-            if rd.any() and float(((s.boden[sl][rd]==7)|s.aus[sl][rd]).mean())>=.6 and (s.boden[sl][rd]==7).any():
+            if rd.any() and float(((s.boden[sl][rd]==7)|s.aus[sl][rd]|s.maske[sl][rd]).mean())>=.6 and (s.boden[sl][rd]==7).any():
                 wq=lab[sl][rd&(s.boden[sl]==7)];wq=wq[wq>=0]
                 if len(wq):s.boden[m_]=7;lab[m_]=int(np.bincount(wq).argmax());nass+=1
         if nass:

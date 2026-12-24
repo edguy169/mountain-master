@@ -6,7 +6,7 @@ Die Dateien der Recherche bleiben, wie sie sind, alles steht in lage.json:
   routen   Kennung: {"wand":..., "s":[[Anteil der Höhe 0 bis 1, Meter entlang der Wand], ...], "ziel": Name des Endpunkts, "fuss": Nummer des Wegpunkts am Wandfuß}
            oder {"punkte":[[Nummer des alten Wegpunkts oder null, Breite, Länge], ...]} für Wege über das Gelände
 Höhen: Fuß und Gipfel kommen aus dem Gelände, dazwischen werden Wegpunkte und Abschnitte im selben Verhältnis gestreckt."""
-import os,json,copy,numpy as np
+import os,re,json,copy,numpy as np
 from wandblick import Wand
 H=os.path.dirname(os.path.abspath(__file__));HINWEIS=' Lage und Höhen sind auf das genaue Gelände gesetzt (24.12.2026), der Verlauf in der Wand bleibt geschätzt.'
 def setzen(K,L):
@@ -33,7 +33,8 @@ def setzen(K,L):
             if not e or not da:continue
             def h(la,lo):
                 w=next(iter(W.values())) if W else W.setdefault('zinnen_nord',Wand(z,G,K['epsg'],J['waende']['zinnen_nord']));X,Y=w.T(la,lo);return float(w.hoehe(np.array([X]),np.array([Y]))[0])
-            neu=[];mitz=[]
+            neu=[];mitz=[];balt=[a_['bis_z'] for a_ in r['abschnitte']]
+            for i_,p in enumerate(r['wegpunkte']):p['_alt']=i_
             for p in r['wegpunkte'][-1:]:p['z']=round(min(p['z'],max(h(p['lat']+a/111000,p['lon']+b/76000) for a in (-6,0,6) for b in (-6,0,6))+3)) if p['name'] in J['punkte'] else p['z']      # schmale Gipfel sind im Gelände etwas niedriger, die Route endet auf dem Gelände
             if e.get('abschnitte'):      # Änderungen an Abschnitten, je mit Grund: {"Nummer": {...}}
                 for i,c in e['abschnitte'].items():r['abschnitte'][int(i)].update(c)
@@ -56,6 +57,12 @@ def setzen(K,L):
                 for i,la,lo in e['punkte']:
                     q=dict(r['wegpunkte'][i]) if i is not None else dict(name='Zwischenpunkt',genau='geschätzt');q.update(lat=la,lon=lo,z=round(h(la,lo)));neu.append(q)
                     if i is not None:mitz.append((alt[i]['z'],q['z']))
+            stelle={p.pop('_alt'):i_ for i_,p in enumerate(neu) if '_alt' in p};t_=0      # wo ein Abschnitt an einem Wegpunkt der Recherche endet, endet er genau dort, auch wenn der Zustieg vorher schon einmal auf dieser Höhe war
+            for a_,b_ in zip(r['abschnitte'],balt):
+                i_=next((i_ for i_ in range(t_+1,len(alt)) if i_ in stelle and abs(alt[i_]['z']-b_)<=5),None)
+                if i_ is not None:a_['ende_wp']=stelle[i_];t_=i_
+            if e.get('zustieg') and re.match('Zustieg|Zugang|Weg ',r['abschnitte'][0]['name']) and int(r['abschnitte'][0].get('fels') or 0)>2 and r['abschnitte'][0].get('ende_wp')==stelle.get(e.get('fuss',1)):
+                r['abschnitte'][0]['fels']=2;r['offen']+=' Der Zustieg führt im Gelände über Wege und leichte Hänge, deshalb steht dort 2 statt 3.'
             r['wegpunkte']=neu;m=np.array(sorted(mitz),float);m[:,1]=np.maximum.accumulate(m[:,1]);u,ix=np.unique(m[:,0],return_index=True);v=np.array([m[m[:,0]==q,1].max() for q in u])
             for a_ in r['abschnitte']:
                 for k in ('von_z','bis_z'):a_[k]=int(round(float(np.interp(a_[k],u,v))))
