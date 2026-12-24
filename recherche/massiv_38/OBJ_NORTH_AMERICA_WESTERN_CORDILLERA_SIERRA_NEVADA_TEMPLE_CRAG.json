@@ -1,0 +1,1770 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_TEMPLE_CRAG",
+ "name": "Temple Crag",
+ "hoehe": 3957,
+ "lat": 37.10968,
+ "lon": -118.49153,
+ "gestein": [
+  {
+   "was": "Nordgrate und Nordpfeiler",
+   "gestein": "Granit, zwischen den Graten lose",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/temple-crag/150844"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Temple Crag",
+   "lat": 37.10968,
+   "lon": -118.49153,
+   "z": 3957,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Temple_Crag"
+  },
+  {
+   "art": "scharte",
+   "name": "Contact Pass",
+   "lat": 37.1092,
+   "lon": -118.486,
+   "z": 3608,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/165874/contact-pass.html",
+   "bemerkung": "Übergang östlich des Gipfels, Weg zurück von den Nordgraten."
+  },
+  {
+   "art": "lager",
+   "name": "Third Lake",
+   "lat": 37.118,
+   "lon": -118.492,
+   "z": 3200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/temple-crag/150844",
+   "bemerkung": "Üblicher Lagerplatz unter der Nordwand. Lage und Höhe geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Schneefläche unter den Nordgraten",
+   "lat": 37.1135,
+   "lon": -118.4885,
+   "z": 3510,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TEMPLE_CRAG_SOUTHEAST_FACE",
+   "name": "Southeast Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1909,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostseite",
+     "lat": 37.107,
+     "lon": -118.4875,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefe Rinne in der Südostwand",
+     "lat": 37.108,
+     "lon": -118.489,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Altschneefläche über der Rinne",
+     "lat": 37.1088,
+     "lon": -118.49,
+     "z": 3839,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messerschneide unter dem Gipfel",
+     "lat": 37.1093,
+     "lon": -118.4908,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zur tiefsten Rinne",
+     "von_z": 3585,
+     "bis_z": 3655,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Tiefe Rinne",
+     "von_z": 3655,
+     "bis_z": 3839,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Flache Rinne",
+     "von_z": 3839,
+     "bis_z": 3900,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Schmaler Grat mit luftiger Querung",
+     "von_z": 3900,
+     "bis_z": 3957,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://en.Wikipedia.com/wiki/List_of_first_ascents_in_the_Sierra_Nevada_(U.S.)",
+    "https://climber.org/reports/1998/393.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Führer von 1954 und die Liste bei Wikipedia nennen die Landvermesser des USGS 1909, ohne Namen. Dass sie genau hier gingen, ist wahrscheinlich, nicht sicher.",
+   "gesucht": [
+    "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
+    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak",
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TEMPLE_CRAG_NORTHWEST_FACE",
+   "name": "Northwest Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": [
+    "Norman Clyde"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der breiten Nordwestrinne",
+     "lat": 37.1125,
+     "lon": -118.495,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Begrenzung der Rinne",
+     "lat": 37.1115,
+     "lon": -118.4945,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gebrochene Wand am Kopf der Rinne",
+     "lat": 37.1105,
+     "lon": -118.494,
+     "z": 3816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 37.1098,
+     "lon": -118.493,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Schnee zur Rinne rechts der Hauptrinne",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Rechte Wand der Nordwestrinne",
+     "von_z": 3600,
+     "bis_z": 3816,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Querung nach links zum Westgrat",
+     "von_z": 3816,
+     "bis_z": 3880,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 3880,
+     "bis_z": 3957,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Führer beschreibt den Weg in wenigen Zeilen, Höhen geschätzt.",
+   "gesucht": [
+    "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
+    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak",
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TEMPLE_CRAG_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "Norman Clyde",
+    "Robert Underhill",
+    "Glen Dawson",
+    "Jules Eichorn"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 4",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg östlich der westlichen Schneerinne",
+     "lat": 37.1123,
+     "lon": -118.4928,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des schmalen Risses",
+     "lat": 37.1115,
+     "lon": -118.4926,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand der Schneerinne",
+     "lat": 37.1108,
+     "lon": -118.4924,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Temple Crag und Nordgipfel",
+     "lat": 37.1101,
+     "lon": -118.4921,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmaler Riss",
+     "von_z": 3560,
+     "bis_z": 3690,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Ostwand des Schneekamins",
+     "von_z": 3690,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Schräg nach Osten zum Gipfelgrat",
+     "von_z": 3850,
+     "bis_z": 3920,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Schmaler Gipfelgrat",
+     "von_z": 3920,
+     "bis_z": 3957,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste technische Route am Berg. Höhen geschätzt.",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TEMPLE_CRAG_NORTH_PEAK_FROM_NORTHEAST",
+   "name": "North Peak from Northeast",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1940,
+   "erstbegeher": [
+    "John Mendenhall",
+    "Ruth Mendenhall"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 4",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Third Lake Seite unter dem Nordpfeiler",
+     "lat": 37.115,
+     "lon": -118.4905,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des ersten tiefen Kamins",
+     "lat": 37.1135,
+     "lon": -118.4907,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Kamins",
+     "lat": 37.1118,
+     "lon": -118.4913,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte über der Nordwestwand",
+     "lat": 37.1106,
+     "lon": -118.4918,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 37.11045,
+     "lon": -118.4923,
+     "z": 3855,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Schnee vom See",
+     "von_z": 3440,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Tiefer Kamin südöstlich des Nordpfeilers",
+     "von_z": 3600,
+     "bis_z": 3720,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Leichtere Rinnen zur Scharte",
+     "von_z": 3720,
+     "bis_z": 3820,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Kurz zum Nordgipfel",
+     "von_z": 3820,
+     "bis_z": 3855,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Endet auf dem Nordgipfel, der Hauptgipfel liegt höher. Lage und Höhe des Nordgipfels geschätzt.",
+   "gesucht": [
+    "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
+    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak",
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TEMPLE_CRAG_VENUSIAN_BLIND_ARETE",
+   "name": "Venusian Blind Arête",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Don Jensen",
+    "S. Petroff",
+    "A. Walker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Breite Bänder links der Schneefläche",
+     "lat": 37.1132,
+     "lon": -118.48815,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offene Verschneidung",
+     "lat": 37.1127,
+     "lon": -118.48825,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Grat",
+     "lat": 37.1121,
+     "lon": -118.4883,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte hinter dem hohen Turm",
+     "lat": 37.1115,
+     "lon": -118.4883,
+     "z": 3775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher werdender Grat",
+     "lat": 37.111,
+     "lon": -118.4883,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll unter dem Gipfel",
+     "lat": 37.1099,
+     "lon": -118.4905,
+     "z": 3889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder zum Einstieg",
+     "von_z": 3520,
+     "bis_z": 3560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Offene Verschneidung und Seillängen zum Grat",
+     "von_z": 3560,
+     "bis_z": 3700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Über und um die Türme",
+     "von_z": 3700,
+     "bis_z": 3775,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Letzter großer Turm und dünn gesicherte Schneide",
+     "von_z": 3775,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Abflachender Grat",
+     "von_z": 3820,
+     "bis_z": 3889,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Geröll zum Gipfel",
+     "von_z": 3889,
+     "bis_z": 3957,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105928910/venusian-blind",
+    "https://summitpost.org/venusian-blind-arete/162928",
+    "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 13 Seillängen, rund 450 m Kletterlänge. Die Höhen der Türme sind verteilt, die Lage der Grate untereinander ist aus den Beschreibungen geschätzt.",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TEMPLE_CRAG_MOON_GODDESS_ARETE",
+   "name": "Moon Goddess Arête",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Connors",
+    "Don Jensen",
+    "Pat Armstrong",
+    "Carl Dreisbach"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers über den Bändern",
+     "lat": 37.1134,
+     "lon": -118.4891,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm mit Umgehung rechts",
+     "lat": 37.1122,
+     "lon": -118.4891,
+     "z": 3696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ibrium Tower",
+     "lat": 37.1116,
+     "lon": -118.4891,
+     "z": 3766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Ibrium Tower",
+     "lat": 37.1113,
+     "lon": -118.4891,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Grats",
+     "lat": 37.111,
+     "lon": -118.48915,
+     "z": 3845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gestufter Pfeiler zum Seilbeginn",
+     "von_z": 3550,
+     "bis_z": 3640,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
+    },
+    {
+     "name": "Grat bis zur luftigen Umgehung des Gendarmen",
+     "von_z": 3640,
+     "bis_z": 3696,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
+    },
+    {
+     "name": "Risse zur Plattform unter dem Turm",
+     "von_z": 3696,
+     "bis_z": 3766,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
+    },
+    {
+     "name": "Ibrium Tower, rechts herum über losen Grat",
+     "von_z": 3766,
+     "bis_z": 3810,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
+    },
+    {
+     "name": "Aufschwünge auf der Schneide",
+     "von_z": 3810,
+     "bis_z": 3845,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
+    },
+    {
+     "name": "Rückseite zum Gipfel",
+     "von_z": 3845,
+     "bis_z": 3957,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105804358/moon-goddess-arete"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105804358/moon-goddess-arete",
+    "https://summitpost.org/moon-goddess-arete/156256",
+    "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 18 Seillängen, rund 600 m Kletterlänge. Unterer Teil im Juli 1969 (Connors, Jensen), oberer im September 1969 (Armstrong, Dreisbach).",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TEMPLE_CRAG_SUN_RIBBON_ARETE",
+   "name": "Sun Ribbon Arête",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Don Jensen",
+    "Miller",
+    "Schwartz",
+    "John Fischer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Linksseitige Verschneidung beim grauen Ausbruch",
+     "lat": 37.1133,
+     "lon": -118.4904,
+     "z": 3592,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Grattürme",
+     "lat": 37.1122,
+     "lon": -118.4904,
+     "z": 3713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seilbrücke zwischen zwei Türmen",
+     "lat": 37.1116,
+     "lon": -118.4904,
+     "z": 3814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Grats",
+     "lat": 37.111,
+     "lon": -118.4904,
+     "z": 3895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsverschneidung und untere Risse",
+     "von_z": 3592,
+     "bis_z": 3713,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
+    },
+    {
+     "name": "Grattürme mit Umgehungen",
+     "von_z": 3713,
+     "bis_z": 3790,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
+    },
+    {
+     "name": "Schlüsselstelle vor der Seilbrücke",
+     "von_z": 3790,
+     "bis_z": 3814,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
+    },
+    {
+     "name": "Oberer Grat mit losen Blöcken",
+     "von_z": 3814,
+     "bis_z": 3895,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
+    },
+    {
+     "name": "Blockgrat zum Gipfel",
+     "von_z": 3895,
+     "bis_z": 3957,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105811901/sun-ribbon-arete"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105811901/sun-ribbon-arete",
+    "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf",
+    "https://www.lamountaineers.org/NAC/browserf/climbs/templecr/beta.htm"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 22 Seillängen, rund 600 m Kletterlänge. Wo genau die Seilbrücke und die schwerste Stelle liegen, ist geschätzt. Die schwerste Stelle lässt sich mit einer Seillänge 5.7 umgehen.",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TEMPLE_CRAG_DARK_STAR",
+   "name": "Dark Star",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": [
+    "Don Jensen",
+    "Keith Brueckner",
+    "John Fischer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.10c (erstbegangen 5.9 A0)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Band unter dem ersten Pfeiler",
+     "lat": 37.1133,
+     "lon": -118.4921,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der schweren Verschneidungen",
+     "lat": 37.1128,
+     "lon": -118.4921,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des unteren Pfeilers",
+     "lat": 37.1122,
+     "lon": -118.4921,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratquerung zum Mittelpfeiler",
+     "lat": 37.1116,
+     "lon": -118.4921,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Pfeiler",
+     "lat": 37.111,
+     "lon": -118.492,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Gendarm",
+     "lat": 37.1104,
+     "lon": -118.4919,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechtsseitige Verschneidung, Schlüsselstelle",
+     "von_z": 3538,
+     "bis_z": 3570,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    },
+    {
+     "name": "Anhaltende Verschneidungen und Fingerriss",
+     "von_z": 3570,
+     "bis_z": 3620,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    },
+    {
+     "name": "Kamin und Dach im unteren Pfeiler",
+     "von_z": 3620,
+     "bis_z": 3660,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    },
+    {
+     "name": "Ausgesetzter Grat der Klasse 4",
+     "von_z": 3660,
+     "bis_z": 3720,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    },
+    {
+     "name": "Mittlerer Pfeiler",
+     "von_z": 3720,
+     "bis_z": 3850,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    },
+    {
+     "name": "Gendarmen, Abseilstellen und loser Grat",
+     "von_z": 3850,
+     "bis_z": 3920,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    },
+    {
+     "name": "Luftiger Schritt über die Lücke zum Gipfel",
+     "von_z": 3920,
+     "bis_z": 3957,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dark-star-v-5-10c/737009"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105944489/dark-star",
+    "https://summitpost.org/dark-star-v-5-10c/737009",
+    "https://movingoverstone.com/wp-content/uploads/2016/08/ALPINIST-48-Doug-Robinson-Palisades-Mountain-Profile-reduced.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Rund 700 m Kletterlänge. Unterer Pfeiler 1970 (Jensen, Fischer), ganze Route 1971 (Jensen, Brueckner), ohne Hilfsmittel 1975. Kurze Abstiege auf dem Grat sind in den Abschnitten nicht abgebildet.",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TEMPLE_CRAG_ECLIPSED_ARETE",
+   "name": "Eclipsed Arête",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS III 5.3",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Breiter Riss links der Venusian Blind",
+     "lat": 37.1134,
+     "lon": -118.4875,
+     "z": 3519,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zwischen den Graten",
+     "lat": 37.1128,
+     "lon": -118.48745,
+     "z": 3587,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Grat",
+     "lat": 37.1122,
+     "lon": -118.4874,
+     "z": 3679,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Absatz",
+     "lat": 37.1115,
+     "lon": -118.4874,
+     "z": 3735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll über den Graten",
+     "lat": 37.1099,
+     "lon": -118.4905,
+     "z": 3889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schulterbreiter Riss mit losen Blöcken",
+     "von_z": 3519,
+     "bis_z": 3540,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eclipsed-arete/561797"
+    },
+    {
+     "name": "Rinne zwischen den Graten",
+     "von_z": 3540,
+     "bis_z": 3620,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eclipsed-arete/561797"
+    },
+    {
+     "name": "Querung nach links und Grat mit guten Griffen",
+     "von_z": 3620,
+     "bis_z": 3735,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eclipsed-arete/561797"
+    },
+    {
+     "name": "Leichtes Gratgelände zum Geröll",
+     "von_z": 3735,
+     "bis_z": 3889,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eclipsed-arete/561797"
+    },
+    {
+     "name": "Geröll zum Gipfel",
+     "von_z": 3889,
+     "bis_z": 3957,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/eclipsed-arete/561797"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/eclipsed-arete/561797",
+    "https://www.summitpost.org/temple-crag/150844"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Sieben Seillängen. Namen der Erstbegeher nennt die Seite nicht.",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TEMPLE_CRAG_LEICHTESTER_WEG",
+   "name": "Südostwand über den Contact Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostseite",
+     "lat": 37.107,
+     "lon": -118.4875,
+     "z": 3585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefe Rinne in der Südostwand",
+     "lat": 37.108,
+     "lon": -118.489,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Altschneefläche über der Rinne",
+     "lat": 37.1088,
+     "lon": -118.49,
+     "z": 3839,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messerschneide unter dem Gipfel",
+     "lat": 37.1093,
+     "lon": -118.4908,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zur tiefsten Rinne",
+     "von_z": 3585,
+     "bis_z": 3655,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Tiefe Rinne",
+     "von_z": 3655,
+     "bis_z": 3839,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Flache Rinne",
+     "von_z": 3839,
+     "bis_z": 3900,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    },
+    {
+     "name": "Schmaler Grat mit luftiger Querung",
+     "von_z": 3900,
+     "bis_z": 3957,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/palisades.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/palisades.html",
+    "https://www.summitpost.org/temple-crag/150844",
+    "https://climber.org/reports/1998/393.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie die Southeast Face.",
+   "gesucht": [
+    "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
+    "Temple Crag first ascent 1909 USGS Clyde 1930 northwest face Mendenhall 1940 north peak",
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_TEMPLE_CRAG_SOUTHEAST_FACE"
+  },
+  {
+   "id": "MM_NEU_TEMPLE_CRAG_ABSTIEG",
+   "name": "Abstieg über den Contact Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 4 (25 m)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Zwischen Second und Third Lake",
+     "lat": 37.1145,
+     "lon": -118.486,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröll unter dem Contact Pass",
+     "lat": 37.1115,
+     "lon": -118.486,
+     "z": 3492,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Contact Pass",
+     "lat": 37.1092,
+     "lon": -118.486,
+     "z": 3608,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder über dem Pass",
+     "lat": 37.1095,
+     "lon": -118.4875,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken unter dem höchsten Punkt",
+     "lat": 37.1101,
+     "lon": -118.4895,
+     "z": 3829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Temple Crag",
+     "lat": 37.10968,
+     "lon": -118.49153,
+     "z": 3957,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Blockfelder vom See",
+     "von_z": 3363,
+     "bis_z": 3492,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Steiles Geröll oder Schnee zum Pass",
+     "von_z": 3492,
+     "bis_z": 3608,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Stufe über dem Pass, meist abgeseilt",
+     "von_z": 3608,
+     "bis_z": 3632,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Gestufter Rücken",
+     "von_z": 3632,
+     "bis_z": 3829,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    },
+    {
+     "name": "Geröll zum Gipfel",
+     "von_z": 3829,
+     "bis_z": 3957,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/venusian-blind-arete/162928"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/venusian-blind-arete/162928",
+    "https://www.mountainproject.com/route/105804358/moon-goddess-arete",
+    "https://www.summitpost.org/route/165874/contact-pass.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg nach allen Nordgraten, die Stufe über dem Pass sind rund 25 m. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Temple Crag Palisades arete routes Venusian Blind Sun Ribbon Moon Goddess Dark Star first ascent year",
+    "Venusian Blind Arete Temple Crag route description pitches notch descent Contact Pass",
+    "Dark Star Temple Crag 5.10c route description pitches first ascent Fischer Jensen Brueckner"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nicht eingetragen: Twilight Pillar (III 5.8+, 1966, Jensen und Sarnquist, Verlauf nicht lesbar), Planaria (um 1977), 26th of July Arête (kein Verlauf), Backside of Beyond (1998, nur rund 200 m auf der Südseite), Contact Crack. Teile des Zeitschriftenartikels ließen sich nicht lesen."
+}
