@@ -50,15 +50,15 @@
    "grad_original": "kein Grad genannt",
    "grad_uiaa": "geschätzt Eis 45 Grad",
    "wert_fels": 0,
-   "wert_eis": 3,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
-     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "name": "Basislager am Passu-Gletscher (4000 m)",
      "lat": 36.47694,
      "lon": 74.73722,
-     "z": 4200,
+     "z": 4000,
      "genau": "geschätzt"
     },
     {
@@ -99,58 +99,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Passu-Gletscher",
-     "von_z": 4200,
-     "bis_z": 4900,
+     "name": "Passu-Gletscher in der Mulde neben den Eisbrüchen, mit Fixseil zum Platz bei 5000 m, unter Seracs",
+     "von_z": 4000,
+     "bis_z": 5000,
      "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.greatkarakoramexpeditions.com/trip/passu-sar-expedition-7478-m/"
-    },
-    {
-     "name": "Aufstieg ins Becken",
-     "von_z": 4900,
-     "bis_z": 5700,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
-    },
-    {
-     "name": "Becken zur Terrasse",
-     "von_z": 5700,
-     "bis_z": 6100,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
-    },
-    {
-     "name": "Sattel und Nordostflanke",
-     "von_z": 6100,
-     "bis_z": 7000,
-     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -158,15 +110,63 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
     },
     {
-     "name": "Gipfelhang",
+     "name": "Weiter ins Becken (Lager 1)",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Große Gletscherspalte: hinein und die senkrechte Rückwand hinauf zum Lager 2 (6000 m)",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Langer Anstieg mit Ski am niedrigeren Gipfel vorbei durch einen flachen Sattel",
+     "von_z": 6100,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Gipfelhang, 13 Stunden ab Lager 2",
      "von_z": 7000,
      "bis_z": 7476,
-     "baustein": "Firngrat",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 40,
@@ -174,22 +174,23 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://en.wikipedia.org/wiki/Passu_Sar",
     "https://de.wikipedia.org/wiki/Pasu_Sar",
-    "https://publications.americanalpineclub.org/articles/13201216027"
+    "https://publications.americanalpineclub.org/articles/13201216027",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
    ],
-   "offen": "Auf und ab mit Skiern. Der genaue Weg von 1994 ist nicht belegt, hier der als üblich beschriebene Weg. Der alte Bestand nennt Süd und Batura-Gletscher. Die Kachel zeigt bei 36.4869 N 74.5931 O sogar 7575 m.",
+   "offen": "Nach Wallner im AAJ, der 7478 m nennt. Spalte als ein Abschnitt, Höhe geschätzt.",
    "gesucht": [
+    "Passu Sar 1994 Erstbesteigung Wallner Naumann Lehmann Wurnig Passu-Gletscher Lager Nordostflanke",
     "Passu Sar 7478 first ascent 1994 German south ridge Batura glacier route camps, 1978 Japanese claim, later ascents",
-    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin",
-    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin"
    ]
   },
   {
@@ -205,15 +206,15 @@
    "grad_original": "kein Grad genannt",
    "grad_uiaa": "geschätzt Eis 45 Grad",
    "wert_fels": 0,
-   "wert_eis": 3,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
-     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "name": "Basislager am Passu-Gletscher (4000 m)",
      "lat": 36.47694,
      "lon": 74.73722,
-     "z": 4200,
+     "z": 4000,
      "genau": "geschätzt"
     },
     {
@@ -254,58 +255,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Passu-Gletscher",
-     "von_z": 4200,
-     "bis_z": 4900,
+     "name": "Passu-Gletscher in der Mulde neben den Eisbrüchen, mit Fixseil zum Platz bei 5000 m, unter Seracs",
+     "von_z": 4000,
+     "bis_z": 5000,
      "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.greatkarakoramexpeditions.com/trip/passu-sar-expedition-7478-m/"
-    },
-    {
-     "name": "Aufstieg ins Becken",
-     "von_z": 4900,
-     "bis_z": 5700,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
-    },
-    {
-     "name": "Becken zur Terrasse",
-     "von_z": 5700,
-     "bis_z": 6100,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
-    },
-    {
-     "name": "Sattel und Nordostflanke",
-     "von_z": 6100,
-     "bis_z": 7000,
-     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -313,15 +266,63 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
     },
     {
-     "name": "Gipfelhang",
+     "name": "Weiter ins Becken (Lager 1)",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Große Gletscherspalte: hinein und die senkrechte Rückwand hinauf zum Lager 2 (6000 m)",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Langer Anstieg mit Ski am niedrigeren Gipfel vorbei durch einen flachen Sattel",
+     "von_z": 6100,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Gipfelhang, 13 Stunden ab Lager 2",
      "von_z": 7000,
      "bis_z": 7476,
-     "baustein": "Firngrat",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 40,
@@ -329,21 +330,24 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://en.wikipedia.org/wiki/Passu_Sar",
-    "https://www.greatkarakoramexpeditions.com/trip/passu-sar-expedition-7478-m/"
+    "https://www.greatkarakoramexpeditions.com/trip/passu-sar-expedition-7478-m/",
+    "https://de.wikipedia.org/wiki/Pasu_Sar",
+    "https://publications.americanalpineclub.org/articles/13201216027",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
    ],
-   "offen": "Gipfelerfolg umstritten. Toshio Takahashi starb in einer Spalte auf 5800 m. Verlauf dem üblichen Weg gleichgesetzt, nicht belegt.",
+   "offen": "Keine gelesene Quelle beschreibt den Weg von 1978, der Erfolg ist umstritten. Die Linie ist wie 1994 angenommen.",
    "gesucht": [
+    "Passu Sar 1994 Erstbesteigung Wallner Naumann Lehmann Wurnig Passu-Gletscher Lager Nordostflanke",
     "Passu Sar 7478 first ascent 1994 German south ridge Batura glacier route camps, 1978 Japanese claim, later ascents",
-    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin",
-    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin"
    ],
    "gleich_wie": "ROUTE_PASSU_SAR_SOUTH_BATURA_GLACIER_FIRST_ASCENT_ROUTE"
   },
@@ -409,23 +413,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Nordgrat am Hiriz über die Kammhöhe",
+     "name": "Batura-Gletscher und Nordgrat des Hiriz über die Kammhöhe (5550 m)",
      "von_z": 3900,
      "bis_z": 5400,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 30,
-     "griffe": 4,
-     "haken": 0,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216483"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pheker-and-mirshikar-new-routes-passu-sar-solo-ascent-and-attempt-to-traverse-batura-group/"
     },
     {
-     "name": "Durch den Passu-Kessel",
+     "name": "Ins versteckte Tal (Passu-Kessel)",
      "von_z": 5400,
      "bis_z": 5500,
      "baustein": "Flacher Gletscher",
@@ -438,67 +442,66 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216483"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pheker-and-mirshikar-new-routes-passu-sar-solo-ascent-and-attempt-to-traverse-batura-group/"
     },
     {
-     "name": "Aufstieg unter dem Passu Diar",
+     "name": "Verwickelter Eisbruch nach Westen auf den oberen Passu-Gletscher",
      "von_z": 5500,
      "bis_z": 6300,
-     "baustein": "Eiswand",
+     "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": false,
-     "gefahr": "serac",
+     "markant": true,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216483"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pheker-and-mirshikar-new-routes-passu-sar-solo-ascent-and-attempt-to-traverse-batura-group/"
     },
     {
-     "name": "Nordseite des Passu Diar zum Grat",
+     "name": "Nördlich am Felsgipfel des Passu Diar vorbei auf den Kamm",
      "von_z": 6300,
      "bis_z": 6900,
-     "baustein": "Steiles und dünnes Eis",
+     "baustein": "Firnhang",
      "fels": 2,
      "eis": 4,
-     "steil_grad": 60,
+     "steil_grad": 50,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216483"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pheker-and-mirshikar-new-routes-passu-sar-solo-ascent-and-attempt-to-traverse-batura-group/"
     },
     {
-     "name": "3 km Grat zum Gipfel",
+     "name": "Rund 3 km Grat zum Gipfel, dort Biwak",
      "von_z": 6900,
      "bis_z": 7476,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
-     "markant": true,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/james-price-solo-attempt-karakorams-batura-wall/"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pheker-and-mirshikar-new-routes-passu-sar-solo-ascent-and-attempt-to-traverse-batura-group/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201216483",
-    "https://explorersweb.com/james-price-solo-attempt-karakorams-batura-wall/"
+    "https://explorersweb.com/james-price-solo-attempt-karakorams-batura-wall/",
+    "https://americanalpineclub.org/publications/aaj/pheker-and-mirshikar-new-routes-passu-sar-solo-ascent-and-attempt-to-traverse-batura-group/"
    ],
-   "offen": "Alleingang mit Skiern und Seilstange gegen Spaltensturz. Höhen der Zwischenpunkte geschätzt.",
+   "offen": "Nach James Price im AAJ. Er ging vom Start am 11. August allein, Gipfel 7470 m genannt.",
    "gesucht": [
-    "Passu Sar 7478 first ascent 1994 German south ridge Batura glacier route camps, 1978 Japanese claim, later ascents",
-    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin",
-    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+    "James Price 2022 Passu Sar solo Hiriz Passu Diar north side route account"
    ]
   },
   {
@@ -514,15 +517,15 @@
    "grad_original": "kein Grad genannt",
    "grad_uiaa": "geschätzt Eis 45 Grad",
    "wert_fels": 0,
-   "wert_eis": 3,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
-     "name": "Basislager am Passu-Gletscher (4200 m)",
+     "name": "Basislager am Passu-Gletscher (4000 m)",
      "lat": 36.47694,
      "lon": 74.73722,
-     "z": 4200,
+     "z": 4000,
      "genau": "geschätzt"
     },
     {
@@ -563,58 +566,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Passu-Gletscher",
-     "von_z": 4200,
-     "bis_z": 4900,
+     "name": "Passu-Gletscher in der Mulde neben den Eisbrüchen, mit Fixseil zum Platz bei 5000 m, unter Seracs",
+     "von_z": 4000,
+     "bis_z": 5000,
      "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.greatkarakoramexpeditions.com/trip/passu-sar-expedition-7478-m/"
-    },
-    {
-     "name": "Aufstieg ins Becken",
-     "von_z": 4900,
-     "bis_z": 5700,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
-    },
-    {
-     "name": "Becken zur Terrasse",
-     "von_z": 5700,
-     "bis_z": 6100,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
-    },
-    {
-     "name": "Sattel und Nordostflanke",
-     "von_z": 6100,
-     "bis_z": 7000,
-     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -622,15 +577,63 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
     },
     {
-     "name": "Gipfelhang",
+     "name": "Weiter ins Becken (Lager 1)",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Große Gletscherspalte: hinein und die senkrechte Rückwand hinauf zum Lager 2 (6000 m)",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Langer Anstieg mit Ski am niedrigeren Gipfel vorbei durch einen flachen Sattel",
+     "von_z": 6100,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
+    },
+    {
+     "name": "Gipfelhang, 13 Stunden ab Lager 2",
      "von_z": 7000,
      "bis_z": 7476,
-     "baustein": "Firngrat",
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 40,
@@ -638,22 +641,23 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201216027"
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://en.wikipedia.org/wiki/Passu_Sar",
     "https://de.wikipedia.org/wiki/Pasu_Sar",
-    "https://publications.americanalpineclub.org/articles/13201216027"
+    "https://publications.americanalpineclub.org/articles/13201216027",
+    "https://americanalpineclub.org/publications/aaj/asia-pakistan-pasu-i-ski-ascent-and-descent/"
    ],
    "offen": "Gilt als langer, mäßig geneigter Eisweg.",
    "gesucht": [
+    "Passu Sar 1994 Erstbesteigung Wallner Naumann Lehmann Wurnig Passu-Gletscher Lager Nordostflanke",
     "Passu Sar 7478 first ascent 1994 German south ridge Batura glacier route camps, 1978 Japanese claim, later ascents",
-    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin",
-    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin"
    ],
    "gleich_wie": "ROUTE_PASSU_SAR_SOUTH_BATURA_GLACIER_FIRST_ASCENT_ROUTE"
   },
@@ -806,9 +810,9 @@
    ],
    "offen": "Abstieg 1994 auf Skiern belegt.",
    "gesucht": [
+    "Passu Sar 1994 Erstbesteigung Wallner Naumann Lehmann Wurnig Passu-Gletscher Lager Nordostflanke",
     "Passu Sar 7478 first ascent 1994 German south ridge Batura glacier route camps, 1978 Japanese claim, later ascents",
-    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin",
-    "Passu 1994 German expedition Wallner Naumann first ascent route Passu glacier; 1978 Japanese Takahashi crevasse Passu Sar route AAJ 1979 1995"
+    "Passu Sar solo ascent 2021 2022 north ridge attempt Passu Diar route AAJ Griffin"
    ]
   }
  ]
