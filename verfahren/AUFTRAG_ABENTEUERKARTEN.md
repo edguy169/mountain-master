@@ -27,3 +27,7 @@ Für jedes Ziel in `recherche/LISTE_ABENTEUER.md` außer dem Südpol eine Karte 
 - Gibt es für ein Ziel ein echtes Hindernis, es aufschreiben und mit dem nächsten weitermachen.
 - Rohdaten nicht hochladen. Keine GitHub Actions. Keine Unteragenten.
 - Am Ende eine Übersicht aller 20 Karten mit einem Bild je Karte und ein Bericht `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`. Fragen dort mit Vorschlag sammeln.
+
+## Nachtrag, Südliches Eisfeld quer (24.12.2026)
+
+Die drei Fragen aus `BERICHT_ABENTEUERKARTEN.md`: 1 die Querung ist neu recherchiert (Fiordo Calvo bis Lago Argentino, 48 km), 2 längs bleiben 1999 und 1973 als Erste, 3 ein festes Tempo für Boote kommt mit den Regeln für Abenteuer ins Konzept. Zu tun: `abenteuer_patagonien_sued` mit der neuen Recherche neu bauen (unter 150 km, also ein Punkt je 100 m), Wegpunkte am Gelände berichtigen, prüfen, Bild erneuern, hochladen.
