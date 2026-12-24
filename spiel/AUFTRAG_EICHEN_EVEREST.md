@@ -27,6 +27,8 @@ Weitere Tagesabläufe dürfen dazu, zuerst Himalayan Journal, Alpine Journal, Am
 
 ## Zu tun
 
+**Zuerst Punkt 6** (Auftraggeber, 25.12.2026): 9 Stunden gegen 3 bis 7 Tage für dasselbe Stück ist ein Fehler und kein Feinabstimmen. Ursache finden und beheben, bevor an Kraft und Erholung gedreht wird, denn unnötiges Umkehren verfälscht jede Messung.
+
 1. **Messen, wo die Kraft hingeht.** Je Person und Tag für alle im Team: Energie vorher und nachher, was sie gekostet hat (Weg, Last, Schnee, Höhe, Nacht), was die Ruhe bringt, wie die Obergrenze fällt. Dann sagen, welcher Teil von den echten Abläufen abweicht.
 2. **Einstellen für alle.** Zielbild: Bis rund 7.000 m trägt einer mit passender Ausdauer an zwei von drei Tagen, darüber jeden zweiten Tag und höchstens zwei bis drei Mal hintereinander, dann Ruhe weiter unten. Ungefähr ein Drittel des Teams ruht, nicht zwei Drittel.
 3. **Getrennt davon die Werte der einfachen Hochträger prüfen.** Das ist nicht das System, sondern ihr Können: Mindestens Kraft 3 und Höhe 3, aber Ausdauer oft nur 2,5. Wer von Beruf Lasten trägt, braucht auch eine Mindestausdauer. Vorschlag mit Zahlen in den Bericht, noch nicht ändern.
