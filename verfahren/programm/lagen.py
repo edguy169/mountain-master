@@ -93,7 +93,7 @@ class Lagen:
             i,j=(int(round(v)) for v in s.rc(g['lat'],g['lon']))
             if not(0<=i<s.ny and 0<=j<s.nx):print('!!',g['name'],'liegt außerhalb');continue
             i0,j0=max(i-n,0),max(j-n,0);q=np.asarray(z[i0:i+n+1,j0:j+n+1]);m=q==ndi.maximum_filter(q,int(200/s.res)|1);p=np.argwhere(m);p=p[np.argsort(-q[m])][:60];L=[(float(q[tuple(u)]),float(np.hypot(u[0]+i0-i,u[1]+j0-j)*s.res),*s.ll(u[0]+i0,u[1]+j0)) for u in p];b=min(L,key=lambda u:abs(u[0]-g['z'])+u[1]*.08+(0 if u[0]>g['z']-250 else 500))
-            nah=sorted((float(np.hypot(*(np.array(s.rc(u['la'],u['lo']))-(i,j)))*s.res),u['name'],u.get('ele')) for u in osm);print('%-34s %5d  am Punkt %5d  beste Spitze %5d in %4d m  Landkarte: %s'%(g['name'][:34],g['z'],z[i,j],b[0],b[1],' ; '.join('%s %s %dm'%(x[1],x[2] or '',x[0]) for x in nah[:3] if x[0]<1500)))
+            nah=sorted((float(np.hypot(*(np.array(s.rc(u['la'],u['lo']))-(i,j)))*s.res),u['name'],str(u.get('ele') or '')) for u in osm);print('%-34s %5d  am Punkt %5d  beste Spitze %5d in %4d m  Landkarte: %s'%(g['name'][:34],g['z'],z[i,j],b[0],b[1],' ; '.join('%s %s %dm'%(x[1],x[2] or '',x[0]) for x in nah[:3] if x[0]<1500)))
             if abs(b[0]-g['z'])<60 and b[1]>15:neu[g['name']]=dict(lat=b[2],lon=b[3],lage='auf die höchste Stelle der gemessenen Höhen gerückt, %d m neben der Kartenliste'%b[1])
         if setzen:s.konfig_aendern(lambda c:[g.update(neu[g['name']]) for g in c['gipfel'] if g['name'] in neu]);print('gerückt',list(neu))
     # ---------- Punkte von Hand ----------
