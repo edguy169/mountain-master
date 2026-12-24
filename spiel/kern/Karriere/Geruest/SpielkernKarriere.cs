@@ -23,18 +23,19 @@ public sealed partial class Spielkern
         }
     }
 
-    /// <summary>Beginnt eine Karriere am 1. Januar 1963.</summary>
+    /// <summary>
+    /// Beginnt eine Karriere am 1. Januar 1963, in einem eigenen Spielstand (<see cref="NeuerSpielstand"/>). Solange eine einzelne Tour läuft, geht es nicht, denn ein Spielstand ist entweder eine Tour oder eine Karriere.
+    /// </summary>
     public Karrierewelt BeginneKarriere(Karriereangaben? angaben = null)
     {
+        if (Karrierewelt is null && (Werte.TourLaeuft || Bergtour is not null || Expedition is not null || Marsch is not null || Abenteuer is not null)) throw new InvalidOperationException("Es läuft noch eine einzelne Tour, erst NeuerSpielstand rufen");
         Karrierewelt = Karrierewelt.Neu(this, angaben ?? new());
         HalteLeute();
         Seiten.Karriere.Karriereseiten.MeldeAn(this);
         return Karrierewelt;
     }
 
-    public void BeendeKarriere() => Karrierewelt = null;
-
-    /// <summary>Die Touren des Prototyps räumen ihre Leute danach aus der Kartei. Wer zur Welt gehört, bleibt.</summary>
+    /// <summary>Eine Tour in der Karriere räumt am Ende ihre Leute aus der Kartei, so wie jede. Wer zur Welt gehört, bleibt.</summary>
     private void HalteLeute() => Kartei.Bleibt = nr => Karrierewelt?.Bestand.Finde(nr) is not null;
 
     // ---- Wenn der Spieler am Berg ist (P78) -----------------------------------------------------------------------------------
@@ -71,7 +72,7 @@ public sealed partial class Spielkern
     private void LadeKarriere(JsonObject stand)
     {
         Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o) : null;
-        if (Karrierewelt is null) return;
+        if (Karrierewelt is null) { Kartei.Bleibt = null; return; }
         HalteLeute();
         Seiten.Karriere.Karriereseiten.MeldeAn(this);
     }

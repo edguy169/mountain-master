@@ -108,7 +108,9 @@ public sealed partial class Spielkern : IDisposable
         SpeichereSeiten(stand);
         // Zuletzt, was alles drinsteht. Fehlt beim Laden etwas davon, ist die Datei beschädigt
         stand[TeileListe] = new System.Text.Json.Nodes.JsonArray(stand.Select(p => (System.Text.Json.Nodes.JsonNode?)p.Key).ToArray());
-        return Spielstand.Von(Wuerfel, stand);
+        var s = Spielstand.Von(Wuerfel, stand);
+        (s.Art, s.Angaben) = (Art, Angaben(stand));
+        return s;
     }
 
     /// <summary>
@@ -124,6 +126,7 @@ public sealed partial class Spielkern : IDisposable
         {
             var wuerfel = s.WuerfelWiederherstellen();
             PruefeTeile(s.Stand);
+            PruefeArt(s);
             // Fehlen darf sonst ein Teil, ältere Spielstände haben ihn noch nicht. Steht da aber etwas anderes, ist die Datei beschädigt
             foreach (string teil in TeileImStand)
                 if (s.Stand[teil] is not (null or System.Text.Json.Nodes.JsonObject)) throw new FormatException(teil);
@@ -144,6 +147,7 @@ public sealed partial class Spielkern : IDisposable
             LadeSzenen(s.Stand);
             LadeKarriere(s.Stand);
             LadeSeiten(s.Stand);
+            OeffneModus();
             Wuerfel = wuerfel;
         }
         catch (Exception e) when (e is not OutOfMemoryException)

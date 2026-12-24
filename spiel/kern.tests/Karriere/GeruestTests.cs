@@ -342,7 +342,7 @@ public static class GeruestTests
     }
 
     [Pruefung]
-    public static void Eine_einzelne_Tour_des_Prototyps_nimmt_der_Welt_niemanden_weg()
+    public static void Eine_Tour_in_der_Karriere_nimmt_der_Welt_niemanden_weg()
     {
         var k = Weltprobe.Neu(200, 1, Platz, mitSpieler: true);
         var kern = k.Kern;
@@ -356,9 +356,8 @@ public static class GeruestTests
         foreach (var p in k.Bestand.Alle) Ist.Wahr(kern.Kartei.Finde(p.Nummer) == p.Kletterer, p.Name + " steht noch in der Kartei");
         Ist.Gleich(vorher, Weltprobe.Stand(k), "an der Welt hat sich nichts geändert");
         Ist.Gleich(vorher, Weltprobe.Stand(Weltprobe.NachDemLaden(k)), "und sie lässt sich speichern");
-        kern.BeendeKarriere();
-        kern.Werte.NeueTour();
-        Ist.Gleich(2, kern.Kartei.Anzahl, "ohne Karriere räumt der Prototyp auf wie immer");
+        Ist.Wahr(kern.NeuerSpielstand(), "eine einzelne Tour hat ihren eigenen Spielstand"); kern.Werte.NeueTour();
+        Ist.Gleich(2, kern.Kartei.Anzahl, "dort ist von der Karriere niemand mehr da");
     }
 
     /// <summary>Der echte Anmarsch aus S4e führt den Tag, und die Welt zieht nach.</summary>

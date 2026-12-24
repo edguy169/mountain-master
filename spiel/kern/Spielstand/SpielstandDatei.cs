@@ -7,6 +7,12 @@ namespace MountainMaster.Kern;
 /// <summary>Was beim Laden passiert ist.</summary>
 public sealed record LadeErgebnis(Spielstand Spielstand, int GeladeneVersion, string? Sicherung, IReadOnlyList<int> Schritte, double Sekunden);
 
+/// <summary>Eine Zeile in der Liste der Spielstände.</summary>
+/// <param name="Kennung">Der Name der Datei ohne Endung, damit lädt man ihn.</param>
+/// <param name="Angaben">Nichts bei älteren Ständen.</param>
+/// <param name="Lesbar">Nein, wenn die Datei kaputt oder von einer neueren Version ist. Sie steht trotzdem da, damit niemand sie für verloren hält.</param>
+public sealed record Standkopf(string Kennung, Spielart Art, Standangaben? Angaben, DateTime Gespeichert, bool Lesbar);
+
 /// <summary>Der Spielstand ist nicht zu lesen. Der Text für den Spieler kommt aus den Sprachdateien (Schlüssel spielstand.*), die Datei bleibt unangetastet.</summary>
 public sealed class SpielstandException : Exception
 {
@@ -101,6 +107,45 @@ public static class SpielstandDatei
         uhr.Stop();
         return new LadeErgebnis(s, version, sicherung, getan, uhr.Elapsed.TotalSeconds);
     }
+
+    // ---- Mehrere nebeneinander -------------------------------------------------------------------------------------------
+
+    /// <summary>Die Datei des Prototyps, als es nur einen Spielstand gab. Sie bleibt, wo sie ist, und zählt als einer von vielen.</summary>
+    public const string Erste = "spielstand";
+    private const string Endung = ".json", Unterordner = "spielstaende";
+
+    /// <summary>Wo der Spielstand mit dieser Kennung liegt.</summary>
+    public static string Pfad(string ordner, string kennung) => kennung == Erste ? Path.Combine(ordner, Erste + Endung) : Path.Combine(ordner, Unterordner, kennung + Endung);
+
+    /// <summary>Alle Spielstände in diesem Ordner, der zuletzt gespeicherte zuerst. Gelesen wird je Datei nur der Anfang, Sicherungen stehen nicht dabei.</summary>
+    public static IReadOnlyList<Standkopf> Liste(string ordner)
+    {
+        var alle = new List<Standkopf>(); if (File.Exists(Pfad(ordner, Erste))) alle.Add(Kopf(Pfad(ordner, Erste))); string neben = Path.Combine(ordner, Unterordner);
+        if (Directory.Exists(neben)) alle.AddRange(Directory.GetFiles(neben).Where(f => f.EndsWith(Endung, StringComparison.Ordinal)).Select(Kopf));
+        return alle.OrderByDescending(k => k.Gespeichert).ThenBy(k => k.Kennung, StringComparer.Ordinal).ToArray();
+    }
+
+    private static Standkopf Kopf(string pfad)
+    {
+        string kennung = Path.GetFileNameWithoutExtension(pfad); var wann = File.GetLastWriteTime(pfad);
+        try
+        {
+            var anfang = new byte[4096]; int n; using (var f = new FileStream(pfad, FileMode.Open, FileAccess.Read, FileShare.ReadWrite)) n = f.ReadAtLeast(anfang, anfang.Length, throwOnEndOfStream: false);
+            var r = new Utf8JsonReader(anfang.AsSpan(0, n), isFinalBlock: false, default); int version = -1; string? art = null; Standangaben? angaben = null; bool ganz = false;
+            // Version, Art und Angaben stehen vor allem anderen, danach kommt der Würfel
+            if (r.Read() && r.TokenType == JsonTokenType.StartObject)
+                while (r.Read() && r.TokenType == JsonTokenType.PropertyName)
+                {
+                    string was = r.GetString()!; if (was is not ("version" or "art" or "angaben")) { ganz = true; break; } if (!r.Read()) break;
+                    if (was == "version") version = r.GetInt32(); else if (was == "art") art = r.GetString(); else angaben = JsonSerializer.Deserialize<Standangaben>(ref r, Optionen);
+                }
+            return new(kennung, Spielstand.ArtAus(art), angaben, wann, ganz && version is >= 0 and <= Spielstand.AktuelleVersion);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or JsonException or InvalidOperationException or FormatException or SpielstandException) { return new(kennung, Spielart.Tour, null, wann, false); }
+    }
+
+    /// <summary>Eine Kopie unter einer anderen Kennung. Eine vorhandene wird nie überschrieben.</summary>
+    public static void Kopiere(string ordner, string von, string nach) { string ziel = Pfad(ordner, nach); Directory.CreateDirectory(Path.GetDirectoryName(ziel)!); File.Copy(Pfad(ordner, von), ziel, overwrite: false); }
 
     private static string SicherungAnlegen(string pfad, int version)
     {

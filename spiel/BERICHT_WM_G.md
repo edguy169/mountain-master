@@ -43,12 +43,12 @@ Die Zeiten sagen noch wenig über das fertige Spiel, denn die Platzhalter rechne
 | 3 | Zu Beginn der Karriere hat dein Wochenplan schon einen Inhalt | An Arbeitstagen abends Ausdauer, samstags Klettergarten, sonntags Erholung, wie im Beispiel im Konzept |
 | 4 | Profis und Leute ohne Arbeit, wie viele freie Tage? In der Tabelle fehlen sie | Jeden Tag frei |
 | 5 | Welche Gründe zum Anhalten lassen sich nicht abschalten? Das Konzept nennt nur Termine | Dazu Fragen am letzten Tag, die Ankunft am Berg und der eigene Tod |
-| 6 | Es gibt bisher nur einen Spielstand. Was passiert mit der Karriere, wenn man im Menü eine einzelne Tour startet? | Die Karriere bleibt unberührt im Hintergrund, beides steht im selben Spielstand. Besser wären später getrennte Spielstände, das wäre ein kleines Paket für Thema 8 |
+| 6 | Es gibt bisher nur einen Spielstand. Was passiert mit der Karriere, wenn man im Menü eine einzelne Tour startet? | **Anders entschieden (24.12.2026):** Touren und Karriere haben nichts miteinander zu tun, jeder Spielstand ist entweder das eine oder das andere. Gebaut, siehe Nachtrag |
 
 ## Kleine Änderungen am Prototyp
 
 - `Spielkern.cs`: Die Karriere wird mit gespeichert und geladen. Ohne Karriere steht nichts Neues im Spielstand.
-- `Kartei.cs`: Eine neue einzelne Tour hat bisher alle Kletterer gelöscht. Wer zur Welt einer Karriere gehört, bleibt jetzt.
+- `Kartei.cs`: Eine Tour räumt am Ende ihre Leute auf. Findet sie in der Karriere statt, bleiben alle, die zur Welt gehören.
 - `Texte.cs`: Jedes Thema darf eigene Textdateien haben, damit nicht acht Chats an derselben schreiben.
 - `daten/karriere.json` ist neu (Berufe mit freien Tagen und Abenden, Ländernamen). Die vier neuen Dateien von D1 und D2 stehen jetzt in der Pflichtliste, deshalb waren drei Prüfungen rot.
 
@@ -60,3 +60,23 @@ Wer in den Jahren 1966 bis 1972 einen chinesischen Kletterer im Profil ändern w
 
 - In `spiel/WM_ANFRAGEN.md` stehen schon sechs Anfragen. Es sind die Stellen, an denen die Welt und der Berg Angaben austauschen müssen, zum Beispiel Verletzungen, Vertrauen und Rekorde.
 - Die wichtigste ist Nr. 3: Am Berg gelten für die Zeit nach 1962 noch die echten Jahre der Geschichte. In der Karriere muss zählen, was in dieser Welt passiert ist.
+
+## Nachtrag, getrennte Spielstände (24.12.2026)
+
+Jeder Spielstand ist jetzt entweder eine Tour oder eine Karriere, nie beides.
+
+| Verlangt | So ist es |
+|---|---|
+| Eigener Spielstand für jede neue Tour und jede neue Karriere | Beliebig viele nebeneinander. Was gerade läuft, wird vorher gespeichert und aus dem Speicher genommen |
+| Der Spielstand nennt seine Art, die Liste zeigt sie | Art, Gebiet, Berg, Tag und Name stehen vorn in der Datei. Die Liste liest nur diesen Anfang |
+| Laden öffnet den passenden Modus | Karriere öffnet Home, eine Tour ihre letzte Seite |
+| Die Karriere läuft nicht mit | Bei einer Tour ist von ihr nichts im Speicher. Mitten in einer Tour lässt sich keine Karriere beginnen |
+| Speichern, Sicherung und Kopien je Spielstand | Jeder hat seine eigene Datei. Kopien gehen nicht bei endgültigem Tod, sonst gäbe es dort doch freies Laden (P22) |
+| Tour innerhalb der Karriere | Gehört zur Karriere und steht in ihrem Spielstand |
+| Alte Spielstände | Gelten als Tour, laden weiter und bleiben, wo sie sind |
+
+Eine Datei, die im Widerspruch zu ihrer Art steht, wird abgewiesen, und das laufende Spiel bleibt. Eine kaputte Datei bleibt mit Hinweis in der Liste, damit sie niemand für verloren hält.
+
+**Noch nicht zu sehen.** Im Menü gibt es das erst, wenn S6 seine Seiten anschließt. Was dafür nötig ist, steht in `spiel/WM_ANFRAGEN.md`. Bis dahin hat das Menü weiter nur den einen Spielstand für Touren, und eine Karriere kann dort noch niemand starten.
+
+Drei neue Prüfungen in `kern.tests/Karriere/SpielstaendeTests.cs`, dazu liefen nur die betroffenen.

@@ -1,0 +1,121 @@
+using System.Globalization;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Seiten.Karriere;
+
+namespace MountainMaster.Kern;
+
+/// <summary>
+/// Viele Spielstände nebeneinander (Berichtigung zu WM-G). Jeder ist entweder eine einzelne Tour oder eine Karriere. Im Speicher ist immer nur einer, beim Wechseln wird der alte vorher gespeichert.
+/// Eine Tour innerhalb der Karriere gehört zur Karriere und steht in ihrem Spielstand.
+/// </summary>
+public sealed partial class Spielkern
+{
+    /// <summary>Was gerade gespielt wird.</summary>
+    public Spielart Art => Karrierewelt is null ? Spielart.Tour : Spielart.Karriere;
+    /// <summary>Unter dieser Kennung wird gespeichert, auch von selbst.</summary>
+    public string Standkennung { get; private set; } = SpielstandDatei.Erste;
+    /// <summary>Die Datei zu dieser Kennung. Ohne Ordner (Prüfungen) gibt es keine.</summary>
+    public string? Standpfad => _einstellungenOrdner is null ? null : SpielstandDatei.Pfad(_einstellungenOrdner, Standkennung);
+
+    /// <summary>Alle Spielstände für die Liste, der zuletzt gespeicherte zuerst, jeder mit seiner Art.</summary>
+    public IReadOnlyList<Standkopf> Spielstaende => _einstellungenOrdner is null ? Array.Empty<Standkopf>() : SpielstandDatei.Liste(_einstellungenOrdner);
+
+    /// <summary>
+    /// Eine neue Tour oder eine neue Karriere im Menü. Was gerade läuft, wird gespeichert und aus dem Speicher genommen, danach ist das Spiel leer und hat eine neue Kennung.
+    /// Eine Tour stellt man dann wie immer zusammen, für eine Karriere legt man die eigene Figur an und ruft <see cref="BeginneKarriere"/>.
+    /// </summary>
+    /// <returns>Nein, wenn das Speichern nicht ging. Dann läuft alles weiter wie vorher, und der Grund steht in <see cref="SpielstandProblem"/>.</returns>
+    public bool NeuerSpielstand()
+    {
+        SpielstandProblem = null;
+        if (!SichereVorDemWechsel()) return false;
+        Uebernehme(Spielstand.Von(new Zufall(NeueStartzahl())));
+        Gewechselt(Guid.NewGuid().ToString("N"));
+        return true;
+    }
+
+    /// <summary>
+    /// Lädt einen Spielstand aus der Liste und öffnet damit den passenden Modus. Ist es ein anderer als der laufende, wird der laufende vorher gespeichert.
+    /// Den laufenden noch einmal zu laden ist das freie Laden, das gibt es mit endgültigem Tod nicht (P22).
+    /// </summary>
+    public bool LadeStand(string kennung)
+    {
+        SpielstandProblem = null;
+        if (_einstellungenOrdner is null || Spielstaende.All(k => k.Kennung != kennung)) return false;
+        if (kennung == Standkennung ? SpeichertVonSelbst : !SichereVorDemWechsel()) return false;
+        try { Uebernehme(SpielstandDatei.Laden(SpielstandDatei.Pfad(_einstellungenOrdner, kennung)).Spielstand); }
+        catch (SpielstandException e) { SpielstandProblem = e.Text; return false; }
+        Gewechselt(kennung);
+        return true;
+    }
+
+    /// <summary>Speichert den laufenden Spielstand unter seiner eigenen Kennung.</summary>
+    public bool SpeichereStand()
+    {
+        if (Standpfad is null) return false;
+        if (Standpfad == SpielstandPfad) return Speichere(mitKoepfen: false);
+        SpielstandProblem = null;
+        try { SpielstandDatei.Speichern(Standpfad, Speicherstand()); }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return false; }
+        _ungespeichert = _gemeldet = false;
+        return true;
+    }
+
+    /// <summary>Kopiert einen gespeicherten Spielstand. Gibt die Kennung der Kopie, oder nichts, wenn es nicht geht. Mit endgültigem Tod geht es nie, sonst gäbe es das freie Laden doch wieder (P22).</summary>
+    public string? KopiereStand(string kennung)
+    {
+        SpielstandProblem = null;
+        if (_einstellungenOrdner is null || Spielstaende.FirstOrDefault(k => k.Kennung == kennung) is not { Lesbar: true } kopf || Endgueltig(kopf)) return null;
+        string neu = Guid.NewGuid().ToString("N");
+        try { SpielstandDatei.Kopiere(_einstellungenOrdner, kennung, neu); return neu; }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return null; }
+    }
+
+    /// <summary>Ältere Stände sagen es nicht vorn, dort muss man nachsehen.</summary>
+    private bool Endgueltig(Standkopf kopf)
+    {
+        if (kopf.Angaben is { } a) return a.Endgueltig;
+        try { return Wahl(SpielstandDatei.Laden(SpielstandDatei.Pfad(_einstellungenOrdner!, kopf.Kennung), nurLesen: true).Spielstand.Stand)?["EndgueltigerTod"]?.GetValue<bool>() ?? true; }
+        catch (Exception e) when (e is not OutOfMemoryException) { return true; }
+    }
+
+    /// <summary>Gibt es nichts, was verloren gehen könnte, entsteht auch keine Datei.</summary>
+    private bool SichereVorDemWechsel() => Standpfad is null || !(Karrierewelt is not null || Werte.TourLaeuft || _ungespeichert) || SpeichereStand();
+
+    private void Gewechselt(string kennung)
+    {
+        Standkennung = kennung;
+        _tourLief = Werte.TourLaeuft;
+        _ungespeichert = _gemeldet = false;
+    }
+
+    // ---- Was im Spielstand über ihn selbst steht --------------------------------------------------------------------------
+
+    private static JsonNode? Wahl(JsonObject stand) => stand["werte"]?["vorher"];
+
+    private Standangaben Angaben(JsonObject stand)
+    {
+        if (Karrierewelt is { } k) return new() { Tag = Tagwort(k.Heute), Name = k.Bestand.Finde(k.Spieler)?.Name ?? "", Laeuft = true };
+        var w = Wahl(stand); int ich = stand["werte"]?["tour"]?["Ich"]?.GetValue<int>() ?? 0;
+        return new()
+        {
+            Gebiet = w?["Gebiet"]?.GetValue<string>() ?? "", Berg = w?["Berg"]?.GetValue<string>() ?? "", Name = Kartei.Finde(ich)?.Name ?? "", Laeuft = Werte.TourLaeuft, Endgueltig = Werte.EndgueltigerTod,
+            Tag = Bergtag is { } t ? Tagwort(t) : w is null ? "" : string.Create(CultureInfo.InvariantCulture, $"{w["Jahr"]?.GetValue<int>():0000}-{w["Monat"]?.GetValue<int>():00}"),
+        };
+    }
+    private static string Tagwort(DateOnly t) => t.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+
+    /// <summary>Was die Datei über ihre Art sagt, muss zu dem passen, was darin steht. Ältere Stände sagen nichts und gelten als Tour.</summary>
+    private static void PruefeArt(Spielstand s)
+    {
+        bool karriere = s.Stand[KarriereImStand] is JsonObject;
+        if (s.ArtImStand is not null && karriere != (s.Art == Spielart.Karriere)) throw new SpielstandException("spielstand.ohne_teil", ("teil", KarriereImStand));
+    }
+
+    /// <summary>Nach dem Laden steht der passende Modus offen: in der Karriere eine ihrer Seiten, sonst nie eine davon.</summary>
+    private void OeffneModus()
+    {
+        if (Karrierewelt is not null && !Werte.TourLaeuft && !Karriereseitennamen.Menue.Contains(Ablauf.Seite)) Ablauf.Geladen(Karriereseitennamen.Zuhause);
+        else if (Karrierewelt is null && Karriereseitennamen.Menue.Contains(Ablauf.Seite)) Ablauf.Geladen(Seiten.Seitennamen.Start);
+    }
+}

@@ -67,6 +67,8 @@ Andere Leute haben keinen Wochenplan (P145). Bei ihnen zählt nur, wann etwas be
 2. In `Verbinde()` sagt man, was man hören will (`Auf<Gestorben>(...)`) und was an eigenen Vormerkungen zu tun ist (`Faellig("geld/lohn", ...)`).
 3. `NeueWelt()` läuft einmal beim Start, danach `Kommt(mensch)` für jeden.
 4. **Spielstand.** `Version` auf 1 setzen, sobald eigene Angaben dazukommen, und bei jeder Änderung hochzählen. In `Hebe` steht der Schritt von einer Version zur nächsten. Fehlt der Teil in einem alten Stand, ruft das Gerüst `Nachtragen()`, das legt ihn für die laufende Welt neu an.
+
+   Eine Karriere und eine einzelne Tour stehen nie im selben Spielstand (vom Auftraggeber am 24.12.2026 entschieden). `Kern.NeuerSpielstand()` speichert, was läuft, und fängt leer an, `Kern.LadeStand(...)` wechselt, `Kern.Spielstaende` ist die Liste. Eine Tour innerhalb der Karriere gehört zur Karriere und steht bei ihr.
 5. **Prüfen.** In `kern.tests/Karriere/<Thema>/`. `Weltprobe.Neu(...)` baut eine Welt, in der nur das eigene Thema echt ist, die anderen antworten mit Platzhaltern. Eine neue Frage im Anschluss kommt auch in `Fragen_aendert_nichts`. Die gemeinsamen Prüfungen in `WeltTests` müssen grün bleiben. `Weltprobe.Zeiten` zeigt, welches Thema wie viel Zeit braucht.
 
 Das ganze Beispiel steht in `Beispiel/Postkarten.cs`: Wer auf einem Gipfel war, schreibt seinen Bekannten, die Karte kommt zehn Tage später an, und jeder zählt seine Karten. Der Kern davon:
