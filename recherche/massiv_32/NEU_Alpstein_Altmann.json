@@ -1,0 +1,659 @@
+{
+ "ziel": "NEU|Alpstein|Altmann",
+ "name": "Altmann",
+ "hoehe": 2435,
+ "lat": 47.2397,
+ "lon": 9.37194,
+ "gestein": [
+  {
+   "was": "Steiler Kalkturm, unten teils speckig und lose",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Zwinglipasshütte",
+   "lat": 47.233,
+   "lon": 9.365,
+   "z": 1999,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.hikr.org/tour/post71743.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_ALTMANN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über den Altmannsattel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1825,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Carl Friedrich Fröhlich, Huber und Looser",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rotsteinpass Ostseite",
+     "lat": 47.244,
+     "lon": 9.362,
+     "z": 2124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Altmannsattel",
+     "lat": 47.24,
+     "lon": 9.3695,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Fliswand zum Altmannsattel",
+     "von_z": 2124,
+     "bis_z": 2367,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+    },
+    {
+     "name": "Gipfelaufbau mit Eisenstiften, ausgesetzt",
+     "von_z": 2367,
+     "bis_z": 2435,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Altmann_(Berg)",
+    "https://www.bergrausch.ch/altmann"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "Speckiger Fels, nass gefährlich. Juli 1825 Erstbesteigung, die Linie ist angenommen."
+  },
+  {
+   "id": "MM_NEU_ALTMANN_ABSTIEG",
+   "name": "Abstieg über den Altmannsattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1825,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Carl Friedrich Fröhlich, Huber und Looser",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rotsteinpass Ostseite",
+     "lat": 47.244,
+     "lon": 9.362,
+     "z": 2124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Altmannsattel",
+     "lat": 47.24,
+     "lon": 9.3695,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Fliswand zum Altmannsattel",
+     "von_z": 2124,
+     "bis_z": 2367,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+    },
+    {
+     "name": "Gipfelaufbau mit Eisenstiften, ausgesetzt",
+     "von_z": 2367,
+     "bis_z": 2435,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Altmann_(Berg)",
+    "https://www.bergrausch.ch/altmann"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert. Juli 1825 Erstbesteigung, die Linie ist angenommen.",
+   "gleich_wie": "MM_NEU_ALTMANN_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_ALTMANN_OSTGRAT",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Richard Güttler und Emil Oppe",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "3b",
+   "grad_uiaa": 3,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostgrat",
+     "lat": 47.2387,
+     "lon": 9.375,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe im Grat",
+     "lat": 47.2391,
+     "lon": 9.374,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2150,
+     "bis_z": 2290,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/2144"
+    },
+    {
+     "name": "Schmaler oberer Grat und Ausstieg",
+     "von_z": 2290,
+     "bis_z": 2435,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/2144"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergrausch.ch/altmann",
+    "https://www.gipfelbuch.ch/routen/2144",
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/3381879162"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "Sieben Seillängen, etwa 300 m."
+  },
+  {
+   "id": "MM_NEU_ALTMANN_WESTGRAT",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4c",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westgrat",
+     "lat": 47.2385,
+     "lon": 9.369,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Kamin im Grat",
+     "lat": 47.2392,
+     "lon": 9.37,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg und Rampen",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post71743.html"
+    },
+    {
+     "name": "Breiter oberer Grat",
+     "von_z": 2300,
+     "bis_z": 2435,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post71743.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hikr.org/tour/post71743.html",
+    "https://www.outdooractive.com/en/climbingspot/crag/altmann/227281444/"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "400 m Kletterlänge. Jahr unbekannt, die neue Linie ist saniert."
+  },
+  {
+   "id": "MM_NEU_ALTMANN_SCHAFFHAUSERKAMIN",
+   "name": "Südwand, Schaffhauserkamin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2a, WS II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rässeggsattel",
+     "lat": 47.2375,
+     "lon": 9.373,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in Wandmitte",
+     "lat": 47.2387,
+     "lon": 9.3719,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band zum Kamin",
+     "von_z": 2180,
+     "bis_z": 2260,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post126907.html"
+    },
+    {
+     "name": "Kamin durch die Südwand",
+     "von_z": 2260,
+     "bis_z": 2435,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post126907.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hikr.org/tour/post126907.html",
+    "https://de.wikipedia.org/wiki/Altmann_(Berg)"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "Alter Kletterweg, Jahr unbekannt."
+  },
+  {
+   "id": "MM_NEU_ALTMANN_ALTE_SUEDWAND",
+   "name": "Alte Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III bis IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuss der Altmann Südwand",
+     "lat": 47.2382,
+     "lon": 9.3715,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südkamin",
+     "lat": 47.2387,
+     "lon": 9.3717,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Südwand",
+     "lat": 47.2393,
+     "lon": 9.3718,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandstufe zum Südkamin",
+     "von_z": 2150,
+     "bis_z": 2220,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post4474.html"
+    },
+    {
+     "name": "Südwand mit Rinnen und Platten",
+     "von_z": 2220,
+     "bis_z": 2360,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post4474.html"
+    },
+    {
+     "name": "Gratende zum Gipfel",
+     "von_z": 2360,
+     "bis_z": 2435,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post4474.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.hikr.org/tour/post4474.html",
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507223467"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "Jahr und Erstbegeher unbekannt. Grad geschätzt."
+  },
+  {
+   "id": "MM_NEU_ALTMANN_LINKE_SUEDWAND",
+   "name": "Linke Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuss der Altmann Südwand",
+     "lat": 47.2382,
+     "lon": 9.3715,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte links",
+     "lat": 47.239,
+     "lon": 9.371,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Altmann",
+     "lat": 47.2397,
+     "lon": 9.37194,
+     "z": 2435,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2150,
+     "bis_z": 2290,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/altmann/227281444/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2290,
+     "bis_z": 2435,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/altmann/227281444/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.outdooractive.com/en/climbingspot/crag/altmann/227281444/",
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/507223467"
+   ],
+   "gesucht": [
+    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC",
+    "Altmann Südwand Klettern Westgrat 400 m Ostgrat Güttler Oppe 1911 Schwierigkeit Erstbegehung Kamin",
+    "Säntis Kletterrouten Alpstein Nordwand Westwand Erstbegehung Lisengrat Normalweg"
+   ],
+   "offen": "Nur Name und Grad belegt. Jahr unbekannt."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Schwere Sportrouten aus den 1980er Jahren nicht aufgenommen."
+}
