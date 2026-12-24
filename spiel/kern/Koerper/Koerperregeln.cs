@@ -302,7 +302,7 @@ public sealed partial class Koerperregeln
         bool mit = k.Flasche;
         double reicht = mit ? Atme(k, stunden, true, m) : 0, anteil = reicht / stunden;
         Nimm(k, -(anteil <= 0 ? 0 : anteil * NachtBringt(k, stunden, platz, u, true)) - (anteil >= 1 ? 0 : (1 - anteil) * NachtBringt(k, stunden, platz, u, false)), m);
-        k.SchliefMitFlasche = mit && reicht >= stunden / 2;
+        k.SchliefMitFlasche = anteil;
         k.RastStunden = 0;
         k.Aufputschmittel = 0;
         k.Schmerztabletten = 0;
@@ -329,7 +329,7 @@ public sealed partial class Koerperregeln
         bool mit = k.Flasche;
         double reicht = mit ? Atme(k, 24, true, m) : 0;
         Nimm(k, reicht / 24 * FestsitzenKostet(k, platz, u.Hoehe, true) + (1 - reicht / 24) * FestsitzenKostet(k, platz, u.Hoehe, false), m);
-        k.SchliefMitFlasche = reicht >= 12;
+        k.SchliefMitFlasche = reicht / 24;
         k.RastStunden = 0; k.Aufputschmittel = 0; k.Schmerztabletten = 0;
         Friere(k, 24, platz.Kaelte, u, reicht / 24, m, platz);
         HaeltDurch(k, 24, u.Hoehe, platz.Kaelte, true, m);
@@ -353,7 +353,7 @@ public sealed partial class Koerperregeln
         if (!k.Tot) Krankheiten(k, t, hoch, r, m);
         if (!k.Tot) Heile(k, t, r, m);
         if (!k.Tot && k.FrostUnbemerkt && r.Random() < k.Koennen(Faehigkeit.Ueberleben) * _merktJePunkt) Nachsehen(k, m);
-        k.SchliefMitFlasche = false; k.HoechsterHeute = 0; k.OedemAufgehalten = Math.Max(0, k.OedemAufgehalten - 24); k.BlendStunden = 0; k.KletterStunden = 0; k.Ueber8000 = 0; k.WarErschoepft = false;
+        k.SchliefMitFlasche = 0; k.HoechsterHeute = 0; k.OedemAufgehalten = Math.Max(0, k.OedemAufgehalten - 24); k.BlendStunden = 0; k.KletterStunden = 0; k.Ueber8000 = 0; k.WarErschoepft = false;
     }
 
     /// <summary>So viele Jahre älter machen Dauerschäden den Körper, je 0,3 und höchstens 3 (§ 10.6).</summary>
@@ -366,15 +366,15 @@ public sealed partial class Koerperregeln
     /// <summary>Nur Anpassung, Höhenkrankheit und Auszehrung eines Tages, ohne Würfel. Damit plant man die Tage zum Anpassen (P172, P173).</summary>
     public void TagNurHoehe(Koerper k, double schlaf, double hoch, bool flasche)
     {
-        PasseAn(k, schlaf, hoch, flasche, null);
-        Zehre(k, schlaf, flasche);
+        PasseAn(k, schlaf, hoch, flasche ? 1 : 0, null);
+        Zehre(k, schlaf, flasche ? 1 : 0);
     }
 
     /// <summary>Die Obergrenze der Energie sinkt über 5.500 m und kommt unten zurück (P60). Es zählt, wo man schläft.</summary>
-    private void Zehre(Koerper k, double schlaf, bool flasche)
+    private void Zehre(Koerper k, double schlaf, double anteilFlasche)
     {
         double z = Ab(_zehrAb, _zehr, schlaf) * _zehrKoennen[k.Wer[Faehigkeit.Hoehe]] / 7;
-        if (z > 0) k.Obergrenze = Math.Max(_zehrNie, Math.Min(100, k.Obergrenze - z * k.Merkmale.Auszehrung * (flasche ? _zehrFlasche : 1)));
+        if (z > 0) k.Obergrenze = Math.Max(_zehrNie, Math.Min(100, k.Obergrenze - z * k.Merkmale.Auszehrung * (1 + anteilFlasche * (_zehrFlasche - 1))));
         else k.Obergrenze = Math.Min(100, k.Obergrenze + Ab(_zurueckAb, _zurueck, schlaf) / 7);
         k.Energie = Math.Min(k.Energie, k.Obergrenze);
     }

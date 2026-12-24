@@ -95,7 +95,8 @@ public sealed partial class Koerper
     internal double BlendStunden { get; set; }
     internal double KletterStunden { get; set; }
     internal double Ueber8000 { get; set; }
-    internal bool SchliefMitFlasche { get; set; }
+    /// <summary>Anteil der letzten Nacht mit Sauerstoff aus der Flasche, 0 bis 1.</summary>
+    internal double SchliefMitFlasche { get; set; }
     internal bool WarErschoepft { get; set; }
     /// <summary>Heute nichts gegessen, dann hilft eine Rast weniger.</summary>
     public bool OhneEssen { get; set; }
@@ -150,7 +151,7 @@ public sealed partial class Koerper
         yield return ("blend_h", 0, () => BlendStunden, v => BlendStunden = v);
         yield return ("kletter_h", 0, () => KletterStunden, v => KletterStunden = v);
         yield return ("ueber_8000_h", 0, () => Ueber8000, v => Ueber8000 = v);
-        yield return ("schlief_flasche", 0, () => SchliefMitFlasche ? 1 : 0, v => SchliefMitFlasche = v != 0);
+        yield return ("schlief_flasche", 0, () => SchliefMitFlasche, v => SchliefMitFlasche = v);
         yield return ("erschoepft", 0, () => WarErschoepft ? 1 : 0, v => WarErschoepft = v != 0);
         yield return ("ohne_essen", 0, () => OhneEssen ? 1 : 0, v => OhneEssen = v != 0);
         yield return ("haelt_durch", 0, () => Durchgehalten, v => Durchgehalten = v);

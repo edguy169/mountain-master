@@ -268,6 +268,11 @@ public static class KoerperTests
             if (double.IsNaN(mit.Energie)) { Ist.Wahr(halb.Energie > ohne.Energie && halb.Frost < ohne.Frost, $"{name}: acht Stunden helfen"); continue; }
             Ist.Wahr(mit.Energie > ohne.Energie && mit.Frost < ohne.Frost, $"{name}: eine volle hilft"); Nah((ohne.Frost + mit.Frost) / 2, halb.Frost, 1e-6, $"{name}: halbe Zeit, halber Schutz"); Ist.Wahr(halb.Energie > ohne.Energie && halb.Energie < mit.Energie, $"{name}: halbe Zeit liegt dazwischen");
         }
+        // Auch Höhenkrankheit und Auszehrung am Tag danach: jede Stunde Schlaf mit Sauerstoff zählt, ein Rest für drei Minuten nicht
+        (double Krank, double Grenze) Morgen(double teile, bool sturm) { var k = Neu(5, ("angepasst", 5500)); if (teile > 0) { k.Sauerstoff.Lade(teile); k.Flasche = true; } if (sturm) Regeln.SitzeFest(k, ImZelt, Luft(8000), wuerfel); else Regeln.Schlafe(k, 8, ImZelt, Luft(8000), wuerfel); Regeln.Tagesende(k, new Tageslage(Mai1963, 8000), new Zufall(5)); return (k.Hoehenkrankheit, k.Obergrenze); }
+        var nie = Morgen(0, false); var ganz = Morgen(8, false); Ist.Wahr(ganz.Krank < nie.Krank && ganz.Grenze > nie.Grenze, "mit Flasche geschlafen hilft");
+        for (int h = 0; h <= 8; h++) { var x = Morgen(h, false); Nah(nie.Krank + (ganz.Krank - nie.Krank) * h / 8, x.Krank, 1e-6, $"Höhenkrankheit nach {h} Stunden mit Flasche"); Nah(nie.Grenze + (ganz.Grenze - nie.Grenze) * h / 8, x.Grenze, 1e-6, $"Auszehrung nach {h} Stunden mit Flasche"); }
+        Nah(nie.Krank + (ganz.Krank - nie.Krank) * 12 / 24, Morgen(12, true).Krank, 1e-6, "ein Tag im Sturm, zwölf von 24 Stunden");
         // Zwei Hälften nacheinander sind dasselbe wie am Stück
         var a = Neu(5, ("energie", 40)); a.Sauerstoff.Lade(3); a.Flasche = true; Regeln.Raste(a, 8, ImZelt, kalt, wuerfel); var b = Neu(5, ("energie", 40)); b.Sauerstoff.Lade(3); b.Flasche = true; Regeln.Raste(b, 3, ImZelt, kalt, wuerfel); Regeln.Raste(b, 5, ImZelt, kalt, wuerfel);
         Nah(b.Energie, a.Energie, 1e-9, "am Stück und geteilt gleich"); Nah(b.FrostFuesse, a.FrostFuesse, 1e-9, "auch beim Frieren");

@@ -84,11 +84,11 @@ public sealed partial class Koerperregeln
         return a;
     }
 
-    private void PasseAn(Koerper k, double schlaf, double hoch, bool flasche, List<Koerpermeldung>? m)
+    private void PasseAn(Koerper k, double schlaf, double hoch, double anteilFlasche, List<Koerpermeldung>? m)
     {
         if (!Hat(k, Zustandsart.Durchfall)) k.Anpassung = AnpassungNach(k, schlaf, hoch);        // Mit Durchfall steht sie still (P65)
         var vor = StufeAb(_krankAb, k.Hoehenkrankheit);
-        k.Hoehenkrankheit = Math.Min(100, Math.Max(0, k.Hoehenkrankheit + KrankAenderung(k, schlaf, k.Anpassung, flasche)));
+        k.Hoehenkrankheit = Math.Min(100, Math.Max(0, k.Hoehenkrankheit + (1 - anteilFlasche) * KrankAenderung(k, schlaf, k.Anpassung, false) + anteilFlasche * KrankAenderung(k, schlaf, k.Anpassung, true)));
         var s = StufeAb(_krankAb, k.Hoehenkrankheit);
         if (s > vor) m?.Add(new(k.Wer.Nummer, Koerperereignis.Hoehenkrank, Zustandsart.Hoehenkrankheit, s));
     }
