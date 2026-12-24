@@ -1,0 +1,66 @@
+{
+ "stand": "v448, P68, P69, P98, P118, P123, P140, P169, P174, P176, P178, P182. Alles Startwerte. Was unter annahme steht, hat keine Zahl im Konzept und ist im Bericht zu S3b als Frage genannt",
+ "bauen": {
+  "zelt_stunden": {"flach": 1, "schnee": 2.5, "eis_oder_fels": 4},
+  "hoch_oder_sturm_mal": 1.5,
+  "hoch_ab_m": 7000,
+  "allein_mal": 2,
+  "wieder_aufstellen_mal": 0.5,
+  "flachlegen_stunden_je_zelt": 0.5,
+  "schneehoehle_stunden": {"2": 5, "5": 3, "8": 2},
+  "schneehoehle_ab_cm": 150,
+  "windmauer_stunden": 1,
+  "haengematte": {"stunden": 0.5, "ab_grad": 60},
+  "portaledge": {"stunden": 1, "ab_grad": 70},
+  "schlafplatz_angeschlagen_weniger": 10,
+  "bohrhaken": {"zahl": 2, "stunden": 0.6667},
+  "haken_halten_bis_riss": 2
+ },
+ "schlafplatz_kg": 4, "ration_kg": 1, "material_kg": 4,
+ "huette": {"plaetze": 40, "biwakschachtel": 10, "winterraum": 10},
+ "windschutz": {
+  "meter": 200, "hoehe_m": 15,
+  "schnee_mal": {"Geschuetzt": 1.5, "Normal": 1, "Ausgesetzt": 0.2}
+ },
+ "zelt": {
+  "sturmtag": {"Geschuetzt": 0.05, "Normal": 0.15, "Ausgesetzt": 0.35},
+  "orkantag": {"Geschuetzt": 0.1, "Normal": 0.3, "Ausgesetzt": 0.7},
+  "anderer_tag": 0.003,
+  "schnee_je_stufe_cm": 50,
+  "bewohnt_mal": 0.2, "flach_mal": 0.2,
+  "bessere_zelte": {"ab_jahr": 1980, "mal": 0.7},
+  "ueberleben_hoechstens_weniger": 0.25,
+  "flicken": {"ab_ueberleben": 3, "stunden": 1}
+ },
+ "schnee_auf_lager": {"setzt_sich": 0.5, "tauen": 3, "regen": 6},
+ "finden": {"sichtbar_bis_cm": 50, "stoff_bis_cm": 150, "verloren_ab_cm": 500, "je_punkt_orientierung": 0.05, "hoechstens": 0.45, "stange_mal": 2, "freilegen_stunden": 0.5, "freilegen_tief_stunden": 1, "allein_mal": 2, "hoch_mal": 1.5},
+ "vorraete": {
+  "weht_davon": {"Geschuetzt": 0.01, "Normal": 0.02, "Ausgesetzt": 0.04},
+  "abgedeckt_mal": 0.2, "abdecken_stunden": 0.5, "stange_kg": 0.5,
+  "essen_haelt_tage": {"0": 61, "3000": 730, "5000": 1000000},
+  "flasche_verliert_teile_im_jahr": 1,
+  "seil_schlechter_mal": 0.5
+ },
+ "gletscher_weg_nach_tagen": {"bruch": 365, "firn": 1095},
+ "essen_strecken": 0.5,
+ "planer": {
+  "abstand_stunden": {"Viele": 4, "Normal": 6, "Wenige": 9},
+  "hoechstens_stunden": 9, "reicht_nicht_unter": 0.6, "gipfeltag_stunden": 16,
+  "grosses_lager_ab_wert": 3,
+  "unter": {"leute_hoechstens": 10, "tage": 2},
+  "gross": {"anteil": 0.55, "tage": 15, "kg": 40},
+  "darueber": {"anteil": 0.25, "leute": [2, 6], "tage": 3, "seile_kg": 15, "flaschen": 2},
+  "letztes": {"tage": 3, "kg": 10, "flaschen_je_gipfelmann": 3, "flaschen_helfer": 4, "helfer": 2, "helfer_ab_team": 8},
+  "mehr_lager_wenn_hoechstens_laenger": 0.1, "vorsichtig_hoechstens_laenger": 0.25,
+  "reserve": {"Knapp": 0.1, "Normal": 0.3, "MitSpielraum": 0.5}, "stur_mal": 0.5
+ },
+ "packen": {
+  "stunden_je_100_m_mit_haken": {"1": 6, "2": 10, "3": 15, "4": 37},
+  "frei_gesichert": 2, "ohne_sichern": 0.6, "gehen": 0.25, "steckt": 2, "std_tag": 10, "nacht_draussen_mal": 1.5,
+  "abseilen_ab_fels": 4, "abseilen_ab_grad": 60, "abseilen_m": 40, "haken_preis": 4, "haken_kg": 0.15,
+  "fixseil": {"fels_grad": 45, "eis_grad": 40, "ab_wert": 3, "m": 50, "kg": 4},
+  "steigeisen_grad": 35, "pickel_grad": 25, "eisgeraete_ab": 5, "helm_ab": 3, "wand_grad": 60, "suchgeraet_ab_jahr": 1980, "biwaksack_ab_stunden": 6,
+  "material_preis": {"1963": 125, "1970": 119, "1980": 106, "1990": 94, "2000": 88, "2010": 81, "2020": 75}
+ },
+ "annahme": ["bauen.allein_mal", "bauen.schneehoehle_ab_cm", "bauen.windmauer_stunden", "zelt.ueberleben_hoechstens_weniger gleichmäßig bis Überleben 10", "windschutz.hoehe_m auch fürs Abfallen", "vorraete.essen_haelt_tage (2 Monate sind 61 Tage)"]
+}

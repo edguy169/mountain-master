@@ -218,6 +218,12 @@ public sealed partial class Koerperregeln
         HaeltDurch(k, s.Stunden, s.HoeheBis, Kaelteort.Unterwegs, false, m);
     }
 
+    /// <summary>
+    /// Arbeit im Lager wie Zelt aufstellen, Schneehöhle graben oder freilegen. Annahme: Eine Stunde kostet so viel wie eine Stunde auf gutem Weg, und man bewegt sich dabei.
+    /// </summary>
+    public void Arbeite(Koerper k, double stunden, in Umgebung u, Zufall r, List<Koerpermeldung>? m = null) =>
+        Bewege(k, new Bewegung.Stueck { Kletterer = k.Wer.Nummer, Tag = u.Tag, Uhr = 0, Stunden = stunden, FeldVon = -1, FeldBis = -1, HoeheVon = u.Hoehe, HoeheBis = u.Hoehe, Art = Bewegung.Stueckart.Gehen }, u, r, m);
+
     /// <summary>Atmet aus der Flasche und gibt, wie viele Stunden es gereicht hat. Ist alles leer, geht es ohne weiter.</summary>
     private static double Atme(Koerper k, double stunden, bool imSchlaf, List<Koerpermeldung>? m)
     {
@@ -271,7 +277,7 @@ public sealed partial class Koerperregeln
     /// <summary>Was so viele Stunden Schlaf an diesem Platz bringen. Acht Stunden sind eine ganze Nacht, mehr bringt nichts dazu.</summary>
     public double NachtBringt(Koerper k, double stunden, in Rastplatz platz, in Umgebung u, bool flasche)
     {
-        double voll = _platz[(int)platz.Art], v = voll * ErholungInDerHoehe(u.Hoehe, flasche);
+        double voll = Math.Max(0, _platz[(int)platz.Art] - platz.Weniger), v = voll * ErholungInDerHoehe(u.Hoehe, flasche);
         double wieZelt = _platz[(int)Platzart.Zelt];
         if (v < wieZelt) v = Math.Max(0, wieZelt - (wieZelt - v) * k.Merkmale.Schlaf);
         v = Math.Min(v, voll);

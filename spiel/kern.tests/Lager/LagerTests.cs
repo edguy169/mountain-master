@@ -1,0 +1,237 @@
+using System.Diagnostics;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Welt;
+using MountainMaster.Tests.Welt;
+using static MountainMaster.Tests.KoerperHilfe;
+
+namespace MountainMaster.Tests;
+
+/// <summary>S3.6: Zelt, Biwak, Hängematte, Lager bauen und im Sturm verlieren, was wo liegt, Planer und Packliste. Feste Lagen wie im Konzept.</summary>
+public static class LagerTests
+{
+    private static Lagerregeln L => KletterHilfe.Kern.Lagerregeln;
+    private static Lagerplaner P => KletterHilfe.Kern.Lagerplaner;
+
+    private static WeltAmBerg Welt(int jahr, long saat, string gegend = Ort.Eiger) => new(JahrTests.Daten, Probenhilfe.Gelaende(gegend), jahr, saat);
+    private static Lagerbuch Buch(WeltAmBerg w) => new(w, L, .04);
+
+    // ---- Bauen und schlafen --------------------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Wo_man_was_aufbauen_kann()
+    {
+        List<Bauplatz> M(int lager, double steil, bool firn = false, bool eis = false, bool fels = false, int risse = 1, double schnee = 0) => L.Moeglich(lager, steil, firn, eis, fels, risse, schnee);
+        Bauplatz? Hat(List<Bauplatz> l, Unterkunft u) => l.Any(x => x.Was == u) ? l.First(x => x.Was == u) : null;
+        Ist.Wahr(Hat(M(3, 5, true), Unterkunft.Zelt) is { Mehrere: true, Stufe: false, Stunden: 1 }, "guter Platz auf Firn, mehrere Zelte, 1 Stunde"); Ist.Wahr(Hat(M(2, 10, true), Unterkunft.Zelt) is { Mehrere: false, Stufe: false }, "enger Platz, ein kleines Zelt");
+        Ist.Wahr(Hat(M(0, 45, true), Unterkunft.Zelt) is { Stufe: true, Stunden: 2.5 }, "im steilen Schnee gräbt man eine Stufe, 2,5 Stunden"); Ist.Wahr(Hat(M(0, 50, eis: true), Unterkunft.Zelt) is { Stufe: true, Stunden: 4 }, "im steilen Eis 4 Stunden"); Ist.Wahr(Hat(M(1, 40, fels: true), Unterkunft.Zelt) is null, "auf einer schrägen Platte geht kein Zelt");
+        Ist.Wahr(Hat(M(0, 45, true), Unterkunft.Schneehoehle) is not null && Hat(M(0, 45, eis: true), Unterkunft.Schneehoehle) is null, "Schneehöhle nur mit genug Schnee");
+        Ist.Wahr(Hat(M(0, 59, fels: true), Unterkunft.Haengematte) is null && Hat(M(0, 60, fels: true), Unterkunft.Haengematte) is { Stunden: .5, Bohrhaken: 0 }, "Hängematte ab 60 Grad, 30 Minuten"); Ist.Wahr(Hat(M(0, 69, fels: true), Unterkunft.Portaledge) is null && Hat(M(0, 70, fels: true), Unterkunft.Portaledge) is { Stunden: 1 }, "Portaledge ab 70 Grad, 1 Stunde");
+        var glatt = Hat(M(0, 80, fels: true, risse: 3), Unterkunft.Haengematte)!.Value; Ist.Gleich(2, glatt.Bohrhaken, "wo keine Haken halten, zwei Bohrhaken"); Nah(.5 + 80 / 60.0, glatt.Stunden, .001, "je 40 Minuten"); Ist.Gleich(0, L.Moeglich(0, 80, false, false, true, 3, 0, true).First(x => x.Was == Unterkunft.Haengematte).Bohrhaken, "sie bleiben stecken und helfen allen danach");
+        Ist.Wahr(Hat(M(0, 45, fels: true), Unterkunft.Biwaksack) is { Liegen: false } && Hat(M(1, 45, fels: true), Unterkunft.Biwaksack) is { Liegen: true }, "Biwaksack überall, liegen ab ein paar flachen Metern");
+        var zelt = Hat(M(3, 5, true), Unterkunft.Zelt)!.Value; Nah(1.5, L.Baustunden(zelt, 2, 7100, false), 1e-9, "über 7.000 m anderthalbmal"); Nah(1.5, L.Baustunden(zelt, 2, 7100, true), 1e-9, "im Sturm auch, aber nicht doppelt"); Nah(2, L.Baustunden(zelt, 1, 5000, false), 1e-9, "allein doppelt so lang"); Nah(.5, L.Baustunden(zelt, 2, 5000, false, 5, true), 1e-9, "flachgelegt steht es halb so schnell");
+        foreach (var (u, h) in new[] { (2, 5), (5, 3), (8, 2) }) Nah(h, L.Baustunden(Hat(M(0, 45, true), Unterkunft.Schneehoehle)!.Value, 1, 5000, false, u), 1e-9, $"Schneehöhle mit Überleben {u}");
+        Ist.Gleich(40, L.Huettenplaetze(null, false, false), "Hütte ohne Angabe"); Ist.Gleich(10, L.Huettenplaetze(null, true, false), "Biwakschachtel"); Ist.Gleich(10, L.Huettenplaetze(120, false, true), "im Winter nur der kleine Raum");
+    }
+
+    [Pruefung]
+    public static void Eine_Nacht_in_der_Wand()
+    {
+        (double Energie, double Frost) Nacht(Unterkunft u, bool sack = true, Schlafsack s = Schlafsack.Gut, bool sturm = false, Geraetezustand z = Geraetezustand.Gut, bool kunst = false)
+        {
+            var (platz, nass) = L.Nacht(u, sack, s, sturm, false, z, kunstfaser: kunst); var k = Neu(5, ("energie", 40));
+            Regeln.Schlafe(k, 8, platz, Luft(3000, sturm ? -35 : -5, nass: nass), new Zufall(1)); return (k.Energie - 40, k.FrostFuesse);
+        }
+        foreach (var (u, e) in new[] { (Unterkunft.ImSeil, 10), (Unterkunft.Biwaksack, 25), (Unterkunft.OhneSchutz, 25), (Unterkunft.Windmauer, 30), (Unterkunft.Haengematte, 30), (Unterkunft.Portaledge, 40), (Unterkunft.PortaledgeSturm, 40), (Unterkunft.Schneehoehle, 40), (Unterkunft.Zelt, 40), (Unterkunft.Huette, 60) }) Nah(e, Nacht(u).Energie, 1e-9, $"Energie, {u}");
+        Nah(20, Nacht(Unterkunft.Haengematte, z: Geraetezustand.Angeschlagen).Energie, 1e-9, "angeschlagen 10 weniger"); Nah(30, Nacht(Unterkunft.Zelt, z: Geraetezustand.Kaputt).Energie, 1e-9, "die Reste zählen wie eine Windmauer"); Nah(20, Nacht(Unterkunft.Zelt, s: Schlafsack.Keiner).Energie, 1e-9, "ohne Schlafsack nur die Hälfte");
+        double matte = Nacht(Unterkunft.Haengematte, sturm: true).Frost, sack = Nacht(Unterkunft.Biwaksack, sturm: true).Frost, offen = Nacht(Unterkunft.OhneSchutz, false, sturm: true).Frost;
+        Nah(48, sack, 1e-9, "Biwaksack im Sturm, eine Zeile wärmer"); Nah(96, matte, 1e-9, "in der Hängematte völlig durchnässt, die Kälte zählt doppelt"); Nah(72, offen, 1e-9, "ohne Schutz"); Nah(0, Nacht(Unterkunft.PortaledgeSturm, sturm: true).Frost, 1e-9, "das Sturmzelt schützt wie ein Zelt"); Nah(48, Nacht(Unterkunft.Haengematte, sturm: true, kunst: true).Frost, 1e-9, "Kunstfaser macht Nässe nichts aus");
+        Nah(72, Nacht(Unterkunft.Biwaksack, sturm: true, z: Geraetezustand.Angeschlagen).Frost, 1e-9, "ein angeschlagener Biwaksack hilft im Sturm nicht"); Nah(48, Nacht(Unterkunft.Zelt, sturm: true, z: Geraetezustand.Kaputt).Frost, 1e-9, "die Reste vom Zelt wie ein Biwaksack");
+        var voll = L.Nacht(Unterkunft.Huette, false, Schlafsack.Gut, false, false, huetteVoll: true).Platz; Nah(40, Regeln.NachtBringt(Neu(5), 8, voll, Luft(3000), false), 1e-9, "auf dem Hüttenboden wie im Zelt");
+    }
+
+    // ---- Verlassene Lager ----------------------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Verlassene_Zelte_gehen_so_schnell_kaputt_wie_im_Konzept()
+    {
+        // Hochlager in einer guten Zeit, rund drei Sturmtage in zwei Wochen, ohne Schnee
+        (int Tage, int[] G, int[] N, int[] A)[] soll = { (7, new[] { 90, 10, 0 }, new[] { 76, 21, 3 }, new[] { 54, 35, 11 }), (28, new[] { 46, 39, 15 }, new[] { 32, 38, 31 }, new[] { 8, 22, 70 }), (56, new[] { 5, 32, 63 }, new[] { 5, 17, 78 }, new[] { 1, 3, 96 }) };
+        var r = new Zufall(3); const int n = 20000;
+        int[] Lauf(Windschutz s, int tage, bool flach = false)
+        {
+            var z = new int[3];
+            for (int i = 0; i < n; i++) { int zu = 0; for (int t = 0; t < tage && zu < 2; t++) if (r.Random() < L.ZeltSchlechter(s, r.Random() < 3 / 14.0 ? Windstufe.Sturm : Windstufe.Leicht, 1963, flach, false)) zu++; z[zu]++; }
+            return z.Select(x => (int)Math.Round(100.0 * x / n)).ToArray();
+        }
+        foreach (var (tage, g, no, a) in soll)
+            foreach (var (s, k) in new[] { (Windschutz.Geschuetzt, g), (Windschutz.Normal, no), (Windschutz.Ausgesetzt, a) })
+            {
+                var x = Lauf(s, tage); Console.WriteLine($"       {s,-10} nach {tage / 7} Wochen gut, angeschlagen, kaputt {string.Join(", ", x)} % (Konzept {string.Join(", ", k)}, dort mit Schneelast)");
+                if (s != Windschutz.Geschuetzt && tage < 50 || tage == 7) for (int i = 0; i < 3; i++) Nah(k[i], x[i], 8, $"{s} nach {tage} Tagen");
+            }
+        foreach (var (s, k) in new[] { (Windschutz.Geschuetzt, 92), (Windschutz.Normal, 81), (Windschutz.Ausgesetzt, 62) }) Nah(k, Lauf(s, 28, true)[0], 5, $"flachgelegt nach 4 Wochen noch gut, {s}");
+        Nah(.35 / 5, L.ZeltSchlechter(Windschutz.Ausgesetzt, Windstufe.Sturm, 1963, false, true), 1e-9, "bewohnt ein Fünftel"); Nah(.35 / 5 * .75, L.ZeltSchlechter(Windschutz.Ausgesetzt, Windstufe.Sturm, 1963, false, true, 10), 1e-9, "mit Überleben 10 ein Viertel weniger"); Nah(.7 * .7, L.ZeltSchlechter(Windschutz.Ausgesetzt, Windstufe.Orkan, 1980, false, false), 1e-9, "ab 1980 halten sie besser"); Nah(.003, L.ZeltSchlechter(Windschutz.Ausgesetzt, Windstufe.Kraeftig, 1963, false, false), 1e-9, "jeder andere Tag");
+        // K2 im Januar 2021: eine Woche Sturm an einem ausgesetzten Platz, 82 % zerstört. Das Konzept rechnet mit 35 % je Tag
+        int kaputt = 0; for (int i = 0; i < n; i++) { int zu = 0; for (int t = 0; t < 7; t++) if (r.Random() < .35) zu++; if (zu >= 2) kaputt++; } Nah(77, 100.0 * kaputt / n, 6, "eine Woche Sturm wie am K2");
+    }
+
+    [Pruefung]
+    public static void Finden_und_Freilegen()
+    {
+        Nah(1, L.FindenJeStunde(50, 5, false, false), 0, "bis 50 cm sieht man es sofort"); Nah(1, L.FindenJeStunde(150, 5, false, false), 0, "bis 150 cm Stangen oder Stoff"); Nah(0, L.FindenJeStunde(200, 5, false, false), 0, "tiefer sucht nur, wer den Platz kennt"); Nah(.25, L.FindenJeStunde(200, 5, true, false), 1e-9, "5 % je Punkt Orientierung"); Nah(.45, L.FindenJeStunde(200, 10, true, false), 1e-9, "höchstens 45 %"); Nah(.5, L.FindenJeStunde(200, 5, true, true), 1e-9, "mit Stange doppelt so oft"); Nah(0, L.FindenJeStunde(501, 10, true, true), 0, "über 5 Meter gar nicht mehr");
+        Nah(1, L.FreilegenStunden(40, 2, 2, 5000), 1e-9, "30 Minuten je Zelt"); Nah(1, L.FreilegenStunden(120, 2, 2, 5000), 1e-9, "1 Stunde"); Nah(3, L.FreilegenStunden(300, 2, 2, 5000), 1e-9, "1 Stunde je Meter"); Nah(9, L.FreilegenStunden(300, 2, 1, 7500), 1e-9, "allein doppelt, über 7.000 m anderthalbmal"); Ist.Wahr(double.IsInfinity(L.FreilegenStunden(600, 1, 4, 5000)), "über 5 Meter verloren");
+        Nah(61, L.EssenHaelt(2000), 0, "Essen unten 2 Monate"); Nah(730, L.EssenHaelt(4000), 0, "ab 3.000 m 2 Jahre"); Ist.Wahr(L.EssenHaelt(5100) > 36500, "über 5.000 m nie"); Nah(1, L.RationJeTag(8, 2, 3), 0, "es reicht bis einen Tag nach dem Ende"); Nah(.5, L.RationJeTag(7, 2, 3), 0, "sonst halbe Rationen"); Nah(0, L.RationJeTag(0, 2, 3), 0, "nichts mehr da");
+    }
+
+    [Pruefung]
+    public static void Ein_Lager_am_Eiger_im_echten_Wetter()
+    {
+        var w = Welt(1966, 5); var g = w.Gelaende; var tag = new DateOnly(1966, 2, 20);
+        var plaetze = Enumerable.Range(0, g.N).Where(f => g.Lager[f] >= 2 && g.Z[f] > 3000).Take(4000).ToArray();
+        var a = Buch(w); var b = Buch(w);
+        Console.WriteLine("       Plätze am Eiger ab 3.000 m: " + string.Join(", ", plaetze.GroupBy(a.Schutz).OrderBy(x => x.Key).Select(x => $"{x.Key} {100 * x.Count() / plaetze.Length} %")));
+        foreach (Windschutz s in Enum.GetValues<Windschutz>()) Ist.Wahr(plaetze.Any(f => a.Schutz(f) == s), $"{s} kommt vor");
+        Ist.Wahr(Enumerable.Range(0, g.N).Where(f => g.Grat[f] != 0).Take(50).All(f => a.Schutz(f) == Windschutz.Ausgesetzt), "Gratfelder sind ausgesetzt");
+        var probe = Enum.GetValues<Windschutz>().SelectMany(s => plaetze.Where(f => a.Schutz(f) == s).Take(4)).ToArray();
+        foreach (var x in new[] { a, b }) foreach (int f in probe) { var l = x.Baue(f, 1, tag, 3); x.LegeAb(l, new Vorraete { Rationen = 20, Material = 5, Fixseile = 10, Medizin = 2, Flaschen = { 16, 7 } }, tag); }
+        // Auf einmal oder Tag für Tag, dasselbe Ergebnis
+        for (int d = 1; d <= 70; d++) a.HoleNach(tag.AddDays(d)); b.HoleNach(tag.AddDays(70));
+        Ist.Gleich(a.Speichern().ToJsonString(), b.Speichern().ToJsonString(), "nachgeholt kommt dasselbe heraus wie Tag für Tag");
+        var c = Buch(w); c.Laden(JsonNode.Parse(b.Speichern().ToJsonString())!.AsObject()); a.HoleNach(tag.AddDays(200)); c.HoleNach(tag.AddDays(200)); Ist.Gleich(a.Speichern().ToJsonString(), c.Speichern().ToJsonString(), "nach dem Laden geht es genauso weiter");
+        double Kaputt(Windschutz s) => b.Alle.Where(l => b.Schutz(l.Feld) == s).SelectMany(l => l.Zelte).Average(z => (int)z);
+        Console.WriteLine($"       Nach 10 Wochen Winter, Stufen schlechter im Schnitt: geschützt {Kaputt(Windschutz.Geschuetzt):0.0}, normal {Kaputt(Windschutz.Normal):0.0}, ausgesetzt {Kaputt(Windschutz.Ausgesetzt):0.0}. Schnee darauf {b.Alle.Min(l => l.SchneeCm):0} bis {b.Alle.Max(l => l.SchneeCm):0} cm");
+        int sturm = Enumerable.Range(0, 70).Count(d => w.Wetter.Tag(w.Zone, 3450, tag.AddDays(d)).Any(x => x.Wind >= Windstufe.Sturm)); Console.WriteLine($"       Sturmtage in dieser Zeit: {sturm}");
+        foreach (var (m, name) in new[] { (1, "Januar"), (5, "Mai"), (8, "August") }) Console.WriteLine($"       Sturmtage am Eiger auf 3.450 m im {name}, im Schnitt von 20 Jahren: {Enumerable.Range(1963, 20).Average(j => Enumerable.Range(1, 30).Count(d => w.Wetter.Tag(w.Zone, 3450, new DateOnly(j, m, d)).Any(x => x.Wind >= Windstufe.Sturm))):0.0}, am Everest auf 7.900 m {Enumerable.Range(1963, 20).Average(j => Enumerable.Range(1, 30).Count(d => w.Wetter.Tag("KHUMBU_MAHALANGUR_HIMAL", 7900, new DateOnly(j, m, d)).Any(x => x.Wind >= Windstufe.Sturm))):0.0}");
+        Ist.Wahr(b.Alle.All(l => Math.Abs(l.Vorrat.Flaschen[0] - (16 - 70 / 365.0)) < 1e-9), "eine volle Flasche verliert im Jahr ein Teil");
+        Ist.Wahr(b.Alle.All(l => l.Vorrat.Rationen <= 20 && (l.BrauchbareZelte == 0 || l.Vorrat.Rationen == 20)), "unter einem heilen Zelt weht nichts davon");
+        // Bewohnt räumt jemand den Schnee weg
+        var e = Buch(w); var voll = e.Baue(probe[0], 1, tag, 3); var leer = e.Baue(probe[0], 1, tag, 3); e.ZiehEin(voll, tag, new[] { Neu(Mensch(5, ueberleben: 8)) }); e.HoleNach(tag.AddDays(30));
+        Nah(0, voll.SchneeCm, 0, "bewohnt liegt kein Schnee darauf"); Ist.Wahr(leer.SchneeCm > 0, "verlassen schon"); Ist.Wahr(voll.KenntPlatz.Contains(1), "wer da war, kennt den Platz");
+        // Lawine
+        var weg = e.Zerstoere(new[] { probe[0] }, tag.AddDays(30)); Ist.Gleich(2, weg.Count, "beide Lager getroffen"); Ist.Wahr(voll.Weg && voll.Zelte.Count == 0 && voll.Vorrat.Leer, "das Lager ist ganz weg");
+        // Flicken
+        var f1 = e.Baue(probe[1], 1, tag, 40); e.HoleNach(tag.AddDays(35)); int an = Enumerable.Range(0, 40).FirstOrDefault(i => f1.Zelte[i] == Geraetezustand.Angeschlagen, -1);
+        if (an >= 0) { Ist.Wahr(!e.Flicke(f1, an, 2), "Flicken erst ab Überleben 3"); Ist.Wahr(e.Flicke(f1, an, 3) && f1.Zelte[an] == Geraetezustand.Gut, "dann ist es wieder gut"); }
+        int ka = Enumerable.Range(0, 40).FirstOrDefault(i => f1.Zelte[i] == Geraetezustand.Kaputt, -1); if (ka >= 0) Ist.Wahr(!e.Flicke(f1, ka, 10), "Kaputtes ist am Berg nicht zu reparieren");
+    }
+
+    [Pruefung]
+    public static void Auf_dem_Gletscher_ist_ein_Lager_irgendwann_verloren()
+    {
+        var w = Welt(1966, 5); var g = w.Gelaende; var tag = new DateOnly(1966, 7, 1); var e = Buch(w);
+        int bruch = Array.IndexOf(g.Bausteine.ToArray(), "Gletscherbruch"), firn = Array.IndexOf(g.Boeden.ToArray(), "Firn");
+        Lager Setze(Func<int, bool> so) { for (int f = 0; f < g.N; f++) if (so(f)) { var l = e.Baue(f, 1, tag, 0); e.LegeAb(l, new Vorraete { Material = 5, Flaschen = { 16 } }, tag); return l; } throw new PruefungFehlt("kein Feld"); }
+        var a = Setze(f => g.Baustein[f] == bruch); var b = Setze(f => g.Gletscher[f] != 0 && g.Boden[f] == firn && g.Baustein[f] != bruch); var c = Setze(f => g.Gletscher[f] == 0 && g.Fels[f] > 0 && g.Z[f] > 3000);
+        e.HoleNach(tag.AddDays(300)); Ist.Wahr(!a.Weg, "nach zehn Monaten ist alles noch da"); e.HoleNach(tag.AddDays(370)); Ist.Wahr(a.Weg && !b.Weg, "im Eisbruch nach einem Jahr weg"); e.HoleNach(tag.AddDays(1100)); Ist.Wahr(b.Weg && !c.Weg, "auf dem Firngletscher nach drei Jahren, auf Fels bleiben die Reste"); Nah(16 - 1100 / 365.0, c.Vorrat.Flaschen[0], .001, "die Flasche hat drei Teile verloren");
+    }
+
+    [Pruefung]
+    public static void Vorraete_nehmen_und_ablegen()
+    {
+        var v = new Vorraete { Rationen = 10, Medizin = 3, Material = 4, Fixseile = 6, FixseileAngeschlagen = 2, Flaschen = { 5, 16, 9 } };
+        Nah(10 + 16 + 24 + 18, v.Kg(L, 6, 4), 1e-9, "Gewicht"); var n = v.Nimm(4, 1, 10, 5, 2);
+        Nah(4, n.Rationen, 0, "Essen"); Nah(4, n.Material, 0, "mehr als da ist geht nicht"); Nah(1, n.FixseileAngeschlagen, 0, "zuerst die guten Seile"); Ist.Folge(new[] { 16.0, 9 }, n.Flaschen, "die vollsten Flaschen"); Ist.Folge(new[] { 5.0 }, v.Flaschen, "die leerste bleibt"); v.Lege(n); Nah(68, v.Kg(L, 6, 4), 1e-9, "wieder abgelegt fehlt nichts");
+        // Südsattel: vier Schlafplätze und drei Tage Essen für vier Leute sind 28 kg, mit acht Flaschen 76
+        var s = new Vorraete { Material = 4, Rationen = 12 }; Nah(28, s.Kg(L, 6, 4), 1e-9, "Beispiel Südsattel"); for (int i = 0; i < 8; i++) s.Flaschen.Add(16); Nah(76, s.Kg(L, 6, 4), 1e-9, "mit acht Flaschen");
+    }
+
+    // ---- Planer --------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Wie in verfahren/spiel/lagerplan/planer.py: alle 50 m ein guter Platz, außer in den gesperrten Stücken.</summary>
+    private static List<double> Lager(double basis, double gipfel, double wert, double gelaende, bool flasche, Lagerzahl zahl, params (double Von, double Bis)[] kein)
+    {
+        var hoehen = new List<double> { basis }; for (double h = basis + 50; h < gipfel - 50; h += 50) hoehen.Add(h);
+        var plaetze = hoehen.Select(h => new Platzangebot(0, h, kein.Any(k => h > k.Von && h < k.Bis) ? 0 : 3, true, true)).ToList();
+        double Zeit(double a, double b, double last, bool o2) { double t = 0; for (int i = 0; i < 20; i++) t += EverestTests.Stunden(wert, a + (b - a) * i / 20, a + (b - a) * (i + 1) / 20, 0, o2) / (b < a ? 5 / 3.0 / 1.67 : 1); return t * gelaende * last * 1.15; }
+        var l = P.WaehleLager(plaetze, (a, b) => Zeit(hoehen[a], hoehen[b], 1.17, false), a => Zeit(hoehen[a], gipfel, 1, flasche) + Zeit(gipfel, hoehen[a], 1, flasche), zahl)!;
+        return l.Select(x => hoehen[x.Platz]).ToList();
+    }
+
+    [Pruefung]
+    public static void Der_Planer_sucht_die_Lager_aus()
+    {
+        // Die Vorlage kennt die Regel mit den 60 % nicht. Mit Tempo 3 und 7 läge am Everest der beste Platz mit 6.700 m zu tief, deshalb geht es hier gleich über 7.200 m, und ein Lager fällt weg
+        (string Name, double B, double G, double Ge, bool O2, (double, double)[] Kein, (double W, double[] Soll)[] L)[] berge =
+        {
+            ("Everest", 5300, 8850, 1.3, true, new[] { (5500.0, 5950.0), (6700, 7200) }, new[] { (3.0, new double[] { 5950, 6500, 7200, 7550, 7850, 8100, 8300 }), (5, new double[] { 6150, 6700, 7300, 7750, 8100 }), (7, new double[] { 6350, 7450, 7950 }), (9, new double[] { 6550, 7400 }) }),
+            ("Nanga Parbat", 4250, 8125, 1.4, false, Array.Empty<(double, double)>(), new[] { (3.0, new double[] { 5000, 5650, 6200, 6700, 7100, 7450, 7750 }), (5, new double[] { 5250, 6050, 6700, 7250 }), (9, new double[] { 5700, 6750 }) }),
+            ("7.000er", 4600, 7200, 1.3, false, Array.Empty<(double, double)>(), new[] { (5.0, new double[] { 5600, 6400 }), (7, new double[] { 5800 }), (9, Array.Empty<double>()) }),
+            ("Mont Blanc ab Tal", 1000, 4808, 1.1, false, Array.Empty<(double, double)>(), new[] { (5.0, new double[] { 2600 }), (9, Array.Empty<double>()) }),
+            ("Viertausender ab Hütte", 2900, 4200, 1.6, false, Array.Empty<(double, double)>(), new[] { (3.0, Array.Empty<double>()), (5, Array.Empty<double>()) }),
+        };
+        foreach (var (name, b, g, ge, o2, kein, liste) in berge) foreach (var (w, soll) in liste)
+        {
+            var ist = Lager(b, g, w, ge, o2, Lagerzahl.Normal, kein); Console.WriteLine($"       {name}, Tempo {w}: {string.Join(", ", ist)} (erwartet {string.Join(", ", soll)})");
+            Ist.Gleich(soll.Length, ist.Count, $"{name}, Zahl der Lager mit Tempo {w}"); for (int i = 0; i < soll.Length; i++) Nah(soll[i], ist[i], 50, $"{name}, Lager {i + 1}");
+        }
+        int Zahl(Lagerzahl z) => Lager(4250, 8125, 5, 1.4, false, z).Count; Ist.Wahr(Zahl(Lagerzahl.Viele) > Zahl(Lagerzahl.Normal) && Zahl(Lagerzahl.Normal) > Zahl(Lagerzahl.Wenige), "viele, normal und wenige Lager");
+        // Kein guter Platz: ein enger oder eine Stufe, sonst geht es nicht. Einen Lawinenhang nimmt er nie
+        Platzangebot[] eng = { new(0, 4000, 3, true), new(1, 4500, 2, true), new(2, 5000, 3, false), new(3, 5200, 0, true) };
+        var e = P.WaehleLager(eng, (a, c) => (c - a) * 2, a => a == 0 ? 20 : 10)!; Ist.Gleich(new Geplant(1, 2, true), e[0], "der enge Platz, nicht der Lawinenhang"); Ist.Wahr(P.WaehleLager(new[] { eng[0], eng[2] }, (a, c) => 2, a => 20) is null, "ohne sicheren Platz kein Plan");
+        // Der beste gute Platz liegt zu tief, dann darf die Etappe neun Stunden dauern
+        Platzangebot[] tief = { new(0, 4000, 3, true), new(1, 4200, 3, true), new(2, 5000, 1, true), new(3, 5300, 3, true) };
+        Ist.Gleich(3, P.WaehleLager(tief, (a, c) => a == 0 ? new[] { 0, 1.5, 6, 8.5 }[c] : 3, a => a == 0 ? 20 : 10)![0].Platz, "bis neun Stunden zum guten Platz");
+        // Welcher Plan (P174), Zahlen aus der Tabelle für den Everest
+        (int, double)[] vier = { (3, 60), (4, 62), (5, 80), (6, 101), (8, 132) }, gross = { (3, 43), (4, 37), (5, 35), (6, 38), (8, 42) };
+        Ist.Gleich(4, vier[P.WaehlePlan(vier, Reserve.Normal)].Item1, "zu viert vier Lager"); Ist.Gleich(6, gross[P.WaehlePlan(gross, Reserve.Normal)].Item1, "ein großes Team nimmt mehr"); Ist.Gleich(3, gross[P.WaehlePlan(gross, Reserve.Knapp)].Item1, "Mutige gleich wenige"); Ist.Gleich(8, gross[P.WaehlePlan(gross, Reserve.MitSpielraum)].Item1, "Vorsichtige lassen sich Zeit");
+    }
+
+    [Pruefung]
+    public static void Was_in_den_Lagern_liegen_muss()
+    {
+        // Vier Lager am Everest 1963, 12 Kletterer und 20 Hochträger, zwei Gipfelgruppen zu zweit, noch ohne Reserve
+        var b = P.Bedarf(4, 1, 32, 2, 4, true, 0, 6);
+        Ist.Gleich(10, b[0].Leute, "unter dem großen Lager höchstens 10"); Nah(60, b[0].Kg, 1e-9, "Zelte und je zwei Tage"); Ist.Gleich(18, b[1].Leute, "großes Lager, 55 % des Teams"); Nah(18 * 19 + 40, b[1].Kg, 1e-9, "je 15 Tage und 40 kg Seile");
+        Ist.Gleich(6, b[2].Leute, "darüber ein Viertel, höchstens 6"); Nah(6 * 7 + 15 + 12, b[2].Kg, 1e-9, "je drei Tage, Seile und zwei Flaschen"); Ist.Gleich(4, b[3].Leute, "letztes Lager, Gipfelgruppe und Helfer"); Nah(4 * 7 + 10 + (4 * 3 + 4) * 6, b[3].Kg, 1e-9, "mit drei Flaschen je Gipfelmann und vier für die Helfer");
+        Nah(b[1].Kg + b[2].Kg + b[3].Kg, b[0].Durch, 1e-9, "durch das unterste muss alles hindurch"); Nah(b[0].Kg * 1.3, P.Bedarf(4, 1, 32, 2, 4, true, .3, 6)[0].Kg, 1e-9, "die Reserve gilt für alles gleich"); Nah(0, P.Bedarf(4, 1, 32, 2, 4, false, 0, 6).Sum(x => x.Flaschen), 0, "ohne Flaschen keine");
+        // Zwei Gipfelleute und zwei Helfer am Everest: 21 Flaschen, knapp 18, mit Spielraum 25 (P176)
+        double steigen = (16.4 * 16 - 8 * 8) / 3; Ist.Folge(new[] { 18, 21, 25 }, new[] { Reserve.Knapp, Reserve.Normal, Reserve.MitSpielraum }.Select(r => P.Flaschen(steigen, 8, P.ReserveAnteil(r))).ToList(), "Flaschen");
+        Nah(.15, P.ReserveAnteil(Reserve.Normal, true), 1e-9, "Sture rechnen mit der halben Reserve"); Nah(Math.Exp(.35), P.Irrtum(2, 1), 1e-9, "mit Führung 2 bis 35 % daneben"); Nah(1 / Math.Exp(.03), P.Irrtum(10, -1), 1e-9, "mit 10 nur 3 %"); Nah(8, P.Rationen(2, 3, .3), 1e-9, "zwei Leute, drei Tage, normale Reserve");
+        Platzangebot[] pl = { new(0, 5300, 3, true), new(1, 6000, 3, true), new(2, 6400, 3, true, Steil: true), new(3, 7300, 2, true), new(4, 7900, 3, true) }; Ist.Gleich(1, P.GrossesLager(new Geplant[] { new(1, 5, false), new(2, 5, false), new(3, 6, true), new(4, 5, false) }, pl), "das letzte gute, bevor es steil wird");
+    }
+
+    [Pruefung]
+    public static void Packliste_fuer_echte_Wege_und_verteilt_auf_die_Rucksaecke()
+    {
+        var packen = P.Packliste; var g = Probenhilfe.Gelaende(Ort.Yosemite); Packfeld[] Weg(string n) => LagerProbe.Kette(g, g.Routen.First(r => r.Name == n)); var ab = Weg("East Ledges");
+        var nose = packen.Baue(Weg("The Nose"), ab, new[] { (7.0, 4.0), (7, 4) }, 1963); Nah(962, nose.Preis, 1e-9, "The Nose 1963 zu zweit"); Nah(22, nose.Kg, .5, "Gewicht");
+        var fix = packen.Baue(Weg("The Nose"), ab, Enumerable.Repeat((7.0, 4.0), 4).ToArray(), 1963, Stil.Selbststaendig); Nah(4662, fix.Preis, 1e-9, "zu viert mit Fixseilen"); Ist.Gleich(22, fix[Packliste.Fixseil]!.Menge, "22 Stück");
+        var solo = packen.Baue(Weg("Freerider"), ab, new[] { (10.0, 4.0) }, 2017, Stil.AlleinOhneSeil); Nah(127, solo.Preis, 1e-9, "Freerider allein ohne Seil");
+        double essen = P.Rationen(2, nose.Naechte + 1, .3); var last = packen.Verteile(nose, essen, 1, new[] { 20.0, 14 }, out double bleibt); Nah(nose.Kg + essen, last.Sum() + bleibt, .15, "nichts geht verloren"); Ist.Wahr(last[0] > last[1], "der Stärkere trägt mehr"); Nah(last[0] / 20, last[1] / 14, .12, "im Verhältnis zur Kraft gleich viel"); Nah(0, bleibt, 1e-9, "alles passt hinein");
+        packen.Verteile(nose, 60, 1, new[] { 20.0, 14 }, out bleibt); Ist.Wahr(bleibt > 0, "was nicht mehr hineinpasst, bleibt da");
+        // Am echten Weg mit dem Gelände des Eigers: Westflanke im Sommer braucht Pickel, die Nordwand mehr
+        var u = BewegungUnterwegs(); var ge = u.Rechnung.G; Packergebnis Pack(string route, Stil s = Stil.Alpinstil) { var w = MountainMaster.Kern.Bewegung.Weg.Ueber(ge, ge.Route(route)!.Felder, u.Regeln); var f = Packliste.Felder(w, u.Rechnung, new DateOnly(1966, 8, 1)); return packen.Baue(f, f.Reverse().ToArray(), new[] { (6.0, 6.0), (6, 6) }, 1966, s); }
+        var west = Pack("ROUTE_EIGER_WEST_FLANK"); var nord = Pack(ge.Routen.First(r => r.Ziel.Contains("EIGER") && r.Name.Contains("Heckmair")).Id);
+        Console.WriteLine($"       Eiger 1966 zu zweit: Westflanke {west.Stunden:0} h, {west.Naechte} Nächte, {west.Kg:0.0} kg. Heckmair-Route {nord.Stunden:0} h, {nord.Naechte} Nächte, {nord.Kg:0.0} kg");
+        Ist.Wahr(west["pickel"] is not null && west["helm"] is not null, "Pickel und Helm an der Westflanke"); Ist.Wahr(nord["seil"] is not null && nord["steigeisen"] is not null && nord["felssicherung"] is not null && nord.Naechte > west.Naechte, "die Nordwand braucht Seil, Eisen, Haken und Nächte");
+    }
+    private static Unterwegs BewegungUnterwegs() => Unterwegs.Baue(JahrTests.Daten, Welt(1966, 5));
+
+    // ---- Spielstand, Tempo, Dateien ------------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Lager_im_Spielstand_und_Tempo()
+    {
+        var kern = KletterHilfe.Neu(5); kern.Betrete(Ort.Eiger); kern.BaueWelt(1966, 5); var g = kern.Gelaende!; var tag = new DateOnly(1966, 2, 1);
+        Teams.Mitkletterer(kern.Anlage, kern.Kartei, kern.Wuerfel, 100); var felder = Enumerable.Range(0, g.N).Where(f => g.Lager[f] >= 2 && g.Z[f] > 2800).Where((_, i) => i % 50 == 0).Take(50).ToArray();
+        kern.Lagerbuch.Baue(felder[0], 1, tag, 1); kern.Lagerbuch.HoleNach(tag.AddDays(60));            // warm laufen, das Wetter ist dann gerechnet
+        long gelesen = Dateizugriff.Gelesen, geschrieben = Dateizugriff.Geschrieben;
+        double Miss(int lager)
+        {
+            double beste = double.MaxValue;
+            for (int i = 0; i < 3; i++) { var b = new Lagerbuch(kern.Welt!, kern.Lagerregeln, .04); foreach (int f in felder.Take(lager)) b.LegeAb(b.Baue(f, 1, tag, 3), new Vorraete { Rationen = 20, Fixseile = 5, Flaschen = { 16 } }, tag); var u = Stopwatch.StartNew(); b.HoleNach(tag.AddDays(30)); beste = Math.Min(beste, u.Elapsed.TotalSeconds / 30); }
+            return beste;
+        }
+        Miss(50); double a = Miss(1), c = Miss(10), d = Miss(50); Console.WriteLine($"       Ein Tag für die Lager: 1 Lager (2 Leute) {a * 1000:0.000} ms, 10 Lager (20 Leute) {c * 1000:0.000} ms, 50 Lager (100 Leute) {d * 1000:0.000} ms");
+        Ist.Wahr(d < c * 5 * 1.8 + .0005, "die Zeit wächst nur mit der Zahl der Lager"); Ist.Wahr(d < .05, "50 Lager unter 0,05 s"); Ist.Gleich(gelesen, Dateizugriff.Gelesen, "keine Datei gelesen"); Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "keine Datei geschrieben");
+        var l = kern.Lagerbuch.Baue(felder[1], 7, tag, 2, new[] { 3, 4 }); kern.Lagerbuch.LegeAb(l, new Vorraete { Rationen = 12.5, Medizin = 2, Flaschen = { 16, 4.5 } }, tag); l.Stange = true; kern.Lagerbuch.ZiehEin(l, tag.AddDays(3), new[] { kern.Koerper(5) });
+        var stand = JsonNode.Parse(kern.Speicherstand().Stand.ToJsonString())!.AsObject(); var neu = KletterHilfe.Neu(1); neu.Uebernehme(Spielstand.Von(kern.Wuerfel, stand));
+        Ist.Gleich(kern.Lagerbuch.Speichern().ToJsonString(), neu.Lagerbuch.Speichern().ToJsonString(), "alle Lager sind nach dem Laden wieder da"); Ist.Folge(new[] { 3, 4, 5 }, neu.Lagerbuch[l.Nr].KenntPlatz.ToList(), "und wer den Platz kennt");
+        kern.Lagerbuch.HoleNach(tag.AddDays(90)); neu.Lagerbuch.HoleNach(tag.AddDays(90)); Ist.Gleich(kern.Lagerbuch.Speichern().ToJsonString(), neu.Lagerbuch.Speichern().ToJsonString(), "und es geht genauso weiter");
+        int vor = kern.Lagerbuch.Speichern().ToJsonString().Length; kern.Lagerbuch.HoleNach(tag.AddDays(400)); Ist.Wahr(kern.Lagerbuch.Speichern().ToJsonString().Length < vor * 1.3, "der Spielstand wächst nicht mit den Tagen");
+        stand["lager"]!["liste"]![0]!["feld"] = 99999999; Ist.Wirft<SpielstandException>(() => neu.Uebernehme(Spielstand.Von(kern.Wuerfel, stand)), "ein kaputter Eintrag wird gemeldet"); stand.Remove("lager"); neu.Uebernehme(Spielstand.Von(kern.Wuerfel, stand)); Ist.Gleich(0, neu.Lagerbuch.Alle.Count, "ein älterer Spielstand hat keine Lager");
+        foreach (string k in Enum.GetValues<Unterkunft>().Select(Lagertexte.Schluessel).Concat(Enum.GetValues<Windschutz>().Select(Lagertexte.Schluessel)).Concat(Enum.GetValues<Geraetezustand>().Select(Lagertexte.Schluessel)).Concat(Enum.GetValues<Lagerzahl>().Select(Lagertexte.Schluessel)).Concat(Enum.GetValues<Reserve>().Select(Lagertexte.Schluessel))) Ist.Wahr(kern.Texte.Gibt(k), "Text fehlt: " + k);
+    }
+}

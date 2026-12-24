@@ -93,6 +93,7 @@ public sealed partial class Spielkern : IDisposable
         SpeichereKoerper(stand);
         SpeichereWelt(stand);
         SpeichereBewegung(stand);
+        SpeichereLager(stand);
         SpeichereSeiten(stand);
         return Spielstand.Von(Wuerfel, stand);
     }
@@ -102,6 +103,7 @@ public sealed partial class Spielkern : IDisposable
         var wuerfel = s.WuerfelWiederherstellen();
         LadeWelt(s.Stand);
         LadeBewegung(s.Stand);
+        LadeLager(s.Stand);
         LadeKletterer(s.Stand);
         LadeKoerper(s.Stand);
         LadeSeiten(s.Stand);

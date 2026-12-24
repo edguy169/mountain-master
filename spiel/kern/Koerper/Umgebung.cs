@@ -20,7 +20,8 @@ public enum Platzart : byte { ImSeil, OhneSchutz, Windmauer, Haengematte, Schnee
 public enum Schlafsack : byte { Gut, Angeschlagen, Keiner }
 
 /// <summary>Wo und womit jemand rastet oder schläft.</summary>
-public readonly record struct Rastplatz(Platzart Art, bool Biwaksack = false, Schlafsack Schlafsack = Schlafsack.Gut)
+/// <param name="Weniger">So viel Energie bringt die Nacht weniger, weil der Schlafplatz in der Wand angeschlagen ist.</param>
+public readonly record struct Rastplatz(Platzart Art, bool Biwaksack = false, Schlafsack Schlafsack = Schlafsack.Gut, double Weniger = 0)
 {
     /// <summary>Welche Spalte der Kältetabellen gilt.</summary>
     public Kaelteort Kaelte => Art switch
