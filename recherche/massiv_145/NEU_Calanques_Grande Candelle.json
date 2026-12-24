@@ -1,0 +1,1324 @@
+{
+ "ziel": "NEU_Calanques_Grande Candelle",
+ "name": "Grande Candelle",
+ "hoehe": 454,
+ "lat": 43.21236,
+ "lon": 5.46602,
+ "gestein": [
+  {
+   "was": "ganzer Turm",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://api.camptocamp.org/routes/56211"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Grande Candelle",
+   "lat": 43.2125,
+   "lon": 5.46611,
+   "z": 454,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://api.camptocamp.org/waypoints/39782",
+   "bemerkung": "camptocamp nennt 465 m, die Liste 454 m."
+  },
+  {
+   "art": "markant",
+   "name": "Col de la Candelle",
+   "lat": 43.2127,
+   "lon": 5.46491,
+   "z": 390,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://api.camptocamp.org/routes/57563"
+  }
+ ],
+ "bemerkung_orte": "Zustieg von Luminy, etwa 1 bis 1,5 Stunden.",
+ "bemerkung_fehlend": "Erfasst sind 10 Routen. Nicht erfasst sind zum Beispiel Coriolis, Super Centrale, Corniches David und Couloir Suspendu.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_CANDELLE_ARETE_DE_MARSEILLE",
+   "name": "Arête de Marseille",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "erstbegeher": [
+    "J. Laurent",
+    "H. Paillon",
+    "M. Paillon",
+    "E. Wyss"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "6a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Arête de Marseille",
+     "lat": 43.2125,
+     "lon": 5.46521,
+     "z": 264,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Arête de Marseille",
+     "lat": 43.2125,
+     "lon": 5.46566,
+     "z": 359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Polierte erste Länge zum ersten Turm",
+     "von_z": 264,
+     "bis_z": 294,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+    },
+    {
+     "name": "Spreizschritt über die Lücke, der Engelssprung",
+     "von_z": 294,
+     "bis_z": 325,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+    },
+    {
+     "name": "Grat in mehreren Längen",
+     "von_z": 325,
+     "bis_z": 414,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+    },
+    {
+     "name": "Kurze senkrechte Stufe",
+     "von_z": 414,
+     "bis_z": 424,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+    },
+    {
+     "name": "Leichter Ausstieg",
+     "von_z": 424,
+     "bis_z": 454,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+   ],
+   "offen": "Westpfeiler. Der zugehörige Eintrag bei camptocamp ließ sich nicht öffnen. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html Arête de Marseille",
+    "Grande Candelle Calanques histoire première ascension Arête de Marseille 1927 voies"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_ARETE_DE_CASSIS",
+   "name": "Arête de Cassis",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "erstbegeher": [
+    "Gisèle Albert",
+    "Georges Albert"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5c",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Arête de Cassis",
+     "lat": 43.2124,
+     "lon": 5.46771,
+     "z": 169,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Arête de Cassis",
+     "lat": 43.21245,
+     "lon": 5.46691,
+     "z": 311,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach links oben und in eine Verschneidung",
+     "von_z": 169,
+     "bis_z": 226,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Rampe und Grat mit Quergang",
+     "von_z": 226,
+     "bis_z": 340,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Kamin und Pfeiler",
+     "von_z": 340,
+     "bis_z": 391,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Oberer Grat mit drei Stufen",
+     "von_z": 391,
+     "bis_z": 454,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/57563"
+   ],
+   "offen": "Ostpfeiler, Höhenmeter der Kletterei laut Quelle. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/57563 Arête de Cassis"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_CHEMINEE_BOUISSON",
+   "name": "Cheminée Bouisson",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": [
+    "Joseph Bouisson",
+    "Eugène Daflon",
+    "Roger Duchier"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "6a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "kamin",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Cheminée Bouisson",
+     "lat": 43.2119,
+     "lon": 5.46581,
+     "z": 334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Cheminée Bouisson",
+     "lat": 43.2122,
+     "lon": 5.46596,
+     "z": 394,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linie links des alten Risses zum Band",
+     "von_z": 334,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/56211"
+    },
+    {
+     "name": "Quergang und Riss zum großen Kamin",
+     "von_z": 370,
+     "bis_z": 412,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/56211"
+    },
+    {
+     "name": "Enger Kamin, innen geklettert",
+     "von_z": 412,
+     "bis_z": 444,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/56211"
+    },
+    {
+     "name": "Kurzer Grat zum Gipfelplateau",
+     "von_z": 444,
+     "bis_z": 454,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/56211"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/56211"
+   ],
+   "offen": "Südwand. Die erste Länge wurde wegen einer geschützten Pflanze verlegt. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/56211 Cheminée Bouisson"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_LA_CENTRALE",
+   "name": "La Centrale",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "erstbegeher": [
+    "Georges Livanos",
+    "Gaston Rébuffat"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "6c (6a+ mit A0)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg La Centrale",
+     "lat": 43.2118,
+     "lon": 5.46601,
+     "z": 304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte La Centrale",
+     "lat": 43.21215,
+     "lon": 5.46606,
+     "z": 379,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gerade Platte unter orangen Überhängen",
+     "von_z": 304,
+     "bis_z": 334,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/58006"
+    },
+    {
+     "name": "Riss und großes Loch zum Band",
+     "von_z": 334,
+     "bis_z": 364,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/58006"
+    },
+    {
+     "name": "Überhang und Schuppenriss",
+     "von_z": 364,
+     "bis_z": 394,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/58006"
+    },
+    {
+     "name": "Riss, Felsbrücke und Quergang nach links",
+     "von_z": 394,
+     "bis_z": 424,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/58006"
+    },
+    {
+     "name": "Kurze schwere Verschneidung",
+     "von_z": 424,
+     "bis_z": 454,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/58006"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/58006"
+   ],
+   "offen": "Die spanische und französische Fassung nennen für die letzte Länge verschiedene Grade. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/58006 La Centrale"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_LA_SUZON",
+   "name": "La Suzon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "erstbegeher": [
+    "Suzanne Dijon",
+    "Georges Livanos"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "6b",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg La Suzon",
+     "lat": 43.2131,
+     "lon": 5.46601,
+     "z": 304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte La Suzon",
+     "lat": 43.2128,
+     "lon": 5.46606,
+     "z": 379,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Platte nach links oben",
+     "von_z": 304,
+     "bis_z": 349,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/385292"
+    },
+    {
+     "name": "Quergang, Fingerriss und steile Platte",
+     "von_z": 349,
+     "bis_z": 386,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/385292"
+    },
+    {
+     "name": "Kraftvoller Schuppenriss",
+     "von_z": 386,
+     "bis_z": 424,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/385292"
+    },
+    {
+     "name": "Letzte Länge der Arête de Marseille",
+     "von_z": 424,
+     "bis_z": 454,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/385292"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/385292"
+   ],
+   "offen": "Nordwand, Einstieg im Couloir du Candellon. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/385292 La Suzon"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_LE_CAC",
+   "name": "Le CAC",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Robert Gabriel",
+    "Georges Livanos",
+    "Roger Poulet"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "6a+",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Le CAC",
+     "lat": 43.2119,
+     "lon": 5.46641,
+     "z": 354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Le CAC",
+     "lat": 43.2122,
+     "lon": 5.46626,
+     "z": 404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breite bewachsene Verschneidung zum Band",
+     "von_z": 354,
+     "bis_z": 379,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57188"
+    },
+    {
+     "name": "Hauptriss mit kompaktem Bauch",
+     "von_z": 379,
+     "bis_z": 409,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57188"
+    },
+    {
+     "name": "Breiter Riss zum Grat",
+     "von_z": 409,
+     "bis_z": 454,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 93,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57188"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/57188"
+   ],
+   "offen": "Südwand, endet am Grat neben dem Gipfel. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/57188 Le CAC"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_ARMATA_CALANCA",
+   "name": "Armata Calanca",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Pierre Clarac",
+    "Stéphane Wyns"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Armata Calanca",
+     "lat": 43.2116,
+     "lon": 5.46681,
+     "z": 134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Armata Calanca",
+     "lat": 43.21205,
+     "lon": 5.46646,
+     "z": 294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 134,
+     "bis_z": 278,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/55694"
+    },
+    {
+     "name": "Ecke, Schuppe und Platte",
+     "von_z": 278,
+     "bis_z": 374,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/55694"
+    },
+    {
+     "name": "Riss, dünne Wand und schwerste Länge",
+     "von_z": 374,
+     "bis_z": 454,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/55694"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/55694"
+   ],
+   "offen": "Die ersten drei Längen sind in der Quelle nicht beschrieben. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/55694 Armata Calanca"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_DIRECTE_BOUISSON",
+   "name": "Directe Bouisson",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": [
+    "G. Bernard",
+    "H. Guigliarelli"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b+",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "platte",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Directe Bouisson",
+     "lat": 43.2118,
+     "lon": 5.46571,
+     "z": 354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Directe Bouisson",
+     "lat": 43.21215,
+     "lon": 5.46591,
+     "z": 404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwere Platte rechts des Kamins",
+     "von_z": 354,
+     "bis_z": 379,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/758864"
+    },
+    {
+     "name": "Zum gemeinsamen Stand",
+     "von_z": 379,
+     "bis_z": 409,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/758864"
+    },
+    {
+     "name": "Hakenlänge und Ausstieg",
+     "von_z": 409,
+     "bis_z": 454,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 98,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/758864"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/758864"
+   ],
+   "offen": "Längen der Abschnitte nicht belegt. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/758864 Directe Bouisson"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_MIKADO",
+   "name": "Mikado",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mikado",
+     "lat": 43.2129,
+     "lon": 5.46641,
+     "z": 394,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mikado",
+     "lat": 43.2127,
+     "lon": 5.46626,
+     "z": 424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Längen in der Nordwand",
+     "von_z": 394,
+     "bis_z": 454,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/938540"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/938540"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt, 1996 eingerichtet. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/938540 Mikado"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CANDELLE_PILIER_BALAFRE",
+   "name": "Pilier Balafré",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a+",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pilier Balafré",
+     "lat": 43.2128,
+     "lon": 5.46571,
+     "z": 394,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Pilier Balafré",
+     "lat": 43.21265,
+     "lon": 5.46591,
+     "z": 424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anhaltend schwere erste Länge",
+     "von_z": 394,
+     "bis_z": 429,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/938531"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 429,
+     "bis_z": 454,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/938531"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/938531"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen an der Wand sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/938531 Pilier Balafré"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CANDELLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Arête de Cassis)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1940,
+   "erstbegeher": [
+    "Gisèle Albert",
+    "Georges Albert"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5c",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Arête de Cassis",
+     "lat": 43.2124,
+     "lon": 5.46771,
+     "z": 169,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Arête de Cassis",
+     "lat": 43.21245,
+     "lon": 5.46691,
+     "z": 311,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach links oben und in eine Verschneidung",
+     "von_z": 169,
+     "bis_z": 226,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Rampe und Grat mit Quergang",
+     "von_z": 226,
+     "bis_z": 340,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Kamin und Pfeiler",
+     "von_z": 340,
+     "bis_z": 391,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Oberer Grat mit drei Stufen",
+     "von_z": 391,
+     "bis_z": 454,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/57563"
+   ],
+   "offen": "Gleiche Linie wie die Arête de Cassis.",
+   "gesucht": [],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_CANDELLE_ARETE_DE_CASSIS"
+  },
+  {
+   "id": "MM_NEU_CANDELLE_ABSTIEG",
+   "name": "Abstieg über die Nordseite mit Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3a",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Col de la Candelle",
+     "lat": 43.2127,
+     "lon": 5.46491,
+     "z": 390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Abseilstelle",
+     "lat": 43.21275,
+     "lon": 5.46591,
+     "z": 424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grande Candelle",
+     "lat": 43.2125,
+     "lon": 5.46611,
+     "z": 454,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zum Sattel",
+     "von_z": 390,
+     "bis_z": 424,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    },
+    {
+     "name": "Abseilstelle, etwa 30 m",
+     "von_z": 424,
+     "bis_z": 454,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/57563"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://api.camptocamp.org/routes/57563",
+    "https://planetmountain.com/en/routes/arete-de-marseille-la-candelle.html"
+   ],
+   "offen": "Verlauf geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  }
+ ]
+}
