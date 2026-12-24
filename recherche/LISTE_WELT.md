@@ -1215,7 +1215,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 255.1 Altai, Khüiten Peak (1 Ziele, 2 Einträge)
 
-- [ ] Khüiten Peak (4374 m), 2, `recherche/massiv_203/OBJ_CENTRAL_ASIA_ALTAI_KHUITEN_PEAK.json`
+- [x] Khüiten Peak (4374 m), 2, `recherche/massiv_203/OBJ_CENTRAL_ASIA_ALTAI_KHUITEN_PEAK.json`
 
 ### Stück 254.1 Altai, Belukha (1 Ziele, 3 Einträge)
 

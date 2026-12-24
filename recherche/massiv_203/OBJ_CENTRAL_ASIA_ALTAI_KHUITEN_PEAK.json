@@ -1,0 +1,1030 @@
+{
+ "ziel": "OBJ_CENTRAL_ASIA_ALTAI_KHUITEN_PEAK",
+ "name": "Khüiten",
+ "hoehe": 4374,
+ "lat": 49.14972,
+ "lon": 87.82583,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Potanin-Gletscher",
+   "lat": 49.15419,
+   "lon": 87.91372,
+   "z": 3100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Potanin-Gletscher",
+   "lat": 49.155,
+   "lon": 87.8538,
+   "z": 3600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Nordsattel",
+   "lat": 49.15608,
+   "lon": 87.82676,
+   "z": 3940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mount-kh-iten/933720"
+  },
+  {
+   "art": "gipfel",
+   "name": "Khüiten",
+   "lat": 49.14972,
+   "lon": 87.82583,
+   "z": 4374,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kh%C3%BCiten_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KHITEN_PEAK_POTANIN_GLACIER_ROUTE",
+   "name": "Potanin-Gletscher, Nordsattel und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Mongolische Bergsteiger (nach Alpine Ascents mit dem Russen Pieskariow), Weg der Erstbesteigung nicht beschrieben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Potanin-Moräne (3100 m)",
+     "lat": 49.15417,
+     "lon": 87.91361,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscher (3600 m)",
+     "lat": 49.155,
+     "lon": 87.85361,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": 49.15611,
+     "lon": 87.82667,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 49.15111,
+     "lon": 87.82472,
+     "z": 4188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Potanin-Gletscher",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Um große Spalten zum Sattel",
+     "von_z": 3600,
+     "bis_z": 3940,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    },
+    {
+     "name": "Nordgrat, 35 bis 45 Grad",
+     "von_z": 3940,
+     "bis_z": 4188,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4188,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/mount-kh-iten/933720",
+    "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/",
+    "https://www.alpineascents.com/climbs/mongolia-trek-climb/",
+    "https://en.wikipedia.org/wiki/Kh%C3%BCiten_Peak"
+   ],
+   "offen": "Die Erstbesteigung ist strittig, genannt werden 1956, 1963 und 1967. Höhe wird mit 4374 und 4356 m angegeben. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/mount-kh-iten/933720 (Nordgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/ (Winterbegehung)",
+    "Khüiten Peak 4374 Tavan Bogd first ascent 1956 route northwest ridge Potanin glacier"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KHITEN_PEAK_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Gruppe um Hywel Lloyd ging nahe dieser Linie (Erstbegeher unbekannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Potanin-Moräne (3100 m)",
+     "lat": 49.15417,
+     "lon": 87.91361,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscher (3600 m)",
+     "lat": 49.155,
+     "lon": 87.85361,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Nordwestgrat",
+     "lat": 49.15667,
+     "lon": 87.81417,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 49.15194,
+     "lon": 87.815,
+     "z": 4067,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Potanin-Gletscher",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "In den Nordkessel an Eistürmen vorbei",
+     "von_z": 3600,
+     "bis_z": 4020,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Grat",
+     "von_z": 4020,
+     "bis_z": 4067,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    },
+    {
+     "name": "Steiles Eis zum Gipfel",
+     "von_z": 4067,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mount-kh-iten/933720",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+   ],
+   "offen": "Offener gegenüber Gefahren von oben als der Nordgrat. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf (2008)",
+    "Seite geöffnet https://summitpost.org/mount-kh-iten/933720 (Nordwestgrat)",
+    "Khüiten Peak 4374 Tavan Bogd first ascent 1956 route northwest ridge Potanin glacier"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KHUITEN_NORTHEAST_RIDGE",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Potanin-Moräne (3100 m)",
+     "lat": 49.15417,
+     "lon": 87.91361,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscher (3600 m)",
+     "lat": 49.155,
+     "lon": 87.85361,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft am Grat",
+     "lat": 49.15389,
+     "lon": 87.83639,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 49.15306,
+     "lon": 87.83,
+     "z": 4129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 3600,
+     "bis_z": 3760,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Steiler Hang mit Triebschnee",
+     "von_z": 3760,
+     "bis_z": 4129,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4129,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+   ],
+   "offen": "Nach dem Alpine Journal der übliche Grat, 2008 nur im Abstieg begangen. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf (Nordostgrat)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KHUITEN_EAST_RIDGE_1992",
+   "name": "Ostgrat (Briten 1992)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Steve Berry mit britischer Gruppe, 29. Juli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Potanin-Moräne (3100 m)",
+     "lat": 49.15417,
+     "lon": 87.91361,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Ostgrat",
+     "lat": 49.145,
+     "lon": 87.84861,
+     "z": 3808,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe",
+     "lat": 49.14639,
+     "lon": 87.83667,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 3100,
+     "bis_z": 3808,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-92-10.pdf"
+    },
+    {
+     "name": "Stark überwechteter Grat",
+     "von_z": 3808,
+     "bis_z": 4050,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-92-10.pdf"
+    },
+    {
+     "name": "Steile Stufe und Gipfelgrat",
+     "von_z": 4050,
+     "bis_z": 4374,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-92-10.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-92-10.pdf"
+   ],
+   "offen": "Der Höhenmesser zeigte 4190 m, ob der Hauptgipfel erreicht wurde, ist unsicher. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-92-10.pdf (1992)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KHUITEN_SOUTH_RIDGE_1992",
+   "name": "Südgrat (1992)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "E. Webster, J. Freeman-Atwood, L. Griffin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 49.13806,
+     "lon": 87.815,
+     "z": 3924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Grat",
+     "lat": 49.14389,
+     "lon": 87.815,
+     "z": 4274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 49.14694,
+     "lon": 87.82,
+     "z": 4288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südgrat",
+     "von_z": 3924,
+     "bis_z": 4274,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpineascents.com/climbs/mongolia-trek-climb/"
+    },
+    {
+     "name": "Waagrechter Grat",
+     "von_z": 4274,
+     "bis_z": 4288,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpineascents.com/climbs/mongolia-trek-climb/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4288,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineascents.com/climbs/mongolia-trek-climb/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpineascents.com/climbs/mongolia-trek-climb/"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpineascents.com/climbs/mongolia-trek-climb/ (Chronik)",
+    "Huiten first winter ascent 1998 southeast ridge AAJ 2003 Mongolia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KHUITEN_SOUTHEAST_RIDGE",
+   "name": "Südostgrat (erste Winterbegehung 1998)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Unbekannt (erste Winterbegehung)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 49.14083,
+     "lon": 87.85556,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": 49.13806,
+     "lon": 87.835,
+     "z": 4035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 49.14389,
+     "lon": 87.835,
+     "z": 4190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Anstieg zum Grat",
+     "von_z": 3640,
+     "bis_z": 4035,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 4035,
+     "bis_z": 4190,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4190,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+   ],
+   "offen": "Nur Grat und Winterbegehung 1998 belegt, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/ (Winter 1998)",
+    "Friendship Peak 友谊峰 4374 Chinese side ascent route Kanas; Khüiten southeast ridge first winter ascent 1998 AAJ 2003",
+    "Huiten first winter ascent 1998 southeast ridge AAJ 2003 Mongolia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KHUITEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Potanin-Gletscher und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Üblicher Weg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Potanin-Moräne (3100 m)",
+     "lat": 49.15417,
+     "lon": 87.91361,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscher (3600 m)",
+     "lat": 49.155,
+     "lon": 87.85361,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": 49.15611,
+     "lon": 87.82667,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 49.15111,
+     "lon": 87.82472,
+     "z": 4188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Potanin-Gletscher",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Um große Spalten zum Sattel",
+     "von_z": 3600,
+     "bis_z": 3940,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    },
+    {
+     "name": "Nordgrat, 35 bis 45 Grad",
+     "von_z": 3940,
+     "bis_z": 4188,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4188,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mount-kh-iten/933720",
+    "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+   ],
+   "offen": "Vom Basislager bei gutem Gletscher an einem langen Tag möglich.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/mount-kh-iten/933720 (üblicher Weg)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_KHITEN_PEAK_POTANIN_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KHUITEN_ABSTIEG",
+   "name": "Abstieg über Nordgrat und Potanin-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager an der Potanin-Moräne (3100 m)",
+     "lat": 49.15417,
+     "lon": 87.91361,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscher (3600 m)",
+     "lat": 49.155,
+     "lon": 87.85361,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": 49.15611,
+     "lon": 87.82667,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 49.15111,
+     "lon": 87.82472,
+     "z": 4188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Khüiten",
+     "lat": 49.14972,
+     "lon": 87.82583,
+     "z": 4374,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf"
+    },
+    {
+     "name": "Vom Sattel hinab",
+     "von_z": 3600,
+     "bis_z": 3940,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    },
+    {
+     "name": "Nordgrat abklettern",
+     "von_z": 3940,
+     "bis_z": 4188,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+    },
+    {
+     "name": "Gipfelgrat zurück",
+     "von_z": 4188,
+     "bis_z": 4374,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kh-iten/933720"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mount-kh-iten/933720",
+    "https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/"
+   ],
+   "offen": "Im Winter 2006 dauerte der Abstieg zum Basislager 5 Stunden.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/ (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
