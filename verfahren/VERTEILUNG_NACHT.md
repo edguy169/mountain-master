@@ -45,7 +45,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 
 ## Liste A, Vulkane in Süd- und Mittelamerika
 
-- [ ] 109.1 Ecuadorian Andes, Chimborazo, 219 km²
+- [x] 109.1 Ecuadorian Andes, Chimborazo, 219 km²
 - [ ] 111.1 Ecuadorian Andes, Antisana, 113 km²
 - [ ] 112.1 Ecuadorian Andes, Cayambe, 113 km²
 - [ ] 113.1 Ecuadorian Andes, El Altar - El Obispo, 113 km², Gipfel weit weg: El Altar - El Obispo 2,6 km
