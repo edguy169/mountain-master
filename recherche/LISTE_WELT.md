@@ -157,7 +157,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 107.1 Garhwal Himalaya, Panchachuli II (1 Ziele, 1 Einträge)
 
-- [ ] Panchachuli II (6904 m), 1, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_PANCHACHULI_II.json`
+- [x] Panchachuli II (6904 m), 1, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_PANCHACHULI_II.json`
 
 ### Stück 106.1 Nanda Devi und Kumaon (8 Ziele, 28 Einträge)
 
