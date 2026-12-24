@@ -1,0 +1,248 @@
+{
+ "nr": 14,
+ "name": "Alaska Range, Denali",
+ "ordner": "massiv_14_denali",
+ "stueck": "10.1",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32605,
+ "res": 10,
+ "hoehen": "usa",
+ "hoehen_name": "USGS 3DEP Alaska (IfSAR 5 m), gerechnet auf 10 m",
+ "rgi": 1,
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 203,
+ "baumgrenze": 800,
+ "schneegrenze": 1900,
+ "schnee_ab": 1200,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Denali",
+   "lat": 63.0695,
+   "lon": -151.0074,
+   "z": 6190,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI",
+   "suche_m": 250
+  },
+  {
+   "name": "Denali North Peak",
+   "lat": 63.09756,
+   "lon": -151.00646,
+   "z": 5934,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI_NORTH_PEAK",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Foraker",
+   "lat": 62.96083,
+   "lon": -151.39806,
+   "z": 5304,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_FORAKER",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Hunter",
+   "lat": 62.95083,
+   "lon": -151.08944,
+   "z": 4442,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTER",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Silverthrone",
+   "lat": 63.11581,
+   "lon": -150.67631,
+   "z": 4029,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_SILVERTHRONE",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Crosson",
+   "lat": 63.00841,
+   "lon": -151.27669,
+   "z": 3883,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Huntington",
+   "lat": 62.96722,
+   "lon": -150.89861,
+   "z": 3731,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTINGTON",
+   "suche_m": 250
+  },
+  {
+   "name": "Moose's Tooth",
+   "lat": 62.96917,
+   "lon": -150.61333,
+   "z": 3150,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOOSE_S_TOOTH",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Dickey",
+   "lat": 62.94611,
+   "lon": -150.72083,
+   "z": 2909,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DICKEY",
+   "suche_m": 250
+  },
+  {
+   "name": "Mount Barrill",
+   "lat": 62.96667,
+   "lon": -150.72139,
+   "z": 2332,
+   "id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_BARRILL",
+   "suche_m": 250
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "grob_rand": [
+  0.15,
+  0.3,
+  0.12,
+  0.3
+ ],
+ "einheit_klein_km2": 60,
+ "einheit_gross_km2": 260,
+ "lager_ohne_wert": 2,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (IfSAR Alaska)",
+  "Höhen in Lücken: ArcticDEM v4.1 (Polar Geospatial Center, DigitalGlobe/Maxar) und Copernicus DEM GLO-30 © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory 6.2 (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege und Namen: © OpenStreetMap-Mitwirkende"
+ ],
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "wege_bis_z": 1500,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "bild_tage": {
+  "2019-07-07": [
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2019/7/S2A_5VNK_20190707_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2019/7/S2A_5VNK_20190707_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2019/7/S2A_5VPK_20190707_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2019/7/S2A_5VPK_20190707_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2019/7/S2A_6VUQ_20190707_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2019/7/S2A_6VUQ_20190707_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2019/7/S2A_5VNL_20190707_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2019/7/S2A_5VNL_20190707_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2019/7/S2A_6VUR_20190707_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2019/7/S2A_6VUR_20190707_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2019/7/S2A_5VPL_20190707_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2019/7/S2A_5VPL_20190707_0_L2A/"
+  ],
+  "2019-07-05": [
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2019/7/S2B_5VNK_20190705_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2019/7/S2B_5VNK_20190705_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2019/7/S2B_5VPK_20190705_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2019/7/S2B_5VPK_20190705_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2019/7/S2B_6VUQ_20190705_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2019/7/S2B_6VUQ_20190705_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2019/7/S2B_5VNL_20190705_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2019/7/S2B_5VNL_20190705_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2019/7/S2B_6VUR_20190705_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2019/7/S2B_6VUR_20190705_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2019/7/S2B_5VPL_20190705_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2019/7/S2B_5VPL_20190705_0_L2A/"
+  ],
+  "2023-07-21": [
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2023/7/S2B_5VNK_20230721_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2023/7/S2B_5VPK_20230721_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2023/7/S2B_6VUQ_20230721_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2023/7/S2B_5VNL_20230721_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2023/7/S2B_6VUR_20230721_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2023/7/S2B_5VPL_20230721_0_L2A/"
+  ],
+  "2021-07-16": [
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2021/7/S2A_5VNK_20210716_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2021/7/S2A_5VNK_20210716_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2021/7/S2A_5VPK_20210716_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2021/7/S2A_5VPK_20210716_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2021/7/S2A_6VUQ_20210716_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2021/7/S2A_6VUQ_20210716_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2021/7/S2A_5VNL_20210716_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2021/7/S2A_5VNL_20210716_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2021/7/S2A_6VUR_20210716_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2021/7/S2A_6VUR_20210716_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2021/7/S2A_5VPL_20210716_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2021/7/S2A_5VPL_20210716_0_L2A/"
+  ],
+  "2019-08-11": [
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2019/8/S2B_5VNK_20190811_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NK/2019/8/S2B_5VNK_20190811_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2019/8/S2B_5VPK_20190811_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PK/2019/8/S2B_5VPK_20190811_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2019/8/S2B_6VUQ_20190811_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UQ/2019/8/S2B_6VUQ_20190811_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2019/8/S2B_5VNL_20190811_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/NL/2019/8/S2B_5VNL_20190811_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2019/8/S2B_6VUR_20190811_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/6/V/UR/2019/8/S2B_6VUR_20190811_1_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2019/8/S2B_5VPL_20190811_0_L2A/",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/5/V/PL/2019/8/S2B_5VPL_20190811_1_L2A/"
+  ]
+ },
+ "usgs_vorrang": [
+  [
+   62.96917,
+   -150.61333,
+   2500
+  ],
+  [
+   62.96667,
+   -150.72139,
+   1200
+  ]
+ ],
+ "einheiten_gruppen": [
+  [
+   "Denali",
+   "Denali North Peak"
+  ],
+  [
+   "Mount Foraker",
+   "Mount Crosson"
+  ],
+  [
+   "Mount Hunter"
+  ],
+  [
+   "Mount Huntington"
+  ],
+  [
+   "Mount Dickey",
+   "Mount Barrill"
+  ],
+  [
+   "Moose's Tooth"
+  ],
+  [
+   "Mount Silverthrone"
+  ]
+ ],
+ "spalten_bild": true
+}
