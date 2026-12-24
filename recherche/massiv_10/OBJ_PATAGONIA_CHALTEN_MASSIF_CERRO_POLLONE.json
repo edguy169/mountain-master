@@ -1,0 +1,1441 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_POLLONE",
+ "name": "Cerro Pollone",
+ "hoehe": 2579,
+ "lat": -49.25299,
+ "lon": -73.08971,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide)",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cerro Pollone",
+   "lat": -49.25299,
+   "lon": -73.08971,
+   "z": 2579,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinist.com/?p=53684"
+  },
+  {
+   "art": "lager",
+   "name": "Niponino (Basislager im Torre-Tal)",
+   "lat": -49.2985,
+   "lon": -73.064,
+   "z": 1000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südwand (Cara Sur)",
+   "lat": -49.256,
+   "lon": -73.088,
+   "z": 2180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Westpfeilers am Glaciar Marconi",
+   "lat": -49.2515,
+   "lon": -73.101,
+   "z": 1850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/afine.html"
+  },
+  {
+   "art": "markant",
+   "name": "Einstieg der Maracaibo am Westpfeiler",
+   "lat": -49.2518,
+   "lon": -73.099,
+   "z": 2150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/maracaibo.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand (Escama del Dragón)",
+   "lat": -49.249,
+   "lon": -73.09,
+   "z": 2395,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/escama.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand am Glaciar Fitz Roy Norte",
+   "lat": -49.253,
+   "lon": -73.082,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/re.html"
+  },
+  {
+   "art": "gipfel",
+   "name": "Cumbre Este (Ostgipfel)",
+   "lat": -49.2525,
+   "lon": -73.087,
+   "z": 2500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/re.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Gratsattel der Mastica e Sputa",
+   "lat": -49.2527,
+   "lon": -73.0875,
+   "z": 2450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html"
+  }
+ ],
+ "bemerkung_orte": "Der Hauptgipfel steht mit 2579 m in der Massivliste (Alpinist nennt 2579 m), Pataclimb ca. 2600 m. Die Höhe des Ostgipfels ist nicht belegt und mit 2500 m angesetzt, alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Hauptgipfel sind geschätzt. Der Fuß der Südwand liegt mit 2180 m auf den 400 m der Cara Sur, der Fuß des Westpfeilers mit 1850 m auf den 550 m der A Fine Piece, der Fuß der Ostwand mit 1900 m auf den 600 m der Re Puesto. Die Höhen der Pfeilerköpfe und Gratscharten stehen ebenfalls nicht auf den Seiten. Niponino hat dieselbe Höhe wie in den Dateien der Nachbarberge.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, deshalb haben die Routen meist einen einzigen Abschnitt mit dem Gesamtgrad. Die Seite führt auf dem Gebirgsstock des Cerro Pollone auch die eigenen Nebentürme Aguja Pollone, Aguja Tito Carrasco, Gran Gendarme, El Tridente, Cumbrecitas, Aguja Stefan, Punta Amistad und El Hombro mit Routen auf. Diese Türme sind nicht dieses Ziel und stehen nicht in dieser Datei. Die Wege von Niponino und von Paso Cuadrado zu den Wandfüßen sind nur bei der Cara Sur als Abschnitte aufgeführt. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_POLLONE_HISTORIC_EXPEDITION_NORMAL_LINE",
+   "name": "Cara Sur (Südwand, erste Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": "Rodolfo Dangl, Roberto Matzi, Agustine Lantschner und Hans Zechner (Argentinien), 11. Februar 1949, nach zwei Versuchen am Fitz Roy; Colin Haley allein bis zum Gipfelblock 2011; Hervé Barmasse und Martín Castrillo im Winter 2013 bis dorthin; erste Alleinbegehung und erste Winterbegehung Markus Pucher (Österreich), September 2016, bis zum eigentlichen Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 65 Grad (Pataclimb)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Wegs zum Boquete",
+     "lat": -49.27329,
+     "lon": -73.07824,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (Cara Sur)",
+     "lat": -49.256,
+     "lon": -73.088,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -49.25328,
+     "lon": -73.08954,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Boquete del Piergiorgio",
+     "von_z": 1000,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Südwand, zerklüftet",
+     "von_z": 1700,
+     "bis_z": 2180,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    },
+    {
+     "name": "Südwand bis zum Gipfelblock, gemischtes Gelände (Gesamtgrad)",
+     "von_z": 2180,
+     "bis_z": 2540,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+   ],
+   "offen": "Die Seite nennt 400 m und 65 Grad, die Zahl 4 steht vor dem Winkel und ist wohl ein Felsgrad. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt für die Südwand mit dem Gesamtgrad (Fels 4 und Eis bei 65 Grad). Zustieg über den Paso Cuadrado und den Glaciar Fitz Roy Norte oder von Niponino über den Boquete del Piergiorgio, der Eintrag nimmt den Weg von Niponino. Die Seite sagt nach Haley und Barmasse, dass diese am Fuß des kleinen glatten Gipfelblocks standen und erst Pucher 2016 den eigentlichen Gipfel erreichte, ob die Erstbesteiger 1949 ganz oben standen, sagt sie nicht, der Eintrag endet deshalb unter dem Gipfel. Der alte Eintrag nannte die Route Historic Expedition Normal Line und trug 1970, die Seite nennt 1949. Abstieg auf derselben Route. Höhen angesetzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_A_FINE_PIECE",
+   "name": "A Fine Piece (Westpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Jim Donini und Gregory Crouch (USA), November 1999, im Alpinstil; Versuch Michel Piola und Daniel Anker (Schweiz) 1988 bis rund 100 m unter den Pfeilerkopf, sie setzten die Standplatzbohrhaken",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "550 m, 16 Längen, 6b (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers am Glaciar Marconi",
+     "lat": -49.2515,
+     "lon": -73.101,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Kopf der siebten Länge",
+     "lat": -49.25201,
+     "lon": -73.09713,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": -49.25262,
+     "lon": -73.09248,
+     "z": 2400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route über den auffälligen Bogenriss links, Nordwestkante, Risse links vom Grat bis zum Pfeilerkopf",
+     "von_z": 1850,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/afine.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/afine.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/afine.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html"
+   ],
+   "offen": "Die Seite nennt 550 m und 16 Längen bis zum Pfeilerkopf, die Route führt nicht auf den Hauptgipfel. Der auffällige Bogenriss links führt nach sechs Längen zur Nordwestkante, dann folgen Risse links vom Grat. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad 6b (Stufe 7). Biwaks auf dem Kopf der siebten Länge beim Aufstieg und beim Abstieg. Der Name antwortet auf die Greenpeace an der Piergiorgio. Zustieg über den Glaciar Marconi, Abstieg auf derselben Route. Von der Pfeilerspitze führen fünf weitere Längen zum Hauptgipfel, sie sind in der Travesía del Pollone aufgeführt. Die Höhen sind angesetzt, die Seite nennt keine Frei Begehung.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CERRO_POLLONE_MAJOR_FACE_RIDGE_ROUTE",
+   "name": "Major Face Ridge Route (alter Eintrag, nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt (Pataclimb)",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Wegs zum Boquete",
+     "lat": -49.27329,
+     "lon": -73.07824,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (Cara Sur)",
+     "lat": -49.256,
+     "lon": -73.088,
+     "z": 2180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Boquete del Piergiorgio",
+     "von_z": 1000,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Südwand, zerklüftet",
+     "von_z": 1700,
+     "bis_z": 2180,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen oder dem Jahr 1980 des alten Eintrags fand sich in keiner gelesenen Quelle. Der Eintrag zeigt nur den gemeinsamen Zustieg von Niponino zum Fuß der Südwand. Die Hauptrouten am Cerro Pollone sind in den anderen Einträgen aufgeführt.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_MARACAIBO",
+   "name": "Maracaibo (Westpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Matteo Della Bordella und Luca Schiera (Italien), Januar 2018, umgekehrt am Grat ohne Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "250 m, 7a C1 (Pataclimb)",
+   "grad_uiaa": "VIII, C1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Maracaibo am Westpfeiler",
+     "lat": -49.2518,
+     "lon": -73.099,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Maracaibo",
+     "lat": -49.25215,
+     "lon": -73.09629,
+     "z": 2275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat",
+     "lat": -49.25249,
+     "lon": -73.09359,
+     "z": 2400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route am Westpfeiler, 7a C1 (neun Teilstücke 6a bis 7a mit zwei Hakenstellen und einem Pendel)",
+     "von_z": 2150,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/maracaibo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/maracaibo.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/maracaibo.html"
+   ],
+   "offen": "Die Seite nennt sieben Längen und führt acht Teilstücke mit Graden 6a, 6a, 6b, C1, 7a, 6b, 6c, C1 (Pendel) und 5 auf, ohne Höhen. Die Quellen nennen keine Aufteilung der Höhen, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad 7a C1 (Stufe 8). Die Besteiger kehrten am Grat um und stiegen nach Osten zum Glaciar Fitz Roy Norte ab, zum Gipfel sind sie nicht gegangen. Zustieg über den Glaciar Marconi. Höhen und Haken Angabe sind angesetzt. Eine zweite Route an der Westwand ist auf der Seite abgebildet, aber nicht beschrieben. Der Prüfer meldet gleiche Abschnitte bei Maracaibo, Beg Borrow or Steal und Pilar Oeste Chico, weil die Quellen bei allen dreien keine Aufteilung nennen und jede Route nur einen Abschnitt mit dem Gesamtgrad hat.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_ESCAMA_DEL_DRAGON",
+   "name": "Escama del Dragón (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Stefan Gatt, Andreas Reinhardt und Markus Stockert (Österreich), Februar 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5 Längen, 6b+ (Pataclimb)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand (Escama del Dragón)",
+     "lat": -49.249,
+     "lon": -73.09,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der dritten Länge",
+     "lat": -49.25095,
+     "lon": -73.08986,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der fünften Länge",
+     "lat": -49.25301,
+     "lon": -73.08971,
+     "z": 2580,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Länge 1 mit 45 m, Stufe 4",
+     "von_z": 2395,
+     "bis_z": 2440,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/escama.html"
+    },
+    {
+     "name": "Längen 2 bis 5, 6a+ bis 6c mit Breitrissen",
+     "von_z": 2440,
+     "bis_z": 2580,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/escama.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/escama.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse1.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/escama.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse1.html"
+   ],
+   "offen": "Die Seite nennt die Längen 45 m Stufe 4, 45 m 6a+, 25 m 6b+, 30 m 6c (Breitriss) und 40 m 6b (Breitriss), zusammen 185 m. Absicherung Friends bis Größe 5, Zustieg über den Glaciar Marconi. Der Eintrag nimmt die ersten Längen und die vier schweren Längen als zwei Abschnitte mit dem schwersten Grad 6c (Stufe 8). Der Abstieg ist nicht beschrieben. Ob die Route auf dem Gipfel endet, sagt die Seite nicht, die Seite von Carstens Traverse nennt sie als möglichen Abschluss unterhalb des Gipfels, der Eintrag endet deshalb unter dem Gipfel. Der Fuß liegt hier mit 2395 m nur auf den 185 m Länge gesetzt, die Höhen sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_RE_PUESTO",
+   "name": "Re Puesto! (Ostwand zum Ostgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Neil Kauffman und Jim Toman (USA), 1. Januar 2011, erste Besteigung des Ostgipfels, kurzes Biwak beim Abstieg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, 13 Längen, 65 Grad, 6b A1 (Pataclimb)",
+   "grad_uiaa": "VII, A1",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand am Glaciar Fitz Roy Norte",
+     "lat": -49.253,
+     "lon": -73.082,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter dem Ostgrat",
+     "lat": -49.25271,
+     "lon": -73.08492,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": -49.25258,
+     "lon": -73.08617,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cumbre Este (Ostgipfel)",
+     "lat": -49.2525,
+     "lon": -73.087,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route, Pfeiler durch Seracs, Rissystem, Kamin, 200 m Schneefeld, Ostgrat mit Pendel und kurzer Hakenstelle, Gesamtgrad",
+     "von_z": 1900,
+     "bis_z": 2500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/re.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/re.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://publications.americanalpineclub.org/articles/12201118002/Cerro-Pollone-East-Face-First-Ascent-Re-Puesto"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/re.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12201118002/Cerro-Pollone-East-Face-First-Ascent-Re-Puesto"
+   ],
+   "offen": "Die Route beginnt an einem Felspfeiler zwischen Seracs und führt über Rissystem, Kamin und Handquergang zu einem 200 m hohen Schneefeld bis zum Ostgrat, der Grat hat ein Pendel und eine kurze A1 Länge, unter dem Gipfel folgen eine Querung, ein Breitriss, eine kurze Hakenstelle und eine Platte. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad (Fels 6b, Stufe 7, Eis bei 65 Grad). Die Route endet am Ostgipfel (Cumbre Este), nicht auf dem Hauptgipfel, dessen Höhe ist nicht belegt und mit 2500 m angesetzt. Zustieg über den Paso Cuadrado und den Glaciar Fitz Roy Norte. Nach dem AAJ drei Abseilstellen mit 60 m zum hohen Schneefeld beim Abstieg, die Seite nennt keinen Abstieg. Die Haken Angabe ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_MASTICA_E_SPUTA",
+   "name": "Mastica e Sputa (Ost und Südwand zum Ostgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Luigi Crippa und Lorenzo Nadali (Italien), Oktober 1996; Wiederholung Laurence Monoyeur und Bruno Sourzac weniger als zwei Monate später; Marc-André Leclerc allein im Gelände der oberen Hälfte (mit Rayuela) am 22. September 2015, umgekehrt am Grat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m, 85 Grad, M5 (Pataclimb)",
+   "grad_uiaa": "M5",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand am Glaciar Fitz Roy Norte",
+     "lat": -49.253,
+     "lon": -73.082,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der vierten Eislänge",
+     "lat": -49.25286,
+     "lon": -73.0845,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsattel der Mastica e Sputa",
+     "lat": -49.2527,
+     "lon": -73.0875,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cumbre Este (Ostgipfel)",
+     "lat": -49.2525,
+     "lon": -73.087,
+     "z": 2500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route, vier Längen gutes Eis, schmale Eisrinne, Querung zur Rinne und drei Längen zur Gratscharte (Gesamtgrad)",
+     "von_z": 1900,
+     "bis_z": 2450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html"
+    },
+    {
+     "name": "Querung am Grat nach Osten zum Ostgipfel",
+     "von_z": 2450,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html"
+   ],
+   "offen": "Vier Längen gutes Eis, dann eine Eisrinne, die auf 10 bis 50 cm schmal wird, an der Schulter Querung nach Westen zu einem schmalen Eisband und über drei teils schlecht gesicherte Längen zu einem kleinen Gratsattel, dann Querung nach Osten zum Ostgipfel. Die Quellen nennen keine Aufteilung der unteren Route, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad (85 Grad Eis, M5). Zustieg über den Paso Cuadrado, die erste Länge liegt im Bereich von Serac Abbrüchen. Abstieg nach der Seite fünf Abseilstellen auf der Aufstiegslinie, dann nach Westen über einen 50 Grad Hang zu einer Rinne nach Süden und zwei weitere Abseilstellen. Der Eintrag endet am Ostgipfel, nicht am Hauptgipfel. Höhen angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_RAYUELA",
+   "name": "Rayuela (Südwand, Pfeiler links)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Oriol Baró (Katalonien) und Manuel Quiroga (Argentinien), Ende 2009; Marc-André Leclerc allein am 22. September 2015 mit der oberen Mastica e Sputa",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "300 m, 6 Längen, WI4 M5 (Pataclimb)",
+   "grad_uiaa": "WI4, M5",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand am Glaciar Fitz Roy Norte",
+     "lat": -49.253,
+     "lon": -73.082,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rayuela",
+     "lat": -49.25286,
+     "lon": -73.0845,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsattel der Mastica e Sputa",
+     "lat": -49.2527,
+     "lon": -73.0875,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route, Eis und Mischgelände ganz links am unteren Pfeiler, danach obere drei Längen der Mastica e Sputa (Gesamtgrad)",
+     "von_z": 1900,
+     "bis_z": 2450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://publications.americanalpineclub.org/articles/13201212755"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212755"
+   ],
+   "offen": "Die Route läuft links am unteren Südpfeiler des Ostgipfels und mündet in die oberen drei Längen der Mastica e Sputa zum Grat. Die Seite nennt 300 m für Rayuela selbst, der Eintrag führt sie mit den oberen Längen der Mastica e Sputa bis zur Gratscharte, die Höhen sind deshalb angesetzt. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad WI4 M5. Zustieg über den Paso Cuadrado. Abstieg nach der Seite nach Westen über einen 50 Grad Hang zu einer Rinne nach Süden und zwei Abseilstellen. Der Eintrag endet am Grat unter dem Gipfel.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_EL_BUSCA_JESUS",
+   "name": "El Busca Jesus (Südwand, Ausstieg von Rayuela)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "Tony Richardson und Jon Simms (Kanada), Anfang 2014, bis zum Grat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "200 m, WI4 M5 (Pataclimb), 650 Fuß (AAJ)",
+   "grad_uiaa": "WI4, M5",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand am Glaciar Fitz Roy Norte",
+     "lat": -49.253,
+     "lon": -73.082,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der neuen Länge",
+     "lat": -49.25278,
+     "lon": -73.086,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsattel der Mastica e Sputa",
+     "lat": -49.2527,
+     "lon": -73.0875,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route, erste drei Längen der Rayuela, dann nach links über Mischgelände zu Schneefeld und Ecke zum Grat (Gesamtgrad)",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://publications.americanalpineclub.org/articles/13201212755"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/mastica.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212755"
+   ],
+   "offen": "Die Route folgt den ersten drei Längen der Rayuela, geht dann links über Mischgelände zu einem Schneefeld und einer kurzen Mischstufe und vom großen Schneefeld nach links oben zu einer Ecke, die zum Grat führt (120 m, WI4). Die Besteiger kehrten am Grat um. Der Fuß der Route ist nicht belegt, die Höhen sind aus den 200 m angesetzt und passen nicht zur Rayuela darunter. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad. Zustieg über den Paso Cuadrado. Abstieg nach der Seite Abseilen im oberen Teil, über die Ostseite des Gletschers zu einer Schulter und über eine Rinne nach Osten (zwei Abseilstellen). Das AAJ nennt die Route als alternativen Ausstieg der Rayuela.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_BEG_BORROW_OR_STEAL",
+   "name": "Beg, Borrow or Steal (Südpfeiler zum Ostgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Mikey Schaefer und Blair Williams (USA), Januar 2002, bis zum Schneefeld am Kopf des Pfeilers; Versuch Lorenzo Lanfranchi und Giovanni Ongaro Dezember 2001 (vier Längen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 9 Längen, 6b+ (Pataclimb)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand am Glaciar Fitz Roy Norte",
+     "lat": -49.253,
+     "lon": -73.082,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": -49.25285,
+     "lon": -73.08346,
+     "z": 2075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld am Kopf des Pfeilers",
+     "lat": -49.25271,
+     "lon": -73.08492,
+     "z": 2250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route am unteren Südpfeiler, dünne Risse, Platten, Piaz Stellen und Breitrisse (Gesamtgrad)",
+     "von_z": 1900,
+     "bis_z": 2250,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/beg.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/beg.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/beg.html"
+   ],
+   "offen": "Die Besteiger hörten am Schneefeld am Kopf des Pfeilers auf, wo die Linie in die Mastica e Sputa mündet, und gingen nicht auf den Gipfel. Sie setzten weder Bohrhaken noch Haken, nur ein Bohrhaken stammte aus einem früheren Versuch. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad 6b+ (Stufe 8). Zustieg über den Paso Cuadrado und den Glaciar Fitz Roy Norte, Abstieg acht Abseilstellen auf der Aufstiegslinie. Höhen angesetzt. Der Prüfer meldet gleiche Abschnitte bei Maracaibo, Beg Borrow or Steal und Pilar Oeste Chico, weil die Quellen bei allen dreien keine Aufteilung nennen und jede Route nur einen Abschnitt mit dem Gesamtgrad hat.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_TRAVESIA_DEL_POLLONE",
+   "name": "Travesía del Pollone (Westpfeiler zum Hauptgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Scott Bennett und Blake Herrington (USA), Februar 2011, im Alpinstil ohne Jümar, frei bis auf den letzten Nadelturm vor dem Ostgipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "800 m, rund 450 m neu, 7a A0 (Pataclimb)",
+   "grad_uiaa": "VIII, A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers am Glaciar Marconi",
+     "lat": -49.2515,
+     "lon": -73.101,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Kopf der zwölften Länge",
+     "lat": -49.25211,
+     "lon": -73.09635,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Westpfeilers",
+     "lat": -49.25262,
+     "lon": -73.09248,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Pollone",
+     "lat": -49.25299,
+     "lon": -73.08971,
+     "z": 2579,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westpfeiler, Start 45 m links vom Fuß, dann auf der A Fine Piece zum Pfeilerkopf (Gesamtgrad)",
+     "von_z": 1850,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html"
+    },
+    {
+     "name": "Fünf Längen vom Pfeilerkopf zum Hauptgipfel",
+     "von_z": 2400,
+     "bis_z": 2579,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "https://alpinist.com/?p=53684"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html",
+    "Abruf https://alpinist.com/?p=53684"
+   ],
+   "offen": "Die Traverse teilt den ersten Teil mit der A Fine Piece, geht auf dieser zum Pfeilerkopf, dann folgen fünf weitere Längen zum Hauptgipfel und eine Querung nach Osten über einen neuen Grat an der Mastica e Sputa vorbei zum Ostgipfel. Der Eintrag zeigt nur den Teil bis zum Hauptgipfel. Die Quellen nennen keine Aufteilung der Grade, der untere Teil trägt den Gesamtgrad 7a A0 (Stufe 8). Biwak am Kopf der zwölften Länge, die erste Seilschaft kletterte irrtümlich drei Längen zu weit nördlich. Zustieg über den Glaciar Marconi. Abstieg wie bei der Re Puesto über die Südwand westlich des Südgrats, dann über den Abstieg der Mastica e Sputa. Die Haken Angabe ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_CARSTENS_TRAVERSE",
+   "name": "Carstens Traverse (Gran Gendarme zum Cerro Pollone, unvollendet)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Clayton Laramie, Cody Scarpella und Carsten von Birckhahn (Deutschland), Anfang 2015 (erster Teil); Carsten von Birckhahn mit Alex Luger und Hanno Schluge, Anfang 2016, rund 100 m unter dem Gipfel wegen schlechten Gesteins umgekehrt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt (Pataclimb)",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand (Cara Sur)",
+     "lat": -49.256,
+     "lon": -73.088,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt 2016",
+     "lat": -49.25374,
+     "lon": -73.08929,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratpunkt unter dem Gipfel",
+     "lat": -49.25328,
+     "lon": -73.08954,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Höchstpunkt der Traverse unter dem Hauptgipfel, Linie nicht belegt",
+     "von_z": 2180,
+     "bis_z": 2540,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse1.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse1.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse1.html"
+   ],
+   "offen": "Nur der Name und die Eckdaten sind belegt. Die Traverse verbindet den oberen Teil der Perfekt Day am Gran Gendarme, die beiden Cumbrecitas, die drei Gipfel von El Tridente und Aguja Tito Carrasco mit dem Cerro Pollone, der Teil auf dem Cerro Pollone ist nicht beschrieben, Wegpunkte und Abschnitt sind nur ein Platzhalter. Die Traverse blieb unvollendet, die Escama del Dragón wird als möglicher Abschluss genannt. Carsten von Birckhahn starb 2017 bei einem Gleitschirmunfall.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_PILAR_OESTE_CHICO",
+   "name": "Pilar Oeste Chico (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Benno Wagner und Paul Sass (Deutschland), Jahr nicht belegt, fünf Längen bis 7a",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m geplant, fünf Längen bis 7a (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers am Glaciar Marconi",
+     "lat": -49.2515,
+     "lon": -73.101,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Versuchs",
+     "lat": -49.2516,
+     "lon": -73.10023,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt",
+     "lat": -49.2517,
+     "lon": -73.09945,
+     "z": 1950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünf Längen des Versuchs bis zum Höchstpunkt (Gesamtgrad 7a)",
+     "von_z": 1850,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon"
+   ],
+   "offen": "Nur wenig ist belegt. Der Pilar Oeste Chico liegt zwischen dem Westpfeiler der Cerro Pollone und der Nordwestwand der Piergiorgio und ist 350 m hoch, die Seite nennt ihn noch unbegangen. Das Jahr des Versuchs und die Höhe des Höchstpunkts sind nicht belegt, die Höhen sind angesetzt. Die Quellen nennen keine Aufteilung. Der Prüfer meldet gleiche Abschnitte bei Maracaibo, Beg Borrow or Steal und Pilar Oeste Chico, weil die Quellen bei allen dreien keine Aufteilung nennen und jede Route nur einen Abschnitt mit dem Gesamtgrad hat.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Cara Sur",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": "Rodolfo Dangl, Roberto Matzi, Agustine Lantschner und Hans Zechner (Argentinien), 11. Februar 1949, nach zwei Versuchen am Fitz Roy; Colin Haley allein bis zum Gipfelblock 2011; Hervé Barmasse und Martín Castrillo im Winter 2013 bis dorthin; erste Alleinbegehung und erste Winterbegehung Markus Pucher (Österreich), September 2016, bis zum eigentlichen Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 65 Grad (Pataclimb)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Niponino (Basislager im Torre-Tal)",
+     "lat": -49.2985,
+     "lon": -73.064,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Wegs zum Boquete",
+     "lat": -49.27329,
+     "lon": -73.07824,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (Cara Sur)",
+     "lat": -49.256,
+     "lon": -73.088,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelblocks",
+     "lat": -49.25328,
+     "lon": -73.08954,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Geröll von Niponino zum Boquete del Piergiorgio",
+     "von_z": 1000,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    },
+    {
+     "name": "Gletscher zum Fuß der Südwand, zerklüftet",
+     "von_z": 1700,
+     "bis_z": 2180,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    },
+    {
+     "name": "Südwand bis zum Gipfelblock, gemischtes Gelände (Gesamtgrad)",
+     "von_z": 2180,
+     "bis_z": 2540,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html"
+   ],
+   "offen": "Die Cara Sur ist die Route mit dem niedrigsten angegebenen Schwierigkeitsgrad (65 Grad, Fels 4) am Berg, der Zustieg ist kurz. Dass sie der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Cara Sur.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_CERRO_POLLONE_HISTORIC_EXPEDITION_NORMAL_LINE"
+  },
+  {
+   "id": "MM_NEU_CERRO_POLLONE_ABSTIEG",
+   "name": "Üblicher Abstieg über die Cara Sur (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": "Rodolfo Dangl, Roberto Matzi, Agustine Lantschner und Hans Zechner (Argentinien), 1949, Abstieg auf der Aufstiegsroute",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Südwand (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand (Cara Sur)",
+     "lat": -49.256,
+     "lon": -73.088,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": -49.25464,
+     "lon": -73.08877,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelblock",
+     "lat": -49.25328,
+     "lon": -73.08954,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die untere Südwand zum Gletscher",
+     "von_z": 2180,
+     "bis_z": 2360,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+     "abseilen": true,
+     "hoehe_m": 180
+    },
+    {
+     "name": "Abseilen über die obere Südwand vom Gipfelblock",
+     "von_z": 2360,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+     "abseilen": true,
+     "hoehe_m": 180
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html",
+    "https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone.html",
+    "pataclimb Cerro Pollone routes Rayuela south face Chaltén",
+    "Cerro Pollone south face 1949 Dangl Matzi Lantschner Zechner Pucher solo winter 2016",
+    "Cerro Pollone Pilar Oeste A Fine Piece Donini Crouch 1999",
+    "Cerro Pollone Re Puesto Kauffman Toman 2011 east face Cumbre Este",
+    "Cerro Pollone new route Chaltén AAJ Maracaibo Escama del Dragon",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/Sface.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/pollonegroup/cerropollone/traverse.html"
+   ],
+   "offen": "Die Seite der Cara Sur nennt den Abstieg auf derselben Route, die Seite der Travesía den Abstieg über die Südwand westlich des Südgrats und dann den Abstieg der Mastica e Sputa. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Zahl der Abseilstellen und die Längen sind aus den Höhen gerechnet und nicht belegt. Der Weg zurück zum Boquete oder zu Niponino ist nicht aufgeführt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
