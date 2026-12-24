@@ -1,0 +1,718 @@
+{
+ "ziel": "OBJ_KARAKORAM_SALTORO_MOUNTAINS_GHENT_KANGRI_I",
+ "name": "Ghent Kangri I",
+ "hoehe": 7401,
+ "lat": 35.5175,
+ "lon": 76.80028,
+ "gestein": [
+  {
+   "was": "erste Felsstufe über dem Hochlager am Westgrat",
+   "gestein": "grauer Schiefer",
+   "fest": "brüchig",
+   "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_GHENT_KANGRI_I_WEST_RIDGE",
+   "name": "Westgrat (Österreicher 1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Wolfgang Axt (oberhalb des letzten Lagers allein)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis, etwas Fels",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1961",
+     "lat": 35.5175,
+     "lon": 76.67875,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 35.51468,
+     "lon": 76.7009,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 35.51537,
+     "lon": 76.7252,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 35.52251,
+     "lon": 76.75652,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 im hohen Sattel",
+     "lat": 35.5175,
+     "lon": 76.77708,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe aus grauem Schiefer",
+     "lat": 35.51788,
+     "lon": 76.78703,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ghent Kangri I",
+     "lat": 35.5175,
+     "lon": 76.80028,
+     "z": 7401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherschutt",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gletscher unten",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5200,
+     "bis_z": 6000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Zum hohen Sattel",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Erste Felsstufe im grauen Schiefer",
+     "von_z": 6400,
+     "bis_z": 6750,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Langer Firngrat zum Gipfel",
+     "von_z": 6750,
+     "bis_z": 7401,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainfieldguide.com/ghent-kangri/",
+    "https://en.wikipedia.org/wiki/Ghent_Kangri",
+    "https://de.wikipedia.org/wiki/Ghent_Kangri",
+    "https://www.himalayanclub.org/hj/78/3/the-karakoram/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/ghent-kangri/ 1961 camps 4150 to 6400 gray slate",
+    "4 June 1961 Axt west ridge (Suchtreffer https://en.wikipedia.org/wiki/Ghent_Kangri)",
+    "Westgrat Waschak (Suchtreffer https://de.wikipedia.org/wiki/Ghent_Kangri)",
+    "Ghent Kangri 7401 1961 first ascent Wolfgang Axt Austrian west ridge camps; 1977 1978 1980 ascents Ghent Northeast Japanese; Indian army Ghent"
+   ],
+   "offen": "Erstbesteigung am 4.6.1961, Leitung Erich Waschak. Lagerhöhen belegt, Lage geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GHENT_KANGRI_II_AUSTRIA_1977",
+   "name": "Ghent Kangri II vom Kondus (Österreicher 1977)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Österreichische Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kondus-Seite Gletscher",
+     "lat": 35.55347,
+     "lon": 76.72373,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken Nordwest",
+     "lat": 35.54071,
+     "lon": 76.75955,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke unter Ghent II",
+     "lat": 35.53022,
+     "lon": 76.78166,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Ghent II",
+     "lat": 35.52973,
+     "lon": 76.79328,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghent Kangri II",
+     "lat": 35.52722,
+     "lon": 76.81222,
+     "z": 7342,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Flanke",
+     "von_z": 6300,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gipfelgrat Ghent II",
+     "von_z": 6900,
+     "bis_z": 7342,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/ghent-kangri/",
+    "https://www.harishkapadia.com/climbs-explorations/siachen-glacier/history-of-the-siachen-glacier-1821-2002-table/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/ghent-kangri/ 1977 Ghent Northeast four camps June 28",
+    "1978 Japanese Ghent NE from Kondus glacier (Suchtreffer https://www.harishkapadia.com/climbs-explorations/siachen-glacier/history-of-the-siachen-glacier-1821-2002-table/)",
+    "Ghent Kangri 7401 1961 first ascent Wolfgang Axt Austrian west ridge camps; 1977 1978 1980 ascents Ghent Northeast Japanese; Indian army Ghent"
+   ],
+   "offen": "Nebengipfel, erste Besteigung am 28.6.1977 mit vier Hochlagern. Verlauf nicht beschrieben, Linie geschätzt. 1978 erreichten auch Japaner den Gipfel vom Kondus.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GHENT_KANGRI_I_DEUTSCHE_1980",
+   "name": "Besteigung 1980 (westdeutsche Expedition)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Westdeutsche Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/ghent-kangri/",
+    "https://en.wikipedia.org/wiki/Ghent_Kangri"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/ghent-kangri/ 1980 West German main summit",
+    "ascents 1977 1980 1984 (Suchtreffer wikiwand.com Ghent Kangri)",
+    "Ghent Kangri 7401 1961 first ascent Wolfgang Axt Austrian west ridge camps; 1977 1978 1980 ascents Ghent Northeast Japanese; Indian army Ghent"
+   ],
+   "offen": "Hauptgipfel erreicht, Weg nirgends beschrieben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_GHENT_KANGRI_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat (Österreicher 1961))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Wolfgang Axt (oberhalb des letzten Lagers allein)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis, etwas Fels",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1961",
+     "lat": 35.5175,
+     "lon": 76.67875,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 35.51468,
+     "lon": 76.7009,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 35.51537,
+     "lon": 76.7252,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 35.52251,
+     "lon": 76.75652,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 im hohen Sattel",
+     "lat": 35.5175,
+     "lon": 76.77708,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe aus grauem Schiefer",
+     "lat": 35.51788,
+     "lon": 76.78703,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ghent Kangri I",
+     "lat": 35.5175,
+     "lon": 76.80028,
+     "z": 7401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherschutt",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gletscher unten",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5200,
+     "bis_z": 6000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Zum hohen Sattel",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Erste Felsstufe im grauen Schiefer",
+     "von_z": 6400,
+     "bis_z": 6750,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Langer Firngrat zum Gipfel",
+     "von_z": 6750,
+     "bis_z": 7401,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainfieldguide.com/ghent-kangri/",
+    "https://en.wikipedia.org/wiki/Ghent_Kangri",
+    "https://de.wikipedia.org/wiki/Ghent_Kangri",
+    "https://www.himalayanclub.org/hj/78/3/the-karakoram/"
+   ],
+   "gesucht": [],
+   "offen": "Als leichtester bekannter Weg gilt diese Linie, Vergleich ist geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GHENT_KANGRI_I_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_GHENT_KANGRI_I_ABSTIEG",
+   "name": "Üblicher Abstieg (Westgrat (Österreicher 1961))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "Wolfgang Axt (oberhalb des letzten Lagers allein)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis, etwas Fels",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1961",
+     "lat": 35.5175,
+     "lon": 76.67875,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 35.51468,
+     "lon": 76.7009,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 35.51537,
+     "lon": 76.7252,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 35.52251,
+     "lon": 76.75652,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 im hohen Sattel",
+     "lat": 35.5175,
+     "lon": 76.77708,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe aus grauem Schiefer",
+     "lat": 35.51788,
+     "lon": 76.78703,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ghent Kangri I",
+     "lat": 35.5175,
+     "lon": 76.80028,
+     "z": 7401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherschutt",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gletscher unten",
+     "von_z": 4500,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5200,
+     "bis_z": 6000,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Zum hohen Sattel",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Erste Felsstufe im grauen Schiefer",
+     "von_z": 6400,
+     "bis_z": 6750,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    },
+    {
+     "name": "Langer Firngrat zum Gipfel",
+     "von_z": 6750,
+     "bis_z": 7401,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/ghent-kangri/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainfieldguide.com/ghent-kangri/",
+    "https://en.wikipedia.org/wiki/Ghent_Kangri",
+    "https://de.wikipedia.org/wiki/Ghent_Kangri",
+    "https://www.himalayanclub.org/hj/78/3/the-karakoram/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie angenommen, geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GHENT_KANGRI_I_WEST_RIDGE"
+  }
+ ]
+}
