@@ -71,7 +71,13 @@ def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None
     J=dict(collections=['sentinel-2-l2a'],bbox=[lo0,la0,lo1,la1],datetime='/'.join(t+('T00:00:00Z' if i==0 else 'T23:59:59Z') for i,t in enumerate(zeit.split('/'))),limit=100,sortby=[dict(field='properties.eo:cloud_cover',direction='asc')],query={'eo:cloud_cover':{'lt':wolken}})
     f=requests.post('https://earth-search.aws.element84.com/v1/search',json=J,timeout=90).json()
     if 'features' not in f:raise RuntimeError(str(f)[:400])
-    f=f['features']
+    g=f;f=g['features']
+    for _ in range(5):      # weitere Seiten: sonst fuellen die Aufnahmen einer trockenen Nachbarkachel die ersten 100 Treffer
+        w=next((l for l in g.get('links',[]) if l.get('rel')=='next' and l.get('body')),None)
+        if not w:break
+        g=requests.post(w['href'],json=w['body'],timeout=90).json()
+        if not g.get('features'):break
+        f+=g['features']
     if monate:f=[x for x in f if int(x['properties']['datetime'][5:7]) in monate]
     f.sort(key=lambda x:x['properties']['eo:cloud_cover']);K={}
     for x in f:K.setdefault(x['properties'].get('grid:code',x['id'][4:9]),[]).append(x)
@@ -90,11 +96,18 @@ def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None
         a=np.where(np.isfinite(a),np.clip(a-off,1,65535),0).astype('u2');np.save(p,a);return a
     o=[];N=None;inf=[]
     for k,xs in K.items():
-        n=0
+        n=leer=0
         for x in xs:
             if n>=anzahl:break
-            b=[band(x,c) for c in('red','green','blue')]
-            if any(y is None for y in b) or (b[0]>0).mean()<.02:continue
+            b=[]
+            for c in('red','green','blue'):
+                try:b.append(band(x,c))
+                except rasterio.errors.RasterioIOError:b.append(None);break      # einzelne Aufnahmen fehlen im Speicher, dann gilt die naechste
+            if any(y is None for y in b):continue
+            if (b[0]>0).mean()<.02:
+                leer+=1
+                if leer>3:break      # die Kachel streift den Ausschnitt nur am Rand
+                continue
             v=x['properties'];az,el=v.get('view:sun_azimuth'),v.get('view:sun_elevation');a=np.stack(b,-1)
             if einzeln is not None and az is not None:
                 ok=a[...,0]>0;a=np.clip(einzeln(a.astype('f4')/10000,az,el)*10000,1,65535).astype('u2');a[~ok]=0

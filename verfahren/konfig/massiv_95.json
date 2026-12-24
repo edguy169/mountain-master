@@ -1,0 +1,728 @@
+{
+ "nr": 95,
+ "name": "Kangchenjunga und Janak",
+ "ordner": "massiv_95_kangchenjunga",
+ "stueck": "108.1",
+ "art": "Massiv",
+ "welle": 3,
+ "nummer": 95,
+ "recherche": [
+  95,
+  210
+ ],
+ "massivliste_nr": 95,
+ "grenzen": null,
+ "epsg": 32645,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 678, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 15,
+ "bild_monate": [
+  10,
+  11
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 271,
+ "baumgrenze": 4000,
+ "schneegrenze": 5400,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Kangchenjunga, Gipfelbereich",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     27.7029,
+     88.147,
+     5000
+    ],
+    "z": [
+     7000,
+     8600
+    ]
+   },
+   {
+    "name": "Jannu",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     27.684,
+     88.044,
+     5000
+    ],
+    "z": [
+     5500,
+     7720
+    ]
+   },
+   {
+    "name": "Jannu, obere Nordwand",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     27.6855,
+     88.0445,
+     350
+    ],
+    "z": [
+     7050,
+     7720
+    ]
+   },
+   {
+    "name": "Pandim",
+    "gestein": "Gneis",
+    "fest": 3,
+    "umkreis": [
+     27.583,
+     88.215,
+     2500
+    ]
+   }
+  ],
+  "text": "Kreise und Höhen geschätzt nach den Gesteinsangaben der Recherche, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Kangchenjunga",
+   "lat": 27.70287,
+   "lon": 88.14737,
+   "z": 8586,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt, 10 m neben der Kartenliste"
+  },
+  {
+   "name": "Yalung Kang",
+   "lat": 27.70531,
+   "lon": 88.13594,
+   "z": 8505,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 80 m neben der Kartenliste"
+  },
+  {
+   "name": "Kangchenjunga South",
+   "lat": 27.69135,
+   "lon": 88.154048,
+   "z": 8476,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_SOUTH",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  },
+  {
+   "name": "Kangchenjunga Central",
+   "lat": 27.696433,
+   "lon": 88.150654,
+   "z": 8473,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Jannu",
+   "lat": 27.68396,
+   "lon": 88.044,
+   "z": 7710,
+   "id": "OBJ_HIMALAYA_KANCHENJUNGA_HIMAL_JANNU",
+   "suche_m": 30,
+   "lage": "OpenStreetMap, 161 m neben der Kartenliste, in den Höhen fehlt der ganze Gipfelaufbau"
+  },
+  {
+   "name": "Jongsang",
+   "lat": 27.881788,
+   "lon": 88.134931,
+   "z": 7462,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 98 m neben der Kartenliste"
+  },
+  {
+   "name": "Domo",
+   "lat": 27.87796,
+   "lon": 88.139361,
+   "z": 7447,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 835 m neben der Kartenliste"
+  },
+  {
+   "name": "Kabru",
+   "lat": 27.634241,
+   "lon": 88.117366,
+   "z": 7412,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 120 m neben der Kartenliste"
+  },
+  {
+   "name": "Kabru South",
+   "lat": 27.610361,
+   "lon": 88.112159,
+   "z": 7318,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU_SOUTH",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 228 m neben der Kartenliste"
+  },
+  {
+   "name": "Nepal Peak",
+   "lat": 27.777127,
+   "lon": 88.183165,
+   "z": 7177,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_NEPAL_PEAK",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  },
+  {
+   "name": "Siniolchu",
+   "lat": 27.71167,
+   "lon": 88.3175,
+   "z": 6888,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU",
+   "suche_m": 150
+  },
+  {
+   "name": "Pandim",
+   "lat": 27.577531,
+   "lon": 88.216573,
+   "z": 6691,
+   "id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 70 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "grenze_aussen": [
+  [
+   27.865,
+   87.9906
+  ],
+  [
+   27.9248,
+   88.0415
+  ],
+  [
+   27.8969,
+   87.9644
+  ],
+  [
+   27.5276,
+   88.2227
+  ],
+  [
+   27.5117,
+   88.2818
+  ],
+  [
+   27.5135,
+   88.0613
+  ],
+  [
+   27.545,
+   88.16
+  ],
+  [
+   27.7178,
+   88.3882
+  ],
+  [
+   27.6687,
+   88.3475
+  ],
+  [
+   27.8826,
+   88.479
+  ],
+  [
+   27.8,
+   88.4
+  ],
+  [
+   27.84,
+   88.33
+  ],
+  [
+   27.6895,
+   87.95
+  ],
+  [
+   27.6,
+   87.95
+  ],
+  [
+   27.6564,
+   88.2652
+  ]
+ ],
+ "grenze_dazu": [
+  [
+   27.8211,
+   88.1054
+  ],
+  [
+   27.7652,
+   88.082
+  ],
+  [
+   27.8083,
+   88.0742
+  ]
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  678
+ ],
+ "grat_nachformen": [
+  {
+   "name": "Jannu, Gipfelaufbau",
+   "flanke": 62,
+   "punkte": [
+    [
+     27.682502,
+     88.038394,
+     7130
+    ],
+    [
+     27.68324,
+     88.040937,
+     7300
+    ],
+    [
+     27.683978,
+     88.042786,
+     7560
+    ],
+    [
+     27.68396,
+     88.044,
+     7710
+    ],
+    [
+     27.68488,
+     88.045329,
+     7600
+    ],
+    [
+     27.686315,
+     88.047179,
+     7430
+    ],
+    [
+     27.687832,
+     88.049722,
+     7370
+    ]
+   ],
+   "rau": 0.13
+  }
+ ],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "Jongsang La": [
+   27.86627,
+   88.16656,
+   6150
+  ],
+  "Höchstes Lager am Grat": [
+   27.87143,
+   88.15341,
+   6874
+  ],
+  "Umkehrpunkt am Ostgrat": [
+   27.87069,
+   88.15554,
+   6700
+  ],
+  "Großes Couloir in der Südostwand": [
+   27.86678,
+   88.14879,
+   6700
+  ],
+  "Lager 2 auf dem Plateau": [
+   27.87599,
+   88.14879,
+   7200
+  ],
+  "Lager 1 auf der Westseite des Gletschers": [
+   27.85456,
+   88.14247,
+   6200
+  ],
+  "Dome Kang": [
+   27.8769,
+   88.14727,
+   7252
+  ],
+  "Sattel zwischen Dome Kang und Jongsang": [
+   27.87738,
+   88.14464,
+   7191
+  ],
+  "Gipfel Kabru": [
+   27.634241,
+   88.117366,
+   7412
+  ],
+  "Nordsattel (North Col)": [
+   27.7307,
+   88.15467,
+   6780
+  ],
+  "Lager 2 am Fuß der Wand unter dem Nordsattel": [
+   27.73321,
+   88.14566,
+   6100
+  ],
+  "Ende der Variante unter dem Nordsattel": [
+   27.72404,
+   88.15287,
+   7050
+  ],
+  "Lager 4 auf dem Nordgrat unter der Burg": [
+   27.72131,
+   88.15538,
+   7400
+  ],
+  "Große Terrasse am Nordgrat": [
+   27.71347,
+   88.15317,
+   7750
+  ],
+  "Scharte 7950 im Nordgrat": [
+   27.7107,
+   88.1504,
+   7950
+  ],
+  "Lager 7 auf dem Nordgrat": [
+   27.71034,
+   88.15019,
+   7990
+  ],
+  "Ausstieg der Rampe auf den Westgrat": [
+   27.70279,
+   88.14545,
+   8420
+  ],
+  "Lager 6 in der Rampe (Gangway)": [
+   27.70228,
+   88.1424,
+   8200
+  ],
+  "ROUTE_KANGCHENJUNGA_NORTH_RIDGE_BRITISH_ROUTE|Westgrat unter dem Gipfel": [
+   27.70297,
+   88.14565,
+   8454
+  ],
+  "ROUTE_KANGCHENJUNGA_NORTH_FACE_JAPANESE_ROUTE|Westgrat unter dem Gipfel": [
+   27.70297,
+   88.14565,
+   8454
+  ],
+  "MM_NEU_KANGCHENJUNGA_MESSNER_NORDWAND_1982|Westgrat unter dem Gipfel": [
+   27.70297,
+   88.14565,
+   8454
+  ],
+  "MM_NEU_KANGCHENJUNGA_URUBKO_VARIANTE_2014|Westgrat unter dem Gipfel": [
+   27.70297,
+   88.14565,
+   8454
+  ],
+  "MM_NEU_KANGCHENJUNGA_NORDOSTSPORN_INDER_1977|Westgrat unter dem Gipfel": [
+   27.70297,
+   88.14565,
+   8454
+  ],
+  "Basislager Pangpema": [
+   27.7842,
+   88.11392,
+   5057
+  ],
+  "Yamatari La (Biwak knapp darüber)": [
+   27.68413,
+   88.02803,
+   6427
+  ],
+  "Biwak unter einem Serac am Westpfeiler": [
+   27.68292,
+   88.03218,
+   6700
+  ],
+  "Biwak 5 am Westpfeiler": [
+   27.68246,
+   88.03339,
+   7000
+  ],
+  "Biwak unter der Westschulter": [
+   27.68316,
+   88.03634,
+   7200
+  ],
+  "Biwak am Westgrat unter dem höchsten Punkt": [
+   27.68393,
+   88.04314,
+   7600
+  ],
+  "Fuß der Gipfelwand": [
+   27.68248,
+   88.04272,
+   7250
+  ],
+  "Vorgipfel am Gipfelgrat": [
+   27.68393,
+   88.04314,
+   7600
+  ],
+  "Ausstieg auf den Südgrat": [
+   27.68032,
+   88.0427,
+   7220
+  ],
+  "Biwak 7279 m (Ostwand)": [
+   27.67913,
+   88.04512,
+   7000
+  ],
+  "Biwak 6923 m (Ostwand)": [
+   27.67722,
+   88.04612,
+   6850
+  ],
+  "Biwak unter der Felsstufe (Ostwand)": [
+   27.67487,
+   88.04741,
+   6513
+  ],
+  "Halt im Eisbruch der Ostwand": [
+   27.67116,
+   88.04758,
+   6100
+  ],
+  "Eishöhle unter dem Serac (2023)": [
+   27.68772,
+   88.04287,
+   6800
+  ],
+  "Fuß der Headwall (Lager 3)": [
+   27.68663,
+   88.04398,
+   7000
+  ],
+  "Portaledge in der Headwall": [
+   27.68527,
+   88.04427,
+   7400
+  ],
+  "Lager 2 der Russen in der Wand": [
+   27.68934,
+   88.04309,
+   6700
+  ],
+  "Nordostgrat unter dem Gipfel": [
+   27.6849,
+   88.04568,
+   7550
+  ],
+  "Biwak in der Headwall (2023)": [
+   27.68519,
+   88.04275,
+   7300
+  ],
+  "Hochbiwak der Route 2023": [
+   27.68429,
+   88.04284,
+   7500
+  ],
+  "Ausstieg der Headwall": [
+   27.68437,
+   88.04385,
+   7600
+  ],
+  "Basislager Yamatari-Gletscher": [
+   27.63112,
+   87.99429,
+   4607
+  ],
+  "Basislager am Zemugletscher": [
+   27.75762,
+   88.33272,
+   4600
+  ],
+  "Lager unter dem oberen Eisbruch": [
+   27.73739,
+   88.32517,
+   5000
+  ],
+  "Lager über dem ersten Eisbruch am Fuß der Felswand": [
+   27.71959,
+   88.31755,
+   5700
+  ],
+  "Lager 1 auf der ersten Terrasse": [
+   27.73002,
+   88.32153,
+   5300
+  ],
+  "Lager 2 auf der zweiten Terrasse": [
+   27.71883,
+   88.31176,
+   6000
+  ],
+  "Basislager Chaurikhang": [
+   27.5489,
+   88.13281,
+   4360
+  ],
+  "Vorgeschobenes Lager am See Omine Chu": [
+   27.56326,
+   88.13265,
+   4940
+  ],
+  "Basislager im Prek-Chu-Tal unter der Westwand": [
+   27.55569,
+   88.18483,
+   4206
+  ],
+  "Umkehrpunkt kurz unter dem Sattel": [
+   27.58518,
+   88.20906,
+   5944
+  ],
+  "Lager auf dem Kangchenjungagletscher": [
+   27.76722,
+   88.15982,
+   5500
+  ],
+  "Lager am Gletscher nordwestlich des Berges": [
+   27.8973,
+   88.10329,
+   5879
+  ],
+  "Basislager am Jongsang-Gletscher": [
+   27.83248,
+   88.14853,
+   5525
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4400,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme wie im Khumbu: von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {},
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "grenze_linien": [
+  [
+   [
+    27.885,
+    88.36
+   ],
+   [
+    27.877,
+    88.362
+   ],
+   [
+    27.765,
+    88.396
+   ]
+  ],
+  [
+   [
+    27.539,
+    88.12
+   ],
+   [
+    27.539,
+    88.187
+   ]
+  ],
+  [
+   [
+    27.645,
+    87.895
+   ],
+   [
+    27.588,
+    88.005
+   ]
+  ]
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Kangbachen",
+   "lat": 27.7167,
+   "lon": 88.11038,
+   "z": 7903,
+   "suche_m": 200
+  },
+  {
+   "name": "Kirat Chuli",
+   "lat": 27.7889,
+   "lon": 88.1945,
+   "z": 7362,
+   "suche_m": 200
+  },
+  {
+   "name": "Kabru Central",
+   "lat": 27.61854,
+   "lon": 88.1233,
+   "z": 7353,
+   "suche_m": 200
+  },
+  {
+   "name": "Talung",
+   "lat": 27.65556,
+   "lon": 88.13108,
+   "z": 7349,
+   "suche_m": 150
+  },
+  {
+   "name": "Zemu Gap Peak",
+   "lat": 27.68727,
+   "lon": 88.17391,
+   "z": 7780,
+   "suche_m": 150
+  },
+  {
+   "name": "Jannu Ostgipfel",
+   "lat": 27.68801,
+   "lon": 88.05954,
+   "z": 7460,
+   "suche_m": 150
+  }
+ ]
+}
