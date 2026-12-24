@@ -659,7 +659,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 78.1 Teton Range (3 Ziele, 20 Einträge)
 
 - [x] Grand Teton (4199 m), 11, `recherche/massiv_77/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GRAND_TETON.json`
-- [ ] Mount Moran (3842 m), 5, `recherche/massiv_77/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_MORAN.json`
+- [x] Mount Moran (3842 m), 5, `recherche/massiv_77/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_MORAN.json`
 - [ ] Mount Owen (3940 m), 4, `recherche/massiv_77/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OWEN.json`
 
 ### Stück 80.1 Kanadische Rockies, Mount Assiniboine (1 Ziele, 4 Einträge)
