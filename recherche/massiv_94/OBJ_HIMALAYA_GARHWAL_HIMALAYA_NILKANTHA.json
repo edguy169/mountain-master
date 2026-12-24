@@ -1,0 +1,1089 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NILKANTHA",
+ "name": "Nilkantha",
+ "hoehe": 6596,
+ "lat": 30.7308,
+ "lon": 79.4044,
+ "gestein": [
+  {
+   "was": "Westgrat",
+   "gestein": "geschichtete Ablagerungsgesteine und Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+  },
+  {
+   "was": "Südwestwand",
+   "gestein": "guter Fels, Art nicht genannt",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nilkantha",
+   "lat": 30.7308,
+   "lon": 79.4044,
+   "z": 6596,
+   "genau": "ca",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Nilkantha_(mountain)"
+  },
+  {
+   "art": "lager",
+   "name": "Panpatia Basislager",
+   "lat": 30.707,
+   "lon": 79.38,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NILKANTHA_WEST_RIDGE",
+   "name": "Westgrat (Moran 2000)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Martin Moran mit britischer Gruppe, Juni 2000",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "D+ bis TD-, UIAA IV+, Mixed schottisch II bis III",
+   "grad_uiaa": "Fels IV+, Eis 55 Grad",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Panpatia Basislager",
+     "lat": 30.707,
+     "lon": 79.38,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I im Gletscherbecken",
+     "lat": 30.72913,
+     "lon": 79.37325,
+     "z": 5100,
+     "genau": "ca"
+    },
+    {
+     "name": "Einstieg auf den Westgrat",
+     "lat": 30.73024,
+     "lon": 79.38936,
+     "z": 5550,
+     "genau": "ca"
+    },
+    {
+     "name": "Grattürme",
+     "lat": 30.73163,
+     "lon": 79.39547,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firngrat",
+     "lat": 30.7308,
+     "lon": 79.39964,
+     "z": 6150,
+     "genau": "ca"
+    },
+    {
+     "name": "Gipfel Nilkantha",
+     "lat": 30.7308,
+     "lon": 79.4044,
+     "z": 6596,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasrippe und Eisschlag-Querung",
+     "von_z": 4100,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Rinne rechts vom Westsattel",
+     "von_z": 5100,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Drei Grattürme",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Schneehang und Pfeiler",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Gipfelgrat mit glasigem Eis",
+     "von_z": 6150,
+     "bis_z": 6596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/",
+    "https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+   ],
+   "offen": "Ohne Fixseile im Alpinstil wiederholt 2001. Lage der Stellen geschätzt.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/",
+    "Abruf https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214593.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NILKANTHA_NORTH_FACE",
+   "name": "Nordwand (Grenzpolizei 1974)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Sonam Pulzor, Kanhiya Lal, Dilip Singh, Nima Dorje, 3. Juni 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; lawinengefährdete Wand",
+   "grad_uiaa": "Fels III, Eis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Satopanth-Gletscher",
+     "lat": 30.752,
+     "lon": 79.372,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I unter dem Westsattel",
+     "lat": 30.73913,
+     "lon": 79.38158,
+     "z": 4990,
+     "genau": "ca"
+    },
+    {
+     "name": "Lager II",
+     "lat": 30.733,
+     "lon": 79.3869,
+     "z": 5490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III in der Nordwand",
+     "lat": 30.73385,
+     "lon": 79.39852,
+     "z": 5920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nilkantha",
+     "lat": 30.7308,
+     "lon": 79.4044,
+     "z": 6596,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Westgrat",
+     "von_z": 4630,
+     "bis_z": 4990,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-kedarnath-nilkantha-shivling/"
+    },
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 4990,
+     "bis_z": 5490,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-kedarnath-nilkantha-shivling/"
+    },
+    {
+     "name": "Querung in die Nordwand",
+     "von_z": 5490,
+     "bis_z": 5920,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-kedarnath-nilkantha-shivling/"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 5920,
+     "bis_z": 6596,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-kedarnath-nilkantha-shivling/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-kedarnath-nilkantha-shivling/",
+    "https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+   ],
+   "offen": "Ein Anspruch von 1961 über dieselbe Wand wird nicht anerkannt. Höhen aus dem Bericht in Fuß, Lage geschätzt.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-kedarnath-nilkantha-shivling/",
+    "Abruf https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "Abruf https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NILKANTHA_NORDOSTGRAT",
+   "name": "Nordostgrat (Armee 1993)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Internationale Armee-Expedition unter H. S. Chauhan, 31. Mai 1993",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "kein Grad; rund 4000 m Fixseil",
+   "grad_uiaa": "Fels V, Eis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Eisfall",
+     "lat": 30.76302,
+     "lon": 79.4188,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 unter der Felswand",
+     "lat": 30.74691,
+     "lon": 79.41852,
+     "z": 5125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erreichen des Nordostgrats",
+     "lat": 30.73774,
+     "lon": 79.41186,
+     "z": 5790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 30.7333,
+     "lon": 79.40852,
+     "z": 6220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nilkantha",
+     "lat": 30.7308,
+     "lon": 79.4044,
+     "z": 6596,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfall und Felsband",
+     "von_z": 4455,
+     "bis_z": 5125,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/15/multinational-army-nilkanth-expedition-1993"
+    },
+    {
+     "name": "Eisgrat, zwei Felswände und Eisrinne",
+     "von_z": 5125,
+     "bis_z": 5790,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/15/multinational-army-nilkanth-expedition-1993"
+    },
+    {
+     "name": "Unter dem großen Überhang",
+     "von_z": 5790,
+     "bis_z": 6220,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/15/multinational-army-nilkanth-expedition-1993"
+    },
+    {
+     "name": "Eiswand und Wechtengrat",
+     "von_z": 6220,
+     "bis_z": 6596,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/50/15/multinational-army-nilkanth-expedition-1993"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/50/15/multinational-army-nilkanth-expedition-1993",
+    "https://en.wikipedia.org/wiki/Nilkantha_(mountain)"
+   ],
+   "offen": "Belagert mit Fixseilen. Höhen im Bericht für die Lager nur teilweise genannt und nicht sauber zum Gelände passend, hier am Gelände geschätzt.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://himalayanclub.org/hj/50/15/multinational-army-nilkanth-expedition-1993",
+    "Abruf https://en.wikipedia.org/wiki/Nilkantha_(mountain)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NILKANTHA_SOUTH_FACE",
+   "name": "Südwestwand Obscured Perception (USA 2017)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Anne Gilbert Chase, Jason Thompson, Chantel Astorga, 29. September bis 2. Oktober 2017",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "VI WI5 M6 A0, 70 Grad Schnee",
+   "grad_uiaa": "M6, WI5, A0",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 30.699,
+     "lon": 79.39,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 30.71274,
+     "lon": 79.38741,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak im Graben",
+     "lat": 30.72608,
+     "lon": 79.39991,
+     "z": 5670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sitzbiwak",
+     "lat": 30.72691,
+     "lon": 79.40158,
+     "z": 5945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf der Felsburg",
+     "lat": 30.72969,
+     "lon": 79.40186,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Vorgipfel",
+     "lat": 30.72996,
+     "lon": 79.40297,
+     "z": 6525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nilkantha",
+     "lat": 30.7308,
+     "lon": 79.4044,
+     "z": 6596,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 4115,
+     "bis_z": 5180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5180,
+     "bis_z": 5670,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+    },
+    {
+     "name": "Dünne Eisrinnen",
+     "von_z": 5670,
+     "bis_z": 5945,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+    },
+    {
+     "name": "Unter der Felsburg",
+     "von_z": 5945,
+     "bis_z": 6250,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+    },
+    {
+     "name": "Rechts um die Felsburg",
+     "von_z": 6250,
+     "bis_z": 6525,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6525,
+     "bis_z": 6596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214593.pdf",
+    "https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+   ],
+   "offen": "Der alte Stand nennt nur Südwand ohne Jahr, seine Quelle war nicht auffindbar. Eingetragen ist die belegte Erstbegehung der Südwestwand.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214593.pdf",
+    "Abruf https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NILKANTHA_SOUTHEAST_RIDGE",
+   "name": "Südostgrat (Versuch 1990)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Richard Topliss und Paul Ramsden, Höchstpunkt 23. September 1990",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alpin II bis III und schwerer, unvollendet",
+   "grad_uiaa": "Fels V, Eis 55 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 30.699,
+     "lon": 79.39,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Südost",
+     "lat": 30.71524,
+     "lon": 79.41852,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Point Alison",
+     "lat": 30.72024,
+     "lon": 79.41436,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter großer Turm",
+     "lat": 30.72413,
+     "lon": 79.41186,
+     "z": 5730,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4115,
+     "bis_z": 5180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/11/the-nilkanth-himalayan-expedition-1990/"
+    },
+    {
+     "name": "Türme bis Point Alison",
+     "von_z": 5180,
+     "bis_z": 5430,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/11/the-nilkanth-himalayan-expedition-1990/"
+    },
+    {
+     "name": "Weiter zum zweiten Turm",
+     "von_z": 5430,
+     "bis_z": 5730,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/11/the-nilkanth-himalayan-expedition-1990/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/47/11/the-nilkanth-himalayan-expedition-1990/",
+    "https://www.mef.org.uk/expeditions/scottish-garhwal-1992",
+    "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+   ],
+   "offen": "Der Grat ist nach den gelesenen Quellen nie bis zum Gipfel gelungen. Smythe kam 1937 nach dem Bericht bis rund 5950 m.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://www.himalayanclub.org/hj/47/11/the-nilkanth-himalayan-expedition-1990/",
+    "Abruf https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NILKANTHA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Martin Moran mit britischer Gruppe, Juni 2000",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "D+ bis TD-, UIAA IV+, Mixed schottisch II bis III",
+   "grad_uiaa": "Fels IV+, Eis 55 Grad",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Panpatia Basislager",
+     "lat": 30.707,
+     "lon": 79.38,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I im Gletscherbecken",
+     "lat": 30.72913,
+     "lon": 79.37325,
+     "z": 5100,
+     "genau": "ca"
+    },
+    {
+     "name": "Einstieg auf den Westgrat",
+     "lat": 30.73024,
+     "lon": 79.38936,
+     "z": 5550,
+     "genau": "ca"
+    },
+    {
+     "name": "Grattürme",
+     "lat": 30.73163,
+     "lon": 79.39547,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firngrat",
+     "lat": 30.7308,
+     "lon": 79.39964,
+     "z": 6150,
+     "genau": "ca"
+    },
+    {
+     "name": "Gipfel Nilkantha",
+     "lat": 30.7308,
+     "lon": 79.4044,
+     "z": 6596,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasrippe und Eisschlag-Querung",
+     "von_z": 4100,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Rinne rechts vom Westsattel",
+     "von_z": 5100,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Drei Grattürme",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Schneehang und Pfeiler",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Gipfelgrat mit glasigem Eis",
+     "von_z": 6150,
+     "bis_z": 6596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/",
+    "https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+   ],
+   "offen": "Am häufigsten wiederholt, auch Abstiegsweg 2017.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/",
+    "Abruf https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214593.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NILKANTHA_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_NILKANTHA_ABSTIEG",
+   "name": "Üblicher Abstieg: Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Martin Moran mit britischer Gruppe, Juni 2000",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "D+ bis TD-, UIAA IV+, Mixed schottisch II bis III",
+   "grad_uiaa": "Fels IV+, Eis 55 Grad",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Panpatia Basislager",
+     "lat": 30.707,
+     "lon": 79.38,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I im Gletscherbecken",
+     "lat": 30.72913,
+     "lon": 79.37325,
+     "z": 5100,
+     "genau": "ca"
+    },
+    {
+     "name": "Einstieg auf den Westgrat",
+     "lat": 30.73024,
+     "lon": 79.38936,
+     "z": 5550,
+     "genau": "ca"
+    },
+    {
+     "name": "Grattürme",
+     "lat": 30.73163,
+     "lon": 79.39547,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firngrat",
+     "lat": 30.7308,
+     "lon": 79.39964,
+     "z": 6150,
+     "genau": "ca"
+    },
+    {
+     "name": "Gipfel Nilkantha",
+     "lat": 30.7308,
+     "lon": 79.4044,
+     "z": 6596,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasrippe und Eisschlag-Querung",
+     "von_z": 4100,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Rinne rechts vom Westsattel",
+     "von_z": 5100,
+     "bis_z": 5550,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Drei Grattürme",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Schneehang und Pfeiler",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    },
+    {
+     "name": "Gipfelgrat mit glasigem Eis",
+     "von_z": 6150,
+     "bis_z": 6596,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/",
+    "https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "https://publications.americanalpineclub.org/articles/13201214593.pdf"
+   ],
+   "offen": "Abklettern und Abseilen. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Nilkantha Garhwal climbing history routes first ascent west ridge north face",
+    "Nilkantha south face attempt southeast ridge attempt Garhwal AAJ 2002",
+    "Nilkanth south face 2001 attempt American Alpine Journal 2002",
+    "Abruf https://www.himalayanclub.org/hj/57/6/nilkanth-west-ridge/",
+    "Abruf https://en.wikipedia.org/wiki/Nilkantha_(mountain)",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214593.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NILKANTHA_WEST_RIDGE"
+  }
+ ]
+}
