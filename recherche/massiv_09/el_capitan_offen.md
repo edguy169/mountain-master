@@ -44,7 +44,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 88 | Ned's Excellent Adventure | 5.10 A4+ | Law, Hollinger, 08/1998 | |
 | 89 | Kaos | 5.7 A4+ | Gerberding, Bengston, 04/1993 | |
 | 94 | Surgeon General | 5.9 A5 | Kohl, Shipley, 05/1990 | |
-| 95 | Slacker's Toil | 5.9 A5 | J. Beyer, 05/2001 | |
 | 98 | Plastic Surgery Disaster | 5.8 A5 | E. Kohl, 06/1991 | |
 | 99 | Bad Seed | 5.9 A4 | T. Johnson, B. Russell, 10/1988 | |
 | 101 | Bad to the Bone | 5.9+ A4 | J. Smith, L. Painkiher, 08/1984 | |
@@ -58,7 +57,7 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | | Snake | offen | Franek, Walace, 1983 | |
 | | Allied Forces | offen | O.R. Wiik, 1999 | climbing-history.org/climb/7667 |
 | | Iron-Son | offen | Variante | |
-| | Cowboys in Space | A5 | Child, Leavitt, 1985 | neu aufgetaucht (Jahrbuch 1985): zwischen Tangerine Trip und Zenyatta Mondatta, letzte Längen mit dieser |
+| | Bellagio | 5.9+ R A4 | S. Schneider, 2019 | AAJ 13201215371: zwischen Mirage und Lurking Fear, kleine Kupferköpfe, Haken, Nieten |
 
 ## Als Nächstes öffnen (beim Seitenabruf am 24.12. ans Stundenlimit gestoßen)
 
@@ -73,3 +72,6 @@ Außerdem: https://gripped.com/?p=40751 (Iron Hawk: erst 5 Längen nach Westen),
 
 Nachtrag zum Öffnen (diese sind eingetragen, aber nur nach Suchtreffern, die Seiten selbst noch nicht gelesen): Direct Line (AAJ 13201214580), PreMuir und The Shaft (planetmountain), Secret Passage (ukclimbing 70070), Lost in Translation (planetmountain), Adrift (planetmountain).
 Atlantis: Suchtreffer sagt, Einstieg in der Nische links der Block Party, erste zwei Längen bis Nischenoberkante, teilt Längen mit Tempest, großes Band bei zwei Dritteln. Vor dem Eintragen die AAJ-Seite oben lesen.
+Cowboys in Space (Jahrbuch 1985) ist dieselbe Route wie Lost in America (gleiche Erstbegeher, Jahr und Lage) und schon eingetragen.
+Every Man for Himself: AAJ 12200016902 (Suchtreffer) sagt, Beginn rechts von Gollum, dann durch Pacific Ocean Wall und North America Wall. Dort steht auch Dark Star, 10 Längen zwischen Chinese Water Torture und East Buttress.
+Atlantic Ocean Wall (Jahrbuch 1985): Beginn neben der Felsnarbe beim Footstool, Einmündung in den New Jersey Turnpike 8 Längen unter dem Ausstieg. Beim Nachtragen mit dem Eintrag vergleichen.

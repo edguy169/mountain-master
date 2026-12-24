@@ -359,3 +359,5 @@ R('HEAVY_METAL','Heavy Metal and Tinker Toys',1998,'Boulos Ayad, Jim Bridwell, T
   [AAJH,AAJ85],
   'Belegt: beginnt rund 10 m rechts von Wyoming Sheep Ranch und Continental Drift, 11 eigene Längen meist nach rechts, dann 2 Längen Atlantic Ocean Wall und der New Jersey Turnpike bis oben. Seitliche Lage geschätzt.',
   ['Gerberding El Capitan new route Gulf Stream Kaos Heavy Metal and Tinker Toys Every Man for Himself AAJ','Gulf Stream El Capitan Gerberding 1999 New Jersey Turnpike Boston Tea Party route'])
+F('Slacker’s Toil','VI 5.9 A5, Jim Beyer 2001, gut vier Seillängen Variante','laut Jahrbuch eine Variante zu Surgeon General und Lunar Eclipse, Verlauf nicht beschrieben')
+F('Welcome to Afghanistan','A4 bis A5, Jim Bridwell, rund 10 Seillängen','im Jahrbuch nur ganz rechts an der Wand genannt, Verlauf nicht beschrieben')
