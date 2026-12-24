@@ -1,0 +1,1145 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RITTER",
+ "name": "Mount Ritter",
+ "hoehe": 4006,
+ "lat": 37.6894,
+ "lon": -119.199,
+ "gestein": [
+  {
+   "was": "Ganzer Berg",
+   "gestein": "dunkles, umgewandeltes Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://www.yosemite.ca.us/library/climbers_guide/evolution_black_divide.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Ritter",
+   "lat": 37.68912,
+   "lon": -119.19968,
+   "z": 4008,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Ritter",
+   "bemerkung": "Höhe 4008 m laut Wikipedia, 4006 m laut Massivliste."
+  },
+  {
+   "art": "scharte",
+   "name": "Ritter Banner Sattel",
+   "lat": 37.6945,
+   "lon": -119.1988,
+   "z": 3627,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+  },
+  {
+   "art": "lager",
+   "name": "Ediza Lake",
+   "lat": 37.685,
+   "lon": -119.169,
+   "z": 2830,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150499",
+   "bemerkung": "Bestes und nächstes Lager am Nordwestufer."
+  },
+  {
+   "art": "lager",
+   "name": "Thousand Island Lake",
+   "lat": 37.72,
+   "lon": -119.185,
+   "z": 2996,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Ritter Lake",
+   "lat": 37.689,
+   "lon": -119.213,
+   "z": 3412,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+  },
+  {
+   "art": "ort",
+   "name": "Agnew Meadows",
+   "lat": 37.6815,
+   "lon": -119.0865,
+   "z": 2532,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150499",
+   "bemerkung": "Ausgangspunkt an der Straße."
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_RITTER_SOUTHEAST_GLACIER_ROUTE",
+   "name": "Southeast Glacier Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": [
+    "Lewis Clark",
+    "Ernest Dawson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS Klasse 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ediza Lake",
+     "lat": 37.685,
+     "lon": -119.169,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz unter dem Ritter Banner Sattel",
+     "lat": 37.6895,
+     "lon": -119.187,
+     "z": 3093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsstufen unter dem Südostgletscher",
+     "lat": 37.6875,
+     "lon": -119.19,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rand des Südostgletschers",
+     "lat": 37.686,
+     "lon": -119.1925,
+     "z": 3451,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgletscher Mitte",
+     "lat": 37.6868,
+     "lon": -119.1945,
+     "z": 3718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Secor Rinne",
+     "lat": 37.6873,
+     "lon": -119.199,
+     "z": 3852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": 37.6882,
+     "lon": -119.1993,
+     "z": 3916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Ritter",
+     "lat": 37.68912,
+     "lon": -119.19968,
+     "z": 4008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seeufer und Pfad bachaufwärts",
+     "von_z": 2830,
+     "bis_z": 3093,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Felsstufen und Platten links der Abbrüche",
+     "von_z": 3093,
+     "bis_z": 3276,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Schutthänge zum Gletscher",
+     "von_z": 3276,
+     "bis_z": 3451,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Südostgletscher an der Nordseite",
+     "von_z": 3451,
+     "bis_z": 3852,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Secor Rinne",
+     "von_z": 3852,
+     "bis_z": 3916,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Blockgelände am Gipfelgrat",
+     "von_z": 3916,
+     "bis_z": 4008,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
+    "https://summitpost.org/southeast-glacier/155688",
+    "https://en.wikipedia.org/wiki/Mount_Ritter"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste bekannte Begehung dieser Seite 1931 durch eine Gruppe des Sierra Club. Der Führer nimmt an, dass John Muir hier 1872 abgestiegen ist. Norman Clyde ging 1928 die Südseite des Gletschers.",
+   "gesucht": [
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
+    "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class",
+    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
+    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_RITTER_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1872,
+   "erstbegeher": [
+    "John Muir"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "YDS Klasse 3, Schnee",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Thousand Island Lake",
+     "lat": 37.72,
+     "lon": -119.185,
+     "z": 2996,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld unter der Nordwand",
+     "lat": 37.696,
+     "lon": -119.2,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ritter Banner Sattel",
+     "lat": 37.6945,
+     "lon": -119.1988,
+     "z": 3627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Rinne über dem Gletscher",
+     "lat": 37.692,
+     "lon": -119.2,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in die linke Rinne",
+     "lat": 37.691,
+     "lon": -119.1997,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordostgrat",
+     "lat": 37.69,
+     "lon": -119.1995,
+     "z": 3935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Ritter",
+     "lat": 37.68912,
+     "lon": -119.19968,
+     "z": 4008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seen, Blockfelder und Moränen",
+     "von_z": 2996,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    },
+    {
+     "name": "Firnfelder zum Sattel",
+     "von_z": 3400,
+     "bis_z": 3627,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    },
+    {
+     "name": "Oberer Nordgletscher, im Spätsommer blank",
+     "von_z": 3627,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    },
+    {
+     "name": "Mittlere Rinne",
+     "von_z": 3750,
+     "bis_z": 3840,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    },
+    {
+     "name": "Schräges Band nach links",
+     "von_z": 3840,
+     "bis_z": 3870,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    },
+    {
+     "name": "Schmale Rampe schräg links, oft mit Schnee",
+     "von_z": 3870,
+     "bis_z": 3935,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    },
+    {
+     "name": "Grat nach Westen zum Gipfel",
+     "von_z": 3935,
+     "bis_z": 4008,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=158592"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
+    "https://www.summitpost.org/view_object.php?object_id=158592",
+    "https://www.mountainproject.com/route/105810186/north-face",
+    "https://en.wikipedia.org/wiki/Mount_Ritter"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. John Muir allein im Oktober 1872.",
+   "gesucht": [
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
+    "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class",
+    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
+    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_RITTER_WEST_RIDGE",
+   "name": "West Ridge (Westhang und Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1892,
+   "erstbegeher": [
+    "Theodore S. Solomons"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS Klasse 2",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Oberer Ritter Lake",
+     "lat": 37.689,
+     "lon": -119.213,
+     "z": 3412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Becken",
+     "lat": 37.6875,
+     "lon": -119.207,
+     "z": 3458,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe ins obere Becken",
+     "lat": 37.6858,
+     "lon": -119.2055,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Rinne",
+     "lat": 37.685,
+     "lon": -119.203,
+     "z": 3675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 37.686,
+     "lon": -119.2,
+     "z": 3829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit der Gletscherroute",
+     "lat": 37.6875,
+     "lon": -119.1998,
+     "z": 3876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Ritter",
+     "lat": 37.68912,
+     "lon": -119.19968,
+     "z": 4008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttfächer ins untere Becken",
+     "von_z": 3412,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+    },
+    {
+     "name": "Breite Rampe ins obere Becken",
+     "von_z": 3500,
+     "bis_z": 3600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+    },
+    {
+     "name": "Oberes Becken und Rinne",
+     "von_z": 3600,
+     "bis_z": 3700,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+    },
+    {
+     "name": "Rampe links aus der Rinne auf den Südgrat",
+     "von_z": 3700,
+     "bis_z": 3829,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 3829,
+     "bis_z": 3876,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+    },
+    {
+     "name": "Letzter Aufschwung zum Gipfel",
+     "von_z": 3876,
+     "bis_z": 4008,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/438342/west-slope.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/438342/west-slope.html",
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. In keiner gelesenen Quelle gibt es eine Route namens West Ridge. Eingetragen ist der bekannte Weg von Westen über den Westhang und den Südgrat, den Theodore Solomons 1892 zuerst ging.",
+   "gesucht": [
+    "\"Mount Ritter\" \"west ridge\" climb Secor class 4 first ascent",
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
+    "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RITTER_NORTHEAST_BUTTRESS",
+   "name": "Northeast Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1941,
+   "erstbegeher": [
+    "Art Argiewicz",
+    "Lorin Trubschenk"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS Klasse 3 bis 4",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Kar zwischen Banner Peak und Mount Ritter",
+     "lat": 37.6935,
+     "lon": -119.1925,
+     "z": 3413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 37.692,
+     "lon": -119.1955,
+     "z": 3504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte",
+     "lat": 37.6913,
+     "lon": -119.1965,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 37.6905,
+     "lon": -119.198,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat östlich des Gipfels",
+     "lat": 37.6896,
+     "lon": -119.199,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Ritter",
+     "lat": 37.68912,
+     "lon": -119.19968,
+     "z": 4008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Schnee zum Pfeilerfuß",
+     "von_z": 3413,
+     "bis_z": 3504,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+    },
+    {
+     "name": "Unterer Pfeiler, fester Fels",
+     "von_z": 3504,
+     "bis_z": 3650,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+    },
+    {
+     "name": "Bänder mit Schutt",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3800,
+     "bis_z": 3940,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3940,
+     "bis_z": 4008,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+   ],
+   "offen": "Nur eine Zeile im Führer von 1954: rund 600 m vom Kar zum Gipfelgrat, östlich des großen Schneebands der Nordwand. Linie und Höhen sind geschätzt. Der Führer nennt die Begehung, nicht ausdrücklich als erste.",
+   "gesucht": [
+    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
+    "Mount Ritter climbers guide Minarets yosemite.ca.us library North Face West Arete routes class",
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_RITTER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg vom Ediza Lake",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "Lewis Clark",
+    "Ernest Dawson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS Klasse 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ediza Lake",
+     "lat": 37.685,
+     "lon": -119.169,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz unter dem Ritter Banner Sattel",
+     "lat": 37.6895,
+     "lon": -119.187,
+     "z": 3093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsstufen unter dem Südostgletscher",
+     "lat": 37.6875,
+     "lon": -119.19,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rand des Südostgletschers",
+     "lat": 37.686,
+     "lon": -119.1925,
+     "z": 3451,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgletscher Mitte",
+     "lat": 37.6868,
+     "lon": -119.1945,
+     "z": 3718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Secor Rinne",
+     "lat": 37.6873,
+     "lon": -119.199,
+     "z": 3852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": 37.6882,
+     "lon": -119.1993,
+     "z": 3916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Ritter",
+     "lat": 37.68912,
+     "lon": -119.19968,
+     "z": 4008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seeufer und Pfad bachaufwärts",
+     "von_z": 2830,
+     "bis_z": 3093,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Felsstufen und Platten links der Abbrüche",
+     "von_z": 3093,
+     "bis_z": 3276,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Schutthänge zum Gletscher",
+     "von_z": 3276,
+     "bis_z": 3451,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Südostgletscher an der Nordseite",
+     "von_z": 3451,
+     "bis_z": 3852,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Secor Rinne",
+     "von_z": 3852,
+     "bis_z": 3916,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Blockgelände am Gipfelgrat",
+     "von_z": 3916,
+     "bis_z": 4008,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html",
+    "https://summitpost.org/southeast-glacier/155688"
+   ],
+   "offen": "Derselbe Weg wie die Southeast Glacier Route. Der Führer nennt ihn den leichtesten vom Ediza Lake.",
+   "gesucht": [
+    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde",
+    "Climber's Guide High Sierra 1954 Ritter Range Mount Ritter first ascent Minarets chapter",
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_RITTER_SOUTHEAST_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_RITTER_ABSTIEG",
+   "name": "Abstieg durch die Owens Rinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS Klasse 2",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Ediza Lake",
+     "lat": 37.685,
+     "lon": -119.169,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rand des Südostgletschers",
+     "lat": 37.686,
+     "lon": -119.1925,
+     "z": 3451,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgletscher Mitte",
+     "lat": 37.6868,
+     "lon": -119.1945,
+     "z": 3718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Owens Rinne",
+     "lat": 37.6875,
+     "lon": -119.1998,
+     "z": 3876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Owens Rinne",
+     "lat": 37.6882,
+     "lon": -119.2,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mount Ritter",
+     "lat": 37.68912,
+     "lon": -119.19968,
+     "z": 4008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Schutt zurück zum See (im Aufstieg gelesen)",
+     "von_z": 2830,
+     "bis_z": 3451,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Gletscher bis zum unteren Rand",
+     "von_z": 3451,
+     "bis_z": 3876,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Owens Rinne",
+     "von_z": 3876,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    },
+    {
+     "name": "Blockgrat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4008,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southeast-glacier/155688"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-ritter/climbers-log/150499/d-93554",
+    "https://summitpost.org/southeast-glacier/155688",
+    "https://www.yosemite.ca.us/library/climbers_guide/minarets_ritter_range.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die Owens Rinne liegt höher am Gletscher als die Secor Rinne und gilt als der sanftere Weg. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde",
+    "Mount Ritter routes Southeast Glacier route North Face couloir West Ridge first ascent Muir 1872",
+    "\"Mount Ritter\" \"west ridge\" climb Secor class 4 first ascent"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nicht eigens eingetragen: die Clyde Variante am Südostgletscher, der Zugang von Osten zum Sattel mit Schluss wie die Nordwand, der Nebenzacken (Highest Pinnacle, 1936)."
+}
