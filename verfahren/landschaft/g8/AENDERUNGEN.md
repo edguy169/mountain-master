@@ -22,5 +22,6 @@ Ausgangspunkt ist `verfahren/landschaft/fraenkische/` mit den berichtigten Ränd
 | `klettergarten.py`, `unterbau` | `_unterbau_m` und `_kante_m`: Gelände liegt unter flachen Absätzen tiefer und taucht an der Oberkante allmählich unter das Netz | Helle Flecken auf Absätzen, Zacken an der Oberkante | ja |
 | `klettergarten.py`, `routen` | `griffe_passend`: leichter Weg über steiles Blockwerk bekommt große Griffe. `orte_lage`: berichtigte Lage eines Orts | Prüfregel Steilheit gegen Griffe, falsche Lage in der Recherche | ja |
 | `stueck.py`, `zusammen` | `bild_hell` und `fels_im_bild`: Helligkeit des Satellitenbilds, flache Felsköpfe in der Farbe des Felsens | Die Köpfe waren reinweiß | für helle Landschaften |
+| `stueck.py`, `bau` | Ein Netz rund um einen Turm wiederholt am Ende seine erste Säule | Sonst bleibt an der Naht ein Spalt (Hidden Tower, Krottenseer Turm) | **ja** |
 
 Alle neuen Schalter sind ohne Eintrag in der Konfig aus. Drei Wandnetze der Karte 148 wurden mit altem und neuem Programm verglichen, sie sind gleich.
