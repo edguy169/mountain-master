@@ -106,7 +106,7 @@ public sealed partial class Spielwerte
         if (x.LagerFrage is not null) l.Add(new(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), (T("seite.spiel_entscheiden"), () => Frage(LagerWeg))));
         if (MeinAuftrag is { } a) l.Add(new(T("seite.spiel_dein_tag", ("was", Aufgabentext(a.Was, a.Nach))), (T("seite.spiel_selbst_gehen"), GeheEtappe), (T("seite.spiel_heute_bleiben"), () => { Teile(_t.Ich, Tagwerk.Ruhen, a.Von); return Seitennamen.Expedition; })));
         if (x.Angriff is { Zurueck: false }) l.Add(new(T("seite.spiel_gipfelteam"), (T("seite.spiel_zurueckrufen"), () => { x.RufeZurueck(); return Seitennamen.Expedition; })));
-        foreach (var g in _t.Gruende) l.Add(g == Haltegrund.ZeitReichtNicht ? new(T(Leitentexte.Schluessel(g)), (T("seite.spiel_weiter_versuchen"), () => { _t.Gruende.Remove(g); return Seitennamen.Expedition; }), (T("seite.spiel_abbrechen"), () => Frage(Abbrechen))) : new(T(Leitentexte.Schluessel(g)))); return l.Take(3).ToList();
+        foreach (var g in _t.Gruende) l.Add(g == Haltegrund.ZeitReichtNicht ? new(T(Leitentexte.Schluessel(g)), (T("seite.spiel_weiter_versuchen"), () => { _t.Gruende.Remove(g); return Seitennamen.Expedition; }), (T("seite.spiel_abbrechen"), () => Frage(Aufgeben))) : new(T(Leitentexte.Schluessel(g)))); return l.Take(3).ToList();
     }
     public string JetztErledigen(int nr, int knopf) => !_t.Laeuft ? _kern.Ablauf.Seite : Jetzt().ElementAtOrDefault(nr) is { } d && knopf >= 0 && knopf < d.Knoepfe.Length ? d.Knoepfe[knopf].Tu() : Seitennamen.Expedition;
 
@@ -274,9 +274,9 @@ public sealed partial class Spielwerte
         {
             case KeineLager: if (nr != 0) return Seitennamen.Packliste; SetzeStil(Expeditionsart.Alpinstil); return _kern.GeheLos();
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
-            case Abbrechen when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();
+            case Abbrechen or Aufgeben when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();
             case LagerWeg when Ex?.LagerFrage is { } l: if (nr < 0) return Seitennamen.Expedition; if (nr > l.Wege.Count) return Seitennamen.Expedition; Ex.Waehle(l.Lager, nr < l.Wege.Count ? l.Wege[nr] : null); return NachTag();
-            case Absagen or Abbrechen: return Seitennamen.Planung;
+            case Absagen or Abbrechen: return Seitennamen.Planung;                    // Aufgeben fragt auf der Seite der Expedition, dahin geht es auch zurück
         }
         return _t.Laeuft ? TourSeite : _t.Bericht is not null ? Seitennamen.Bericht : Seitennamen.Ziel;
     }

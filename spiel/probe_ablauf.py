@@ -265,18 +265,19 @@ async def auf_tour(s,ok,wie,foto):
             await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0')
         elif n=='expedition':
             if i in(3,20,45):await s.pruefe(f'{wie} expedition, Schritt {i}')
-            k=await s.g.locator('.jetzt .tinte').count();await s.irgendwohin(merk='jetzt0_0' if k and i%2 else 'ereignis')
+            k=await s.g.locator('.jetzt .tinte').count();await s.irgendwohin(css='.jetzt .tinte >> nth=0' if k and i%2 else '[data-merk="ereignis"]')
         elif n=='frage':await s.pruefe(f'{wie} frage unterwegs');await s.irgendwohin(merk='antwort0')
         else:break
         if i==40 and await wo(s)=='expedition':await seite('expedition_lager')
     ok(berg,f'{wie}, am Everest geht man selbst los')
     await zum_start(s)
 
-async def fotos_tour(neu,ok,ordner):
-    for deutsch in(False,True):
-        for w,h in((1920,1080),(1280,720)):
-            s=await neu(w,h,0 if not deutsch and w==1920 else .6);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
-            await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
-            ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
+def fotos_tour(deutsch,w,h):
+    async def lauf(neu,ok,ordner):
+        s=await neu(w,h,0 if not deutsch and w==1920 else .6);await sprache(s,deutsch);wie=f'{"de" if deutsch else "en"} {w}'
+        await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
+    return lauf
+FOTOS_TOUR=[(f'fotos_tour_{"de" if d else "en"}_{w}',fotos_tour(d,w,h)) for d in(False,True) for w,h in((1920,1080),(1280,720))]
 
-ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]+BERG3D+TOUREN
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+TOUREN

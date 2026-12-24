@@ -130,7 +130,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .plus { width: 44px; height: 44px; flex: none; border-radius: 4px; border: 1px solid var(--rand); background: var(--flaeche); display: grid; place-items: center; padding: 0; }
 .faehigkeiten { padding: 18px 24px; gap: 10px; }
 
-.eigenschaften { padding: 16px 22px; gap: 10px; }
+.eigenschaften { padding: 16px 22px; gap: 10px; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
+.eigenschaften > * { flex-shrink: 0; }
 .wahl + .titelzeile { margin-top: 12px; }
 .wahl { display: flex; flex-wrap: wrap; gap: 8px; }
 .wahl button { height: 40px; padding: 0 12px; border-radius: 4px; font-size: 15px; background: var(--flaeche); border: 1px solid var(--rand); white-space: nowrap; }

@@ -13,7 +13,7 @@ public sealed class GanzeTour : IDisposable
 {
     private readonly string _ordner; private readonly Random _r; private SeitenTests.Spieler _s; private readonly TextWriter? _aus;
     public string Seite { get; private set; } = Seitennamen.Start; public string? Drueber { get; private set; } public JsonObject Werte { get; private set; } = new();
-    public int Klicks { get; private set; } public int Szenen { get; private set; } public int Geladen { get; private set; }
+    public int Klicks { get; private set; } public int Szenen { get; private set; } public int Geladen { get; private set; } public int Ruhetage { get; private set; }
     public double LaengsteSzene { get; private set; } public double LaengsterKlick { get; private set; } public string LaengsteWas { get; private set; } = ""; public string LaengsterWas { get; private set; } = "";
     public string Weg { get; private set; } = "";
 
@@ -26,10 +26,13 @@ public sealed class GanzeTour : IDisposable
     {
         string t = Werte.ToJsonString(); foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "leiten.", "expedition.", "linie.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal) && !t.Contains("[" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {t[Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40)..][..Math.Min(120, t.Length - Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40))]}");
         Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
+        // Wer den Tag im Lager verbringt, liest nur, was dort geschah, nicht den Weg der anderen mit „du“
+        if (_einTag >= 0 && Hier == Seitennamen.Expedition && Werte["heute"]!.GetValue<string>().Length > 0 && Kern is { Lagerszenen: { } l, Expedition: { } ex } && ex.Leute.First(m => m.Nummer == l.Erzaehler.Spieler) is { Heute: MountainMaster.Kern.Leiten.Tagwerk.Ruhen or MountainMaster.Kern.Leiten.Tagwerk.Frei } ich && l.Tagebuch[^1].Tag == ex.Heute.AddDays(-1))
+        { Ruhetage++; foreach (var satz in l.Tagebuch[^1].Jetzt) Ist.Wahr(satz.Feld == ex.Lager[ich.Wo].Feld || satz.Feld == ex.Lager[_einTag].Feld || satz.Wer == ich.Nummer || satz.Wen == ich.Nummer || ex.Lager.Any(o => o.Feld == satz.Feld && !o.Steht), $"„{l.Erzaehler.Text(satz)}“ geschah woanders"); }
     }
     public void Klick(string art, params (string, JsonNode)[] daten)
     {
-        var d = new JsonObject(); foreach (var (k, v) in daten) d[k] = v; string von = Hier; Klicks++; Weg = Weg.Length > 4000 ? Weg[^3000..] : Weg; Weg += $" {von}/{art}{(d.Count > 0 ? d.ToJsonString() : "")}"; var uhr = Stopwatch.StartNew(); var a = _s.Sende(von, art, d); double t = uhr.Elapsed.TotalSeconds;
+        var d = new JsonObject(); foreach (var (k, v) in daten) d[k] = v; string von = Hier; Klicks++; Weg = Weg.Length > 4000 ? Weg[^3000..] : Weg; Weg += $" {von}/{art}{(d.Count > 0 ? d.ToJsonString() : "")}"; _einTag = art == "vorspulen" && d["wie"]!.GetValue<string>() == "tag" && Kern is { Lagerszenen: { } sz, Expedition: { } ex } ? ex.Leute.First(m => m.Nummer == sz.Erzaehler.Spieler).Wo : -1; var uhr = Stopwatch.StartNew(); var a = _s.Sende(von, art, d); double t = uhr.Elapsed.TotalSeconds;
         var zeige = _s.Antworten.Where(x => x["art"]!.GetValue<string>() == "zeige").Select(x => x["daten"]!.AsObject()).ToList(); foreach (var z in zeige) { if (z["ueber"]!.GetValue<bool>()) Drueber = z["seite"]!.GetValue<string>(); else { Seite = z["seite"]!.GetValue<string>(); Drueber = null; } }
         if (t > .7) _aus?.WriteLine($"    LANG {t:0.00} s {von}/{art}{d.ToJsonString()}"); bool szene = von is Seitennamen.AmBerg or Seitennamen.Frage || von == Seitennamen.Expedition || art is "los" or "laden"; if (szene) { if (t > LaengsteSzene) (LaengsteSzene, LaengsteWas) = (t, von + "/" + art + d.ToJsonString()); } else if (t > LaengsterKlick) (LaengsterKlick, LaengsterWas) = (t, von + "/" + art);
         if (zeige.Count > 0) Hole(); else if (a.Count > 0) { Werte = a; Pruefe(); }
@@ -42,6 +45,7 @@ public sealed class GanzeTour : IDisposable
         Ist.Gleich(seite, Hier, "Laden zeigt die Seite von eben"); string nachher = Werte.ToJsonString(); if (vorher != nachher) { int i = 0; while (i < Math.Min(vorher.Length, nachher.Length) && vorher[i] == nachher[i]) i++; throw new PruefungFehlt($"nach dem Laden steht auf {seite} etwas anderes: {vorher[Math.Max(0, i - 80)..Math.Min(vorher.Length, i + 80)]} statt {nachher[Math.Max(0, i - 80)..Math.Min(nachher.Length, i + 80)]}"); }
     }
 
+    private int _einTag = -1;                                               // wo die eigene Figur vor dem Tag war, der gerade vergangen ist, sonst -1
     private int Zufall(int n) => _r.Next(n);
     private JsonArray L(string n) => Werte[n]!.AsArray();
 
@@ -88,12 +92,12 @@ public sealed class GanzeTour : IDisposable
     /// <summary>Für die Konsole: so viele Touren ohne Oberfläche, mit Zeiten.</summary>
     public static int Lauf(int ab, int zahl, int? gebiet, TextWriter aus)
     {
-        int rot = 0; double szene = 0, klick = 0; string sw = "", kw = ""; var uhr = Stopwatch.StartNew(); long klicks = 0; int geladen = 0;
+        int rot = 0, ruhe = 0; double szene = 0, klick = 0; string sw = "", kw = ""; var uhr = Stopwatch.StartNew(); long klicks = 0; int geladen = 0;
         for (int i = ab; i < ab + zahl; i++)
         {
-            GanzeTour? t = null; try { aus.WriteLine($"Tour {i}"); t = new GanzeTour(i, aus); t.Spiele(gebiet); } catch (Exception e) { rot++; aus.WriteLine($"ROT  Tour {i}: {(e is PruefungFehlt ? e.Message : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 900)..] : "")}"); }
-            if (t is null) continue; klicks += t.Klicks; geladen += t.Geladen; if (t.LaengsteSzene > szene) (szene, sw) = (t.LaengsteSzene, $"Tour {i} {t.LaengsteWas}"); if (t.LaengsterKlick > klick) (klick, kw) = (t.LaengsterKlick, $"Tour {i} {t.LaengsterWas}"); t.Dispose();
+            GanzeTour? t = null; try { aus.WriteLine($"Tour {i}"); t = new GanzeTour(i, aus); t.Spiele(gebiet); } catch (Exception e) { rot++; aus.WriteLine($"ROT  Tour {i}: {(e is PruefungFehlt ? e.Message : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 2600)..] : "")}"); }
+            if (t is null) continue; klicks += t.Klicks; geladen += t.Geladen; ruhe += t.Ruhetage; if (t.LaengsteSzene > szene) (szene, sw) = (t.LaengsteSzene, $"Tour {i} {t.LaengsteWas}"); if (t.LaengsterKlick > klick) (klick, kw) = (t.LaengsterKlick, $"Tour {i} {t.LaengsterWas}"); t.Dispose();
         }
-        aus.WriteLine($"{zahl} Touren, {rot} rot, {klicks} Klicks, {geladen} mal geladen, {uhr.Elapsed.TotalSeconds:0} s. Längste Szene oder längster Tag {szene:0.00} s ({sw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;
+        aus.WriteLine($"{zahl} Touren, {rot} rot, {klicks} Klicks, {geladen} mal geladen, {ruhe} Ruhetage im Lager geprüft, {uhr.Elapsed.TotalSeconds:0} s. Längste Szene oder längster Tag {szene:0.00} s ({sw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;
     }
 }

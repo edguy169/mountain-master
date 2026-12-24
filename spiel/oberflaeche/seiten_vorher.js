@@ -150,7 +150,7 @@
   };
 
   B.seiten.charakter = function (d) {
-    return neu('charakter', 3, d, 'seite.charakter_wuerfeln', h('div', '.kasten.eigenschaften', null, d.gruppen.map(function (g) {
+    return neu('charakter', 3, d, 'seite.charakter_wuerfeln', h('div', '.kasten.eigenschaften', { id: 'eigenschaften' }, d.gruppen.map(function (g) {
       return [
         h('div', '.titelzeile', null, [h('span', '', null, g.name), h('span', '', null, g.stand)]),
         h('div', '.wahl', null, g.eigenschaften.map(function (e) {

@@ -48,7 +48,7 @@ public sealed partial class Szenenfolge
         if (Offen is { Gewaehlt: null } o && o.Wahlen.Any(w => w.Geht)) throw new InvalidOperationException("Diese Szene wartet auf eine Wahl"); Offen = null;
         while (!ZuEnde)
         {
-            if (_b.Gruppe is not { } g) { Schluss(); break; }
+            Hilft(); if (_b.Gruppe is not { } g) { Schluss(); break; }
             bool erste = Tagebuch.Count == 0 && !Gefragt && !_b.Begonnen; if (erste) Hole();                         // der Aufbruch
             if (!Gefragt && !Vorbei(g)) Tritt();
             bool passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); var bis = g.Jetzt; int feld = g.Feld; if (!Gefragt && passiert && !Vorbei(g) && g.NeuEntscheiden) Tritt();      // sie reden gleich darüber, das gehört in dieselbe Szene
@@ -95,11 +95,17 @@ public sealed partial class Szenenfolge
     /// <summary>Ein Schritt am Berg. Sind auch andere Teams da, ist der dran, dessen Uhr am weitesten zurück ist (S4.6).</summary>
     private void Tritt()
     {
-        bool geht = _k.Gemeinschaft is not null && ReferenceEquals(_k.Bergtour, _t) ? _k.SchrittAmBerg() : _t.Schritt(); Hole();
+        bool geht = _k.Gemeinschaft is not null && ReferenceEquals(_k.Bergtour, _t) ? _k.SchrittAmBerg() : _t.Schritt(); Hole(); Hilft();
         // Steht die Tour, ohne zu Ende zu sein oder etwas zu fragen, wartet sie auf etwas, das hier noch niemand kennt. Dann lieber eine klare Meldung als ein Spiel, das hängt
         _steht = geht || _t.Fertig || Gefragt ? 0 : _steht + 1; if (_steht > 100) throw new InvalidOperationException("Die Tour wartet auf eine Antwort, die die Szenen nicht kennen");
     }
     private int _steht;
+    /// <summary>Hilft der Spieler einer Gruppe eines anderen Teams, geht er mit ihr, bis sie unten ist (P116, S4.6). So lange läuft die Zeit am Berg weiter, danach gehört er wieder zu seiner eigenen Tour.</summary>
+    private void Hilft()
+    {
+        if (_k.Gemeinschaft is not { } m || !ReferenceEquals(_k.Bergtour, _t)) return; int n = 0;
+        while (!Gefragt && m.Zusammen.Any(v => v.Hilft && v.Gaeste.Any(l => l.Nummer == Erzaehler.Spieler)) && n++ < 200_000 && _k.SchrittAmBerg()) { } if (n > 0) Hole();
+    }
     private void Antworte(int nr) { _t.Antworte(nr); Hole(); }
 
     /// <summary>Für den Spieler ist die Tour vorbei. Sind andere noch unterwegs, rechnet sie im Hintergrund zu Ende.</summary>

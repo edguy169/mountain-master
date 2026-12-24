@@ -42,7 +42,7 @@ public sealed partial class Spielwerte
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
         _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return Seitennamen.Expedition;
     }
-    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", Abbrechen = "abbrechen";
+    private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", Abbrechen = "abbrechen", Aufgeben = "aufgeben";
 
     /// <summary>Die eigene Seilschaft steht am Ausgangspunkt. Losgehen ist eine eigene Entscheidung.</summary>
     private void StelleTour(DateOnly tag, bool neu)
@@ -119,7 +119,7 @@ public sealed partial class Spielwerte
 
     public string Waehle(int nr)
     {
-        if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; if (f.Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { if (nr < 0 || nr >= s.Wahlen.Count || !s.Wahlen[nr].Geht) return Seitennamen.AmBerg; f.Waehle(nr); } return Weiter();
+        if (!_t.Unterwegs || _kern.Szenen is not { } f) return TourSeite; if (f.Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { if (nr < 0 || nr >= s.Wahlen.Count || !s.Wahlen[nr].Geht) return Seitennamen.AmBerg; HoleFrage(f); f.Waehle(nr); } return Weiter();
     }
     /// <summary>0 alles spielen, 1 nur bei Gefahr fragen, 2 bis zum Ende überspringen (P36).</summary>
     public string SpielweiseWaehlen(int nr)
@@ -128,8 +128,8 @@ public sealed partial class Spielwerte
         f.Spielweise = nr == 1 ? Spielweise.BeiGefahr : Spielweise.Selbst; return Seitennamen.AmBerg;
     }
 
-    /// <summary>Nach dem Laden stellt die Tour die offene Frage erst wieder, wenn sie weitergeht. Das muss mit der alten Spielweise geschehen, sonst fragt sie vielleicht nicht mehr.</summary>
-    private void HoleFrage(Szenenfolge f) { if (f.Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht) && _kern.Bergtour is { Frage: null, Notfrage: null } t) t.Schritt(); }
+    /// <summary>Nach dem Laden stellt die Tour die offene Frage erst wieder, wenn sie weitergeht. Dabei entscheidet man selbst, sonst fragt sie vielleicht nicht mehr. Fragen anderer Teams hebt schon das Laden auf.</summary>
+    private void HoleFrage(Szenenfolge f) { if (f.Offen is not { Gewaehlt: null } s || !s.Wahlen.Any(w => w.Geht && w.Ja is null) || _kern.Bergtour is not { Frage: null, Notfrage: null } t) return; var wie = t.Spielweise; t.Spielweise = Spielweise.Selbst; t.Schritt(); t.Spielweise = wie; }
 
     // ---- Wo man ist, für die 3D-Ansicht --------------------------------------------------------------------------------------------------------------
 
