@@ -1,0 +1,3592 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_DYKH_TAU",
+ "name": "Dych-Tau",
+ "hoehe": 5205,
+ "lat": 43.05222,
+ "lon": 43.13318,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Dych-Tau",
+   "lat": 43.05222,
+   "lon": 43.13318,
+   "z": 5205,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.05222&mlon=43.13318"
+  },
+  {
+   "art": "gipfel",
+   "name": "Dych-Tau Ostgipfel",
+   "lat": 43.04939,
+   "lon": 43.13548,
+   "z": 5180,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.04939&mlon=43.13548"
+  },
+  {
+   "art": "ort",
+   "name": "Russische Biwaks",
+   "lat": 43.069,
+   "lon": 43.11753,
+   "z": 3520,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+  },
+  {
+   "art": "ort",
+   "name": "WZSPS-Biwak am Nordgrat",
+   "lat": 43.0628,
+   "lon": 43.1311,
+   "z": 4480,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+  },
+  {
+   "art": "ort",
+   "name": "Österreichische Biwaks",
+   "lat": 43.03169,
+   "lon": 43.1065,
+   "z": 3229,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DYKH_TAU_NORTH_RIDGE_NORMAL_ROUTE",
+   "name": "Nordgrat (Cockin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, H. W. Holder, Hermann Woolley, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Russische Biwaks",
+     "lat": 43.069,
+     "lon": 43.11753,
+     "z": 3520,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Missestau und Dych-Tau",
+     "lat": 43.0668,
+     "lon": 43.132,
+     "z": 4270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WZSPS-Biwak am Nordgrat",
+     "lat": 43.0628,
+     "lon": 43.1311,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Nordostpfeilers in den Nordgrat",
+     "lat": 43.0592,
+     "lon": 43.1305,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Rinne zum Sattel unter dem Nordgrat",
+     "von_z": 3520,
+     "bis_z": 4270,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Gendarmen und leichte Felsen zum WZSPS-Biwak",
+     "von_z": 4270,
+     "bis_z": 4480,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schneehang unter dem Pfeileransatz",
+     "von_z": 4480,
+     "bis_z": 4620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schnee- und Eisgrat links der Schneide",
+     "von_z": 4620,
+     "bis_z": 5000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Zehn Meter hoher Felsgendarm und Gipfelgrat",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf",
+    "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://explorersweb.com/second-seven-summits-dykh-tau/"
+   ],
+   "offen": "4B nach Klassifikation und summitpost, bei Naumow 4A. Vier Tage ab Lager. Auch der übliche Abstieg. Führer der Erstbegeher waren die Schweizer. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Дыхтау по северному гребню маршрут описание участков 4Б",
+    "Seite geöffnet https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf Nordgrat",
+    "Seite geöffnet https://www.summitpost.org/north-ridge-classic-cockin-1888/351450 North Ridge Cockin",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 71 по Северному гребню",
+    "Seite geöffnet https://explorersweb.com/second-seven-summits-dykh-tau/ North ridge 1888"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, H. W. Holder, Hermann Woolley, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Russische Biwaks",
+     "lat": 43.069,
+     "lon": 43.11753,
+     "z": 3520,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Missestau und Dych-Tau",
+     "lat": 43.0668,
+     "lon": 43.132,
+     "z": 4270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WZSPS-Biwak am Nordgrat",
+     "lat": 43.0628,
+     "lon": 43.1311,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Nordostpfeilers in den Nordgrat",
+     "lat": 43.0592,
+     "lon": 43.1305,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Rinne zum Sattel unter dem Nordgrat",
+     "von_z": 3520,
+     "bis_z": 4270,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Gendarmen und leichte Felsen zum WZSPS-Biwak",
+     "von_z": 4270,
+     "bis_z": 4480,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schneehang unter dem Pfeileransatz",
+     "von_z": 4480,
+     "bis_z": 4620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schnee- und Eisgrat links der Schneide",
+     "von_z": 4620,
+     "bis_z": 5000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Zehn Meter hoher Felsgendarm und Gipfelgrat",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf",
+    "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://explorersweb.com/second-seven-summits-dykh-tau/"
+   ],
+   "offen": "4B nach Klassifikation und summitpost, bei Naumow 4A. Vier Tage ab Lager. Auch der übliche Abstieg. Führer der Erstbegeher waren die Schweizer. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Дыхтау по северному гребню маршрут описание участков 4Б",
+    "Seite geöffnet https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf Nordgrat",
+    "Seite geöffnet https://www.summitpost.org/north-ridge-classic-cockin-1888/351450 North Ridge Cockin",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 71 по Северному гребню",
+    "Seite geöffnet https://explorersweb.com/second-seven-summits-dykh-tau/ North ridge 1888"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DYKH_TAU_NORTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_ABSTIEG",
+   "name": "Abstieg über den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, H. W. Holder, Hermann Woolley, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Russische Biwaks",
+     "lat": 43.069,
+     "lon": 43.11753,
+     "z": 3520,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Missestau und Dych-Tau",
+     "lat": 43.0668,
+     "lon": 43.132,
+     "z": 4270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WZSPS-Biwak am Nordgrat",
+     "lat": 43.0628,
+     "lon": 43.1311,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Nordostpfeilers in den Nordgrat",
+     "lat": 43.0592,
+     "lon": 43.1305,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Rinne zum Sattel unter dem Nordgrat",
+     "von_z": 3520,
+     "bis_z": 4270,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Gendarmen und leichte Felsen zum WZSPS-Biwak",
+     "von_z": 4270,
+     "bis_z": 4480,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schneehang unter dem Pfeileransatz",
+     "von_z": 4480,
+     "bis_z": 4620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schnee- und Eisgrat links der Schneide",
+     "von_z": 4620,
+     "bis_z": 5000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Zehn Meter hoher Felsgendarm und Gipfelgrat",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf",
+    "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://explorersweb.com/second-seven-summits-dykh-tau/"
+   ],
+   "offen": "4B nach Klassifikation und summitpost, bei Naumow 4A. Vier Tage ab Lager. Auch der übliche Abstieg. Führer der Erstbegeher waren die Schweizer. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Дыхтау по северному гребню маршрут описание участков 4Б",
+    "Seite geöffnet https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf Nordgrat",
+    "Seite geöffnet https://www.summitpost.org/north-ridge-classic-cockin-1888/351450 North Ridge Cockin",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 71 по Северному гребню",
+    "Seite geöffnet https://explorersweb.com/second-seven-summits-dykh-tau/ North ridge 1888"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DYKH_TAU_NORTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_DYKH_TAU_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1940,
+   "erstbegeher": "B. Garf, G. Wedennikow, G. Welikson, A. Dawydow, S. Kalinkin, W. Kustowoi",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Russische Biwaks",
+     "lat": 43.069,
+     "lon": 43.11753,
+     "z": 3520,
+     "genau": "belegt"
+    },
+    {
+     "name": "Firnhang unter dem Westgrat",
+     "lat": 43.0568,
+     "lon": 43.1215,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneemulde hinter dem großen Gendarmen",
+     "lat": 43.0548,
+     "lon": 43.1255,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel unter der Blockwand",
+     "lat": 43.0538,
+     "lon": 43.1288,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung über den Gletscher und Eishang zum Grat",
+     "von_z": 3520,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751553"
+    },
+    {
+     "name": "Schneegrat, Felsgrat und vereiste Umgehung des großen Gendarmen",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Schneehang und Felsen zum Sattel",
+     "von_z": 4500,
+     "bis_z": 4750,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Rippe, vereister 40-m-Kamin und Ausstieg zum Nordgrat",
+     "von_z": 4750,
+     "bis_z": 5000,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751553"
+    },
+    {
+     "name": "Gendarm und Gipfelgrat",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751553"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751553",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Am 23. August 1940 nach summitx und Naumow, die Klassifikation bei alp.org.ua nennt 1938. Zwei Biwaks. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751553 West Ridge",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 72 по Западному гребню",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.52 Дыхтау по 3 гребню",
+    "Дыхтау по Юго-западному гребню Маммери 1888 маршрут 4Б описание западный гребень"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat (Mummery)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "Albert Frederick Mummery, Heinrich Zurfluh",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Österreichische Biwaks",
+     "lat": 43.03169,
+     "lon": 43.1065,
+     "z": 3229,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Besymjannaja",
+     "lat": 43.0405,
+     "lon": 43.1222,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel mit dem großen spitzen Stein",
+     "lat": 43.0462,
+     "lon": 43.1268,
+     "z": 4380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 43.0485,
+     "lon": 43.1288,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm „Zahn“",
+     "lat": 43.05,
+     "lon": 43.1312,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 43.0515,
+     "lon": 43.1324,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 3229,
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Schneerinne auf das Firnplateau unter der Südwand",
+     "von_z": 4050,
+     "bis_z": 4200,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Umgehung des weißen Gürtels und Rinne mit Felsstufe",
+     "von_z": 4200,
+     "bis_z": 4380,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Platten, 150-m-Wand und Turm mit Abseilstelle",
+     "von_z": 4380,
+     "bis_z": 4600,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Umgehung der Gendarmen bis hinter den „Zahn“",
+     "von_z": 4600,
+     "bis_z": 4850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Gendarm 6, Platten und Fels zum Gipfelturm",
+     "von_z": 4850,
+     "bis_z": 5100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Kamine am Gipfelturm",
+     "von_z": 5100,
+     "bis_z": 5205,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://explorersweb.com/second-seven-summits-dykh-tau/",
+    "https://en.wikipedia.org/wiki/Dykh-Tau",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Erste Besteigung des Berges am 24. Juli 1888. Naumow führt den Weg einmal als 4W, sonst 4B. Heute selten begangen. Punkte geschätzt.",
+   "gesucht": [
+    "Дыхтау по Юго-западному гребню Маммери 1888 маршрут 4Б описание западный гребень",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 73 по Юго-Западному гребню",
+    "Seite geöffnet https://explorersweb.com/second-seven-summits-dykh-tau/ Southwest buttress Mummery",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Dykh-Tau southwest ridge 1888"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_SOUTHWEST_RIDGE_RIGHT_BUTTRESS",
+   "name": "Rechter Pfeiler des Südwestgrats",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "O. Abalakow und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am rechten Pfeiler",
+     "lat": 43.0462,
+     "lon": 43.1298,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 43.0485,
+     "lon": 43.1288,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm „Zahn“",
+     "lat": 43.05,
+     "lon": 43.1312,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 43.0515,
+     "lon": 43.1324,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band, Schneerinne und brüchige Rinne zum Pfeilersattel",
+     "von_z": 4200,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Überhängender 15-m-Kamin, Gendarmen und Turm",
+     "von_z": 4400,
+     "bis_z": 4600,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Am Südwestgrat bis hinter den „Zahn“",
+     "von_z": 4600,
+     "bis_z": 4850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Gendarm 6, Platten und Fels zum Gipfelturm",
+     "von_z": 4850,
+     "bis_z": 5100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Kamine am Gipfelturm",
+     "von_z": 5100,
+     "bis_z": 5205,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+   ],
+   "offen": "29. August 1959. Oben wie der Südwestgrat. Von den Namen nennt die Quelle nur den ersten. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 74 по правому контрфорсу Юго-Западного гребня",
+    "Seite geöffnet https://alp.org.ua/archives/73308 kein eigener Eintrag zum rechten Pfeiler des SW-Grats",
+    "Дыхтау Западный по ЮЗ стене южной стене маршрут 6Б первопрохождение"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_CENTRAL_SOUTH_BUTTRESS",
+   "name": "Zentraler Südpfeiler (Alexaschin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "L. Alexaschin, W. Koptew, Ju. Minin",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung des zentralen Südpfeilers",
+     "lat": 43.0456,
+     "lon": 43.1328,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand des fünften Gendarmen",
+     "lat": 43.047,
+     "lon": 43.1336,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung der Südpfeiler",
+     "lat": 43.0492,
+     "lon": 43.1342,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 43.0515,
+     "lon": 43.1324,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band, Schneerinne und erste Platten",
+     "von_z": 4200,
+     "bis_z": 4420,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Aufschwünge und Verschneidungen, V bis VI (rund 400 m)",
+     "von_z": 4420,
+     "bis_z": 4700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb1777f75125.pdf"
+    },
+    {
+     "name": "Gendarmen am Pfeiler, III bis V",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb1777f75125.pdf"
+    },
+    {
+     "name": "Vereinigter Grat zum Gipfelturm",
+     "von_z": 4950,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Gipfelturm, IV bis V",
+     "von_z": 5100,
+     "bis_z": 5205,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb1777f75125.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://alpfederation.ru/uploads/files/5fb1777f75125.pdf",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Am 1. August 1959. 1200 Höhenmeter, 1700 m Kletterlänge. Heute oft „linker Südpfeiler“ genannt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpfederation.ru/uploads/files/5fb1777f75125.pdf левый Южный контрфорс Алексашина",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 75 по Центральному Южному контрфорсу",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.55 левому Ю кф",
+    "Seite geöffnet https://summitx.info/en/articles/64751559 Central South counterfort"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_RIGHT_SOUTH_BUTTRESS",
+   "name": "Rechter Südpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "W. Egorow, O. Iljinski, A. Koltschin, I. Kudinow, W. Owsjannikow, W. Toropow",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Felsgürtel",
+     "lat": 43.0451,
+     "lon": 43.1352,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glatte Platten am rechten Südpfeiler",
+     "lat": 43.0468,
+     "lon": 43.1356,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung der Südpfeiler",
+     "lat": 43.0492,
+     "lon": 43.1342,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 43.0515,
+     "lon": 43.1324,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Eisrinnen und brüchige Felsen zur Schulter",
+     "von_z": 4200,
+     "bis_z": 4420,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751577"
+    },
+    {
+     "name": "40-m-Riss und steile Eisrinne",
+     "von_z": 4420,
+     "bis_z": 4680,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751577"
+    },
+    {
+     "name": "200 m glatte Platten und Ausstieg zum Schneegrat",
+     "von_z": 4680,
+     "bis_z": 4950,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751577"
+    },
+    {
+     "name": "Grat zum Gipfelturm",
+     "von_z": 4950,
+     "bis_z": 5100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 5100,
+     "bis_z": 5205,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751577",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+   ],
+   "offen": "7. Juli 1960. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751577 right-hand Southern counterfort",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 76 по правому Южному контрфорсу",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.56 правому Ю кф"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DYKH_TAU_SOUTH_RIDGE",
+   "name": "Südpfeiler zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "erstbegeher": "George Band, Mike Harris",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südpfeiler des Ostgipfels",
+     "lat": 43.0455,
+     "lon": 43.137,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Felsabbruch",
+     "lat": 43.0464,
+     "lon": 43.1367,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform am Südpfeiler des Ostgipfels",
+     "lat": 43.0473,
+     "lon": 43.1364,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des östlichen Gipfelturms",
+     "lat": 43.0486,
+     "lon": 43.1358,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau Ostgipfel",
+     "lat": 43.04939,
+     "lon": 43.13548,
+     "z": 5180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quer durch die Rinnen und auf den Pfeiler",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Roter Abbruch mit Riss und Verschneidung",
+     "von_z": 4500,
+     "bis_z": 4650,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Bänder und mittelschwere Felsen",
+     "von_z": 4650,
+     "bis_z": 4800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Aufschwünge und Kamin unter den Turm",
+     "von_z": 4800,
+     "bis_z": 5100,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Spirale um den Turm zum Ostgipfel",
+     "von_z": 5100,
+     "bis_z": 5180,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf",
+    "https://www.himalayanclub.org/hj/21/15/british-caucasus-expedition-1958/",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Endet auf dem Ostgipfel (5180 m). Die alte Liste nennt „South Ridge“ mit 1894, dafür gibt es keinen Beleg. Zugeordnet ist der Südpfeiler von 1958 (August). Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf Дыхтау В южному контрфорсу",
+    "Seite geöffnet https://www.himalayanclub.org/hj/21/15/british-caucasus-expedition-1958/ Dych Tau south buttress of the East peak",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 77 Восточная по Южному контрфорсу",
+    "Seite geöffnet https://summitx.info/en/articles/64751546 Southern counterfort",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.49 Дыхтау В Ю ребру"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_SOUTH_COULOIR",
+   "name": "Rechtes Südcouloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "erstbegeher": "B. Garf, M. Garf, A. Gurjew, Je. Kudrjawzew",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grund des großen Südcouloirs",
+     "lat": 43.0462,
+     "lon": 43.1372,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm neben dem Ostgipfel",
+     "lat": 43.049,
+     "lon": 43.1362,
+     "z": 5060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneemulde nördlich des Ostgipfels",
+     "lat": 43.0504,
+     "lon": 43.1357,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Haupt- und Ostgipfel",
+     "lat": 43.0508,
+     "lon": 43.1345,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung und Felspfeiler ins Couloir",
+     "von_z": 4200,
+     "bis_z": 4550,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "600 bis 700 m Eiscouloir und Felsstufe",
+     "von_z": 4550,
+     "bis_z": 5060,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Hinab in die Schneemulde",
+     "von_z": 5060,
+     "bis_z": 5000,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Umgehung des Ostturms",
+     "von_z": 5000,
+     "bis_z": 5050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Felsen und 10-m-Verschneidung zum Gipfel",
+     "von_z": 5050,
+     "bis_z": 5205,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://alp.org.ua/archives/73308",
+    "https://www.mountain.ru/eng/climb/2004/duh-tau/"
+   ],
+   "offen": "29. Juli 1958. Erste Winterbegehung des Couloirs im Dezember 2001 durch Alenzew, Pawlow und Schtschepatschkow. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 78 по Правому Южному кулуару",
+    "Seite geöffnet https://www.mountain.ru/eng/climb/2004/duh-tau/ Southern couloir winter 2001",
+    "Seite geöffnet https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf Южный главный кулуар",
+    "Павлов зимой 2001 Дыхтау по южному главному кулуару первопрохождение"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_NORTHEAST_WALL_CENTRAL_BUTTRESS",
+   "name": "Mittelpfeiler der Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "W. Abalakow, M. Anufrikow, Ja. Arkin, W. Buslajew, W. Kisel, I. Lapschenkow, L. Filimonow, W. Tscherdowa",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Grasplatz unter der Missestau Ostwand",
+     "lat": 43.063,
+     "lon": 43.1475,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felsinsel der Nordostwand",
+     "lat": 43.0575,
+     "lon": 43.1435,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der ersten Felsstufe der Nordostwand",
+     "lat": 43.056,
+     "lon": 43.14,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplateau über den Eisbrüchen",
+     "lat": 43.0552,
+     "lon": 43.1345,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn und Eis über den Bergschrund zur Felsinsel",
+     "von_z": 3350,
+     "bis_z": 3850,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "300 m Fels und Schnee-Eis-Rippe",
+     "von_z": 3850,
+     "bis_z": 4300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Drei Felsstufen zum Plateau (65 m, 50 m, 70 m)",
+     "von_z": 4300,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Übergang zum Nordgrat",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Gendarm und Gipfelgrat der Nordostwand",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "26. August 1954. Erster Biwakplatz nach 10 bis 12 Stunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 79 по Центральному контрфорсу СВ стены",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.57 СВ стене",
+    "Дыхтау по северной стене СВ стене 6А маршрут первопрохождение Безенги"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_NORTHEAST_WALL_RIGHT_BUTTRESS",
+   "name": "Rechter Pfeiler der Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "B. Koschewnik, A. Pepin, E. Petrow, A. Timofejew",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Grasplatz unter der Missestau Ostwand",
+     "lat": 43.063,
+     "lon": 43.1475,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandpfeiler unten",
+     "lat": 43.0588,
+     "lon": 43.142,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängender Stein",
+     "lat": 43.0578,
+     "lon": 43.139,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem ersten Eisbruchgürtel",
+     "lat": 43.0568,
+     "lon": 43.1368,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplateau über den Eisbrüchen",
+     "lat": 43.0552,
+     "lon": 43.1345,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeiler",
+     "von_z": 3350,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Pfeilerwand mit Haken, 40-m-Quergang",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 5,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Kamin, Felsinsel und 200 m Fels und Schnee",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Eis unter den Eisbrüchen und langer Rechtsquergang",
+     "von_z": 4500,
+     "bis_z": 4800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Zum Nordgrat",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "200 m Fels- und Schneegrat zum Gipfel",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+   ],
+   "offen": "23. Juli 1962. Die Quelle warnt vor Steinschlag und Eisabbrüchen fast am ganzen Pfeiler. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 80 по правому контрфорсу СВ стены",
+    "Seite geöffnet https://alp.org.ua/archives/73308 Дыхтау Nordostwand Klassifikation",
+    "Дыхтау по правому ребру СВ контрфорса 5Б первопрохождение команда руководитель"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_LEFT_RIB_OF_THE_NORTHEAST_BUTTRESS",
+   "name": "Linke Rippe des Nordostpfeilers (Nemsizweridse)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "A. Nemsizweridse, S. Gugawa, G. Gulbani, R. Kwaziani",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Grasplatz unter der Missestau Ostwand",
+     "lat": 43.063,
+     "lon": 43.1475,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang in die Felsrinne",
+     "lat": 43.0592,
+     "lon": 43.1415,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter dem Plateau",
+     "lat": 43.0578,
+     "lon": 43.1372,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplateau über den Eisbrüchen",
+     "lat": 43.0552,
+     "lon": 43.1345,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Eishang und Bergschrund",
+     "von_z": 3350,
+     "bis_z": 3900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Felsrinne und Kamin",
+     "von_z": 3900,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "45-m-Eiswand zum Schneeplateau",
+     "von_z": 4400,
+     "bis_z": 4800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Schneehang zum Nordgrat",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Schnee- und Felsgrat zum Gipfel",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "1. September 1953. Unter den Eisbrüchen objektiv gefährlich. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 81 по левому ребру СВ контрфорса",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.58 СВ кф С гребня Немсицверидзе",
+    "классификационная таблица маршрутов Безенги Дыхтау по правому ребру СВ контрфорса 5Б 1964"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DYKH_TAU_RIGHT_RIB_OF_THE_NORTHEAST_PILLAR",
+   "name": "Nordostpfeiler (rechte Rippe)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "P. Mlotecki, W. Popławski, A. Sobolewski, I. Jarecki",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Grasplatz unter der Missestau Ostwand",
+     "lat": 43.063,
+     "lon": 43.1475,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kuluar rechts am Nordostpfeiler",
+     "lat": 43.0625,
+     "lon": 43.1425,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspilz am Nordostpfeiler",
+     "lat": 43.0612,
+     "lon": 43.138,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Wand am Nordostpfeiler",
+     "lat": 43.0605,
+     "lon": 43.135,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Nordostpfeilers in den Nordgrat",
+     "lat": 43.0592,
+     "lon": 43.1305,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang zum Fuß der Rinne",
+     "von_z": 3350,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Rinne, Kamin und Felsrippe bis zum „Pilz“",
+     "von_z": 3750,
+     "bis_z": 4100,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "40 m hohe gelbe Wand",
+     "von_z": 4100,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Schnee, Eis und verwechteter Grat",
+     "von_z": 4300,
+     "bis_z": 4620,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Nordgrat über dem WZSPS-Biwak",
+     "von_z": 4620,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    },
+    {
+     "name": "Gendarm und Gipfelschneide",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm",
+    "https://summitx.info/media/1/6KqRhfiKoqIgkcMylveH6B9pdkkM7OZz/Dyhtau.pdf",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "21. Juli 1964. Wenige Tage später, am 1. August 1964, eine georgische Seilschaft unter N. Bakradse (summitx: „Georgischer Weg“). Welche Rippe die alte Liste genau meint, ist nicht belegt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 82 по Северо-Восточному контрфорсу",
+    "Seite geöffnet https://summitx.info/media/1/6KqRhfiKoqIgkcMylveH6B9pdkkM7OZz/Dyhtau.pdf С-В контрфорсу Грузинский путь",
+    "Дыхтау по правому ребру северо-восточного контрфорса маршрут описание первопрохождение",
+    "классификационная таблица маршрутов Безенги Дыхтау по правому ребру СВ контрфорса 5Б 1964"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_EAST_BUTTRESS_OF_THE_NORTH_RIDGE",
+   "name": "Ostpfeiler des Nordgrats (Iwanow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "N. Iwanow (Leiter)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 43.0582,
+     "lon": 43.144,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Ostpfeilers",
+     "lat": 43.0586,
+     "lon": 43.1385,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Nordostpfeilers in den Nordgrat",
+     "lat": 43.0592,
+     "lon": 43.1305,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Ostpfeiler",
+     "von_z": 3800,
+     "bis_z": 4250,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/archives/73308"
+    },
+    {
+     "name": "Oberer Ostpfeiler",
+     "von_z": 4250,
+     "bis_z": 4620,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alp.org.ua/archives/73308"
+    },
+    {
+     "name": "Am Nordgrat aufwärts",
+     "von_z": 4620,
+     "bis_z": 5000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Gipfelgendarm",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Belegt sind nur Name, Grad, Jahr und Leiter. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.53 В кф С гребня Иванов 1982",
+    "Дыхтау 1982 Иванов восточному контрфорсу Северного гребня 5А первопрохождение",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm keine Beschreibung zum Ostpfeiler"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_SOUTHWEST_SLOPE_GASILOV",
+   "name": "Südwesthang (Gassilow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "Je. Gassilow, S. Schukow, G. Rudenko, W. Sankowski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Südwesthang",
+     "lat": 43.0455,
+     "lon": 43.111,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwesthang",
+     "lat": 43.0475,
+     "lon": 43.119,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwesthang",
+     "lat": 43.05,
+     "lon": 43.126,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 43.0515,
+     "lon": 43.1324,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Hang",
+     "von_z": 3355,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751556"
+    },
+    {
+     "name": "Wandriegel V bis VI",
+     "von_z": 3950,
+     "bis_z": 4500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751556"
+    },
+    {
+     "name": "Oberer Hang zum Gipfelturm",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751556"
+    },
+    {
+     "name": "Gipfelausstieg des Südwesthangs",
+     "von_z": 5100,
+     "bis_z": 5205,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751556"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64751556",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "1850 Höhenmeter, 2750 m, 32 Kletterstunden, drei Biwaks, Aufbruch 5. August 1984. Kein Wegverlauf belegt, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751556 Gasilov",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.54 ЮЗ склону",
+    "Гасилов 1984 Дыхтау по юго-западному склону 5А маршрут описание"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_TRAVERSE_MAIN_TO_EAST",
+   "name": "Überschreitung Hauptgipfel zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "erstbegeher": "G. Prokudajew, Je. Abalakow, W. Miklaschewski, G. Skornjakow",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Russische Biwaks",
+     "lat": 43.069,
+     "lon": 43.11753,
+     "z": 3520,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Missestau und Dych-Tau",
+     "lat": 43.0668,
+     "lon": 43.132,
+     "z": 4270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "WZSPS-Biwak am Nordgrat",
+     "lat": 43.0628,
+     "lon": 43.1311,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung des Nordostpfeilers in den Nordgrat",
+     "lat": 43.0592,
+     "lon": 43.1305,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gendarm am Nordgrat",
+     "lat": 43.0545,
+     "lon": 43.1318,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Haupt- und Ostgipfel",
+     "lat": 43.0508,
+     "lon": 43.1345,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau Ostgipfel",
+     "lat": 43.04939,
+     "lon": 43.13548,
+     "z": 5180,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Rinne zum Sattel unter dem Nordgrat",
+     "von_z": 3520,
+     "bis_z": 4270,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Gendarmen und leichte Felsen zum WZSPS-Biwak",
+     "von_z": 4270,
+     "bis_z": 4480,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schneehang unter dem Pfeileransatz",
+     "von_z": 4480,
+     "bis_z": 4620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Schnee- und Eisgrat links der Schneide",
+     "von_z": 4620,
+     "bis_z": 5000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/83Dc4aJKGYEcGhyxtkvIDRvvqjZc2TQB/Dyhtau.pdf"
+    },
+    {
+     "name": "Zehn Meter hoher Felsgendarm und Gipfelgrat",
+     "von_z": 5000,
+     "bis_z": 5205,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/north-ridge-classic-cockin-1888/351450"
+    },
+    {
+     "name": "Abstieg mit 40-m-Abseilen zur Scharte",
+     "von_z": 5205,
+     "bis_z": 5050,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc"
+    },
+    {
+     "name": "Band an der Südwand und Ostturm",
+     "von_z": 5050,
+     "bis_z": 5180,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc",
+    "https://alp.org.ua/archives/73308",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+   ],
+   "offen": "Endet auf dem Ostgipfel, Abstieg durch das Südcouloir. 14. bis 18. August, das Jahr 1938 nach alp.org.ua. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc траверс Главной и Восточной",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 83 траверс",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.59 траверс Прокудаев"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_TRAVERSE_EAST_TO_MAIN",
+   "name": "Vom Ostgipfel über die Scharte zum Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1958,
+   "erstbegeher": "George Band, Mike Harris",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südpfeiler des Ostgipfels",
+     "lat": 43.0455,
+     "lon": 43.137,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roter Felsabbruch",
+     "lat": 43.0464,
+     "lon": 43.1367,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform am Südpfeiler des Ostgipfels",
+     "lat": 43.0473,
+     "lon": 43.1364,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des östlichen Gipfelturms",
+     "lat": 43.0486,
+     "lon": 43.1358,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau Ostgipfel",
+     "lat": 43.04939,
+     "lon": 43.13548,
+     "z": 5180,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Haupt- und Ostgipfel",
+     "lat": 43.0508,
+     "lon": 43.1345,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quer durch die Rinnen und auf den Pfeiler",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Roter Abbruch mit Riss und Verschneidung",
+     "von_z": 4500,
+     "bis_z": 4650,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Bänder und mittelschwere Felsen",
+     "von_z": 4650,
+     "bis_z": 4800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Aufschwünge und Kamin unter den Turm",
+     "von_z": 4800,
+     "bis_z": 5100,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/AlMl7ep1YavoAdzSCVUCPWsd21LkMNa6/Dyhtau.pdf"
+    },
+    {
+     "name": "Spirale um den Turm zum Ostgipfel",
+     "von_z": 5100,
+     "bis_z": 5180,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc"
+    },
+    {
+     "name": "Abstieg vom Ostturm zur Scharte",
+     "von_z": 5180,
+     "bis_z": 5050,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/DfYLYaQiOzIRaVCBUx25bCCwJgj3oW5N/59__Dyhtau_Gl.__V_5A.doc"
+    },
+    {
+     "name": "Aufschwung zum Hauptgipfel",
+     "von_z": 5050,
+     "bis_z": 5205,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/21/15/british-caucasus-expedition-1958/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/21/15/british-caucasus-expedition-1958/",
+    "https://mounts.narod.ru/book/naum_cc/02_06.htm"
+   ],
+   "offen": "Band und Harris gingen nach dem Südpfeiler zum Hauptgipfel und stiegen über den Nordgrat ab. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/21/15/british-caucasus-expedition-1958/ traverse to the West peak",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 84 траверс Восточной и Главной",
+    "Seite geöffnet https://summitx.info/en/articles/64751586 traverse Main and Eastern peaks"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_TRAVERSE_FROM_MIZHIRGI",
+   "name": "Überschreitung von der Mischirgi zum Dych-Tau",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1949,
+   "erstbegeher": "Gruppe unter W. Abalakow",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westliche Mischirgi",
+     "lat": 43.04492,
+     "lon": 43.15029,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Borowikow",
+     "lat": 43.04545,
+     "lon": 43.14803,
+     "z": 4909,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Puschkin",
+     "lat": 43.04868,
+     "lon": 43.13969,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dych-Tau Ostgipfel",
+     "lat": 43.04939,
+     "lon": 43.13548,
+     "z": 5180,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Haupt- und Ostgipfel",
+     "lat": 43.0508,
+     "lon": 43.1345,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat zum Pik Borowikow",
+     "von_z": 5047,
+     "bis_z": 4909,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Grat zum Pik Puschkin",
+     "von_z": 4909,
+     "bis_z": 5047,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 5047,
+     "bis_z": 5180,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Ostturm hinab",
+     "von_z": 5180,
+     "bis_z": 5050,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Schlussanstieg von der Scharte",
+     "von_z": 5050,
+     "bis_z": 5205,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alp.org.ua/archives/73308",
+    "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+   ],
+   "offen": "Jahr und Leiter nach der Klassifikation bei alp.org.ua (2.5.116). Verlauf aus der Gegenrichtung abgeleitet, Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.116 Мижирги Дыхтау траверс",
+    "Seite geöffnet https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf гребень Дыхтау Пушкина Боровикова Мижирги",
+    "Seite geöffnet https://summitx.info/en/articles/64752614 Mizhirgi Dykh-Tau ridge at Pushkin Peak"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_TRAVERSE_TO_MIZHIRGI",
+   "name": "Überschreitung vom Dych-Tau zur Mischirgi",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "erstbegeher": "Gruppe unter Je. Abalakow",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schuttrücken unter der Südwand",
+     "lat": 43.0442,
+     "lon": 43.131,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grund des großen Südcouloirs",
+     "lat": 43.0462,
+     "lon": 43.1372,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Haupt- und Ostgipfel",
+     "lat": 43.0508,
+     "lon": 43.1345,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau Ostgipfel",
+     "lat": 43.04939,
+     "lon": 43.13548,
+     "z": 5180,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Puschkin",
+     "lat": 43.04868,
+     "lon": 43.13969,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westliche Mischirgi",
+     "lat": 43.04492,
+     "lon": 43.15029,
+     "z": 5047,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg ins Südcouloir",
+     "von_z": 4200,
+     "bis_z": 4550,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Eiscouloir zur Scharte",
+     "von_z": 4550,
+     "bis_z": 5050,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Über den Ostturm",
+     "von_z": 5050,
+     "bis_z": 5180,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Abstieg zum Pik Puschkin",
+     "von_z": 5180,
+     "bis_z": 5047,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Grat zur Westlichen Mischirgi",
+     "von_z": 5047,
+     "bis_z": 5047,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alp.org.ua/archives/73308",
+    "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+   ],
+   "offen": "Endet auf der Westlichen Mischirgi. Jahr und Leiter nach alp.org.ua (2.5.61). Verlauf nicht beschrieben, entlang des Grats geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.61 Дыхтау Мижирги траверс",
+    "Seite geöffnet https://mounts.narod.ru/book/naum_cc/02_06.htm Маршрут 86 траверс Дыхтау Мижирги",
+    "Seite geöffnet https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf траверс северного массива 1938"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_TRAVERSE_FROM_KOSHTAN",
+   "name": "Überschreitung vom Koschtan-Tau zum Dych-Tau",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1949,
+   "erstbegeher": "Gruppe unter Witali Abalakow",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Koschtan-Tau",
+     "lat": 43.05002,
+     "lon": 43.2133,
+     "z": 5152,
+     "genau": "belegt"
+    },
+    {
+     "name": "Krumkol",
+     "lat": 43.04123,
+     "lon": 43.18745,
+     "z": 4689,
+     "genau": "belegt"
+    },
+    {
+     "name": "Östliche Mischirgi",
+     "lat": 43.0445,
+     "lon": 43.15419,
+     "z": 4992,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westliche Mischirgi",
+     "lat": 43.04492,
+     "lon": 43.15029,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Borowikow",
+     "lat": 43.04545,
+     "lon": 43.14803,
+     "z": 4909,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Puschkin",
+     "lat": 43.04868,
+     "lon": 43.13969,
+     "z": 5047,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dych-Tau Ostgipfel",
+     "lat": 43.04939,
+     "lon": 43.13548,
+     "z": 5180,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte zwischen Haupt- und Ostgipfel",
+     "lat": 43.0508,
+     "lon": 43.1345,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dych-Tau",
+     "lat": 43.05222,
+     "lon": 43.13318,
+     "z": 5205,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg vom Koschtan-Tau über Pik Tichonow zum Krumkol",
+     "von_z": 5152,
+     "bis_z": 4689,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Grat zur Östlichen Mischirgi",
+     "von_z": 4689,
+     "bis_z": 4992,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Zwischen den Mischirgi-Gipfeln",
+     "von_z": 4992,
+     "bis_z": 5047,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Zum Pik Borowikow",
+     "von_z": 5047,
+     "bis_z": 4909,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Zum Pik Puschkin",
+     "von_z": 4909,
+     "bis_z": 5047,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Aufstieg zum Ostgipfel",
+     "von_z": 5047,
+     "bis_z": 5180,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Abseilen zur Scharte",
+     "von_z": 5180,
+     "bis_z": 5050,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    },
+    {
+     "name": "Letzter Aufschwung zum Dych-Tau",
+     "von_z": 5050,
+     "bis_z": 5205,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpfederation.ru/api/files/13495",
+    "https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Erste Begehung dieser Richtung 1949, rund 12 km Grat. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://alpfederation.ru/api/files/13495 траверс Коштан Дыхтау 1949 Абалаков",
+    "Seite geöffnet https://alpfederation.ru/uploads/files/5fb0ed01d540e.pdf участки траверса",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.85 Коштан Дыхтау"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_DYKH_TAU_TRAVERSE_FROM_LYALVER",
+   "name": "Überschreitung vom Ljalwer zum Dych-Tau",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1953,
+   "erstbegeher": "Gruppe unter K. Kusmin",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Belegt sind nur Anfang, Ende, Grad, Jahr und Leiter (alpinist.biz nennt 5B statt 6A). Der Weg dazwischen ist unbekannt.",
+   "gesucht": [
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.104 Ляльвер Дыхтау траверс",
+    "Seite geöffnet https://alpinist.biz/class/caucasus/bezengi_class Ляльвер-Дыхтау nicht beschrieben",
+    "classификация Ляльвер Дыхтау траверс"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "ohne_linie": true
+  }
+ ],
+ "bemerkung_fehlend": "Nicht eigens eingetragen: die Sammelüberschreitung Nr. 85 (Kombination der Grate und Südpfeiler ohne eigene Erstbegeher) und neuere Wandrouten ohne auffindbaren Bericht."
+}
