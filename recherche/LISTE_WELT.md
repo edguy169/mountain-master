@@ -984,7 +984,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 282.1 Ethiopian Highlands, Ras Dashen (1 Ziele, 1 Einträge)
 
-- [ ] Ras Dashen (4550 m), 1, `recherche/massiv_229/OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_RAS_DASHEN.json`
+- [x] Ras Dashen (4550 m), 1, `recherche/massiv_229/OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_RAS_DASHEN.json`
 
 ## Block M20 Antarktis (Phase 3: 11 Stücke, 21 Ziele, 34 Einträge)
 
