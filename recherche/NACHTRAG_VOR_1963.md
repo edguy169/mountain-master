@@ -132,7 +132,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Südwestgrat vom Nordarm des Ruth-Gletschers (`ROUTE_MOUNT_SILVERTHRONE_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE`)
   - Westwand direkt (Laron 2011) (`MM_NEU_MOUNT_SILVERTHRONE_WEST_FACE_DIRECT`)
   - Südseite über den südlichen Eisbruch (Skiaufstieg Hackett) (`MM_NEU_MOUNT_SILVERTHRONE_SOUTH_ICEFALL_ROUTE`)
-- [ ] Mount Crosson, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON.json`
+- [x] Mount Crosson, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON.json`
   - Südostgrat über die Ostflanke vom Kahiltna-Gletscher (`ROUTE_MOUNT_CROSSON_SOUTHEAST_RIDGE`)
 - [ ] Mount Deborah, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DEBORAH.json`
   - Westwand, heutiger Normalweg (`MM_NEU_MOUNT_DEBORAH_WEST_FACE`)
