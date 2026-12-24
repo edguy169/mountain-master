@@ -3750,9 +3750,680 @@
    "ort": "Jičín",
    "herkunft": "abgeleitet",
    "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_145",
+   "massiv": 145,
+   "name": "Calanques",
+   "art": "Klettergarten",
+   "land": "Frankreich",
+   "lage": [
+    43.2124,
+    5.466
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Marseille",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_146",
+   "massiv": 146,
+   "name": "Cornwall",
+   "art": "Klettergarten",
+   "land": "Großbritannien",
+   "lage": [
+    50.18,
+    -5.62
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Penzance",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_147",
+   "massiv": 147,
+   "name": "Donautal und Battert",
+   "art": "Klettergarten",
+   "land": "Deutschland",
+   "lage": [
+    48.09,
+    8.97
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Tuttlingen",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_148",
+   "massiv": 148,
+   "name": "Eldorado Canyon und Flatirons",
+   "art": "Klettergarten",
+   "land": "USA",
+   "lage": [
+    39.9596,
+    -105.2896
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Boulder",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_149",
+   "massiv": 149,
+   "name": "Fontainebleau",
+   "art": "Klettergarten",
+   "land": "Frankreich",
+   "lage": [
+    48.45,
+    2.63
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Fontainebleau",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_150",
+   "massiv": 150,
+   "name": "Franconia Notch",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    44.1565,
+    -71.6984
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Littleton (New Hampshire)",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_151",
+   "massiv": 151,
+   "name": "Hell’s Gate",
+   "art": "Klettergarten",
+   "land": "Kenia",
+   "lage": [
+    -0.8595,
+    36.3626
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Nakuru",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_152",
+   "massiv": 152,
+   "name": "Joshua Tree",
+   "art": "Klettergarten",
+   "land": "USA",
+   "lage": [
+    33.9941,
+    -116.1393
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Palm Springs",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_153",
+   "massiv": 153,
+   "name": "Krakauer Jura",
+   "art": "Klettergarten",
+   "land": "Polen",
+   "lage": [
+    50.5728,
+    19.5302
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Częstochowa",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_154",
+   "massiv": 154,
+   "name": "La Pedriza",
+   "art": "Klettergarten",
+   "land": "Spanien",
+   "lage": [
+    40.758,
+    -3.8709
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Madrid",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_155",
+   "massiv": 155,
+   "name": "Nideggen in der Eifel",
+   "art": "Klettergarten",
+   "land": "Deutschland",
+   "lage": [
+    50.6842,
+    6.4773
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Düren",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_156",
+   "massiv": 156,
+   "name": "Ogawayama",
+   "art": "Klettergarten",
+   "land": "Japan",
+   "lage": [
+    35.9143,
+    138.638
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kōfu",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_157",
+   "massiv": 157,
+   "name": "Peak District",
+   "art": "Klettergarten",
+   "land": "Großbritannien",
+   "lage": [
+    53.35,
+    -1.63
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Sheffield",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_158",
+   "massiv": 158,
+   "name": "Peilstein",
+   "art": "Klettergarten",
+   "land": "Österreich",
+   "lage": [
+    48.015,
+    16.0519
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Wien",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_159",
+   "massiv": 159,
+   "name": "Pfälzer Felsenland",
+   "art": "Klettergarten",
+   "land": "Deutschland",
+   "lage": [
+    49.1928,
+    7.8941
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Pirmasens",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_160",
+   "massiv": 160,
+   "name": "Shawangunks",
+   "art": "Klettergarten",
+   "land": "USA",
+   "lage": [
+    41.74,
+    -74.19
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Poughkeepsie",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_161",
+   "massiv": 161,
+   "name": "Stolby bei Krasnojarsk",
+   "art": "Klettergarten",
+   "land": "Russland",
+   "lage": [
+    55.92,
+    92.75
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Krasnojarsk",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_162",
+   "massiv": 162,
+   "name": "Suesca",
+   "art": "Klettergarten",
+   "land": "Kolumbien",
+   "lage": [
+    5.1,
+    -73.8
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Bogotá",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
   }
  ],
- "haefen_flugplaetze": [],
- "wohnorte": [],
+ "haefen_flugplaetze": [
+  {
+   "kennung": "FLUG_KATHMANDU",
+   "name": "Kathmandu (Gauchar, Tribhuvan)",
+   "art": "Flugplatz",
+   "land": "Nepal",
+   "lage": [
+    27.697,
+    85.359
+   ],
+   "ab": 1949,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.com/wiki/Gaucher_Airport"
+  },
+  {
+   "kennung": "FLUG_POKHARA",
+   "name": "Pokhara",
+   "art": "Flugplatz",
+   "land": "Nepal",
+   "lage": [
+    28.2,
+    83.982
+   ],
+   "ab": 1958,
+   "herkunft": "belegt",
+   "quelle": "https://Www.wikipedia.org/wiki/Pokhara_Airport"
+  },
+  {
+   "kennung": "FLUG_LUKLA",
+   "name": "Lukla",
+   "art": "Flugplatz",
+   "land": "Nepal",
+   "lage": [
+    27.687,
+    86.73
+   ],
+   "ab": 1964,
+   "herkunft": "belegt",
+   "quelle": "https://godigit.com/international-travel-insurance/airports/airports-in-nepal.amp.html"
+  },
+  {
+   "kennung": "FLUG_SKARDU",
+   "name": "Skardu",
+   "art": "Flugplatz",
+   "land": "Pakistan",
+   "lage": [
+    35.3356,
+    75.5361
+   ],
+   "ab": 1949,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Skardu_International_Airport",
+   "lage_quelle": "https://en.wikipedia.org/wiki/List_of_airports_in_Pakistan"
+  },
+  {
+   "kennung": "FLUG_GILGIT",
+   "name": "Gilgit",
+   "art": "Flugplatz",
+   "land": "Pakistan",
+   "lage": [
+    35.9186,
+    74.3336
+   ],
+   "ab": 1949,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Gilgit_Airport",
+   "lage_quelle": "https://en.wikipedia.org/wiki/List_of_airports_in_Pakistan"
+  },
+  {
+   "kennung": "FLUG_PATRIOT_HILLS",
+   "name": "Patriot Hills",
+   "art": "Flugplatz",
+   "land": "Antarktis",
+   "lage": [
+    -80.3149,
+    -81.3748
+   ],
+   "ab": 1987,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Patriot_Hills_Blue-Ice_Runway",
+   "lage_quelle": "https://en.wikipedia.org/wiki/List_of_airports_in_Antarctica"
+  },
+  {
+   "kennung": "FLUG_KILIMANJARO",
+   "name": "Kilimandscharo (Arusha, Moshi)",
+   "art": "Flugplatz",
+   "land": "Tansania",
+   "lage": [
+    -3.429,
+    37.075
+   ],
+   "ab": 1971,
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Kilimanjaro_International_Airport"
+  },
+  {
+   "kennung": "HAFEN_GENUA",
+   "name": "Genua",
+   "art": "Hafen",
+   "land": "Italien",
+   "lage": [
+    44.407,
+    8.926
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_BOMBAY",
+   "name": "Bombay",
+   "art": "Hafen",
+   "land": "Indien",
+   "lage": [
+    18.95,
+    72.845
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_KARACHI",
+   "name": "Karachi",
+   "art": "Hafen",
+   "land": "Pakistan",
+   "lage": [
+    24.84,
+    66.98
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_KALKUTTA",
+   "name": "Kalkutta",
+   "art": "Hafen",
+   "land": "Indien",
+   "lage": [
+    22.545,
+    88.31
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_MARSEILLE",
+   "name": "Marseille",
+   "art": "Hafen",
+   "land": "Frankreich",
+   "lage": [
+    43.305,
+    5.365
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_SOUTHAMPTON",
+   "name": "Southampton",
+   "art": "Hafen",
+   "land": "Großbritannien",
+   "lage": [
+    50.898,
+    -1.404
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_NEW_YORK",
+   "name": "New York",
+   "art": "Hafen",
+   "land": "USA",
+   "lage": [
+    40.7,
+    -74.015
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_BUENOS_AIRES",
+   "name": "Buenos Aires",
+   "art": "Hafen",
+   "land": "Argentinien",
+   "lage": [
+    -34.595,
+    -58.37
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_CALLAO",
+   "name": "Callao",
+   "art": "Hafen",
+   "land": "Peru",
+   "lage": [
+    -12.05,
+    -77.14
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_MOMBASA",
+   "name": "Mombasa",
+   "art": "Hafen",
+   "land": "Kenia",
+   "lage": [
+    -4.06,
+    39.66
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_PUNTA_ARENAS",
+   "name": "Punta Arenas",
+   "art": "Hafen",
+   "land": "Chile",
+   "lage": [
+    -53.163,
+    -70.907
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "HAFEN_LYTTELTON",
+   "name": "Lyttelton (Christchurch)",
+   "art": "Hafen",
+   "land": "Neuseeland",
+   "lage": [
+    -43.605,
+    172.72
+   ],
+   "ab": 1900,
+   "herkunft": "geschätzt",
+   "hinweis": "Hafen schon lange vor 1900 in Betrieb, Lage aus Kenntnis"
+  },
+  {
+   "kennung": "FLUG_KABUL",
+   "name": "Kabul",
+   "art": "Flugplatz",
+   "land": "Afghanistan",
+   "lage": [
+    34.566,
+    69.212
+   ],
+   "ab": 1960,
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "FLUG_DELHI",
+   "name": "Delhi",
+   "art": "Flugplatz",
+   "land": "Indien",
+   "lage": [
+    28.566,
+    77.1
+   ],
+   "ab": 1930,
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "FLUG_RAWALPINDI",
+   "name": "Rawalpindi (Chaklala)",
+   "art": "Flugplatz",
+   "land": "Pakistan",
+   "lage": [
+    33.616,
+    73.099
+   ],
+   "ab": 1947,
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "FLUG_TALKEETNA",
+   "name": "Talkeetna",
+   "art": "Flugplatz",
+   "land": "USA",
+   "lage": [
+    62.32,
+    -150.094
+   ],
+   "ab": 1940,
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "FLUG_LHASA",
+   "name": "Lhasa (Gonggar)",
+   "art": "Flugplatz",
+   "land": "China",
+   "lage": [
+    29.298,
+    90.912
+   ],
+   "ab": 1965,
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "FLUG_USHUAIA",
+   "name": "Ushuaia",
+   "art": "Flugplatz",
+   "land": "Argentinien",
+   "lage": [
+    -54.843,
+    -68.296
+   ],
+   "ab": 1950,
+   "herkunft": "geschätzt"
+  }
+ ],
+ "wohnorte": [
+  {
+   "kennung": "WOHN_MUENCHEN",
+   "name": "München",
+   "land": "Deutschland",
+   "lage": [
+    48.137,
+    11.575
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_INNSBRUCK",
+   "name": "Innsbruck",
+   "land": "Österreich",
+   "lage": [
+    47.268,
+    11.393
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_ZUERICH",
+   "name": "Zürich",
+   "land": "Schweiz",
+   "lage": [
+    47.377,
+    8.541
+   ],
+   "aus": "P81 P82",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_CHAMONIX",
+   "name": "Chamonix",
+   "land": "Frankreich",
+   "lage": [
+    45.924,
+    6.869
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_GRINDELWALD",
+   "name": "Grindelwald",
+   "land": "Schweiz",
+   "lage": [
+    46.624,
+    8.041
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_ZERMATT",
+   "name": "Zermatt",
+   "land": "Schweiz",
+   "lage": [
+    46.021,
+    7.749
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  },
+  {
+   "kennung": "WOHN_BERCHTESGADEN",
+   "name": "Berchtesgaden",
+   "land": "Deutschland",
+   "lage": [
+    47.632,
+    13.001
+   ],
+   "aus": "P81",
+   "herkunft": "geschätzt"
+  }
+ ],
  "bergregionen": []
 }
