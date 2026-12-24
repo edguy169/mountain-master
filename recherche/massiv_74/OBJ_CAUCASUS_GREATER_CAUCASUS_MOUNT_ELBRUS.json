@@ -1,0 +1,2453 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS",
+ "name": "Mount Elbrus",
+ "hoehe": 5642,
+ "lat": 43.35254,
+ "lon": 42.43787,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Elbrus Westgipfel",
+   "lat": 43.3525,
+   "lon": 42.43806,
+   "z": 5642,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Elbrus"
+  },
+  {
+   "art": "gipfel",
+   "name": "Elbrus Ostgipfel",
+   "lat": 43.34667,
+   "lon": 42.45389,
+   "z": 5621,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Elbrus"
+  },
+  {
+   "art": "ort",
+   "name": "Garabaschi-Hütten",
+   "lat": 43.30605,
+   "lon": 42.46011,
+   "z": 3875,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+  },
+  {
+   "art": "ort",
+   "name": "Nordhütten",
+   "lat": 43.38993,
+   "lon": 42.4743,
+   "z": 3735,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainproject.com/route/112092184/elbrus-north-route"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_ELBRUS_SOUTH_ROUTE_NORMAL_ROUTE",
+   "name": "Südweg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "F. Crauford Grove, Frederick Gardiner, Horace Walker, Peter Knubel, Ahiya Sottaiev",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Garabaschi-Hütten",
+     "lat": 43.30605,
+     "lon": 42.46011,
+     "z": 3875,
+     "genau": "belegt"
+    },
+    {
+     "name": "Diesel-Hütte",
+     "lat": 43.3139,
+     "lon": 42.45927,
+     "z": 4130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pastuchow-Felsen",
+     "lat": 43.33,
+     "lon": 42.456,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrussattel",
+     "lat": 43.35133,
+     "lon": 42.44762,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhang an den Liften",
+     "von_z": 3875,
+     "bis_z": 4130,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Schneehang zu den Pastuchow-Felsen",
+     "von_z": 4130,
+     "bis_z": 4670,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Schräge Querung in den Sattel",
+     "von_z": 4670,
+     "bis_z": 5380,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 5380,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/standard-route-south-face-azau-valley/165446",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+   ],
+   "offen": "1874 F. C. Grove, F. Gardiner, H. Walker, P. Knubel und A. Sottajew als erste auf dem Westgipfel. Dass sie über diese Seite gingen, ist nicht auf den geöffneten Seiten belegt. 2B (russisch). Punkte teils geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/standard-route-south-face-azau-valley/165446 Standard route south face Azau valley",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Elbrus normal south route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Elbrus_climbing_routes Normal Route"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "F. Crauford Grove, Frederick Gardiner, Horace Walker, Peter Knubel, Ahiya Sottaiev",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Garabaschi-Hütten",
+     "lat": 43.30605,
+     "lon": 42.46011,
+     "z": 3875,
+     "genau": "belegt"
+    },
+    {
+     "name": "Diesel-Hütte",
+     "lat": 43.3139,
+     "lon": 42.45927,
+     "z": 4130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pastuchow-Felsen",
+     "lat": 43.33,
+     "lon": 42.456,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrussattel",
+     "lat": 43.35133,
+     "lon": 42.44762,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhang an den Liften",
+     "von_z": 3875,
+     "bis_z": 4130,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Schneehang zu den Pastuchow-Felsen",
+     "von_z": 4130,
+     "bis_z": 4670,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Schräge Querung in den Sattel",
+     "von_z": 4670,
+     "bis_z": 5380,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 5380,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/standard-route-south-face-azau-valley/165446",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+   ],
+   "offen": "1874 F. C. Grove, F. Gardiner, H. Walker, P. Knubel und A. Sottajew als erste auf dem Westgipfel. Dass sie über diese Seite gingen, ist nicht auf den geöffneten Seiten belegt. 2B (russisch). Punkte teils geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/standard-route-south-face-azau-valley/165446 Standard route south face Azau valley",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Elbrus normal south route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Elbrus_climbing_routes Normal Route"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_MOUNT_ELBRUS_SOUTH_ROUTE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_ABSTIEG",
+   "name": "Abstieg über den Südweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "F. Crauford Grove, Frederick Gardiner, Horace Walker, Peter Knubel, Ahiya Sottaiev",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Garabaschi-Hütten",
+     "lat": 43.30605,
+     "lon": 42.46011,
+     "z": 3875,
+     "genau": "belegt"
+    },
+    {
+     "name": "Diesel-Hütte",
+     "lat": 43.3139,
+     "lon": 42.45927,
+     "z": 4130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pastuchow-Felsen",
+     "lat": 43.33,
+     "lon": 42.456,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrussattel",
+     "lat": 43.35133,
+     "lon": 42.44762,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhang an den Liften",
+     "von_z": 3875,
+     "bis_z": 4130,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Schneehang zu den Pastuchow-Felsen",
+     "von_z": 4130,
+     "bis_z": 4670,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Schräge Querung in den Sattel",
+     "von_z": 4670,
+     "bis_z": 5380,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 5380,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/standard-route-south-face-azau-valley/165446",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+   ],
+   "offen": "1874 F. C. Grove, F. Gardiner, H. Walker, P. Knubel und A. Sottajew als erste auf dem Westgipfel. Dass sie über diese Seite gingen, ist nicht auf den geöffneten Seiten belegt. 2B (russisch). Punkte teils geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/standard-route-south-face-azau-valley/165446 Standard route south face Azau valley",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Elbrus normal south route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Elbrus_climbing_routes Normal Route"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_MOUNT_ELBRUS_SOUTH_ROUTE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_MOUNT_ELBRUS_NORTH_ROUTE",
+   "name": "Nordweg über die Lenz-Felsen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nordhütten",
+     "lat": 43.38993,
+     "lon": 42.4743,
+     "z": 3735,
+     "genau": "belegt"
+    },
+    {
+     "name": "Untere Lenz-Felsen",
+     "lat": 43.36797,
+     "lon": 42.46655,
+     "z": 4640,
+     "genau": "belegt"
+    },
+    {
+     "name": "Obere Lenz-Felsen",
+     "lat": 43.35633,
+     "lon": 42.4587,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrussattel",
+     "lat": 43.35133,
+     "lon": 42.44762,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zu den Lenz-Felsen",
+     "von_z": 3735,
+     "bis_z": 4640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/112092184/elbrus-north-route"
+    },
+    {
+     "name": "Entlang der Lenz-Felsen",
+     "von_z": 4640,
+     "bis_z": 5250,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/112092184/elbrus-north-route"
+    },
+    {
+     "name": "Querung in den Sattel",
+     "von_z": 5250,
+     "bis_z": 5380,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/elbrus-north-route/725265"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 5380,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/112092184/elbrus-north-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/112092184/elbrus-north-route",
+    "https://summitpost.org/elbrus-north-route/989201",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus"
+   ],
+   "offen": "Wann der Westgipfel erstmals von Norden erreicht wurde, ist nicht belegt. Ein russischer Grad für diesen Weg ist nicht belegt, Mountain Project nennt nur die amerikanische Stufe II. Punkte teils geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mountainproject.com/route/112092184/elbrus-north-route Elbrus North Route",
+    "Seite geöffnet https://bask.ru/zapiski-gida-elbrus-s-yuga-ili-s-severa-kuda-idti-v-pervyi-raz северный маршрут",
+    "SummitPost Elbrus north route description Lenz rocks 4600 saddle camp Emmanuel glade"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_EAST_SUMMIT_1829",
+   "name": "Von Norden auf den Ostgipfel (1829)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1829,
+   "erstbegeher": "Chillar Chatschirow",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nordseite über der Emmanuel-Wiese",
+     "lat": 43.405,
+     "lon": 42.47,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Lenz-Felsen",
+     "lat": 43.36797,
+     "lon": 42.46655,
+     "z": 4640,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Nordfeld unter dem Ostgipfel",
+     "lat": 43.354,
+     "lon": 42.458,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Ostgipfel",
+     "lat": 43.34667,
+     "lon": 42.45389,
+     "z": 5621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscherrand",
+     "von_z": 3200,
+     "bis_z": 4640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/elbrus-north-route/989201"
+    },
+    {
+     "name": "Firnhang an den Felsen",
+     "von_z": 4640,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/elbrus-north-route/989201"
+    },
+    {
+     "name": "Gipfelhang Ostgipfel",
+     "von_z": 5300,
+     "bis_z": 5621,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/elbrus-north-route/989201"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://summitpost.org/elbrus-north-route/989201"
+   ],
+   "offen": "22. Juli 1829, Führer einer russischen Heeresexpedition unter Georgi Emmanuel. Der genaue Weg ist nicht belegt, Linie nach dem heutigen Nordweg geschätzt. Endet auf dem niedrigeren Ostgipfel.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Elbrus first ascent eastern summit 1829",
+    "Seite geöffnet https://summitpost.org/elbrus-north-route/989201 North route first Elbrus climbing"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_EAST_ACHKERYAKOL",
+   "name": "Von Osten über den Atschkerjakol-Lavastrom",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2A (russisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Irik-Tal",
+     "lat": 43.33,
+     "lon": 42.56,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Irikschat-Pass",
+     "lat": 43.34467,
+     "lon": 42.53961,
+     "z": 3667,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lavastrom-Lager",
+     "lat": 43.344,
+     "lon": 42.5,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krater-Lager",
+     "lat": 43.3455,
+     "lon": 42.473,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Ostgipfel",
+     "lat": 43.34667,
+     "lon": 42.45389,
+     "z": 5621,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg zum Pass",
+     "von_z": 2900,
+     "bis_z": 3667,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    },
+    {
+     "name": "Gletscher und Lavastrom",
+     "von_z": 3667,
+     "bis_z": 3980,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    },
+    {
+     "name": "Lavarücken und steiler Firn",
+     "von_z": 3980,
+     "bis_z": 4800,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    },
+    {
+     "name": "Kraterhang an den Freshfield-Felsen",
+     "von_z": 4800,
+     "bis_z": 5621,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo",
+    "https://en.wikipedia.org/wiki/Elbrus_climbing_routes",
+    "https://alpfederation.ru/uploads/files/60a7e206622d5.docx"
+   ],
+   "offen": "Endet auf dem Ostgipfel. Jahr und erste Begeher unbekannt. Punkte teils geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo траверс Эльбруса восток Ачкерьякольский лавовый поток",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Elbrus_climbing_routes Irykchat route",
+    "Эльбрус маршруты классификация 2А с юга 2Б с востока по Ачкерьякольскому лавовому потоку"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_ELBRUS_EAST_SUMMITWEST_SUMMIT_TRAVERSE",
+   "name": "Überschreitung Ostgipfel zum Westgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Diesel-Hütte",
+     "lat": 43.3139,
+     "lon": 42.45927,
+     "z": 4130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pastuchow-Felsen",
+     "lat": 43.33,
+     "lon": 42.456,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Ostgipfel",
+     "lat": 43.34667,
+     "lon": 42.45389,
+     "z": 5621,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrussattel",
+     "lat": 43.35133,
+     "lon": 42.44762,
+     "z": 5380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehang zu den Pastuchow-Felsen",
+     "von_z": 4130,
+     "bis_z": 4670,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/standard-route-south-face-azau-valley/165446"
+    },
+    {
+     "name": "Hang zum Ostgipfel",
+     "von_z": 4670,
+     "bis_z": 5621,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 5621,
+     "bis_z": 5380,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    },
+    {
+     "name": "Aufstieg zum Westgipfel",
+     "von_z": 5380,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo",
+    "https://summitpost.org/standard-route-south-face-azau-valley/165446",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus"
+   ],
+   "offen": "Jahr und erste Begeher der Überschreitung sind nicht belegt. Zustieg zum Ostgipfel geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo Восточная вершина седло Западная вершина",
+    "история траверс обеих вершин Эльбруса первый 1933 первое зимнее восхождение на Эльбрус 1934 Гусев Корзун первые спортивные маршруты Кюкюртлю стена 1961",
+    "Seite geöffnet https://summitpost.org/standard-route-south-face-azau-valley/165446 East Summit passed on the way"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ELBRUS_KUKURTLIU_ROUTE_WEST_SIDE",
+   "name": "Westseite über Chotju-Tau und die Kjukjurtlju-Kuppel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Chotju-Tau-Pass",
+     "lat": 43.29686,
+     "lon": 42.40049,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südsporn der Kuppel",
+     "lat": 43.325,
+     "lon": 42.408,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter der Kuppel",
+     "lat": 43.34,
+     "lon": 42.411,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 43.34306,
+     "lon": 42.4161,
+     "z": 4927,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhänge nach Westen und Norden",
+     "von_z": 3480,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+    },
+    {
+     "name": "Südsporn der Kjukjurtlju-Kuppel",
+     "von_z": 4100,
+     "bis_z": 4850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+    },
+    {
+     "name": "Sattel zur Westschulter",
+     "von_z": 4850,
+     "bis_z": 4927,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+    },
+    {
+     "name": "Nordwestsporn zum Gipfel",
+     "von_z": 4927,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Elbrus_climbing_routes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Elbrus_climbing_routes",
+    "https://en.wikipedia.org/wiki/Mount_Elbrus",
+    "https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf"
+   ],
+   "offen": "Drei Biwaks. Jahr und erste Begeher unbekannt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Elbrus_climbing_routes Kiukurtliu route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Elbrus West route Koupol",
+    "Seite geöffnet https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody маршрут с запада",
+    "Seite geöffnet https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf Zustieg über den Chotju-Tau-Pass"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_WEST_SHOULDER",
+   "name": "Über die Westschulter (Markelow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "W. Markelow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Alter Krugosor",
+     "lat": 43.268,
+     "lon": 42.455,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chotju-Tau-Pass",
+     "lat": 43.29686,
+     "lon": 42.40049,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat nördlich des Chotju-Tau",
+     "lat": 43.315,
+     "lon": 42.408,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 43.34306,
+     "lon": 42.4161,
+     "z": 4927,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Pass",
+     "von_z": 3000,
+     "bis_z": 3480,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf"
+    },
+    {
+     "name": "Felsgrat und Schneegrat",
+     "von_z": 3480,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf"
+    },
+    {
+     "name": "Schneegrat mit Wechten zur Schulter",
+     "von_z": 3900,
+     "bis_z": 4927,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf"
+    },
+    {
+     "name": "Schneefelder und Nordwestfelsgrat",
+     "von_z": 4927,
+     "bis_z": 5642,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf",
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "Jahr und Name aus der Liste der Kjukjurtlju-Wege, ob es genau diese Linie bis zum Westgipfel war, ist wahrscheinlich. Vier Tage.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf маршрут 32 через Западное плечо",
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 2B West shoulder Markelov 1936"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_WEST_ICEFALL",
+   "name": "Von Westen durch den Eisbruch",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Fuß unter dem Eisbruch",
+     "lat": 43.365,
+     "lon": 42.385,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sturmlager auf dem Westplateau",
+     "lat": 43.36694,
+     "lon": 42.41039,
+     "z": 4580,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Westhang",
+     "lat": 43.356,
+     "lon": 42.428,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch zum Plateau",
+     "von_z": 3700,
+     "bis_z": 4580,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody"
+    },
+    {
+     "name": "Plateau und Hang",
+     "von_z": 4580,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody"
+    },
+    {
+     "name": "Steiler Westhang",
+     "von_z": 5200,
+     "bis_z": 5642,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody"
+   ],
+   "offen": "Als gefährlichste Seite beschrieben, Lager um 4600 m. Jahr und erste Begeher unbekannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody маршрут с запада ледопад",
+    "Эльбрус Западная классифицированные маршруты по западной стене, юго-западному ребру, северо-западному контрфорсу первовосхождение"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_SOUTH_FACE_NEKRASOV",
+   "name": "Kjukjurtlju-Südwand (Nekrasow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "erstbegeher": "W. Nekrasow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chotju-Tau-Pass",
+     "lat": 43.29686,
+     "lon": 42.40049,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ullukam-Gletscher unter der Kjukjurtlju-Südwand",
+     "lat": 43.324,
+     "lon": 42.382,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Biwak unter dem Zentralturm",
+     "lat": 43.3345,
+     "lon": 42.39,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 43.34306,
+     "lon": 42.4161,
+     "z": 4927,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Geröll zum Gletscher",
+     "von_z": 3480,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Gletscher und Zustiegssporn",
+     "von_z": 3450,
+     "bis_z": 4100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Kamine am Zentralturm",
+     "von_z": 4100,
+     "bis_z": 4396,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Überhang mit Haken",
+     "von_z": 4396,
+     "bis_z": 4434,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Glatte Rinne",
+     "von_z": 4434,
+     "bis_z": 4504,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Schneegrat zur Kjukjurtlju",
+     "von_z": 4504,
+     "bis_z": 4639,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Schneefelder zur Westschulter",
+     "von_z": 4639,
+     "bis_z": 4927,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    },
+    {
+     "name": "Westschulter zum Westgipfel",
+     "von_z": 4927,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748656"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64748656",
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "Überschreitung bis zum Westgipfel. Jahr aus der Liste der Kjukjurtlju-Wege. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64748656 Южная стена маршрут Некрасова 5Б",
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 5B South face Nekrasov 1957"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_COULOIR_EVSEEV",
+   "name": "Kjukjurtlju-Südwand, Couloir (Jewsejew)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": "I. Jewsejew",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "4A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chotju-Tau-Pass",
+     "lat": 43.29686,
+     "lon": 42.40049,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ullukam-Gletscher unter der Kjukjurtlju-Südwand",
+     "lat": 43.324,
+     "lon": 42.382,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwandcouloir",
+     "lat": 43.335,
+     "lon": 42.386,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 43.34306,
+     "lon": 42.4161,
+     "z": 4927,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Geröll zum Gletscher",
+     "von_z": 3480,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    },
+    {
+     "name": "Gletscher und Zustiegssporn",
+     "von_z": 3450,
+     "bis_z": 4050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    },
+    {
+     "name": "Couloir der Südwand",
+     "von_z": 4050,
+     "bis_z": 4521,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    },
+    {
+     "name": "Ausstieg in Fels und Schnee",
+     "von_z": 4521,
+     "bis_z": 4639,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    },
+    {
+     "name": "Schneefelder zur Westschulter",
+     "von_z": 4639,
+     "bis_z": 4927,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    },
+    {
+     "name": "Westschulter zum Westgipfel",
+     "von_z": 4927,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "Verlauf nur als Couloir der Südwand belegt. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 4A Couloir of South face Jevseev 1961",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12761637/materials I. Evseev 4A route"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_EAST_BUTTRESS_NAUGOLNY",
+   "name": "Kjukjurtlju, Östlicher Pfeiler (Naugolny)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1962,
+   "erstbegeher": "W. Naugolny",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chotju-Tau-Pass",
+     "lat": 43.29686,
+     "lon": 42.40049,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ullukam-Gletscher unter der Kjukjurtlju-Südwand",
+     "lat": 43.324,
+     "lon": 42.382,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des östlichen Pfeilers",
+     "lat": 43.334,
+     "lon": 42.399,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 43.34306,
+     "lon": 42.4161,
+     "z": 4927,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Geröll zum Gletscher",
+     "von_z": 3480,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    },
+    {
+     "name": "Gletscher und Zustiegssporn",
+     "von_z": 3450,
+     "bis_z": 4200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    },
+    {
+     "name": "Kamin über der ersten Wand",
+     "von_z": 4200,
+     "bis_z": 4353,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    },
+    {
+     "name": "Senkrechte Wand, schwerste Stelle",
+     "von_z": 4353,
+     "bis_z": 4529,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    },
+    {
+     "name": "Schmaler Grat mit zwei Türmen",
+     "von_z": 4529,
+     "bis_z": 4639,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    },
+    {
+     "name": "Schneefelder zur Westschulter",
+     "von_z": 4639,
+     "bis_z": 4927,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    },
+    {
+     "name": "Westschulter zum Westgipfel",
+     "von_z": 4927,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748637"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64748637",
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+   ],
+   "offen": "Jahr aus der Liste der Kjukjurtlju-Wege. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64748637 маршрут 36 Наугольного восточный контрфорс",
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 5A East bastion Naugolnyj 1962"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_WEST_TOWER_ZHIZHIN",
+   "name": "Kjukjurtlju, Westturm (Schischin)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": "Je. D. Schischin, L. M. Matjuschin und Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chotju-Tau-Pass",
+     "lat": 43.29686,
+     "lon": 42.40049,
+     "z": 3480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ullukam-Gletscher unter der Kjukjurtlju-Südwand",
+     "lat": 43.324,
+     "lon": 42.382,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westturm",
+     "lat": 43.337,
+     "lon": 42.385,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 43.34306,
+     "lon": 42.4161,
+     "z": 4927,
+     "genau": "belegt"
+    },
+    {
+     "name": "Elbrus Westgipfel",
+     "lat": 43.3525,
+     "lon": 42.43806,
+     "z": 5642,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Pass über Geröll zum Gletscher",
+     "von_z": 3480,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    },
+    {
+     "name": "Gletscher und Zustiegssporn",
+     "von_z": 3450,
+     "bis_z": 4200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    },
+    {
+     "name": "Sockel",
+     "von_z": 4200,
+     "bis_z": 4331,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    },
+    {
+     "name": "Westturm",
+     "von_z": 4331,
+     "bis_z": 4551,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    },
+    {
+     "name": "Grat zur Kjukjurtlju",
+     "von_z": 4551,
+     "bis_z": 4639,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    },
+    {
+     "name": "Schneefelder zur Westschulter",
+     "von_z": 4639,
+     "bis_z": 4927,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    },
+    {
+     "name": "Westschulter zum Westgipfel",
+     "von_z": 4927,
+     "bis_z": 5642,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748640"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64748640",
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+   ],
+   "offen": "7. bis 15. August 1967. Ob die Gruppe zum Westgipfel weiterging, ist nicht belegt, Abstieg über die Kuppel. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64748640 Western Tower Zhizin 1967",
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 5B Bastion of West range Zhizhin 1967"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_WEST_GIUTASHVILI",
+   "name": "Kjukjurtlju-Westwand (Giutaschwili)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": "R. Giutaschwili",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Kjukjurtlju-Westwand",
+     "lat": 43.34,
+     "lon": 42.383,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Wandteil links",
+     "lat": 43.3395,
+     "lon": 42.387,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westwand",
+     "von_z": 3600,
+     "bis_z": 4639,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "Nur Name, Grad und Jahr belegt. Endet auf der Kjukjurtlju, nicht auf dem Elbrusgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 6A West face Giutashvili 1974",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12761637/materials Giutashvili western wall"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_NW_LUKASHVILI",
+   "name": "Mitte der Nordwestwand (Lukaschwili)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "T. Lukaschwili",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Kjukjurtlju-Westwand",
+     "lat": 43.34,
+     "lon": 42.383,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Wandteil Nordwest",
+     "lat": 43.3405,
+     "lon": 42.3885,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen",
+     "von_z": 3600,
+     "bis_z": 4015,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748711"
+    },
+    {
+     "name": "Kamine",
+     "von_z": 4015,
+     "bis_z": 4275,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748711"
+    },
+    {
+     "name": "Dächer",
+     "von_z": 4275,
+     "bis_z": 4639,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748711"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64748711",
+    "https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "Mehrfach wiederholt. Endet auf der Kjukjurtlju, nicht auf dem Elbrusgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12761637/materials Lukashvili 1981 center of the NW wall",
+    "Seite geöffnet https://mountain.ru/expeditions/kukurtlu1999/kukurtlu_en.shtml 6B Center of North-West face 1981"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_WEST_ANDREEV",
+   "name": "Rechter Teil der Westwandmitte (Andrejew)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2000,
+   "erstbegeher": "A. W. Andrejew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Kjukjurtlju-Westwand",
+     "lat": 43.34,
+     "lon": 42.383,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandbiwak Andrejew",
+     "lat": 43.3388,
+     "lon": 42.3872,
+     "z": 4470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandsockel",
+     "von_z": 3600,
+     "bis_z": 4015,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748763"
+    },
+    {
+     "name": "Überhängender Mittelteil",
+     "von_z": 4015,
+     "bis_z": 4431,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748763"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 4431,
+     "bis_z": 4639,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748763"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64748763",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "2. bis 6. Juli 2000. Endet auf der Kjukjurtlju, nicht auf dem Elbrusgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64748763 right part of the center of the West Face",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12761637/materials Andreev 6B"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_WEST_GRIGOROV",
+   "name": "Mitte der Westwand im Winter (Grigorow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2003,
+   "erstbegeher": "A. W. Grigorow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Kjukjurtlju-Westwand",
+     "lat": 43.34,
+     "lon": 42.383,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Wandteil Mitte",
+     "lat": 43.3392,
+     "lon": 42.3878,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kjukjurtlju",
+     "lat": 43.3382,
+     "lon": 42.3945,
+     "z": 4639,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang und Randkluft",
+     "von_z": 3600,
+     "bis_z": 3755,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748784"
+    },
+    {
+     "name": "Senkrechter Mittelteil",
+     "von_z": 3755,
+     "bis_z": 4223,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748784"
+    },
+    {
+     "name": "Überhänge",
+     "von_z": 4223,
+     "bis_z": 4639,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64748784"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64748784",
+    "https://summitx.info/en/objects/peaks/12761637/materials"
+   ],
+   "offen": "Gipfel am 26. Februar 2003. Endet auf der Kjukjurtlju, nicht auf dem Elbrusgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64748784 center of the Western wall Grigorov 2003",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12761637/materials Grigorov center of the Western wall"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  }
+ ],
+ "bemerkung_fehlend": "Am Kjukjurtlju gibt es weitere Wiederholungen und Varianten der Westwand, die nicht einzeln eingetragen sind. Weitere sportliche Linien auf den Westgipfel (etwa neue Eislinien und die Linie Gorda von 1977) fehlen."
+}

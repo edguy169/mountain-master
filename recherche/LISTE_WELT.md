@@ -489,7 +489,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 71.1 Kaukasus, Mount Elbrus (1 Ziele, 4 Einträge)
 
-- [ ] Mount Elbrus (5642 m), 4, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS.json`
+- [x] Mount Elbrus (5642 m), 4, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS.json`
 
 ## Block M12 Klettergärten weltweit 1 (Phase 2: 10 Stücke, 16 Ziele, 8 Einträge)
 
