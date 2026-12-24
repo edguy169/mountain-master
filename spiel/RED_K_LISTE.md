@@ -4,8 +4,8 @@ Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. D
 
 | Ergebnis | Zahl |
 |---|---|
-| Stimmt | 428 |
-| Kommt noch | 144 |
+| Stimmt | 439 |
+| Kommt noch | 133 |
 | Offen | 41 |
 | Vergessen | 5 |
 | Halb | 14 |
@@ -203,7 +203,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K157 | P168 | 5546 | Zwei Sorten Wissen getrennt: wie schwer und wie gefährlich; Lagerplätze ebenso | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
 | K158 | P168 | 5562 | Wie oft etwas kommt, lernt man nur durch Zuschauen; wer heil durchgeht, weiß es noch nicht | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
 | K159 | P168 | 5566 | Schnee kennt man nur bis zum nächsten Wetter, Seracs, Rinnen und Fels dauerhaft | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
-| K160 | P168 | 5568 | Geschaffte Route kennt nach einem halben Jahr jeder; Treffer durch Lawine oder Serac kennt danach jeder | Kommt noch | S4.6 |
+| K160 | P168 | 5568 | Geschaffte Route kennt nach einem halben Jahr jeder; Treffer durch Lawine oder Serac kennt danach jeder | Kommt noch | Leben zuhause, am Berg vergeht kein halbes Jahr (Frage 8 in `spiel/BERICHT_S4d.md`) |
 | K161 | P335 | 5571 | Wege, Pfade und Straßen kennt jeder, nie grau. Leichtester Weg und üblicher Abstieg bekannt, sobald der Berg bestiegen ist, auch ohne Jahr. Andere Route ohne Jahr gilt als unbekannt | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
 | K162 | P168 | 5588 | Graue Felder hinnehmen: vorsichtig 5 %, normal 15 %, abenteuerlustig 30 % | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K163 | P221 | 5607-5616 | Auf der Route und direkt daneben: Schwierigkeit sofort bekannt; Gefahr bis 300 m alle Stellen mal Risikoeinschätzung | Stimmt | Gelesen in `spiel/kern/Welt` und die Probe Karte und Wissen gibt mit der Vorlage dasselbe |
@@ -489,14 +489,14 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K443 | Profil | 10192-10212 | Profil Gewichte (8 Zeilen) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer`, mit K444 |
 | K444 | Profil | 10214 | Verteilung: Gewicht 10 plus Tabelle, größte Summe aus Gewicht mal Wert minus 0,55 mal Wert zum Quadrat; Beispiel Höhe mit 50 Punkten: Höhe und Ausdauer 6, Fels und Eis 4, sonst 5; bei Gleichstand Los | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K445 | P310 | 10220-10258 | Namen nach Heimat, Geburtsjahr und Stadt; Ötztaler 85/15, Dolomiten 52/30/18, Berner Alpen 75/20/5, Khumbu 70/30, Kenia 50/50; kein Name zweimal; echte Bergsteiger gesperrt; Mailand nur Italiener, Bozen 55/41/4 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
-| K446 | P91 | 10292-10300 | Hobbyleute: Grundniveau 2, 3, 4 mit 25, 45, 30 %; je Fähigkeit halb gleich, je Viertel eins darunter oder darüber, höchstens 4; ab 3 Stärke 15 % eine 5, 7 % zwei, 3 % eine 6 | Kommt noch | S4.6 |
-| K447 | P93 | 10301-10335 | Am Berg sind alle gleich; weit weg nur Ergebnis je Etappe | Kommt noch | S4.6 |
-| K448 | P116 | 10340-10370 | Mehrere Teams: gemeinsame Uhr, Reihenfolge des Tages, Wirkung aufeinander (Lawine, Steinschlag von oben, Engstelle) | Kommt noch | S4.6 |
-| K449 | P122 | 10391-10416 | Gleichheitstest: genau und kurz höchstens 5 % Unterschied | Kommt noch | S4.6 |
+| K446 | P91 | 10292-10300 | Hobbyleute: Grundniveau 2, 3, 4 mit 25, 45, 30 %; je Fähigkeit halb gleich, je Viertel eins darunter oder darüber, höchstens 4; ab 3 Stärke 15 % eine 5, 7 % zwei, 3 % eine 6 | Stimmt | S4d: `AndrangTests.Hobbyleute_wie_im_Konzept` |
+| K447 | P93 | 10301-10335 | Am Berg sind alle gleich; weit weg nur Ergebnis je Etappe | Stimmt | S4d: alle Teams haben eine eigene `Bergtour` mit denselben Regeln, weit weg bleibt nur das Ergebnis je Etappe, `TeamsMiteinanderTests.In_der_Ferne_kommt_dasselbe_heraus` |
+| K448 | P116 | 10340-10370 | Mehrere Teams: gemeinsame Uhr, Reihenfolge des Tages, Wirkung aufeinander (Lawine, Steinschlag von oben, Engstelle) | Stimmt | S4d: `Gemeinschaft`, `MehrereTeamsTests` (gemeinsame Uhr, Engstelle, Steine von oben, Lawine) |
+| K449 | P122 | 10391-10416 | Gleichheitstest: genau und kurz höchstens 5 % Unterschied | Stimmt | S4d: gleiche Würfel, 200 Touren je Zeile an fünf Zeilen, höchstens 1 Toter Unterschied, `TeamsMiteinanderTests.In_der_Ferne_kommt_dasselbe_heraus` |
 | K450 | P117 | 10419-10432 | Spielwoche höchstens 2 Sekunden, alte Jahre kosten nichts, ein Wurf je Etappe | Kommt noch | Karriere, nicht im Prototyp |
 | K451 | P167 | 10433-10441 | Etappen: neu an Platz, Wechsel Gehen und Klettern, zwei Punkte schwerer oder leichter, Rand einer Gefahrenzone, spätestens vier Stunden; unter halber Stunde zur Nachbaretappe; Nose 12 Etappen | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
 | K452 | P94 | 10520-10593 | Schwere Tage: zusammenwachsen oder Streit | Stimmt | S4e: `Expedition.SchwererTag`, `daten/beziehungen.json`. Auf Touren ohne Expedition noch nicht |
-| K453 | P93, P80 | 10602-10636 | Hobbygruppen nach Andrang: Berner Alpen 19 bis 42, Sierra 6 bis 17, Himalaya 0; Gewicht Bergwert mal Schwere mal Zustieg; Wetter 1,2, 0,55, 0,2, 0; über 6.000 m nie | Kommt noch | S4.6 |
+| K453 | P93, P80 | 10602-10636 | Hobbygruppen nach Andrang: Berner Alpen 19 bis 42, Sierra 6 bis 17, Himalaya 0; Gewicht Bergwert mal Schwere mal Zustieg; Wetter 1,2, 0,55, 0,2, 0; über 6.000 m nie | Stimmt | S4d: `AndrangTests.Wie_viele_es_wo_sind`, `Am_Eiger_im_Sommer` |
 | K454 | P199 | 10640-10647 | Anteil Frauen 5, 5, 10, 15, 15, 15, 20 % je Jahrzehnt; Spieler wählt frei | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K455 | P274 | 10648-10700 | Wer Frauen mitnimmt (Karriere) | Kommt noch | Karriere, nicht im Prototyp |
 | K456 | P130 | 10802-10817 | Beziehung aus Vertrauen und Sympathie 0 bis 100, Beginn 50, Vertrauen höchstens 30 über Sympathie | Stimmt | S4e: `kern/Leiten/Beziehungen.cs` |
@@ -521,8 +521,8 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K475 | P309 | 15010-15024 | Aufteilen: Klettern zu zweit, bei ungerader Zahl einmal zu dritt; Gletscher drei bis sechs, zu zweit nur wenn sonst keiner; Fixseile zwei vorn, ab vier wechseln zwei Seilschaften; Lasten Trupps bis sieben; neu gemischt beim Geländewechsel | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K476 | P309 | 15025-15030 | Fixseile: 1,3-fach gilt nicht; Beispiel 500 m, 40 kg, Kraft 6 auf 6.500 m: zu zweit 1,7-mal, zu dritt 1,2-mal, zu viert keine Bremse durch Last | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K477 | P170 | 15037-15070 | Warum man sich teilt; Verletzter nie allein; vermisst nach 3 Stunden | Kommt noch | S4.2 |
-| K478 | P170 | 15078-15108 | Zusammenschließen mit anderen Gruppen | Kommt noch | S4.6 |
-| K479 | P285 | 15112-15180 | Konkurrenten am selben Berg, Punkte | Kommt noch | S4.6 |
+| K478 | P170 | 15078-15108 | Zusammenschließen mit anderen Gruppen | Stimmt | S4d: `Begegnung.cs`, `TeamsMiteinanderTests.Zusammen_am_Seil_und_beide_waren_oben`, `Der_Spieler_wird_gefragt` |
+| K479 | P285 | 15112-15180 | Konkurrenten am selben Berg, Punkte | Stimmt | S4d: `Konkurrenz.cs`, `AndrangTests.Konkurrenten`, höchstens 2 Punkte neben der Tabelle |
 | K480 | P286 | 15182-15196 | Wenn das Ziel nicht mehr geht: vier Schritte | Kommt noch | S4.2 |
 | K481 | P170 | 15200-15244 | Helfen: Aussicht, Grenze je Nähe 50, 60, 85, 90, 100 | Stimmt | S4a und S4c: `Entscheidung.GrenzeRettung` und `Bergtour.EntscheideNot`, alle fünf Zeilen der Tabelle geprüft |
 | K482 | P170 | 15245-15250 | Vermisste suchen: 8 % plus 4,5 Orientierung, 2,5 Überleben, 5,5 je Stunde, Ort 12, Plan 8, Richtung 4; Felder je Stunde 200, 160, 60, 80, 40; 1,5 bis 94 % | Stimmt | S4c: `Notfallregeln.Findet` und `Bergtour.Runde`, geprüft mit allen Wetterarten |
@@ -553,7 +553,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K507 | P191 | 17540-17645 | Ruhm = (Berg mal Rekorde plus ein Zehntel der Preise) mal Vermarktung; Schlagzeile allein 0,1 | Kommt noch | S4.5 |
 | K508 | P297 | 18055-18105 | Zusätzliche Wirkungen der Eigenschaften (vertrauensvoll 60, misstrauisch 40 bei Fremden, unsicher und bescheiden 10 % weniger Gefahr) | Kommt noch | S4.1 |
 | K509 | P80 | 18136 | Gleitende Werte ändern sich jedes Jahr gleichmäßig, Stufenwerte springen am 1. Januar (1963, 1970, 1980, 1990, 2000, 2010, 2020) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
-| K510 | P80 | 18157 | Namenlose Gruppen mal 1, 1,15, 1,35, 1,6, 1,85, 2,05, 2,2 | Kommt noch | S4.6 |
+| K510 | P80 | 18157 | Namenlose Gruppen mal 1, 1,15, 1,35, 1,6, 1,85, 2,05, 2,2 | Stimmt | S4d: `Teamregeln.Los`, `AndrangTests.Wie_viele_es_wo_sind` |
 | K511 | P80 | 18161-18169 | Bilder von Bergseiten: Alpen und USA 80 bis 100, Himalaya 40 bis 100, sonst 20 bis 98 % | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K512 | P80 | 18180-18189 | Funk: Station kg 3 bis 1,4, Handgerät kg 1,5 bis 0,4, Spruch kommt durch 62, 64, 66, 69, 71, 74, 76 %; jede Stunde neu, im Sturm halb | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K513 | P80 | 18199 | Hubschrauber rettet bis 4.200, 4.800, 5.500, 6.000, 6.200, 7.000, 7.000 m | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
@@ -604,8 +604,8 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K558 | P302 | 19004-19024 | Probe zwölf Jahre (9 Zeilen: Everest Mai 45 % gute Tage, Eiger Januar 176 cm, El Capitan Juli 81 % usw.) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Welt, `spiel/kern/Welt` |
 | K559 | P301 | 19031-19060 | Häufigkeit Stufen 0 bis 10: 0, 1 zu 100.000, 33.000, 10.000, 3.300, 1.250, 500, 200, 1, 2, 4 % je Stunde | Kommt noch | S6.3 |
 | K560 | P115 | 19064-19100 | Nachholen: höchstens ein Jahr, Reihenfolge Schnee, Teams, Natur, Altern; fester Wurf je Ort und Tag, gleich bei Streifen und ganzer Region | Kommt noch | Karriere, nicht im Prototyp |
-| K561 | P115 | 19095 | An beliebten Normalwegen entscheidet der Andrang, ob eine Spur liegt (Matterhorn im August fast immer, abgelegene Wand nie) | Kommt noch | S4.6 |
-| K562 | P115 | 19105-19118 | Was ein Team vorfindet zählt mit: alte Spur schneller und weniger Spalten und Wechten, altes Fixseil, altes Lager | Kommt noch | S4.6 |
+| K561 | P115 | 19095 | An beliebten Normalwegen entscheidet der Andrang, ob eine Spur liegt (Matterhorn im August fast immer, abgelegene Wand nie) | Stimmt | S4d: `Andrang.LegeSpuren`, `AndrangTests.Am_Eiger_im_Sommer` |
+| K562 | P115 | 19105-19118 | Was ein Team vorfindet zählt mit: alte Spur schneller und weniger Spalten und Wechten, altes Fixseil, altes Lager | Stimmt | S4d: Spur, Fixseil und Lager bleiben für alle, `EverestTeamsTests.Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht` |
 | K563 | Boden | 19127-19148 | Bodenarten: harter Firn, tiefer Neuschnee, Bruchharsch, Triebschnee, Blankeis, vereister Fels, nasser Fels, Schutt | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand, mit K278 |
 | K564 | Boden | 19162-19188 | Regen auf Fels bis 1,4 schwerer, klar rund 17 h, nach Dauerregen fast 2 Tage, bei Wolken doppelt; nasser Fels und Kälte vereist rund einen Tag; Frost und Tauen brüchiger, Haken halten schlechter | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
 | K565 | Boden | 19186 | Wärme, Regen oder Sturm: Eis weich, Schrauben halten schlechter; große Kälte splittert | Halb | B. Weiches Eis kostet einen Punkt, Schrauben halten warm aber gleich gut (0,95). Blankeis statt Firn fehlt (`Sicherung.TeilHier`, `Stellenrechnung.ImEis`) |
@@ -639,7 +639,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K593 | P334 | 19936-19946 | Gewürfeltes Team passt zur Route, niedrigste Stufe zum Wohlfühlen, höchstens 7, sonst genau einer Elite; Schwerpunkt zur Route; Spielerfigur zählt nicht; Stufe umstellbar; große Wände 300 m ab 5, 600 m ab 6 (S2.6) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K594 | P334 | 19946 | Alter 20 bis 40, Elite ab 25; Allrounder überall 1 unter der Stufe | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K595 | P323 | 19949 | Tour endet, wenn alle am Ausgangspunkt oder tot sind, dann Bericht | Halb | Die Tour endet, wenn alle unten, gerettet oder tot sind, dann kommt der Bericht. Unten ist der Fuß des Abstiegs, nicht immer der Ausgangspunkt (Frage 1 in `BERICHT_S5a.md`) |
-| K596 | P328 | 19951-19957 | Hobbygruppen nach Andrang, eigene weitere Teams anlegbar | Kommt noch | S4.6 |
+| K596 | P328 | 19951-19957 | Hobbygruppen nach Andrang, eigene weitere Teams anlegbar | Stimmt | S4d: `LegeTeamAn`, `LegeTeamAnDerWandAn`, `LegeExpeditionAn`, `MehrereTeamsTests.Hobbygruppen_kommen_klettern_und_gehen_wieder` |
 | K597 | P136 | 19958-19984 | Neue Linien: realistisch, Blindprobe | Kommt noch | S4.3 |
 | K598 | P304 | 20499-20640 | Vier Hauptseiten, Expedition und Am Berg; Wichtiges höchstens drei Dinge; Aufbau der Seiten | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
 | K599 | P304 | 20622-20636 | Am Berg: höchstens vier Sätze, Dauer je Möglichkeit, Warnung, Graues nennt den Grund; Notfall roter Streifen | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
