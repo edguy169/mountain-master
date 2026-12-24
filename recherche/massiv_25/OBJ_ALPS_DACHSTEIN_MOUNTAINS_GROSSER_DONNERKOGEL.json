@@ -50,7 +50,7 @@
    "frei_bis_1962": true,
    "grad_original": "T4, I",
    "grad_uiaa": "I",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
@@ -60,20 +60,34 @@
      "lat": 47.5324,
      "lon": 13.4781,
      "z": 1550,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Törleggsattel",
      "lat": 47.5285,
      "lon": 13.4785,
-     "z": 1600,
+     "z": 1599,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Törleggsattel",
+     "lat": 47.527,
+     "lon": 13.4772,
+     "z": 1576,
+     "genau": "belegt"
+    },
+    {
+     "name": "Latschen unter den Südwänden",
+     "lat": 47.5236,
+     "lon": 13.479,
+     "z": 1750,
      "genau": "geschätzt"
     },
     {
-     "name": "Westflanke",
-     "lat": 47.525,
-     "lon": 13.478,
-     "z": 1850,
+     "name": "Felsstufen im Südwesten",
+     "lat": 47.5235,
+     "lon": 13.4802,
+     "z": 1930,
      "genau": "geschätzt"
     },
     {
@@ -86,69 +100,98 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Sattel",
+     "name": "Weg 611 zum oberen Sattel",
      "von_z": 1550,
-     "bis_z": 1600,
+     "bis_z": 1599,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel"
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
     },
     {
-     "name": "Steig in die Westflanke",
-     "von_z": 1600,
-     "bis_z": 1850,
+     "name": "Flach hinüber zum unteren Sattel",
+     "von_z": 1599,
+     "bis_z": 1576,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 8,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel"
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
     },
     {
-     "name": "Gipfelhang mit Felsstufen",
-     "von_z": 1850,
-     "bis_z": 2054,
+     "name": "Gipfelsteig 628 durch die Latschen unter den Südwänden",
+     "von_z": 1576,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
+    },
+    {
+     "name": "Steile Felsstellen, teils mit Stahlseil",
+     "von_z": 1750,
+     "bis_z": 1930,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
      "steil_grad": 40,
      "griffe": 1,
-     "haken": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
+    },
+    {
+     "name": "Von Südwesten zum höchsten Punkt, kurze Kletterstellen",
+     "von_z": 1930,
+     "bis_z": 2054,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel"
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/",
+    "https://www.bergwelten.com/t/ks/44253",
     "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel",
     "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Höhen über den Sätteln und Punkte geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Großer Donnerkogel Normalweg Westflanke Törlecksattel Beschreibung Höhen",
+    "Großer Donnerkogel Abstieg Weg 628 Unterer Törleggsattel Gablonzer Hütte Westseite",
+    "Donnerkogel normal route Gosaukamm hiking description west side Gablonzer hut summit"
    ],
    "vor_1963": true
   },
@@ -163,7 +206,7 @@
    "frei_bis_1962": true,
    "grad_original": "T4, I",
    "grad_uiaa": "I",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
@@ -173,20 +216,34 @@
      "lat": 47.5324,
      "lon": 13.4781,
      "z": 1550,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Törleggsattel",
      "lat": 47.5285,
      "lon": 13.4785,
-     "z": 1600,
+     "z": 1599,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Törleggsattel",
+     "lat": 47.527,
+     "lon": 13.4772,
+     "z": 1576,
+     "genau": "belegt"
+    },
+    {
+     "name": "Latschen unter den Südwänden",
+     "lat": 47.5236,
+     "lon": 13.479,
+     "z": 1750,
      "genau": "geschätzt"
     },
     {
-     "name": "Westflanke",
-     "lat": 47.525,
-     "lon": 13.478,
-     "z": 1850,
+     "name": "Felsstufen im Südwesten",
+     "lat": 47.5235,
+     "lon": 13.4802,
+     "z": 1930,
      "genau": "geschätzt"
     },
     {
@@ -199,71 +256,101 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Sattel",
+     "name": "Weg 611 zum oberen Sattel",
      "von_z": 1550,
-     "bis_z": 1600,
+     "bis_z": 1599,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel"
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
     },
     {
-     "name": "Steig in die Westflanke",
-     "von_z": 1600,
-     "bis_z": 1850,
+     "name": "Flach hinüber zum unteren Sattel",
+     "von_z": 1599,
+     "bis_z": 1576,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 8,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel"
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
     },
     {
-     "name": "Gipfelhang mit Felsstufen",
-     "von_z": 1850,
-     "bis_z": 2054,
+     "name": "Gipfelsteig 628 durch die Latschen unter den Südwänden",
+     "von_z": 1576,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
+    },
+    {
+     "name": "Steile Felsstellen, teils mit Stahlseil",
+     "von_z": 1750,
+     "bis_z": 1930,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
      "steil_grad": 40,
      "griffe": 1,
-     "haken": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
+    },
+    {
+     "name": "Von Südwesten zum höchsten Punkt, kurze Kletterstellen",
+     "von_z": 1930,
+     "bis_z": 2054,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel"
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel",
-    "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+    "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf",
+    "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/",
+    "https://www.bergwelten.com/t/ks/44253"
    ],
-   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "offen": "Gleiche Linie wie der Normalweg. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Großer Donnerkogel Normalweg Westflanke Törlecksattel Beschreibung Höhen",
+    "Großer Donnerkogel Abstieg Weg 628 Unterer Törleggsattel Gablonzer Hütte Westseite",
+    "Donnerkogel normal route Gosaukamm hiking description west side Gablonzer hut summit"
    ],
-   "vor_1963": true
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GROSSER_DONNERKOGEL_WEST_SOUTH_FLANK_NORMAL_ROUTE"
   },
   {
    "id": "MM_NEU_DONNERKOGEL_ABSTIEG",
@@ -276,7 +363,7 @@
    "frei_bis_1962": null,
    "grad_original": "T4, I",
    "grad_uiaa": "I",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
@@ -286,20 +373,34 @@
      "lat": 47.5324,
      "lon": 13.4781,
      "z": 1550,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Törleggsattel",
      "lat": 47.5285,
      "lon": 13.4785,
-     "z": 1600,
+     "z": 1599,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Törleggsattel",
+     "lat": 47.527,
+     "lon": 13.4772,
+     "z": 1576,
+     "genau": "belegt"
+    },
+    {
+     "name": "Latschen unter den Südwänden",
+     "lat": 47.5236,
+     "lon": 13.479,
+     "z": 1750,
      "genau": "geschätzt"
     },
     {
-     "name": "Westflanke",
-     "lat": 47.525,
-     "lon": 13.478,
-     "z": 1850,
+     "name": "Felsstufen im Südwesten",
+     "lat": 47.5235,
+     "lon": 13.4802,
+     "z": 1930,
      "genau": "geschätzt"
     },
     {
@@ -312,69 +413,98 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Sattel",
+     "name": "Weg 611 zum oberen Sattel",
      "von_z": 1550,
-     "bis_z": 1600,
+     "bis_z": 1599,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
     },
     {
-     "name": "Steig in die Westflanke",
-     "von_z": 1600,
-     "bis_z": 1850,
+     "name": "Flach hinüber zum unteren Sattel",
+     "von_z": 1599,
+     "bis_z": 1576,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 8,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
     },
     {
-     "name": "Gipfelhang mit Felsstufen",
-     "von_z": 1850,
-     "bis_z": 2054,
+     "name": "Gipfelsteig 628 durch die Latschen unter den Südwänden",
+     "von_z": 1576,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
+    },
+    {
+     "name": "Steile Felsstellen, teils mit Stahlseil",
+     "von_z": 1750,
+     "bis_z": 1930,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
      "steil_grad": 40,
      "griffe": 1,
-     "haken": 0,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
+    },
+    {
+     "name": "Von Südwesten zum höchsten Punkt, kurze Kletterstellen",
+     "von_z": 1930,
+     "bis_z": 2054,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf",
-    "https://www.bergwelten.com/t/ks/44253"
+    "https://www.bergwelten.com/t/ks/44253",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Donnerkogel",
+    "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Großer Donnerkogel Normalweg Westflanke Törlecksattel Beschreibung Höhen",
+    "Großer Donnerkogel Abstieg Weg 628 Unterer Törleggsattel Gablonzer Hütte Westseite",
+    "Donnerkogel normal route Gosaukamm hiking description west side Gablonzer hut summit"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_DONNERKOGEL_LEICHTESTER_WEG"
@@ -400,20 +530,27 @@
      "lat": 47.5324,
      "lon": 13.4781,
      "z": 1550,
+     "genau": "belegt"
+    },
+    {
+     "name": "Törleggsattel",
+     "lat": 47.5285,
+     "lon": 13.4785,
+     "z": 1599,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 47.5254,
+     "lon": 13.4806,
+     "z": 1870,
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg Nordwestgrat",
-     "lat": 47.527,
-     "lon": 13.479,
-     "z": 1620,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Nordwestgrat",
-     "lat": 47.5258,
-     "lon": 13.48,
-     "z": 1850,
+     "name": "Flacherer Grat",
+     "lat": 47.5248,
+     "lon": 13.4809,
+     "z": 1970,
      "genau": "geschätzt"
     },
     {
@@ -426,69 +563,81 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Weg 611 zum oberen Sattel",
      "von_z": 1550,
-     "bis_z": 1620,
+     "bis_z": 1599,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/intersport-klettersteig-donnerkogel/"
     },
     {
-     "name": "Steiler Gratabschnitt",
-     "von_z": 1620,
-     "bis_z": 1850,
+     "name": "Zustieg zum Gratfuß, Linie nicht belegt",
+     "von_z": 1599,
+     "bis_z": 1870,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/intersport-klettersteig-donnerkogel/"
+    },
+    {
+     "name": "Steiler Grat, die alte Preußlinie",
+     "von_z": 1870,
+     "bis_z": 1970,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/intersport-klettersteig-donnerkogel/"
     },
     {
-     "name": "Flacher Gipfelgrat",
-     "von_z": 1850,
+     "name": "Flacher und breiter werdender Grat mit kleinen Stufen",
+     "von_z": 1970,
      "bis_z": 2054,
      "baustein": "Felsgrat",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/intersport-klettersteig-donnerkogel/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergsteigen.com/touren/klettersteig/intersport-klettersteig-donnerkogel/",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8788",
     "https://www.bergwelten.com/t/ks/44253"
    ],
-   "offen": "Grad geschätzt. Heute verläuft hier ein Klettersteig. Punkte geschätzt",
+   "offen": "Erstbegehung 15. September 1913. Als Preußweg ist nur der letzte Grat belegt. Zustieg zum Gratfuß, Grad und Punkte geschätzt",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Donnerkogel Nordwestgrat Preußweg 1913 Kletterroute Beschreibung",
+    "Paul Preuß Donnerkogel Nordwestgrat Erstbegehung 1913 Schwierigkeit Intersport Klettersteig Protest Messner",
+    "Intersport Klettersteig Donnerkogel Etappen Kleiner Donnerkogel Donnermandl Verlauf Höhen"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -504,7 +653,7 @@
    "frei_bis_1962": null,
    "grad_original": "VII, V obligatorisch",
    "grad_uiaa": "VII",
-   "wert_fels": 8,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -514,20 +663,34 @@
      "lat": 47.53,
      "lon": 13.49,
      "z": 1460,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nach der fünften Seillänge",
+     "lat": 47.5288,
+     "lon": 13.4888,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der unteren Wand",
+     "lat": 47.528,
+     "lon": 13.4876,
+     "z": 1680,
      "genau": "geschätzt"
     },
     {
      "name": "Schafwand",
-     "lat": 47.5275,
-     "lon": 13.487,
-     "z": 1700,
+     "lat": 47.5268,
+     "lon": 13.4862,
+     "z": 1800,
      "genau": "geschätzt"
     },
     {
      "name": "Freyaturm",
      "lat": 47.5255,
      "lon": 13.4845,
-     "z": 1900,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
@@ -540,47 +703,79 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Wand",
+     "name": "Fünf grasige, oft lose Seillängen bis VII",
      "von_z": 1460,
-     "bis_z": 1700,
+     "bis_z": 1560,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 80,
      "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/der-lange-weg-donnerkogel/"
-    },
-    {
-     "name": "Mittelteil",
-     "von_z": 1700,
-     "bis_z": 1900,
-     "baustein": "Verschneidung",
-     "fels": 8,
-     "eis": 0,
-     "steil_grad": 75,
-     "griffe": 4,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 4,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/der-lange-weg-donnerkogel/"
     },
     {
-     "name": "Freyaturm zum höchsten Punkt",
-     "von_z": 1900,
-     "bis_z": 2054,
+     "name": "Rest der unteren Wand, fünf weitere Seillängen",
+     "von_z": 1560,
+     "bis_z": 1680,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-lange-weg-donnerkogel/"
+    },
+    {
+     "name": "Über die Schafwand",
+     "von_z": 1680,
+     "bis_z": 1800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-lange-weg-donnerkogel/"
+    },
+    {
+     "name": "Über den Freyaturm",
+     "von_z": 1800,
+     "bis_z": 1920,
      "baustein": "Felsgrat",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 70,
      "griffe": 3,
-     "haken": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/der-lange-weg-donnerkogel/"
+    },
+    {
+     "name": "Ausstieg zum Donnerkogel",
+     "von_z": 1920,
+     "bis_z": 2054,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -592,16 +787,13 @@
    "quellen": [
     "https://www.bergsteigen.com/touren/klettern/der-lange-weg-donnerkogel/"
    ],
-   "offen": "Nur eine Quelle. Verlauf geschätzt",
+   "offen": "13. Oktober 2018. Insgesamt 28 Seillängen. Die Quelle beschreibt nur die ersten fünf selbst begangen, der Rest ist grob. Nur eine Quelle",
    "gesucht": [
+    "\"Der lange Weg\" Donnerkogel Kletterroute Seillängen Schafwand Freyaturm",
+    "Heli Putz Christian Amon Donnerkogel \"Der lange Weg\" 2018 neue Route 28 Seillängen",
     "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
     "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -617,7 +809,7 @@
    "frei_bis_1962": true,
    "grad_original": "IV",
    "grad_uiaa": "IV",
-   "wert_fels": 5,
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -627,20 +819,48 @@
      "lat": 47.5324,
      "lon": 13.4781,
      "z": 1550,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Törleggsattel",
      "lat": 47.5285,
      "lon": 13.4785,
-     "z": 1600,
+     "z": 1599,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Törleggsattel",
+     "lat": 47.527,
+     "lon": 13.4772,
+     "z": 1576,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg am linken Rand des Mittelpfeilers",
+     "lat": 47.5246,
+     "lon": 13.4788,
+     "z": 1850,
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Westwand",
+     "name": "Über dem Überhang",
      "lat": 47.5245,
-     "lon": 13.4785,
-     "z": 1840,
+     "lon": 13.4793,
+     "z": 1910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratturm",
+     "lat": 47.5244,
+     "lon": 13.4797,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Grasrinne",
+     "lat": 47.5243,
+     "lon": 13.4805,
+     "z": 2025,
      "genau": "geschätzt"
     },
     {
@@ -653,13 +873,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Weg 611 zum oberen Sattel",
      "von_z": 1550,
-     "bis_z": 1600,
+     "bis_z": 1599,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -669,13 +889,13 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
     },
     {
-     "name": "Weg unter die Westwand",
-     "von_z": 1600,
-     "bis_z": 1840,
+     "name": "Flach hinüber zum unteren Sattel",
+     "von_z": 1599,
+     "bis_z": 1576,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 8,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -685,18 +905,82 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
     },
     {
-     "name": "Westwand mit Überhang",
-     "von_z": 1840,
-     "bis_z": 2054,
+     "name": "Unter der Westwand zum Einstieg",
+     "von_z": 1576,
+     "bis_z": 1850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
+    },
+    {
+     "name": "Rippe und kleine Rinne mit Überhang, erste zwei Seillängen",
+     "von_z": 1850,
+     "bis_z": 1910,
      "baustein": "Steile Wand",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
+     "steil_grad": 75,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
+    },
+    {
+     "name": "Gratturm in der dritten Seillänge",
+     "von_z": 1910,
+     "bis_z": 1945,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
+    },
+    {
+     "name": "Schöne Wandstellen zwischen Latschen und Gras",
+     "von_z": 1945,
+     "bis_z": 2025,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
+    },
+    {
+     "name": "Steile Gratstufe und Grasrinne zum Gipfel",
+     "von_z": 2025,
+     "bis_z": 2054,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
     }
@@ -705,15 +989,8 @@
    "quellen": [
     "https://www.bergsteigen.com/touren/klettern/alter-weg-grosser-donnerkogel/"
    ],
-   "offen": "Jahr und Erstbegeher unbekannt, nur eine Quelle",
+   "offen": "Jahr und Erstbegeher unbekannt. 210 m Kletterlänge. Höhen und Punkte geschätzt. Nur eine Quelle. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
     "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
    ],
    "vor_1963": true
@@ -818,16 +1095,7 @@
     "https://www.bergwelten.com/t/ks/44253"
    ],
    "offen": "Klettersteig, nur eine Quelle",
-   "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   }

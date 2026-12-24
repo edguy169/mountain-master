@@ -71,20 +71,34 @@
      "lat": 47.5055,
      "lon": 13.4778,
      "z": 1462,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Tiefenkarriedel",
+     "name": "Abzweigung zum Angerstein",
      "lat": 47.511,
      "lon": 13.481,
-     "z": 1675,
+     "z": 1710,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefenkar",
+     "lat": 47.515,
+     "lon": 13.4836,
+     "z": 1830,
      "genau": "geschätzt"
     },
     {
-     "name": "Kar unter dem Strichkogel",
-     "lat": 47.517,
+     "name": "Kleine Weitscharte",
+     "lat": 47.5176,
      "lon": 13.485,
-     "z": 1880,
+     "z": 1915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schartl unter dem Strichkogel",
+     "lat": 47.5193,
+     "lon": 13.4862,
+     "z": 1965,
      "genau": "geschätzt"
     },
     {
@@ -97,30 +111,62 @@
    ],
    "abschnitte": [
     {
-     "name": "Almweg",
+     "name": "Weg 631 in Schleifen durch die Latschen",
      "von_z": 1462,
-     "bis_z": 1675,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
-    },
-    {
-     "name": "Steig ins Kar",
-     "von_z": 1675,
-     "bis_z": 1880,
+     "bis_z": 1710,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Unter Felswänden und über ein Band ins Tiefenkar",
+     "von_z": 1710,
+     "bis_z": 1830,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Durch das Kar zur Kleinen Weitscharte mit kurzem Drahtseil",
+     "von_z": 1830,
+     "bis_z": 1915,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Weiter zum kleinen Sattel",
+     "von_z": 1915,
+     "bis_z": 1965,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -129,13 +175,13 @@
      "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
     },
     {
-     "name": "Latschen und Felsstufen",
-     "von_z": 1880,
+     "name": "Durch Latschen und über den schrofigen Gratrücken",
+     "von_z": 1965,
      "bis_z": 2034,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
@@ -147,19 +193,15 @@
    ],
    "stufe": "A",
    "quellen": [
+    "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4",
     "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461",
     "https://www.alpenvereinaktiv.com/de/tour/gosaukamm-gipfelrunde/11421631/"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Punkte und Zwischenhöhen geschätzt",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Strichkogel von der Stuhlalm Aufstieg Beschreibung Tourenbericht Kar Latschen Gipfel",
+    "Strichkogel Gosaukamm Wanderung Tiefenkar Schartl Gipfel Theodor Körner Hütte",
+    "Strichkogel hike from Stuhlalm ascent route description Gosaukamm"
    ],
    "vor_1963": true
   },
@@ -184,20 +226,34 @@
      "lat": 47.5055,
      "lon": 13.4778,
      "z": 1462,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Tiefenkarriedel",
+     "name": "Abzweigung zum Angerstein",
      "lat": 47.511,
      "lon": 13.481,
-     "z": 1675,
+     "z": 1710,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefenkar",
+     "lat": 47.515,
+     "lon": 13.4836,
+     "z": 1830,
      "genau": "geschätzt"
     },
     {
-     "name": "Kar unter dem Strichkogel",
-     "lat": 47.517,
+     "name": "Kleine Weitscharte",
+     "lat": 47.5176,
      "lon": 13.485,
-     "z": 1880,
+     "z": 1915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schartl unter dem Strichkogel",
+     "lat": 47.5193,
+     "lon": 13.4862,
+     "z": 1965,
      "genau": "geschätzt"
     },
     {
@@ -210,30 +266,62 @@
    ],
    "abschnitte": [
     {
-     "name": "Almweg",
+     "name": "Weg 631 in Schleifen durch die Latschen",
      "von_z": 1462,
-     "bis_z": 1675,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
-    },
-    {
-     "name": "Steig ins Kar",
-     "von_z": 1675,
-     "bis_z": 1880,
+     "bis_z": 1710,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Unter Felswänden und über ein Band ins Tiefenkar",
+     "von_z": 1710,
+     "bis_z": 1830,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Durch das Kar zur Kleinen Weitscharte mit kurzem Drahtseil",
+     "von_z": 1830,
+     "bis_z": 1915,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Weiter zum kleinen Sattel",
+     "von_z": 1915,
+     "bis_z": 1965,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -242,13 +330,13 @@
      "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
     },
     {
-     "name": "Latschen und Felsstufen",
-     "von_z": 1880,
+     "name": "Durch Latschen und über den schrofigen Gratrücken",
+     "von_z": 1965,
      "bis_z": 2034,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
@@ -261,20 +349,17 @@
    "stufe": "A",
    "quellen": [
     "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461",
-    "https://www.alpenvereinaktiv.com/de/tour/gosaukamm-gipfelrunde/11421631/"
+    "https://www.alpenvereinaktiv.com/de/tour/gosaukamm-gipfelrunde/11421631/",
+    "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
    ],
-   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "offen": "Gleiche Linie wie der Normalweg",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Strichkogel von der Stuhlalm Aufstieg Beschreibung Tourenbericht Kar Latschen Gipfel",
+    "Strichkogel Gosaukamm Wanderung Tiefenkar Schartl Gipfel Theodor Körner Hütte",
+    "Strichkogel hike from Stuhlalm ascent route description Gosaukamm"
    ],
-   "vor_1963": true
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_STRICHKOGEL_NORMAL_ALPINE_ROUTE_FROM_STUHLALM_THEODOR_KOERNER_HUETTE"
   },
   {
    "id": "MM_NEU_STRICHKOGEL_ABSTIEG",
@@ -297,20 +382,34 @@
      "lat": 47.5055,
      "lon": 13.4778,
      "z": 1462,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Tiefenkarriedel",
+     "name": "Abzweigung zum Angerstein",
      "lat": 47.511,
      "lon": 13.481,
-     "z": 1675,
+     "z": 1710,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefenkar",
+     "lat": 47.515,
+     "lon": 13.4836,
+     "z": 1830,
      "genau": "geschätzt"
     },
     {
-     "name": "Kar unter dem Strichkogel",
-     "lat": 47.517,
+     "name": "Kleine Weitscharte",
+     "lat": 47.5176,
      "lon": 13.485,
-     "z": 1880,
+     "z": 1915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schartl unter dem Strichkogel",
+     "lat": 47.5193,
+     "lon": 13.4862,
+     "z": 1965,
      "genau": "geschätzt"
     },
     {
@@ -323,30 +422,62 @@
    ],
    "abschnitte": [
     {
-     "name": "Almweg",
+     "name": "Weg 631 in Schleifen durch die Latschen",
      "von_z": 1462,
-     "bis_z": 1675,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
-    },
-    {
-     "name": "Steig ins Kar",
-     "von_z": 1675,
-     "bis_z": 1880,
+     "bis_z": 1710,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 0,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Unter Felswänden und über ein Band ins Tiefenkar",
+     "von_z": 1710,
+     "bis_z": 1830,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Durch das Kar zur Kleinen Weitscharte mit kurzem Drahtseil",
+     "von_z": 1830,
+     "bis_z": 1915,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Weiter zum kleinen Sattel",
+     "von_z": 1915,
+     "bis_z": 1965,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -355,13 +486,13 @@
      "quelle": "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461"
     },
     {
-     "name": "Latschen und Felsstufen",
-     "von_z": 1880,
+     "name": "Durch Latschen und über den schrofigen Gratrücken",
+     "von_z": 1965,
      "bis_z": 2034,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
@@ -374,18 +505,15 @@
    "stufe": "A",
    "quellen": [
     "https://www.salzburg24.at/s24-archiv/von-der-stuhlalm-auf-den-strichkogel-art-57461",
-    "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+    "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf",
+    "https://www.alpenvereinaktiv.com/de/tour/gosaukamm-gipfelrunde/11421631/",
+    "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Strichkogel von der Stuhlalm Aufstieg Beschreibung Tourenbericht Kar Latschen Gipfel",
+    "Strichkogel Gosaukamm Wanderung Tiefenkar Schartl Gipfel Theodor Körner Hütte",
+    "Strichkogel hike from Stuhlalm ascent route description Gosaukamm"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_STRICHKOGEL_LEICHTESTER_WEG"
@@ -411,27 +539,69 @@
      "lat": 47.5324,
      "lon": 13.4781,
      "z": 1550,
-     "genau": "geschätzt"
+     "genau": "belegt"
+    },
+    {
+     "name": "Törleggsattel",
+     "lat": 47.5285,
+     "lon": 13.4785,
+     "z": 1599,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Törleggsattel",
+     "lat": 47.527,
+     "lon": 13.4772,
+     "z": 1576,
+     "genau": "belegt"
     },
     {
      "name": "Großer Donnerkogel",
      "lat": 47.5242,
      "lon": 13.4812,
      "z": 2054,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südsüdwestgrat",
+     "lat": 47.5236,
+     "lon": 13.4818,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gaißriesenscharte",
+     "lat": 47.523,
+     "lon": 13.4828,
+     "z": 1940,
      "genau": "geschätzt"
     },
     {
      "name": "Steinriesenkogel",
      "lat": 47.5222,
      "lon": 13.484,
-     "z": 2008,
+     "z": 2012,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter südlich des Steinriesenkogels",
+     "lat": 47.5212,
+     "lon": 13.4848,
+     "z": 1965,
      "genau": "geschätzt"
     },
     {
-     "name": "Scharte vor dem Strichkogel",
-     "lat": 47.5212,
-     "lon": 13.4852,
-     "z": 1920,
+     "name": "Karmulde",
+     "lat": 47.5202,
+     "lon": 13.4854,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schartl unter dem Strichkogel",
+     "lat": 47.5193,
+     "lon": 13.4862,
+     "z": 1965,
      "genau": "geschätzt"
     },
     {
@@ -444,57 +614,105 @@
    ],
    "abschnitte": [
     {
-     "name": "Anstieg zum Donnerkogel",
+     "name": "Weg 611 zum oberen Sattel",
      "von_z": 1550,
+     "bis_z": 1599,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
+    },
+    {
+     "name": "Flach hinüber zum unteren Sattel",
+     "von_z": 1599,
+     "bis_z": 1576,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hallstatt.net/ueber-hallstatt/aktiv-urlaub-im-salzkammergut/wanderzeit/wanderrouten-auf-einen-blick/gosau/wanderung-auf-den-donnerkogel-in-gosau/"
+    },
+    {
+     "name": "Normalweg auf den Donnerkogel",
+     "von_z": 1576,
      "bis_z": 2054,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
      "steil_grad": 40,
      "griffe": 1,
-     "haken": 0,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://www.bergwelten.com/t/ks/44253"
     },
     {
-     "name": "Grat zum Steinriesenkogel",
+     "name": "Kurz am Südsüdwestgrat hinab",
      "von_z": 2054,
-     "bis_z": 2008,
+     "bis_z": 1990,
      "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Gesicherte Felsstufe in die Scharte",
+     "von_z": 1990,
+     "bis_z": 1940,
+     "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 0,
+     "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
     },
     {
-     "name": "Abstieg in die Scharte",
-     "von_z": 2008,
-     "bis_z": 1920,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "name": "Latschen und Grashang hinauf",
+     "von_z": 1940,
+     "bis_z": 2012,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
     },
     {
-     "name": "Aufschwung",
-     "von_z": 1920,
-     "bis_z": 2034,
+     "name": "Grat mit kleinen Wandstufen, Seil empfohlen",
+     "von_z": 2012,
+     "bis_z": 1965,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
@@ -505,24 +723,68 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf"
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Über Schrofen in die Karmulde",
+     "von_z": 1965,
+     "bis_z": 1925,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Gestufte Felsrinne mit Drahtseil",
+     "von_z": 1925,
+     "bis_z": 1965,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 1965,
+     "bis_z": 2034,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://buchhaus.ch/annot/564C42696D677C7C393738333736333334303232347C7C504446.pdf?sq=4",
     "https://st-florian-hofkirchen.naturfreunde.at/files/uploads/2018/04/Gosaukamm_Teilueberschreitung.pdf",
     "https://www.alpenvereinaktiv.com/de/tour/gosaukamm-gipfelrunde/11421631/"
    ],
-   "offen": "Zwischen den Gipfelpunkten geht es runter. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Von der Quelle in Gegenrichtung beschrieben. Punkte und Zwischenhöhen geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Großer Donnerkogel 2054 Normalweg Preuß Klettertour \"Der lange Weg\" Erstbegehung Gosaukamm",
-    "Strichkogel Gosaukamm Gipfel Theodor-Körner-Hütte Stuhlalm Kletterroute Erstbegehung Westwand",
-    "Gosauer Mandl Gosaukamm Klettern Kante Normalweg Erstbesteigung Koordinaten",
-    "\"Gosauer Mandl\" 2011 m Gosaukamm",
-    "Gosaukamm Strichkogel Erstbesteigung Gratüberschreitung Kletterei Gosaukammführer Strichkogel 2034",
-    "Preuß 1913 Gosaukamm Erstbegehungen Gosauer Mandl Strichkogel Ostwand Donnerkogel Nordwestgrat September 1913",
-    "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein",
-    "Donnerkogel Alter Weg Erstbegehung Jahr Westwand Der lange Weg Heli Putz 2018 Klettertour"
+    "Gosaukamm Gratüberschreitung Donnerkogel Steinriesenkogel Strichkogel Kletterei Grat Bericht",
+    "Steinriesenkogel Strichkogel Gaißriesenscharte Überschreitung gesicherte Felsstufe Donnerkogel Südwestgrat",
+    "Gosaukamm Gratüberschreitung Donnerkogel Steinriesenkogel Strichkogel Kletterei Grat Bericht"
    ],
    "vor_1963": true
   }
