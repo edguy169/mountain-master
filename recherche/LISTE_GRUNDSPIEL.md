@@ -81,7 +81,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Wilder Freiger (3418 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Wilder Freiger.json`
 - [x] Pflerscher Tribulaun (3097 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Pflerscher Tribulaun.json`
 - [x] Schlicker Seespitze (2804 m), 0, `recherche/massiv_21/NEU_Stubaier Alpen_Schlicker Seespitze.json`
-- [ ] Wildspitze (3768 m), 3, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE.json`
+- [x] Wildspitze (3768 m), 3, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE.json`
 - [ ] Weißkugel (3738 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WEISSKUGEL.json`
 - [ ] Similaun (3606 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_SIMILAUN.json`
 - [ ] Zuckerhütl (3507 m), 2, `recherche/massiv_21/OBJ_ALPS_STUBAI_ALPS_ZUCKERHUTL.json`
