@@ -383,3 +383,10 @@ R('IRON_HAWK','Iron Hawk',1978,'Dale Bard, Ron Kauk','VI 5.10 A4, rund 600 m',"V
   ['Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk'],stufe='C')
 
 F('Bellagio','VI 5.9+ R A4, Steve Schneider 2019','nur die Lage zwischen Mirage und Lurking Fear ist genannt')
+
+R('MEDITERRANEO','Mediterraneo',1982,'José Luis, Miguel Angel, Carlos und Javier Gallego','VI 5.10 A5',"VII und A5",
+  [('Einstieg zwischen Magic Mushroom und Salathé',-120,'F'),('Unterer Teil zwischen Magic Mushroom und Salathé',-108,1500),('Höhe der Mammoth Terraces',-103,1650),('Hinauf, noch links der Muir Wall',-112,1730),('Hinüber nach rechts zwischen Muir Wall und Nose',-62,1860),('Oberer Teil zwischen Muir Wall und Nose',-58,1990),('Ausstieg',-60,'T')],
+  [S('Untere Wand zwischen den Nachbarrouten',1650,'Steile Wand',8,85,5,3),S('Mittlerer Teil und Querung nach rechts',1860,'Quergang',8,90,5,2),S('Obere Wand links der Nose','T','Riss',8,90,4,2)],
+  [AAJ+'12198417102'],
+  'Belegt durch das Jahrbuch: unten zwischen Magic Mushroom und Salathé, oben zwischen Muir Wall und Nose. Wo genau dazwischen und wo die Querung liegt, ist geschätzt.',
+  ['AAJ 1984 El Capitan False Shield Bermuda Dunes Cole Schneider new route Southwest face'],stufe='C')

@@ -20,7 +20,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 29 | Dorn Direct | 5.9 A4 | Yaniro, Olevsky, 06/1977 | |
 | 30 | Quo Vadis | 5.9 A4+ | J. Czyż, 11/2002 | MP 106683500/quo-vadis |
 | 33 | False Shield | 5.9 A4 | Cole, 1984 | |
-| 38 | Mediterraneo | 5.10 A5 | Gallegos, 1982 | |
 | 40 | Turning Point | 5.11 A4+ | Grossman, 1984 | climbing-history.org/climb/8627 |
 | 44 | Central Scrutinizer | 5.11c A4+ | Grossman, Ladin, 08/1988 | |
 | 47 | Competitive Edge (The Real Nose) | 5.10+ A4 | Cole, Grossman, 1984 | |
@@ -73,3 +72,5 @@ Cowboys in Space (Jahrbuch 1985) ist dieselbe Route wie Lost in America (gleiche
 Every Man for Himself: AAJ 12200016902 (Suchtreffer) sagt, Beginn rechts von Gollum, dann durch Pacific Ocean Wall und North America Wall. Dort steht auch Dark Star, 10 Längen zwischen Chinese Water Torture und East Buttress.
 Atlantic Ocean Wall (Jahrbuch 1985): Beginn neben der Felsnarbe beim Footstool, Einmündung in den New Jersey Turnpike 8 Längen unter dem Ausstieg. Beim Nachtragen mit dem Eintrag vergleichen.
 AAJ 13201214977 (Ephemeron) noch ganz lesen: Schluss über Camp V prüfen.
+Bermuda Dunes: vor dem Ear der Salathé (Länge 18) Quergang nach links dorthin (AAJ 13201214748), climbing-history 6548: einige Längen nutzt Freerider.
+Nightmare on California Street: climbing-history 6700 nennt nur ein Topo, kein Verlauf. Plastic Surgery Disaster, Get Whacked, Pressure Cooker: eine Suche ohne Verlauf.
