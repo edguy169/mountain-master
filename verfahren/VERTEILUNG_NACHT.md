@@ -174,7 +174,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 ## Liste G, Kanada und USA
 
 - [ ] 79.1 Kanadische Rockies, Mount Robson, 113 km²
-- [ ] 80.1 Kanadische Rockies, Mount Assiniboine, 113 km²
+- [x] 80.1 Kanadische Rockies, Mount Assiniboine, 113 km²
 - [ ] 81.1 Banff und Bow Valley, 551 km²
 - [ ] 82.1 Kanadische Rockies, Mount Temple, 337 km²
 - [ ] 83.1 Kanadische Rockies, North Twin Peak, 528 km²

@@ -1,0 +1,549 @@
+{
+ "nr": 78,
+ "name": "Kanadische Rockies, Mount Assiniboine",
+ "ordner": "massiv_78_kanadische_rockies_mount_assiniboine",
+ "stueck": "80.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  78
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2250,
+ "schneegrenze": 2800,
+ "hauptwind_grad": 283,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Assiniboine",
+   "lat": 50.86972,
+   "lon": -115.65111,
+   "z": 3618,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ASSINIBOINE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Wiesen nördlich vom Lake Magog",
+   "lat": 50.9135,
+   "lon": -115.6385,
+   "art": "tal"
+  },
+  {
+   "name": "Wiesen östlich der Assiniboine Lodge",
+   "lat": 50.913,
+   "lon": -115.614,
+   "art": "tal"
+  },
+  {
+   "name": "Wonder Pass",
+   "lat": 50.8925,
+   "lon": -115.5944,
+   "art": "pass"
+  },
+  {
+   "name": "Marvel Lake Westende",
+   "lat": 50.8686,
+   "lon": -115.5824,
+   "art": "tal"
+  },
+  {
+   "name": "Tal des Lake Gloria",
+   "lat": 50.8605,
+   "lon": -115.6245,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel zwischen Aye und Eon",
+   "lat": 50.8388,
+   "lon": -115.6354,
+   "art": "pass"
+  },
+  {
+   "name": "Tal südlich von Aye",
+   "lat": 50.8146,
+   "lon": -115.6491,
+   "art": "tal"
+  },
+  {
+   "name": "Assiniboine Creek unten",
+   "lat": 50.811,
+   "lon": -115.6611,
+   "art": "tal"
+  },
+  {
+   "name": "Assiniboine Creek oben",
+   "lat": 50.8562,
+   "lon": -115.6811,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel östlich The Marshall",
+   "lat": 50.8795,
+   "lon": -115.685,
+   "art": "pass"
+  },
+  {
+   "name": "Tal des Wedgwood Lake",
+   "lat": 50.9088,
+   "lon": -115.7045,
+   "art": "tal"
+  },
+  {
+   "name": "Cerulean Lake",
+   "lat": 50.9115,
+   "lon": -115.669,
+   "art": "tal"
+  }
+ ],
+ "gipfel_heben": true,
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_ASSINIBOINE_NORTH_RIDGE": {
+   "punkte": [
+    [
+     "R.C. Hind Hut",
+     50.88233,
+     -115.65671,
+     2717
+    ],
+    [
+     "Punkt auf 2715 m",
+     50.88127,
+     -115.65674,
+     2715
+    ],
+    [
+     "Punkt auf 2674 m",
+     50.88053,
+     -115.6552,
+     2674
+    ],
+    [
+     "Punkt auf 2696 m",
+     50.88036,
+     -115.65276,
+     2696
+    ],
+    [
+     "Punkt auf 2773 m",
+     50.87938,
+     -115.65164,
+     2773
+    ],
+    [
+     "Fuß des Nordgrats",
+     50.87827,
+     -115.65187,
+     2824
+    ],
+    [
+     "Punkt auf 2906 m",
+     50.8773,
+     -115.65121,
+     2906
+    ],
+    [
+     "Erste Felsstufe",
+     50.8753,
+     -115.6507,
+     3119
+    ],
+    [
+     "Punkt auf 3209 m",
+     50.87413,
+     -115.64992,
+     3209
+    ],
+    [
+     "Rotes Band",
+     50.87263,
+     -115.65044,
+     3304
+    ],
+    [
+     "Punkt auf 3407 m",
+     50.87165,
+     -115.65099,
+     3407
+    ],
+    [
+     "Graues Band",
+     50.8712,
+     -115.6512,
+     3463
+    ],
+    [
+     "Gipfel Mount Assiniboine",
+     50.86995,
+     -115.65135,
+     3615
+    ]
+   ],
+   "enden": [
+    2824,
+    3119,
+    3304,
+    3463
+   ]
+  },
+  "ROUTE_MOUNT_ASSINIBOINE_NORTH_FACE_1967": {
+   "punkte": [
+    [
+     "R.C. Hind Hut",
+     50.88233,
+     -115.65671,
+     2717
+    ],
+    [
+     "Punkt auf 2690 m",
+     50.88,
+     -115.6568,
+     2690
+    ],
+    [
+     "Punkt auf 2753 m",
+     50.8772,
+     -115.6562,
+     2753
+    ],
+    [
+     "Fuß der Nordwand",
+     50.8756,
+     -115.6549,
+     2924
+    ],
+    [
+     "Rinne rechts der Schulter",
+     50.8748,
+     -115.6537,
+     3062
+    ],
+    [
+     "Punkt auf 3162 m",
+     50.874,
+     -115.6528,
+     3162
+    ],
+    [
+     "Rotes Felsband",
+     50.8729,
+     -115.6522,
+     3296
+    ],
+    [
+     "Punkt auf 3382 m",
+     50.872,
+     -115.6517,
+     3382
+    ],
+    [
+     "Grat über der schrägen Rinne",
+     50.8712,
+     -115.6512,
+     3463
+    ],
+    [
+     "Gipfel Mount Assiniboine",
+     50.86995,
+     -115.65135,
+     3615
+    ]
+   ],
+   "enden": [
+    2924,
+    3162,
+    3296,
+    3463
+   ]
+  },
+  "ROUTE_MOUNT_ASSINIBOINE_NORTHEAST_FACE": {
+   "punkte": [
+    [
+     "Fuß des Dreiecks links vom Nordgrat",
+     50.8762,
+     -115.6483,
+     2923
+    ],
+    [
+     "Punkt auf 3056 m",
+     50.8752,
+     -115.6485,
+     3056
+    ],
+    [
+     "Mitte der Dreieckswand",
+     50.8742,
+     -115.6489,
+     3150
+    ],
+    [
+     "Punkt auf 3257 m",
+     50.8732,
+     -115.6497,
+     3257
+    ],
+    [
+     "Ausstieg auf den Nordgrat über dem roten Band",
+     50.8724,
+     -115.65055,
+     3323
+    ],
+    [
+     "Punkt auf 3407 m",
+     50.87165,
+     -115.65099,
+     3407
+    ],
+    [
+     "Punkt auf 3463 m",
+     50.8712,
+     -115.6512,
+     3463
+    ],
+    [
+     "Gipfel Mount Assiniboine",
+     50.86995,
+     -115.65135,
+     3615
+    ]
+   ],
+   "enden": [
+    3150,
+    3323
+   ]
+  },
+  "ROUTE_MOUNT_ASSINIBOINE_EAST_FACE": {
+   "punkte": [
+    [
+     "Fuß der Ostwand",
+     50.8702,
+     -115.6405,
+     2733
+    ],
+    [
+     "Unterer Wandteil",
+     50.8701,
+     -115.643,
+     2859
+    ],
+    [
+     "Senkrechter Eisfall",
+     50.8702,
+     -115.645,
+     3007
+    ],
+    [
+     "Punkt auf 3103 m",
+     50.8697,
+     -115.646,
+     3103
+    ],
+    [
+     "Große Felsbänder auf halber Höhe",
+     50.8696,
+     -115.6475,
+     3236
+    ],
+    [
+     "Punkt auf 3308 m",
+     50.87,
+     -115.6484,
+     3308
+    ],
+    [
+     "Schüsselförmige Gipfelrinne",
+     50.8701,
+     -115.6495,
+     3456
+    ],
+    [
+     "Gipfel Mount Assiniboine",
+     50.86995,
+     -115.65135,
+     3615
+    ]
+   ],
+   "enden": [
+    2859,
+    3007,
+    3236,
+    3456
+   ]
+  },
+  "MM_NEU_MOUNT_ASSINIBOINE_SOUTHWEST_FACE": {
+   "punkte": [
+    [
+     "Sattel zwischen Sturdee und Assiniboine",
+     50.86728,
+     -115.66072,
+     2974
+    ],
+    [
+     "Punkt auf 3007 m",
+     50.86687,
+     -115.65919,
+     3007
+    ],
+    [
+     "Punkt auf 3001 m",
+     50.86614,
+     -115.65775,
+     3001
+    ],
+    [
+     "Punkt auf 3012 m",
+     50.86575,
+     -115.65672,
+     3012
+    ],
+    [
+     "Punkt auf 3050 m",
+     50.86505,
+     -115.65555,
+     3050
+    ],
+    [
+     "Punkt auf 3026 m",
+     50.86415,
+     -115.65443,
+     3026
+    ],
+    [
+     "Querungsband",
+     50.86347,
+     -115.65339,
+     3013
+    ],
+    [
+     "Punkt auf 3053 m",
+     50.86364,
+     -115.65233,
+     3053
+    ],
+    [
+     "Punkt auf 3147 m",
+     50.86427,
+     -115.65155,
+     3147
+    ],
+    [
+     "Südwestwand",
+     50.86541,
+     -115.65145,
+     3256
+    ],
+    [
+     "Punkt auf 3311 m",
+     50.8662,
+     -115.6517,
+     3311
+    ],
+    [
+     "Punkt auf 3356 m",
+     50.86727,
+     -115.65249,
+     3356
+    ],
+    [
+     "Obere Südwestwand",
+     50.86826,
+     -115.65205,
+     3428
+    ],
+    [
+     "Punkt auf 3550 m",
+     50.86908,
+     -115.65139,
+     3550
+    ],
+    [
+     "Gipfel Mount Assiniboine",
+     50.86995,
+     -115.65135,
+     3615
+    ]
+   ],
+   "enden": [
+    3013,
+    3256,
+    3428
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nordgrat und Südwestwand nach den eingezeichneten Kletterlinien der Landkarte (OpenStreetMap), Nord-, Nordost- und Ostwand nach den Berichten im American Alpine Journal und dem Satellitenbild",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wege_bis_z": 2700,
+ "osm_ohne": [
+  "Lunette Peak Route",
+  "Mount Sturdee Route",
+  "Mount Strom Route",
+  "Mount Magog Route",
+  "Wedgwood Peak Route"
+ ],
+ "namen": {
+  "Aye Mountain": "Aye Mountain Südgipfel"
+ },
+ "namen_dazu": [
+  {
+   "name": "Aye Mountain",
+   "lat": 50.844838,
+   "lon": -115.643328,
+   "z": 3243
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_MOUNT_ASSINIBOINE_NORTHEAST_FACE",
+   "abschnitt": "Nordgrat zum Gipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Kein Springen auf ein Gratfeld daneben"
+  },
+  {
+   "route": "ROUTE_MOUNT_ASSINIBOINE_NORTH_FACE_1967",
+   "abschnitt": "Grat zum Gipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Kein Springen auf ein Gratfeld daneben"
+  }
+ ],
+ "offen_punkte": [
+  "Die 2-m-Höhen von Kanada reichen nur über den Südwesten der Karte bis unter den Lunette Peak. Mount Assiniboine selbst steht auf 30-m-Höhen, seine Felsstufen (rotes und graues Band) sind darin geglättet.",
+  "Der Gipfel fehlte in den groben Höhen um rund 65 m und ist auf 3618 m angehoben.",
+  "Lunette Peak (3428 m) ist in den groben Höhen nur ein Absatz am Südgrat und hat deshalb keinen eigenen Gipfelpunkt. Er wurde nicht angehoben, weil dafür mehr als 100 m fehlen.",
+  "Der höchste Punkt des Aye Mountain liegt nach den genauen Höhen 400 m nördlich vom Eintrag der Landkarte. Der Name ist dorthin gesetzt, der alte Punkt heißt Aye Mountain Südgipfel.",
+  "Baumgrenze 2250 m und Schneegrenze 2800 m sind geschätzt, eine Quelle mit Zahlen für diesen Berg wurde nicht gefunden.",
+  "Gestein ist überall brüchiger Kalk nach der Recherche, eine geologische Karte ist nicht eingearbeitet.",
+  "Nordgrat und Südwestwand folgen den eingezeichneten Kletterlinien der Landkarte. Die Südwestwand quert vom Sattel am Mount Sturdee auf dem Band bis unter den Lunette Peak und steigt dort hinauf, wie Mountain Project den Weg von Outram 1901 beschreibt.",
+  "Nordwand und Ostwand sind nach den Berichten der Erstbegeher und dem Satellitenbild gelegt, die Nordostwand nur nach Recherche und Bild, weil der Bericht nicht lesbar war.",
+  "Die Ostwand ist in der Karte rund 890 m hoch, der Bericht nennt etwa 1200 m Kletterei.",
+  "Die Grenze ist von Hand durch die Täler und über Wonder Pass, den Sattel am Aye Mountain und den Sattel am Mount Strom gelegt. Das Stück hat 52 statt 113 km², alle Ziele liegen darin."
+ ]
+}

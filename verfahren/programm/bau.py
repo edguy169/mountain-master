@@ -146,6 +146,13 @@ class Massiv:
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3 if s.fein else 2)
             wm=(w>0)&(s.steil<20);lw,_=ndi.label(wm,np.ones((3,3)));wm&=np.bincount(lw.ravel())[lw]*res*res>=400;bo[wm]=7;s.hat_wasser=True;w[:]=0      # Wasserflecken unter rund 400 m2 gehoeren zum Feld drumherum
             for f in [q for q in o.get('wege',[]) if q.get('name') not in K.get('osm_ohne',[])]:cv2.polylines(w,[pl(f['linie'])],False,1,*((2,) if s.fein else (1,4)))      # auf 10 m ein Punkt breit, über Kanten verbunden
+            kl=[q for q in o.get('wege',[]) if q.get('art')=='path' and str(q.get('name','')).split('(')[0].strip().lower()[1:].endswith(' route') and q.get('name') not in K.get('osm_ohne',[])]
+            if kl and K.get('baumgrenze'):      # „North Ridge Route“ ist in Nordamerika eine Kletterlinie: über der Baumgrenze kein Wanderweg
+                wk=np.zeros_like(w)
+                for f in kl:cv2.polylines(wk,[pl(f['linie'])],False,1,*((2,) if s.fein else (1,4)))
+                wk[z<=K['baumgrenze']]=0
+                for f in [q for q in o.get('wege',[]) if q not in kl and q.get('name') not in K.get('osm_ohne',[])]:cv2.polylines(wk,[pl(f['linie'])],False,0,*((2,) if s.fein else (1,4)))
+                w[wk>0]=0
             if K.get('wege_bis_z'):w[(z>K['wege_bis_z'])|(s.eis&(s.gf['spalten']>=2) if 'spalten' in s.gf else False)]=0      # was in OpenStreetMap oben als Weg steht (Eisbruch, Lhotse-Flanke), ist eine Kletterroute und kein Wanderweg
             pf=np.zeros(z.shape,'u1')
             for f in K.get('felsen',[]):      # belegter Pfad aus der Konfig (Röthelfels, Felsentor)
