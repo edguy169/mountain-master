@@ -60,3 +60,15 @@ RED-C hat 60 Stellen im Code absichtlich verdreht, 27 davon bemerkte keine Prüf
 - Rote Prüfungen zu Zahlen von Yosemite gehören zu Schritt 4d, die Pflichtliste mit `expedition` zu S4a. Beide nicht anfassen.
 - Jede Prüfung kurz, nur die eigenen laufen lassen, ein Gesamtlauf am Ende. Bericht `spiel/BERICHT_FIX4.md`, Zeile in `STAND.md`.
 - **Sand (entschieden 24.12.2026).** Der Boden „Sand“ kommt als zehnter Eintrag hinten an die Liste (`FORMAT.md`, `verfahren/bau.py`, Kern). Im Kern kostet er 6 Energie je Stunde und dauert 1,5-mal so lang wie ein guter Weg, wie Bruchharsch. Dazu eine Prüfung, und Karten ohne Sand müssen unverändert laden. Dafür darf `kern/Bewegung/` geändert werden.
+
+# FIX-W Wetter in kalten und stürmischen Gegenden (freigegeben am 24.12.2026)
+
+Gefunden bei S8.1 (`spiel/EICHEN.md`, U1, U2, U4). Der Fehler liegt in der Wetterrechnung und ihren Daten, nicht in den Karten: `daten/wetter.json`, `werkzeug/wetterwerte.py`, `verfahren/spiel/wetter.py`, `spiel/kern/Welt/Wetter.cs`.
+
+1. **Temperatur an den Polen und auf Inlandeis.** Gerechnet wird aus der Luft in 5.500 m und 6,5 Grad je 1.000 m. Über Eis stimmt das nicht, dort liegt die kälteste Luft am Boden. Nordpol März und April sind im Spiel plus 4,5 Grad statt rund minus 25, Südpol im November und Dezember minus 15 statt minus 28 bis 38, Grönlands Mitte tagsüber plus 1. Monatswerte am Boden aus Messdaten (Stationen Südpol, Wostok, Summit, Alert und ähnliche oder NOAA) für alle Zonen mit Inlandeis, Meereis oder arktischem Winter. Übergang zur üblichen Rechnung an Bergen, die darüber hinausragen (Vinson, Denali, Gunnbjørn).
+2. **Stürme.** In Patagonien (Inlandeis, Fitz Roy, Paine, Darwin) ist an 12 bis 19 % der Tage Sturm. In echt sind es dort viel mehr, mit kurzen Fenstern dazwischen. Sturmhäufigkeit, Länge der guten und schlechten Phasen und Wind für alle bekannt stürmischen Gegenden an Messdaten und Expeditionsberichten prüfen: Patagonien, Neuseeland, Schottland, Alaska, Aleuten, Südgeorgien, Antarktische Halbinsel, Mount Washington, K2 und Karakorum (E2), Eiger (B4).
+3. **Alle 184 Zonen** einmal gegen Messwerte halten: Temperatur im wärmsten und kältesten Monat auf einer bekannten Höhe, Sturmtage, Niederschlagstage. Tabelle in den Bericht, größte Abweichungen zuerst, falsche Werte berichtigen.
+4. **Danach nachrechnen,** nicht an anderen Zahlen drehen: je 1.000 Touren Eiger, The Nose, Westflanke wie in `BERICHT_S4c.md`, 30 Expeditionen Everest wie in `BERICHT_S4e.md`, 50 Durchläufe je Abenteuer, je 200 Touren an Fitz Roy und Cerro Torre. Vorher und nachher nebeneinander.
+5. Vorlage in Python und Rechnung im Spiel bleiben gleich, die Probe zeigt das.
+
+Quellen je Zone in die Datei. Nur frei nutzbare Messdaten. Bericht `spiel/BERICHT_FIX_W.md`.

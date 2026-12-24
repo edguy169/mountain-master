@@ -53,6 +53,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | FIX-3 | Funde der Prüfungen beheben, Spielstand, Seiten, Oberfläche. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | S6 | Programmieren, Oberfläche: alle Seiten, 3D-Ansicht, Anschluss an das Spiel. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.3 angenommen (24.12.2026). S6.4 (Seiten an das Spiel hängen) freigegeben, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
 | S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Fertig, geprüft und angenommen (24.12.2026), Fragen wie vorgeschlagen. S8.1b (Gefahren und Sätze) freigegeben |
+| FIX-W | Wetter an den Polen, auf Inlandeis und in stürmischen Gegenden. Auftrag `spiel/AUFTRAG_FIX.md` | Freigegeben am 24.12.2026 |
 | RED 2 | Zwei Prüfungen für S4 und S5. Auftrag `spiel/AUFTRAG_RED.md`, Runde 2 | Freigegeben am 24.12.2026 |
 | WM-G | World Mode, Gerüst samt Kalender. Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026. Fertig, wartet auf Abnahme. Überblick `spiel/WM_GERUEST.md`, Anfragen `spiel/WM_ANFRAGEN.md`. Welt läuft 1963 bis 1965 und 50 Jahre weit, sechs Fragen und ein Fund für S6 im Bericht `spiel/BERICHT_WM_G.md` |
 | WM-E | World Mode, Etappenblätter und ferne Touren (P345). Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
