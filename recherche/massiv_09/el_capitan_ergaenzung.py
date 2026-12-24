@@ -446,3 +446,45 @@ R('NEW_JERSEY_TURNPIKE','New Jersey Turnpike',1977,'Hawkins, Ron Kauk, Dale Bard
   [AAJH,AAJ85,AAJ+'12199901800'],
   'Belegt: Die oberen acht Längen nutzt auch die Atlantic Ocean Wall, Heavy Metal kommt von links dazu, Einstiegsbereich am Footstool. Der untere Verlauf ist geschätzt.',
   ['New Jersey Turnpike El Capitan 1977 Kauk Bard Hawkins Burton route starts pitches','Gulf Stream El Capitan Gerberding 1999 New Jersey Turnpike Boston Tea Party route'],stufe='C')
+
+MPF='https://www.mountainproject.com/forum/message/'
+ZAB='Zabrok big wall porn post El Cap photos Surgeon General Sheep Ranch Sticky Rice pitches'
+
+R('BAD_SEED','Bad Seed',1988,'Bill Russell, Troy Johnson','VI 5.9 A4',"VI und A4",
+  [('Einstieg kurz rechts des Zodiac',668,'F'),('Hakenquergang Skid Row',690,1600),('Rampen der Länge Time Bomb',702,1690),("Quergang unter dem Devil's Brow",726,1770)]+von('THE_PROPHET',ab='A1 Beauty'),
+  [S('Flacher, schuttiger Einstieg',1520,'Leichter Fels',6,65,3,2),S('Hakenquergang Skid Row',1620,'Quergang',8,90,5,3),S('Lose Schuppen und Rampen bis Time Bomb',1720,'Steile Wand',8,90,5,3,fest='brüchig',markant=True),S("Quergang unter dem Dach Devil's Brow",1800,'Dach und Überhang',8,95,4,2,markant=True),S("A1 Beauty und Ende mit Eagle's Way",'T','Riss',8,88,4,2)],
+  [MPF+'124751908',MPF+'124752343',MPF+'124745639'],
+  "Belegt: Beginn kurz rechts vom Zodiac über flachen Fels, Hakenquergang in Länge 5, lose Schuppen in Länge 6, Rampen in Länge 7, Quergang unter dem Devil's Brow in Länge 9, dann A1 Beauty mit Eagle's Way. Seitliche Lage und Höhen geschätzt.",
+  ['Bad Seed El Capitan 1988 Russell Troy Johnson aid route',ZAB,'Bad to the Bone El Capitan A4 Smith Painkiher pitches','Seite geöffnet: https://www.mountainproject.com/forum/message/124745639 (Bad Seed)'])
+
+R('BAD_TO_THE_BONE','Bad to the Bone',1984,'Jay Smith, Lidija Painkiher','VI 5.9+ A4',"VI und A4",
+  von('THE_PROPHET',bis='Ende der fünf')+von('SECRET_PASSAGE',ab='Feiner'),
+  [S('Untere fünf Längen, später vom Prophet genutzt',1610,'Steile Wand',8,88,5,2),S('Mittlere Wand',1810,'Riss',8,92,5,2),S('Obere Längen, später von The Secret Passage genutzt','T','Steile Wand',8,95,5,2,markant=True)],
+  ['http://publications.americanalpineclub.org/articles/12198519304','http://www.supertopo.com/climbers-forum/1634712/Leo-Houlding-Jason-Pickles-on-The-Prophet'],
+  "Belegt: die Linie liegt zwischen Eagle's Way und Born Under a Bad Sign, The Prophet folgt ihr unten fünf Längen, The Secret Passage nutzt ihre oberen Längen. Der mittlere Teil und die Maße sind geschätzt.",
+  ['Bad to the Bone El Capitan A4 Smith Painkiher pitches','Bad Seed El Capitan 1988 Russell Troy Johnson aid route',ZAB],stufe='C')
+
+R('WYOMING_SHEEP_RANCH','Wyoming Sheep Ranch',1984,'John Barbella, Rob Slater','VI 5.8 A4',"V+ und A4",
+  [('Einstieg neben der Continental Drift',332,'F'),('Leiter nach rechts in Länge 4',352,1520)]+von('NORTH_AMERICA_WALL',ab='Calaveras',bis='Calaveras')+von('SEA_OF_DREAMS',ab='Mittlere',bis='Obere')+von('NORTH_AMERICA_WALL',ab='Cyclops'),
+  [S('Feine Haken und Quergang in den ersten Längen',1620,'Quergang',8,85,5,3),S('Welcome to Wyoming und Gumbie’s Gallows',1800,'Steile Wand',8,90,5,3,markant=True),S('Splittriger Fels beim Blue Room und glatte Wand',2000,'Steile Wand',8,92,5,3,fest='brüchig'),S('Cyclops Eye und das Dach darüber',2060,'Dach und Überhang',8,98,4,2,markant=True),S('Letzte Längen mit Sea of Dreams','T','Riss',7,85,3,2)],
+  ['https://olivertippett.substack.com/p/alone-on-the-ranch','https://www.summitpost.org/mountain/150993'],
+  'Belegt durch einen Alleinbegeher: Leiter nach rechts in Länge 4, Calaveras Ledge in Länge 7, beim Blue Room neben Sea of Dreams, Cyclops Eye, Dach, Igloo, oben Sea of Dreams. Seitliche Lage und Höhen geschätzt.',
+  ['Wyoming Sheep Ranch El Capitan Barbella Slater route Calaveras Cyclops Eye',ZAB,'Seite geöffnet: https://olivertippett.substack.com/p/alone-on-the-ranch (Wyoming Sheep Ranch)'])
+
+R('GULF_STREAM','Gulf Stream',1993,'Steve Gerberding, John Harpole, Jay Smith','VI 5.9 A4, 17 Seillängen',"VI und A4",
+  [('Einstieg links vom alten Start der Atlantic Ocean Wall',480,'F'),('Feine Strukturen am Ostrand der Nordamerikakarte',474,1600)]+von('HEAVY_METAL',ab='Zurück',bis='Zurück')+von('ATLANTIC_OCEAN_WALL',ab='Einmündung',bis='Einmündung')+[('Eigene Längen zum Ausstieg',478,1980),('Ausstieg',476,'T')],
+  [S('Feine Haken am Ostrand der Nordamerikakarte',1750,'Steile Wand',8,90,5,3,markant=True),S('Gemeinsame Längen mit Atlantic Ocean Wall',1900,'Steile Wand',8,90,4,2),S('Eigene Längen zum Ausstieg','T','Steile Wand',8,88,4,2)],
+  ['https://americanalpineclub.org/publications/aaj/north-america-united-states-california-el-capitan-gulf-stream-new-route-on-the-east-face/','https://www.summitpost.org/mountain/150993'],
+  'Belegt: weitgehend eigene Linie am Ostrand der North America Wall, mündet über der 14. Sicherung in die Atlantic Ocean Wall und verlässt sie an der 18. Sicherung. Seitliche Lage und Höhen geschätzt.',
+  ['Gulf Stream El Capitan Gerberding Harpole route North America Wall','Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-california-el-capitan-gulf-stream-new-route-on-the-east-face/ (Gulf Stream)'])
+
+R('STICKY_RICE','Sticky Rice',2003,'K. Lee, K. Kim','VI 5.6 A4',"V und A4",
+  [('Einstieg links vom Tangerine Trip',528,'F'),('Großes Band des El Cap Tree',518,1565),('Lose Schuppen zum Pfeiler',528,1650),('Dokdo Flake',536,1760)]+von('TANGERINE_TRIP',ab='Mittlere'),
+  [S('Dach und Hakenquergang zum Band',1565,'Quergang',8,90,5,3),S('Lose Schuppen und gehauene Kopferleitern',1760,'Steile Wand',8,92,4,3,fest='brüchig'),S('Ende der eigenen Längen',1850,'Steile Wand',8,90,4,3),S('Obere Hälfte mit Tangerine Trip','T','Riss',8,88,4,2)],
+  ['https://olivertippett.substack.com/p/pushing-the-worst-route-on-el-cap'],
+  'Belegt durch die Wiederholer: acht eigene Längen, dabei ein Stück auf der Route El Cap Tree, dann Einmündung in den Tangerine Trip bis zum Ausstieg. Lage und Höhen geschätzt.',
+  ['Sticky Rice El Capitan route location pitches Kevin Lee 2003',ZAB,'Seite geöffnet: https://olivertippett.substack.com/p/pushing-the-worst-route-on-el-cap (Sticky Rice)'])
+
+F('Plastic Surgery Disaster','VI 5.8 A5, Eric Kohl 1991, 13 Seillängen','belegt ist nur, dass sie am Dach Devil’s Brow vorbeiführt, Einstieg und Verlauf sind nicht beschrieben')
+F('Surgeon General','VI 5.9 A5, Kohl und Shipley 1990','Verlauf nicht beschrieben, nur einzelne Beobachtungen von unten')
+F('Waterfall Route','Teske und Polk 1975','liegt laut Forumsbericht unter dem Wasserfall Horsetail, Verlauf nicht beschrieben')
