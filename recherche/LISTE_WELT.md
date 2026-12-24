@@ -1233,7 +1233,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 285.1 Huangshan Massif (1 Ziele, 2 Einträge)
 
-- [ ] Lotus Peak (1864 m), 2, `recherche/massiv_232/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_LOTUS_PEAK.json`
+- [x] Lotus Peak (1864 m), 2, `recherche/massiv_232/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_LOTUS_PEAK.json`
 
 ### Stück 264.1 Olympus Massif (1 Ziele, 4 Einträge)
 
