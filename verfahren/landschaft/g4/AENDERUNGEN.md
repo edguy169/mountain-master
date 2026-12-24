@@ -1,0 +1,18 @@
+# Was gegenüber dem gemeinsamen Bauprogramm geändert ist
+
+Für G4, die Karten 18.2 (Großglockner und Zillertaler Alpen, Nr. 24) und 18.1 (Wildspitze und Stubaier Alpen, Nr. 43). Ausgangspunkt ist die Kopie von `verfahren/landschaft/patagonien/` vom 24.12.2026 (deren Änderungen stehen in ihrer eigenen Liste), ohne die Türme. „Allgemein“ heißt, die Änderung wäre in der gemeinsamen Fassung sinnvoll. Die beiden Prüfungen (`pruefen.py`, `widerspruch.py`) sind nicht kopiert, benutzt werden die in `verfahren/`.
+
+| Datei | Änderung | Grund | Allgemein? |
+|---|---|---|---|
+| alle | Pfade für `verfahren/landschaft/g4/` | eigene Kopie | nein |
+| `alpen_ost.py` (neu) | Höhen für ganz Österreich (BEV, Laserscan 1 m) und Südtirol (2,5 m), im gemeinsamen Streifen weich ineinander übergehend | `werkzeug/laender.py` kennt Österreich nur mit 30 m. Beide Quellen sind frei und ohne Anmeldung | ja, gehört nach `werkzeug/laender.py`, auch für die Kalkalpen |
+| `laden.py`, `recherche_dateien` | Eine Karte darf mehrere alte Nummern haben (Konfig `recherche`), und es zählen nur die eigenen Ziele | 18.2 hat die Nummern 22, 23, 24 und 44, die Nummer 23 teilt sie sich mit 19.1 | ja |
+| `laden.py`, `bild_streifen` | Satellitenbild in Streifen, fehlende Aufnahmen werden übersprungen | Speicher, und im Archiv fehlten Bilder vom 1.9.2024 | ja |
+| `laden.py` | Grobe Höhen mit mehr Rand, OpenStreetMap in 8 mal 8 Teilen | Die Grenze stieß an den Rand | ja |
+| `grenze.py` | Grenze aus kleineren Bergen (Konfig `grenze`), einzelne Berge dazu oder weg, Nachbarstück bleibt frei | Mit 600 m Schartenhöhe wäre 18.2 drei mal so groß wie erlaubt | ja, für Gebiete mit vielen Seitentälern |
+| `gestein.py` (neu), `bau.py`, `stueck.py` | Gestein aus der freien geologischen Weltkarte (Macrostrat), bekannte Berge von Hand in der Konfig | Bisher höchstens zwei Gesteine je Karte. Hier liegen Gneis, Schiefer, Granit, Kalk und Dolomit nebeneinander | ja |
+| `wegpunkte_24.py` (neu) | Wegpunkte auf ihrer wahren Stelle, Sollwerte der Vergleichsrouten | Die Lage war in der Recherche nur geschätzt, oft 100 bis 700 m daneben. Hütten, Scharten und Wege stehen in OpenStreetMap, der Rest folgt aus Höhe und Laserscan | das Verfahren ja |
+| `bau.py`, `gelaendelinie` | Schwere Abschnitte laufen auf dem echten Gelände, der Grat auf dem Grat, die Rinne in der Rinne. Neben einer Wand gilt das Gelände, wenn der Punkt genau darauf liegt | Die gerade Linie im Raum sprang in der Pallavicinirinne zwischen den Wänden links und rechts hin und her | ja, braucht genaue Höhen |
+| `bau.py`, `routen_korrektur` | Werte einer Route aus der Konfig, mit Grund | Stüdlgrat und Pallavicinirinne sollen die Werte der Vergleichstabelle im Konzept haben | ja |
+| `gefahren.py` | Wechten brechen zur richtigen Seite ab (Nord und Süd waren vertauscht) | Nachtrag vom 24.12.2026, 14:10 Uhr | ist im gemeinsamen Programm schon drin |
+| `packung.py`, `ausschnitt.py` | Sehr kleine Ausschnitte, Gestein im Ausschnitt | Probe an der Pallavicinirinne | ja |

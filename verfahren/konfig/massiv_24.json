@@ -1,0 +1,1280 @@
+{
+ "nr": 24,
+ "name": "Großglockner und Zillertaler Alpen",
+ "ordner": "massiv_24_grossglockner_zillertal",
+ "stueck": "18.2",
+ "recherche": [
+  22,
+  23,
+  24,
+  44
+ ],
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "oesterreich_suedtirol",
+ "hoehen_name": "ALS-DTM 1 m (BEV, Österreich) und DGM 2,5 m (Autonome Provinz Bozen), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: © BEV, ALS DTM (CC BY 4.0) und © Autonome Provinz Bozen, Südtirol, DGM 2,5 m (CC0)",
+ "rgi": 11,
+ "gletscher_name": "Randolph Glacier Inventory 6.2",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "baumgrenze": 2100,
+ "schneegrenze": 2900,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "karte": "Macrostrat (gestein.py)",
+  "hand": [
+   {
+    "name": "Gipfelaufbau Großglockner",
+    "gestein": "Schiefer",
+    "fest": 1,
+    "umriss": [
+     [
+      47.066,
+      12.678
+     ],
+     [
+      47.083,
+      12.678
+     ],
+     [
+      47.083,
+      12.704
+     ],
+     [
+      47.07,
+      12.704
+     ]
+    ],
+    "quelle": "Grünschiefer (Prasinit), fester als der Kalkglimmerschiefer ringsum. Geschätzt nach allgemeiner Beschreibung der Glocknergruppe"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Großglockner",
+   "lat": 47.07453,
+   "lon": 12.69385,
+   "z": 3798,
+   "id": "OBJ_ALPS_HOHE_TAUERN_GROSSGLOCKNER"
+  },
+  {
+   "name": "Kleinglockner",
+   "lat": 47.07389,
+   "lon": 12.69611,
+   "z": 3770,
+   "id": "OBJ_ALPS_EASTERN_ALPS_GLOCKNER_GROUP_KLEINGLOCKNER"
+  },
+  {
+   "name": "Großvenediger",
+   "lat": 47.10889,
+   "lon": 12.34639,
+   "z": 3657,
+   "id": "OBJ_ALPS_HOHE_TAUERN_GROSSVENEDIGER"
+  },
+  {
+   "name": "Großes Wiesbachhorn",
+   "lat": 47.15694,
+   "lon": 12.755,
+   "z": 3564,
+   "id": "OBJ_ALPS_HOHE_TAUERN_GROSSES_WIESBACHHORN"
+  },
+  {
+   "name": "Hochfeiler",
+   "lat": 46.97252,
+   "lon": 11.72767,
+   "z": 3509,
+   "id": "OBJ_ALPS_ZILLERTAL_ALPS_HOCHFEILER"
+  },
+  {
+   "name": "Großer Möseler",
+   "lat": 46.99245,
+   "lon": 11.78178,
+   "z": 3480,
+   "id": "OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER"
+  },
+  {
+   "name": "Olperer",
+   "lat": 47.05306,
+   "lon": 11.65889,
+   "z": 3476,
+   "id": "OBJ_ALPS_ZILLERTAL_ALPS_OLPERER"
+  },
+  {
+   "name": "Hochgall",
+   "lat": 46.9125,
+   "lon": 12.14167,
+   "z": 3436,
+   "id": "OBJ_ALPS_RIESERFERNER_GROUP_HOCHGALL"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grenze": {
+  "prom": 250,
+  "dazu": [
+   [
+    47.027,
+    11.6421
+   ]
+  ],
+  "weg": [
+   [
+    46.9886,
+    12.2533
+   ],
+   [
+    46.9735,
+    12.3246
+   ]
+  ],
+  "fein_prom": 90,
+  "weg_fein": [
+   [
+    47.224,
+    12.7647
+   ]
+  ],
+  "grund": "Mit 600 m Schartenhöhe wären es 4.679 km². Dazu: Schrammacher, liegt zwischen Olperer und Hochfeiler und schließt am Brenner an Stück 18.1 an. Weg: Lasörlinggruppe (kein Ziel, das Virgental ist die tiefere Grenze) und der Rücken nördlich vom Hochtenn."
+ },
+ "wegpunkte_korrektur": [
+  {
+   "name": "Stüdlhütte",
+   "z": 2801,
+   "lat": 47.05483,
+   "lon": 12.68113,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Beginn des Ködnitzkeeses",
+   "z": 2900,
+   "lat": 47.058444,
+   "lon": 12.687569,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kampl am Fuß des Klettersteigs",
+   "z": 3250,
+   "lat": 47.068664,
+   "lon": 12.698549,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Erzherzog-Johann-Hütte",
+   "z": 3454,
+   "lat": 47.06999,
+   "lon": 12.70157,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Erzherzog-Johann-Hütte",
+   "z": 3451,
+   "lat": 47.06999,
+   "lon": 12.70157,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß des Glocknerleitls",
+   "z": 3550,
+   "lat": 47.073939,
+   "lon": 12.698256,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Sattele über dem Glocknerleitl",
+   "z": 3680,
+   "lat": 47.073872,
+   "lon": 12.696144,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kleinglockner",
+   "z": 3770,
+   "lat": 47.07418,
+   "lon": 12.69468,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Kleinglockner",
+   "z": 3770,
+   "lat": 47.07418,
+   "lon": 12.69468,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Obere Glocknerscharte",
+   "z": 3756,
+   "lat": 47.07428,
+   "lon": 12.69451,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Großglockner",
+   "z": 3798,
+   "lat": 47.07455,
+   "lon": 12.69388,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Großglockner",
+   "z": 3798,
+   "lat": 47.07455,
+   "lon": 12.69388,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Glockner-Biwak",
+   "z": 3205,
+   "lat": 47.08265,
+   "lon": 12.69432,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gletscher westlich des Luisengrats",
+   "z": 3000,
+   "lat": 47.060796,
+   "lon": 12.681607,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Luisenscharte",
+   "z": 3175,
+   "lat": 47.068381,
+   "lon": 12.686411,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Frühstücksplatzl",
+   "z": 3450,
+   "lat": 47.072297,
+   "lon": 12.690568,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Kanzel",
+   "z": 3520,
+   "lat": 47.072769,
+   "lon": 12.691299,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Große Stufe",
+   "z": 3640,
+   "lat": 47.073539,
+   "lon": 12.692524,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Oberer Aufschwung Klapfl",
+   "z": 3740,
+   "lat": 47.074229,
+   "lon": 12.693442,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg Pallavicinirinne",
+   "z": 3250,
+   "lat": 47.076872,
+   "lon": 12.698565,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Flaschenhals",
+   "z": 3350,
+   "lat": 47.076065,
+   "lon": 12.697903,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Mitte der Pallavicinirinne",
+   "z": 3500,
+   "lat": 47.0753,
+   "lon": 12.696532,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Abzweig zum Fels unter dem Grat",
+   "z": 3690,
+   "lat": 47.074476,
+   "lon": 12.695,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg Berglerrinne",
+   "z": 3250,
+   "lat": 47.077643,
+   "lon": 12.695048,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Berglerrinne oben",
+   "z": 3520,
+   "lat": 47.076194,
+   "lon": 12.693643,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Grögerschneid",
+   "z": 3660,
+   "lat": 47.07564,
+   "lon": 12.69189,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Einstiegswand rechts der Berglerrinne",
+   "z": 3250,
+   "lat": 47.078058,
+   "lon": 12.693338,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Beginn der Rampe",
+   "z": 3450,
+   "lat": 47.076939,
+   "lon": 12.693128,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Bergschrund unter der Nordwand",
+   "z": 3280,
+   "lat": 47.077265,
+   "lon": 12.695588,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Wandmitte",
+   "z": 3520,
+   "lat": 47.07607,
+   "lon": 12.694979,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Obere Nordwand",
+   "z": 3690,
+   "lat": 47.075135,
+   "lon": 12.69465,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Teischnitzkees",
+   "z": 3100,
+   "lat": 47.065575,
+   "lon": 12.68411,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Untere Glocknerscharte",
+   "z": 3598,
+   "lat": 47.07724,
+   "lon": 12.6894,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Unterer Nordwestgrat",
+   "z": 3650,
+   "lat": 47.07564,
+   "lon": 12.69189,
+   "grund": "OpenStreetMap, Grögerschneid"
+  },
+  {
+   "name": "Ködnitzkees unter der Südwand",
+   "z": 3200,
+   "lat": 47.07032,
+   "lon": 12.693263,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Pillwaxrinne unten",
+   "z": 3450,
+   "lat": 47.072361,
+   "lon": 12.694169,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Pillwaxrinne oben",
+   "z": 3650,
+   "lat": 47.07363,
+   "lon": 12.693888,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg links der Pallavicinirinne",
+   "z": 3250,
+   "lat": 47.076639,
+   "lon": 12.699629,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Fuß der Eismauer",
+   "z": 3290,
+   "lat": 47.076325,
+   "lon": 12.699607,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Oberkante der Eismauer",
+   "z": 3390,
+   "lat": 47.075692,
+   "lon": 12.699695,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Flacher Firn über dem Hängegletscher",
+   "z": 3440,
+   "lat": 47.07519,
+   "lon": 12.699924,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Fuß des Smaragdpfeilers",
+   "z": 3300,
+   "lat": 47.076346,
+   "lon": 12.69895,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Pfeilermitte",
+   "z": 3500,
+   "lat": 47.075055,
+   "lon": 12.698531,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ausstieg auf den Glocknerkamp",
+   "z": 3680,
+   "lat": 47.074052,
+   "lon": 12.696156,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Heinrich-Schwaiger-Haus",
+   "z": 2802,
+   "lat": 47.16266,
+   "lon": 12.73885,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Unterer Fochezkopf",
+   "z": 3022,
+   "lat": 47.16352,
+   "lon": 12.74314,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberer Fochezkopf",
+   "z": 3159,
+   "lat": 47.16141,
+   "lon": 12.74655,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kaindlgrat",
+   "z": 3300,
+   "lat": 47.157322,
+   "lon": 12.749434,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kaindlkees",
+   "z": 3380,
+   "lat": 47.156176,
+   "lon": 12.751465,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Südwestgrat am Schlusshang",
+   "z": 3450,
+   "lat": 47.156272,
+   "lon": 12.752659,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Großes Wiesbachhorn",
+   "z": 3564,
+   "lat": 47.1567,
+   "lon": 12.75495,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Großes Wiesbachhorn",
+   "z": 3564,
+   "lat": 47.1567,
+   "lon": 12.75495,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Einstieg Nordwestwand",
+   "z": 3160,
+   "lat": 47.159182,
+   "lon": 12.751742,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Felsgewirr in Wandmitte",
+   "z": 3320,
+   "lat": 47.158194,
+   "lon": 12.753058,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Oberes Firnfeld",
+   "z": 3420,
+   "lat": 47.157586,
+   "lon": 12.753741,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ausstiegsfelsen",
+   "z": 3500,
+   "lat": 47.157069,
+   "lon": 12.75443,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Schwarzenberghütte",
+   "z": 2271,
+   "lat": 47.13556,
+   "lon": 12.76418,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Bratschen",
+   "z": 2900,
+   "lat": 47.14369,
+   "lon": 12.753487,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Wielingerscharte",
+   "z": 3265,
+   "lat": 47.15331,
+   "lon": 12.74544,
+   "grund": "OpenStreetMap",
+   "z_neu": 3228
+  },
+  {
+   "name": "Großvenediger",
+   "z": 3657,
+   "lat": 47.10927,
+   "lon": 12.34534,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Großvenediger",
+   "z": 3657,
+   "lat": 47.10927,
+   "lon": 12.34534,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Neue Prager Hütte",
+   "z": 2796,
+   "lat": 47.12313,
+   "lon": 12.39235,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Anseilplatz am Schlatenkees",
+   "z": 2850,
+   "lat": 47.119281,
+   "lon": 12.381804,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Über der Spaltenzone",
+   "z": 3150,
+   "lat": 47.115116,
+   "lon": 12.370466,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Unter der Venedigerscharte",
+   "z": 3380,
+   "lat": 47.10891,
+   "lon": 12.358078,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß des Schlusshangs",
+   "z": 3550,
+   "lat": 47.108865,
+   "lon": 12.35043,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberer Grat",
+   "z": 3620,
+   "lat": 47.108818,
+   "lon": 12.347395,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Defreggerhaus",
+   "z": 2963,
+   "lat": 47.08367,
+   "lon": 12.36221,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberer Einstieg am Mullwitzaderl",
+   "z": 3244,
+   "lat": 47.09063,
+   "lon": 12.3676,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Inneres Mullwitzkees",
+   "z": 3200,
+   "lat": 47.096538,
+   "lon": 12.35954,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Rainertörl",
+   "z": 3421,
+   "lat": 47.103,
+   "lon": 12.355,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberer Keesboden am Gipfelaufbau",
+   "z": 3500,
+   "lat": 47.105627,
+   "lon": 12.350358,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Südgrat",
+   "z": 3610,
+   "lat": 47.107957,
+   "lon": 12.347605,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kürsingerhütte",
+   "z": 2558,
+   "lat": 47.12276,
+   "lon": 12.29991,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Obersulzbachkees",
+   "z": 2750,
+   "lat": 47.126083,
+   "lon": 12.312349,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Zwischensulzbachtörl",
+   "z": 2917,
+   "lat": 47.12812,
+   "lon": 12.3414,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Venedigerscharte",
+   "z": 3413,
+   "lat": 47.11178,
+   "lon": 12.35726,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Bogen über den oberen Gletscher",
+   "z": 3550,
+   "lat": 47.108603,
+   "lon": 12.35015,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Holzpfahl am Beginn des Nordgrats",
+   "z": 3295,
+   "lat": 47.117307,
+   "lon": 12.338699,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 3266
+  },
+  {
+   "name": "Turm mit Abseilstelle",
+   "z": 3360,
+   "lat": 47.116745,
+   "lon": 12.339455,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 3292
+  },
+  {
+   "name": "Keidelscharte",
+   "z": 3340,
+   "lat": 47.11534,
+   "lon": 12.34081,
+   "grund": "OpenStreetMap",
+   "z_neu": 3281
+  },
+  {
+   "name": "Torwächter",
+   "z": 3465,
+   "lat": 47.113887,
+   "lon": 12.341781,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 3356
+  },
+  {
+   "name": "Meynowscharte",
+   "z": 3400,
+   "lat": 47.11363,
+   "lon": 12.34204,
+   "grund": "OpenStreetMap",
+   "z_neu": 3375
+  },
+  {
+   "name": "Fuß der Schlüsselstelle",
+   "z": 3540,
+   "lat": 47.110188,
+   "lon": 12.344252,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Über der Schlüsselstelle",
+   "z": 3565,
+   "lat": 47.109955,
+   "lon": 12.344527,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Gletscherrand",
+   "z": 2750,
+   "lat": 47.115216,
+   "lon": 12.323051,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Felsrippe unter dem Nordgrat",
+   "z": 2800,
+   "lat": 47.114677,
+   "lon": 12.32456,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Randkluft beim Weißen Zahn",
+   "z": 3380,
+   "lat": 47.108781,
+   "lon": 12.337902,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Westgratfelsen",
+   "z": 3440,
+   "lat": 47.108361,
+   "lon": 12.338403,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Westgratscharte",
+   "z": 3458,
+   "lat": 47.108196,
+   "lon": 12.339447,
+   "grund": "Laserscan, Höhe aus der Recherche",
+   "z_neu": 3428
+  },
+  {
+   "name": "Einstieg Nordostflanke",
+   "z": 3350,
+   "lat": 47.111331,
+   "lon": 12.346103,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ausstieg auf den Nordgrat",
+   "z": 3500,
+   "lat": 47.110635,
+   "lon": 12.343752,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Großer Möseler",
+   "z": 3480,
+   "lat": 46.99247,
+   "lon": 11.78178,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Großer Möseler",
+   "z": 3480,
+   "lat": 46.99247,
+   "lon": 11.78178,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Furtschaglhaus",
+   "z": 2295,
+   "lat": 47.00098,
+   "lon": 11.74735,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Erster Anseilplatz am Gletscher",
+   "z": 2730,
+   "lat": 46.994149,
+   "lon": 11.763184,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Felsköpfl",
+   "z": 2985,
+   "lat": 46.99358,
+   "lon": 11.771835,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß der Schuttrinne",
+   "z": 3025,
+   "lat": 46.993734,
+   "lon": 11.772896,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oberkante der Rinne",
+   "z": 3100,
+   "lat": 46.993799,
+   "lon": 11.773951,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Zweiter Anseilplatz",
+   "z": 3250,
+   "lat": 46.993558,
+   "lon": 11.776438,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Anstieg von Süden",
+   "z": 2600,
+   "lat": 46.97203,
+   "lon": 11.777978,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Neveser Ferner",
+   "z": 3000,
+   "lat": 46.982641,
+   "lon": 11.777582,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Südgrat",
+   "z": 3300,
+   "lat": 46.987746,
+   "lon": 11.782318,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Nevesstausee",
+   "z": 1860,
+   "lat": 46.953366,
+   "lon": 11.782374,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Steilhang beim Möselekopf",
+   "z": 2400,
+   "lat": 46.968957,
+   "lon": 11.781474,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Becken des östlichen Nevesferners",
+   "z": 2900,
+   "lat": 46.980945,
+   "lon": 11.791827,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Scharte zum Kleinen Möseler",
+   "z": 3400,
+   "lat": 46.991945,
+   "lon": 11.783588,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Waxeggkees",
+   "z": 2600,
+   "lat": 47.015112,
+   "lon": 11.789398,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Bergschrund",
+   "z": 3100,
+   "lat": 46.997421,
+   "lon": 11.780453,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Absatz über der Wand",
+   "z": 3333,
+   "lat": 46.995479,
+   "lon": 11.780746,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg Himmelsleiter",
+   "z": 3150,
+   "lat": 46.99569,
+   "lon": 11.777601,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Firnbecken",
+   "z": 3380,
+   "lat": 46.994005,
+   "lon": 11.780275,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Hochfeiler",
+   "z": 3509,
+   "lat": 46.9724,
+   "lon": 11.72759,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Hochfeiler",
+   "z": 3509,
+   "lat": 46.9724,
+   "lon": 11.72759,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Hochfeilerhütte",
+   "z": 2710,
+   "lat": 46.96218,
+   "lon": 11.70847,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Oben an der Felsstufe",
+   "z": 2800,
+   "lat": 46.96404,
+   "lon": 11.706946,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß der steilen Flanke",
+   "z": 3100,
+   "lat": 46.967196,
+   "lon": 11.716176,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Grat vom höchsten Punkt",
+   "z": 3250,
+   "lat": 46.969588,
+   "lon": 11.721556,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Beginn der Firnschneide",
+   "z": 3450,
+   "lat": 46.972038,
+   "lon": 11.726414,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Schlegeiskees",
+   "z": 2800,
+   "lat": 46.978907,
+   "lon": 11.734587,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg der Nordwand",
+   "z": 3150,
+   "lat": 46.974335,
+   "lon": 11.730081,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ausstieg am oberen Grat",
+   "z": 3480,
+   "lat": 46.972267,
+   "lon": 11.728135,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Olperer",
+   "z": 3476,
+   "lat": 47.05331,
+   "lon": 11.65872,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Olperer",
+   "z": 3476,
+   "lat": 47.05331,
+   "lon": 11.65872,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Olpererhütte",
+   "z": 2389,
+   "lat": 47.04202,
+   "lon": 11.68832,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Geraer Hütte",
+   "z": 2324,
+   "lat": 47.0434,
+   "lon": 11.62805,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Wildlahnerscharte",
+   "z": 3220,
+   "lat": 47.05626,
+   "lon": 11.65725,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Wildlahnerscharte",
+   "z": 3230,
+   "lat": 47.05626,
+   "lon": 11.65725,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Abzweig unter dem Riepenkopf",
+   "z": 2860,
+   "lat": 47.045957,
+   "lon": 11.669618,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Ende der Felswand mit Eisenstiften",
+   "z": 3050,
+   "lat": 47.049802,
+   "lon": 11.666848,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Wand links vom markanten Turm",
+   "z": 3330,
+   "lat": 47.052641,
+   "lon": 11.660866,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Über der Steilstufe",
+   "z": 3350,
+   "lat": 47.052738,
+   "lon": 11.660542,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Beginn des Olpererferners",
+   "z": 2900,
+   "lat": 47.053132,
+   "lon": 11.64746,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Fuß der Schlüsselstelle",
+   "z": 3390,
+   "lat": 47.054095,
+   "lon": 11.658305,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Über der Schlüsselstelle",
+   "z": 3405,
+   "lat": 47.05387,
+   "lon": 11.658294,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Hochgall",
+   "z": 3436,
+   "lat": 46.91085,
+   "lon": 12.14025,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Gipfel Hochgall",
+   "z": 3436,
+   "lat": 46.91085,
+   "lon": 12.14025,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Kasseler Hütte",
+   "z": 2276,
+   "lat": 46.92911,
+   "lon": 12.10312,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Barmer Hütte",
+   "z": 2610,
+   "lat": 46.91716,
+   "lon": 12.16892,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Abzweig vom Hartdegen-Weg",
+   "z": 2311,
+   "lat": 46.924064,
+   "lon": 12.111095,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "See in der Geröllmulde",
+   "z": 2560,
+   "lat": 46.916074,
+   "lon": 12.118644,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Westgrat des Grauen Nöckls",
+   "z": 2900,
+   "lat": 46.913838,
+   "lon": 12.129678,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Graues Nöckl",
+   "z": 3084,
+   "lat": 46.91443,
+   "lon": 12.13251,
+   "grund": "OpenStreetMap"
+  },
+  {
+   "name": "Scharte hinter dem Grauen Nöckl",
+   "z": 3050,
+   "lat": 46.914145,
+   "lon": 12.133242,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Beginn der Platten",
+   "z": 3330,
+   "lat": 46.911444,
+   "lon": 12.138206,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Flacher oberer Grat",
+   "z": 3410,
+   "lat": 46.911011,
+   "lon": 12.139231,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Kurz vor der Riepenscharte",
+   "z": 2900,
+   "lat": 46.9134,
+   "lon": 12.153818,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Randkluft unter der großen Rinne",
+   "z": 3050,
+   "lat": 46.913321,
+   "lon": 12.148494,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ende der Rinne links von Punkt 3354",
+   "z": 3354,
+   "lat": 46.913376,
+   "lon": 12.143244,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Erste Erhebung im Firngrat",
+   "z": 3400,
+   "lat": 46.91162,
+   "lon": 12.141631,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Tiefe schmale Scharte",
+   "z": 3380,
+   "lat": 46.911439,
+   "lon": 12.141332,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Spaltenzone unter der Wand",
+   "z": 2900,
+   "lat": 46.916499,
+   "lon": 12.136006,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Einstieg der Nordwand",
+   "z": 3100,
+   "lat": 46.913606,
+   "lon": 12.138135,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  },
+  {
+   "name": "Ausstiegsrinne am oberen Grat",
+   "z": 3400,
+   "lat": 46.911126,
+   "lon": 12.139961,
+   "grund": "Laserscan, Höhe aus der Recherche"
+  }
+ ],
+ "routen_korrektur": [
+  {
+   "route": "ROUTE_GROSSGLOCKNER_ST_DLGRAT",
+   "setze": {
+    "wert_fels": 4,
+    "grad_uiaa": "IV"
+   },
+   "grund": "Konzept, Vergleichsrouten: Stüdlgrat III+ bis IV, Wert 4 im Fels. Die Recherche nennt selbst Stellen bis IV minus"
+  },
+  {
+   "route": "ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR",
+   "setze": {
+    "wert_eis": 4
+   },
+   "grund": "Konzept, Vergleichsrouten: Pallavicinirinne 3 im Fels und 4 im Eis (55 Grad)"
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_GROSSGLOCKNER_ST_DLGRAT",
+   "abschnitt": "Große Stufe mit Platte",
+   "setze": {
+    "fels": 4
+   }
+  },
+  {
+   "route": "ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR",
+   "abschnitt": "Oberes Drittel",
+   "setze": {
+    "eis": 4
+   }
+  },
+  {
+   "route": "ROUTE_GROSSGLOCKNER_PALLAVICINI_COULOIR",
+   "abschnitt": "Breiter werdende Rinne",
+   "setze": {
+    "eis": 3
+   }
+  }
+ ],
+ "hauptwind_grad": 284
+}
