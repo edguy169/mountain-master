@@ -1,0 +1,790 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_QUINCY_ADAMS",
+ "name": "Mount Quincy Adams",
+ "hoehe": 4150,
+ "lat": 58.90835,
+ "lon": -137.45173,
+ "gestein": [
+  {
+   "was": "Bruchiger Fels, meist von Schnee und Eis bedeckt",
+   "gestein": "nicht belegt",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Quincy Adams",
+   "lat": 58.90835,
+   "lon": -137.45173,
+   "z": 4150,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://bivouac.com/MtnPg.asp?MtnId=233"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Fuß des Südgrats (6.000 Fuß)",
+   "lat": 58.866,
+   "lon": -137.456,
+   "z": 1829,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+  },
+  {
+   "art": "lager",
+   "name": "Gratlager am Südgrat (9.600 Fuß)",
+   "lat": 58.8876,
+   "lon": -137.4578,
+   "z": 2926,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_QUINCY_ADAMS_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat (Weg der Erstbegeher)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Scott Arighi, Dave Bohn, Hans Flachsmann, Arthur Maki, Martin Mushkin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 3 (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß des Südgrats (6.000 Fuß)",
+     "lat": 58.866,
+     "lon": -137.456,
+     "z": 1829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Einstiegsrinne (rund 8.000 Fuß)",
+     "lat": 58.87925,
+     "lon": -137.4584,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager (9.600 Fuß)",
+     "lat": 58.8876,
+     "lon": -137.4578,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe (10.500 Fuß)",
+     "lat": 58.8914,
+     "lon": -137.456,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 58.9034,
+     "lon": -137.45257,
+     "z": 4068,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Quincy Adams",
+     "lat": 58.90835,
+     "lon": -137.45173,
+     "z": 4150,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne durch den untersten Felspfeiler, rund 300 m",
+     "von_z": 1829,
+     "bis_z": 2440,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Schnee- und Eisgrat zum Gratlager",
+     "von_z": 2440,
+     "bis_z": 2926,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Grat zur großen Eisklippe",
+     "von_z": 2926,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Quergang unter der 60 m hohen Eisklippe, breite Rinne und langer Eishang zum Südgipfel",
+     "von_z": 3200,
+     "bis_z": 4068,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Verbindungsgrat zum Hauptgipfel",
+     "von_z": 4068,
+     "bis_z": 4150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/",
+    "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/",
+    "https://bivouac.com/MtnPg.asp?MtnId=233"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/ (Südgrat 1962)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/ (Südgrat 1973, Höhen)",
+    "Wickwire \"Quincy Adams\" Fairweather 1973 AAJ traverse ascent Quincy Adams route Washburn Carter 1934 first ascent",
+    "1962 first ascent Mount Quincy Adams south ridge Lituya American Alpine Journal 1963 Fairweather Range"
+   ],
+   "offen": "Die Liste nennt Südwestgrat und 1934, das ist falsch. Erstbestiegen wurde der Berg am 23.5.1962 über den Südgrat. Höhen nach dem AAJ, Lage der Punkte am Höhenraster geschätzt, Grade geschätzt. Höhe je nach Quelle 4133 bis 4157 m."
+  },
+  {
+   "id": "ROUTE_MOUNT_QUINCY_ADAMS_NORTH_RIDGE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 3 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscherbecken nordöstlich des Gipfels",
+     "lat": 58.925,
+     "lon": -137.43,
+     "z": 2968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostrücken, unterer Kopf",
+     "lat": 58.918,
+     "lon": -137.428,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Grats",
+     "lat": 58.9144,
+     "lon": -137.4295,
+     "z": 3549,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 58.9119,
+     "lon": -137.4355,
+     "z": 3797,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem Gipfelaufbau",
+     "lat": 58.9097,
+     "lon": -137.4445,
+     "z": 3966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Quincy Adams",
+     "lat": 58.90835,
+     "lon": -137.45173,
+     "z": 4150,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2968,
+     "bis_z": 3470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=233"
+    },
+    {
+     "name": "Flacher Gratabschnitt",
+     "von_z": 3470,
+     "bis_z": 3549,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=233"
+    },
+    {
+     "name": "Aufschwung zur Schulter",
+     "von_z": 3549,
+     "bis_z": 3797,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=233"
+    },
+    {
+     "name": "Scharfer Gratabschnitt",
+     "von_z": 3797,
+     "bis_z": 3966,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=233"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3966,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bivouac.com/MtnPg.asp?MtnId=233"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://bivouac.com/MtnPg.asp?MtnId=233",
+    "https://en.wikipedia.org/wiki/Mount_Quincy_Adams_(Fairweather_Range)"
+   ],
+   "gesucht": [
+    "Quincy Adams Boundary Peak 163 north ridge mountaineering",
+    "Mount Quincy Adams Fairweather Range first ascent route southwest ridge north ridge American Alpine Journal",
+    "\"Quincy Adams\" north ridge climb Fairweather first ascent of north ridge OR north face AAJ",
+    "Mount Quincy Adams Alaska British Columbia north ridge ascent Ferris Glacier expedition",
+    "Seite geöffnet https://bivouac.com/MtnPg.asp?MtnId=233 (Nordgrat)"
+   ],
+   "offen": "Nur der Name ist belegt. Er stammt aus der Spielliste, eine Begehung wurde nicht gefunden. Linie auf dem Grat nach Nordosten und Grade geschätzt."
+  },
+  {
+   "id": "MM_NEU_QUINCY_ADAMS_WEST_RIDGE",
+   "name": "Westgrat (1973 im Abstieg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "James Wickwire, Greg Markov, Dusan Jagersky",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 4 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Becken westlich unter dem Gipfel",
+     "lat": 58.913,
+     "lon": -137.472,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Eishangs am Westgrat",
+     "lat": 58.9075,
+     "lon": -137.464,
+     "z": 3892,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Westgrats",
+     "lat": 58.9078,
+     "lon": -137.458,
+     "z": 4029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Quincy Adams",
+     "lat": 58.90835,
+     "lon": -137.45173,
+     "z": 4150,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Becken zum Fuß des Hangs",
+     "von_z": 3484,
+     "bis_z": 3892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+    },
+    {
+     "name": "Rund 300 m hohe Eisflanke, unterer Teil",
+     "von_z": 3892,
+     "bis_z": 4029,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+    },
+    {
+     "name": "Oberer Teil der Eisflanke zum Gipfel",
+     "von_z": 4029,
+     "bis_z": 4150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/ (Abstieg Westgrat 1973)",
+    "Wickwire \"Quincy Adams\" Fairweather 1973 AAJ traverse ascent Quincy Adams route Washburn Carter 1934 first ascent",
+    "Fairweather 1973 East Ridge traverse from Quincy Adams Wickwire Markov Jagersky route AAJ 1974"
+   ],
+   "offen": "Nur im Abstieg begangen, mit Abseilen. Lage und Grade geschätzt."
+  },
+  {
+   "id": "MM_NEU_QUINCY_ADAMS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Scott Arighi, Dave Bohn, Hans Flachsmann, Arthur Maki, Martin Mushkin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 3 (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß des Südgrats (6.000 Fuß)",
+     "lat": 58.866,
+     "lon": -137.456,
+     "z": 1829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Einstiegsrinne (rund 8.000 Fuß)",
+     "lat": 58.87925,
+     "lon": -137.4584,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager (9.600 Fuß)",
+     "lat": 58.8876,
+     "lon": -137.4578,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe (10.500 Fuß)",
+     "lat": 58.8914,
+     "lon": -137.456,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 58.9034,
+     "lon": -137.45257,
+     "z": 4068,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Quincy Adams",
+     "lat": 58.90835,
+     "lon": -137.45173,
+     "z": 4150,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne durch den untersten Felspfeiler, rund 300 m",
+     "von_z": 1829,
+     "bis_z": 2440,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Schnee- und Eisgrat zum Gratlager",
+     "von_z": 2440,
+     "bis_z": 2926,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Grat zur großen Eisklippe",
+     "von_z": 2926,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Quergang unter der 60 m hohen Eisklippe, breite Rinne und langer Eishang zum Südgipfel",
+     "von_z": 3200,
+     "bis_z": 4068,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Verbindungsgrat zum Hauptgipfel",
+     "von_z": 4068,
+     "bis_z": 4150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/",
+    "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/",
+    "https://bivouac.com/MtnPg.asp?MtnId=233"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/ (Südgrat 1962)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/ (Südgrat 1973, Höhen)",
+    "Wickwire \"Quincy Adams\" Fairweather 1973 AAJ traverse ascent Quincy Adams route Washburn Carter 1934 first ascent",
+    "1962 first ascent Mount Quincy Adams south ridge Lituya American Alpine Journal 1963 Fairweather Range"
+   ],
+   "offen": "Dieselbe Linie wie der Südgrat.",
+   "gleich_wie": "ROUTE_MOUNT_QUINCY_ADAMS_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_QUINCY_ADAMS_ABSTIEG",
+   "name": "Abstieg über den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Scott Arighi, Dave Bohn, Hans Flachsmann, Arthur Maki, Martin Mushkin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 3 (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß des Südgrats (6.000 Fuß)",
+     "lat": 58.866,
+     "lon": -137.456,
+     "z": 1829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Einstiegsrinne (rund 8.000 Fuß)",
+     "lat": 58.87925,
+     "lon": -137.4584,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratlager (9.600 Fuß)",
+     "lat": 58.8876,
+     "lon": -137.4578,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe (10.500 Fuß)",
+     "lat": 58.8914,
+     "lon": -137.456,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 58.9034,
+     "lon": -137.45257,
+     "z": 4068,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Quincy Adams",
+     "lat": 58.90835,
+     "lon": -137.45173,
+     "z": 4150,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne durch den untersten Felspfeiler, rund 300 m",
+     "von_z": 1829,
+     "bis_z": 2440,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Schnee- und Eisgrat zum Gratlager",
+     "von_z": 2440,
+     "bis_z": 2926,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Grat zur großen Eisklippe",
+     "von_z": 2926,
+     "bis_z": 3200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Quergang unter der 60 m hohen Eisklippe, breite Rinne und langer Eishang zum Südgipfel",
+     "von_z": 3200,
+     "bis_z": 4068,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    },
+    {
+     "name": "Verbindungsgrat zum Hauptgipfel",
+     "von_z": 4068,
+     "bis_z": 4150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/",
+    "https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/",
+    "https://bivouac.com/MtnPg.asp?MtnId=233"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/portrait-of-an-expedition/ (Südgrat 1962)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/an-alpine-traverse-of-fairweather-and-quincy-adams/ (Südgrat 1973, Höhen)",
+    "Wickwire \"Quincy Adams\" Fairweather 1973 AAJ traverse ascent Quincy Adams route Washburn Carter 1934 first ascent",
+    "1962 first ascent Mount Quincy Adams south ridge Lituya American Alpine Journal 1963 Fairweather Range"
+   ],
+   "offen": "Auf der Aufstiegslinie zurück, wie die Erstbegeher 1962.",
+   "gleich_wie": "ROUTE_MOUNT_QUINCY_ADAMS_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

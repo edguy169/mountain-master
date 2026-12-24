@@ -1259,7 +1259,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 201.1 Saint Elias Mountains, Mount Fairweather (2 Ziele, 9 Einträge)
 
 - [x] Mount Fairweather (4671 m), 7, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_FAIRWEATHER.json`
-- [ ] Mount Quincy Adams (4150 m), 2, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_QUINCY_ADAMS.json`
+- [x] Mount Quincy Adams (4150 m), 2, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_QUINCY_ADAMS.json`
 
 ### Stück 202.1 Saint Elias Mountains, Mount Saint Elias (1 Ziele, 5 Einträge)
 
