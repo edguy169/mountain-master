@@ -475,7 +475,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 72.1 Kaukasus, Mount Kazbek (1 Ziele, 3 Einträge)
 
-- [ ] Mount Kazbek (5054 m), 3, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_KAZBEK.json`
+- [x] Mount Kazbek (5054 m), 3, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_KAZBEK.json`
 
 ### Stück 70.1 Kaukasus, Ushba (7 Ziele, 39 Einträge)
 

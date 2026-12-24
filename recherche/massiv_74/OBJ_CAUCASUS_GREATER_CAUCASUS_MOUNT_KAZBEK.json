@@ -1,0 +1,1309 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_KAZBEK",
+ "name": "Mount Kazbek",
+ "hoehe": 5054,
+ "lat": 42.69694,
+ "lon": 44.51811,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kasbek",
+   "lat": 42.69694,
+   "lon": 44.51811,
+   "z": 5054,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.69694&mlon=44.51811"
+  },
+  {
+   "art": "huette",
+   "name": "Bethlemi-Hütte",
+   "lat": 42.67988,
+   "lon": 44.53383,
+   "z": 3650,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": true,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.69694&mlon=44.51811"
+  },
+  {
+   "art": "gipfel",
+   "name": "Westgipfel",
+   "lat": 42.69634,
+   "lon": 44.51186,
+   "z": 5015,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.69694&mlon=44.51811"
+  },
+  {
+   "art": "scharte",
+   "name": "Kasbek-Pass",
+   "lat": 42.70105,
+   "lon": 44.50058,
+   "z": 4478,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.69694&mlon=44.51811"
+  },
+  {
+   "art": "ort",
+   "name": "Stepanzminda",
+   "lat": 42.657,
+   "lon": 44.643,
+   "z": 1750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+  },
+  {
+   "art": "gletscher",
+   "name": "Gergeti-Gletscher",
+   "lat": 42.685,
+   "lon": 44.51,
+   "z": 4090,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+  },
+  {
+   "art": "gletscher",
+   "name": "Maili-Gletscher",
+   "lat": 42.73,
+   "lon": 44.475,
+   "z": 3200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64755944"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_KAZBEK_SOUTHEAST_GERGETI_GLACIER_NORMAL_ROUTE",
+   "name": "Südostweg über den Gergeti-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1868,
+   "erstbegeher": "Douglas Freshfield, Adolphus Moore, Charles Tucker, François Devouassoud",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": "II-",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bethlemi-Hütte",
+     "lat": 42.67988,
+     "lon": 44.53383,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Weißes Kreuz",
+     "lat": 42.68099,
+     "lon": 44.52004,
+     "z": 3842,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gergeti-Gletscher unter dem Pass",
+     "lat": 42.695,
+     "lon": 44.5,
+     "z": 4324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kasbek-Pass zum Plateau",
+     "lat": 42.70105,
+     "lon": 44.50058,
+     "z": 4478,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 42.6968,
+     "lon": 44.515,
+     "z": 4854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schutt zum weißen Kreuz",
+     "von_z": 3650,
+     "bis_z": 3842,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Gergeti-Gletscher mit Spalten",
+     "von_z": 3842,
+     "bis_z": 4324,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Weite Hänge zum Kasbek-Pass",
+     "von_z": 4324,
+     "bis_z": 4478,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=506326"
+    },
+    {
+     "name": "Steile Firnhänge zum Sattel",
+     "von_z": 4478,
+     "bis_z": 4854,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Vereister Gipfelhang",
+     "von_z": 4854,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Devouassoud",
+    "https://search.library.wisc.edu/digital/ACA6IJKBCQI4HV87/text/AFHOZZSSQBOSJP8D",
+    "https://summitpost.org/mount-kazbek-normal-route/1004184",
+    "https://www.gulliver.it/?p=506326",
+    "https://www.triplinkhub.com/ru/georgia/kazbegi/places/mount-kazbek"
+   ],
+   "offen": "Jahr und Erstbegeher belegt. Die Linie ist der heutige Normalweg, wie die Gruppe 1868 genau ging, ist nur bis zum Sattel zwischen den Gipfeln belegt. Kategorie PD (triplinkhub). Eine andere Angabe nennt den Ingusch Yosif Buzurtanov als ersten im späten 18. Jahrhundert, nicht gesichert.",
+   "gesucht": [
+    "маршрут на Казбек из Грузии через метеостанцию Бетлеми седловина 4900 описание высоты ледник Гергети плато ночной штурм",
+    "Kazbek normal route Gergeti glacier Bethlemi Freshfield 1868 first ascent Devouassoud",
+    "Казбек классический маршрут с юга первовосхождение Фрешфильд категория сложности"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAZBEK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über den Gergeti-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Douglas Freshfield, Adolphus Moore, Charles Tucker, François Devouassoud",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": "II-",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bethlemi-Hütte",
+     "lat": 42.67988,
+     "lon": 44.53383,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Weißes Kreuz",
+     "lat": 42.68099,
+     "lon": 44.52004,
+     "z": 3842,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gergeti-Gletscher unter dem Pass",
+     "lat": 42.695,
+     "lon": 44.5,
+     "z": 4324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kasbek-Pass zum Plateau",
+     "lat": 42.70105,
+     "lon": 44.50058,
+     "z": 4478,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 42.6968,
+     "lon": 44.515,
+     "z": 4854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schutt zum weißen Kreuz",
+     "von_z": 3650,
+     "bis_z": 3842,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Gergeti-Gletscher mit Spalten",
+     "von_z": 3842,
+     "bis_z": 4324,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Weite Hänge zum Kasbek-Pass",
+     "von_z": 4324,
+     "bis_z": 4478,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=506326"
+    },
+    {
+     "name": "Steile Firnhänge zum Sattel",
+     "von_z": 4478,
+     "bis_z": 4854,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Vereister Gipfelhang",
+     "von_z": 4854,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Devouassoud",
+    "https://search.library.wisc.edu/digital/ACA6IJKBCQI4HV87/text/AFHOZZSSQBOSJP8D",
+    "https://summitpost.org/mount-kazbek-normal-route/1004184",
+    "https://www.gulliver.it/?p=506326",
+    "https://www.triplinkhub.com/ru/georgia/kazbegi/places/mount-kazbek"
+   ],
+   "offen": "Jahr und Erstbegeher belegt. Die Linie ist der heutige Normalweg, wie die Gruppe 1868 genau ging, ist nur bis zum Sattel zwischen den Gipfeln belegt. Kategorie PD (triplinkhub). Eine andere Angabe nennt den Ingusch Yosif Buzurtanov als ersten im späten 18. Jahrhundert, nicht gesichert.",
+   "gesucht": [
+    "маршрут на Казбек из Грузии через метеостанцию Бетлеми седловина 4900 описание высоты ледник Гергети плато ночной штурм",
+    "Kazbek normal route Gergeti glacier Bethlemi Freshfield 1868 first ascent Devouassoud",
+    "Казбек классический маршрут с юга первовосхождение Фрешфильд категория сложности"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_KAZBEK_SOUTHEAST_GERGETI_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAZBEK_ABSTIEG",
+   "name": "Abstieg: Gergeti-Gletscher zur Bethlemi-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": "Douglas Freshfield, Adolphus Moore, Charles Tucker, François Devouassoud",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": "II-",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bethlemi-Hütte",
+     "lat": 42.67988,
+     "lon": 44.53383,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Weißes Kreuz",
+     "lat": 42.68099,
+     "lon": 44.52004,
+     "z": 3842,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gergeti-Gletscher unter dem Pass",
+     "lat": 42.695,
+     "lon": 44.5,
+     "z": 4324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kasbek-Pass zum Plateau",
+     "lat": 42.70105,
+     "lon": 44.50058,
+     "z": 4478,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 42.6968,
+     "lon": 44.515,
+     "z": 4854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schutt zum weißen Kreuz",
+     "von_z": 3650,
+     "bis_z": 3842,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Gergeti-Gletscher mit Spalten",
+     "von_z": 3842,
+     "bis_z": 4324,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Weite Hänge zum Kasbek-Pass",
+     "von_z": 4324,
+     "bis_z": 4478,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=506326"
+    },
+    {
+     "name": "Steile Firnhänge zum Sattel",
+     "von_z": 4478,
+     "bis_z": 4854,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    },
+    {
+     "name": "Vereister Gipfelhang",
+     "von_z": 4854,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Devouassoud",
+    "https://search.library.wisc.edu/digital/ACA6IJKBCQI4HV87/text/AFHOZZSSQBOSJP8D",
+    "https://summitpost.org/mount-kazbek-normal-route/1004184",
+    "https://www.gulliver.it/?p=506326",
+    "https://www.triplinkhub.com/ru/georgia/kazbegi/places/mount-kazbek"
+   ],
+   "offen": "Jahr und Erstbegeher belegt. Die Linie ist der heutige Normalweg, wie die Gruppe 1868 genau ging, ist nur bis zum Sattel zwischen den Gipfeln belegt. Kategorie PD (triplinkhub). Eine andere Angabe nennt den Ingusch Yosif Buzurtanov als ersten im späten 18. Jahrhundert, nicht gesichert.",
+   "gesucht": [
+    "маршрут на Казбек из Грузии через метеостанцию Бетлеми седловина 4900 описание высоты ледник Гергети плато ночной штурм",
+    "Kazbek normal route Gergeti glacier Bethlemi Freshfield 1868 first ascent Devouassoud",
+    "Казбек классический маршрут с юга первовосхождение Фрешфильд категория сложности"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_KAZBEK_SOUTHEAST_GERGETI_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_MOUNT_KAZBEK_NORTH_ROUTE_GENALDON_GLACIER",
+   "name": "Nordweg vom Genaldon über den Maili-Gletscher (Pastuchow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1889,
+   "erstbegeher": "Andrei Pastuchow, Tsarachow",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Heiße Quellen am oberen Genaldon",
+     "lat": 42.74893,
+     "lon": 44.44437,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3400 über dem Maili-Gletscher",
+     "lat": 42.72998,
+     "lon": 44.48243,
+     "z": 3419,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 3700",
+     "lat": 42.72605,
+     "lon": 44.48502,
+     "z": 3707,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sturmlager am Plateaurand",
+     "lat": 42.72368,
+     "lon": 44.49261,
+     "z": 4181,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kasbek-Plateau",
+     "lat": 42.71207,
+     "lon": 44.50319,
+     "z": 4413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 42.6968,
+     "lon": 44.515,
+     "z": 4854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Flussbett zum Maili-Gletscher",
+     "von_z": 2400,
+     "bis_z": 3419,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755949"
+    },
+    {
+     "name": "Schneerinne am Eisbruch vorbei",
+     "von_z": 3419,
+     "bis_z": 3707,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755949"
+    },
+    {
+     "name": "Rücken und Gletscherhänge",
+     "von_z": 3707,
+     "bis_z": 4181,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-from-russia/630365"
+    },
+    {
+     "name": "Über das Plateau",
+     "von_z": 4181,
+     "bis_z": 4413,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755949"
+    },
+    {
+     "name": "Unter dem Ostgipfel zum Sattel",
+     "von_z": 4413,
+     "bis_z": 4854,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64756126"
+    },
+    {
+     "name": "Vereister Gipfelhang",
+     "von_z": 4854,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64756126"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64756126",
+    "https://summitx.info/en/articles/64755949",
+    "https://summitpost.org/normal-from-russia/630365"
+   ],
+   "offen": "Pastuchow ging 1889 wohl über den Schnee und Eishang, wo heute der Eisbruch liegt. Die Linie hier ist der heutige Weg am Eisbruch vorbei (Bericht 2006) mit Lagern aus OpenStreetMap. Grad für den heutigen Weg. Der heutige 2B Weg über die Strebepfeiler ist laut summitx nicht derselbe.",
+   "gesucht": [
+    "А.В. Пастухова маршрут на Казбек из Кармадона верховья Геналдона 2Б описание",
+    "Пастухов восхождение на Казбек 1889 с какой стороны военный топограф маршрут",
+    "Казбек с севера через Майлийское плато 2Б маршрут Кармадон Пастухова первовосхождение по северному склону"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_KAZBEK_KAZBEK_TRAVERSE_NORTHSOUTH",
+   "name": "Überschreitung von Nord nach Süd",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Heiße Quellen am oberen Genaldon",
+     "lat": 42.74893,
+     "lon": 44.44437,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3400 über dem Maili-Gletscher",
+     "lat": 42.72998,
+     "lon": 44.48243,
+     "z": 3419,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager 3700",
+     "lat": 42.72605,
+     "lon": 44.48502,
+     "z": 3707,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sturmlager am Plateaurand",
+     "lat": 42.72368,
+     "lon": 44.49261,
+     "z": 4181,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kasbek-Plateau",
+     "lat": 42.71207,
+     "lon": 44.50319,
+     "z": 4413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 42.69634,
+     "lon": 44.51186,
+     "z": 5015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 42.6968,
+     "lon": 44.515,
+     "z": 4854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Flussbett zum Maili-Gletscher",
+     "von_z": 2400,
+     "bis_z": 3419,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755949"
+    },
+    {
+     "name": "Schneerinne am Eisbruch vorbei",
+     "von_z": 3419,
+     "bis_z": 3707,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755949"
+    },
+    {
+     "name": "Rücken und Gletscherhänge",
+     "von_z": 3707,
+     "bis_z": 4181,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-from-russia/630365"
+    },
+    {
+     "name": "Über das Plateau",
+     "von_z": 4181,
+     "bis_z": 4413,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755949"
+    },
+    {
+     "name": "Zum Westgipfel",
+     "von_z": 4413,
+     "bis_z": 5015,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64756126"
+    },
+    {
+     "name": "Vom Westgipfel in den Sattel",
+     "von_z": 5015,
+     "bis_z": 4854,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64756126"
+    },
+    {
+     "name": "Vereister Gipfelhang",
+     "von_z": 4854,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-kazbek-normal-route/1004184"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64756126",
+    "https://muchbetteradventures.com/magazine/climb-mount-kazbek-guide"
+   ],
+   "offen": "Vom Westgipfel geht es runter in den Sattel, dann auf den Hauptgipfel, danach über den Südostweg hinab. Wer die Überschreitung zuerst ging, ist nicht gefunden. Verlauf geschätzt. Seit dem Gletscherabbruch 2002 kaum begangen (muchbetteradventures, nur zur Nordseite gesagt).",
+   "gesucht": [
+    "траверс Казбека первопрохождение Майли-хох Казбек траверс категория альпинисты 1930-х",
+    "Kazbek traverse from Russia to Georgia Karmadon Maili plateau to Bethlemi hut traverse first",
+    "Казбек траверс с севера на юг отчет перевальный маршрут Кармадон Гергети"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAZBEK_NORDWESTHANG_1990",
+   "name": "Nordwesthang vom Maili-Gletscher (Anoschin 1990)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Georgi Anoschin, Igor Korkin, Galina Solowjowa, Viktor Bula und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Maili-Gletschers",
+     "lat": 42.74237,
+     "lon": 44.46087,
+     "z": 2933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schelestenko-Lichtung",
+     "lat": 42.73458,
+     "lon": 44.47885,
+     "z": 3031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter des Firnplateaus",
+     "lat": 42.718,
+     "lon": 44.497,
+     "z": 4207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Kasbek und Spartak",
+     "lat": 42.70105,
+     "lon": 44.50058,
+     "z": 4478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Lager auf der Lichtung",
+     "von_z": 2933,
+     "bis_z": 3031,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755944"
+    },
+    {
+     "name": "Brüchige Felsen und Nordwestrippe zur Schulter",
+     "von_z": 3031,
+     "bis_z": 4207,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755944"
+    },
+    {
+     "name": "Firnfeld und Grat zum Sattel",
+     "von_z": 4207,
+     "bis_z": 4478,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755944"
+    },
+    {
+     "name": "Gipfelkuppel",
+     "von_z": 4478,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64755944"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64755944",
+    "https://summitx.info/en/routes/58821197/materials"
+   ],
+   "offen": "Bericht nennt Erstbegehung mit vorgeschlagener 2B, 2750 m Höhenunterschied, Fels 35 bis 40 Grad, Kuppel 40 bis 45 Grad. Höhen und Lage der Zwischenpunkte fehlen dort und sind geschätzt.",
+   "gesucht": [
+    "СЗ склону с л. Майли Казбек 2Б Аношин 1990 первопрохождение",
+    "Казбек 3А маршрут по северо-восточному гребню категория сложности перечень восхождений Казбек 3Б 4А 5Б стена"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAZBEK_DRACHENWAND",
+   "name": "Drachenwand in der Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Gezi Kachabrischwili, Zura Kutschawa, Lewan Tatarschwili",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Bethlemi-Hütte",
+     "lat": 42.67988,
+     "lon": 44.53383,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager auf der Ostschulter, Nordseite",
+     "lat": 42.697,
+     "lon": 44.527,
+     "z": 4376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel Drache",
+     "lat": 42.697,
+     "lon": 44.524,
+     "z": 4633,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Ostschulter",
+     "von_z": 3650,
+     "bis_z": 4376,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    },
+    {
+     "name": "Brüchiger Felsriegel",
+     "von_z": 4376,
+     "bis_z": 4633,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    },
+    {
+     "name": "Eishang zum Gipfel",
+     "von_z": 4633,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+   ],
+   "offen": "Erste Begehung im Winter, Anfang der 2000er Jahre, genaues Jahr nicht genannt. Linie rechts der Route von 2016, Lage geschätzt, Werte am Felsriegel geschätzt.",
+   "gesucht": [
+    "Казбек «стена Дракона» восточная стена маршрут 5Б первопрохождение",
+    "Kazbek East Face Dragon wall Kakhabrishvili Tatarashvili winter first ascent"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAZBEK_OSTWAND_EISFALL_2016",
+   "name": "Ostwand durch den Eisfall (Badriaschwili und Tepnadze)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Artschil Badriaschwili, Giorgi Tepnadze",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch), AI5, M4",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bethlemi-Hütte",
+     "lat": 42.67988,
+     "lon": 44.53383,
+     "z": 3650,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager auf der Ostschulter",
+     "lat": 42.695,
+     "lon": 44.527,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Drachen",
+     "lat": 42.695,
+     "lon": 44.524,
+     "z": 4695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem schrägen Band",
+     "lat": 42.6955,
+     "lon": 44.5225,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kasbek",
+     "lat": 42.69694,
+     "lon": 44.51811,
+     "z": 5054,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Ostschulter",
+     "von_z": 3650,
+     "bis_z": 4350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    },
+    {
+     "name": "Eishänge unter den Drachen",
+     "von_z": 4350,
+     "bis_z": 4695,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    },
+    {
+     "name": "Senkrechter Eisfall links durch den Felsriegel",
+     "von_z": 4695,
+     "bis_z": 4780,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    },
+    {
+     "name": "Eishang zum Gipfel",
+     "von_z": 4780,
+     "bis_z": 5054,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/kazbek-east-face-new-route-in-winter/"
+   ],
+   "offen": "Vom 9. bis 13. Februar 2016 erstbegangen. Höhen 4350, 4700 und der 45 Grad Eishang belegt, Kartenlage geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  }
+ ],
+ "bemerkung_fehlend": "Gestein nicht eigens recherchiert. Höhenraster zeigt am Gipfel 5025 m. Am Berg gibt es vermutlich weitere russische Wege von Norden, die nicht gefunden wurden."
+}
