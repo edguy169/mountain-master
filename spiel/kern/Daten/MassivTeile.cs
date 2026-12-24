@@ -16,6 +16,8 @@ public sealed class Route
     public required bool? Vor1963 { get; init; }
     public required string? Erstbegeher { get; init; }
     public required bool Versuch { get; init; }
+    /// <summary>Leichtester Weg oder üblicher Abstieg. Den kennt jeder, sobald der Berg bestiegen ist (P335).</summary>
+    public required bool LeichtesterWeg { get; init; }
     public required string? Grad { get; init; }
     public required int WertFels { get; init; }
     public required int WertEis { get; init; }

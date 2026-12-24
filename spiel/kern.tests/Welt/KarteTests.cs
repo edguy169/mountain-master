@@ -17,13 +17,14 @@ public static class KarteTests
     private static int Ort_(Gelaende g, string name) => g.Orte.First(o => o.Name.StartsWith(name) && o.Feld >= 0).Feld;
 
     [Pruefung("gegend")]
-    public static void Die_Szene_kennt_die_Routen_des_Jahres_und_sonst_nichts()
+    public static void Die_Szene_kennt_Wege_und_Routen_des_Jahres_und_sonst_nichts()
     {
         var g = Probenhilfe.Gelaende(Ort.Yosemite);
         var w = Welt(Ort.Yosemite, 1963);
         var k = w.Karte(1);
         var bekannt = g.Routen.Where(r => w.Jahr.Kennt(r.Nr)).SelectMany(r => r.Felder).ToHashSet();
         var versuch = g.Routen.Where(r => w.Jahr.Routen[r.Nr] == Routenstand.Versuch).SelectMany(r => r.Felder).ToHashSet();
+        for (int f = 0; f < g.N; f++) if (g.Art[f] == Gelaende.Wanderweg) bekannt.Add(f);      // Wege der Landkarte kennt jeder (P335)
         for (int f = 0; f < g.N; f++)
         {
             var soll = bekannt.Contains(f) ? Wissensstufe.ZiemlichSicher : versuch.Contains(f) ? Wissensstufe.Unsicher : Wissensstufe.Grau;

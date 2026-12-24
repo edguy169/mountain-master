@@ -11,7 +11,7 @@ public enum Routenstand
     Bekannt,
     /// <summary>Ein Versuch. Man weiß nur grob, wie weit er kam (P168).</summary>
     Versuch,
-    /// <summary>Weder das Jahr noch "vor 1963" ist belegt. Sie gilt als unbekannt, bis die Recherche es klärt.</summary>
+    /// <summary>Weder das Jahr noch "vor 1963" ist belegt, und es ist nicht der leichteste Weg oder übliche Abstieg. Sie gilt als unbekannt, bis die Recherche es klärt.</summary>
     Ungeklaert,
 }
 
@@ -57,12 +57,14 @@ public sealed class Weltjahr
         Jahr = jahr;
         _gelaende = gelaende;
         Modelle = ausruestung.Teile.ToDictionary(t => t.Id, t => (IReadOnlyList<Modell>)t.Modelle.Where(m => m.GibtEs(jahr)).ToArray(), StringComparer.Ordinal);
-        Routen = gelaende.Routen.Select(r => StandVon(r, jahr)).ToArray();
-
         var ziele = gelaende.Ziele.ToHashSet(StringComparer.Ordinal);
         ErfolgeBis1962 = daten["erfolge_bis_1962"].GetProperty("leistungen").EnumerateArray()
             .Where(e => Text(e, "ziel_id") is string z && ziele.Contains(z))
             .Select(e => new Erfolg(Text(e, "ziel_id")!, Text(e, "route_id"), e.GetProperty("jahr").GetInt32(), Text(e, "rekord") ?? "")).ToArray();
+
+        // Bestiegen ist ein Berg, sobald eine seiner Routen gemacht ist oder eine Leistung an ihm im Stand von 1962 steht
+        var bestiegen = gelaende.Routen.Where(r => StandVon(r, jahr) == Routenstand.Bekannt).Select(r => r.Ziel).Concat(ErfolgeBis1962.Select(e => e.Ziel)).ToHashSet(StringComparer.Ordinal);
+        Routen = gelaende.Routen.Select(r => StandVon(r, jahr, bestiegen.Contains(r.Ziel))).ToArray();
 
         var medizin = daten["versorgen_am_berg"].GetProperty("hoehenmedizin");
         MittelGegenHirnoedem = jahr >= medizin.GetProperty("hirnoedem_ab_jahr").GetInt32();
@@ -91,10 +93,11 @@ public sealed class Weltjahr
     /// <summary>
     /// Eine Route kennt man, wenn sie vor dem Jahr der Tour gemacht wurde. Eine neue spricht sich in einem halben Jahr herum (P168), und die Karte nennt nur das Jahr,
     /// deshalb zählt sie ab dem 1. Januar danach (Annahme). Fehlt das Jahr, entscheidet "vor 1963". Ist beides offen, gilt sie als unbekannt.
+    /// Nur den leichtesten Weg und den üblichen Abstieg kennt auch ohne Jahr jeder, sobald der Berg bestiegen ist (P335).
     /// </summary>
-    public static Routenstand StandVon(Route r, int jahr)
+    public static Routenstand StandVon(Route r, int jahr, bool bergBestiegen = false)
     {
-        bool? schon = r.Jahr is int j ? j < jahr : r.Vor1963 is true ? true : null;
+        bool? schon = r.Jahr is int j ? j < jahr : r.Vor1963 is true ? true : r.Vor1963 is null && r.LeichtesterWeg ? bergBestiegen : null;
         if (schon is null) return Routenstand.Ungeklaert;
         if (schon is false) return Routenstand.NochNicht;
         return r.Versuch ? Routenstand.Versuch : Routenstand.Bekannt;

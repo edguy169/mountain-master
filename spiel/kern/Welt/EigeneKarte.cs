@@ -15,7 +15,7 @@ public enum Gefahrenart : byte { Keine = 0, Lawine = 1, Steinschlag = 2, Serac =
 public sealed record Stand(string Zustand, int Tag, string Von, int Feld = -1);
 
 /// <summary>
-/// Was die ganze Szene über eine Gegend weiß (P168). Es liegt einmal da und gilt für alle: Die bekannten Routen des Jahres sind ziemlich sicher, alles andere ist grau.
+/// Was die ganze Szene über eine Gegend weiß (P168). Es liegt einmal da und gilt für alle: Die Wege der Landkarte und die bekannten Routen des Jahres sind ziemlich sicher, alles andere ist grau.
 /// </summary>
 public sealed class Szenewissen
 {
@@ -26,9 +26,11 @@ public sealed class Szenewissen
     /// <summary>Die Szene weiß nichts.</summary>
     public Szenewissen(Berg berg) { Berg = berg; Felder = new byte[berg.N]; }
 
-    /// <summary>Alles, was es in diesem Jahr gab. Von einem Versuch weiß man nur grob, wie weit er kam, das zählt als unsicher (Annahme).</summary>
+    /// <summary>Alles, was es in diesem Jahr gab. Wege, Pfade und Straßen kennt jeder (P335). Von einem Versuch weiß man nur grob, wie weit er kam, das zählt als unsicher (Annahme).</summary>
     public Szenewissen(Gelaende g, Weltjahr jahr) : this(g.Berg)
     {
+        byte weg = Wissen.Packe(2, 2, true, Gefahrenart.Keine);
+        for (int f = 0; f < g.N; f++) if (g.Art[f] == Gelaende.Wanderweg) Felder[f] = weg;
         foreach (var r in g.Routen)
             if (jahr.Routen[r.Nr] is Routenstand.Bekannt or Routenstand.Versuch)
             {

@@ -46,7 +46,7 @@ public static class JahrTests
                 foreach (var r in g.Routen)
                 {
                     if (vorher is not null) Ist.Wahr(vorher.Routen[r.Nr] == Routenstand.NochNicht || vorher.Routen[r.Nr] == w.Routen[r.Nr], $"{r.Id} ändert sich {j} rückwärts");
-                    bool offen = r.Jahr is null && r.Vor1963 is not true;
+                    bool offen = r.Jahr is null && r.Vor1963 is not true && !(r.LeichtesterWeg && r.Vor1963 is null);
                     Ist.Gleich(offen, w.UngeklaerteRouten.Contains(r.Nr), r.Id + " in der Liste der ungeklärten");
                     if (r.Vor1963 is true) Ist.Wahr(w.Routen[r.Nr] is Routenstand.Bekannt or Routenstand.Versuch, r.Id + " gab es vor 1963");
                 }
@@ -58,6 +58,26 @@ public static class JahrTests
         }
         Ist.Wirft<ArgumentOutOfRangeException>(() => Jahr(Ort.Yosemite, 1962), "vor 1963");
         Ist.Wirft<ArgumentOutOfRangeException>(() => Jahr(Ort.Yosemite, 2021), "nach 2020");
+    }
+
+    [Pruefung]
+    public static void Leichtester_Weg_und_ueblicher_Abstieg_sind_bekannt_sobald_der_Berg_bestiegen_ist()
+    {
+        foreach (string o in new[] { Ort.Yosemite, Ort.Eiger })
+        {
+            var g = Probenhilfe.Gelaende(o);
+            foreach (var r in g.Routen.Where(r => r.LeichtesterWeg))
+                Console.WriteLine($"       {r.Id} ({r.Name}), Jahr {r.Jahr?.ToString() ?? (r.Vor1963 is true ? "vor 1963" : "fehlt")}, bekannt ab {Enumerable.Range(1963, 58).First(j => Jahr(o, j).Kennt(r.Nr))}");
+        }
+        var y = Probenhilfe.Gelaende(Ort.Yosemite); var e = Probenhilfe.Gelaende(Ort.Eiger); var w = Jahr(Ort.Yosemite, 1963);
+        foreach (string id in new[] { "EL_CAPITAN_EAST_LEDGES", "EL_CAPITAN_WANDERWEG", "LEANING_TOWER_ABSTIEG", "MIDDLE_CATHEDRAL_KAT_WALK", "SENTINEL_ROCK_ABSTIEGSRINNE", "WASHINGTON_COLUMN_NORTH_DOME_GULLY" })
+            Ist.Wahr(w.Kennt(y.Route("MM_NEU_" + id)!.Nr), id + " kennt 1963 jeder, auch ohne Jahr in den Daten");
+        int watkins = y.Route("MM_NEU_MOUNT_WATKINS_NORDRUECKEN")!.Nr;
+        Ist.Wahr(w.Routen[watkins] == Routenstand.NochNicht && Jahr(Ort.Yosemite, 1965).Kennt(watkins), "der Mount Watkins ist nach unseren Daten erst 1964 bestiegen");
+        Ist.Wahr(!e.Route("ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM")!.LeichtesterWeg && !y.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.LeichtesterWeg, "andere Routen zählen nicht dazu");
+        Ist.Folge(new[] { "ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE", "ROUTE_JUNGFRAU_NORTHWEST_FISCHER_RIB", "ROUTE_JUNGFRAU_NORTHWEST_ROTBRAETTGRAT", "ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM", "ROUTE_MOENCH_MOENCHEXPRESS", "ROUTE_MOENCH_NORTHEAST_RIDGE" },
+            Jahr(Ort.Eiger, 2020).UngeklaerteRouten.Select(i => e.Routen[i].Id).Order(StringComparer.Ordinal).ToArray(), "die übrigen ohne Jahr bleiben unbekannt");
+        Ist.Gleich(0, w.UngeklaerteRouten.Count(), "in Yosemite bleibt keine offen");
     }
 
     [Pruefung]
