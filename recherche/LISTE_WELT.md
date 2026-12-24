@@ -573,7 +573,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 175.1 Adersbach und Teplitz (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Adersbacher Felsen, 0, `recherche/massiv_142/NEU_Adersbach und Teplitz_Adersbacher Felsen.json`
+- [x] Adersbacher Felsen, 0, `recherche/massiv_142/NEU_Adersbach und Teplitz_Adersbacher Felsen.json`
 
 ### Stück 186.1 Hell’s Gate (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 

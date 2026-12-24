@@ -1,0 +1,1391 @@
+{
+ "ziel": "NEU|Adersbach und Teplitz|Adersbacher Felsen",
+ "name": "Adersbacher Felsen",
+ "hoehe": 600,
+ "lat": 50.61086,
+ "lon": 16.11363,
+ "bemerkung": "Gebühr und zeitweise Sperren im Naturschutzgebiet. Nur Seilschlingen und Knoten, keine Klemmgeräte, kein Magnesium. Neuere Routen ab den 1960er Jahren fehlen weitgehend.",
+ "gestein": [
+  {
+   "was": "Felsentürme",
+   "gestein": "Sandstein",
+   "fest": "normal",
+   "quelle": "https://www.thecrag.com/en/climbing/czech-republic/adrspach"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Milenci",
+   "lat": 50.61086,
+   "lon": 16.11363,
+   "z": 600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451"
+  },
+  {
+   "art": "markant",
+   "name": "Starosta",
+   "lat": 50.6119,
+   "lon": 16.115,
+   "z": 595,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-352/"
+  },
+  {
+   "art": "markant",
+   "name": "Král",
+   "lat": 50.6128,
+   "lon": 16.1175,
+   "z": 570,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-360/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_ADERSBACH_KRAL_STARA_CESTA",
+   "name": "Král, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Willi Adam, M. Reichelt, O. Rülke, O. Rotheuler, O. Köstner, R. Köstner, E. Uhlig, W. Bräuer, K. Merkel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V (Sandstein)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Král)",
+     "lat": 50.6128,
+     "lon": 16.1175,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Král Stará cesta Stand 1",
+     "lat": 50.61282,
+     "lon": 16.117508,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Král, Stará cesta",
+     "lat": 50.61284,
+     "lon": 16.117516,
+     "z": 570,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überschritt in den Kamin",
+     "von_z": 525,
+     "bis_z": 545,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-360/"
+    },
+    {
+     "name": "Kamin unter den Gipfel",
+     "von_z": 545,
+     "bis_z": 570,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-360/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-360/",
+    "https://www.adrspasskeskaly.cz/co-jinde-neuvidite"
+   ],
+   "offen": "Belegt: erster bestiegener Turm in Adršpach, 20.5.1923, Gruppe um Willi Adam. Kamin mit 2 Ringen, V. Länge geschätzt. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "theses Adršpach naučná stezka věže Starosta Král Štěpánská koruna prvovýstup 1923 stará cesta obtížnost",
+    "Adršpach horolezectví historie Skalní koruna 1923 Kaden Wiessner Král stará cesta Milenci prvovýstup rok"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 45
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_OREL_STARA_CESTA",
+   "name": "Orel, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Wilhelm Fiehl, J. Unger, L. Wetzel, G. Wendt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V (Sandstein)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Orel)",
+     "lat": 50.6132,
+     "lon": 16.118,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Orel Stará cesta Stand 1",
+     "lat": 50.61322,
+     "lon": 16.118008,
+     "z": 551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Orel, Stará cesta",
+     "lat": 50.61324,
+     "lon": 16.118016,
+     "z": 560,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Enger Kamin zum Vorgipfel",
+     "von_z": 525,
+     "bis_z": 551,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-110/"
+    },
+    {
+     "name": "Südostwand mit Ring",
+     "von_z": 551,
+     "bis_z": 560,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-110/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-110/"
+   ],
+   "offen": "Belegt: 22.5.1923, V, enger Kamin und Wand. Länge geschätzt. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.piskari.cz/cs/cesta/stara-cesta-110/ (Orel Stará cesta)"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 35
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_MARTINSKA_KORUNA_STARA_CESTA",
+   "name": "Martinská koruna, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Wilhelm Fiehl und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (Sandstein)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Martinská koruna)",
+     "lat": 50.6125,
+     "lon": 16.1188,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Martinská koruna Stará cesta Stand 1",
+     "lat": 50.61252,
+     "lon": 16.118808,
+     "z": 539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Martinská koruna Stará cesta Stand 2",
+     "lat": 50.61254,
+     "lon": 16.118816,
+     "z": 550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Martinská koruna, Stará cesta",
+     "lat": 50.61256,
+     "lon": 16.118824,
+     "z": 555,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin auf den inneren Pfeiler",
+     "von_z": 525,
+     "bis_z": 539,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-274/"
+    },
+    {
+     "name": "Riss zum Balkon",
+     "von_z": 539,
+     "bis_z": 550,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-274/"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 550,
+     "bis_z": 555,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-274/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-274/"
+   ],
+   "offen": "Belegt: 21.5.1923, VI, 2 Ringe. Länge geschätzt, ein Kommentar sagt, ein 60 m Seil reicht zum Abseilen. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.piskari.cz/cs/cesta/stara-cesta-274/ (Martinská koruna Stará cesta)"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_MILENCI_STARA_CESTA",
+   "name": "Milenci, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Otto Dietrich, Wilhelm Fiehl, Otto Rülke",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (Sandstein)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Milenci)",
+     "lat": 50.61086,
+     "lon": 16.11373,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Stará cesta Stand 1",
+     "lat": 50.61088,
+     "lon": 16.113738,
+     "z": 550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Stará cesta Stand 2",
+     "lat": 50.6109,
+     "lon": 16.113746,
+     "z": 570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Stará cesta Stand 3",
+     "lat": 50.61092,
+     "lon": 16.113754,
+     "z": 587,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Milenci, Stará cesta",
+     "lat": 50.61094,
+     "lon": 16.113762,
+     "z": 595,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine ins Felsinnere",
+     "von_z": 520,
+     "bis_z": 550,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-2161/"
+    },
+    {
+     "name": "Riss, Kamin und Nische",
+     "von_z": 550,
+     "bis_z": 570,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-2161/"
+    },
+    {
+     "name": "Höhlen und Kamin zum Plateau",
+     "von_z": 570,
+     "bis_z": 587,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-2161/"
+    },
+    {
+     "name": "Gipfelriss",
+     "von_z": 587,
+     "bis_z": 595,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-2161/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-2161/",
+    "https://www.adrspasskeskaly.cz/co-jinde-neuvidite"
+   ],
+   "offen": "Belegt: 18.6.1923, VI, viel Kamin, breiter Riss unter dem ersten Ring schwer zu sichern. Länge geschätzt. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "thecrag Adršpach Milenci Stará cesta VI first ascent 30m Milenecká hora",
+    "Adršpach horolezectví historie Skalní koruna 1923 Kaden Wiessner Král stará cesta Milenci prvovýstup rok"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 75
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_STAROSTOVA_STARA_CESTA",
+   "name": "Starostová, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Otto Dietrich, W. Fiehl, O. Rülke",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIa (Sandstein)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Starostová)",
+     "lat": 50.6121,
+     "lon": 16.1153,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Starostová Stará cesta Stand 1",
+     "lat": 50.61212,
+     "lon": 16.115308,
+     "z": 540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Starostová Stará cesta Stand 2",
+     "lat": 50.61214,
+     "lon": 16.115316,
+     "z": 568,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Starostová Stará cesta Stand 3",
+     "lat": 50.61216,
+     "lon": 16.115324,
+     "z": 580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Starostová, Stará cesta",
+     "lat": 50.61218,
+     "lon": 16.115332,
+     "z": 590,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gang und Riss zur Plattform",
+     "von_z": 525,
+     "bis_z": 540,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-445/"
+    },
+    {
+     "name": "Kamine und breite Spalte",
+     "von_z": 540,
+     "bis_z": 568,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-445/"
+    },
+    {
+     "name": "Pfeiler mit Spreizschritt",
+     "von_z": 568,
+     "bis_z": 580,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-445/"
+    },
+    {
+     "name": "Gipfelriss und Wand",
+     "von_z": 580,
+     "bis_z": 590,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-445/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-445/"
+   ],
+   "offen": "Belegt: 19.6.1923, VIIa, bekannte Klassikerin mit mehreren Ringen. Länge geschätzt. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.piskari.cz/cs/cesta/stara-cesta-445/ (Starostová Stará cesta)"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 65
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_SASKA_HLAVA_STARA_CESTA",
+   "name": "Saská hlava, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Wilhelm Fiehl, J. Unger",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIb (Sandstein)",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Saská hlava)",
+     "lat": 50.6134,
+     "lon": 16.1171,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Saská hlava Stará cesta Stand 1",
+     "lat": 50.61342,
+     "lon": 16.117108,
+     "z": 539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Saská hlava Stará cesta Stand 2",
+     "lat": 50.61344,
+     "lon": 16.117116,
+     "z": 546,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Saská hlava Stará cesta Stand 3",
+     "lat": 50.61346,
+     "lon": 16.117124,
+     "z": 551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saská hlava, Stará cesta",
+     "lat": 50.61348,
+     "lon": 16.117132,
+     "z": 555,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kante, Balkon und enger Kamin",
+     "von_z": 525,
+     "bis_z": 539,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-256/"
+    },
+    {
+     "name": "Wand zur Höhle",
+     "von_z": 539,
+     "bis_z": 546,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-256/"
+    },
+    {
+     "name": "Breiter Riss über das Dach",
+     "von_z": 546,
+     "bis_z": 551,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-256/"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 551,
+     "bis_z": 555,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-256/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-256/"
+   ],
+   "offen": "Belegt: 21.5.1923, VIIb, breiter überhängender Riss. Länge geschätzt. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.piskari.cz/cs/cesta/stara-cesta-256/ (Saská hlava Stará cesta)"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_STAROSTA_STARA_CESTA",
+   "name": "Starosta, Stará cesta",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1928,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hans Schlesinger, H. Jäpelt, W. Feigel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIa (VIIc) (Sandstein)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Starosta)",
+     "lat": 50.6119,
+     "lon": 16.115,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Starosta Stará cesta Stand 1",
+     "lat": 50.61192,
+     "lon": 16.115008,
+     "z": 555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Starosta Stará cesta Stand 2",
+     "lat": 50.61194,
+     "lon": 16.115016,
+     "z": 575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Starosta Stará cesta Stand 3",
+     "lat": 50.61196,
+     "lon": 16.115024,
+     "z": 583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Starosta, Stará cesta",
+     "lat": 50.61198,
+     "lon": 16.115032,
+     "z": 595,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Kamin auf den Pfeiler",
+     "von_z": 525,
+     "bis_z": 555,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-352/"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 555,
+     "bis_z": 575,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-352/"
+    },
+    {
+     "name": "Überhang",
+     "von_z": 575,
+     "bis_z": 583,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 98,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-352/"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 583,
+     "bis_z": 595,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-352/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-352/",
+    "https://www.thecrag.com/en/climbing/czech-republic/adrspach"
+   ],
+   "offen": "Belegt: 30.5.1928, VIIa (VIIc), stellenweise mit Menschenpyramide erstbegangen. 70 m in vier Seillängen laut theCrag. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.piskari.cz/cs/cesta/stara-cesta-352/ (Starosta Stará cesta)",
+    "theses Adršpach naučná stezka věže Starosta Král Štěpánská koruna prvovýstup 1923 stará cesta obtížnost"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 70
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_MILENCI_DLOUHY_KOUT",
+   "name": "Milenci, Dlouhý kout",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (climbing.place)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dlouhý kout (Milenci)",
+     "lat": 50.61086,
+     "lon": 16.11353,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Dlouhý kout Stand 1",
+     "lat": 50.61088,
+     "lon": 16.113538,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Dlouhý kout Stand 2",
+     "lat": 50.6109,
+     "lon": 16.113546,
+     "z": 565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Dlouhý kout Stand 3",
+     "lat": 50.61092,
+     "lon": 16.113554,
+     "z": 575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Milenci Dlouhý kout Stand 4",
+     "lat": 50.61094,
+     "lon": 16.113562,
+     "z": 585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Milenci, Dlouhý kout",
+     "lat": 50.61096,
+     "lon": 16.11357,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin unter den Überhang",
+     "von_z": 520,
+     "bis_z": 545,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451"
+    },
+    {
+     "name": "Riss und Spalte",
+     "von_z": 545,
+     "bis_z": 565,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451"
+    },
+    {
+     "name": "Quergang nach rechts",
+     "von_z": 565,
+     "bis_z": 575,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451"
+    },
+    {
+     "name": "Riss über den Überhang",
+     "von_z": 575,
+     "bis_z": 585,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451"
+    },
+    {
+     "name": "Rinne und Wand",
+     "von_z": 585,
+     "bis_z": 600,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451",
+    "https://www.alpenverein.de/artikel/klettern-in-adersbach_701e38fb-8422-444d-b39b-04154a8500e0"
+   ],
+   "offen": "Belegt: 80 m, VI, lange Verschneidung auf die Milenci. Jahr und Erstbegeher unbekannt, climbing.place nennt K. Hauschke nur als Verfasser des Eintrags. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Dlouhý kout\" Milenci Adršpach prvovýstup popis piskari",
+    "Seite geöffnet: https://climbing.place/climbing/detail/milenci/dlouhy-kout-97451 (Milenci Dlouhý kout)",
+    "\"Dlouhý kout\" Milenci prvovýstup rok autor klasika Ádr kout"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 80
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_GOLIAS_MODRA_SPARA",
+   "name": "Goliáš, Modrá spára",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+/7- (climbing.place)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Modrá spára (Goliáš)",
+     "lat": 50.6115,
+     "lon": 16.116,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goliáš Modrá spára Stand 1",
+     "lat": 50.61152,
+     "lon": 16.116008,
+     "z": 539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goliáš Modrá spára Stand 2",
+     "lat": 50.61154,
+     "lon": 16.116016,
+     "z": 555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goliáš Modrá spára Stand 3",
+     "lat": 50.61156,
+     "lon": 16.116024,
+     "z": 561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Goliáš, Modrá spára",
+     "lat": 50.61158,
+     "lon": 16.116032,
+     "z": 565,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin über den Überhang",
+     "von_z": 525,
+     "bis_z": 539,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 98,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/golias/modra-spara-96982"
+    },
+    {
+     "name": "Riss zur Höhle",
+     "von_z": 539,
+     "bis_z": 555,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/golias/modra-spara-96982"
+    },
+    {
+     "name": "Quergang zum Plateau",
+     "von_z": 555,
+     "bis_z": 561,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/golias/modra-spara-96982"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 561,
+     "bis_z": 565,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/golias/modra-spara-96982"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing.place/climbing/detail/golias/modra-spara-96982",
+    "https://www.alpenverein.de/artikel/klettern-in-adersbach_701e38fb-8422-444d-b39b-04154a8500e0"
+   ],
+   "offen": "Belegt: NO Seite, Kamin über Überhang, Riss mit Ringen, Quergang, Gipfel über den Weg Traverza. Anfang mit viel künstlicher Hilfe. Jahr und Erstbegeher unbekannt. Länge geschätzt. Verlauf nach der Quelle, Lage am Fels und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Modrá spára\" Goliáš Adršpach prvovýstup popis piskari",
+    "Goliáš Adršpach Modrá spára datum prvovýstupu autor Traverza Město věž",
+    "\"Modrá spára\" Goliáš piskari.cz Město Adršpach cesta kruhy stavění klasika"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_KAT_KRVAVA",
+   "name": "Kat, Krvavá",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Karel Hauschke, V. Bruckner",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIc/VIIIa (Sandstein)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Krvavá (Kat)",
+     "lat": 50.6142,
+     "lon": 16.114,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kat Krvavá Stand 1",
+     "lat": 50.61422,
+     "lon": 16.114008,
+     "z": 540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kat, Krvavá",
+     "lat": 50.61424,
+     "lon": 16.114016,
+     "z": 555,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 525,
+     "bis_z": 540,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/czech-republic/adrspach/area/1560639786/guide"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 540,
+     "bis_z": 555,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/czech-republic/adrspach/area/1560639786/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/czech-republic/adrspach/area/1560639786/guide",
+    "https://www.alpenverein.de/artikel/klettern-in-adersbach_701e38fb-8422-444d-b39b-04154a8500e0"
+   ],
+   "offen": "Belegt: Riss am Henker, VIIc/VIIIa, 1960. Aufbau und Länge geschätzt.",
+   "gesucht": [
+    "\"Krvavá spára\" věž Kat Adršpach prvovýstup popis piskari"
+   ],
+   "endet_unter_gipfel": true,
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Král, Stará cesta)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Willi Adam, M. Reichelt, O. Rülke, O. Rotheuler, O. Köstner, R. Köstner, E. Uhlig, W. Bräuer, K. Merkel",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V (Sandstein)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stará cesta (Král)",
+     "lat": 50.6128,
+     "lon": 16.1175,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Král Stará cesta Stand 1",
+     "lat": 50.61282,
+     "lon": 16.117508,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Král, Stará cesta",
+     "lat": 50.61284,
+     "lon": 16.117516,
+     "z": 570,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überschritt in den Kamin",
+     "von_z": 525,
+     "bis_z": 545,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-360/"
+    },
+    {
+     "name": "Kamin unter den Gipfel",
+     "von_z": 545,
+     "bis_z": 570,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-360/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-360/",
+    "https://www.adrspasskeskaly.cz/co-jinde-neuvidite"
+   ],
+   "offen": "Gleiche Linie wie die Stará cesta am Král. theCrag nennt am Lesáček eine leichtere Stará cesta im Grad III, ihr Verlauf ist nicht belegt.",
+   "gesucht": [],
+   "endet_unter_gipfel": true,
+   "laenge_m": 45,
+   "gleich_wie": "MM_NEU_ADERSBACH_KRAL_STARA_CESTA"
+  },
+  {
+   "id": "MM_NEU_ADERSBACH_ABSTIEG",
+   "name": "Abseilen vom Král",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Král",
+     "lat": 50.6128,
+     "lon": 16.1175,
+     "z": 525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle Král Mitte",
+     "lat": 50.61283,
+     "lon": 16.117512,
+     "z": 547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Král",
+     "lat": 50.61284,
+     "lon": 16.117516,
+     "z": 570,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen am Ring",
+     "von_z": 525,
+     "bis_z": 570,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.piskari.cz/cs/cesta/stara-cesta-360/",
+     "abseilen": true,
+     "hoehe_m": 45
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.piskari.cz/cs/cesta/stara-cesta-360/"
+   ],
+   "offen": "Belegt nur, dass am Gipfel ein Abseilring ist. Länge geschätzt.",
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  }
+ ]
+}
