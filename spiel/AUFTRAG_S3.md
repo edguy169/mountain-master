@@ -1,6 +1,6 @@
 # Auftrag S3: Klettern und Körper
 
-Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v7.md`) und das Konzept (`konzept/Konzept_v447.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v7.md`) und das Konzept (`konzept/Konzept_v448.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
 
 S3 läuft in zwei Chats gleichzeitig. Welcher Teil dran ist, steht im Prompt.
 
