@@ -664,7 +664,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 80.1 Kanadische Rockies, Mount Assiniboine (1 Ziele, 4 Einträge)
 
-- [ ] Mount Assiniboine (3618 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ASSINIBOINE.json`
+- [x] Mount Assiniboine (3618 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ASSINIBOINE.json`
 
 ### Stück 81.1 Banff und Bow Valley (3 Ziele, 9 Einträge)
 
