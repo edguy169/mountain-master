@@ -474,7 +474,6 @@
    "gesucht": [
     "Seite geöffnet: https://mountainproject.com/area/105925602/mount-piddington (The Eternity)",
     "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (The Eternity)",
-    "Seite geöffnet: https://www.commonclimber.com/from-yorkshire-to-eternity.html (The Eternity)",
     "\"The Eternity\" Mount Piddington grade 18 classic crack John Ewbank 1967"
    ],
    "laenge_m": 45
@@ -648,9 +647,9 @@
    ],
    "offen": "Belegt: eine Seillänge Riss; 1966 mit etwas technischer Hilfe, frei durch Mike Law (Wikipedia 1973, climbing-history 1974). Damals die schwerste Kletterei Australiens. Seite in der Wand nicht beschrieben. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
    "gesucht": [
-    "Seite geöffnet: https://climbing-history.org/climb/2041 (Janicepts)",
-    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Piddington (Janicepts)",
-    "\"Janicepts\" Mount Piddington climb 1966 Ewbank grade description"
+    "\"Janicepts\" Mount Piddington climb 1966 Ewbank grade description",
+    "thecrag Mount Piddington Blue Mountains routes The Eternity Flake Crack Janicepts Amen Corner description",
+    "Seite abgerufen, keine Angaben zur Route: https://www.thecrag.com/climbing/australia/blue-mountains/mount-piddington/nodes (Janicepts)"
    ],
    "laenge_m": 27
   },
@@ -731,12 +730,12 @@
    "stufe": "B",
    "quellen": [
     "https://www.oocities.org/yosemite/4455/mt_piddington.html",
-    "https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html"
+    "https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html",
+    "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
    ],
    "offen": "Belegt: lange leichte Platte mit vielen Haken, 49 m, in zwei Längen teilbar. Juni 1964, die erste Route am Berg. Eine zweite Quelle nennt Kevin Westren. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
    "gesucht": [
     "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Hocus Pocus)",
-    "Seite geöffnet: https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html (Hocus Pocus)",
     "\"Hocus Pocus\" Mount Piddington Westren Hallstrom 1964 grade 8 slab"
    ],
    "laenge_m": 49
@@ -746,10 +745,10 @@
    "name": "Angular Crack",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": 1964,
-   "jahr_genau": "wahrscheinlich",
+   "jahr": null,
+   "jahr_genau": null,
    "erstbegeher": null,
-   "vor_1963": false,
+   "vor_1963": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "11 (Ewbank)",
@@ -820,10 +819,8 @@
     "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/",
     "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
    ],
-   "offen": "Nur der Name ist belegt. Dazu Grad 11, 25 m, ein loser Block auf zwei Dritteln, 1964 eine der frühen Routen.",
-   "gesucht": [
-    "Seite geöffnet: https://www.commonclimber.com/from-yorkshire-to-eternity.html (Angular Crack)"
-   ],
+   "offen": "Nur der Name ist belegt. Dazu Grad 11, 25 m, ein loser Block auf zwei Dritteln. Jahr und Erstbegeher unbekannt.",
+   "gesucht": [],
    "laenge_m": 25
   },
   {
@@ -1103,7 +1100,6 @@
    "offen": "Belegt: Aufschwung, heikle Querung auf einem Drittel, steile griffige Schlusswand, 30 m, Februar 1965. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
    "gesucht": [
     "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Tombstone Wall)",
-    "Seite geöffnet: https://www.commonclimber.com/tombstone-territory.html (Tombstone Wall)",
     "\"Tombstone Wall\" Mount Piddington first ascent climb commonclimber",
     "\"Tombstone Wall\" Piddo Ewbank first ascent year piton history Blue Mountains"
    ],
@@ -1308,91 +1304,6 @@
    "endet_unter_gipfel": true
   },
   {
-   "id": "MM_NEU_PIDDINGTON_BALLRACE",
-   "name": "Ballrace",
-   "art": "ROUTE",
-   "wichtig": "B",
-   "jahr": 1965,
-   "jahr_genau": "belegt",
-   "erstbegeher": "J. Davis, D. Whitham",
-   "vor_1963": false,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
-   "grad_original": "17 (Ewbank)",
-   "grad_uiaa": "VI",
-   "wert_fels": 6,
-   "wert_eis": 0,
-   "mixed": null,
-   "linie_art": "wand",
-   "wegpunkte": [
-    {
-     "name": "Einstieg Ballrace",
-     "lat": -33.59965,
-     "lon": 150.25736,
-     "z": 1045,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Ballrace Stand 1",
-     "lat": -33.59965,
-     "lon": 150.25746,
-     "z": 1054,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Ballrace Ziel",
-     "lat": -33.59965,
-     "lon": 150.25766,
-     "z": 1072,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Überhängender Einstieg im gelben Fels",
-     "von_z": 1045,
-     "bis_z": 1054,
-     "baustein": "Dach und Überhang",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 100,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://talesofpro.blogspot.com/2019/08/tales-of-pro.html"
-    },
-    {
-     "name": "Wand darüber",
-     "von_z": 1054,
-     "bis_z": 1072,
-     "baustein": "Steile Wand",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://talesofpro.blogspot.com/2019/08/tales-of-pro.html"
-    }
-   ],
-   "stufe": "B",
-   "quellen": [
-    "https://talesofpro.blogspot.com/2019/08/tales-of-pro.html"
-   ],
-   "offen": "Belegt: steiler, überhängender Start durch gelben Fels, 5. März 1965, erste Route Australiens mit Kugellagerringen als Sicherung. Länge und Verlauf darüber nicht beschrieben. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
-   "gesucht": [
-    "Seite geöffnet: https://talesofpro.blogspot.com/2019/08/tales-of-pro.html (Ballrace)",
-    "\"Ballrace\" Wirindi Mt Victoria climb 1965 Davis Whitham Piddington"
-   ],
-   "laenge_m": 30
-  },
-  {
    "id": "MM_NEU_PIDDINGTON_THE_KRAKEN",
    "name": "The Kraken",
    "art": "ROUTE",
@@ -1472,7 +1383,6 @@
    ],
    "offen": "Nur der Name ist belegt. Dazu Grad 21, Janicepts Area, 40 m (ein Eintrag nennt 20 m). Jahr und Erstbegeher unbekannt.",
    "gesucht": [
-    "Seite geöffnet: https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/ (The Kraken)",
     "\"The Kraken\" Mount Piddington grade 21 first ascent",
     "thecrag \"The Kraken\" 21 Mount Piddington Janicepts Area FA description",
     "\"Kraken\" Piddo crack Janicepts area grade 21 Blue Mountains trad first ascent year"
@@ -1641,7 +1551,8 @@
    "stufe": "B",
    "quellen": [
     "https://www.oocities.org/yosemite/4455/mt_piddington.html",
-    "https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html"
+    "https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html",
+    "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
    ],
    "offen": "Gleiche Linie wie Hocus Pocus, die leichteste bekannte Kletterroute am Berg.",
    "gesucht": [],
