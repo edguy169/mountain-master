@@ -1,0 +1,1869 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_QUITARAJU",
+ "name": "Quitaraju",
+ "hoehe": 6036,
+ "lat": -8.89452,
+ "lon": -77.6635,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/quitaraju/150396"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Quitaraju",
+   "lat": -8.89452,
+   "lon": -77.6635,
+   "z": 6036,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Arhuaycocha",
+   "lat": -8.89288,
+   "lon": -77.63464,
+   "z": 4320,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager Alpamayo",
+   "lat": -8.889,
+   "lon": -77.645,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/quitaraju/150396"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Sattel",
+   "lat": -8.8842,
+   "lon": -77.6557,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://jonasspillmann.ch/quitaraju.htm"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel Quitaraju Abasraju",
+   "lat": -8.894,
+   "lon": -77.6725,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://jonasspillmann.ch/quitaraju.htm"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Basislager nach OpenStreetMap, der Rest geschätzt. Das Höhenraster zeigt den Gipfel zu niedrig.",
+ "bemerkung_fehlend": "Wiederholungen und Besteigungen nur des Westgipfels sind nicht eigens aufgenommen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_QUITARAJU_WEST_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": [
+    "Erwin Schneider",
+    "Arnold Awerzger"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D-",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Alpamayo",
+     "lat": -8.889,
+     "lon": -77.645,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -8.8842,
+     "lon": -77.6557,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Gletscherplateau",
+     "lat": -8.888,
+     "lon": -77.6645,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Quitaraju Abasraju",
+     "lat": -8.894,
+     "lon": -77.6725,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfzig Grad Wand",
+     "lat": -8.8947,
+     "lon": -77.67,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -8.8946,
+     "lon": -77.6678,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel West",
+     "lat": -8.8945,
+     "lon": -77.6655,
+     "z": 5980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talanstieg",
+     "von_z": 4320,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Querung zum Plateau",
+     "von_z": 5400,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Aufstieg zum Sattel",
+     "von_z": 5400,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Rampe und Steilwand zum Grat",
+     "von_z": 5500,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 5700,
+     "bis_z": 5830,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Steilstück am Vorgipfel",
+     "von_z": 5830,
+     "bis_z": 5980,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Schneide zum Gipfel",
+     "von_z": 5980,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca",
+    "https://jonasspillmann.ch/quitaraju.htm",
+    "https://summitpost.org/quitaraju/150396"
+   ],
+   "offen": "17. Juli 1936. Vom Hochlager geht es kurz auf etwa 5300 m hinunter. Heute oft wegen Spalten nicht machbar. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://jonasspillmann.ch/quitaraju.htm west ridge",
+    "Seite geöffnet https://summitpost.org/quitaraju/150396 West Ridge",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_QUITARAJU_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, 55 bis 65 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Alpamayo",
+     "lat": -8.889,
+     "lon": -77.645,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -8.8842,
+     "lon": -77.6557,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher unter der Nordwand",
+     "lat": -8.8872,
+     "lon": -77.6598,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Nordwand",
+     "lat": -8.891,
+     "lon": -77.6624,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe in der Nordwand",
+     "lat": -8.8927,
+     "lon": -77.6629,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": -8.8939,
+     "lon": -77.6644,
+     "z": 5990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talanstieg",
+     "von_z": 4320,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Querung des oberen Gletschers",
+     "von_z": 5400,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Schneehang zur Randkluft",
+     "von_z": 5450,
+     "bis_z": 5730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Steileis über der Randkluft",
+     "von_z": 5730,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Rippe zum Westgrat",
+     "von_z": 5900,
+     "bis_z": 5990,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Vorgipfel und Schlussgrat",
+     "von_z": 5990,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/quitaraju/150396",
+    "https://jonasspillmann.ch/quitaraju.htm"
+   ],
+   "offen": "Heute der übliche Weg. Erstbegeher und Jahr nicht belegt, die alte Liste nennt 1964. Begehungen 1977 und 1980 sind berichtet. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/quitaraju/150396 North Face",
+    "Seite geöffnet https://jonasspillmann.ch/quitaraju.htm North face",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description"
+   ]
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (heute über die Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Alpamayo",
+     "lat": -8.889,
+     "lon": -77.645,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -8.8842,
+     "lon": -77.6557,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher unter der Nordwand",
+     "lat": -8.8872,
+     "lon": -77.6598,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Nordwand",
+     "lat": -8.891,
+     "lon": -77.6624,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe in der Nordwand",
+     "lat": -8.8927,
+     "lon": -77.6629,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": -8.8939,
+     "lon": -77.6644,
+     "z": 5990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talanstieg",
+     "von_z": 4320,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Querung des oberen Gletschers",
+     "von_z": 5400,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Schneehang zur Randkluft",
+     "von_z": 5450,
+     "bis_z": 5730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Steileis über der Randkluft",
+     "von_z": 5730,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Rippe zum Westgrat",
+     "von_z": 5900,
+     "bis_z": 5990,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Vorgipfel und Schlussgrat",
+     "von_z": 5990,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/quitaraju/150396",
+    "https://jonasspillmann.ch/quitaraju.htm"
+   ],
+   "offen": "Gleich wie die Nordwand.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/quitaraju/150396 standard route",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal"
+   ],
+   "gleich_wie": "ROUTE_QUITARAJU_NORTH_FACE"
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_ABSTIEG",
+   "name": "Abstieg über die Nordwand mit Abseilen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Alpamayo",
+     "lat": -8.889,
+     "lon": -77.645,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -8.8842,
+     "lon": -77.6557,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück ins Tal",
+     "von_z": 4320,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396"
+    },
+    {
+     "name": "Abseilen über die Nordwand",
+     "von_z": 5400,
+     "bis_z": 6036,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/quitaraju/150396",
+     "abseilen": true,
+     "hoehe_m": 400
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/quitaraju/150396"
+   ],
+   "offen": "Abseilhöhe geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/quitaraju/150396 rappels",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf descent north face",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal",
+    "Quitaraju south face Slovenian route OR southeast ridge first ascent 1970s OR 1980s Alpine Journal Peru"
+   ]
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972",
+   "name": "Nordwand direkt (Franzosen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Philippe Bernadin",
+    "Jean Lescure",
+    "Claudine Lescure",
+    "Alain Sauge"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Alpamayo",
+     "lat": -8.889,
+     "lon": -77.645,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -8.8842,
+     "lon": -77.6557,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordwand Mitte",
+     "lat": -8.8898,
+     "lon": -77.664,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der direkten Linie",
+     "lat": -8.8918,
+     "lon": -77.6638,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg direkt",
+     "lat": -8.8937,
+     "lon": -77.664,
+     "z": 5990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talanstieg",
+     "von_z": 4320,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5400,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju"
+    },
+    {
+     "name": "Untere Wand direkt",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju"
+    },
+    {
+     "name": "Obere Wand direkt",
+     "von_z": 5750,
+     "bis_z": 5990,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 5990,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju",
+    "https://www.mountainproject.com/route/109480644/quitaraju-north-face-direct"
+   ],
+   "offen": "19. Juli, Jahr 1972 aus dem Erscheinungsjahr geschlossen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197346001/South-America-Peru-Cordillera-Blanca-Quitaraju direct north face",
+    "Seite geöffnet https://www.mountainproject.com/route/109480644/quitaraju-north-face-direct North Face Direct",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_NORDOSTWAND",
+   "name": "Nordostwand und Nordostrippe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "erstbegeher": [
+    "José Luis Sasot",
+    "Carles Vallés"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager Alpamayo",
+     "lat": -8.889,
+     "lon": -77.645,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Sattel",
+     "lat": -8.8842,
+     "lon": -77.6557,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostrippe",
+     "lat": -8.8903,
+     "lon": -77.6612,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostrippe Mitte",
+     "lat": -8.8922,
+     "lon": -77.6621,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Kamm Nordost",
+     "lat": -8.8938,
+     "lon": -77.663,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talanstieg",
+     "von_z": 4320,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Gletscher zum Hochlager",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Zum Fuß der Rippe",
+     "von_z": 5400,
+     "bis_z": 5550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Felsrippe",
+     "von_z": 5550,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 5800,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 6000,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca",
+    "https://www.summitpost.org/quitaraju/climbers-log/150396"
+   ],
+   "offen": "Zwei Berichte: Nordostwand (Bericht 1987) und Alleingang über eine Felsrippe links der Nordwand 1998. Ob es dieselbe Linie ist, ist offen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718902/South-America-Peru-Cordillera-Blanca-Notable-Ascents-in-the-Cordillera-Blanca northeast face",
+    "Seite geöffnet https://www.summitpost.org/quitaraju/climbers-log/150396 N/E rib",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal",
+    "Quitaraju south face Slovenian route OR southeast ridge first ascent 1970s OR 1980s Alpine Journal Peru"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_QUITARAJU_SOUTHEAST_FACE_AND_RIDGE",
+   "name": "Ostwand und oberer Südostgrat (Deutsche)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "erstbegeher": [
+    "Klaus Schreckenbach"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne Ost",
+     "lat": -8.895,
+     "lon": -77.645,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostfuß",
+     "lat": -8.8952,
+     "lon": -77.6552,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Mitte",
+     "lat": -8.8956,
+     "lon": -77.6588,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": -8.8963,
+     "lon": -77.661,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": -8.8955,
+     "lon": -77.6623,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talanstieg",
+     "von_z": 4320,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Gletscher zur Ostwand",
+     "von_z": 4850,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 5750,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5900,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/",
+    "https://explorersweb.com/?p=97061"
+   ],
+   "offen": "Fünftägige Überschreitung, Abstieg über den Westgrat. Genannt ist der Leiter. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/ upper southeast ridge 1969",
+    "Seite geöffnet https://explorersweb.com/?p=97061 southeast ridge",
+    "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal",
+    "Quitaraju south face Slovenian route OR southeast ridge first ascent 1970s OR 1980s Alpine Journal Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_SUEDWAND_SLOWENEN_1986",
+   "name": "Südwand links (Slowenen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Slavko Svetičič",
+    "Žarko Trušnovec"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter der Südwand",
+     "lat": -8.908,
+     "lon": -77.6645,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß links",
+     "lat": -8.9006,
+     "lon": -77.666,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand links Mitte",
+     "lat": -8.8977,
+     "lon": -77.6659,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand links",
+     "lat": -8.8956,
+     "lon": -77.66475,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg im Tal",
+     "von_z": 4320,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4750,
+     "bis_z": 5100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Eisflanke",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Gemischte Zone",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5750,
+     "bis_z": 6036,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/",
+    "https://alpinemag.com/?p=60821"
+   ],
+   "offen": "Erste Route der Südwand. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/ south face 1986",
+    "Seite geöffnet https://alpinemag.com/?p=60821 Slovenian route",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal",
+    "Quitaraju south face Slovenian route OR southeast ridge first ascent 1970s OR 1980s Alpine Journal Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_ZENTRALPFEILER_2001",
+   "name": "Zentralpfeiler der Südwand (Bullock und Powell)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Nick Bullock",
+    "Al Powell"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scottish V.5 bis 7, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter der Südwand",
+     "lat": -8.908,
+     "lon": -77.6645,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Zentralpfeilers",
+     "lat": -8.9006,
+     "lon": -77.6638,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Zentralpfeilers",
+     "lat": -8.8977,
+     "lon": -77.66369999999999,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Bucht oben",
+     "lat": -8.8956,
+     "lon": -77.66364999999999,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg im Tal",
+     "von_z": 4320,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4750,
+     "bis_z": 5100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf"
+    },
+    {
+     "name": "Eisbruch und unterer Pfeiler",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf"
+    },
+    {
+     "name": "Schlüsselstelle und Rinnen",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5750,
+     "bis_z": 6036,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-nevado-quitaraju-south-face/",
+    "https://mef.org.uk/expeditions/quitaraju-sw-face"
+   ],
+   "offen": "21. bis 23. Juli 2001, Abstieg über die Nordwand. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2003_files/AJ%202003%2073-78%20Bullock%20Quitaraju.pdf Central Buttress",
+    "Seite geöffnet https://mef.org.uk/expeditions/quitaraju-sw-face Central Buttress",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-nevado-quitaraju-south-face/ Bullock Powell",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal",
+    "Quitaraju south face Slovenian route OR southeast ridge first ascent 1970s OR 1980s Alpine Journal Peru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_QUITARAJU_DREAM_HOUSE_2024",
+   "name": "Dream House (Südsporn und Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "erstbegeher": [
+    "Keisuke Ohkura",
+    "Kazumasa Otsubo",
+    "Yudai Suzuki"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, M6, AI5+, A2, 1240 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4320,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter der Südwand",
+     "lat": -8.908,
+     "lon": -77.6645,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir rechts am Südsporn",
+     "lat": -8.901,
+     "lon": -77.6613,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepilze am Südsporn",
+     "lat": -8.8978,
+     "lon": -77.6616,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Südostgrat",
+     "lat": -8.8962,
+     "lon": -77.6619,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat der Biwaks",
+     "lat": -8.8953,
+     "lon": -77.6628,
+     "z": 5920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Quitaraju",
+     "lat": -8.89452,
+     "lon": -77.6635,
+     "z": 6036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg im Tal",
+     "von_z": 4320,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Gletscher zum Couloir",
+     "von_z": 4750,
+     "bis_z": 5100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Couloir und Mischgelände",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Schneepilze",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 5750,
+     "bis_z": 5920,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 5920,
+     "bis_z": 6036,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/",
+    "https://www.planetmountain.com/en/news/alpinism/japanese-establish-dream-house-nevado-quitaraju-peru.html",
+    "https://alpinemag.com/?p=60821"
+   ],
+   "offen": "25. bis 29. Juni 2024, Abstieg über die Nordwand. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/alpine-education-new-routes-in-peru-and-pakistan/ Dream House",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/japanese-establish-dream-house-nevado-quitaraju-peru.html Dream House",
+    "Seite geöffnet https://alpinemag.com/?p=60821 Dream House",
+    "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal"
+   ],
+   "jahr_genau": "belegt"
+  }
+ ]
+}
