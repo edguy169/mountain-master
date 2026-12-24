@@ -46,3 +46,5 @@
 - **J, 25.12.2026. Satellitenbild nur halb gefüllt, ohne Warnung** (`laden.py` mit `daten.bild`, Picos de Europa, 48 % leer). Es zählt nur, wie wenig Wolken eine Aufnahme hat, nicht wie viel vom Stück sie deckt. Umgangen mit `bild_aufnahmen`. Vorschlag: Aufnahmen nach Abdeckung wählen und ab 5 % leer eine Zeile mit `!`.
 
 - **Kegel an gehobenen Gipfeln (Liste O, 25.12.2026, nicht geändert).** `hoehen_putzen.py`, `spitzen_kappe` ab Zeile 107 legt im ganzen Umkreis einen Kegel mit 58 Grad über die Wand und schüttet sie bei großem Umkreis zu. Vorschlag: höchstens 50 m. Umgehung: Umkreis 45 m setzen.
+- **`grenze.py` Zeile 148 (Liste N, 25.12.2026).** Liegt ein Punkt aus `grenze_punkte` außerhalb der groben Höhen, bricht es mit IndexError ab statt auf `grob_rand` hinzuweisen. Umgehung: `grob_rand` größer setzen.
+- **Vier freie Höhenquellen mit demselben Loch (Liste N).** Am Namcha Barwa zeigen NASA, Copernicus, ASTER und ALOS auf 3 mal 3 km ein Tal statt des Gipfels. `gipfel_heben` zieht dann auch den Nachbargipfel mit hoch. Geholfen haben `luecke_glatt` und `grat_nachformen`.
