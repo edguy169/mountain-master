@@ -1,0 +1,1103 @@
+{
+ "ziel": "OBJ_HIMALAYA_GANESH_HIMAL_GANESH_II",
+ "name": "Ganesh II",
+ "hoehe": 7118,
+ "lat": 28.37917,
+ "lon": 85.05528,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1981 Nordseite",
+   "lat": 28.41622,
+   "lon": 85.07654,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1984 Südwand",
+   "lat": 28.35932,
+   "lon": 85.04154,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1980 Yaru Khola",
+   "lat": 28.36635,
+   "lon": 85.00004,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980"
+  },
+  {
+   "art": "scharte",
+   "name": "Pass Mlang Yun Pa",
+   "lat": 28.368,
+   "lon": 85.058,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ganesh II",
+   "lat": 28.37917,
+   "lon": 85.05528,
+   "z": 7118,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/GAN2"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_GANESH_II_NORTH_RIDGE_1981",
+   "name": "Nordgrat und Nordwand (Erstbesteigung 1981)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "Hermann Warth, Ang Chepal, Nga Temba und Nima Tenzing Sherpa, 16. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Felsband Grad 4 bis 5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Moränenende (3900 m)",
+     "lat": 28.41667,
+     "lon": 85.07639,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5200 m)",
+     "lat": 28.39694,
+     "lon": 85.06806,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5900 m)",
+     "lat": 28.39056,
+     "lon": 85.06167,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6300 m)",
+     "lat": 28.385,
+     "lon": 85.05778,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und unterer Gletscher",
+     "von_z": 3900,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordgrat mit Eistürmen und Wechten",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Grat bis zur Vereinigung mit den Japanern",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordwand mit 70 m hohem Felsband bei 6500 m",
+     "von_z": 6300,
+     "bis_z": 7118,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981",
+    "https://himalayan-database.climbing-history.org/peak/GAN2",
+    "https://en.wikipedia.com/wiki/Ganesh_NW_(Ganesh_II/III)"
+   ],
+   "offen": "Die Quelle nennt Lager 3 an einer Stelle mit 6360 m, an anderer mit 6700 m. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN281302/1981 (Erstbesteigung)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN2 (Fahrten)",
+    "Ganesh II 7118 first ascent 1981 Warth north face southeast ridge west face 1980 claim"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANESH_II_NE_SPUR_1981",
+   "name": "Nordostsporn und Nordwand (Japaner, 16. Oktober 1981)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "N. Kuwahara, J. Nakamura, N. Hase, Tendi und Kirke Sherpa (Leiter Ken Kanazawa)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3900 m)",
+     "lat": 28.41667,
+     "lon": 85.07639,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns (5400 m)",
+     "lat": 28.39444,
+     "lon": 85.07,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt mit den Deutschen (6300 m)",
+     "lat": 28.385,
+     "lon": 85.05778,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 3900,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281301/1981"
+    },
+    {
+     "name": "Sehr gefährlicher Nordostsporn",
+     "von_z": 5400,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordwand mit Felsband",
+     "von_z": 6300,
+     "bis_z": 7118,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN281301/1981",
+    "https://en.wikipedia.com/wiki/Ganesh_NW_(Ganesh_II/III)",
+    "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+   ],
+   "offen": "Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN281301/1981 (Japaner 1981)",
+    "Seite geöffnet https://en.wikipedia.com/wiki/Ganesh_NW_(Ganesh_II/III) (beide Seilschaften)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANESH_II_SOUTH_FACE_1984",
+   "name": "Südwand, Ausstieg über den Westgrat (1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Rick Allen, Nick Kekus, 15. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 28.36028,
+     "lon": 85.04139,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß (5200 m)",
+     "lat": 28.36694,
+     "lon": 85.04972,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsquerung bei 6200 m",
+     "lat": 28.37194,
+     "lon": 85.05472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Westgrat (7050 m)",
+     "lat": 28.3772,
+     "lon": 85.055,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4300,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5200,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+    },
+    {
+     "name": "Felsquerung in die obere Wand",
+     "von_z": 6200,
+     "bis_z": 7050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 7050,
+     "bis_z": 7118,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Variante des polnischen Versuchs 1983. Abstieg durch Abseilen durch die Südwand. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/ (Südwand)",
+    "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Allen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GANESH_II_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südostgrat über Ganesh VI (Versuch 2000)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Japaner unter Hideki Yoshida, 23. Mai",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Südseite (4200 m)",
+     "lat": 28.36444,
+     "lon": 85.03444,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5100 m)",
+     "lat": 28.355,
+     "lon": 85.05306,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 südöstlich Ganesh VI (5900 m)",
+     "lat": 28.35972,
+     "lon": 85.065,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Grat (6700 m)",
+     "lat": 28.37194,
+     "lon": 85.06056,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weiter am Grat (nie begangen)",
+     "lat": 28.37611,
+     "lon": 85.05583,
+     "z": 6766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Eisbruch",
+     "von_z": 4200,
+     "bis_z": 5100,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN200101/2000"
+    },
+    {
+     "name": "Schneeplateau und Hang",
+     "von_z": 5100,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN200101/2000"
+    },
+    {
+     "name": "Felswand und schmaler Grat mit Wechten",
+     "von_z": 5900,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN200101/2000"
+    },
+    {
+     "name": "Schmaler Grat (geschätzt)",
+     "von_z": 6700,
+     "bis_z": 6766,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/GAN2"
+    },
+    {
+     "name": "Gipfelaufbau (geschätzt)",
+     "von_z": 6766,
+     "bis_z": 7118,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/GAN2"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN200101/2000",
+    "https://himalayan-database.climbing-history.org/peak/GAN2",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Der Listenname nennt den Südostgrat als Erstbesteigungsroute. Das stimmt nach den Quellen nicht, die Erstbesteigung ging 1981 über die Nordseite. Umkehr bei etwa 6700 m. Auch die Polen erreichten 1983 aus der Südwand den Südostgrat. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN200101/2000 (2000)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN2/route/SE%20Ridge%20via%20Ganesh%20VI (Südostgrat)",
+    "Ganesh II 7118 first ascent 1981 Warth north face southeast ridge west face 1980 claim"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GANESH_II_WEST_FACE",
+   "name": "Westflanke des Südgrats (Japaner 1980, bis 6750 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Japanisch-nepalesische Expedition unter Yoichiro Arai",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "VI (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Yaru Khola (4050 m)",
+     "lat": 28.36361,
+     "lon": 85.00111,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4700 m)",
+     "lat": 28.37,
+     "lon": 85.03667,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5800 m)",
+     "lat": 28.36944,
+     "lon": 85.05333,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6300 m)",
+     "lat": 28.36694,
+     "lon": 85.05917,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6750 m)",
+     "lat": 28.37472,
+     "lon": 85.05667,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharfer Felsgrat (nie begangen)",
+     "lat": 28.37611,
+     "lon": 85.05583,
+     "z": 6766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Zustieg und Gletscher",
+     "von_z": 4050,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980"
+    },
+    {
+     "name": "Große Felswand",
+     "von_z": 4700,
+     "bis_z": 5800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980"
+    },
+    {
+     "name": "Aufstieg auf den Südgrat",
+     "von_z": 5800,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980"
+    },
+    {
+     "name": "Grat zu einer kleinen Schneespitze",
+     "von_z": 6300,
+     "bis_z": 6750,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980"
+    },
+    {
+     "name": "Messerscharfer Felsgrat",
+     "von_z": 6750,
+     "bis_z": 6766,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980"
+    },
+    {
+     "name": "Gipfelaufbau (geschätzt)",
+     "von_z": 6766,
+     "bis_z": 7118,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/GAN2"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN280101/1980",
+    "https://himalayan-database.climbing-history.org/peak/GAN2"
+   ],
+   "offen": "Die Japaner kamen bis 6750 m. 1981 versuchte eine zweite japanische Expedition dieselbe Seite. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN280101/1980 (1980)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN2/route/W Face-S Ridge (beide Versuche)",
+    "Ganesh II 7118 first ascent 1981 Warth north face southeast ridge west face 1980 claim",
+    "Ganesh II 1980 Japanese Shinshu University expedition west face south ridge Yaru Khola",
+    "Ganesh III 1981 Japanese Shirakabe expedition south ridge attempt AAJ Ganesh II spring 1981"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANESH_II_WEST_RIDGE_1984",
+   "name": "Westgrat durch den Eisbruch (Versuch 1984)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "Gruppe um Ronald Garin (Schweiz)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 (5400 m)",
+     "lat": 28.36194,
+     "lon": 85.05444,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pass Mlang Yun Pa (6200 m)",
+     "lat": 28.36806,
+     "lon": 85.05833,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6400 m)",
+     "lat": 28.37083,
+     "lon": 85.0575,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch zum Pass",
+     "von_z": 5400,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+    },
+    {
+     "name": "Beginn des Grates",
+     "von_z": 6200,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Abbruch Mitte Oktober wegen Stürmen. Koreaner versuchten 1986 dieselbe Route. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Westgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANESH_II_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordseite (Route von 1981)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Route von 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Felsband Grad 4 bis 5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Moränenende (3900 m)",
+     "lat": 28.41667,
+     "lon": 85.07639,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5200 m)",
+     "lat": 28.39694,
+     "lon": 85.06806,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5900 m)",
+     "lat": 28.39056,
+     "lon": 85.06167,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6300 m)",
+     "lat": 28.385,
+     "lon": 85.05778,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und unterer Gletscher",
+     "von_z": 3900,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordgrat mit Eistürmen und Wechten",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Grat bis zur Vereinigung mit den Japanern",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordwand mit 70 m hohem Felsband bei 6500 m",
+     "von_z": 6300,
+     "bis_z": 7118,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Ein üblicher Weg ist nicht belegt. Der Zugang über den Sangje-Gletscher gilt seit 1980 von Nepal aus als geschlossen.",
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Zugang)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_GANESH_II_NORTH_RIDGE_1981"
+  },
+  {
+   "id": "MM_NEU_GANESH_II_ABSTIEG",
+   "name": "Abstieg über die Nordseite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Warth und Sherpas",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager",
+     "lat": 28.41667,
+     "lon": 85.07639,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 28.39694,
+     "lon": 85.06806,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.39056,
+     "lon": 85.06167,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.385,
+     "lon": 85.05778,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ganesh II",
+     "lat": 28.37917,
+     "lon": 85.05528,
+     "z": 7118,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gletscher hinaus",
+     "von_z": 3900,
+     "bis_z": 5200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordgrat zurück",
+     "von_z": 5200,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+    },
+    {
+     "name": "Nordwand und Felsband abseilen (geschätzt)",
+     "von_z": 6300,
+     "bis_z": 7118,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981",
+     "abseilen": true,
+     "hoehe_m": 300
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN281302/1981"
+   ],
+   "offen": "Weg wie im Aufstieg, Einzelheiten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN281302/1981 (Rückweg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
