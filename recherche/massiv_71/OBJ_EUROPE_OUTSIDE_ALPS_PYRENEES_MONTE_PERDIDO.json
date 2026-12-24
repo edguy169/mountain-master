@@ -1,0 +1,1373 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO",
+ "name": "Monte Perdido",
+ "hoehe": 3355,
+ "lat": 42.67556,
+ "lon": 0.03444,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://fr.wikipedia.org/wiki/Mont_Perdu"
+  },
+  {
+   "was": "Espolón de los Esparrets",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refugio de Góriz",
+   "lat": 42.6633,
+   "lon": 0.015,
+   "z": 2195,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Tuquerouye",
+   "lat": 42.6956,
+   "lon": 0.035,
+   "z": 2666,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rando-marche.fr/_f8222_134_escalade-mont-perdu-face-nord-classique"
+  },
+  {
+   "art": "markant",
+   "name": "Balcón de Pineta",
+   "lat": 42.684,
+   "lon": 0.042,
+   "z": 2530,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/"
+  },
+  {
+   "art": "markant",
+   "name": "Ibón Helado",
+   "lat": 42.6783,
+   "lon": 0.0283,
+   "z": 2990,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+  },
+  {
+   "art": "gipfel",
+   "name": "Monte Perdido",
+   "lat": 42.67556,
+   "lon": 0.03444,
+   "z": 3355,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/Mont_Perdu"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_PERDIDO_NORMAL_ROUTE_VIA_LAGO_HELADO",
+   "name": "Normalweg von Góriz über den Ibón Helado",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Wikipedia F), Rinne bis 45 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refugio de Góriz",
+     "lat": 42.6633,
+     "lon": 0.015,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Liegender Kamin",
+     "lat": 42.6674,
+     "lon": 0.023,
+     "z": 2639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ciudad de Piedra",
+     "lat": 42.6685,
+     "lon": 0.0255,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ibón Helado",
+     "lat": 42.6783,
+     "lon": 0.0283,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Escupidera",
+     "lat": 42.6772,
+     "lon": 0.0315,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro del Perdido",
+     "lat": 42.6764,
+     "lon": 0.0342,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Serpentinen über felsige Rücken mit Stellen zum Abstützen",
+     "von_z": 2195,
+     "bis_z": 2639,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Liegender Kamin, Hände nötig",
+     "von_z": 2639,
+     "bis_z": 2660,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    },
+    {
+     "name": "Blockfeld und Ciudad de Piedra zum vereisten See",
+     "von_z": 2660,
+     "bis_z": 2990,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Seitenmoräne zum Fuß der Rinne",
+     "von_z": 2990,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Die Escupidera, steile Rinne mit Schnee oder Geröll, bei Eis sehr gefährlich",
+     "von_z": 3050,
+     "bis_z": 3306,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Von der Schulter wenige Minuten zum Gipfel",
+     "von_z": 3306,
+     "bis_z": 3355,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte Perdido vía normal refugio de Góriz ciudad de piedra lago helado escupidera altitudes descripción",
+    "Seite geöffnet: https://visor.montanasegura.com/ruta/ficha/174 (Góriz bis Gipfel)",
+    "Seite geöffnet: https://aunpasodelacima.com/monte-perdido-desde-goriz/ (Góriz bis Gipfel)",
+    "Seite geöffnet: https://fr.wikipedia.org/wiki/Mont_Perdu (Normalweg, F)"
+   ],
+   "quellen": [
+    "https://visor.montanasegura.com/ruta/ficha/174",
+    "https://aunpasodelacima.com/monte-perdido-desde-goriz/",
+    "https://atrochando.com/ascensiones-a-montanas/monte-perdido/",
+    "https://fr.wikipedia.org/wiki/Mont_Perdu"
+   ],
+   "offen": "Die Erstbesteigung 1802 (Rondo und Laurens mit einem Hirten, dann Ramond) lief von Osten her, nicht über diese Linie. Wer zuerst hier ging, fand sich nicht. Die Liste nennt Bernhard Suter, dafür gibt es keine Quelle. Laut Liste gab es den Weg vor 1963. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MONTE_PERDIDO_NORTH_FACE_GLACIER_ROUTE",
+   "name": "Nordwand, klassischer Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1888,
+   "erstbegeher": "Roger de Monts mit Célestin Passet und François Bernat-Salles",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD, 45 bis 55 Grad, Stellen III+ bis IV, 700 m",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tuquerouye",
+     "lat": 42.6956,
+     "lon": 0.035,
+     "z": 2666,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der ersten Rinne",
+     "lat": 42.6822,
+     "lon": 0.0385,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "lat": 42.68,
+     "lon": 0.0372,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der zweiten Rinne",
+     "lat": 42.6788,
+     "lon": 0.0362,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der zweiten Rinne",
+     "lat": 42.677,
+     "lon": 0.0352,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro del Perdido",
+     "lat": 42.6764,
+     "lon": 0.0342,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Tuquerouye am See vorbei zum Fuß der Wand",
+     "von_z": 2666,
+     "bis_z": 2670,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rando-marche.fr/_f8222_134_escalade-mont-perdu-face-nord-classique"
+    },
+    {
+     "name": "Erste Rinne unter den Seracs, schräg nach links, 45 bis 50 Grad",
+     "von_z": 2670,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/"
+    },
+    {
+     "name": "Querung des unteren Gletschers",
+     "von_z": 2850,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/"
+    },
+    {
+     "name": "Zweite, engere Rinne mit Eis und etwas Fels, Schlüsselstelle",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/"
+    },
+    {
+     "name": "Ausstieg zur Schulter",
+     "von_z": 3200,
+     "bis_z": 3306,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/"
+    },
+    {
+     "name": "Von der Schulter zum Gipfel",
+     "von_z": 3306,
+     "bis_z": 3355,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte Perdido cara norte clásica 1888 Passet de Monts descripción seracs corredor longitud Tuca de Tuqueroya",
+    "Seite geöffnet: https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/ (Cara norte clásica)",
+    "Seite geöffnet: https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/ (Vía Norte Clásica)",
+    "Seite geöffnet: https://fr.wikipedia.org/wiki/Mont_Perdu (Face nord classique)"
+   ],
+   "quellen": [
+    "https://www.lamontanaesmireino.es/cara-norte-de-monte-perdido-3-355m-800m-ad/",
+    "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/",
+    "https://freekguides.es/via-clasica-de-la-norte-del-perdido/",
+    "https://fr.wikipedia.org/wiki/Mont_Perdu"
+   ],
+   "offen": "Die Liste nennt 1812 und Ignacio Álvarez, die Quellen nennen 1888. Heute wird die Stufe zwischen den Gletschern oft rechts umgangen. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_PERDIDO_ESCUPIDERA_ROUTE",
+   "name": "Escupidera Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, bis 45 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Ibón Helado",
+     "lat": 42.6783,
+     "lon": 0.0283,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Escupidera",
+     "lat": 42.6772,
+     "lon": 0.0315,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro del Perdido",
+     "lat": 42.6764,
+     "lon": 0.0342,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seitenmoräne zum Fuß der Rinne",
+     "von_z": 2990,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Die Escupidera, steile Rinne mit Schnee oder Geröll, bei Eis sehr gefährlich",
+     "von_z": 3050,
+     "bis_z": 3306,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Von der Schulter wenige Minuten zum Gipfel",
+     "von_z": 3306,
+     "bis_z": 3355,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte Perdido vía normal refugio de Góriz ciudad de piedra lago helado escupidera altitudes descripción",
+    "Seite geöffnet: https://atrochando.com/ascensiones-a-montanas/monte-perdido/ (Vía Goriz Escupidera)",
+    "Seite geöffnet: https://visor.montanasegura.com/ruta/ficha/174 (Escupidera)"
+   ],
+   "quellen": [
+    "https://atrochando.com/ascensiones-a-montanas/monte-perdido/",
+    "https://visor.montanasegura.com/ruta/ficha/174"
+   ],
+   "offen": "Hier nur das steile Schlussstück ab dem Ibón Helado, der Weg bis dorthin ist der des Normalwegs. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MONTE_PERDIDO_DIRECT_NORTH_FACE",
+   "name": "Nordwand, Direkte durch die Seracs",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Patrick Gabarrou und Fred Vimal, 19. März 1993",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 80 Grad, Mixed IV+, 700 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tuquerouye",
+     "lat": 42.6956,
+     "lon": 0.035,
+     "z": 2666,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Seracwand",
+     "lat": 42.6822,
+     "lon": 0.038,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seracwand",
+     "lat": 42.6802,
+     "lon": 0.0364,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 42.6782,
+     "lon": 0.0352,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Schlusshang",
+     "lat": 42.6766,
+     "lon": 0.0347,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Tuquerouye zum Fuß der Wand",
+     "von_z": 2666,
+     "bis_z": 2670,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    },
+    {
+     "name": "Steiler Aufschwung zum unteren Gletscher",
+     "von_z": 2670,
+     "bis_z": 2850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    },
+    {
+     "name": "Durch die frühere Seracwand, bis 80 Grad",
+     "von_z": 2850,
+     "bis_z": 2950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    },
+    {
+     "name": "Obere Wand mit Mixedstellen bis IV+",
+     "von_z": 2950,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3200,
+     "bis_z": 3355,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mont Perdu directe face nord 1993 nouvelle voie Monte Perdido north face Alpine Journal Pyrenees first ascent",
+    "Gabarrou Vimal mars 1993 Mont Perdu face nord directe des séracs nouvelle voie",
+    "Seite geöffnet: https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/ (Vía Directa de los seracs)"
+   ],
+   "quellen": [
+    "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/",
+    "https://www.pyrenees-pireneus.com/Histoire/Pyreneisme/quelques-dates-du-pyreneisme.php",
+    "https://www.pyrenees-passion.info/pyreneisme/grandes-dates-pyreneisme/"
+   ],
+   "offen": "Die Seracwand ist inzwischen verschwunden. Wo genau die Stellen liegen, beschreibt keine gelesene Quelle, die Abschnitte sind geschätzt. Eine noch direktere Linie von 2006 (Elorza, Oteiza, Andrés, 750 m, V+ und M6) ist nicht eingetragen, weil ihr Verlauf nicht beschrieben ist. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO_ESPOLON_DE_ESPARRETS",
+   "name": "Espolón de los Esparrets",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Jean und Pierre Ravier, 13. und 14. August 1973",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, V, eine Platte V+, 800 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak unter dem Espolón",
+     "lat": 42.6825,
+     "lon": 0.0445,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegskamin",
+     "lat": 42.681,
+     "lon": 0.044,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselplatte",
+     "lat": 42.6798,
+     "lon": 0.0428,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat mit Türmen",
+     "lat": 42.6788,
+     "lon": 0.0415,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espalda de Esparrets",
+     "lat": 42.6778,
+     "lon": 0.0405,
+     "z": 3077,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem höchsten Punkt",
+     "lat": 42.6767,
+     "lon": 0.0386,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Stufen bis III+",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    },
+    {
+     "name": "Brüchiger Kamin links vom Sporn",
+     "von_z": 2700,
+     "bis_z": 2780,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    },
+    {
+     "name": "Längen III und IV senkrecht",
+     "von_z": 2780,
+     "bis_z": 2840,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    },
+    {
+     "name": "Schlüssellänge, Platte V+ mit luftigem Stand",
+     "von_z": 2840,
+     "bis_z": 2880,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    },
+    {
+     "name": "Enger Riss und folgende Stände",
+     "von_z": 2880,
+     "bis_z": 2980,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    },
+    {
+     "name": "Grat mit Nadeln und Türmen, Ausstiegskamin",
+     "von_z": 2980,
+     "bis_z": 3077,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    },
+    {
+     "name": "Weiter zum Gipfel",
+     "von_z": 3077,
+     "bis_z": 3355,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte Perdido espolón de Esparrets Ravier primera ascensión escalada Balcón de Pineta corredor de Esparrets descripción",
+    "Seite geöffnet: https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html (Espolón Esparrets)",
+    "Seite geöffnet: https://fr.wikipedia.org/wiki/Mont_Perdu (Éperon des Esparrets)"
+   ],
+   "quellen": [
+    "https://www.silenciomineral.com/2009/05/espolon-esparrets-al-monte-perdido.html",
+    "https://fr.wikipedia.org/wiki/Mont_Perdu",
+    "https://www.destinoclimbing.com/aragon/escalada-en-ordesa/"
+   ],
+   "offen": "Neu gegenüber der Liste. silenciomineral nennt auch Jacques und Paul Ravier. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO_CORREDOR_DE_ESPARRETS",
+   "name": "Corredor de Esparrets",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "45 Grad im Mittel, bis 50, 700 m, davon 350 m Rinne",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Balcón de Pineta",
+     "lat": 42.684,
+     "lon": 0.042,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Rinne",
+     "lat": 42.6776,
+     "lon": 0.043,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne",
+     "lat": 42.6762,
+     "lon": 0.04,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat Ost",
+     "lat": 42.6757,
+     "lon": 0.037,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Balcón zum Fuß der Rinne",
+     "von_z": 2530,
+     "bis_z": 2750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    },
+    {
+     "name": "Lange Rinne links vom Espolón",
+     "von_z": 2750,
+     "bis_z": 3100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    },
+    {
+     "name": "Endgrat mit leichten Mixedstellen",
+     "von_z": 3100,
+     "bis_z": 3355,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Monte Perdido espolón de Esparrets Ravier primera ascensión escalada Balcón de Pineta corredor de Esparrets descripción",
+    "corredor de Esparrets Monte Perdido primera ascensión reseña 45º canal este",
+    "Couloir des Esparrets Mont Perdu première ascension couloir est Pineta",
+    "Seite geöffnet: https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/ (Corredor de Esparrets)"
+   ],
+   "quellen": [
+    "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
+   ],
+   "offen": "Neu gegenüber der Liste. Jahr und Erstbegeher fanden sich nicht. Wegen der Ostlage früh sehr gefährdet. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO_LEICHTESTER_WEG",
+   "name": "Normalweg (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD (Wikipedia F), Rinne bis 45 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refugio de Góriz",
+     "lat": 42.6633,
+     "lon": 0.015,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Liegender Kamin",
+     "lat": 42.6674,
+     "lon": 0.023,
+     "z": 2639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ciudad de Piedra",
+     "lat": 42.6685,
+     "lon": 0.0255,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ibón Helado",
+     "lat": 42.6783,
+     "lon": 0.0283,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Escupidera",
+     "lat": 42.6772,
+     "lon": 0.0315,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro del Perdido",
+     "lat": 42.6764,
+     "lon": 0.0342,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Serpentinen über felsige Rücken mit Stellen zum Abstützen",
+     "von_z": 2195,
+     "bis_z": 2639,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Liegender Kamin, Hände nötig",
+     "von_z": 2639,
+     "bis_z": 2660,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    },
+    {
+     "name": "Blockfeld und Ciudad de Piedra zum vereisten See",
+     "von_z": 2660,
+     "bis_z": 2990,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Seitenmoräne zum Fuß der Rinne",
+     "von_z": 2990,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Die Escupidera, steile Rinne mit Schnee oder Geröll, bei Eis sehr gefährlich",
+     "von_z": 3050,
+     "bis_z": 3306,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Von der Schulter wenige Minuten zum Gipfel",
+     "von_z": 3306,
+     "bis_z": 3355,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte Perdido vía normal refugio de Góriz ciudad de piedra lago helado escupidera altitudes descripción",
+    "Seite geöffnet: https://visor.montanasegura.com/ruta/ficha/174 (Góriz bis Gipfel)"
+   ],
+   "quellen": [
+    "https://visor.montanasegura.com/ruta/ficha/174",
+    "https://atrochando.com/ascensiones-a-montanas/monte-perdido/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MONTE_PERDIDO_NORMAL_ROUTE_VIA_LAGO_HELADO"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO_ABSTIEG",
+   "name": "Abstieg nach Góriz",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "wie der Aufstieg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refugio de Góriz",
+     "lat": 42.6633,
+     "lon": 0.015,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Liegender Kamin",
+     "lat": 42.6674,
+     "lon": 0.023,
+     "z": 2639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ciudad de Piedra",
+     "lat": 42.6685,
+     "lon": 0.0255,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ibón Helado",
+     "lat": 42.6783,
+     "lon": 0.0283,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Escupidera",
+     "lat": 42.6772,
+     "lon": 0.0315,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro del Perdido",
+     "lat": 42.6764,
+     "lon": 0.0342,
+     "z": 3306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Perdido",
+     "lat": 42.67556,
+     "lon": 0.03444,
+     "z": 3355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Serpentinen über felsige Rücken mit Stellen zum Abstützen",
+     "von_z": 2195,
+     "bis_z": 2639,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Liegender Kamin, Hände nötig",
+     "von_z": 2639,
+     "bis_z": 2660,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    },
+    {
+     "name": "Blockfeld und Ciudad de Piedra zum vereisten See",
+     "von_z": 2660,
+     "bis_z": 2990,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Seitenmoräne zum Fuß der Rinne",
+     "von_z": 2990,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Die Escupidera, steile Rinne mit Schnee oder Geröll, bei Eis sehr gefährlich",
+     "von_z": 3050,
+     "bis_z": 3306,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://visor.montanasegura.com/ruta/ficha/174"
+    },
+    {
+     "name": "Von der Schulter wenige Minuten zum Gipfel",
+     "von_z": 3306,
+     "bis_z": 3355,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet: https://visor.montanasegura.com/ruta/ficha/174 (Rückweg)",
+    "Seite geöffnet: https://aunpasodelacima.com/monte-perdido-desde-goriz/ (Abstieg)"
+   ],
+   "quellen": [
+    "https://visor.montanasegura.com/ruta/ficha/174",
+    "https://aunpasodelacima.com/monte-perdido-desde-goriz/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hinunter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MONTE_PERDIDO_NORMAL_ROUTE_VIA_LAGO_HELADO"
+  }
+ ]
+}
