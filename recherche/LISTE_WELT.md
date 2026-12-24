@@ -397,7 +397,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 141.1 Lofoten (2 Ziele, 7 Einträge)
 
 - [x] Presten (590 m), 4, `recherche/massiv_110/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_PRESTEN.json`
-- [ ] Svolværgeita (569 m), 3, `recherche/massiv_110/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_SVOLV_RGEITA.json`
+- [x] Svolværgeita (569 m), 3, `recherche/massiv_110/OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_SVOLV_RGEITA.json`
 
 ### Stück 148.1 Lyngen Alps (1 Ziele, 5 Einträge)
 

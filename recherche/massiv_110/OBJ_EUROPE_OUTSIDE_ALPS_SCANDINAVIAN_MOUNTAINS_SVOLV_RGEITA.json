@@ -1,0 +1,699 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_SVOLV_RGEITA",
+ "name": "Svolværgeita",
+ "hoehe": 355,
+ "lat": 68.24623,
+ "lon": 14.58847,
+ "gestein": [
+  {
+   "was": "Felsturm",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/svolv-rgeita/152871"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Storhorn",
+   "lat": 68.2463,
+   "lon": 14.5884,
+   "z": 355,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakbook.org/peakbook-element/855/no/Svolv%C3%A6rgeita.html"
+  },
+  {
+   "art": "markant",
+   "name": "Lillehorn",
+   "lat": 68.2463,
+   "lon": 14.5885,
+   "z": 353,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Svolv%C3%A6rgeita"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen den Hörnern",
+   "lat": 68.2463,
+   "lon": 14.5883,
+   "z": 349,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz bei der Schule",
+   "lat": 68.244,
+   "lon": 14.583,
+   "z": 28,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/v/106850907"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SVOLVRGEITA_NORMALRUTA",
+   "name": "1910-Ruta (Normalruta)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1910,
+   "erstbegeher": "Ferdinand Schjelderup, Alf Bonnevie Bryn, Carl Wilhelm Rubenson",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "N4+ (ukclimbing.com), 5.6 (mountainproject.com)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz bei der Schule",
+     "lat": 68.244,
+     "lon": 14.583,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg 1910-Ruta",
+     "lat": 68.2466,
+     "lon": 14.5887,
+     "z": 307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Schulter",
+     "lat": 68.2465,
+     "lon": 14.5886,
+     "z": 327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand um die Kante",
+     "lat": 68.2464,
+     "lon": 14.5882,
+     "z": 337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den Hörnern",
+     "lat": 68.2463,
+     "lon": 14.5883,
+     "z": 349,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Storhorn",
+     "lat": 68.2463,
+     "lon": 14.5884,
+     "z": 355,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sherpatreppe und Pfad zum Einstieg",
+     "von_z": 28,
+     "bis_z": 307,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106850907"
+    },
+    {
+     "name": "Rinne, Flake und griffige Kaminrille",
+     "von_z": 307,
+     "bis_z": 327,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    },
+    {
+     "name": "Rubenson-Quergang",
+     "von_z": 327,
+     "bis_z": 337,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    },
+    {
+     "name": "Tiefe Rille in die Scharte",
+     "von_z": 337,
+     "bis_z": 349,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    },
+    {
+     "name": "Querung und Westkante auf das Storhorn",
+     "von_z": 349,
+     "bis_z": 355,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Svolv%C3%A6rgeita",
+    "https://www.ukclimbing.com/logbook/c.php?i=50431",
+    "https://www.mountainproject.com/v/106850907"
+   ],
+   "offen": "1. August 1910, 3 Seillängen, 56 m. Vom Storhorn springt man üblicherweise zum Lillehorn. Gipfelhöhe 355 m (peakbook.org); die 569 m der Liste sind der Berg Fløya dahinter. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Svolværgeita normalruta beskrivelse Storhorn Lillehorn 1910 Schjelderup Rubenson Bryn traversering nordveggen taulengder",
+    "Svolværgeita normal route description pitches jump between horns grade",
+    "Svolvær Geita first ascent 1910 Rubenson traverse original route history rappel anchor 41 m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SVOLVRGEITA_VESTPILLAREN",
+   "name": "Vestpillaren",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz bei der Schule",
+     "lat": 68.244,
+     "lon": 14.583,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandfuß West",
+     "lat": 68.2462,
+     "lon": 14.5877,
+     "z": 270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Westpfeiler",
+     "lat": 68.2462,
+     "lon": 14.588,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Storhorn",
+     "lat": 68.2463,
+     "lon": 14.5884,
+     "z": 355,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter die Westseite",
+     "von_z": 28,
+     "bis_z": 270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106850907"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 270,
+     "bis_z": 320,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/svolv-rgeita/152871"
+    },
+    {
+     "name": "Oberer Pfeiler zum Storhorn",
+     "von_z": 320,
+     "bis_z": 355,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/svolv-rgeita/152871"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/svolv-rgeita/152871",
+    "https://en.wikipedia.org/wiki/Svolv%C3%A6rgeita"
+   ],
+   "offen": "Keine Quelle zu dieser Route gefunden. Die 1916 aus der Routenliste sind nicht belegt. Verlauf und Schwierigkeit geschätzt. Gipfelhöhe 355 m (peakbook.org); die 569 m der Liste sind der Berg Fløya dahinter. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Svolværgeita Vestpillaren 1916 førstebestigning rute grad klatring",
+    "Svolvaergeita West Pillar route description The Goat Svolvær pitches first ascent",
+    "Svolværgeita vestpillaren 1916 klatret første gang vestveggen Geita historie",
+    "Svolværgeita ny rute 1916 Geita vestsiden pilaren Norsk Fjeldsport klatrehistorie Svolvær",
+    "Svolvaergeita climbing history 1916 second route west side early Norwegian climbers Goat pillar"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_SVOLVAERGEITA_HIGHWAY_TO_HEAVEN",
+   "name": "Highway to Heaven",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Ed Webster, Odd-Roar Wiik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "N7/A2 (ukclimbing.com), 6c+ (27crags.com)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz bei der Schule",
+     "lat": 68.244,
+     "lon": 14.583,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wiese unter der hellen Wandspur",
+     "lat": 68.246,
+     "lon": 14.5876,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz am Fuß der Rissspur",
+     "lat": 68.2461,
+     "lon": 14.5879,
+     "z": 275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Stand rechts in der Wand",
+     "lat": 68.2462,
+     "lon": 14.5881,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Storhorn",
+     "lat": 68.2463,
+     "lon": 14.5884,
+     "z": 355,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter die Vorderseite",
+     "von_z": 28,
+     "bis_z": 245,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106850907"
+    },
+    {
+     "name": "Steiles Gras und Farn",
+     "von_z": 245,
+     "bis_z": 275,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=369233"
+    },
+    {
+     "name": "Ernste Riss-Länge mit hohlem Flake",
+     "von_z": 275,
+     "bis_z": 320,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=369233"
+    },
+    {
+     "name": "Glatte Stelle und überhängender Riss nach rechts",
+     "von_z": 320,
+     "bis_z": 355,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=369233"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=369233",
+    "https://27crags.com/crags/svolvrgeita/routes/highway-to-heaven-305205",
+    "https://en.wikipedia.org/wiki/Svolv%C3%A6rgeita"
+   ],
+   "offen": "12. August 1991 nach zwei Tagen Putzen, 3 Seillängen, 110 m, Stellen mit Zughilfe. Gipfelhöhe 355 m (peakbook.org); die 569 m der Liste sind der Berg Fløya dahinter. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "\"Highway to Heaven\" Svolværgeita 1991 first ascent route grade",
+    "Highway to Heaven Svolværgeita klatrerute 1991 førstebestigning Lofoten rensing redningstjenesten",
+    "Svolvaergeita The Goat new route 1991 cleaning controversy front face pale stripe first ascent climbers"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SVOLV_RGEITA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (1910-Ruta)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1910,
+   "erstbegeher": "Ferdinand Schjelderup, Alf Bonnevie Bryn, Carl Wilhelm Rubenson",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "N4+ (ukclimbing.com)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz bei der Schule",
+     "lat": 68.244,
+     "lon": 14.583,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg 1910-Ruta",
+     "lat": 68.2466,
+     "lon": 14.5887,
+     "z": 307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Schulter",
+     "lat": 68.2465,
+     "lon": 14.5886,
+     "z": 327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand um die Kante",
+     "lat": 68.2464,
+     "lon": 14.5882,
+     "z": 337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den Hörnern",
+     "lat": 68.2463,
+     "lon": 14.5883,
+     "z": 349,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Storhorn",
+     "lat": 68.2463,
+     "lon": 14.5884,
+     "z": 355,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sherpatreppe und Pfad zum Einstieg",
+     "von_z": 28,
+     "bis_z": 307,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106850907"
+    },
+    {
+     "name": "Rinne, Flake und griffige Kaminrille",
+     "von_z": 307,
+     "bis_z": 327,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    },
+    {
+     "name": "Rubenson-Quergang",
+     "von_z": 327,
+     "bis_z": 337,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    },
+    {
+     "name": "Tiefe Rille in die Scharte",
+     "von_z": 337,
+     "bis_z": 349,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    },
+    {
+     "name": "Querung und Westkante auf das Storhorn",
+     "von_z": 349,
+     "bis_z": 355,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=50431"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=50431",
+    "https://en.wikipedia.org/wiki/Svolv%C3%A6rgeita"
+   ],
+   "offen": "Die 1910-Ruta ist der übliche Weg nach oben. Gipfelhöhe 355 m (peakbook.org); die 569 m der Liste sind der Berg Fløya dahinter. Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SVOLVRGEITA_NORMALRUTA"
+  },
+  {
+   "id": "MM_NEU_SVOLV_RGEITA_ABSTIEG",
+   "name": "Abstieg durch Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz bei der Schule",
+     "lat": 68.244,
+     "lon": 14.583,
+     "z": 28,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter der Abseilpiste",
+     "lat": 68.2466,
+     "lon": 14.5886,
+     "z": 314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Storhorn",
+     "lat": 68.2463,
+     "lon": 14.5884,
+     "z": 355,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Sherpatreppe",
+     "von_z": 28,
+     "bis_z": 314,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106850907"
+    },
+    {
+     "name": "Abseilen vom obersten Stand",
+     "von_z": 314,
+     "bis_z": 355,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/pt/escalando/norway/lofoten/area/14231917/nodes",
+     "abseilen": true,
+     "hoehe_m": 41
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/pt/escalando/norway/lofoten/area/14231917/nodes",
+    "https://www.mountainproject.com/v/106850907"
+   ],
+   "offen": "Abseilen vom obersten Stand (41 m), dann zu Fuß ins Tal. Gipfelhöhe 355 m (peakbook.org); die 569 m der Liste sind der Berg Fløya dahinter. Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Gipfelhöhe 355 m statt 569 m der Liste (das ist der Berg Fløya). Nicht aufgenommen, weil keine große Wand: Forsida (1947, Høyer, Krane), Baksida (1928, Bommen, Lyche), Rapellruta, Vegetarianeren, Angel Wings."
+}
