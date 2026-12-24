@@ -599,3 +599,46 @@ SUCHEN_2 = {
 for _r in NEU:
     for _q in SUCHEN_2.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_3 = {
+ "Ready to Go": [
+  "Seite geöffnet: https://www.mountainproject.com/route/114450000/ready-to-go (Ready to Go)"
+ ],
+ "Dark Star": [
+  "Dark Star El Capitan Bridwell Groaz route pitches",
+  "\"Dark Star\" El Capitan Chinese Water Torture East Buttress 1999 A5",
+  "Giovanni Groaz Jim Bridwell Dark Star El Capitan nuova via"
+ ],
+ "Quo Vadis": [
+  "Quo Vadis El Capitan route pitches 2002",
+  "\"Quo Vadis\" El Capitan first ascent aid route West Buttress",
+  "American Alpine Journal Quo Vadis Yosemite El Capitan new route Slovenian"
+ ],
+ "Highway to Hell": [
+  "Highway to Hell El Capitan aid route pitches",
+  "\"Highway to Hell\" El Capitan 1998 first ascent southeast face",
+  "American Alpine Journal Highway to Hell Yosemite El Capitan 1998 new route"
+ ],
+ "Reach for the Sky": [
+  "Reach for the Sky El Capitan route pitches 1989",
+  "\"Reach for the Sky\" El Capitan first ascent aid southwest face"
+ ],
+ "Mr. Midwest": [
+  "Mr. Midwest El Capitan free route pitches description",
+  "Mr. Midwest route El Capitan 1985 aid first ascent left of West Face"
+ ],
+ "Mirage": [
+  "Mirage El Capitan 1976 route pitches El Cap Gully",
+  "Mirage El Cap aid route trip report West Buttress Lurking Fear"
+ ],
+ "Never Never Land": [
+  "Never Never Land El Capitan route pitches topo",
+  "Never Never Land El Cap trip report solo Muir Salathe"
+ ],
+ "Wings of Steel": [
+  "Wings of Steel El Capitan second ascent Ammon McNeely line description",
+  "Wings of Steel Jensen Smith Aquarian Wall Great Slab route location"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_3.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
