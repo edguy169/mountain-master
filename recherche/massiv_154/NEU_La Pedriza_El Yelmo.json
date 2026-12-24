@@ -1,0 +1,921 @@
+{
+ "ziel": "NEU_La Pedriza_El Yelmo",
+ "name": "El Yelmo",
+ "hoehe": 1717,
+ "lat": 40.75798,
+ "lon": -3.87091,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://api.camptocamp.org/routes/383180"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "El Yelmo",
+   "lat": 40.7587,
+   "lon": -3.87078,
+   "z": 1717,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://api.camptocamp.org/waypoints/144003",
+   "bemerkung": "Lage aus Quelle und Höhenraster abgeschätzt, das Raster glättet die Kuppe."
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südwand",
+   "lat": 40.7576,
+   "lon": -3.87085,
+   "z": 1600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://api.camptocamp.org/routes/1816880"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütte in der Wand. Zugang von Manzanares el Real oder Canto Cochino.",
+ "bemerkung_fehlend": "Laut camptocamp gibt es mehr als 100 Routen auf allen Seiten. Erfasst sind die sechs dort beschriebenen, weitere Quellen waren nicht zu öffnen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_EL_YELMO_VALENTINA",
+   "name": "Valentina (mit Variante Super Valentina)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": [
+    "Ultano Kindelán",
+    "Pablo Martínez del Río"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3c (PD)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Valentina (mit Variante Super Valentina)",
+     "lat": 40.75815,
+     "lon": -3.8714,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Valentina (mit Variante Super Valentina)",
+     "lat": 40.75845,
+     "lon": -3.87109,
+     "z": 1658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelausstieg Valentina (mit Variante Super Valentina)",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung am Westteil der Südwand",
+     "von_z": 1600,
+     "bis_z": 1640,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/383180"
+    },
+    {
+     "name": "Westkante zum Gipfel",
+     "von_z": 1640,
+     "bis_z": 1717,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/383180"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://api.camptocamp.org/routes/383180"
+   ],
+   "offen": "Die Variante Super Valentina (etwa 5a, mit Bohrhaken) zieht vom ersten Stand über die geneigte Wand. Ihr Jahr ist nicht belegt. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/383180 Valentina (mit Variante Super Valentina)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_KINDELAN",
+   "name": "Kindelan",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": [
+    "Ultano Kindelán und Gefährten"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4a (PD+)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Kindelan",
+     "lat": 40.75815,
+     "lon": -3.8703,
+     "z": 1575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Kindelan",
+     "lat": 40.75845,
+     "lon": -3.87054,
+     "z": 1646,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelausstieg Kindelan",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang zum Kamin, Stand auf einem Block",
+     "von_z": 1575,
+     "bis_z": 1610,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/191005"
+    },
+    {
+     "name": "Kamin mit Zug im III. Grad, Variante IV darüber",
+     "von_z": 1610,
+     "bis_z": 1645,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/191005"
+    },
+    {
+     "name": "Leichter Fels zum Ostgrat und zum großen alten Baum",
+     "von_z": 1645,
+     "bis_z": 1680,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/191005"
+    },
+    {
+     "name": "Querung, Stufe und Gelände zum Gipfel",
+     "von_z": 1680,
+     "bis_z": 1717,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/191005"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/191005"
+   ],
+   "offen": "Länge laut Quelle etwa 190 m, keine Haken. Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/191005 Kindelan"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_WALQUIRIA",
+   "name": "Walquiria",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": [
+    "José Celestino",
+    "Pepe González"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5b (D)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Walquiria",
+     "lat": 40.75815,
+     "lon": -3.8705,
+     "z": 1577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Walquiria",
+     "lat": 40.75845,
+     "lon": -3.87064,
+     "z": 1647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelausstieg Walquiria",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Links vom Felsturm mit Riss und Bohrhaken",
+     "von_z": 1577,
+     "bis_z": 1630,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/144006"
+    },
+    {
+     "name": "Querung nach links in die Verschneidung, über den Querriss zum Band",
+     "von_z": 1630,
+     "bis_z": 1685,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/144006"
+    },
+    {
+     "name": "Leichter Übergang zum Baum und Gipfel",
+     "von_z": 1685,
+     "bis_z": 1717,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/144006"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/144006"
+   ],
+   "offen": "Länge laut Quelle 200 m Schwierigkeiten, eine Begehung 2015 nennt 140 m. Wikipedia führt eine Route La Vikinga y la Valkiria von 1966 bis 1967, ob das dieselbe ist, ist offen.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/144006 Walquiria"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_GUIRLES_CAMPOS",
+   "name": "Guirles-Campos",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": [
+    "Luis Campos",
+    "Daniel Guirles"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (D+)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Guirles-Campos",
+     "lat": 40.75815,
+     "lon": -3.87095,
+     "z": 1587,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Guirles-Campos",
+     "lat": 40.75845,
+     "lon": -3.87087,
+     "z": 1652,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelausstieg Guirles-Campos",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwerste Seillänge, Reibung",
+     "von_z": 1587,
+     "bis_z": 1617,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487207"
+    },
+    {
+     "name": "Drei Seillängen zur Nische mit dem Baum",
+     "von_z": 1617,
+     "bis_z": 1672,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487207"
+    },
+    {
+     "name": "Rechts aufwärts",
+     "von_z": 1672,
+     "bis_z": 1702,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487207"
+    },
+    {
+     "name": "Ausstieg ohne Haken",
+     "von_z": 1702,
+     "bis_z": 1717,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487207"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/487207"
+   ],
+   "offen": "Länge laut Quelle 130 m, 6 Seillängen. 6b frei oder 6a mit Hakenhilfe. Lage in der Südwand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/487207 Guirles-Campos"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_YAN_SAN_PO",
+   "name": "Yan San Po",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": [
+    "Luis González",
+    "Eugenio Hevia"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a (TD-)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Yan San Po",
+     "lat": 40.75815,
+     "lon": -3.8707,
+     "z": 1580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Yan San Po",
+     "lat": 40.75845,
+     "lon": -3.87074,
+     "z": 1648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelausstieg Yan San Po",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung nach links auf schrägem Band",
+     "von_z": 1580,
+     "bis_z": 1590,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487202"
+    },
+    {
+     "name": "Zwei heikle Züge",
+     "von_z": 1590,
+     "bis_z": 1610,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487202"
+    },
+    {
+     "name": "Schräg links und gerade hinauf",
+     "von_z": 1610,
+     "bis_z": 1665,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487202"
+    },
+    {
+     "name": "Ausgesetzte Stufe, dann flacher",
+     "von_z": 1665,
+     "bis_z": 1695,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487202"
+    },
+    {
+     "name": "Schräger Kaminriss am Überhang nach rechts",
+     "von_z": 1695,
+     "bis_z": 1717,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/487202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://api.camptocamp.org/routes/487202"
+   ],
+   "offen": "Länge laut Quelle 150 m, erstbegangen am 22. April 1980. Die Richtung in der zweiten Seillänge ist in den Sprachfassungen widersprüchlich. Wandseite nicht genannt, Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/487202 Yan San Po"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_IGNATIUS",
+   "name": "Via Ignatius",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": [
+    "Pablo London",
+    "Keko García",
+    "Luis Escobar",
+    "Tino Núñez"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5c (AD)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Via Ignatius",
+     "lat": 40.75815,
+     "lon": -3.87115,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Via Ignatius",
+     "lat": 40.75845,
+     "lon": -3.87096,
+     "z": 1658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelausstieg Via Ignatius",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechte erste Seillänge",
+     "von_z": 1600,
+     "bis_z": 1610,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/498138"
+    },
+    {
+     "name": "Reibungsplatten mit weiten Hakenabständen",
+     "von_z": 1610,
+     "bis_z": 1670,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/498138"
+    },
+    {
+     "name": "Platte zum toten Baum",
+     "von_z": 1670,
+     "bis_z": 1690,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/498138"
+    },
+    {
+     "name": "Zwischen Blöcken zum Gipfel",
+     "von_z": 1690,
+     "bis_z": 1717,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/498138"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://api.camptocamp.org/routes/498138"
+   ],
+   "offen": "1992 eingerichtet, die Genannten sind als Einrichter belegt. Länge laut Quelle 120 m. Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/498138 Via Ignatius"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostseite und Gipfelkamin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "T4",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand vom Collado de la Encina",
+     "lat": 40.757,
+     "lon": -3.8708,
+     "z": 1561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Kamin Ostseite",
+     "lat": 40.75855,
+     "lon": -3.8701,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel über die Platten",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unter der Südwand nach Osten ausholen",
+     "von_z": 1561,
+     "bis_z": 1660,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/1816880"
+    },
+    {
+     "name": "Platten und schmaler Kamin",
+     "von_z": 1660,
+     "bis_z": 1705,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/1816880"
+    },
+    {
+     "name": "Platten nach rechts zum Gipfel",
+     "von_z": 1705,
+     "bis_z": 1717,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/1816880"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://api.camptocamp.org/routes/1816880",
+    "https://api.camptocamp.org/waypoints/144003"
+   ],
+   "offen": "Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/1816880 Cordel de la Pedriza Gipfelanstieg"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_EL_YELMO_ABSTIEG",
+   "name": "Abstieg durch den Gipfelkamin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "T4",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand vom Collado de la Encina",
+     "lat": 40.757,
+     "lon": -3.8708,
+     "z": 1561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Kamin Ostseite",
+     "lat": 40.75855,
+     "lon": -3.8701,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel über die Platten",
+     "lat": 40.7587,
+     "lon": -3.87078,
+     "z": 1717,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unter der Südwand nach Osten ausholen",
+     "von_z": 1561,
+     "bis_z": 1660,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/1816880"
+    },
+    {
+     "name": "Platten und schmaler Kamin",
+     "von_z": 1660,
+     "bis_z": 1705,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/1816880"
+    },
+    {
+     "name": "Platten nach rechts zum Gipfel",
+     "von_z": 1705,
+     "bis_z": 1717,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://api.camptocamp.org/routes/1816880"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://api.camptocamp.org/routes/1816880",
+    "https://api.camptocamp.org/waypoints/144003"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg. Alternativ über die Valentina abklettern oder abseilen.",
+   "gesucht": [
+    "Seite geöffnet https://api.camptocamp.org/routes/1816880 Cordel de la Pedriza Gipfelanstieg"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_EL_YELMO_LEICHTESTER_WEG"
+  }
+ ]
+}
