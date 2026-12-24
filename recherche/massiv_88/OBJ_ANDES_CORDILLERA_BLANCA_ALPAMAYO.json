@@ -1,0 +1,2284 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_ALPAMAYO",
+ "name": "Alpamayo",
+ "hoehe": 5947,
+ "lat": -8.87917,
+ "lon": -77.65333,
+ "gestein": [
+  {
+   "was": "Unterer Nordgrat",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Laguna Arhuaycocha",
+   "lat": -8.89288,
+   "lon": -77.63464,
+   "z": 4312,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenlager",
+   "lat": -8.8905,
+   "lon": -77.64832,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/alpamayo/150466"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager im Sattel",
+   "lat": -8.88398,
+   "lon": -77.65546,
+   "z": 5450,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Quitaraju",
+   "lat": -8.88398,
+   "lon": -77.65546,
+   "z": 5450,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Nordseite",
+   "lat": -8.86347,
+   "lon": -77.67998,
+   "z": 4511,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Nordsattel",
+   "lat": -8.8702,
+   "lon": -77.6545,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Alpamayo",
+   "lat": -8.87917,
+   "lon": -77.65333,
+   "z": 5947,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/alpamayo/150466"
+  }
+ ],
+ "bemerkung_orte": "Lager nach OpenStreetMap und SummitPost. Das Höhenraster zeigt den spitzen Gipfel deutlich zu niedrig.",
+ "bemerkung_fehlend": "Nicht aufgenommen: Hispano-Chilena 1998 (nur ein Eintrag im Gipfelbuch), Weg der Basken und Franzosen links vom Ferrari (Erstbegeher und Jahr unbekannt).",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_ALPAMAYO_SOUTHWEST_FACE_FRENCH_DIRECT",
+   "name": "Südwestwand, Ferrari Route (French Direct)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": [
+    "Casimiro Ferrari",
+    "Danilo Borgonovo",
+    "Pino Negri",
+    "Sandro Liati",
+    "Angelo Zoia",
+    "Pinuccio Castelnuovo"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+/TD, 50 bis 65 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "lat": -8.88678,
+     "lon": -77.6534,
+     "z": 5306,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefster Punkt der Randkluft",
+     "lat": -8.8809,
+     "lon": -77.6543,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkte Rinne",
+     "lat": -8.8801,
+     "lon": -77.65385,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Steilstück zum Sattel mit kurzen Eisstufen",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Querung unter die Wand",
+     "von_z": 5450,
+     "bis_z": 5560,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/french-direct/341002"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5560,
+     "bis_z": 5590,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/french-direct/341002"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5590,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/french-direct/341002"
+    },
+    {
+     "name": "Rinne zum Gipfel",
+     "von_z": 5700,
+     "bis_z": 5947,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/french-direct/341002"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-other-information/",
+    "https://summitpost.org/french-direct/341002",
+    "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+   ],
+   "offen": "Laut AAJ (Forschung von Gómez Bohórquez) ist die French Direct die echte Ferrari Route, Explorersweb nennt sie eine eigene Linie. Die Zuschreibung an Connolly und Barker 1980 ist laut AAJ falsch. Der untere Teil brach 1995 ein. Lage geschätzt.",
+   "gesucht": [
+    "Alpamayo southwest face Ferrari route 1975 Italian Ragni first ascent couloir description",
+    "Alpamayo French Direct route southwest face first ascent 1983 couloir grade",
+    "Alpamayo pared suroeste canaleta central ruta francesa directa primera ascensión 1980 Ferrari"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE",
+   "name": "Südwestwand, mittlere Rinne (Canal Central)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": [
+    "R. Renaud",
+    "J. Gálvez",
+    "Antonio Gómez Bohórquez"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D-, 70 Grad, 650 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "lat": -8.88678,
+     "lon": -77.6534,
+     "z": 5306,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Randkluft links",
+     "lat": -8.8805,
+     "lon": -77.6549,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne",
+     "lat": -8.8798,
+     "lon": -77.65437,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat links vom höchsten Punkt",
+     "lat": -8.87915,
+     "lon": -77.65365,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Steilstück zum Sattel mit kurzen Eisstufen",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Querung unter die Wand",
+     "von_z": 5450,
+     "bis_z": 5550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5550,
+     "bis_z": 5570,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 5570,
+     "bis_z": 5850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Steilste Seillänge",
+     "von_z": 5850,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5900,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-other-information/",
+    "https://summitpost.org/ferrari-route-on-alpamayo/156382",
+    "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/261/pdf/pyrenaica_261_66.pdf"
+   ],
+   "offen": "Oft fälschlich Ferrari Route genannt. 1983 auch mit der Kundin Susana (Nachname nicht genannt). Möglicherweise schon 1979 von R. Riedl und R. Pöltner begangen. Lage in der Wand geschätzt. 2003 tötete ein Eissturz in der Wand 8 Menschen.",
+   "gesucht": [
+    "Alpamayo southwest face Ferrari route 1975 Italian Ragni first ascent couloir description",
+    "Alpamayo pared suroeste canaleta central ruta francesa directa primera ascensión 1980 Ferrari",
+    "Seite geöffnet https://summitpost.org/ferrari-route-on-alpamayo/156382 Canal Central (dort Ferrari Route genannt)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (mittlere Rinne)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": [
+    "R. Renaud",
+    "J. Gálvez",
+    "Antonio Gómez Bohórquez"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D-, 70 Grad, 650 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "lat": -8.88678,
+     "lon": -77.6534,
+     "z": 5306,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Randkluft links",
+     "lat": -8.8805,
+     "lon": -77.6549,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Rinne",
+     "lat": -8.8798,
+     "lon": -77.65437,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat links vom höchsten Punkt",
+     "lat": -8.87915,
+     "lon": -77.65365,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Steilstück zum Sattel mit kurzen Eisstufen",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Querung unter die Wand",
+     "von_z": 5450,
+     "bis_z": 5550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5550,
+     "bis_z": 5570,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 5570,
+     "bis_z": 5850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Steilste Seillänge",
+     "von_z": 5850,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5900,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+   ],
+   "offen": "Gleich wie die mittlere Rinne. Oft durch Wächten gesperrt, dann wird die French Direct gewählt.",
+   "gesucht": [
+    "Alpamayo southwest face Ferrari route 1975 Italian Ragni first ascent couloir description",
+    "Alpamayo pared suroeste canaleta central ruta francesa directa primera ascensión 1980 Ferrari"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_ALPAMAYO_SOUTHWEST_FACE_CENTRAL_COULOIR_FERRARI_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_ABSTIEG",
+   "name": "Abstieg durch Abseilen über die Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "etwa 10 Abseilstellen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "lat": -8.88678,
+     "lon": -77.6534,
+     "z": 5306,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Randkluft unter der Wand",
+     "lat": -8.8809,
+     "lon": -77.6543,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Steilstück zum Sattel mit kurzen Eisstufen",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Querung unter die Wand",
+     "von_z": 5450,
+     "bis_z": 5550,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/french-direct/341002"
+    },
+    {
+     "name": "Abseilen über die Wand",
+     "von_z": 5550,
+     "bis_z": 5947,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/french-direct/341002",
+     "abseilen": true,
+     "hoehe_m": 397
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/french-direct/341002"
+   ],
+   "offen": "Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Alpamayo pared suroeste canaleta central ruta francesa directa primera ascensión 1980 Ferrari"
+   ]
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY",
+   "name": "Sensations of History, Rinne rechts vom Ferrari",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": [
+    "Josep Escruela",
+    "Tino Tain"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 95 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "lat": -8.88678,
+     "lon": -77.6534,
+     "z": 5306,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Randkluft unter der neuen Rinne",
+     "lat": -8.8808,
+     "lon": -77.65445,
+     "z": 5558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senkrechte Rinne",
+     "lat": -8.87995,
+     "lon": -77.65398,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Grat",
+     "lat": -8.87925,
+     "lon": -77.65345,
+     "z": 5910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Steilstück zum Sattel mit kurzen Eisstufen",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Querung unter die Wand",
+     "von_z": 5450,
+     "bis_z": 5558,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329601"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5558,
+     "bis_z": 5590,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329601"
+    },
+    {
+     "name": "Senkrechte Eisrinne",
+     "von_z": 5590,
+     "bis_z": 5910,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329601"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5910,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200329601"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200329601",
+    "https://alpinist.com/?p=56043"
+   ],
+   "offen": "8. August 2002. Höhenverteilung und Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALPAMAYO_NORTH_RIDGE_ORIGINAL_ROUTE",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": [
+    "Dave Bathgate",
+    "Roy Smith"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherrand Nordseite",
+     "lat": -8.866,
+     "lon": -77.672,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Westgrat",
+     "lat": -8.8755,
+     "lon": -77.662,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": -8.8702,
+     "lon": -77.6545,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen am Nordgrat",
+     "lat": -8.8733,
+     "lon": -77.6543,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Südostseite",
+     "lat": -8.8755,
+     "lon": -77.6536,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -8.8773,
+     "lon": -77.6537,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": -8.8784,
+     "lon": -77.6537,
+     "z": 5890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Gletscherbruch zum Plateau",
+     "von_z": 4800,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Zum Nordsattel",
+     "von_z": 5200,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Granitfelsen",
+     "von_z": 5300,
+     "bis_z": 5450,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Querung unter den Wächten",
+     "von_z": 5450,
+     "bis_z": 5550,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Steiler Eisgrat",
+     "von_z": 5550,
+     "bis_z": 5890,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Gipfelspitze",
+     "von_z": 5890,
+     "bis_z": 5947,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf",
+    "https://publications.americanalpineclub.org/articles/12196738600",
+    "https://publications.americanalpineclub.org/articles/12196942002"
+   ],
+   "offen": "9. Juli 1966, viele Fixseile. 1951 nur bis zum Nordgipfel. 1968 Zustieg auch von Nordosten durch die Quebrada Tayapampa. Felswert und Linie geschätzt.",
+   "gesucht": [
+    "Alpamayo north ridge first ascent 1957 Huber Knauss Sennhofer route German",
+    "Alpamayo cara sur directa 1975 arista norte 1966 primera ascensión rutas historia",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf Nordgrat 1966"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_NORDWESTWAND_WESTGRAT_1966",
+   "name": "Nordwestwand und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": [
+    "M. Steinbeis",
+    "P. Gessner"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherrand Nordseite",
+     "lat": -8.866,
+     "lon": -77.672,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Westgrat",
+     "lat": -8.8755,
+     "lon": -77.662,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordsattel",
+     "lat": -8.8702,
+     "lon": -77.6545,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand",
+     "lat": -8.8752,
+     "lon": -77.6552,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -8.8788,
+     "lon": -77.6552,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Gletscherbruch zum Plateau",
+     "von_z": 4800,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Zum Nordsattel",
+     "von_z": 5200,
+     "bis_z": 5300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196738700"
+    },
+    {
+     "name": "Schräge Querung der Nordwestwand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196738700"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5700,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196738700"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196738700",
+    "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+   ],
+   "offen": "20. Juli 1966. Vom Fuß des Nordgrats schräg zum Westgrat, etwa 250 m unter dem Gipfel. Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat, Weg der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": [
+    "Günter Hauser",
+    "Bernhard Huhn",
+    "Frieder Knauß",
+    "Horst Wiedmann"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherrand Nordseite",
+     "lat": -8.866,
+     "lon": -77.672,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Westgrat",
+     "lat": -8.8755,
+     "lon": -77.662,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": -8.8828,
+     "lon": -77.6544,
+     "z": 5540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": -8.8818,
+     "lon": -77.654,
+     "z": 5680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": -8.8804,
+     "lon": -77.65365,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Gletscherbruch zum Plateau",
+     "von_z": 4800,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%2018-28%20Amatt%20Alpamayo.pdf"
+    },
+    {
+     "name": "Plateau zum Sattel",
+     "von_z": 5200,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 5450,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo",
+    "https://publications.americanalpineclub.org/articles/12195810800"
+   ],
+   "offen": "20. Juni 1957 von Norden durch die Quebrada de los Cedros. Eine Quelle nennt stattdessen den Nordgrat, Alpine Journal und Andeshandbook den Südgrat. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Alpamayo arista sur 1957 Hauser Wiedmann primera ascensión glaciar norte",
+    "Alpamayo north ridge first ascent 1957 Huber Knauss Sennhofer route German",
+    "Alpamayo cara sur directa 1975 arista norte 1966 primera ascensión rutas historia"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_OSTGRAT_1969",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": [
+    "H. Schmidt",
+    "W. Weinzierl"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.8845,
+     "lon": -77.65,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Ostgrat",
+     "lat": -8.88,
+     "lon": -77.6492,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": -8.8796,
+     "lon": -77.6515,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+    },
+    {
+     "name": "Südgletscher zum Sattel",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5450,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+   ],
+   "offen": "Die Quelle nennt 1968 und den 26. Juni 1969, Jahr daher unsicher. Abstieg über die Südostwand. Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_NORDOSTWAND_1970",
+   "name": "Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": [
+    "J. Jolly",
+    "J. Stanton"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basis Quebrada Tayapampa",
+     "lat": -8.866,
+     "lon": -77.642,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": -8.8745,
+     "lon": -77.649,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand",
+     "lat": -8.8778,
+     "lon": -77.6517,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4700,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197139702"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 5300,
+     "bis_z": 5947,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197139702",
+    "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+   ],
+   "offen": "6. Juli 1970, Abstieg über den Nordgrat. Das AAJ nennt Nordwand. Werte und Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ALPAMAYO_KRANJ_SUEDOSTWAND_1979",
+   "name": "Südostwand, Kranj Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "65 bis 70 Grad, Stellen 80 Grad, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": -8.883,
+     "lon": -77.6467,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand",
+     "lat": -8.881,
+     "lon": -77.6503,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südostwand",
+     "lat": -8.8797,
+     "lon": -77.6524,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/additions-corrections/150466"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5000,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/additions-corrections/150466"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 5150,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/additions-corrections/150466"
+    },
+    {
+     "name": "Steiler Ausstieg",
+     "von_z": 5750,
+     "bis_z": 5947,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/additions-corrections/150466"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/alpamayo/additions-corrections/150466"
+   ],
+   "offen": "4. und 5. Juni 1979, Jugoslawen, Namen nicht genannt. Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ALPAMAYO_SOUTH_FACE_DIRECT",
+   "name": "Südwand direkt",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -8.8826,
+     "lon": -77.6528,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand",
+     "lat": -8.8808,
+     "lon": -77.653,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 5500,
+     "bis_z": 5540,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5540,
+     "bis_z": 5947,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/alpamayo/150466",
+    "https://andeshandbook.org/en/montanismo/cerro/46/Alpamayo"
+   ],
+   "offen": "Keine Quelle zu dieser Route gefunden. Jahr aus dem alten Datensatz, Linie und Werte geschätzt, die Quellen belegen nur den Zustieg.",
+   "gesucht": [
+    "Alpamayo south face direct 1975 new route AAJ Cordillera Blanca",
+    "Alpamayo cara sur vía directa 1975 expedición primera ascensión pared sur",
+    "Alpamayo cara sur directa 1975 arista norte 1966 primera ascensión rutas historia"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_ALPAMAYO_FAR_LEFT_SOUTHWEST_FACE_TO_WEST_RIDGE",
+   "name": "Südwestwand ganz links zum Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Laguna Arhuaycocha",
+     "lat": -8.89288,
+     "lon": -77.63464,
+     "z": 4312,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moränenlager",
+     "lat": -8.8905,
+     "lon": -77.64832,
+     "z": 5000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "lat": -8.88678,
+     "lon": -77.6534,
+     "z": 5306,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hochlager im Sattel",
+     "lat": -8.88398,
+     "lon": -77.65546,
+     "z": 5450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Linker Wandfuß",
+     "lat": -8.88,
+     "lon": -77.6555,
+     "z": 5540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": -8.879,
+     "lon": -77.6551,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Alpamayo",
+     "lat": -8.87917,
+     "lon": -77.65333,
+     "z": 5947,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Moränenlager",
+     "von_z": 4312,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Gletscher unter dem Sattel",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alpamayo/150466"
+    },
+    {
+     "name": "Steilstück zum Sattel mit kurzen Eisstufen",
+     "von_z": 5250,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ferrari-route-on-alpamayo/156382"
+    },
+    {
+     "name": "Querung unter die Wand",
+     "von_z": 5450,
+     "bis_z": 5540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001"
+    },
+    {
+     "name": "Linker Teil der Wand",
+     "von_z": 5540,
+     "bis_z": 5720,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5720,
+     "bis_z": 5947,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198218001",
+    "https://publications.americanalpineclub.org/articles/12198057802",
+    "https://summitpost.org/alpamayo/150466"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden, der zweite AAJ Bericht ist hier gesperrt. Valeruz soll die niedrigere linke Seite der Wand mit Ski abgefahren sein. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Alpamayo west ridge far left southwest face new route AAJ Kitaraju Loyaqjirka",
+    "Alpamayo 1979 new route left side southwest face to west ridge climbers",
+    "Alpamayo west ridge from southwest face far left variant ski Valeruz route AAJ 1980 1981"
+   ]
+  }
+ ]
+}
