@@ -1,0 +1,999 @@
+{
+ "ziel": "OBJ_HIMALAYA_SRINGI_HIMAL_CHAMAR",
+ "name": "Chamar",
+ "hoehe": 7165,
+ "lat": 28.55528,
+ "lon": 84.94361,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 2000 am Sarpu-Gletscher",
+   "lat": 28.56297,
+   "lon": 84.98984,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 1953",
+   "lat": 28.56581,
+   "lon": 84.98346,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5 1953",
+   "lat": 28.55727,
+   "lon": 84.94946,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1983",
+   "lat": 28.53027,
+   "lon": 85.00246,
+   "z": 4150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südgipfel Shringi",
+   "lat": 28.545,
+   "lon": 84.9458,
+   "z": 7161,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/CHMR"
+  },
+  {
+   "art": "gipfel",
+   "name": "Chamar",
+   "lat": 28.55528,
+   "lon": 84.94361,
+   "z": 7165,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chamar_(mountain)"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CHAMAR_NORTHEAST_FIRST_ASCENT_ROUTE",
+   "name": "Nordostgrat (Erstbesteigung 1953)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "Maurice Bishop und Namgyal Sherpa, 5. Juni (Neuseeland-Expedition unter Athol Roberts)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Stufenschlagen, kein Grad veröffentlicht",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 halb oben auf dem Gletscher (4900 m)",
+     "lat": 28.56583,
+     "lon": 84.98306,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5180 m)",
+     "lat": 28.56694,
+     "lon": 84.97583,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5800 m)",
+     "lat": 28.56306,
+     "lon": 84.96167,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6250 m)",
+     "lat": 28.56139,
+     "lon": 84.95417,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 auf dem Gipfelgrat (6700 m)",
+     "lat": 28.5575,
+     "lon": 84.94917,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chamar",
+     "lat": 28.55528,
+     "lon": 84.94361,
+     "z": 7165,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Gletscherstufen",
+     "von_z": 5180,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Hang zum Grat",
+     "von_z": 5800,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 6250,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Großer Eiswulst, Eiswellen und Wechten",
+     "von_z": 6700,
+     "bis_z": 7165,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953",
+    "https://himalayan-database.climbing-history.org/peak/CHMN",
+    "https://en.wikipedia.org/wiki/Chamar_(mountain)",
+    "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf"
+   ],
+   "offen": "Am 7. Juni Gipfel durch die zweite Gruppe (Gardner, McCallum, Nima). Höhe von Lager 4 aus der Datenbank. Lage aller Lager am Höhenraster geschätzt. Nepal erkannte die Besteigung damals nicht an (keine Genehmigung).",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953 (Lager und Verlauf)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/CHMN (Besteigungen)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chamar_(mountain) (Nordostgrat)",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf (frühere Fahrten)",
+    "Chamar 7165 m Sringi Himal first ascent 1953 New Zealand northeast route; south ridge attempts"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHAMAR_NE_RIDGE_JAPAN_1983",
+   "name": "Nordostgrat, japanischer Versuch bis 7000 m (1983)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Japanisch-nepalesische Expedition der Universität Keio unter Yoshiharu Miyashiro, 23. Mai",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "Eis WI2 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4150 m)",
+     "lat": 28.53,
+     "lon": 85.0025,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4900 m)",
+     "lat": 28.56444,
+     "lon": 84.98222,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.5675,
+     "lon": 84.96417,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6400 m)",
+     "lat": 28.56278,
+     "lon": 84.95389,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (7000 m)",
+     "lat": 28.55667,
+     "lon": 84.94639,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Gletscherzunge",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983"
+    },
+    {
+     "name": "Gletscher und Hänge zum Grat",
+     "von_z": 4900,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5700,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983"
+    },
+    {
+     "name": "Grat mit tiefem Schnee",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983",
+    "https://himalayan-database.climbing-history.org/peak/CHMN"
+   ],
+   "offen": "Abbruch bei 7000 m wegen tiefem Schnee. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/CHMN83101/1983 (1983)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/CHMN/route/NE Ridge (1983)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHAMAR_EAST_SIDE_2000",
+   "name": "Ostseite mit Rinne, britischer Versuch bis 5900 m (2000)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Britische Expedition unter Anthony Barton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Sarpu-Gletscher (4600 m)",
+     "lat": 28.56278,
+     "lon": 84.98944,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager (4900 m)",
+     "lat": 28.56583,
+     "lon": 84.98306,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager 1 (5500 m)",
+     "lat": 28.56472,
+     "lon": 84.97,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager 2 (5650 m)",
+     "lat": 28.56306,
+     "lon": 84.965,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt in der Rinne (5900 m)",
+     "lat": 28.5575,
+     "lon": 84.95444,
+     "z": 5900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll über dem Gletscher",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 4900,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf"
+    },
+    {
+     "name": "Gletscher an den Nordrand",
+     "von_z": 5500,
+     "bis_z": 5650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf"
+    },
+    {
+     "name": "Rinne unter Steinschlag",
+     "von_z": 5650,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf",
+    "https://himalayan-database.climbing-history.org/expedition/CHMN00301/2000"
+   ],
+   "offen": "Abbruch wegen Steinschlag. Briten 1994 gingen dieselbe Seite an und kehrten bei 5500 m wegen Seracs und Schnee um. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-00-24.pdf (2000)",
+    "Chamar Shringi Himal south ridge attempt 1983 OR 2000 expedition Shringi 7161 linking ridge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHAMAR_SOUTH_RIDGE_SHRINGI_LINK",
+   "name": "Südgrat, Verbindung zum Südgipfel (nie begangen)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Niemand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Unbekannt",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf 4600 m",
+     "lat": 28.50472,
+     "lon": 84.94639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat (6200 m)",
+     "lat": 28.53806,
+     "lon": 84.93917,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel Shringi (7161 m)",
+     "lat": 28.545,
+     "lon": 84.9458,
+     "z": 7161,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den Gipfeln",
+     "lat": 28.54861,
+     "lon": 84.94583,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chamar",
+     "lat": 28.55528,
+     "lon": 84.94361,
+     "z": 7165,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat von Südwesten",
+     "von_z": 4600,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMR24301/2024"
+    },
+    {
+     "name": "Aufbau des Südgipfels",
+     "von_z": 6200,
+     "bis_z": 7161,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=100175"
+    },
+    {
+     "name": "Abstieg in die Scharte (runter)",
+     "von_z": 7161,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/CHMR"
+    },
+    {
+     "name": "Verbindungsgrat zum Hauptgipfel",
+     "von_z": 6900,
+     "bis_z": 7165,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/CHMR"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/CHMR",
+    "https://himalayan-database.climbing-history.org/expedition/CHMR24301/2024",
+    "https://explorersweb.com/?p=100175"
+   ],
+   "offen": "Die Verbindung wurde nach den gelesenen Quellen nie begangen. Der Südgipfel Shringi (7161 m) gilt als unbestiegen. Hinter dem Südgipfel geht es kurz runter. Vollständig geschätzt, der Südgipfel liegt im Raster bei nur 7068 m.",
+   "gesucht": [
+    "Chamar Shringi Himal south ridge attempt 1983 OR 2000 expedition Shringi 7161 linking ridge",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/CHMR (Südgipfel)",
+    "Seite geöffnet https://explorersweb.com/?p=100175 (Versuch am Südgipfel)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CHAMAR_SOUTH_SUMMIT_SW_RIDGE_2024",
+   "name": "Südwestgrat zum Südgipfel, Versuch Kobusch bis 4600 m (2024)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2024,
+   "erstbegeher": "Jost Kobusch, Nico Scheidtweiler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (3200 m)",
+     "lat": 28.48833,
+     "lon": 84.92889,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenstufe (3900 m)",
+     "lat": 28.49778,
+     "lon": 84.93944,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4600 m)",
+     "lat": 28.50306,
+     "lon": 84.94222,
+     "z": 4600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Hänge aus dem Tal",
+     "von_z": 3200,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMR24301/2024"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "von_z": 3900,
+     "bis_z": 4600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMR24301/2024"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/CHMR24301/2024",
+    "https://explorersweb.com/?p=100175"
+   ],
+   "offen": "Nur Basislager (3200 m), Lager (4600 m) und Name der Route sind belegt. Die Datenbank nennt ein Gipfeldatum, führt aber keinen Gipfelerfolg.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/CHMR24301/2024 (2024)",
+    "Shringi Himal 2024 German expedition southwest ridge Chamar first ascent attempt October 2024"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHAMAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostgrat (Route von 1953)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Route von 1953",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 halb oben auf dem Gletscher (4900 m)",
+     "lat": 28.56583,
+     "lon": 84.98306,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5180 m)",
+     "lat": 28.56694,
+     "lon": 84.97583,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5800 m)",
+     "lat": 28.56306,
+     "lon": 84.96167,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6250 m)",
+     "lat": 28.56139,
+     "lon": 84.95417,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 auf dem Gipfelgrat (6700 m)",
+     "lat": 28.5575,
+     "lon": 84.94917,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chamar",
+     "lat": 28.55528,
+     "lon": 84.94361,
+     "z": 7165,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Gletscherstufen",
+     "von_z": 5180,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Hang zum Grat",
+     "von_z": 5800,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 6250,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Großer Eiswulst, Eiswellen und Wechten",
+     "von_z": 6700,
+     "bis_z": 7165,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953",
+    "https://en.wikipedia.org/wiki/Chamar_(mountain)"
+   ],
+   "offen": "Die einzige Route, die den Gipfel erreicht hat.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chamar_(mountain) (Besteigungen)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_CHAMAR_NORTHEAST_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHAMAR_ABSTIEG",
+   "name": "Abstieg über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Neuseeländer 1953",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1",
+     "lat": 28.56583,
+     "lon": 84.98306,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.56694,
+     "lon": 84.97583,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.56306,
+     "lon": 84.96167,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5",
+     "lat": 28.5575,
+     "lon": 84.94917,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chamar",
+     "lat": 28.55528,
+     "lon": 84.94361,
+     "z": 7165,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 4900,
+     "bis_z": 5180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Gletscherstufen, sieben Stunden bei offenem Eis",
+     "von_z": 5180,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Grat zurück",
+     "von_z": 5800,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+    },
+    {
+     "name": "Eiswulst abseilen (geschätzt)",
+     "von_z": 6700,
+     "bis_z": 7165,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953",
+     "abseilen": true,
+     "hoehe_m": 80
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953"
+   ],
+   "offen": "Die Gefahren beim Rückweg stehen in der Quelle, Lagen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953 (Rückweg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

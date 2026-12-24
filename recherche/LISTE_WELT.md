@@ -1203,7 +1203,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 238.1 Ganesh und Sringi (6 Ziele, 12 Einträge)
 
 - [x] Yangra (7422 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_YANGRA.json`
-- [ ] Chamar (7165 m), 2, `recherche/massiv_240/OBJ_HIMALAYA_SRINGI_HIMAL_CHAMAR.json`
+- [x] Chamar (7165 m), 2, `recherche/massiv_240/OBJ_HIMALAYA_SRINGI_HIMAL_CHAMAR.json`
 - [ ] Ganesh II (7118 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_GANESH_II.json`
 - [ ] Pabil (7104 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_PABIL.json`
 - [ ] Salasungo (7043 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_SALASUNGO.json`
