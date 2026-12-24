@@ -309,8 +309,8 @@ def bau_einheit(nr,e,nur_routen=False):
             q['nu']=w['nu']+1
             for k in ('g','lab','X','Y','steil'):q[k]=np.concatenate([q[k],q[k][:,:1]],1)
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
-    ff=M.felsfarbe;K_=M.K
-    E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
+    ff=M.felsfarbe;K_=M.K;nadeln=any(w['W'].get('art')=='nadel' for w in M.W);zu_=B.NADEL().unterbau(M) if nadeln else None
+    E=dict(einheit=e,z_unter=zu_,ansicht_frei=M.ansicht_frei if nadeln else [],fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
         sekunden=round(time.time()-t0),speicher_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024),warn=getattr(M,'routen_warn',[]),verdeckt=getattr(M,'verdeckt',[]),geraten=getattr(M,'geraten',[]),gesperrt=getattr(M,'sperren',None))
     pickle.dump(E,open(arbeit(nr)+'einheit_%02d.pkl'%e,'wb'),protocol=4);print('Einheit',e,'fertig: Felder',E['nf'],'davon Gelände',E['n0'],'Wandnetze',len(W),'Routen',len(E['routen']),'Sekunden',E['sekunden'],'Speicher MB',E['speicher_mb'],flush=True)
 def routen_verbinden(routen,P,F,raus,verschoben):
@@ -459,7 +459,7 @@ def zusammen(nr,nur=None):
         if not os.path.exists(zj) or os.path.getmtime(zj)<os.path.getmtime(A+'einheit_%02d.pkl'%e):
             E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
         zahl[e]=json.load(open(zj))
-    N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32) if ny*nx<2e8 else leer_auf_platte(A+'felder_gitter.npy',(ny,nx));MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};unterbau=[];warn=[];sek=0;spmax=0
+    frei_a=[];unter=[];N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32) if ny*nx<2e8 else leer_auf_platte(A+'felder_gitter.npy',(ny,nx));MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};unterbau=[];warn=[];sek=0;spmax=0
     def neuname(n):      # Namen von Waenden sind im ganzen Stueck eindeutig
         if n in namen_e:return namen_e[n]
         b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
@@ -485,6 +485,8 @@ def zusammen(nr,nur=None):
         if wk:
             d=PK.mmw_packen(wk,wb);fn='waende/netze_%02d.mmw'%e;open(O+fn,'wb').write(d);mb+=len(d);dateien.append(fn);wk_alle+=wk      # MMW3, gepackt (Schritt 4c)
         if ak:bilder.append((e,ak,ab));adateien.append('waende/ansichten_%02d.mmw'%e);avon.append(len(ak_alle));ak_alle+=ak
+        frei_a+=E.get('ansicht_frei',[])
+        if E.get('z_unter') is not None:unter.append(E['z_unter'])
         if E.get('z_neu') is not None:unterbau.append((E['fen'],E['z_neu']))      # Klettergarten: Gelände unter den Netzen
         raus+=[tuple(q) for q in E.get('raus',[])];verschoben+=[tuple(q) for q in E.get('verschoben',[])]
         for r in E['routen']:
@@ -574,7 +576,7 @@ def zusammen(nr,nur=None):
     felsfarbe=None
     if ff:
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]
-    if felsfarbe is None or (K.get('felsen') and K.get('felsfarbe')):felsfarbe=K.get('felsfarbe')      # Klettergarten: das Bild (10 m) mischt Wald unter den Fels
+    if K.get('felsfarbe'):felsfarbe=K['felsfarbe']      # aus der Konfig geht vor: das Bild (10 m) mischt an kleinen Felsen Wald darunter, und im Schatten liegende Wände wären fast schwarz
     # Gelaende in Stufen (Schritt 4c): fein an Routen, Wegen, Orten, Waenden und im Steilen, sonst grober, Feldnummern je Punkt wie bisher. Kacheln nur ueber dem Stueck und seinem Streifen
     linien=[r['linie'] for r in routen if r.get('linie')];punkte=[(o['x'],o['y']) for o in orte if o.get('art') in ('huette','lager','gipfel','scharte','markant','ort')]
     immer=None
@@ -582,6 +584,10 @@ def zusammen(nr,nur=None):
     for (i0_,i1_,j0_,j1_),zn in unterbau:t_=z[i0_:i1_,j0_:j1_];m_=np.abs(zn-t_)>.01;t_[m_]=(np.where(zn>t_+.01,zn,np.minimum(t_,zn)) if K.get('gelaende_heben',True) else np.minimum(t_,zn))[m_]      # gelaende_heben: false, wenn dadurch an niedrigen Felsen Felder zu schmal werden
     if unterbau:MA=np.minimum(MB,100)      # die Ansicht soll dort nichts mehr verschieben
     else:MA=MB
+    for i_,j_,v_ in unter:z[i_,j_]=v_      # Gelände unter Nadeln (nadel.py)
+    if frei_a:
+        MA=MA.copy()
+        for a_,b_,c_,d_ in frei_a:MA[max(a_,0):b_,max(c_,0):d_]=0      # um eine Nadel zeigt die Ansicht das Gelände ganz gewöhnlich: unter dem Netz liegt es schon tiefer, nach hinten geschoben ließe es daneben helle Schlitze offen
     stufen,vorh,z0,zs,mb_,stz,anteil=B.KG().gelaende_stueckweise(O,z,ids,dom,res,bild=img,bild_bis=bis,bild_kb=kb) if K.get('felsen') else PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb,immer=immer);mb+=mb_;hat_bild=img is not None;del img
     cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',(lambda k:MA[:ny//k*k,:nx//k*k].reshape(ny//k,k,nx//k,k).max((1,3)))(int(K.get('maske_ansicht_teiler',2))));cv2.imwrite(O+'gelaende/gebiet.png',drin.astype('u1')*np.uint8(255));zz_=[z[r:r+1024][dom[r:r+1024]>0] for r in range(0,ny,1024)];zmin,zmax=float(min(q.min() for q in zz_ if len(q))),float(max(q.max() for q in zz_ if len(q)));del z,ids,zz_
     # 6. Felder, Nachbarn, Routen, Orte, Kopf

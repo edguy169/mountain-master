@@ -166,6 +166,9 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
     if 'eis' in was and K.get('rgi') and not os.path.exists(A+'eis.npy'):
         e=d.gletscher(*B,K['epsg'],ziel,form,K['rgi']);km=lambda e:round(float(e.sum())*res*res/1e6,2)
         if (K.get('vulkan') or {}).get('eis_heute'):import vulkan;np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True);e=vulkan.eis_heute(e,np.load(A+'bild.npy'),np.load(A+'z.npy'),res)
+        for q in K.get('eis_dazu',[]):      # Eis, das im Gletscherarchiv fehlt (Konfig, mit Grund): Mittellinie und Breite in Metern
+            import cv2
+            L=np.array([[(x-ziel.c)/res-.5,(ziel.f-y)/res-.5] for x,y in (T.transform(lo,la) for la,lo in q['linie'])],np.int32).reshape(-1,1,2);m=np.zeros(form,'u1');cv2.polylines(m,[L],False,1,int(q['breite']/res));e=np.where(m>0,1,e).astype(e.dtype)
         np.save(A+'eis.npy',e);print('Gletscher km²',km(e),flush=True)
         if K.get('tuerme'):import tuerme;tuerme.eis_setzen(nr)
     if 'osm' in was and not os.path.exists(A+'osm.json'):

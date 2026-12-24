@@ -77,6 +77,8 @@ Was in der Konfig steht, geht vor. Zwei zugleich: `"landschaft": ["grob","vulkan
 | Lagen | `wegpunkte_berichtigt` („Name“, „Berg\|Name“ oder „Kennung\|Name“), `wegpunkte_neu`, `wegpunkte_korrektur`, `wegpunkte_route`, `wegpunkte_richtung`, `wegpunkte_einfuegen`, `wegpunkte_genau`, `wegpunkte_strahl`, `zwischenpunkte`, `berichtigt`, `orte_korrektur`, `orte_zusatz`, `orte_dazu`, `gelaendelinie`, `wege_suchen` |
 | Routen | `abschnitt_korrektur`, `routen_korrektur`, `route_wert`, `folgt_auch`, `folgt_route` (dieselbe Route zweimal), `lager_wert`, `lager_ohne_wert` |
 | Namen | `namen`, `namen_dazu`, `namen_umschrift`, `namen_umkreis_m` |
+| Nadeln aus dem Laserscan (USA) | `hoehen`: `["usa_1m","usa"]` mit `laserscan` (Namen der Kacheln, je 300 MB), `nadeln` (schmale Spitzen nicht wegmitteln), `waende` mit `art`: `nadel` (ein Netz rundherum). Vorlage `konfig/massiv_76.json` |
+| Einzelfälle | `eis_dazu` (Eisrinne, die im Gletscherarchiv fehlt), `osm_ohne` (Weg der Landkarte, der in Wahrheit Kletterei ist), `spalten_hoechstens`, `wand_teile` (Teil einer großen Wand mit eigenem Wert), `ohne_waende` (Gebiet ohne eigene Wandnetze), `wand_osm_gipfel`, `route_korrektur`, `orte_ohne`, `eisgefahr_recherche` (false) |
 | Klettergarten | `felsen`, `linien`, `laserscan`, `punktwolke`, `scan_flicken`, `wege_zwischen`, `weg_breite_m`, `weg_stueck_m`, `weg_einheit_m`, `streifen_m`, `netz_m`, `feld_min_m`, `griffe_passend`, `gelaende_heben` (false, wenn an niedrigen Felsen Felder zu schmal werden), `orte_lage`, `maske_ansicht_teiler` |
 
 Wie ein Schalter genau aussieht, steht am Anfang der Datei, die ihn liest: `grep -ln SCHALTER *.py`. Ein Beispiel findet `grep -l SCHALTER ../konfig/*.json`.

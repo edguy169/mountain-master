@@ -58,6 +58,8 @@ def weg_abschnitte(F,ab,ket,sek,gipfel):
         if not qs:continue
         z=[float(F['z'][ket[q]]) for q in qs];ab=ab+[dict(ab[int(sek[qs[0]])],name=name,von_z=round(min(z)),bis_z=round(max(z)),baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False)];sek[qs]=len(ab)-1
     return ab,sek
+def NADEL():
+    import nadel;return nadel
 def KG():
     import klettergarten;return klettergarten
 class Massiv:
@@ -132,6 +134,9 @@ class Massiv:
                 if n_ in G_:s.gf[n_]=s.raster(G_[n_],k_)
             if 'law' in G_:
                 for q_ in range(4):s.gf['law_%d'%(q_+1)]=s.raster(G_['law'][q_],k25)
+        if K.get('spalten_hoechstens') is not None and 'spalten' in s.gf:s.gf['spalten']=np.minimum(s.gf['spalten'],K['spalten_hoechstens']).astype(s.gf['spalten'].dtype)      # kleine Resteisflächen ohne Fließmessung (Konfig, mit Grund)
+        for q_ in K.get('eis_dazu',[]):      # eine Eisrinne hat keine Spalten
+            if 'spalten' in s.gf:t_=np.zeros(z.shape,'u1');cv2.polylines(t_,[np.array([[x/res,y/res] for x,y in (s.lokal(la,lo) for la,lo in q_['linie'])],np.int32).reshape(-1,1,2)],False,1,int(q_['breite']/res)+4);s.gf['spalten']=np.where(t_>0,0,s.gf['spalten']).astype(s.gf['spalten'].dtype)
         s.hat_wasser=False
         if os.path.exists(s.A+'osm.json'):
             o=json.load(open(s.A+'osm.json'));pl=lambda l:np.array([[x/res,y/res] for x,y in (s.lokal(la,lo) for la,lo in l)],np.int32).reshape(-1,1,2)
@@ -140,7 +145,7 @@ class Massiv:
             for f in o.get('wasser_linien',[]):
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3 if s.fein else 2)
             wm=(w>0)&(s.steil<20);lw,_=ndi.label(wm,np.ones((3,3)));wm&=np.bincount(lw.ravel())[lw]*res*res>=400;bo[wm]=7;s.hat_wasser=True;w[:]=0      # Wasserflecken unter rund 400 m2 gehoeren zum Feld drumherum
-            for f in o.get('wege',[]):cv2.polylines(w,[pl(f['linie'])],False,1,*((2,) if s.fein else (1,4)))      # auf 10 m ein Punkt breit, über Kanten verbunden
+            for f in [q for q in o.get('wege',[]) if q.get('name') not in K.get('osm_ohne',[])]:cv2.polylines(w,[pl(f['linie'])],False,1,*((2,) if s.fein else (1,4)))      # auf 10 m ein Punkt breit, über Kanten verbunden
             if K.get('wege_bis_z'):w[(z>K['wege_bis_z'])|(s.eis&(s.gf['spalten']>=2) if 'spalten' in s.gf else False)]=0      # was in OpenStreetMap oben als Weg steht (Eisbruch, Lhotse-Flanke), ist eine Kletterroute und kein Wanderweg
             pf=np.zeros(z.shape,'u1')
             for f in K.get('felsen',[]):      # belegter Pfad aus der Konfig (Röthelfels, Felsentor)
@@ -224,7 +229,7 @@ class Massiv:
             k=np.flatnonzero(g[v]);f=np.flatnonzero(loch[v]);WX[v,f]=np.interp(f,k,WX[v,k]);WY[v,f]=np.interp(f,k,WY[v,k]);WT[v,f]=np.interp(f,k,WT[v,k]);g[v,f]=True
         return s.wandfertig(W,wi,WX,WY,WT,g,hh,ss,s0,tan,nor)
     def wandfertig(s,W,wi,WX,WY,WT,g,hh,ss,s0,tan,nor):
-        res=s.res;ds=dh=4.;nv,nu=WX.shape;h0=hh[0];WZ=np.broadcast_to(hh[:,None],WX.shape).astype('f4')
+        res=s.res;ds=dh=float(W.get('netz_m',4.));nv,nu=WX.shape;h0=hh[0];WZ=np.broadcast_to(hh[:,None],WX.shape).astype('f4')
         # Flaechenrichtung, Steilheit und Groesse je Punkt
         def abl(A,ax):
             B=np.where(g,A,np.nan);d=np.full(A.shape,np.nan,'f4');sl=[slice(None)]*2
@@ -242,7 +247,7 @@ class Massiv:
         for i,fl in enumerate(s.K['gestein'].get('flaechen',[])):
             if fl.get('wand')==W['name']:
                 m=(sm>=fl['s'][0])&(sm<=fl['s'][1])&(WZ>=fl['z'][0])&(WZ<=fl['z'][1]);kl[m&~ar]+=32*(i+1);gest[m]=i+1;fest[m]=fl.get('fest',1)
-        kl[~g]=0;S=np.where(kl==16,60,45).astype('f4');dq=s.dichte()[np.clip(np.round(np.nan_to_num(WY)/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(WX)/res).astype(int),0,s.nx-1)];S[dq>=5]=27;lab=np.zeros(WX.shape,np.int32)      # wo fünf oder mehr echte Routen nebeneinander liegen, kennt man den Fels genauer: kleinere Felder
+        kl[~g]=0;S=np.where(kl==16,60,W.get('feld_m',45)).astype('f4');dq=s.dichte()[np.clip(np.round(np.nan_to_num(WY)/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(WX)/res).astype(int),0,s.nx-1)];S[dq>=5]=27;lab=np.zeros(WX.shape,np.int32)      # wo fünf oder mehr echte Routen nebeneinander liegen, kennt man den Fels genauer: kleinere Felder
         # kein Schachbrett: die Felder folgen den senkrechten Risssystemen des Gesteins, dafuer wird der Ort fuer das Zusammenwachsen leicht verzogen
         vz=rausch(sm/38,WZ/26,s.K['nr']+3)-.5;vs=rausch(sm/30,WZ/95,s.K['nr']+5)-.5;tx=tan[None,:,0]+0*WZ;ty=tan[None,:,1]+0*WZ
         n=L.felder(nv,nu,f32(np.nan_to_num(WX)+tx*vs*34),f32(np.nan_to_num(WY)+ty*vs*34),f32(WZ*.85+vz*26),f32(cx/ln),f32(cy/ln),f32(cz/ln),np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,4,1.0,6,10)
@@ -252,17 +257,23 @@ class Massiv:
         res=s.res;g=w['g'];q=g[:-1,:-1]&g[1:,:-1]&g[:-1,1:]&g[1:,1:];vv,uu=np.nonzero(q);px=lambda dv,du:np.stack([w['X'][vv+dv,uu+du]/res,w['Y'][vv+dv,uu+du]/res],1)
         if len(vv):cv2.fillPoly(mk,list(np.round(np.stack([px(0,0),px(0,1),px(1,1),px(1,0)],1)).astype(np.int32)),1)
         mk[np.clip(np.round(w['Y'][g]/res).astype(int),0,s.ny-1),np.clip(np.round(w['X'][g]/res).astype(int),0,s.nx-1)]=1
+    def ohne_waende(s):
+        """Gebiete der Konfig (ohne_waende: umriss, grund), in denen keine Wände selbst gesucht werden, dort zeigt das Gelände den Fels. Für dicht stehende schmale Türme ohne Routen, an denen Netze von vorn als Platten und Splitter abstehen"""
+        q=np.zeros(s.z.shape,'u1')
+        for a in s.K.get('ohne_waende',[]):cv2.fillPoly(q,[np.array([[x/s.res,y/s.res] for x,y in (s.lokal(la,lo) for la,lo in a['umriss'])],np.int32).reshape(-1,1,2)],1)
+        return q>0
     def waende_auto(s,mk):
         """findet alle hohen Waende selbst (ab rund 70 Grad und 80 m) und legt je Wandstueck ein Wandnetz von vorn an.
         Ein Stueck ist ein zusammenhaengender Teil der Wand, der ungefaehr in eine Richtung schaut. Es wird gerade von vorn angeschaut, die Saeulen laufen also nie ineinander."""
         res=s.res;A=dict(steil=65,hoch=80,stueck=40);A.update(s.K['waende_auto'] if isinstance(s.K.get('waende_auto'),dict) else {});s.netz_hoch=A.get('netz_hoch',A['hoch']-15)
-        gp=[(q['name'],)+tuple(s.lokal(q['lat'],q['lon'])) for q in s.K.get('gipfel',[])];zahl={}
+        gp=[(q['name'],)+tuple(s.lokal(q['lat'],q['lon'])) for q in s.K.get('gipfel',[])];zahl={};ohne_=s.ohne_waende()
+        if s.K.get('wand_osm_gipfel'):gp+=[(q['name'],)+tuple(s.lokal(q['la'],q['lo'])) for q in getattr(s,'orte_osm',[]) if q.get('natural')=='peak' and q.get('name') and q['name'] not in {g_[0] for g_ in gp}]      # Wände heißen nach dem nächsten Berg der Landkarte, nicht nur nach den Zielen
         for w in s.W:      # Namen der Waende von Hand und ihrer Ansichten sind vergeben
             for nm in [w['name']]+[a['name'] for a in w['W'].get('ansichten',[])]:zahl[nm]=1
         for durchgang in range(3):
             # Blickrichtung aus der geglaetteten Flaechennormale. In den spaeteren Durchgaengen weniger geglaettet, damit auch schmale Seitenwaende ihre eigene Richtung bekommen
             gl=(6,2,1)[durchgang]*5/res;gx=ndi.gaussian_filter(s.n[0],gl);gy=ndi.gaussian_filter(s.n[1],gl);ln=np.hypot(gx,gy)+1e-6;s.gnx=gx/ln;s.gny=gy/ln;win=np.degrees(np.arctan2(s.gny,s.gnx))
-            bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7);st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))      # die Hoehe einer Wand zaehlt ueber die Grenze der Einheit hinweg, gebaut wird nur der eigene Teil
+            bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7)&~ohne_;st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))      # die Hoehe einer Wand zaehlt ueber die Grenze der Einheit hinweg, gebaut wird nur der eigene Teil
             if not n:break
             idx=np.arange(1,n+1);hz=np.r_[0,ndi.maximum(s.zhi,lab,idx)-ndi.minimum(s.zlo,lab,idx)];ii,jj=np.nonzero((hz>=A['hoch'])[lab]&(lab>0)&~s.aus);angr=cv2.dilate(s.aus.astype('u1'),np.ones((5,5),'u1'))>0 if s.aus.any() else s.aus
             if not len(ii):break      # keine hohe Wand in dieser Einheit
@@ -332,7 +343,7 @@ class Massiv:
         vs=np.flatnonzero(g.any(1));us=np.flatnonzero(g.any(0));sl=(slice(vs[0],vs[-1]+1),slice(us[0],us[-1]+1));g=g[sl].copy();WX=np.where(g,WX[sl],np.nan).astype('f4');WY=np.where(g,WY[sl],np.nan).astype('f4');WT=np.where(g,WT[sl],np.nan).astype('f4');hh=hh[sl[0]];aa=aa[sl[1]];nu=len(aa)
         mx,my=float(np.nanmean(WX)),float(np.nanmean(WY));nah=min(gp,key=lambda t:np.hypot(t[1]-mx,t[2]-my)) if gp else None
         ri=['Nord','Nordost','Ost','Südost','Süd','Südwest','West','Nordwest'][int(round((np.degrees(np.arctan2(-d[0],d[1]))%360)/45))%8]
-        name=(nah[0]+', ' if nah and np.hypot(nah[1]-mx,nah[2]-my)<2500 else '')+ri+'wand';name=next((q['name']+('' if q.get('allein') else ', '+ri+'wand') for q in s.K.get('wandnamen',[]) if np.hypot(*(np.array(s.lokal(q['lat'],q['lon']))-(mx,my)))<q['umkreis']),name);zahl[name]=zahl.get(name,0)+1;name+=' %d'%zahl[name] if zahl[name]>1 else ''
+        name=(nah[0]+', ' if nah and np.hypot(nah[1]-mx,nah[2]-my)<2500 else '')+ri+'wand';name=next((q['name']+('' if q.get('allein') else ', '+ri+'wand') for q in (s.K['wandnamen'] if isinstance(s.K.get('wandnamen'),list) else []) if np.hypot(*(np.array(s.lokal(q['lat'],q['lon']))-(mx,my)))<q['umkreis']),name);zahl[name]=zahl.get(name,0)+1;name+=' %d'%zahl[name] if zahl[name]>1 else '';name=s.K['wandnamen'].get(name,name) if isinstance(s.K.get('wandnamen'),dict) else name
         W=dict(name=name,kurz='a%03d'%wi,selbst=True)
         if g.sum()<2500:W['ansichten']=[]      # kleine Waende stehen nicht in der Liste fuer die Wand von vorn
         rd=g.copy();rd[1:-1,1:-1]&=~(g[:-2,1:-1]&g[2:,1:-1]&g[1:-1,:-2]&g[1:-1,2:]);qx,qy=np.meshgrid(np.arange(-12.,13),np.arange(-12.,13));qo=np.argsort((qx**2+qy**2).ravel(),kind='stable');qx,qy=qx.ravel()[qo],qy.ravel()[qo]
@@ -365,7 +376,7 @@ class Massiv:
         if s.K.get('felsen'):KG().routen(s);return
         s.gipfel_orte();s.steile_wege();s.eisbruch();s.routen_felder();s.waende_sperren();s.gipfel_sperren()
     def bauen_form(s):
-        K=s.K;res=s.res;s.gelaende();s.W=[w for w in (KG().wand(s,T_,i_) for i_,T_ in enumerate(K['felsen'][s.einheit-1].get('teile') or [K['felsen'][s.einheit-1]])) if w] if K.get('felsen') else [w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]      # Klettergarten: ein Fels je Einheit, feines Netz aus dem Laserscan
+        K=s.K;res=s.res;s.gelaende();s.W=[w for w in (KG().wand(s,T_,i_) for i_,T_ in enumerate(K['felsen'][s.einheit-1].get('teile') or [K['felsen'][s.einheit-1]])) if w] if K.get('felsen') else [w for w in (NADEL().nadel(s,W,i) if W.get('art')=='nadel' else s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]      # Klettergarten: ein Fels je Einheit, feines Netz aus dem Laserscan
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
         mk=np.zeros(s.z.shape,'u1')
         for w in s.W:s.fuellen(mk,w)
@@ -548,6 +559,13 @@ class Massiv:
                 j0,j1=int(np.searchsorted(ende,i0+1e-6)),int(np.searchsorted(ende,i1-1e-6));q_=ab[min(j0,len(ab)-1):min(j1,len(ab)-1)+1]
                 leicht=gel or (suchen and max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_)<=2 and not any(a.get('baustein') in ('Rinne','Eiswand') and int(a.get('steil_grad') or 0)>=45 for a in q_) and not (math.hypot(x1-x0,y1-y0)<=60 and any(a.get('abseilen') for a in q_)))      # kurze Abseilstellen liegen in der Wand, nicht auf dem Gelände darüber
                 eng=leicht and not gel and math.hypot(x1-x0,y1-y0)<=190.;leicht&=not eng      # die Punkte liegen schon dicht auf einem Weg, der dem Gelände folgt (wegpunkte.py): gerade verbinden, sonst sucht sich jedes Stück einen Umweg um ein Wandnetz
+                if eng and all(0<=v_<=g_ for v_,g_ in ((x0,(s.nx-1)*res),(x1,(s.nx-1)*res),(y0,(s.ny-1)*res),(y1,(s.ny-1)*res))):      # streift die gerade Linie dabei eine Wand, die viel schwerer ist als der Abschnitt (Narrows am Longs Peak), gilt ein kurzer Weg daneben, wenn es ihn gibt
+                    hw_=max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_);zu_=lambda f:F['wand'][f]>0 and max(int(F['fels'][f]),int(F['eis'][f]))>hw_
+                    if any(zu_(int(s.feld_bei(int(round((y0+(y1-y0)*v_)/res)),int(round((x0+(x1-x0)*v_)/res))))) for v_ in np.linspace(0,1,25)):
+                        fa,fb=punkt(x0,y0,z0,True)[0],punkt(x1,y1,z1,True)[0]
+                        if fa>=0 and fb>=0:
+                            w_=gelweg(fa,fb,False);k_=np.array([(F['x'][f],F['y'][f]) for f in w_],'f8')
+                            if len(w_) and sum(map(bool,map(zu_,w_)))==0 and np.hypot(*np.diff(k_,axis=0).T).sum()<=2.5*math.hypot(x1-x0,y1-y0)+120:leicht=True;eng=False
                 m=max(2,int(math.sqrt((x1-x0)**2+(y1-y0)**2+(z1-z0)**2)/6));lauf=[]
                 if suchen and not leicht:      # liegt auf der geraden Linie ein Kamm oder ein Tal dazwischen (über 100 m höher oder tiefer als beide Enden), sucht sich dieses Stück den leichtesten Weg
                     li_=np.linspace(0,1,40);xl,yl=x0+(x1-x0)*li_,y0+(y1-y0)*li_;ok_=(xl>=0)&(yl>=0)&(xl<=(s.nx-1)*res)&(yl<=(s.ny-1)*res)
@@ -688,7 +706,7 @@ class Massiv:
                     wp.append((x,y,zw,float(i_)));wpn.append(p)
                 if not suchen and any(not(0<=int(round(y/res))<s.ny and 0<=int(round(x/res))<s.nx) for x,y,_,_ in wp):continue
                 if len(wp)<2 or not any(eigen(x,y) for x,y,_,_ in wp):continue      # gehoert zu einer anderen Einheit
-                zs=[float(p['z']) for p in r['wegpunkte']];ende=abschnittsenden(r['abschnitte'],zs);soll_ab=float(np.max(np.maximum.accumulate(zs)-zs))
+                zs=[float(p['z']) for p in r['wegpunkte']];ende=np.array(r['ende_punkt'],float) if r.get('ende_punkt') and not weg_ and r['_ende_n']==len(zs) and len(r['ende_punkt'])==len(r['abschnitte']) else abschnittsenden(r['abschnitte'],zs);soll_ab=float(np.max(np.maximum.accumulate(zs)-zs))
                 T=stuecke(wp,ende,r['abschnitte'],gel,str(r['name']).startswith('Überschreitung'))
                 if not T:continue
                 ab_=max(bergab(S) for S in T);r['_hinweis']=''
@@ -1175,23 +1193,33 @@ class Massiv:
                     e=max(d,int(Wm[j]))
                     if j not in dist or e<dist[j]:dist[j]=e;heapq.heappush(q,(e,j))
             return 99
-        for wi,w in enumerate(s.W):
-            off,nn=w['off'],w['n'];m=np.arange(off,off+nn)
+        teile=[(wi,np.arange(w['off'],w['off']+w['n']),None) for wi,w in enumerate(s.W)]
+        for t_ in s.K.get('wand_teile',[]):      # ein Teil einer großen Wand mit eigenem Vergleichswert (Konfig, mit Grund): Umriss von vorn aus Metern nach rechts und Höhe, fuss_z und oben_z begrenzen Ein- und Ausstieg
+            from matplotlib.path import Path
+            x0_,y0_=s.lokal(*t_['mitte']);az=math.radians(t_['blick_grad']);u_=(F['x']-x0_)*math.cos(az)+(F['y']-y0_)*math.sin(az);drin=Path(t_['umriss']).contains_points(np.stack([u_,F['z']],1))&(F['wand']>0)&(np.hypot(F['x']-x0_,F['y']-y0_)<t_['umkreis'])
+            for wi in range(len(s.W)):
+                q_=np.flatnonzero(drin&(F['wand']==wi+1))
+                if len(q_)>20:teile.append((wi,q_,t_))
+        for wi,m,teil in teile:
+            w=s.W[wi];nn=len(m)
             if not nn:continue
             z0,z1=float(F['zmin'][m].min()),float(F['zmax'][m].max());H=z1-z0
             if H<150:continue
             Wg=np.maximum(F['fels'],F['eis']).astype(int);name=s.wandname(w)
             kn='e%02d%s'%(s.einheit,w['kurz']) if s.einheit else ''
-            if kn in kfn:soll=int(kfn[kn])      # Wert einer echten Route durch diese Wand (stueck.py wandwerte)
+            if teil:soll=int(teil['wert']);name=teil['name']
+            elif kn in kfn:soll=int(kfn[kn])      # Wert einer echten Route durch diese Wand (stueck.py wandwerte)
             elif name in kfg and not kgr.get(name,'').endswith('stueck.py wandwerte)'):soll=int(kfg[name])
             else:
                 r=[int(Wg[q].max()) for q in routen if len(q) and (F['wand'][q]==wi+1).mean()>.5 and F['zmax'][q[F['wand'][q]==wi+1]].max()>z1-.12*H]      # nur Routen, die oben ankommen
                 if r:soll=min(r)
                 else:
                     st_=np.average(F['steil'][m],weights=np.maximum(F['flaeche'][m],1));soll=8 if st_>=80 else 7 if st_>=75 else 6 if st_>=70 else 5
-            pp=PA[(PA[:,0]>=off)&(PA[:,0]<off+nn)]-off;nb=[[] for _ in range(nn)]
+            lo_=np.full(s.nf,-1);lo_[m]=np.arange(nn);pp=lo_[PA];pp=pp[(pp>=0).all(1)];nb=[[] for _ in range(nn)]
             for a,b in pp.tolist():nb[a].append(b);nb[b].append(a)
             start=F['zmin'][m]<z0+.15*H;ziel=F['zmax'][m]>z1-.12*H;Wm=Wg[m].copy()
+            if teil:      # Einstieg am Fuß, Ausstieg überall dort, wo am oberen Rand ein Feld daneben liegt
+                aus_=np.zeros(nn,bool);a_,b_=lo_[P[:,0]],lo_[P[:,1]];aus_[a_[(a_>=0)&(b_<0)]]=True;aus_[b_[(b_>=0)&(a_<0)]]=True;start=aus_&(F['zmin'][m]<teil['fuss_z']);ziel=aus_&(F['z'][m]>teil['oben_z'])&~start
             if engpass(Wm,nb,start,ziel)>=soll:continue
             soll0=soll;merk=None
             while True:      # geht die Sperre für den Vergleichswert nicht, weil ein Band oder eine Rampe durchläuft (gemessen, zu flach zum Sperren) oder eine echte Route, wird der nächstkleinere Wert versucht (Dolomiten)
@@ -1252,7 +1280,7 @@ class Massiv:
                     if (best is None or len(b2)<len(best[0])) and probe(b2,x)==soll:best=(b2,x)
                 if best:band,tor=best;e=soll
             def setze(i,g):
-                j=off+i;F['griffe'][j]=g;F['fels'][j]=stufen[i,g-1];F['haken'][j]=0 if F['fels'][j]<6 else (1,1,2,3,4)[g-1]
+                j=int(m[i]);F['griffe'][j]=g;F['fels'][j]=stufen[i,g-1];F['haken'][j]=0 if F['fels'][j]<6 else (1,1,2,3,4)[g-1]
                 if ((F['haken'][j]>=3 or g>=4) and bs0[i] in (13,14,15)) or (bs0[i]==10 and (F['fels'][j]>5 or st[i]>75)):F['baustein'][j]=16 if st[i]>=70 else 12      # ein glattes Feld ist kein Riss mehr
             for i in band:
                 if i!=tor:setze(i,sperr_g[i])

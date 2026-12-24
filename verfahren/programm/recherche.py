@@ -1,11 +1,11 @@
 """Recherche einer Karte lesen und berichtigen. Die Dateien in recherche/ bleiben immer, wie sie sind, jede Berichtigung steht mit Grund in der Konfig oder in einer Datei daneben.
 recherche(K) gibt die Dateien der eigenen Ziele zurück. In einem Ordner können Ziele mehrerer Karten liegen, und eine Karte kann mehrere Ordner haben (Schalter recherche: Nummer, Name oder Liste, recherche_auch, recherche_dazu).
 
-Werte und Verweise       routen_korrektur, route_wert, abschnitt_korrektur, folgt_route, stein_regel
+Werte und Verweise       routen_korrektur, route_korrektur, route_wert, eisgefahr_recherche (false), abschnitt_korrektur, folgt_route, stein_regel
 Lagen von Hand           wegpunkte_berichtigt (Name oder Kennung|Name: [Breite, Länge, Höhe]), wegpunkte_korrektur, wegpunkte_route, wegpunkte_neu, zwischenpunkte, wegpunkte_einfuegen, orte_korrektur, berichtigt,
                          konfig/massiv_SCHLUESSEL_wege.json (je Route alle Punkte)
 Lagen gerechnet          konfig/wegpunkte_SCHLUESSEL.json (wegpunkte.py), konfig/lage_SCHLUESSEL.json (lage.py, Wände von vorn)
-Orte und Lager           orte_zusatz (je Ziel), orte_dazu (ohne Berg), lager_wert, lager_ohne_wert
+Orte und Lager           orte_zusatz (je Ziel), orte_dazu (ohne Berg), orte_ohne, lager_wert, lager_ohne_wert
 Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist. Sonst zählt die Rechnung aus dem Gelände (Nachtrag vom 24.12.2026)."""
 import os,re,json,glob,numpy as np
 from laden import P,V,H,ziele,arbeit,probe
@@ -54,6 +54,7 @@ def steinschlag(K,R):
     for D in R:
         for r in D['routen']:
             for a in r['abschnitte']:
+                if a.get('gefahr') in ('serac','wechte','spalten') and K.get('eisgefahr_recherche') is False:a['gefahr']=None      # in manchen Recherchen steht „Eisschlag“ an trockenen Felsrissen
                 if a.get('gefahr')=='lawine' and K.get('stein_nur_beschrieben') and not a.get('gefahr_stufe'):a['gefahr_stufe']=3 if 'Lawinenkegel' in a['name'] else 2
                 if a.get('gefahr')=='serac' and K.get('stein_nur_beschrieben') and not a.get('gefahr_stufe'):a['gefahr_stufe']=2
                 if a.get('gefahr')!='stein':continue
@@ -75,6 +76,10 @@ def werte(K,R):
                     for k,v in x['setze'].items():
                         if k=='grund':dazu(r,v)
                         else:r[k]=v
+            for x in K.get('route_korrektur',[]):      # Wert der Route und je Abschnitt der Wert, mit Grund
+                if x['route']==r['id']:
+                    r['wert_fels']=x['fels'];dazu(r,x.get('grund'))
+                    for a,v in zip(r['abschnitte'],x['abschnitte']):a['fels']=v
             for x in K.get('route_wert',[]):      # Versuche ohne überlieferten Grad stehen in der Recherche überall mit 3. In einer senkrechten Wand gilt der Wert der leichtesten echten Route daneben
                 if x['route']==r['id']:
                     r['wert_fels']=x['fels']
@@ -120,7 +125,12 @@ def lagen(K,R):
                 if abs(p['lat']-D['lat'])<2e-5 and abs(p['lon']-D['lon'])<2e-5:setze(p,g['lat'],g['lon'])
         for r in D['routen']:
             w=wg.get('routen',{}).get(r['id'])
-            if w:      # alle Punkte der Route von Hand auf die richtige Bergseite gesetzt
+            if isinstance(w,dict):      # neue Punkte der Route und der Punkt, an dem jeder Abschnitt endet (Front Range)
+                r['wegpunkte']=[dict(p,_neu=True) for p in w['wegpunkte']];z=[p['z'] for p in r['wegpunkte']];e=[0]+w['ende_punkt'];assert len(e)==len(r['abschnitte'])+1,r['id']
+                for a,i,j in zip(r['abschnitte'],e,e[1:]):a['von_z'],a['bis_z']=z[i],z[j]
+                r['ende_punkt']=w['ende_punkt'];r['_ende_n']=len(r['wegpunkte'])
+                if w.get('verlauf'):r['verlauf']=w['verlauf']
+            elif w:      # alle Punkte der Route von Hand auf die richtige Bergseite gesetzt
                 assert len(w)==len(r['wegpunkte']),r['id'];grenzen(r,{p['z']:x[2] for p,x in zip(r['wegpunkte'],w)})
                 for p,x in zip(r['wegpunkte'],w):
                     setze(p,*x[:3])
@@ -177,8 +187,11 @@ def lagen(K,R):
             if q:
                 setze(o,*q[:3])
                 if len(q)>3:o['name']=q[3]
-            q=wg.get('orte',{}).get('%s|%s'%(o['name'],o['z']))
-            if q:setze(o,*q[:3])
+            q=wg.get('orte',{}).get('%s|%s'%(o['name'],o['z'])) or wg.get('orte',{}).get(o['name'])
+            if isinstance(q,dict):
+                setze(o,q['lat'],q['lon'],q['z'])
+                if q.get('lager') is not None:o['lager']=q['lager']
+            elif q:setze(o,*q[:3])
             if o['name'] in K.get('orte_korrektur',{}):o.update(K['orte_korrektur'][o['name']])
             q=(K.get('berichtigt') or {}).get('orte',{}).get(o['name'])
             if q:hoch=hoch or Boden(K);h=hoch(*q[:2]);setze(o,q[0],q[1],None if h is None else int(round(h)))
@@ -212,9 +225,10 @@ def recherche(K,roh=False):
     if roh:return R
     verweise(K,R);steinschlag(K,R);werte(K,R);R=lagen(K,R);lw=K.get('lager_wert',{})
     for D in R:
+        if K.get('orte_ohne'):D['orte']=[o for o in D.get('orte',[]) if o['name'] not in K['orte_ohne']]
         for r in D['routen']:      # beginnt die Beschreibung erst am Wandfuß, die Linie aber an der Hütte: eigener Abschnitt für den Zustieg, sonst gilt dort der Grad der Wand
             a,w=r['abschnitte'],r['wegpunkte']
-            if a and w and a[0]['von_z']-w[0]['z']>30 and max(a[0].get('fels') or 0,a[0].get('eis') or 0)>=3 and not a[0].get('abseilen'):
+            if a and w and not r.get('ende_punkt') and a[0]['von_z']-w[0]['z']>30 and max(a[0].get('fels') or 0,a[0].get('eis') or 0)>=3 and not a[0].get('abseilen'):
                 a.insert(0,dict(a[0],name='Zustieg zum Wandfuß',von_z=w[0]['z'],bis_z=a[0]['von_z'],baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False,fest=None));b_=a[1]['von_z'];n_=next((i for i,p in enumerate(w) if i and not p.get('zwischen') and abs(p['z']-b_)<=30),0);w[1:n_]=[p for p in w[1:n_] if not p.get('zwischen')]      # ohne dichte Punkte sucht sich der Zustieg selbst den leichtesten Weg
         D['orte']=D.get('orte',[])+[dict(o) for o in K.get('orte_zusatz',[]) if o.get('ziel',D['ziel'])==D['ziel']]
         for o in D['orte']:

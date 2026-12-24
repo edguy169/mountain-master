@@ -3,7 +3,7 @@ Jede weitere Quelle füllt nur, was noch fehlt. An der Naht wird sie an die vori
 Eine neue Quelle ist eine neue Datei in diesem Ordner (siehe basis.py). Erlaubt ist nur, was frei, ohne Anmeldung und auch für Verkauf zu haben ist. Die Himalaya-Daten der NASA sind nur ein Anschluss."""
 import os,sys,json,inspect,importlib,cv2,numpy as np
 from scipy import ndimage as ndi
-ALT={'montblanc':['frankreich','schweiz','aosta','frankreich_alt'],'g2':['schweiz','aosta','piemont'],'dolomiten':['suedtirol_fels','venetien','italien5'],'oesterreich_suedtirol':['oesterreich','suedtirol'],'copernicus_wand':['copernicus'],'hma':['nasa_hma'],'ign_lidar':['frankreich'],'tinitaly':['italien']}      # Namen aus älteren Konfigs
+ALT={'usgs1m':['usa_1m','usa'],'montblanc':['frankreich','schweiz','aosta','frankreich_alt'],'g2':['schweiz','aosta','piemont'],'dolomiten':['suedtirol_fels','venetien','italien5'],'oesterreich_suedtirol':['oesterreich','suedtirol'],'copernicus_wand':['copernicus'],'hma':['nasa_hma'],'ign_lidar':['frankreich'],'tinitaly':['italien']}      # Namen aus älteren Konfigs
 def liste(K):
     L=K.get('hoehen_quellen') or K.get('hoehen') or 'copernicus';L=[L] if isinstance(L,str) else list(L);o=[]
     for i,n in enumerate(L):
