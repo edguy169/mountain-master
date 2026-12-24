@@ -1,0 +1,65 @@
+{
+ "nr": 38,
+ "name": "High Sierra, Mount Whitney",
+ "ordner": "massiv_38_mount_whitney",
+ "stueck": "34.1",
+ "recherche": [
+  38
+ ],
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "epsg": 32611,
+ "res": 4,
+ "hoehen": "usa",
+ "hoehen_name": "USGS 3DEP (über den Bilddienst auf 4 m)",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program",
+ "rgi": 2,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 8,
+ "halbkugel": "N",
+ "hauptwind_grad": 255,
+ "schneegrenze": 9999,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.0,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "baumgrenze": 3400,
+ "gipfel": [
+  {
+   "name": "Mount Whitney",
+   "lat": 36.57866,
+   "lon": -118.29208,
+   "z": 4421,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WHITNEY"
+  },
+  {
+   "name": "Mount Williamson",
+   "lat": 36.65597,
+   "lon": -118.31116,
+   "z": 4383,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WILLIAMSON"
+  },
+  {
+   "name": "Mount Russell",
+   "lat": 36.59005,
+   "lon": -118.29088,
+   "z": 4296,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RUSSELL"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grenze": {
+  "prom": 150,
+  "kasten": true,
+  "vorland_z": 2300
+ }
+}

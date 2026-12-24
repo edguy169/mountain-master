@@ -1,0 +1,145 @@
+{
+ "nr": 39,
+ "name": "Tuolumne und Incredible Hulk",
+ "ordner": "massiv_39_tuolumne",
+ "stueck": "5.2",
+ "recherche": [
+  38,
+  39
+ ],
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "epsg": 32611,
+ "res": 4,
+ "hoehen": "usa",
+ "hoehen_name": "USGS 3DEP (über den Bilddienst auf 4 m)",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program",
+ "rgi": 2,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 8,
+ "halbkugel": "N",
+ "hauptwind_grad": 255,
+ "schneegrenze": 9999,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.0,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "baumgrenze": 3150,
+ "gipfel": [
+  {
+   "name": "Mount Ritter",
+   "lat": 37.6894,
+   "lon": -119.199,
+   "z": 4006,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RITTER"
+  },
+  {
+   "name": "Mount Conness",
+   "lat": 37.96705,
+   "lon": -119.3213,
+   "z": 3837,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS"
+  },
+  {
+   "name": "The Incredible Hulk",
+   "lat": 38.121,
+   "lon": -119.41436,
+   "z": 3444,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THE_INCREDIBLE_HULK"
+  },
+  {
+   "name": "Cathedral Peak",
+   "lat": 37.84782,
+   "lon": -119.40551,
+   "z": 3326,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_CATHEDRAL_PEAK"
+  },
+  {
+   "name": "Matthes Crest",
+   "lat": 37.82384,
+   "lon": -119.39718,
+   "z": 3323,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MATTHES_CREST"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grenze": {
+  "prom": 150,
+  "vorland_z": 2300,
+  "glatt_m": 450,
+  "nachbarkarte": "massiv_09_yosemite",
+  "luecke": [
+   37.68,
+   -119.6,
+   37.9,
+   -119.35
+  ],
+  "umriss": [
+   [
+    38.17,
+    -119.47
+   ],
+   [
+    38.17,
+    -119.36
+   ],
+   [
+    38.08,
+    -119.29
+   ],
+   [
+    37.98,
+    -119.25
+   ],
+   [
+    37.88,
+    -119.2
+   ],
+   [
+    37.76,
+    -119.17
+   ],
+   [
+    37.66,
+    -119.15
+   ],
+   [
+    37.66,
+    -119.24
+   ],
+   [
+    37.75,
+    -119.33
+   ],
+   [
+    37.78,
+    -119.48
+   ],
+   [
+    37.87,
+    -119.5
+   ],
+   [
+    37.95,
+    -119.42
+   ],
+   [
+    38.06,
+    -119.44
+   ],
+   [
+    38.1,
+    -119.47
+   ]
+  ]
+ }
+}

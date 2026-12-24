@@ -1,0 +1,73 @@
+{
+ "nr": 38,
+ "name": "High Sierra, Temple Crag",
+ "ordner": "massiv_38_temple_crag",
+ "stueck": "33.1",
+ "recherche": [
+  38
+ ],
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "epsg": 32611,
+ "res": 4,
+ "hoehen": "usa",
+ "hoehen_name": "USGS 3DEP (über den Bilddienst auf 4 m)",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program",
+ "rgi": 2,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 8,
+ "halbkugel": "N",
+ "hauptwind_grad": 255,
+ "schneegrenze": 9999,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.0,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "baumgrenze": 3400,
+ "gipfel": [
+  {
+   "name": "North Palisade",
+   "lat": 37.09421,
+   "lon": -118.5144,
+   "z": 4343,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_NORTH_PALISADE"
+  },
+  {
+   "name": "Mount Sill",
+   "lat": 37.09597,
+   "lon": -118.50319,
+   "z": 4316,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_SILL"
+  },
+  {
+   "name": "Thunderbolt Peak",
+   "lat": 37.09755,
+   "lon": -118.51764,
+   "z": 4268,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THUNDERBOLT_PEAK"
+  },
+  {
+   "name": "Temple Crag",
+   "lat": 37.10968,
+   "lon": -118.49153,
+   "z": 3957,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_TEMPLE_CRAG"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grenze": {
+  "prom": 80,
+  "kasten": true,
+  "vorland_z": 2300,
+  "glatt_m": 450
+ }
+}
