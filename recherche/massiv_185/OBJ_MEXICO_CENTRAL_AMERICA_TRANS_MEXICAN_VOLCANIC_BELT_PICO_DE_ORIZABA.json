@@ -1,0 +1,1525 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_PICO_DE_ORIZABA",
+ "name": "Pico de Orizaba",
+ "hoehe": 5636,
+ "lat": 19.03028,
+ "lon": -97.27028,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Dazit, oben lose Aschen und Schlacken",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pico de Orizaba",
+   "lat": 19.03028,
+   "lon": -97.27028,
+   "z": 5636,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wikipedia.com/wiki/Citlaltepec"
+  },
+  {
+   "art": "huette",
+   "name": "Piedra-Grande-Hütte (Octavio Álvarez)",
+   "lat": 19.06306,
+   "lon": -97.275,
+   "z": 4260,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+  },
+  {
+   "art": "huette",
+   "name": "Fausto-González-Gomar-Hütte",
+   "lat": 19.01417,
+   "lon": -97.26861,
+   "z": 4660,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/ruta-directa-espinazo/162508"
+  },
+  {
+   "art": "lager",
+   "name": "Lagerplatz beim Labyrinth",
+   "lat": 19.049,
+   "lon": -97.2726,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+  },
+  {
+   "art": "lager",
+   "name": "Cueva del Muerto (Biwakgrotte)",
+   "lat": 19.018,
+   "lon": -97.29,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12194308700/Climbing-the-Pico-de-Orizaba"
+  },
+  {
+   "art": "markant",
+   "name": "Sarcófago",
+   "lat": 19.042,
+   "lon": -97.279,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PICO_DE_ORIZABA_JAMAPA_GLACIER_ROUTE",
+   "name": "Jamapa-Gletscher (Nordseite, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1838,
+   "erstbegeher": "Henri Galeotti, Nicolas Funck, Auguste Ghiesbreght, Jean-Jules Linden (August 1838, Weg wahrscheinlich)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Firn bis 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende der Rinne über dem Aquädukt",
+     "lat": 19.05047,
+     "lon": -97.27405,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth aus Fels und Eisrinnen",
+     "lat": 19.04524,
+     "lon": -97.2725,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand des Jamapa",
+     "lat": 19.03905,
+     "lon": -97.27192,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufsteilung des Gletschers",
+     "lat": 19.03471,
+     "lon": -97.27154,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand bei der Eisnadel (Aguja de Hielo)",
+     "lat": 19.03155,
+     "lon": -97.27077,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad am Aquädukt und durch die Rinne",
+     "von_z": 4260,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Wegloses Geröll und Blockfelder unter dem Labyrinth",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Labyrinth: kurze Eisrinnen zwischen Felsrippen",
+     "von_z": 4900,
+     "bis_z": 5130,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Unterer Jamapa-Gletscher",
+     "von_z": 5130,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Steile obere Gletscherflanke",
+     "von_z": 5340,
+     "bis_z": 5560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Kraterrand nach rechts zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/glaciar-jamapa-ruta-normal/155416",
+    "https://www.summitpost.org/pico-de-orizaba/150192/p2",
+    "https://www.patagonia.com/blog/snow/skiing-pico-de-orizaba/",
+    "https://mexconnect.com/?p=17508",
+    "https://globalsummitguide.com/mountains-pico-de-orizaba-route-comparison/"
+   ],
+   "offen": "Laut Patagonia-Artikel stiegen die Botaniker 1838 über den Jamapa-Gletscher auf, Wikipedia nennt als erste belegte Besteigung 1848 (F. Maynard, G. Reynolds). Höhen der Zwischenpunkte aus dem Raster, Grenzen geschätzt. Gletscher schwindet (Rand nach 2024er Messung bei 5130 m).",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/glaciar-jamapa-ruta-normal/155416 (Jamapa)",
+    "Seite geöffnet: https://www.summitpost.org/pico-de-orizaba/150192/p2 (Routen)",
+    "Seite geöffnet: https://www.patagonia.com/blog/snow/skiing-pico-de-orizaba/ (1838)",
+    "Seite geöffnet: https://mexconnect.com/?p=17508 (Erstbesteigung)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_PICO_DE_ORIZABA_RUTA_SUR_SOUTH_ROUTE",
+   "name": "Ruta Sur (Südseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; 1941 über die Südseite begangen (Georges Estoppey)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 2 bis 3, Firn bis 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hütte Fausto González Gomar",
+     "lat": 19.01417,
+     "lon": -97.26861,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Asche- und Schutthänge über der Hütte",
+     "lat": 19.02003,
+     "lon": -97.27028,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe aus Stufen",
+     "lat": 19.02381,
+     "lon": -97.27064,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Aschenflanke",
+     "lat": 19.02733,
+     "lon": -97.27061,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Kraterrand",
+     "lat": 19.02952,
+     "lon": -97.27057,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sand und Geröll von der Hütte an den Kegel",
+     "von_z": 4660,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Lose Aschenhänge",
+     "von_z": 4900,
+     "bis_z": 5150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Felsige Rippe mit Stufen",
+     "von_z": 5150,
+     "bis_z": 5400,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194308700/Climbing-the-Pico-de-Orizaba"
+    },
+    {
+     "name": "Steile Aschen- und Firnflanke zum Kraterrand",
+     "von_z": 5400,
+     "bis_z": 5560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194308700/Climbing-the-Pico-de-Orizaba"
+    },
+    {
+     "name": "Kraterrand zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194308700/Climbing-the-Pico-de-Orizaba"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pico-de-orizaba/150192/p2",
+    "https://publications.americanalpineclub.org/articles/12194308700/Climbing-the-Pico-de-Orizaba",
+    "https://www.summitpost.org/pico-de-orizaba/climbers-log/150192/p13"
+   ],
+   "offen": "Erstbegehung nicht gefunden. 1941 begangen von San Andrés über die Cueva del Muerto, Schutt, Schnee und eine felsige Rippe zum Eisenkreuz am Kraterrand. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Orizaba Ruta Sur Sierra Negra route description hut Fausto Gonzalez Gomar heights",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12194308700/Climbing-the-Pico-de-Orizaba (Südseite 1941)",
+    "Seite geöffnet: https://www.summitpost.org/pico-de-orizaba/150192/p2 (South side)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ORIZABA_DIRECTA_ESPINAZO",
+   "name": "Ruta Directa-Espinazo (Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 2 bis 3, Firn bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hütte Fausto González Gomar",
+     "lat": 19.01417,
+     "lon": -97.26861,
+     "z": 4660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Bergs über der Hütte",
+     "lat": 19.01939,
+     "lon": -97.27231,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Rücken (Espinazo)",
+     "lat": 19.0235,
+     "lon": -97.2722,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Pulpito",
+     "lat": 19.02739,
+     "lon": -97.27099,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlich am Pulpito vorbei",
+     "lat": 19.0292,
+     "lon": -97.27018,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung zum Bergfuß",
+     "von_z": 4660,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-directa-espinazo/162508"
+    },
+    {
+     "name": "Aufstieg auf den südlichen Rücken",
+     "von_z": 4850,
+     "bis_z": 5100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-directa-espinazo/162508"
+    },
+    {
+     "name": "Felsbänder und steiler Firn am Rücken",
+     "von_z": 5100,
+     "bis_z": 5420,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-directa-espinazo/162508"
+    },
+    {
+     "name": "Am Pulpito (25 m Felssporn) vorbei",
+     "von_z": 5420,
+     "bis_z": 5560,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-directa-espinazo/162508"
+    },
+    {
+     "name": "Kraterrand zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-directa-espinazo/162508"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ruta-directa-espinazo/162508",
+    "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+   ],
+   "offen": "Jahr und Erstbegeher unbekannt. Linie nach SummitPost, Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/ruta-directa-espinazo/162508 (Directa-Espinazo)",
+    "Seite geöffnet: https://www.summitpost.org/pico-de-orizaba/150192/p2 (South side)"
+   ]
+  },
+  {
+   "id": "ROUTE_PICO_DE_ORIZABA_ESPOLN_DE_ORO",
+   "name": "Espolón de Oro (über den Sarcófago-Sattel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mäßiger Gletscher, Grat lose",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erste Rippe über Piedra Grande",
+     "lat": 19.04904,
+     "lon": -97.2783,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Sarcófago",
+     "lat": 19.03912,
+     "lon": -97.27683,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Sarcófago und Gipfelkegel",
+     "lat": 19.0373,
+     "lon": -97.27696,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn am Gipfelkegel",
+     "lat": 19.03389,
+     "lon": -97.27327,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": 19.03104,
+     "lon": -97.27109,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Geröll zur Rippe",
+     "von_z": 4260,
+     "bis_z": 4550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+    },
+    {
+     "name": "Loser Grat zum Sarcófago",
+     "von_z": 4550,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+    },
+    {
+     "name": "Flacher Sattel hinter dem Sarcófago",
+     "von_z": 4850,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+    },
+    {
+     "name": "Sporn zum Gipfelkegel",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+    },
+    {
+     "name": "Steile Firnflanke zum Rand",
+     "von_z": 5300,
+     "bis_z": 5560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+    },
+    {
+     "name": "Kraterrand zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/espol-n-de-oro/159636"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/espol-n-de-oro/159636",
+    "https://www.alpineascents.com/cybercasts/summit-orizaba/",
+    "https://globalsummitguide.com/mountains-pico-de-orizaba-route-comparison/"
+   ],
+   "offen": "Ein Erstbegehungsjahr war nicht zu finden (in der alten Liste stand 1968 ohne Beleg, nicht übernommen). Linie aus der Beschreibung, Lage des Sporns geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/espol-n-de-oro/159636 (Espolón de Oro)",
+    "\"Espolón de Oro\" Pico de Orizaba primera ascensión 1968 alpinistas ruta apertura",
+    "Citlaltépetl rutas de ascenso Glaciar de Jamapa Espolón de Oro cara sur cara oeste Chichimeco primer ascenso"
+   ]
+  },
+  {
+   "id": "MM_NEU_ORIZABA_SERPENTS_HEAD",
+   "name": "Serpent's Head (Westwand, Eis)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Wink Barrons, Barry Blanchard (Januar 1988)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "10 Seillängen Eis, 3. Grad",
+   "grad_uiaa": "WI3",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Querung unter den Sarcófago nach Südwesten",
+     "lat": 19.03582,
+     "lon": -97.28637,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 19.03028,
+     "lon": -97.28055,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Eisrinne",
+     "lat": 19.03006,
+     "lon": -97.27684,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Eis",
+     "lat": 19.02995,
+     "lon": -97.27426,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Kraterrand",
+     "lat": 19.03013,
+     "lon": -97.27141,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg um die Nordwestseite",
+     "von_z": 4260,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Unteres Wassereis",
+     "von_z": 4900,
+     "bis_z": 5150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Eisseillängen in der Wandmitte",
+     "von_z": 5150,
+     "bis_z": 5350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Auslaufende Firnflanke",
+     "von_z": 5350,
+     "bis_z": 5560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Rand zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/",
+    "https://www.summitpost.org/pico-de-orizaba/150192/p2",
+    "https://www.alanarnette.com/climbs/orizabafaq.php"
+   ],
+   "offen": "Jahr und Erstbegeher aus AAJ 2018, Länge und Eisgrad aus SummitPost. Genaue Lage in der Westwand geschätzt, nur bekannt, dass sie weit rechts (südlich) vom Serpent's Tail liegt.",
+   "gesucht": [
+    "Serpent's Head west face Orizaba Barry Blanchard 1988 WI new route American Alpine Journal Mexico",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/ (Serpent's Head)",
+    "Seite geöffnet: https://www.summitpost.org/pico-de-orizaba/150192/p2 (Serpent's Head)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ORIZABA_SERPENTS_TAIL",
+   "name": "Serpent's Tail (Sarcófago, Westseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Max Álvarez, Daniel Araiza (Oktober 2017)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4/5",
+   "grad_uiaa": "WI5",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Querung unter die Westseite des Sarcófago",
+     "lat": 19.03895,
+     "lon": -97.28337,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Felsband",
+     "lat": 19.03649,
+     "lon": -97.28165,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Felsband",
+     "lat": 19.03586,
+     "lon": -97.27972,
+     "z": 4860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante nördlich des Sarcófago",
+     "lat": 19.03846,
+     "lon": -97.27634,
+     "z": 4950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter den Sarcófago",
+     "von_z": 4260,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Drei Seillängen steiles dünnes Wassereis durch das Felsband",
+     "von_z": 4750,
+     "bis_z": 4860,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Mixed-Gelände nach links zur Oberkante",
+     "von_z": 4860,
+     "bis_z": 4950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/",
+    "https://publications.americanalpineclub.org/articles/13201214699"
+   ],
+   "offen": "Endet an der Oberkante der Wand nördlich des Sarcófago, nicht am Hauptgipfel. Höhen und Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/ (Serpent's Tail)",
+    "Pico de Orizaba Serpent's Head Cabeza de Serpiente west face route first ascent",
+    "Orizaba west face climbs Cara Oeste first ascent 1932 Club Exploraciones"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ORIZABA_DIRECTA_NOROCCIDENTAL",
+   "name": "Directa Cara Noroccidental",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Frank Gras und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, WI3+, 2 Seillängen",
+   "grad_uiaa": "WI3+",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter der Sarcófago-Wand",
+     "lat": 19.04058,
+     "lon": -97.27709,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trichter in der Nordwestseite",
+     "lat": 19.03696,
+     "lon": -97.27813,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerampe zwischen den beiden Mixedstücken",
+     "lat": 19.0358,
+     "lon": -97.27654,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Jamapa-Gletscher",
+     "lat": 19.036,
+     "lon": -97.27406,
+     "z": 5200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf dem Espolón-Weg zum Lager",
+     "von_z": 4260,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125622798/directa-cara-noroccidental"
+    },
+    {
+     "name": "Abseilen und Queren zum Trichter",
+     "von_z": 4750,
+     "bis_z": 4900,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125622798/directa-cara-noroccidental"
+    },
+    {
+     "name": "Unteres Mixedstück, rund 30 m, im Trichter",
+     "von_z": 4900,
+     "bis_z": 5050,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125622798/directa-cara-noroccidental"
+    },
+    {
+     "name": "Zweites Mixedstück, rund 90 m, zum Gletscher",
+     "von_z": 5050,
+     "bis_z": 5200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125622798/directa-cara-noroccidental"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/125622798/directa-cara-noroccidental",
+    "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+   ],
+   "offen": "Route endet laut Beschreibung am Jamapa-Gletscher. Höhen geschätzt. Laufend Steinschlag.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/125622798/directa-cara-noroccidental (Directa Cara Noroccidental)",
+    "Orizaba Northwest Face Direct mountainproject 2014 Gras",
+    "Pico de Orizaba routes summitpost Jamapa south face Serpent's Head Espolon de Oro"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ORIZABA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Jamapa-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1838,
+   "erstbegeher": "Henri Galeotti, Nicolas Funck, Auguste Ghiesbreght, Jean-Jules Linden (August 1838, Weg wahrscheinlich)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Firn bis 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende der Rinne über dem Aquädukt",
+     "lat": 19.05047,
+     "lon": -97.27405,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth aus Fels und Eisrinnen",
+     "lat": 19.04524,
+     "lon": -97.2725,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand des Jamapa",
+     "lat": 19.03905,
+     "lon": -97.27192,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufsteilung des Gletschers",
+     "lat": 19.03471,
+     "lon": -97.27154,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand bei der Eisnadel (Aguja de Hielo)",
+     "lat": 19.03155,
+     "lon": -97.27077,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad am Aquädukt und durch die Rinne",
+     "von_z": 4260,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Wegloses Geröll und Blockfelder unter dem Labyrinth",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Labyrinth: kurze Eisrinnen zwischen Felsrippen",
+     "von_z": 4900,
+     "bis_z": 5130,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Unterer Jamapa-Gletscher",
+     "von_z": 5130,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Steile obere Gletscherflanke",
+     "von_z": 5340,
+     "bis_z": 5560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Kraterrand nach rechts zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/glaciar-jamapa-ruta-normal/155416",
+    "https://www.summitpost.org/pico-de-orizaba/150192/p2",
+    "https://www.patagonia.com/blog/snow/skiing-pico-de-orizaba/",
+    "https://mexconnect.com/?p=17508",
+    "https://globalsummitguide.com/mountains-pico-de-orizaba-route-comparison/"
+   ],
+   "offen": "Gleiche Linie wie der Jamapa-Gletscher.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/glaciar-jamapa-ruta-normal/155416 (Normalweg)",
+    "Seite geöffnet: https://globalsummitguide.com/mountains-pico-de-orizaba-route-comparison/ (Vergleich)"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PICO_DE_ORIZABA_JAMAPA_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ORIZABA_ABSTIEG",
+   "name": "Abstieg über den Jamapa-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1838,
+   "erstbegeher": "Henri Galeotti, Nicolas Funck, Auguste Ghiesbreght, Jean-Jules Linden (August 1838, Weg wahrscheinlich)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Firn bis 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Hütte Piedra Grande",
+     "lat": 19.06306,
+     "lon": -97.275,
+     "z": 4260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende der Rinne über dem Aquädukt",
+     "lat": 19.05047,
+     "lon": -97.27405,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Labyrinth aus Fels und Eisrinnen",
+     "lat": 19.04524,
+     "lon": -97.2725,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand des Jamapa",
+     "lat": 19.03905,
+     "lon": -97.27192,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufsteilung des Gletschers",
+     "lat": 19.03471,
+     "lon": -97.27154,
+     "z": 5340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand bei der Eisnadel (Aguja de Hielo)",
+     "lat": 19.03155,
+     "lon": -97.27077,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel am Westrand des Kraters",
+     "lat": 19.03028,
+     "lon": -97.27028,
+     "z": 5636,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad am Aquädukt und durch die Rinne",
+     "von_z": 4260,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Wegloses Geröll und Blockfelder unter dem Labyrinth",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Labyrinth: kurze Eisrinnen zwischen Felsrippen",
+     "von_z": 4900,
+     "bis_z": 5130,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Unterer Jamapa-Gletscher",
+     "von_z": 5130,
+     "bis_z": 5340,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pico-de-orizaba/150192/p2"
+    },
+    {
+     "name": "Steile obere Gletscherflanke",
+     "von_z": 5340,
+     "bis_z": 5560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    },
+    {
+     "name": "Kraterrand nach rechts zum höchsten Punkt",
+     "von_z": 5560,
+     "bis_z": 5636,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glaciar-jamapa-ruta-normal/155416"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/glaciar-jamapa-ruta-normal/155416",
+    "https://www.summitpost.org/pico-de-orizaba/150192/p2",
+    "https://www.patagonia.com/blog/snow/skiing-pico-de-orizaba/",
+    "https://mexconnect.com/?p=17508",
+    "https://globalsummitguide.com/mountains-pico-de-orizaba-route-comparison/"
+   ],
+   "offen": "Üblicher Abstieg auf dem Aufstiegsweg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/glaciar-jamapa-ruta-normal/155416 (Descent)",
+    "Seite geöffnet: https://summitpost.org/espol-n-de-oro/159636 (Descent)"
+   ],
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PICO_DE_ORIZABA_JAMAPA_GLACIER_ROUTE"
+  }
+ ]
+}

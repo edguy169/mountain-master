@@ -1337,7 +1337,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 229.1 Central Mexican Volcanoes, Pico de Orizaba (1 Ziele, 3 Einträge)
 
-- [ ] Pico de Orizaba (5636 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_PICO_DE_ORIZABA.json`
+- [x] Pico de Orizaba (5636 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_PICO_DE_ORIZABA.json`
 
 ### Stück 228.1 Central Mexican Volcanoes, Popocatépetl (2 Ziele, 6 Einträge)
 
@@ -1350,7 +1350,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 231.1 Central Mexican Volcanoes, La Malinche (1 Ziele, 2 Einträge)
 
-- [ ] La Malinche (4461 m), 2, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_LA_MALINCHE.json`
+- [x] La Malinche (4461 m), 2, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_LA_MALINCHE.json`
 
 ### Stück 279.1 Colima Volcanic Complex (1 Ziele, 2 Einträge)
 

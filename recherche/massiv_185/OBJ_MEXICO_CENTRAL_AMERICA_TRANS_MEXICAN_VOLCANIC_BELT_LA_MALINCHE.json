@@ -1,0 +1,941 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_LA_MALINCHE",
+ "name": "La Malinche",
+ "hoehe": 4461,
+ "lat": 19.23111,
+ "lon": -98.03194,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Dazit, stark verwittert, viel Sand",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/mountain/150260"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel La Malinche",
+   "lat": 19.23111,
+   "lon": -98.03194,
+   "z": 4461,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150260"
+  },
+  {
+   "art": "ort",
+   "name": "Centro Vacacional IMSS La Malintzi",
+   "lat": 19.27906,
+   "lon": -98.04555,
+   "z": 3100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://summitpost.org/mountain/150260"
+  },
+  {
+   "art": "lager",
+   "name": "Zeltplätze an der Waldgrenze",
+   "lat": 19.244,
+   "lon": -98.031,
+   "z": 3950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/150260"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LA_MALINCHE_CENTRO_VACACIONAL_NORMAL_ROUTE",
+   "name": "Normalweg vom Centro Vacacional",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 am Gipfel",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Centro Vacacional IMSS La Malintzi",
+     "lat": 19.27906,
+     "lon": -98.04555,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldpfad über dem Schranken",
+     "lat": 19.25671,
+     "lon": -98.0377,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze",
+     "lat": 19.2436,
+     "lon": -98.031,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrücken",
+     "lat": 19.23675,
+     "lon": -98.03246,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nördlich des höchsten Punkts",
+     "lat": 19.23327,
+     "lon": -98.03194,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldwege und Abkürzer",
+     "von_z": 3100,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Steiler Waldpfad zur Baumgrenze",
+     "von_z": 3500,
+     "bis_z": 3917,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 27,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Sandige Hänge zum Grat",
+     "von_z": 3917,
+     "bis_z": 4150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-malinche-with-utm/376073"
+    },
+    {
+     "name": "Nordrücken",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-malinche-with-utm/376073"
+    },
+    {
+     "name": "Kurze Kraxelei zum Gipfel",
+     "von_z": 4330,
+     "bis_z": 4461,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150260",
+    "https://summitpost.org/la-malinche-with-utm/376073",
+    "https://fastestknowntime.com/route/malinche-mexico"
+   ],
+   "offen": "Erstbegehung unbekannt. Verlauf belegt, Zwischenhöhen und Lage aus dem Raster geschätzt.",
+   "gesucht": [
+    "La Malinche volcano route Centro Vacacional IMSS Malintzi ascent ridge summitpost routes east",
+    "Seite geöffnet: https://summitpost.org/mountain/150260 (Centro Vacacional)",
+    "Seite geöffnet: https://summitpost.org/la-malinche-with-utm/376073 (UTM)"
+   ]
+  },
+  {
+   "id": "ROUTE_LA_MALINCHE_EAST_RIDGE",
+   "name": "Ostseite von San Juan Ixtenco",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schutt und leichte Kletterei",
+   "grad_uiaa": "I+",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rangerstation über Ixtenco",
+     "lat": 19.23111,
+     "lon": -97.98851,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trockenes Bachbett",
+     "lat": 19.23231,
+     "lon": -97.99567,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hinter dem Cerro El Filete",
+     "lat": 19.2332,
+     "lon": -98.02366,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erodierte Osthänge",
+     "lat": 19.23181,
+     "lon": -98.02772,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand mit den Arenales",
+     "lat": 19.23019,
+     "lon": -98.02926,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg an der Forschungsstation vorbei",
+     "von_z": 3300,
+     "bis_z": 3550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ixtenco-route/592209"
+    },
+    {
+     "name": "Hinter dem Cerro El Filete herum",
+     "von_z": 3550,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ixtenco-route/592209"
+    },
+    {
+     "name": "Steiler erodierter Osthang",
+     "von_z": 3800,
+     "bis_z": 4100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ixtenco-route/592209"
+    },
+    {
+     "name": "Rand und flache Grasfläche",
+     "von_z": 4100,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ixtenco-route/592209"
+    },
+    {
+     "name": "Zwischen den Vorgipfeln über Blöcke",
+     "von_z": 4300,
+     "bis_z": 4461,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ixtenco-route/592209"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/ixtenco-route/592209",
+    "https://www.summitpost.org/la-malinche/climbers-log/150260/p2"
+   ],
+   "offen": "Erstbegehung unbekannt. Landmarken aus SummitPost, alle Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/ixtenco-route/592209 (Ixtenco)",
+    "La Malinche Ixtenco east face climb ranger station Cerro El Filete",
+    "Seite geöffnet: https://summitpost.org/mountain/150260 (Ixtenco Route)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALINCHE_ALTAMIRA",
+   "name": "Nordostweg von Altamira",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit Kraxelei",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Altamira am Ende der Fahrpiste",
+     "lat": 19.26604,
+     "lon": -98.0009,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplätze an der Waldgrenze",
+     "lat": 19.23951,
+     "lon": -98.02571,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke",
+     "lat": 19.23461,
+     "lon": -98.0298,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrpiste und Waldpfad",
+     "von_z": 3200,
+     "bis_z": 3950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Schutthänge über dem Wald",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Blöcke zum Gipfel",
+     "von_z": 4200,
+     "bis_z": 4461,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150260"
+   ],
+   "offen": "Nur Ausgangsort, Richtung Nordost und Lagerplätze bekannt. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/mountain/150260 (Altamira Route)",
+    "La Malinche Altamira route Huamantla northeast summit"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALINCHE_AXALTENCO",
+   "name": "Südweg von Axaltenco",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Axaltenco",
+     "lat": 19.18579,
+     "lon": -98.03194,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang an der Waldgrenze",
+     "lat": 19.22383,
+     "lon": -98.03194,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg von Süden",
+     "von_z": 3200,
+     "bis_z": 3950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Südflanke zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4461,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150260"
+   ],
+   "offen": "Nur Start (3200 m) und Südseite belegt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/mountain/150260 (Axaltenco Route)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALINCHE_CANOA",
+   "name": "Südwestweg von San Isidro und Canoa",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "langer Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberhalb von San Miguel Canoa",
+     "lat": 19.19982,
+     "lon": -98.06507,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestrücken an der Waldgrenze",
+     "lat": 19.22424,
+     "lon": -98.03921,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Zustieg durch den Wald",
+     "von_z": 3100,
+     "bis_z": 3950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Südwestrücken zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4461,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/150260"
+   ],
+   "offen": "Nur Ausgangsorte und Richtung Südwest belegt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/mountain/150260 (San Isidro/Canoa)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MALINCHE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: vom Centro Vacacional",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 am Gipfel",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Centro Vacacional IMSS La Malintzi",
+     "lat": 19.27906,
+     "lon": -98.04555,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldpfad über dem Schranken",
+     "lat": 19.25671,
+     "lon": -98.0377,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze",
+     "lat": 19.2436,
+     "lon": -98.031,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrücken",
+     "lat": 19.23675,
+     "lon": -98.03246,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nördlich des höchsten Punkts",
+     "lat": 19.23327,
+     "lon": -98.03194,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldwege und Abkürzer",
+     "von_z": 3100,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Steiler Waldpfad zur Baumgrenze",
+     "von_z": 3500,
+     "bis_z": 3917,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 27,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Sandige Hänge zum Grat",
+     "von_z": 3917,
+     "bis_z": 4150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-malinche-with-utm/376073"
+    },
+    {
+     "name": "Nordrücken",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-malinche-with-utm/376073"
+    },
+    {
+     "name": "Kurze Kraxelei zum Gipfel",
+     "von_z": 4330,
+     "bis_z": 4461,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150260",
+    "https://summitpost.org/la-malinche-with-utm/376073",
+    "https://fastestknowntime.com/route/malinche-mexico"
+   ],
+   "offen": "Beliebtester Weg, gleiche Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/mountain/150260 (standard)",
+    "La Malinche normal route trail easiest"
+   ],
+   "gleich_wie": "ROUTE_LA_MALINCHE_CENTRO_VACACIONAL_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MALINCHE_ABSTIEG",
+   "name": "Abstieg zum Centro Vacacional",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 am Gipfel",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Centro Vacacional IMSS La Malintzi",
+     "lat": 19.27906,
+     "lon": -98.04555,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldpfad über dem Schranken",
+     "lat": 19.25671,
+     "lon": -98.0377,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze",
+     "lat": 19.2436,
+     "lon": -98.031,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrücken",
+     "lat": 19.23675,
+     "lon": -98.03246,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nördlich des höchsten Punkts",
+     "lat": 19.23327,
+     "lon": -98.03194,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel La Malinche",
+     "lat": 19.23111,
+     "lon": -98.03194,
+     "z": 4461,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldwege und Abkürzer",
+     "von_z": 3100,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Steiler Waldpfad zur Baumgrenze",
+     "von_z": 3500,
+     "bis_z": 3917,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 27,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    },
+    {
+     "name": "Sandige Hänge zum Grat",
+     "von_z": 3917,
+     "bis_z": 4150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-malinche-with-utm/376073"
+    },
+    {
+     "name": "Nordrücken",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-malinche-with-utm/376073"
+    },
+    {
+     "name": "Kurze Kraxelei zum Gipfel",
+     "von_z": 4330,
+     "bis_z": 4461,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/150260",
+    "https://summitpost.org/la-malinche-with-utm/376073",
+    "https://fastestknowntime.com/route/malinche-mexico"
+   ],
+   "offen": "Üblicher Abstieg auf dem Normalweg (sandig), Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/la-malinche/climbers-log/150260/p2 (descent)",
+    "Seite geöffnet: https://summitpost.org/ixtenco-route/592209 (descend)"
+   ],
+   "gleich_wie": "ROUTE_LA_MALINCHE_CENTRO_VACACIONAL_NORMAL_ROUTE"
+  }
+ ]
+}
