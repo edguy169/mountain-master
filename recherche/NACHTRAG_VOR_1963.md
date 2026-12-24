@@ -60,7 +60,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Überschreitung von der Engstligenalp über den Strubelgletscher und das Strubeljoch zum Westgipfel (Abstieg nach Lenk) (`ROUTE_WILDSTRUBEL_WILDSTRUBEL_TRAVERSE_FROM_ENGSTLIGENALP_TO_LENK`)
   - Von der Wildstrubelhütte über den Gletscher der Plaine Morte und den Südwestgrat (`MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT`)
   - Nordcouloir von der Fluhseehütte (Abstieg zur Lämmerenhütte) (`MM_NEU_WILDSTRUBEL_NORDCOULOIR_FLUHSEE`)
-- [ ] Breithorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
+- [x] Breithorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN.json`
   - Halbe Überschreitung, Ostgrat zum Mittelgipfel (`ROUTE_BREITHORN_HALF_TRAVERSE`)
   - Triftjigrat von der Gandegghütte (`ROUTE_BREITHORN_TRIFTJIGRAT`)
   - Younggrat (Klein Triftjigrat) zum Östlichen Breithorn (`ROUTE_BREITHORN_YOUNG_CHLI_TRIFTJIGRAT`)
