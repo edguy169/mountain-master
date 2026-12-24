@@ -1,0 +1,74 @@
+{
+ "nr": 200,
+ "name": "High Atlas, Jebel Toubkal",
+ "ordner": "massiv_200_high_atlas_jebel_toubkal",
+ "stueck": "248.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  200
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32629,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2800,
+ "schneegrenze": 5150,
+ "hauptwind_grad": 266,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Jebel Toubkal",
+   "lat": 31.06064,
+   "lon": -7.915739,
+   "z": 4167,
+   "id": "OBJ_NORTH_AFRICA_HIGH_ATLAS_JEBEL_TOUBKAL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 149 m neben der Kartenliste"
+  },
+  {
+   "name": "Ouanoukrim",
+   "lat": 31.036722,
+   "lon": -7.947339,
+   "z": 4089,
+   "id": "OBJ_NORTH_AFRICA_HIGH_ATLAS_OUANOUKRIM",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Annahme. Es gibt nur 30-m-Höhen. Der Gipfel des Toubkal liegt im Gelände 149 m neben der Kartenliste und ist auf die höchste Stelle gerückt, der Ouanoukrim 36 m.",
+  "Annahme. Das Programm wollte die Karte als Vulkan bauen, weil die Recherche Andesit und Rhyolith nennt. Der Toubkal ist aber kein Vulkan mit Krater und Asche, deshalb als gewöhnliches Hochgebirge gebaut. Gestein Andesit, brüchig (Stufe 2).",
+  "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 224 m verschoben), die Lagen bleiben geschätzt. Am Nordgrat des Ouanoukrim ist der Akioud im Gelände 3978 m statt 4035 m hoch.",
+  "Annahme. Die Hütte Refuge du Toubkal liegt 200 m neben der Landkarte, das bleibt so (kein Fehler laut Prüfung).",
+  "Annahme. Baumgrenze 2800 m und Schneegrenze 5150 m sind geschätzt. Die Grenze rechnet das Programm selbst, 155 km² (Liste 161). Im Norden stößt sie an 39 Stellen an den Rand der groben Höhen, am Bild ist dort nichts abgeschnitten."
+ ]
+}
