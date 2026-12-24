@@ -1,0 +1,441 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_MARCONI_CENTRAL",
+ "name": "Cerro Marconi Central",
+ "hoehe": 2401,
+ "lat": -49.21306,
+ "lon": -73.14372,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide), Gipfelaufbau mit Rauhreispilzen",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cerro Marconi Central",
+   "lat": -49.21306,
+   "lon": -73.14372,
+   "z": 2401,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand (Randkluft der La SuperWhillans)",
+   "lat": -49.2135,
+   "lon": -73.138,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://colinhaley.com/?p=1404"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand",
+   "lat": -49.212,
+   "lon": -73.15,
+   "z": 1700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+  },
+  {
+   "art": "markant",
+   "name": "Ende der Rampe, Beginn der Rinne zum Grat",
+   "lat": -49.2132,
+   "lon": -73.142,
+   "z": 2250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/colin-haley-and-rolando-garibotti-make-first-ascent-of-cerro-marconi-central-in-patagonia.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2401 m in der Massivliste, Pataclimb und AAJ nennen ca. 2380 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Gipfel sind geschätzt. Der Fuß der Ostwand liegt mit 1800 m auf den rund 600 m der La SuperWhillans (AAJ), die Blogseite nennt 600 bis 700 m. Der Fuß der Westwand liegt mit 1700 m auf den 700 m der Route von 1966. Das Ende der Rampe auf 2250 m ist nur gesetzt, die Quellen nennen eine Rampe und eine Rinne zum Grat ohne Höhen.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen nicht auf den Seiten, deshalb haben die beiden Routen je einen einzigen Abschnitt mit dem Gesamtgrad. Der Zustieg von Niponino oder von der Río Eléctrico Seite über den Paso Marconi zum Fuß der Wände ist nicht als Abschnitt aufgeführt. Weitere Routen am Berg fanden sich in keiner gelesenen Quelle. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_MARCONI_CENTRAL_LA_SUPERWHILLANS_EAST_FACE",
+   "name": "La SuperWhillans (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Colin Haley (USA) und Rolando Garibotti (Argentinien), 18. Dezember 2013, erste vollständige Besteigung des Berges; zweite Begehung am Tag danach Carlos Molina und Iñaki Coussirat; Alleinversuche Haley am 1. und 3. September 2013 und mit Andrea Di Donato November 2012, abgebrochen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, AI3 M3, überwiegend 60 Grad, stellenweise 70 Grad (AAJ, Blog)",
+   "grad_uiaa": "AI3, M3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Randkluft der La SuperWhillans)",
+     "lat": -49.2135,
+     "lon": -73.138,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe",
+     "lat": -49.21333,
+     "lon": -73.14022,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rampe, Beginn der Rinne zum Grat",
+     "lat": -49.2132,
+     "lon": -73.142,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Grat",
+     "lat": -49.21312,
+     "lon": -73.14303,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Marconi Central",
+     "lat": -49.21306,
+     "lon": -73.14372,
+     "z": 2401,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe und Rinne durch die Ostwand zum Gipfelgrat, eine Länge AI3 M3 beim Zugang zum Grat (Gesamtgrad)",
+     "von_z": 1800,
+     "bis_z": 2401,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/?p=1404"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://colinhaley.com/?p=1404",
+    "https://publications.americanalpineclub.org/articles/13201212762",
+    "https://www.planetmountain.com/en/news/alpinism/colin-haley-and-rolando-garibotti-make-first-ascent-of-cerro-marconi-central-in-patagonia.html",
+    "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "pataclimb Cerro Marconi Central routes Chaltén marconigroup",
+    "Cerro Marconi Central La Superwhillans east face Haley Garibotti 2013",
+    "Cerro Marconi Central west face 1966 Köpcke Naccachian Triep",
+    "Cerro Marconi Central new route second route west face ascent",
+    "Cerro Marconi Central Carlos Rey 1965 attempt Marconi expedition",
+    "Abruf https://colinhaley.com/?p=1404",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212762",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/colin-haley-and-rolando-garibotti-make-first-ascent-of-cerro-marconi-central-in-patagonia.html"
+   ],
+   "offen": "Die auffällige Rampe schneidet schräg durch die Ostwand, aus der Rampe quert man in eine Rinne (AI3 M3), die zum Gipfelgrat führt. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad (Eis bei 70 Grad, Fels 3). Der AAJ Bericht nennt 600 m, das Blog 600 bis 700 m Höhenunterschied von der Randkluft zum Gipfel, fünf Stunden Aufstieg und fünf Stunden Abstieg. Der Fels ist kompakt und mit Raureif bedeckt, Haken werden empfohlen. Zustieg nach dem Blog am 17. Dezember von Paso Marconi quer über den Gletscher zum Wandfuß (der Zustiegsgraben war ausgeapert und schlecht), die Alternative ist eine lange Rinne vom Tal des Río Eléctrico. Die Seite von Pataclimb schreibt, Garibotti habe nach einer Verletzung rund 20 m unter dem Gipfel aufgehört, der Blog zeigt Garibotti auf dem Gipfel und nennt den Berg vollständig bestiegen. Die Höhen sind angesetzt. Abstieg mit rund 12 Abseilstellen und Abklettern des Gipfelgrats. Der Name erinnert an die Whillans Rampe der Poincenot und spielt auf die Supercanaleta an.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CERRO_MARCONI_CENTRAL_WEST_FACE_1966_ARGENTINE_ATTEMPT_LINE",
+   "name": "Westwand 1966 (Versuch Köpcke, Naccachian und Triep)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "Edgard Köpcke, Avedis Naccachian und Enrique Triep (Argentinien), Januar 1966, bis in die Nähe der Gipfelpilze, nicht auf dem Gipfel; Versuch Carlos Rey 1965",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "700 m, bis 60 Grad und Fels 5, 15 Abseilstellen (Pataclimb)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": -49.212,
+     "lon": -73.15,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Westwand",
+     "lat": -49.21253,
+     "lon": -73.14686,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt unter den Gipfelpilzen",
+     "lat": -49.21303,
+     "lon": -73.14391,
+     "z": 2380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Westwand bis in die Nähe der Gipfelpilze (Gesamtgrad 60 Grad und Fels 5)",
+     "von_z": 1700,
+     "bis_z": 2380,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "https://publications.americanalpineclub.org/articles/12196618802",
+    "https://colinhaley.com/?p=1404"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "pataclimb Cerro Marconi Central routes Chaltén marconigroup",
+    "Cerro Marconi Central La Superwhillans east face Haley Garibotti 2013",
+    "Cerro Marconi Central west face 1966 Köpcke Naccachian Triep",
+    "Cerro Marconi Central new route second route west face ascent",
+    "Cerro Marconi Central Carlos Rey 1965 attempt Marconi expedition",
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12196618802",
+    "Abruf https://colinhaley.com/?p=1404"
+   ],
+   "offen": "Die Seilschaft stieg rund 700 m, nach der Seite bis 60 Grad und Fels 5, und kletterte zurück mit 15 Abseilstellen. Der Berg gilt deshalb erst 2013 als vollständig bestiegen. Zustieg über den Paso Marconi. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad. Der Fuß der Wand (1700 m) und der Höchstpunkt (2380 m) sind angesetzt. Das AAJ von 1966 nennt eine Expedition des Centro Andino Buenos Aires unter Carlos Comesaña am Cerro Marconi, ohne die Westwand zu beschreiben. Das Blog nennt den Versuch einen Versuch am oder nahe dem Gipfelgrat.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_MARCONI_CENTRAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die La SuperWhillans",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Colin Haley (USA) und Rolando Garibotti (Argentinien), 18. Dezember 2013, erste vollständige Besteigung des Berges; zweite Begehung am Tag danach Carlos Molina und Iñaki Coussirat; Alleinversuche Haley am 1. und 3. September 2013 und mit Andrea Di Donato November 2012, abgebrochen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "600 m, AI3 M3, überwiegend 60 Grad, stellenweise 70 Grad (AAJ, Blog)",
+   "grad_uiaa": "AI3, M3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Randkluft der La SuperWhillans)",
+     "lat": -49.2135,
+     "lon": -73.138,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampe",
+     "lat": -49.21333,
+     "lon": -73.14022,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rampe, Beginn der Rinne zum Grat",
+     "lat": -49.2132,
+     "lon": -73.142,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Grat",
+     "lat": -49.21312,
+     "lon": -73.14303,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Marconi Central",
+     "lat": -49.21306,
+     "lon": -73.14372,
+     "z": 2401,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe und Rinne durch die Ostwand zum Gipfelgrat, eine Länge AI3 M3 beim Zugang zum Grat (Gesamtgrad)",
+     "von_z": 1800,
+     "bis_z": 2401,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/?p=1404"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://colinhaley.com/?p=1404",
+    "https://publications.americanalpineclub.org/articles/13201212762",
+    "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "pataclimb Cerro Marconi Central routes Chaltén marconigroup",
+    "Cerro Marconi Central La Superwhillans east face Haley Garibotti 2013",
+    "Cerro Marconi Central west face 1966 Köpcke Naccachian Triep",
+    "Cerro Marconi Central new route second route west face ascent",
+    "Cerro Marconi Central Carlos Rey 1965 attempt Marconi expedition",
+    "Abruf https://colinhaley.com/?p=1404",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/colin-haley-and-rolando-garibotti-make-first-ascent-of-cerro-marconi-central-in-patagonia.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+   ],
+   "offen": "Die La SuperWhillans ist die einzige Route, die den Gipfel erreicht, und hat den niedrigsten angegebenen Grad am Berg (AI3 M3). Dass sie der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der La SuperWhillans.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CERRO_MARCONI_CENTRAL_LA_SUPERWHILLANS_EAST_FACE"
+  },
+  {
+   "id": "MM_NEU_CERRO_MARCONI_CENTRAL_ABSTIEG",
+   "name": "Üblicher Abstieg über die La SuperWhillans (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Colin Haley und Rolando Garibotti, 18. Dezember 2013, Abstieg auf der Aufstiegsroute",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Ostwand, etwa 12 Abseilstellen (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Randkluft der La SuperWhillans)",
+     "lat": -49.2135,
+     "lon": -73.138,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": -49.21328,
+     "lon": -73.14086,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Marconi Central",
+     "lat": -49.21306,
+     "lon": -73.14372,
+     "z": 2401,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die untere Ostwand zum Gletscher",
+     "von_z": 1800,
+     "bis_z": 2100,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/?p=1404",
+     "abseilen": true,
+     "hoehe_m": 300
+    },
+    {
+     "name": "Abseilen über die Rampe",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://colinhaley.com/?p=1404",
+     "abseilen": true,
+     "hoehe_m": 150
+    },
+    {
+     "name": "Abseilen über die Rinne vom Grat",
+     "von_z": 2250,
+     "bis_z": 2401,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+     "abseilen": true,
+     "hoehe_m": 150
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://colinhaley.com/?p=1404",
+    "https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "https://publications.americanalpineclub.org/articles/13201212762"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html",
+    "pataclimb Cerro Marconi Central routes Chaltén marconigroup",
+    "Cerro Marconi Central La Superwhillans east face Haley Garibotti 2013",
+    "Cerro Marconi Central west face 1966 Köpcke Naccachian Triep",
+    "Cerro Marconi Central new route second route west face ascent",
+    "Cerro Marconi Central Carlos Rey 1965 attempt Marconi expedition",
+    "Abruf https://colinhaley.com/?p=1404",
+    "Abruf https://pataclimb.com/climbingareas/chalten/marconigroup/marconicentral.html"
+   ],
+   "offen": "Der Abstieg dauerte nach dem Blog rund fünf Stunden, viel Zeit ging in gute Standplätze, an einer Stelle seilte man gleichzeitig von einem Raureifpilz ab. Pataclimb nennt rund 12 Abseilstellen und das Abklettern des Gipfelgrats. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Längen der einzelnen Abseilstellen sind aus den Höhen gerechnet und nicht belegt. Der Rückweg über den Gletscher zum Paso Marconi ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
