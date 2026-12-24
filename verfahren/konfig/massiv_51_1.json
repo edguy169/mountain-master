@@ -1,0 +1,1736 @@
+{
+ "nr": 56,
+ "name": "Neuseeländische Alpen, Mount Whitcombe",
+ "ordner": "massiv_56_neuseelaendische_alpen_mount_whitcombe",
+ "stueck": "51.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  56
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32759,
+ "hoehen": [
+  "neuseeland",
+  "copernicus"
+ ],
+ "rgi": 18,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1250,
+ "schneegrenze": 1900,
+ "hauptwind_grad": 266,
+ "gestein": {
+  "standard": "Grauwacke",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "gestein": "Grauwacke",
+    "fest": 3,
+    "umriss": [
+     [
+      -43.2158,
+      170.9135
+     ],
+     [
+      -43.2142,
+      170.9172
+     ],
+     [
+      -43.22,
+      170.9215
+     ],
+     [
+      -43.2262,
+      170.9195
+     ],
+     [
+      -43.233,
+      170.9145
+     ],
+     [
+      -43.238,
+      170.911
+     ],
+     [
+      -43.24,
+      170.9
+     ],
+     [
+      -43.2375,
+      170.893
+     ],
+     [
+      -43.231,
+      170.9018
+     ],
+     [
+      -43.2292,
+      170.906
+     ],
+     [
+      -43.226,
+      170.9088
+     ],
+     [
+      -43.2221,
+      170.9118
+     ]
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Whitcombe",
+   "lat": -43.21609,
+   "lon": 170.91281,
+   "z": 2650,
+   "id": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_WHITCOMBE",
+   "suche_m": 150
+  },
+  {
+   "name": "Mount Evans",
+   "lat": -43.18562,
+   "lon": 170.92589,
+   "z": 2620,
+   "id": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_EVANS",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Mount Whitcombe, Südostwand 2": 4
+ },
+ "hinweise_hoehen": [
+  "LiDAR 1 m, Toitū Te Whenua Land Information New Zealand (LINZ) und Partner, CC BY 4.0",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_WHITCOMBE_NORMAL_GLACIER_SNOW_ICE_ROUTE": {
+   "punkte": [
+    [
+     "Erewhon Peak",
+     -43.21348,
+     170.92127,
+     2436
+    ],
+    [
+     "Kamm über dem Erewhon Col",
+     -43.2131,
+     170.9192,
+     2340
+    ],
+    [
+     "Sattel zwischen Erewhon Peak und Whitcombe",
+     -43.21391,
+     170.91736,
+     2320
+    ],
+    [
+     "Schmale Schneide im Nordostgrat",
+     -43.2148,
+     170.9157,
+     2445
+    ],
+    [
+     "Nordostgrat",
+     -43.2153,
+     170.9149,
+     2505
+    ],
+    [
+     "Gipfel Mount Whitcombe",
+     -43.21613,
+     170.91271,
+     2642
+    ]
+   ],
+   "enden": [
+    2320,
+    2505
+   ]
+  },
+  "ROUTE_MOUNT_WHITCOMBE_RAMSAY_FACE": {
+   "punkte": [
+    [
+     "Untere Ramsay Moräne",
+     -43.2337,
+     170.9132,
+     1307
+    ],
+    [
+     "Schuttbänder der Ramsay Face",
+     -43.2332,
+     170.9123,
+     1435
+    ],
+    [
+     "Fuß des Pfeilers",
+     -43.2321,
+     170.9112,
+     1706
+    ],
+    [
+     "Pfeilerkante",
+     -43.2311,
+     170.9099,
+     1975
+    ],
+    [
+     "Pfeiler in der Ramsay Face",
+     -43.2305,
+     170.9086,
+     2185
+    ],
+    [
+     "Unter dem steilen Schluss",
+     -43.2298,
+     170.9071,
+     2448
+    ],
+    [
+     "Niedriger Gipfel",
+     -43.22923,
+     170.90629,
+     2511
+    ],
+    [
+     "Scharte nördlich des niedrigen Gipfels",
+     -43.2279,
+     170.9079,
+     2406
+    ],
+    [
+     "Hauptkamm vor dem Middle Peak",
+     -43.2249,
+     170.9094,
+     2496
+    ],
+    [
+     "Firn unter dem Middle Peak",
+     -43.2222,
+     170.9112,
+     2571
+    ],
+    [
+     "Scharte zwischen Middle Peak und Hauptgipfel",
+     -43.2189,
+     170.9121,
+     2519
+    ],
+    [
+     "Gipfel Mount Whitcombe",
+     -43.21613,
+     170.91271,
+     2642
+    ]
+   ],
+   "enden": [
+    1435,
+    2185,
+    2511
+   ]
+  },
+  "MM_NEU_MOUNT_WHITCOMBE_LEVIATHAN": {
+   "punkte": [
+    [
+     "Fuß von Leviathan",
+     -43.2358,
+     170.9121,
+     1264
+    ],
+    [
+     "Untere Firnbänder",
+     -43.234,
+     170.9091,
+     1651
+    ],
+    [
+     "Eisstufen in der Wand",
+     -43.2316,
+     170.9076,
+     2121
+    ],
+    [
+     "Obere Firnbänder",
+     -43.2303,
+     170.9067,
+     2365
+    ],
+    [
+     "Rechtsschlenker unter dem Schluss",
+     -43.2296,
+     170.9073,
+     2433
+    ],
+    [
+     "Ausstieg rechts vom niedrigen Gipfel",
+     -43.2289,
+     170.9069,
+     2472
+    ],
+    [
+     "Scharte nördlich des niedrigen Gipfels",
+     -43.2279,
+     170.9079,
+     2406
+    ],
+    [
+     "Hauptkamm vor dem Middle Peak",
+     -43.2249,
+     170.9094,
+     2496
+    ],
+    [
+     "Firn unter dem Middle Peak",
+     -43.2222,
+     170.9112,
+     2571
+    ],
+    [
+     "Scharte zwischen Middle Peak und Hauptgipfel",
+     -43.2189,
+     170.9121,
+     2519
+    ],
+    [
+     "Gipfel Mount Whitcombe",
+     -43.21613,
+     170.91271,
+     2642
+    ]
+   ],
+   "enden": [
+    1651,
+    2121,
+    2472
+   ]
+  },
+  "MM_NEU_MOUNT_WHITCOMBE_MIDDLE_PEAK_ROUTE": {
+   "punkte": [
+    [
+     "Ramsay Gletscher unter der Felsrippe",
+     -43.2259,
+     170.9178,
+     1480
+    ],
+    [
+     "Felsrippe",
+     -43.2253,
+     170.9158,
+     1720
+    ],
+    [
+     "Lose Felsrippe",
+     -43.2248,
+     170.9134,
+     2013
+    ],
+    [
+     "Obere Rippe",
+     -43.2236,
+     170.9125,
+     2375
+    ],
+    [
+     "Middle Peak",
+     -43.22203,
+     170.91196,
+     2616
+    ]
+   ],
+   "enden": [
+    2013
+   ]
+  },
+  "MM_NEU_MOUNT_WHITCOMBE_MIDDLE_PEAK_WEST": {
+   "punkte": [
+    [
+     "Kopf des Leeb Gletschers",
+     -43.2205,
+     170.9065,
+     2338
+    ],
+    [
+     "Westseite des Middle Peak",
+     -43.2212,
+     170.9102,
+     2454
+    ],
+    [
+     "Middle Peak",
+     -43.22203,
+     170.91196,
+     2616
+    ]
+   ],
+   "enden": [
+    2454
+   ]
+  },
+  "MM_NEU_MOUNT_WHITCOMBE_VANE_STREAM": {
+   "punkte": [
+    [
+     "Zustieg von der Vane Stream",
+     -43.2261,
+     170.8866,
+     1807
+    ],
+    [
+     "Lornty Gletscher",
+     -43.2258,
+     170.8929,
+     1974
+    ],
+    [
+     "Übergang zum Leeb Gletscher",
+     -43.2225,
+     170.8945,
+     2137
+    ],
+    [
+     "Leeb Gletscher",
+     -43.2203,
+     170.8975,
+     2198
+    ],
+    [
+     "Oberer Leeb Gletscher",
+     -43.219,
+     170.906,
+     2346
+    ],
+    [
+     "Firn unter dem Westaufbau",
+     -43.2172,
+     170.9094,
+     2440
+    ],
+    [
+     "Firnsattel zum Snow Dome",
+     -43.216,
+     170.9108,
+     2568
+    ],
+    [
+     "Gipfel Mount Whitcombe",
+     -43.21613,
+     170.91271,
+     2642
+    ]
+   ],
+   "enden": [
+    2198,
+    2440
+   ]
+  },
+  "ROUTE_MOUNT_EVANS_ORIGINAL_NORMAL_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Oberer McKenzie Gletscher",
+     -43.1783,
+     170.929,
+     2013
+    ],
+    [
+     "Felsplatten der Nordwand",
+     -43.1794,
+     170.9273,
+     2117
+    ],
+    [
+     "Einmündung in den North West Ridge",
+     -43.1804,
+     170.925,
+     2416
+    ],
+    [
+     "North West Ridge",
+     -43.1817,
+     170.9256,
+     2503
+    ],
+    [
+     "Nordgipfel",
+     -43.18377,
+     170.92611,
+     2602
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2117,
+    2416
+   ]
+  },
+  "MM_NEU_MOUNT_EVANS_WEST_RIDGE": {
+   "punkte": [
+    [
+     "Red Lion Col",
+     -43.18856,
+     170.91801,
+     2243
+    ],
+    [
+     "Schutt und Felsstufen über dem Red Lion Col",
+     -43.1876,
+     170.9198,
+     2290
+    ],
+    [
+     "Rinnen auf der County Seite",
+     -43.1874,
+     170.9222,
+     2345
+    ],
+    [
+     "West Ridge",
+     -43.1874,
+     170.9243,
+     2509
+    ],
+    [
+     "Südgipfel",
+     -43.1871,
+     170.9256,
+     2592
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2290,
+    2345
+   ]
+  },
+  "MM_NEU_MOUNT_EVANS_EAST_FACE": {
+   "punkte": [
+    [
+     "Bracken Schneefeld",
+     -43.1902,
+     170.9359,
+     1995
+    ],
+    [
+     "Schmale Rinne zum Shelf Gletscher",
+     -43.1893,
+     170.935,
+     2097
+    ],
+    [
+     "Ausstieg der Rinne",
+     -43.1885,
+     170.9347,
+     2202
+    ],
+    [
+     "Shelf Gletscher unter der Ostwand",
+     -43.1878,
+     170.9292,
+     2240
+    ],
+    [
+     "Rippe in der Ostwand",
+     -43.1874,
+     170.9276,
+     2316
+    ],
+    [
+     "Südgipfel",
+     -43.1871,
+     170.9257,
+     2592
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2202,
+    2240
+   ]
+  },
+  "MM_NEU_MOUNT_EVANS_NORTH_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Bracken Schneefeld unter dem Nordostgrat",
+     -43.1902,
+     170.9359,
+     1995
+    ],
+    [
+     "Schmale Rinne zum Shelf Gletscher",
+     -43.1893,
+     170.935,
+     2097
+    ],
+    [
+     "Ausstieg der Rinne",
+     -43.1885,
+     170.9347,
+     2202
+    ],
+    [
+     "Shelf Gletscher am Nordostgrat",
+     -43.1845,
+     170.9322,
+     2157
+    ],
+    [
+     "Firn unter dem Nordostgrat",
+     -43.1832,
+     170.9328,
+     2168
+    ],
+    [
+     "Auf dem North East Ridge",
+     -43.1822,
+     170.9333,
+     2190
+    ],
+    [
+     "Felsstufen im North East Ridge",
+     -43.1823,
+     170.9305,
+     2392
+    ],
+    [
+     "Oberer North East Ridge",
+     -43.1822,
+     170.9282,
+     2437
+    ],
+    [
+     "Nordgipfel",
+     -43.18377,
+     170.92611,
+     2602
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2168,
+    2190
+   ]
+  },
+  "MM_NEU_MOUNT_EVANS_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Bracken Schneefeld am East Ridge",
+     -43.193,
+     170.9316,
+     2155
+    ],
+    [
+     "Firngrat",
+     -43.1908,
+     170.9304,
+     2316
+    ],
+    [
+     "Unterer East Ridge",
+     -43.1889,
+     170.9279,
+     2468
+    ],
+    [
+     "Scharte vor dem Aufschwung",
+     -43.1883,
+     170.9267,
+     2456
+    ],
+    [
+     "Loser Flankenquergang zum West Ridge",
+     -43.1876,
+     170.9254,
+     2540
+    ],
+    [
+     "Südgipfel",
+     -43.1871,
+     170.9256,
+     2592
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2468,
+    2540
+   ]
+  },
+  "MM_NEU_MOUNT_EVANS_NORTH_FACE_VARIATION": {
+   "punkte": [
+    [
+     "Fuß der Nordwand",
+     -43.1797,
+     170.93,
+     2130
+    ],
+    [
+     "Nordwand, Wandmitte",
+     -43.1812,
+     170.929,
+     2312
+    ],
+    [
+     "Oberer North East Ridge",
+     -43.1822,
+     170.9282,
+     2437
+    ],
+    [
+     "Nordgipfel",
+     -43.18377,
+     170.92611,
+     2602
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2437
+   ]
+  },
+  "MM_NEU_MOUNT_EVANS_NORTH_WEST_RIDGE": {
+   "punkte": [
+    [
+     "Fuß des North West Ridge",
+     -43.1751,
+     170.9185,
+     1969
+    ],
+    [
+     "Erste Stufe im North West Ridge",
+     -43.17605,
+     170.919,
+     2106
+    ],
+    [
+     "Firnrampe",
+     -43.1776,
+     170.9212,
+     2218
+    ],
+    [
+     "Kopf im North West Ridge",
+     -43.1783,
+     170.9228,
+     2296
+    ],
+    [
+     "Scharte im North West Ridge",
+     -43.17906,
+     170.92399,
+     2346
+    ],
+    [
+     "Einmündung in den North West Ridge",
+     -43.1804,
+     170.925,
+     2416
+    ],
+    [
+     "North West Ridge",
+     -43.1817,
+     170.9256,
+     2503
+    ],
+    [
+     "Nordgipfel",
+     -43.18377,
+     170.92611,
+     2602
+    ],
+    [
+     "Gipfel Mount Evans",
+     -43.18557,
+     170.92573,
+     2618
+    ]
+   ],
+   "enden": [
+    2416
+   ]
+  }
+ },
+ "wegpunkte_grund": "Laserhöhen 1 m, Wegbeschreibungen von climbnz.org.nz, Satellitenbild",
+ "grenze_linie": [
+  [
+   -43.28836,
+   170.93301
+  ],
+  [
+   -43.28823,
+   170.92875
+  ],
+  [
+   -43.2866,
+   170.92654
+  ],
+  [
+   -43.28485,
+   170.9245
+  ],
+  [
+   -43.28322,
+   170.92229
+  ],
+  [
+   -43.2816,
+   170.92007
+  ],
+  [
+   -43.2793,
+   170.91878
+  ],
+  [
+   -43.27674,
+   170.91786
+  ],
+  [
+   -43.27484,
+   170.91601
+  ],
+  [
+   -43.27214,
+   170.91528
+  ],
+  [
+   -43.26958,
+   170.91436
+  ],
+  [
+   -43.26741,
+   170.91288
+  ],
+  [
+   -43.26444,
+   170.91252
+  ],
+  [
+   -43.26201,
+   170.91141
+  ],
+  [
+   -43.25877,
+   170.91142
+  ],
+  [
+   -43.25553,
+   170.91142
+  ],
+  [
+   -43.25255,
+   170.91105
+  ],
+  [
+   -43.24999,
+   170.91013
+  ],
+  [
+   -43.24836,
+   170.90792
+  ],
+  [
+   -43.24634,
+   170.90626
+  ],
+  [
+   -43.24566,
+   170.90349
+  ],
+  [
+   -43.2466,
+   170.90035
+  ],
+  [
+   -43.24755,
+   170.8972
+  ],
+  [
+   -43.24862,
+   170.89425
+  ],
+  [
+   -43.24943,
+   170.89092
+  ],
+  [
+   -43.25051,
+   170.88796
+  ],
+  [
+   -43.25118,
+   170.88445
+  ],
+  [
+   -43.25158,
+   170.88057
+  ],
+  [
+   -43.2505,
+   170.87761
+  ],
+  [
+   -43.25022,
+   170.87355
+  ],
+  [
+   -43.25022,
+   170.86911
+  ],
+  [
+   -43.24967,
+   170.86542
+  ],
+  [
+   -43.2494,
+   170.86135
+  ],
+  [
+   -43.24764,
+   170.86154
+  ],
+  [
+   -43.2444,
+   170.86155
+  ],
+  [
+   -43.24116,
+   170.86156
+  ],
+  [
+   -43.23792,
+   170.86156
+  ],
+  [
+   -43.23576,
+   170.86305
+  ],
+  [
+   -43.23333,
+   170.86416
+  ],
+  [
+   -43.2309,
+   170.86528
+  ],
+  [
+   -43.22793,
+   170.86565
+  ],
+  [
+   -43.2259,
+   170.86399
+  ],
+  [
+   -43.22306,
+   170.86345
+  ],
+  [
+   -43.21996,
+   170.86327
+  ],
+  [
+   -43.21739,
+   170.86235
+  ],
+  [
+   -43.21442,
+   170.86199
+  ],
+  [
+   -43.2132,
+   170.85922
+  ],
+  [
+   -43.21211,
+   170.85627
+  ],
+  [
+   -43.2112,
+   170.8515
+  ],
+  [
+   -43.2108,
+   170.848
+  ],
+  [
+   -43.2105,
+   170.845
+  ],
+  [
+   -43.2094,
+   170.8436
+  ],
+  [
+   -43.2081,
+   170.845
+  ],
+  [
+   -43.2077,
+   170.8475
+  ],
+  [
+   -43.2073,
+   170.8495
+  ],
+  [
+   -43.20684,
+   170.85019
+  ],
+  [
+   -43.20414,
+   170.85093
+  ],
+  [
+   -43.20089,
+   170.85094
+  ],
+  [
+   -43.19819,
+   170.85021
+  ],
+  [
+   -43.19603,
+   170.84874
+  ],
+  [
+   -43.194,
+   170.84708
+  ],
+  [
+   -43.19224,
+   170.84505
+  ],
+  [
+   -43.18981,
+   170.84395
+  ],
+  [
+   -43.18765,
+   170.84543
+  ],
+  [
+   -43.18671,
+   170.84857
+  ],
+  [
+   -43.18509,
+   170.85079
+  ],
+  [
+   -43.18374,
+   170.85338
+  ],
+  [
+   -43.18213,
+   170.8556
+  ],
+  [
+   -43.18051,
+   170.85782
+  ],
+  [
+   -43.17889,
+   170.86004
+  ],
+  [
+   -43.17727,
+   170.86226
+  ],
+  [
+   -43.17498,
+   170.86355
+  ],
+  [
+   -43.17322,
+   170.86153
+  ],
+  [
+   -43.172,
+   170.85876
+  ],
+  [
+   -43.17011,
+   170.85692
+  ],
+  [
+   -43.16794,
+   170.85545
+  ],
+  [
+   -43.16578,
+   170.85398
+  ],
+  [
+   -43.16389,
+   170.85583
+  ],
+  [
+   -43.16227,
+   170.85805
+  ],
+  [
+   -43.16079,
+   170.86045
+  ],
+  [
+   -43.16025,
+   170.86414
+  ],
+  [
+   -43.16026,
+   170.86857
+  ],
+  [
+   -43.16026,
+   170.873
+  ],
+  [
+   -43.15919,
+   170.87595
+  ],
+  [
+   -43.15757,
+   170.87817
+  ],
+  [
+   -43.15676,
+   170.88149
+  ],
+  [
+   -43.15677,
+   170.88592
+  ],
+  [
+   -43.15474,
+   170.88684
+  ],
+  [
+   -43.15177,
+   170.88722
+  ],
+  [
+   -43.1488,
+   170.88685
+  ],
+  [
+   -43.14664,
+   170.88833
+  ],
+  [
+   -43.14502,
+   170.89055
+  ],
+  [
+   -43.14327,
+   170.89258
+  ],
+  [
+   -43.14043,
+   170.89314
+  ],
+  [
+   -43.13881,
+   170.89536
+  ],
+  [
+   -43.13733,
+   170.89776
+  ],
+  [
+   -43.13625,
+   170.90071
+  ],
+  [
+   -43.13625,
+   170.90514
+  ],
+  [
+   -43.13747,
+   170.9079
+  ],
+  [
+   -43.13707,
+   170.91141
+  ],
+  [
+   -43.13707,
+   170.91583
+  ],
+  [
+   -43.13788,
+   170.91915
+  ],
+  [
+   -43.1391,
+   170.92192
+  ],
+  [
+   -43.14113,
+   170.92357
+  ],
+  [
+   -43.14275,
+   170.92579
+  ],
+  [
+   -43.14437,
+   170.928
+  ],
+  [
+   -43.146,
+   170.93021
+  ],
+  [
+   -43.14762,
+   170.93242
+  ],
+  [
+   -43.14789,
+   170.93648
+  ],
+  [
+   -43.14938,
+   170.93888
+  ],
+  [
+   -43.151,
+   170.94109
+  ],
+  [
+   -43.15316,
+   170.94256
+  ],
+  [
+   -43.15438,
+   170.94533
+  ],
+  [
+   -43.15573,
+   170.94791
+  ],
+  [
+   -43.15803,
+   170.9492
+  ],
+  [
+   -43.15978,
+   170.95123
+  ],
+  [
+   -43.16262,
+   170.95178
+  ],
+  [
+   -43.16532,
+   170.95104
+  ],
+  [
+   -43.16802,
+   170.9503
+  ],
+  [
+   -43.17086,
+   170.95085
+  ],
+  [
+   -43.17275,
+   170.95269
+  ],
+  [
+   -43.17248,
+   170.95602
+  ],
+  [
+   -43.1714,
+   170.95897
+  ],
+  [
+   -43.17114,
+   170.96303
+  ],
+  [
+   -43.17006,
+   170.96598
+  ],
+  [
+   -43.16911,
+   170.96912
+  ],
+  [
+   -43.16938,
+   170.97281
+  ],
+  [
+   -43.16884,
+   170.97613
+  ],
+  [
+   -43.16979,
+   170.9789
+  ],
+  [
+   -43.17181,
+   170.98056
+  ],
+  [
+   -43.17425,
+   170.98167
+  ],
+  [
+   -43.17722,
+   170.98204
+  ],
+  [
+   -43.18046,
+   170.98204
+  ],
+  [
+   -43.1833,
+   170.98185
+  ],
+  [
+   -43.186,
+   170.98259
+  ],
+  [
+   -43.18829,
+   170.98388
+  ],
+  [
+   -43.19073,
+   170.98277
+  ],
+  [
+   -43.19343,
+   170.98203
+  ],
+  [
+   -43.19586,
+   170.98092
+  ],
+  [
+   -43.19829,
+   170.97981
+  ],
+  [
+   -43.20099,
+   170.97907
+  ],
+  [
+   -43.20315,
+   170.9776
+  ],
+  [
+   -43.20504,
+   170.97575
+  ],
+  [
+   -43.20747,
+   170.97464
+  ],
+  [
+   -43.2099,
+   170.97353
+  ],
+  [
+   -43.21233,
+   170.97242
+  ],
+  [
+   -43.21504,
+   170.97168
+  ],
+  [
+   -43.21828,
+   170.97168
+  ],
+  [
+   -43.22152,
+   170.97168
+  ],
+  [
+   -43.22449,
+   170.97205
+  ],
+  [
+   -43.22746,
+   170.97242
+  ],
+  [
+   -43.23043,
+   170.97278
+  ],
+  [
+   -43.23368,
+   170.97278
+  ],
+  [
+   -43.2357,
+   170.97112
+  ],
+  [
+   -43.23786,
+   170.96964
+  ],
+  [
+   -43.23975,
+   170.96779
+  ],
+  [
+   -43.24232,
+   170.96687
+  ],
+  [
+   -43.24502,
+   170.96613
+  ],
+  [
+   -43.24772,
+   170.96539
+  ],
+  [
+   -43.24988,
+   170.96391
+  ],
+  [
+   -43.25204,
+   170.96243
+  ],
+  [
+   -43.25447,
+   170.96132
+  ],
+  [
+   -43.25704,
+   170.96039
+  ],
+  [
+   -43.25879,
+   170.95836
+  ],
+  [
+   -43.26096,
+   170.95688
+  ],
+  [
+   -43.26352,
+   170.95595
+  ],
+  [
+   -43.26636,
+   170.95539
+  ],
+  [
+   -43.26879,
+   170.9565
+  ],
+  [
+   -43.27041,
+   170.95872
+  ],
+  [
+   -43.27149,
+   170.96168
+  ],
+  [
+   -43.27311,
+   170.9602
+  ],
+  [
+   -43.27473,
+   170.95798
+  ],
+  [
+   -43.27635,
+   170.95576
+  ],
+  [
+   -43.27797,
+   170.95354
+  ],
+  [
+   -43.27959,
+   170.95132
+  ],
+  [
+   -43.28121,
+   170.9491
+  ],
+  [
+   -43.28283,
+   170.94688
+  ],
+  [
+   -43.28445,
+   170.94466
+  ],
+  [
+   -43.28513,
+   170.94114
+  ],
+  [
+   -43.28648,
+   170.93855
+  ],
+  [
+   -43.28701,
+   170.93486
+  ],
+  [
+   -43.28836,
+   170.93301
+  ]
+ ],
+ "orte_dazu": [
+  {
+   "art": "huette",
+   "name": "Smyth Hut",
+   "lat": -43.20901,
+   "lon": 170.84879,
+   "z": 694,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "Erewhon Col",
+   "lat": -43.20366,
+   "lon": 170.93746,
+   "z": 2160,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "Full Moon Saddle",
+   "lat": -43.19938,
+   "lon": 170.93196,
+   "z": 2098,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "Red Lion Col",
+   "lat": -43.18827,
+   "lon": 170.91823,
+   "z": 2245,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "McKenzie Col",
+   "lat": -43.17512,
+   "lon": 170.91854,
+   "z": 1976,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "Menace Gap",
+   "lat": -43.23712,
+   "lon": 170.89289,
+   "z": 2012,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "Strachan Pass",
+   "lat": -43.25023,
+   "lon": 170.87446,
+   "z": 1729,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  },
+  {
+   "art": "pass",
+   "name": "Whitcombe Pass",
+   "lat": -43.22202,
+   "lon": 170.97167,
+   "z": 1239,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (LINZ Topo50)"
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_MOUNT_EVANS_NORTH_EAST_RIDGE",
+   "abschnitt": "Über das Shelf",
+   "setze": {
+    "baustein": "Firnhang",
+    "name": "Schmale Rinne und Shelf Gletscher",
+    "eis": 3,
+    "steil_grad": 43
+   },
+   "grund": "Der Zugang vom Bracken Schneefeld führt wie bei der Ostwand durch die schmale, gut 40 Grad steile Rinne auf den Shelf Gletscher (climbnz, Laserhöhen)"
+  },
+  {
+   "route": "ROUTE_MOUNT_WHITCOMBE_RAMSAY_FACE",
+   "abschnitt": "Leichte Schuttbänder",
+   "setze": {
+    "baustein": "Felsgrat"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "ROUTE_MOUNT_WHITCOMBE_RAMSAY_FACE",
+   "abschnitt": "Grat zum Hauptgipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_WHITCOMBE_LEVIATHAN",
+   "abschnitt": "Grat zum Hauptgipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_EVANS_WEST_RIDGE",
+   "abschnitt": "West Ridge zum Gipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_EVANS_WEST_RIDGE",
+   "abschnitt": "Rinnen durch die Felsstufen",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_EVANS_EAST_RIDGE",
+   "abschnitt": "Grat unten",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_EVANS_NORTH_EAST_RIDGE",
+   "abschnitt": "Grat zum Gipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_EVANS_NORTH_FACE_VARIATION",
+   "abschnitt": "Oberer North East Ridge",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  },
+  {
+   "route": "MM_NEU_MOUNT_WHITCOMBE_MIDDLE_PEAK_ROUTE",
+   "abschnitt": "Lose Rippe unten",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Die Linie sprang neben den Grat oder umging den Einstieg"
+  }
+ ],
+ "offen_punkte": [
+  "Lagen aller Routen von Hand nach den 1 m Laserhöhen, dem Satellitenbild und den Wegbeschreibungen auf climbnz.org.nz (Mt Evans, Mt Whitcombe). Die Recherche hatte geschätzte Lagen.",
+  "Der niedrige Gipfel liegt bei 2512 m am Kopf des Lornty Gletschers, die Recherche hatte ihn rund 1,4 km zu weit nördlich. Middle Peak ist 2617 m hoch und lag rund 200 m daneben.",
+  "Original Ramsay Face Route und Leviathan enden nach climbnz am niedrigen Gipfel. Der Weg über den Hauptkamm zum Hauptgipfel ist angenommen.",
+  "Leviathan beginnt links der Originalroute und steigt nach climbnz knapp rechts vom niedrigen Gipfel aus. Die Kreuzung kurz unter dem Kamm ist angenommen.",
+  "Ramsay Face Route am Mount Evans hat in der Recherche keine Linie, die Ramsay Face gehört zum Mount Whitcombe.",
+  "Geschätzt: Gestein überall Grauwacke, brüchig, an der Ramsay Face sehr brüchig (climbnz.org.nz). Der Übergang zum Schiefer im Westen ist nicht dargestellt.",
+  "Geschätzt: Baumgrenze 1250 m und Schneegrenze 1900 m.",
+  "Smyth Hut und Pässe nach OpenStreetMap (LINZ Topo50). Weitere Hütten liegen außerhalb der Karte.",
+  "Geschätzt: Der Wald im flachen Talgrund der Rakaia ist aus dem Satellitenbild abgeleitet und dort in Wirklichkeit wohl Schotter und Gras."
+ ],
+ "routen_korrektur": [
+  {
+   "route": "ROUTE_MOUNT_EVANS_RAMSAY_FACE_ROUTE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Eintrag ohne Linie, keine Quelle nennt diese Route"
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Mount Whitcombe, Südostwand 2": "Die Route „Leviathan (Ramsay Face)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a001": 4
+ },
+ "namen_dazu": [
+  {
+   "name": "Low Peak",
+   "lat": -43.22923,
+   "lon": 170.90629,
+   "z": 2512
+  },
+  {
+   "name": "Middle Peak",
+   "lat": -43.22203,
+   "lon": 170.91196,
+   "z": 2617
+  }
+ ]
+}
