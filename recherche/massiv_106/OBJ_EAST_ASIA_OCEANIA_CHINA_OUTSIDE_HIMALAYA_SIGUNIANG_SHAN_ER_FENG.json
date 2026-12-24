@@ -1,0 +1,689 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_ER_FENG",
+ "name": "Siguniang Shan Er Feng (四姑娘山二峰)",
+ "hoehe": 5276,
+ "lat": 31.081,
+ "lon": 102.9072,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "verwitterter, geschichteter Fels mit Schutt",
+   "fest": "brüchig",
+   "quelle": "https://www.8264.com/youji/312513.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Er Feng",
+   "lat": 31.081,
+   "lon": 102.9072,
+   "z": 5276,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://blog.ye11ow.me/posts/siguniangshan_second_peak/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Er Feng",
+   "lat": 31.07,
+   "lon": 102.891,
+   "z": 4288,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://blog.ye11ow.me/posts/siguniangshan_second_peak/"
+  },
+  {
+   "art": "scharte",
+   "name": "Er Feng Sattel",
+   "lat": 31.0755,
+   "lon": 102.9086,
+   "z": 5042,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.8264.com/shanfeng-711830"
+  }
+ ],
+ "bemerkung_orte": "Lager und Sattel aus den Berichten, Lagen aus dem Höhengitter geschätzt.",
+ "bemerkung_fehlend": "Keine weiteren Routen mit Namen gefunden. Erstbesteigung nicht überliefert. Das Höhengitter liest den Gipfel mit 5326 m etwas hoch.",
+ "routen": [
+  {
+   "id": "ROUTE_SIGUNIANG_SHAN_ER_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
+   "name": "Normalweg aus dem Haizi Tal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Er Feng",
+     "lat": 31.07,
+     "lon": 102.891,
+     "z": 4288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoffnungsloser Hang (绝望坡)",
+     "lat": 31.073,
+     "lon": 102.899,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Plattform unter dem Sattel",
+     "lat": 31.075,
+     "lon": 102.905,
+     "z": 4914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Er Feng Sattel",
+     "lat": 31.0755,
+     "lon": 102.9086,
+     "z": 5042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 31.0785,
+     "lon": 102.9062,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Er Feng",
+     "lat": 31.081,
+     "lon": 102.9072,
+     "z": 5276,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthänge aus dem Lager",
+     "von_z": 4288,
+     "bis_z": 4630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blog.ye11ow.me/posts/siguniangshan_second_peak/"
+    },
+    {
+     "name": "Langer steiler Schutthang",
+     "von_z": 4630,
+     "bis_z": 4914,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    },
+    {
+     "name": "Steile Stufe mit Händen und Füßen zum Sattel",
+     "von_z": 4914,
+     "bis_z": 5042,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    },
+    {
+     "name": "Steiler Hang, im Winter mit Fixseil",
+     "von_z": 5042,
+     "bis_z": 5230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/1012352618_442223"
+    },
+    {
+     "name": "Schmaler Gipfel",
+     "von_z": 5230,
+     "bis_z": 5276,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://blog.ye11ow.me/posts/siguniangshan_second_peak/",
+    "https://www.8264.com/shanfeng-711830",
+    "https://www.sohu.com/a/1012352618_442223",
+    "https://www.youxiake.com/gonglue/view?id=5000",
+    "https://zhuanlan.zhihu.com/p/28973623"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Jahr der ersten Begehung nicht überliefert. Belegt: Basislager um 4300 m, Sattel 5000 m, 50 bis 60 Grad Schutt und im Schnee mehrere Seilstücke. Lagen geschätzt"
+  },
+  {
+   "id": "ROUTE_SIGUNIANG_SHAN_ER_FENG_PEAK_TRAVERSE_LINKING_RIDGE",
+   "name": "Gratüberschreitung vom Da Feng zum Er Feng",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Da Feng",
+     "lat": 31.061,
+     "lon": 102.891,
+     "z": 4314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Da Feng, höchster Punkt",
+     "lat": 31.0557,
+     "lon": 102.906,
+     "z": 5025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "U Scharte am Fuß der Rinne",
+     "lat": 31.0605,
+     "lon": 102.9058,
+     "z": 4839,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Er Feng Sattel",
+     "lat": 31.0755,
+     "lon": 102.9086,
+     "z": 5042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 31.0785,
+     "lon": 102.9062,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Er Feng",
+     "lat": 31.081,
+     "lon": 102.9072,
+     "z": 5276,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg wie zum Da Feng",
+     "von_z": 4314,
+     "bis_z": 5025,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/420858631_708523"
+    },
+    {
+     "name": "Abklettern und Abseilen zur Scharte",
+     "von_z": 5025,
+     "bis_z": 4839,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/420858631_708523"
+    },
+    {
+     "name": "Langer Grat, meist leichter Fels, etwas ausgesetzt",
+     "von_z": 4839,
+     "bis_z": 5042,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/420858631_708523"
+    },
+    {
+     "name": "Steiler Hang zum Gipfel",
+     "von_z": 5042,
+     "bis_z": 5230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/1012352618_442223"
+    },
+    {
+     "name": "Schmaler Gipfel",
+     "von_z": 5230,
+     "bis_z": 5276,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sohu.com/a/420858631_708523",
+    "https://zhuanlan.zhihu.com/p/28973623"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Belegt: geführte Überschreitung beider Gipfel an einem Tag, am kurzen Seil. Es geht vom Da Feng erst runter zur Scharte. Lagen geschätzt"
+  },
+  {
+   "id": "MM_NEU_SIGUNIANG_SHAN_ER_FENG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg aus dem Haizi Tal",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Er Feng",
+     "lat": 31.07,
+     "lon": 102.891,
+     "z": 4288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoffnungsloser Hang (绝望坡)",
+     "lat": 31.073,
+     "lon": 102.899,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Plattform unter dem Sattel",
+     "lat": 31.075,
+     "lon": 102.905,
+     "z": 4914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Er Feng Sattel",
+     "lat": 31.0755,
+     "lon": 102.9086,
+     "z": 5042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 31.0785,
+     "lon": 102.9062,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Er Feng",
+     "lat": 31.081,
+     "lon": 102.9072,
+     "z": 5276,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthänge aus dem Lager",
+     "von_z": 4288,
+     "bis_z": 4630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blog.ye11ow.me/posts/siguniangshan_second_peak/"
+    },
+    {
+     "name": "Langer steiler Schutthang",
+     "von_z": 4630,
+     "bis_z": 4914,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    },
+    {
+     "name": "Steile Stufe mit Händen und Füßen zum Sattel",
+     "von_z": 4914,
+     "bis_z": 5042,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    },
+    {
+     "name": "Steiler Hang, im Winter mit Fixseil",
+     "von_z": 5042,
+     "bis_z": 5230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/1012352618_442223"
+    },
+    {
+     "name": "Schmaler Gipfel",
+     "von_z": 5230,
+     "bis_z": 5276,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://blog.ye11ow.me/posts/siguniangshan_second_peak/",
+    "https://www.8264.com/shanfeng-711830"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Gleich dem Normalweg",
+   "gleich_wie": "ROUTE_SIGUNIANG_SHAN_ER_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_SIGUNIANG_SHAN_ER_FENG_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Er Feng",
+     "lat": 31.07,
+     "lon": 102.891,
+     "z": 4288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoffnungsloser Hang (绝望坡)",
+     "lat": 31.073,
+     "lon": 102.899,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Plattform unter dem Sattel",
+     "lat": 31.075,
+     "lon": 102.905,
+     "z": 4914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Er Feng Sattel",
+     "lat": 31.0755,
+     "lon": 102.9086,
+     "z": 5042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 31.0785,
+     "lon": 102.9062,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Er Feng",
+     "lat": 31.081,
+     "lon": 102.9072,
+     "z": 5276,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthänge aus dem Lager",
+     "von_z": 4288,
+     "bis_z": 4630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blog.ye11ow.me/posts/siguniangshan_second_peak/"
+    },
+    {
+     "name": "Langer steiler Schutthang",
+     "von_z": 4630,
+     "bis_z": 4914,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    },
+    {
+     "name": "Steile Stufe mit Händen und Füßen zum Sattel",
+     "von_z": 4914,
+     "bis_z": 5042,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    },
+    {
+     "name": "Steiler Hang, im Winter mit Fixseil",
+     "von_z": 5042,
+     "bis_z": 5230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sohu.com/a/1012352618_442223"
+    },
+    {
+     "name": "Schmaler Gipfel",
+     "von_z": 5230,
+     "bis_z": 5276,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-711830"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://blog.ye11ow.me/posts/siguniangshan_second_peak/",
+    "https://www.8264.com/shanfeng-711830"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Üblich ist der Abstieg auf dem Anstieg. Punkte und Abschnitte in Aufstiegsrichtung",
+   "gleich_wie": "ROUTE_SIGUNIANG_SHAN_ER_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
+   "verlauf": "gelaende"
+  }
+ ]
+}

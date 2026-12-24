@@ -264,7 +264,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Pomiu (5413 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_POMIU.json`
 - [x] Seerdengpu (5592 m), 1, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SEERDENGPU.json`
 - [ ] Siguniang Shan - San Feng (5355 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_SAN_FENG.json`
-- [ ] Siguniang Shan - Er Feng (5276 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_ER_FENG.json`
+- [x] Siguniang Shan - Er Feng (5276 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_ER_FENG.json`
 - [x] Siguniang Shan - Da Feng (5025 m), 2, `recherche/massiv_106/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_DA_FENG.json`
 
 ## Block M7 Europa 1 (Phase 2: 8 Stücke, 18 Ziele, 140 Einträge)
