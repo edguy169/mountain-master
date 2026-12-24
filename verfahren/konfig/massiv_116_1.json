@@ -1,0 +1,1054 @@
+{
+ "nr": 96,
+ "name": "Ecuadorian Andes, Rucu Pichincha",
+ "ordner": "massiv_96_ecuadorian_andes_rucu_pichincha",
+ "stueck": "116.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  96
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32717,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "baumgrenze": 3700,
+ "schneegrenze": 4900,
+ "gras_bis": 4600,
+ "hauptwind_grad": 92,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Rucu Pichincha",
+   "lat": -0.163133,
+   "lon": -78.566419,
+   "z": 4696,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_RUCU_PICHINCHA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 54 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Río Cristal unter dem Krater des Guagua",
+   "lat": -0.172,
+   "lon": -78.632
+  },
+  {
+   "name": "Zwischenpunkt 1",
+   "lat": -0.158,
+   "lon": -78.63
+  },
+  {
+   "name": "Hochfläche nordwestlich des Guagua",
+   "lat": -0.147,
+   "lon": -78.622
+  },
+  {
+   "name": "Zwischenpunkt 3",
+   "lat": -0.138,
+   "lon": -78.61
+  },
+  {
+   "name": "Zwischenpunkt 4",
+   "lat": -0.134,
+   "lon": -78.598
+  },
+  {
+   "name": "Tal nördlich zwischen Guagua und Rucu",
+   "lat": -0.13,
+   "lon": -78.588
+  },
+  {
+   "name": "Zwischenpunkt 6",
+   "lat": -0.124,
+   "lon": -78.578
+  },
+  {
+   "name": "Rücken nördlich des Rucu",
+   "lat": -0.122,
+   "lon": -78.566
+  },
+  {
+   "name": "Zwischenpunkt 8",
+   "lat": -0.125,
+   "lon": -78.555
+  },
+  {
+   "name": "Zwischenpunkt 9",
+   "lat": -0.131,
+   "lon": -78.545
+  },
+  {
+   "name": "Nordosthang über Quito",
+   "lat": -0.14,
+   "lon": -78.535
+  },
+  {
+   "name": "Zwischenpunkt 11",
+   "lat": -0.15,
+   "lon": -78.525
+  },
+  {
+   "name": "Zwischenpunkt 12",
+   "lat": -0.16,
+   "lon": -78.518
+  },
+  {
+   "name": "Stadtrand von Quito",
+   "lat": -0.17,
+   "lon": -78.514
+  },
+  {
+   "name": "Zwischenpunkt 14",
+   "lat": -0.18,
+   "lon": -78.512
+  },
+  {
+   "name": "Stadtrand unter der Talstation der Seilbahn",
+   "lat": -0.19,
+   "lon": -78.512
+  },
+  {
+   "name": "Zwischenpunkt 16",
+   "lat": -0.2,
+   "lon": -78.515
+  },
+  {
+   "name": "Zwischenpunkt 17",
+   "lat": -0.208,
+   "lon": -78.522
+  },
+  {
+   "name": "Stadtrand im Südosten",
+   "lat": -0.214,
+   "lon": -78.532
+  },
+  {
+   "name": "Zwischenpunkt 19",
+   "lat": -0.219,
+   "lon": -78.545
+  },
+  {
+   "name": "Südhang über Lloa",
+   "lat": -0.222,
+   "lon": -78.558
+  },
+  {
+   "name": "Zwischenpunkt 21",
+   "lat": -0.221,
+   "lon": -78.572
+  },
+  {
+   "name": "Zwischenpunkt 22",
+   "lat": -0.217,
+   "lon": -78.585
+  },
+  {
+   "name": "Südhang des Guagua",
+   "lat": -0.211,
+   "lon": -78.597
+  },
+  {
+   "name": "Zwischenpunkt 24",
+   "lat": -0.204,
+   "lon": -78.61
+  },
+  {
+   "name": "Zwischenpunkt 25",
+   "lat": -0.196,
+   "lon": -78.62
+  },
+  {
+   "name": "Südwesthang des Guagua",
+   "lat": -0.185,
+   "lon": -78.628
+  }
+ ],
+ "bild_aufnahmen": [
+  "S2B_17MQV_20251206_0_L2A",
+  "S2B_17MQV_20260316_0_L2A",
+  "S2B_17MQV_20240912_0_L2A",
+  "S2A_17MQV_20240828_0_L2A",
+  "S2C_17MQV_20260729_0_L2A"
+ ],
+ "wegpunkte_berichtigt": {
+  "Bergstation der Seilbahn": [
+   -0.18666,
+   -78.5372,
+   3950
+  ],
+  "Sattel unter dem Gipfelkopf": [
+   -0.161868,
+   -78.566599,
+   4630
+  ]
+ },
+ "wegpunkte_grund": "Nach dem Pfad der Landkarte (OpenStreetMap), Höhenlinien und Satellitenbild. Der Normalweg führt durch die Nordostflanke und erreicht den Gipfel von Norden.",
+ "schnee_ab": 4900,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "ROUTE_RUCU_PICHINCHA_HISTORIC_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Bergstation der Seilbahn",
+     -0.186676,
+     -78.537191,
+     3954
+    ],
+    [
+     "Punkt 1",
+     -0.186269,
+     -78.537595,
+     3958
+    ],
+    [
+     "Punkt 2",
+     -0.185727,
+     -78.537506,
+     3965
+    ],
+    [
+     "Punkt 3",
+     -0.184733,
+     -78.53791,
+     3976
+    ],
+    [
+     "Punkt 4",
+     -0.183829,
+     -78.538583,
+     3992
+    ],
+    [
+     "Punkt 5",
+     -0.183241,
+     -78.538539,
+     4004
+    ],
+    [
+     "Punkt 6",
+     -0.181569,
+     -78.539796,
+     3994
+    ],
+    [
+     "Punkt 7",
+     -0.180214,
+     -78.540469,
+     4018
+    ],
+    [
+     "Punkt 8",
+     -0.179355,
+     -78.5424,
+     4072
+    ],
+    [
+     "Punkt 9",
+     -0.177638,
+     -78.543343,
+     4100
+    ],
+    [
+     "Punkt 10",
+     -0.174746,
+     -78.5468,
+     4140
+    ],
+    [
+     "Punkt 11",
+     -0.172893,
+     -78.548057,
+     4187
+    ],
+    [
+     "Punkt 12",
+     -0.171176,
+     -78.550122,
+     4199
+    ],
+    [
+     "Punkt 13",
+     -0.17095,
+     -78.551604,
+     4235
+    ],
+    [
+     "Punkt 14",
+     -0.169956,
+     -78.552771,
+     4274
+    ],
+    [
+     "Punkt 15",
+     -0.169685,
+     -78.553579,
+     4285
+    ],
+    [
+     "Kammweg",
+     -0.169097,
+     -78.554298,
+     4300
+    ],
+    [
+     "Punkt 17",
+     -0.168646,
+     -78.554971,
+     4306
+    ],
+    [
+     "Punkt 18",
+     -0.16851,
+     -78.556004,
+     4316
+    ],
+    [
+     "Punkt 19",
+     -0.167606,
+     -78.558383,
+     4356
+    ],
+    [
+     "Punkt 20",
+     -0.16616,
+     -78.559416,
+     4386
+    ],
+    [
+     "Punkt 21",
+     -0.164398,
+     -78.561167,
+     4429
+    ],
+    [
+     "Punkt 22",
+     -0.163901,
+     -78.562244,
+     4460
+    ],
+    [
+     "Punkt 23",
+     -0.16363,
+     -78.562199,
+     4435
+    ],
+    [
+     "Punkt 24",
+     -0.163359,
+     -78.562738,
+     4459
+    ],
+    [
+     "Punkt 25",
+     -0.163133,
+     -78.562828,
+     4452
+    ],
+    [
+     "Punkt 26",
+     -0.162636,
+     -78.563681,
+     4473
+    ],
+    [
+     "Sandhang",
+     -0.162545,
+     -78.564354,
+     4499
+    ],
+    [
+     "Punkt 28",
+     -0.162184,
+     -78.56431,
+     4488
+    ],
+    [
+     "Punkt 29",
+     -0.161867,
+     -78.564534,
+     4501
+    ],
+    [
+     "Punkt 30",
+     -0.161732,
+     -78.56606,
+     4598
+    ],
+    [
+     "Punkt 31",
+     -0.162139,
+     -78.566554,
+     4634
+    ],
+    [
+     "Sattel unter dem Gipfelkopf",
+     -0.161687,
+     -78.566689,
+     4614
+    ],
+    [
+     "Punkt 33",
+     -0.162726,
+     -78.566689,
+     4658
+    ],
+    [
+     "Gipfel Rucu Pichincha",
+     -0.163088,
+     -78.566419,
+     4694
+    ]
+   ],
+   "enden": [
+    4300,
+    4499,
+    4614
+   ]
+  },
+  "MM_NEU_RUCU_PICHINCHA_PASO_DE_LA_MUERTE": {
+   "punkte": [
+    [
+     "Bergstation der Seilbahn",
+     -0.186676,
+     -78.537191,
+     3954
+    ],
+    [
+     "Punkt 1",
+     -0.186269,
+     -78.537595,
+     3958
+    ],
+    [
+     "Punkt 2",
+     -0.185727,
+     -78.537506,
+     3965
+    ],
+    [
+     "Punkt 3",
+     -0.184733,
+     -78.53791,
+     3976
+    ],
+    [
+     "Punkt 4",
+     -0.183829,
+     -78.538583,
+     3992
+    ],
+    [
+     "Punkt 5",
+     -0.183241,
+     -78.538539,
+     4004
+    ],
+    [
+     "Punkt 6",
+     -0.181569,
+     -78.539796,
+     3994
+    ],
+    [
+     "Punkt 7",
+     -0.180214,
+     -78.540469,
+     4018
+    ],
+    [
+     "Punkt 8",
+     -0.179355,
+     -78.5424,
+     4072
+    ],
+    [
+     "Punkt 9",
+     -0.177638,
+     -78.543343,
+     4100
+    ],
+    [
+     "Punkt 10",
+     -0.174746,
+     -78.5468,
+     4140
+    ],
+    [
+     "Punkt 11",
+     -0.17226,
+     -78.548686,
+     4199
+    ],
+    [
+     "Punkt 12",
+     -0.171176,
+     -78.550122,
+     4199
+    ],
+    [
+     "Punkt 13",
+     -0.17095,
+     -78.551604,
+     4235
+    ],
+    [
+     "Punkt 14",
+     -0.170272,
+     -78.552322,
+     4265
+    ],
+    [
+     "Punkt 15",
+     -0.169685,
+     -78.553579,
+     4285
+    ],
+    [
+     "Punkt 16",
+     -0.168736,
+     -78.554747,
+     4305
+    ],
+    [
+     "Punkt 17",
+     -0.16851,
+     -78.556004,
+     4316
+    ],
+    [
+     "Punkt 18",
+     -0.167606,
+     -78.558383,
+     4356
+    ],
+    [
+     "Grat bei der Bärenhöhle",
+     -0.165302,
+     -78.560179,
+     4404
+    ],
+    [
+     "Punkt 20",
+     -0.165347,
+     -78.560808,
+     4443
+    ],
+    [
+     "Punkt 21",
+     -0.164669,
+     -78.562379,
+     4534
+    ],
+    [
+     "Paso de la Muerte",
+     -0.164534,
+     -78.562379,
+     4527
+    ],
+    [
+     "Punkt 23",
+     -0.164489,
+     -78.563367,
+     4581
+    ],
+    [
+     "Punkt 24",
+     -0.164127,
+     -78.563816,
+     4586
+    ],
+    [
+     "Punkt 25",
+     -0.163856,
+     -78.563726,
+     4580
+    ],
+    [
+     "Punkt 26",
+     -0.163675,
+     -78.564085,
+     4593
+    ],
+    [
+     "Punkt 27",
+     -0.163856,
+     -78.564579,
+     4618
+    ],
+    [
+     "Punkt 28",
+     -0.16354,
+     -78.564803,
+     4620
+    ],
+    [
+     "Punkt 29",
+     -0.163495,
+     -78.565836,
+     4656
+    ],
+    [
+     "Gipfel Rucu Pichincha",
+     -0.163088,
+     -78.566419,
+     4694
+    ]
+   ],
+   "enden": [
+    4404,
+    4527
+   ]
+  },
+  "MM_NEU_RUCU_PICHINCHA_FELSGRAT_DIREKT": {
+   "punkte": [
+    [
+     "Bergstation der Seilbahn",
+     -0.186676,
+     -78.537191,
+     3954
+    ],
+    [
+     "Punkt 1",
+     -0.186269,
+     -78.537595,
+     3958
+    ],
+    [
+     "Punkt 2",
+     -0.185727,
+     -78.537506,
+     3965
+    ],
+    [
+     "Punkt 3",
+     -0.184733,
+     -78.53791,
+     3976
+    ],
+    [
+     "Punkt 4",
+     -0.183829,
+     -78.538583,
+     3992
+    ],
+    [
+     "Punkt 5",
+     -0.183241,
+     -78.538539,
+     4004
+    ],
+    [
+     "Punkt 6",
+     -0.181569,
+     -78.539796,
+     3994
+    ],
+    [
+     "Punkt 7",
+     -0.180214,
+     -78.540469,
+     4018
+    ],
+    [
+     "Punkt 8",
+     -0.179355,
+     -78.5424,
+     4072
+    ],
+    [
+     "Punkt 9",
+     -0.177638,
+     -78.543343,
+     4100
+    ],
+    [
+     "Punkt 10",
+     -0.174746,
+     -78.5468,
+     4140
+    ],
+    [
+     "Punkt 11",
+     -0.17226,
+     -78.548686,
+     4199
+    ],
+    [
+     "Punkt 12",
+     -0.171176,
+     -78.550122,
+     4199
+    ],
+    [
+     "Punkt 13",
+     -0.17095,
+     -78.551604,
+     4235
+    ],
+    [
+     "Punkt 14",
+     -0.170272,
+     -78.552322,
+     4265
+    ],
+    [
+     "Punkt 15",
+     -0.169685,
+     -78.553579,
+     4285
+    ],
+    [
+     "Punkt 16",
+     -0.168736,
+     -78.554747,
+     4305
+    ],
+    [
+     "Punkt 17",
+     -0.16851,
+     -78.556004,
+     4316
+    ],
+    [
+     "Punkt 18",
+     -0.167606,
+     -78.558383,
+     4356
+    ],
+    [
+     "Punkt 19",
+     -0.165302,
+     -78.560269,
+     4410
+    ],
+    [
+     "Punkt 20",
+     -0.165302,
+     -78.560583,
+     4431
+    ],
+    [
+     "Beginn des Felsrückens",
+     -0.165483,
+     -78.560583,
+     4432
+    ],
+    [
+     "Freier Platz am Rücken",
+     -0.164895,
+     -78.561616,
+     4495
+    ],
+    [
+     "Querung 1",
+     -0.16488,
+     -78.56323,
+     4560
+    ],
+    [
+     "Querung 2",
+     -0.16468,
+     -78.56426,
+     4550
+    ],
+    [
+     "Querung 3",
+     -0.16427,
+     -78.56528,
+     4592
+    ],
+    [
+     "Querung 4",
+     -0.16365,
+     -78.566,
+     4657
+    ],
+    [
+     "Gipfel Rucu Pichincha",
+     -0.16311,
+     -78.56644,
+     4694
+    ]
+   ],
+   "enden": [
+    4432,
+    4495
+   ]
+  },
+  "ROUTE_RUCU_PICHINCHA_RIDGE_TRAVERSE_ALTERNATE_SUMMIT_ROUTE": {
+   "punkte": [
+    [
+     "Padre Encantado",
+     -0.170366,
+     -78.576744,
+     4565
+    ],
+    [
+     "Punkt 1",
+     -0.170004,
+     -78.577103,
+     4568
+    ],
+    [
+     "Punkt 2",
+     -0.17014,
+     -78.577777,
+     4525
+    ],
+    [
+     "Punkt 3",
+     -0.170592,
+     -78.57827,
+     4500
+    ],
+    [
+     "Punkt 4",
+     -0.171089,
+     -78.578405,
+     4469
+    ],
+    [
+     "Punkt 5",
+     -0.170547,
+     -78.579348,
+     4419
+    ],
+    [
+     "Punkt 6",
+     -0.169869,
+     -78.579438,
+     4401
+    ],
+    [
+     "Punkt 7",
+     -0.167428,
+     -78.578405,
+     4403
+    ],
+    [
+     "Punkt 8",
+     -0.166434,
+     -78.578406,
+     4408
+    ],
+    [
+     "Punkt 9",
+     -0.164762,
+     -78.578002,
+     4450
+    ],
+    [
+     "Punkt 10",
+     -0.163632,
+     -78.578451,
+     4479
+    ],
+    [
+     "Punkt 11",
+     -0.162683,
+     -78.578451,
+     4493
+    ],
+    [
+     "Punkt 12",
+     -0.161869,
+     -78.578092,
+     4496
+    ],
+    [
+     "Punkt 13",
+     -0.161643,
+     -78.577508,
+     4525
+    ],
+    [
+     "Ladrillos",
+     -0.161101,
+     -78.57697,
+     4547
+    ],
+    [
+     "Punkt 15",
+     -0.161236,
+     -78.574815,
+     4464
+    ],
+    [
+     "Punkt 16",
+     -0.159835,
+     -78.572346,
+     4434
+    ],
+    [
+     "Punkt 17",
+     -0.159789,
+     -78.569652,
+     4469
+    ],
+    [
+     "Punkt 18",
+     -0.160512,
+     -78.568126,
+     4509
+    ],
+    [
+     "Punkt 19",
+     -0.161416,
+     -78.567542,
+     4548
+    ],
+    [
+     "Punkt 20",
+     -0.161687,
+     -78.566958,
+     4598
+    ],
+    [
+     "Punkt 21",
+     -0.161551,
+     -78.566689,
+     4612
+    ],
+    [
+     "Punkt 22",
+     -0.162726,
+     -78.566689,
+     4658
+    ],
+    [
+     "Gipfel Rucu Pichincha",
+     -0.163088,
+     -78.566419,
+     4694
+    ]
+   ],
+   "enden": [
+    4547
+   ]
+  }
+ },
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_RUCU_PICHINCHA_HISTORIC_NORMAL_ROUTE",
+   "abschnitt": "Steiler Sandhang",
+   "setze": {
+    "baustein": "Weg und Geröll",
+    "eis": 0
+   },
+   "grund": "Am Rucu Pichincha liegt heute kein dauerhafter Schnee (fünf klare Satellitenbilder 2024 bis 2026, kein Gletscher im Archiv). Der Sandhang ist steiles Gehgelände in Sand und Geröll, die Recherche hatte ihn nur der Steilheit wegen als Firnhang gewertet."
+  },
+  {
+   "route": "MM_NEU_RUCU_PICHINCHA_LEICHTESTER_WEG",
+   "abschnitt": "Steiler Sandhang",
+   "setze": {
+    "baustein": "Weg und Geröll",
+    "eis": 0
+   },
+   "grund": "Am Rucu Pichincha liegt heute kein dauerhafter Schnee (fünf klare Satellitenbilder 2024 bis 2026, kein Gletscher im Archiv). Der Sandhang ist steiles Gehgelände in Sand und Geröll, die Recherche hatte ihn nur der Steilheit wegen als Firnhang gewertet."
+  },
+  {
+   "route": "MM_NEU_RUCU_PICHINCHA_ABSTIEG",
+   "abschnitt": "Sandhang hinab",
+   "setze": {
+    "baustein": "Weg und Geröll",
+    "eis": 0
+   },
+   "grund": "Am Rucu Pichincha liegt heute kein dauerhafter Schnee (fünf klare Satellitenbilder 2024 bis 2026, kein Gletscher im Archiv). Der Sandhang ist steiles Gehgelände in Sand und Geröll, die Recherche hatte ihn nur der Steilheit wegen als Firnhang gewertet."
+  },
+  {
+   "route": "MM_NEU_RUCU_PICHINCHA_FELSGRAT_DIREKT",
+   "abschnitt": "Links unter dem Grat",
+   "setze": {
+    "eis": 0
+   },
+   "grund": "Am Rucu Pichincha liegt heute kein dauerhafter Schnee, die Querung unter dem Grat ist reiner Fels. Der Eiswert der Recherche gilt nur bei seltenem Neuschnee."
+  },
+  {
+   "route": "MM_NEU_RUCU_PICHINCHA_PASO_DE_LA_MUERTE",
+   "abschnitt": "Luftiger Ostgrat",
+   "setze": {
+    "fest": "brüchig",
+    "gefahr_stufe": 2
+   },
+   "grund": "Die Recherche nennt den Fels im Gipfelbereich brüchig, und der Paso de la Muerte ist die bekannte Gefahrenstelle des Bergs. Deshalb gilt hier der Steinschlag aus der Recherche (mittlere Stufe)."
+  },
+  {
+   "route": "MM_NEU_RUCU_PICHINCHA_PASO_DE_LA_MUERTE",
+   "abschnitt": "Paso und Gipfelfelsen",
+   "setze": {
+    "fest": "brüchig",
+    "gefahr_stufe": 2
+   },
+   "grund": "Die Recherche nennt den Fels im Gipfelbereich brüchig, und der Paso de la Muerte ist die bekannte Gefahrenstelle des Bergs. Deshalb gilt hier der Steinschlag aus der Recherche (mittlere Stufe)."
+  }
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Guagua Pichincha",
+   "lat": -0.17453,
+   "lon": -78.60072,
+   "z": 4784,
+   "suche_m": 250
+  }
+ ],
+ "orte_dazu": [
+  {
+   "art": "huette",
+   "name": "Refugio del Volcán Pichincha",
+   "lat": -0.17841,
+   "lon": -78.59679,
+   "z": 4555,
+   "genau": "belegt",
+   "baujahr": null,
+   "dienst": "unterkunft",
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org (Hütte am Ende der Fahrstraße von Lloa)"
+  }
+ ],
+ "offen_punkte": [
+  "Die Grenze ist von Hand um den ganzen Pichincha gelegt (111 km²), damit der Guagua mit seinem Krater und die Seilbahn in der Karte liegen. Im Osten endet sie am Stadtrand von Quito.",
+  "Satellitenbild aus fünf von Hand gewählten klaren Aufnahmen (2024 bis 2026), weil über dem Gipfel sonst Wolken liegen.",
+  "Baumgrenze 3700 m und Gras bis 4600 m sind geschätzt (Páramo). Am Pichincha gibt es keinen Gletscher und keinen dauerhaften Schnee, Lawinen sind deshalb abgeschaltet.",
+  "Der Normalweg lag in der Recherche auf der Südseite. Nach dem Pfad der Landkarte führt er von der Cueva del Oso durch die Nordostflanke, über den Sandhang in den Sattel nördlich des Gipfels und von Norden zum Gipfel. Sandhang und Sattel sind um 700 m und 280 m versetzt.",
+  "Der Sandhang ist als steiles Gehgelände gebaut, nicht als Firnhang, weil dort kein Schnee liegt. Auch die Querung der Route über den Felsrücken hat keinen Eiswert mehr.",
+  "Die Bärenhöhle (Cueva del Oso) lag in der Recherche 1,2 km zu weit unten am Kamm und steht jetzt an der Stelle der Landkarte.",
+  "Paso de la Muerte und der Verlauf der Route direkt über den Felsrücken sind geschätzt, belegt ist nur, dass beide am Ostgrat liegen. Am Paso de la Muerte gilt mittlerer Steinschlag, weil die Recherche den Gipfelfels brüchig nennt. Sonst zählt die Rechnung aus dem Gelände.",
+  "Die Überschreitung vom Padre Encantado folgt dem Pfad der Landkarte über den Ladrillos. Die Linie hat am Kamm zwei kleine Zacken von rund 80 m.",
+  "Die Vía de las Agujas ist nicht gebaut, die Recherche kennt nur ihren Namen.",
+  "Guagua Pichincha ist auf 4784 m angehoben (grobe Höhen 4758 m, Landkarte 4776 m). Das Refugio am Guagua stammt aus der Landkarte, sein Baujahr ist nicht bekannt.",
+  "Die Talstation der Seilbahn und die Seilbahn selbst sind nicht als Ort eingetragen, die Recherche nennt nur die Bergstation."
+ ]
+}
