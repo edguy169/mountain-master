@@ -61,7 +61,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 3.6 Urner Alpen, Wendenstöcke (5 Ziele, 27 Einträge)
 
-- [ ] Dammastock (3630 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Dammastock.json`
+- [x] Dammastock (3630 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Dammastock.json`
 - [ ] Galenstock (3586 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Galenstock.json`
 - [ ] Titlis (3238 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Titlis.json`
 - [ ] Salbitschijen (2981 m), 0, `recherche/massiv_31/NEU_Urner Alpen_Salbitschijen.json`
