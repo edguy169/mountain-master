@@ -512,7 +512,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 189.1 La Pedriza (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] El Yelmo (1717 m), 0, `recherche/massiv_154/NEU_La Pedriza_El Yelmo.json`
+- [x] El Yelmo (1717 m), 0, `recherche/massiv_154/NEU_La Pedriza_El Yelmo.json`
 
 ### Stück 180.1 Cornwall (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
