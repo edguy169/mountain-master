@@ -329,28 +329,28 @@
     {
      "name": "Fuß der Ostwand",
      "lat": 46.7723,
-     "lon": 8.442,
+     "lon": 8.4405,
      "z": 2700,
      "genau": "geschätzt"
     },
     {
      "name": "Erster senkrechter Aufschwung",
-     "lat": 46.7722,
-     "lon": 8.4408,
+     "lat": 46.7717,
+     "lon": 8.4386,
      "z": 2900,
      "genau": "geschätzt"
     },
     {
      "name": "Obere Wand",
      "lat": 46.7721,
-     "lon": 8.4398,
+     "lon": 8.4376,
      "z": 3050,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg an der Ostschulter",
-     "lat": 46.772,
-     "lon": 8.439,
+     "lat": 46.7725,
+     "lon": 8.4368,
      "z": 3150,
      "genau": "geschätzt"
     }
@@ -526,38 +526,38 @@
    "wegpunkte": [
     {
      "name": "Einstieg unter der Nordkante",
-     "lat": 46.789,
-     "lon": 8.443,
-     "z": 2200,
+     "lat": 46.791,
+     "lon": 8.444,
+     "z": 2000,
      "genau": "geschätzt"
     },
     {
      "name": "Unterer Kantenabschnitt",
-     "lat": 46.7875,
-     "lon": 8.4436,
-     "z": 2400,
+     "lat": 46.788,
+     "lon": 8.4432,
+     "z": 2250,
      "genau": "geschätzt"
     },
     {
      "name": "Mittlerer Kantenabschnitt",
-     "lat": 46.786,
-     "lon": 8.444,
-     "z": 2600,
+     "lat": 46.7855,
+     "lon": 8.4422,
+     "z": 2450,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg der Nordkante",
-     "lat": 46.784,
-     "lon": 8.4445,
-     "z": 2800,
+     "lat": 46.782,
+     "lon": 8.439,
+     "z": 2660,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Untere Seillängen an der Kante",
-     "von_z": 2200,
-     "bis_z": 2500,
+     "von_z": 2000,
+     "bis_z": 2350,
      "baustein": "Felsgrat",
      "fels": 5,
      "eis": 0,
@@ -572,8 +572,8 @@
     },
     {
      "name": "Obere Seillängen an der Kante bis 6a",
-     "von_z": 2500,
-     "bis_z": 2800,
+     "von_z": 2350,
+     "bis_z": 2660,
      "baustein": "Steile Wand",
      "fels": 6,
      "eis": 0,
