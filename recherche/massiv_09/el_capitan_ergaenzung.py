@@ -407,3 +407,12 @@ F('Turning Point','VI 5.11 A4+, Steve Grossman 1984','im SuperTopo-Forum nur Ent
 F('Competitive Edge (The Real Nose)','VI 5.10+ A4, Cole und Grossman 1984','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
 F('The Central Scrutinizer','VI 5.11c A4+, Grossman und Ladin 1988','nur bekannt, dass Ephemeron rechts der Nose zwei Längen mit ihr teilt')
 F('Kaos','VI 5.7 A4+, Gerberding und Bengston 1993','rockclimbing.com nennt nur Südostwand, 16 Längen und dünnes Nageln')
+
+R('EVERY_MAN_FOR_HIMSELF','Every Man for Himself',1999,'Mark Bowling, Steve Gerberding, Scott Stowe','VI 5.8 A3',"A2",
+  [('Einstieg rechts von Gollum, zwischen den zwei Nachbarrouten',300,'F')]+von('PACIFIC_OCEAN_WALL',ab='Untere',bis='Untere')+[('Hinüber Richtung North America Wall',335,1700),('Zurück zwischen beiden Routen',305,1850)]+von('PACIFIC_OCEAN_WALL',ab='Island'),
+  [S('Unterer Teil bis zur Pacific Ocean Wall',1600,'Steile Wand',7,88,4,2),S('Schlängeln zwischen den Nachbarrouten',1850,'Quergang',7,92,4,2),S('Oberer Teil zurück zur Pacific Ocean Wall','T','Riss',7,90,3,2)],
+  [AAJ+'12200016902'],
+  'Belegt: beginnt rechts von Gollum und schlängelt sich durch Pacific Ocean Wall und North America Wall. Welche Längen wo liegen, ist geschätzt. Die Routenlisten nennen 5.9 A4.',
+  ['Allied Forces El Capitan Wiik 1999 new route','Gerberding El Capitan new route Gulf Stream Kaos Heavy Metal and Tinker Toys Every Man for Himself AAJ'],stufe='C')
+
+F('Allied Forces','VI 5.9 A3, Bowling, Gerberding und Swanson 1999','das Jahrbuch nennt die Begehung, aber keine Lage an der Wand')

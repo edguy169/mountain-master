@@ -20,7 +20,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
 | 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
 | 62 | Block Party | 5.9 A4 | D. Turner, 06/2005 | |
-| 64 | Every Man for Himself | 5.9 A4 | Bowling, Stowe, Gerberding, 05/1999 | |
 | 67 | Ring of Fire | 5.10 A5 | M. Smith, R. Jensen, 08/1996 | |
 | 69 | Nightmare on California Street | 5.10 A5 | Gardner, Hollinger, 07/1998 | climbing-history.org/climb/6700 |
 | 70 | Wyoming Sheep Ranch | 5.8 A4 | Barbella, Slater, 08/1984 | MP 201938266/wyoming-sheep-ranch, am 24.12. wegen Zugriffsgrenze nicht gelesen |
@@ -43,7 +42,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 110 | Dark Star | 5.10 A5 | Bridwell, Groaz, 11/1999 | |
 | | Waterfall Route | offen | Teske, Polk, 1975 | |
 | | Snake | offen | Franek, Walace, 1983 | |
-| | Allied Forces | offen | O.R. Wiik, 1999 | climbing-history.org/climb/7667 |
 | | Iron-Son | offen | Variante | |
 
 ## Als Nächstes öffnen (beim Seitenabruf am 24.12. ans Stundenlimit gestoßen)
@@ -74,3 +72,8 @@ Surgeon General: AAJ 12200220000 nennt Slacker's Toil als Variante an Surgeon Ge
 New Jersey Turnpike: rechts von Heavy Metal (dessen Längen ziehen nach rechts dorthin), Einstiegsbereich Footstool (AAJ 12199901800), obere 8 Längen wie Atlantic Ocean Wall. Nach dem Lesen der Heavy-Metal-Seite mit geschätzter Linie eintragbar.
 Martyr's Brigade: Alpinist-Artikel von Beyer und Supertopo nennen abgeschlagene Haken an der Wall of Early Morning Light. Lage suchen.
 Dorn Direct: eine gezielte Suche ohne Verlauf.
+Wyoming Sheep Ranch: beginnt laut AAJ Heavy Metal rund 10 m links von Heavy Metal, neben Continental Drift (saeule rund 330). MP 201938266 noch lesen.
+GOLDGRUBE, ab 13 Uhr zuerst lesen: Forum von Peter Zabrok mit Fotoberichten zu vielen seltenen Routen.
+https://www.mountainproject.com/forum/message/124751908 (Bad Seed, Bad to the Bone, Born Under a Bad Sign), https://www.mountainproject.com/forum/message/124752343 , https://www.mountainproject.com/forum/message/124745639 , https://www.mountainproject.com/forum/message/123797196 . Weitere Seiten des Forums (Big Wall Porn Post) enthalten weitere Routen.
+Bad Seed: Suchtreffer: beginnt kurz rechts von Zodiac, Dach Devil's Brow, mündet später in Eagle's Way.
+
