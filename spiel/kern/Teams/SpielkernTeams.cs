@@ -71,10 +71,13 @@ public sealed partial class Spielkern
     {
         int n = leute.Count; var kl = leute.Select(i => Kartei[i]).ToArray(); var rechnung = Unterwegs.Rechnung; var liste = Lagerplaner.Packliste; var p = liste.Baue(Kern.Packliste.Felder(auf, rechnung, tag), Kern.Packliste.Felder(ab, rechnung, tag), kl.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), tag.Year, n == 1 ? Stil.Allein : Stil.Alpinstil, frei);
         double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, (p.Naechte + 1) * n * essen, essen, kann, out _);
+        // Hängen schon Seile am Weg, nehmen sie Steigklemmen mit, sonst nützen ihnen die Seile nichts
+        var klemmen = !frei && auf.Stellen.Any(st => st.Klettern && Unterwegs.Fixseile.Liegt(st)) ? Welt!.Jahr.Neuestes(Teil.Steigklemmen) : null;
         BeginneTour(leute, auf.Stellen[0].FeldVon, tag); var m = new Mitglied[n];
         for (int i = 0; i < n; i++)
         {
             var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year };
+            if (klemmen is not null && !a.Hat(Teil.Steigklemmen)) a[Teil.Steigklemmen] = new Geraet(klemmen) { Gekauft = tag.Year };
             m[i] = Mitglied(leute[i], a, last[i]); m[i].Ziel = ziel; m[i].Rationen = p.Naechte + 1; if (kenntWeg) m[i].Geher.KenntWeg = true;
         }
         var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); return g;
