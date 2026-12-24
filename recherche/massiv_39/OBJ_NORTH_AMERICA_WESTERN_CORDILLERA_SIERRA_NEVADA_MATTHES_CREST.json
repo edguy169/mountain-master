@@ -154,7 +154,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Knubbelige Südwand links der Mitte",
+     "name": "Knubbelige Südwand links der Mitte (1. Seillänge, rund 60 m)",
      "von_z": 3175,
      "bis_z": 3235,
      "baustein": "Steile Wand",
@@ -170,7 +170,7 @@
      "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
     },
     {
-     "name": "Breiter Riss schräg zum Grat",
+     "name": "Breiter Riss schräg zum Grat (2. Seillänge, fast 60 m)",
      "von_z": 3235,
      "bis_z": 3267,
      "baustein": "Riss",
@@ -186,7 +186,7 @@
      "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
     },
     {
-     "name": "Messerscharfer Grat, meist gehend geklettert",
+     "name": "Messerscharfer Grat, meist gehend geklettert (bis zum Nordgipfel rund 800 m Gratlänge, Klasse 3 mit Stellen 4)",
      "von_z": 3267,
      "bis_z": 3290,
      "baustein": "Felsgrat",
@@ -218,7 +218,7 @@
      "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
     },
     {
-     "name": "Bänder auf der Ostseite in die Scharte",
+     "name": "Bänder auf der Ostseite in die Scharte (Klasse 3)",
      "von_z": 3303,
      "bis_z": 3305,
      "baustein": "Quergang",
@@ -234,7 +234,7 @@
      "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
     },
     {
-     "name": "Luftige Wand aus der Scharte zum Nordgipfel",
+     "name": "Luftige Wand aus der Scharte zum Nordgipfel (Gipfelseillänge, rund 50 m, um 5.7)",
      "von_z": 3305,
      "bis_z": 3323,
      "baustein": "Steile Wand",
@@ -255,13 +255,14 @@
     "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north",
     "https://summitpost.org/south-to-north-traverse/155724",
     "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
-    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/384"
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/384",
+    "https://themtsarecalling.com/matthes/"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Grat ist rund 800 m lang und wird überwiegend waagrecht geklettert, das bilden die nach Höhe geordneten Abschnitte nicht ab. Vom Südgipfel geht es kurz runter in die Scharte. Die erste Begehung des Berges 1931 nennt keinen Weg, die Südkante wurde im Juni 1947 von Charles und Ellen Wilts erstmals geklettert.",
    "gesucht": [
+    "Matthes Crest South to North traverse pitch by pitch description",
     "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
-    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
-    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+    "Matthes Crest rappel west side from north summit two rappels descent"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -421,9 +422,7 @@
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr und Erstbegeher unbekannt. SummitPost bewertet mit 5.6, Mountain Project nennt 5.7 bis 5.8 an den schwersten Stellen. Der Grat geht mehrfach runter und wieder rauf, die Höhen der Abschnitte sind nur ungefähr.",
    "gesucht": [
-    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
-    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
-    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description"
    ],
    "vor_1963": null
   },
@@ -535,9 +534,7 @@
    ],
    "offen": "Vier Seillängen mit etwa 140 m, als anderer Start der Überschreitung gedacht. Lage der schwersten Stelle, Art der Sicherung und alle Höhen sind geschätzt. Die Route endet auf dem Grat, nicht auf dem Gipfel.",
    "gesucht": [
-    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
-    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
-    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -643,11 +640,10 @@
     "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
     "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/384"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Route 1 des Führers von 1954, er beschreibt sie nur in einem Satz. Jahr und Erstbegeher des Wegs unbekannt, die ersten auf dem Grat waren 1931 Eichorn, Dawson und Brem.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Route 1 des Führers von 1954, er beschreibt sie nur in einem Satz. Jahr und Erstbegeher des Wegs unbekannt, die ersten auf dem Grat waren 1931 Eichorn, Dawson und Brem. Den Verlauf dieser Linie nennt keine gelesene Quelle genauer.",
    "gesucht": [
-    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
-    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
-    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+    "Matthes Crest east face 4th class route to north summit description",
+    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble"
    ],
    "vor_1963": null
   },
@@ -714,7 +710,7 @@
      "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
     },
     {
-     "name": "Zweites Abseilen an doppeltem Seil",
+     "name": "Zweites Abseilen an doppeltem Seil (rund 60 m)",
      "von_z": 3230,
      "bis_z": 3275,
      "baustein": "Steile Wand",
@@ -732,7 +728,7 @@
      "hoehe_m": 45
     },
     {
-     "name": "Erstes Abseilen vom Gipfel",
+     "name": "Erstes Abseilen vom Gipfel (rund 60 m, mit einfachem 60 m Seil stattdessen drei bis vier kürzere)",
      "von_z": 3275,
      "bis_z": 3323,
      "baustein": "Steile Wand",
@@ -754,13 +750,13 @@
    "quellen": [
     "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north",
     "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest",
-    "https://summitpost.org/north-ridge/158626"
+    "https://summitpost.org/north-ridge/158626",
+    "https://summitpost.org/south-to-north-traverse/155724"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Viele seilen zweimal mit doppeltem Seil nach Westen ab, andere drei bis vier Mal mit einem 60 m Seil. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
-    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
-    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+    "Matthes Crest rappel west side from north summit two rappels descent",
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
