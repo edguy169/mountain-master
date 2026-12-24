@@ -1,0 +1,1801 @@
+{
+ "nr": 166,
+ "name": "Saint Elias Mountains, Mount Blackburn",
+ "ordner": "massiv_166_saint_elias_mountains_mount_blackburn",
+ "stueck": "203.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  166
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32607,
+ "hoehen": [
+  "alaska",
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 1000,
+ "schneegrenze": 1900,
+ "hauptwind_grad": 220,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Blackburn",
+   "lat": 61.73167,
+   "lon": -143.43833,
+   "z": 4996,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BLACKBURN",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a023": 3
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.05,
+  0.1,
+  0.06,
+  0.2
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_BLACKBURN_NORTHWEST_RIDGE_KENNICOTT_GLACIER_ROUTE": {
+   "punkte": [
+    [
+     "Landeplatz auf einem Seitengletscher des Nabesna (etwa 7.000 Fuß)",
+     61.7875,
+     -143.39,
+     2153
+    ],
+    [
+     "Punkt auf 2147 m",
+     61.78606,
+     -143.39288,
+     2147
+    ],
+    [
+     "Punkt auf 2160 m",
+     61.78476,
+     -143.39543,
+     2160
+    ],
+    [
+     "Punkt auf 2164 m",
+     61.78327,
+     -143.39835,
+     2164
+    ],
+    [
+     "Punkt auf 2158 m",
+     61.78197,
+     -143.4009,
+     2158
+    ],
+    [
+     "Punkt auf 2170 m",
+     61.78049,
+     -143.40306,
+     2170
+    ],
+    [
+     "Punkt auf 2188 m",
+     61.77884,
+     -143.40521,
+     2188
+    ],
+    [
+     "Felspass (etwa 7.500 Fuß)",
+     61.7776,
+     -143.4072,
+     2237
+    ],
+    [
+     "Punkt auf 2333 m",
+     61.77675,
+     -143.41149,
+     2333
+    ],
+    [
+     "Punkt auf 2370 m",
+     61.77632,
+     -143.41563,
+     2370
+    ],
+    [
+     "Punkt auf 2374 m",
+     61.7768,
+     -143.42,
+     2374
+    ],
+    [
+     "Punkt auf 2433 m",
+     61.77617,
+     -143.42434,
+     2433
+    ],
+    [
+     "Punkt auf 2542 m",
+     61.77627,
+     -143.4289,
+     2542
+    ],
+    [
+     "Punkt auf 2620 m",
+     61.7762,
+     -143.433,
+     2620
+    ],
+    [
+     "Punkt auf 2684 m",
+     61.77684,
+     -143.43691,
+     2684
+    ],
+    [
+     "Punkt auf 2727 m",
+     61.77642,
+     -143.44067,
+     2727
+    ],
+    [
+     "Punkt auf 2768 m",
+     61.77493,
+     -143.44359,
+     2768
+    ],
+    [
+     "Punkt auf 2858 m",
+     61.77328,
+     -143.44535,
+     2858
+    ],
+    [
+     "Punkt auf 2961 m",
+     61.77267,
+     -143.44947,
+     2961
+    ],
+    [
+     "Punkt auf 3129 m",
+     61.77136,
+     -143.4524,
+     3129
+    ],
+    [
+     "Sattel im Nordwestgrat (etwa 10.500 Fuß)",
+     61.7703,
+     -143.4558,
+     3293
+    ],
+    [
+     "Punkt auf 3459 m",
+     61.76823,
+     -143.45633,
+     3459
+    ],
+    [
+     "Punkt auf 3598 m",
+     61.7666,
+     -143.45733,
+     3598
+    ],
+    [
+     "Punkt auf 3734 m",
+     61.76496,
+     -143.45872,
+     3734
+    ],
+    [
+     "Punkt auf 3887 m",
+     61.76314,
+     -143.45971,
+     3887
+    ],
+    [
+     "Punkt auf 3966 m",
+     61.76135,
+     -143.45957,
+     3966
+    ],
+    [
+     "Eisturm im Grat",
+     61.75972,
+     -143.4602,
+     4038
+    ],
+    [
+     "Punkt auf 4130 m",
+     61.75795,
+     -143.45892,
+     4130
+    ],
+    [
+     "Punkt auf 4210 m",
+     61.75616,
+     -143.45877,
+     4210
+    ],
+    [
+     "Oberes Plateau (etwa 14.000 Fuß)",
+     61.7545,
+     -143.4575,
+     4280
+    ],
+    [
+     "Punkt auf 4442 m",
+     61.7505,
+     -143.4515,
+     4442
+    ],
+    [
+     "Punkt auf 4523 m",
+     61.7475,
+     -143.4465,
+     4523
+    ],
+    [
+     "Punkt auf 4583 m",
+     61.7448,
+     -143.4452,
+     4583
+    ],
+    [
+     "Punkt auf 4634 m",
+     61.7422,
+     -143.4448,
+     4634
+    ],
+    [
+     "Punkt auf 4710 m",
+     61.7396,
+     -143.4445,
+     4710
+    ],
+    [
+     "Punkt auf 4816 m",
+     61.7372,
+     -143.4432,
+     4816
+    ],
+    [
+     "Punkt auf 4915 m",
+     61.7348,
+     -143.4418,
+     4915
+    ],
+    [
+     "Punkt auf 4970 m",
+     61.7331,
+     -143.4401,
+     4970
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    2237,
+    3293,
+    4038,
+    4280
+   ]
+  },
+  "ROUTE_MOUNT_BLACKBURN_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Lager am Nabesna-Gletscher unter dem Rime Peak",
+     61.77,
+     -143.29,
+     2682
+    ],
+    [
+     "Punkt auf 2753 m",
+     61.76891,
+     -143.29296,
+     2753
+    ],
+    [
+     "Punkt auf 2827 m",
+     61.76831,
+     -143.29633,
+     2827
+    ],
+    [
+     "Punkt auf 2882 m",
+     61.76824,
+     -143.3005,
+     2882
+    ],
+    [
+     "Punkt auf 2922 m",
+     61.7675,
+     -143.3035,
+     2922
+    ],
+    [
+     "Punkt auf 2996 m",
+     61.76565,
+     -143.30523,
+     2996
+    ],
+    [
+     "Punkt auf 3043 m",
+     61.76416,
+     -143.30815,
+     3043
+    ],
+    [
+     "Punkt auf 3086 m",
+     61.76268,
+     -143.31069,
+     3086
+    ],
+    [
+     "Punkt auf 3134 m",
+     61.76105,
+     -143.31171,
+     3134
+    ],
+    [
+     "Punkt auf 3165 m",
+     61.75923,
+     -143.31309,
+     3165
+    ],
+    [
+     "Punkt auf 3215 m",
+     61.75745,
+     -143.3122,
+     3215
+    ],
+    [
+     "Punkt auf 3280 m",
+     61.75567,
+     -143.31093,
+     3280
+    ],
+    [
+     "Punkt auf 3393 m",
+     61.7539,
+     -143.30966,
+     3393
+    ],
+    [
+     "Punkt auf 3462 m",
+     61.75212,
+     -143.30839,
+     3462
+    ],
+    [
+     "Punkt auf 3537 m",
+     61.75034,
+     -143.3075,
+     3537
+    ],
+    [
+     "Punkt auf 3710 m",
+     61.74855,
+     -143.30698,
+     3710
+    ],
+    [
+     "Rime Peak",
+     61.74672,
+     -143.30637,
+     3866
+    ],
+    [
+     "Punkt auf 3782 m",
+     61.74528,
+     -143.30939,
+     3782
+    ],
+    [
+     "Punkt auf 3668 m",
+     61.74486,
+     -143.31315,
+     3668
+    ],
+    [
+     "Senke im Ostgrat",
+     61.74408,
+     -143.3165,
+     3648
+    ],
+    [
+     "Punkt auf 3689 m",
+     61.7426,
+     -143.31942,
+     3689
+    ],
+    [
+     "Punkt auf 3711 m",
+     61.74148,
+     -143.32198,
+     3711
+    ],
+    [
+     "Punkt auf 3726 m",
+     61.74016,
+     -143.32529,
+     3726
+    ],
+    [
+     "Punkt auf 3788 m",
+     61.73903,
+     -143.32824,
+     3788
+    ],
+    [
+     "Punkt auf 3888 m",
+     61.73755,
+     -143.33116,
+     3888
+    ],
+    [
+     "Punkt auf 4026 m",
+     61.73624,
+     -143.33409,
+     4026
+    ],
+    [
+     "Punkt auf 4184 m",
+     61.73529,
+     -143.33705,
+     4184
+    ],
+    [
+     "Punkt auf 4343 m",
+     61.73381,
+     -143.33996,
+     4343
+    ],
+    [
+     "Punkt auf 4433 m",
+     61.7325,
+     -143.34289,
+     4433
+    ],
+    [
+     "Schulter im Ostgrat",
+     61.7322,
+     -143.3465,
+     4437
+    ],
+    [
+     "Punkt auf 4447 m",
+     61.73112,
+     -143.34998,
+     4447
+    ],
+    [
+     "Punkt auf 4424 m",
+     61.73106,
+     -143.35339,
+     4424
+    ],
+    [
+     "Punkt auf 4424 m",
+     61.731,
+     -143.35717,
+     4424
+    ],
+    [
+     "Punkt auf 4445 m",
+     61.72969,
+     -143.35972,
+     4445
+    ],
+    [
+     "Punkt auf 4414 m",
+     61.72945,
+     -143.36349,
+     4414
+    ],
+    [
+     "Punkt auf 4415 m",
+     61.72992,
+     -143.36731,
+     4415
+    ],
+    [
+     "Punkt auf 4461 m",
+     61.73022,
+     -143.37112,
+     4461
+    ],
+    [
+     "Punkt auf 4532 m",
+     61.72961,
+     -143.37486,
+     4532
+    ],
+    [
+     "Punkt auf 4559 m",
+     61.72902,
+     -143.37822,
+     4559
+    ],
+    [
+     "Punkt auf 4640 m",
+     61.72858,
+     -143.38236,
+     4640
+    ],
+    [
+     "Punkt auf 4754 m",
+     61.72799,
+     -143.38572,
+     4754
+    ],
+    [
+     "Punkt auf 4905 m",
+     61.7265,
+     -143.38863,
+     4905
+    ],
+    [
+     "Punkt auf 4954 m",
+     61.72486,
+     -143.39002,
+     4954
+    ],
+    [
+     "Ostgipfel (Kennedy Peak)",
+     61.72363,
+     -143.39097,
+     4959
+    ],
+    [
+     "Punkt auf 4916 m",
+     61.72227,
+     -143.39436,
+     4916
+    ],
+    [
+     "Punkt auf 4896 m",
+     61.72096,
+     -143.39729,
+     4896
+    ],
+    [
+     "Punkt auf 4870 m",
+     61.72144,
+     -143.40073,
+     4870
+    ],
+    [
+     "Punkt auf 4839 m",
+     61.7221,
+     -143.40419,
+     4839
+    ],
+    [
+     "Punkt auf 4823 m",
+     61.72257,
+     -143.40801,
+     4823
+    ],
+    [
+     "Senke zwischen den Gipfeln",
+     61.72286,
+     -143.41182,
+     4795
+    ],
+    [
+     "Punkt auf 4816 m",
+     61.72424,
+     -143.41496,
+     4816
+    ],
+    [
+     "Punkt auf 4810 m",
+     61.72508,
+     -143.41843,
+     4810
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72667,
+     -143.42007,
+     4824
+    ],
+    [
+     "Punkt auf 4820 m",
+     61.7275,
+     -143.42355,
+     4820
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72889,
+     -143.42631,
+     4824
+    ],
+    [
+     "Punkt auf 4819 m",
+     61.73067,
+     -143.42758,
+     4819
+    ],
+    [
+     "Punkt auf 4884 m",
+     61.73096,
+     -143.43139,
+     4884
+    ],
+    [
+     "Punkt auf 4942 m",
+     61.73108,
+     -143.43481,
+     4942
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    3866,
+    3648,
+    4437,
+    4959,
+    4795
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_VERSUCH_NORDOSTGRAT": {
+   "punkte": [
+    [
+     "Lager am Nabesna-Gletscher unter dem Rime Peak",
+     61.77,
+     -143.29,
+     2682
+    ],
+    [
+     "Punkt auf 2753 m",
+     61.76891,
+     -143.29296,
+     2753
+    ],
+    [
+     "Punkt auf 2827 m",
+     61.76831,
+     -143.29633,
+     2827
+    ],
+    [
+     "Punkt auf 2882 m",
+     61.76824,
+     -143.3005,
+     2882
+    ],
+    [
+     "Punkt auf 2922 m",
+     61.7675,
+     -143.3035,
+     2922
+    ],
+    [
+     "Punkt auf 2996 m",
+     61.76565,
+     -143.30523,
+     2996
+    ],
+    [
+     "Punkt auf 3043 m",
+     61.76416,
+     -143.30815,
+     3043
+    ],
+    [
+     "Punkt auf 3086 m",
+     61.76268,
+     -143.31069,
+     3086
+    ],
+    [
+     "Punkt auf 3134 m",
+     61.76105,
+     -143.31171,
+     3134
+    ],
+    [
+     "Punkt auf 3165 m",
+     61.75923,
+     -143.31309,
+     3165
+    ],
+    [
+     "Punkt auf 3215 m",
+     61.75745,
+     -143.3122,
+     3215
+    ],
+    [
+     "Punkt auf 3280 m",
+     61.75567,
+     -143.31093,
+     3280
+    ],
+    [
+     "Punkt auf 3393 m",
+     61.7539,
+     -143.30966,
+     3393
+    ],
+    [
+     "Punkt auf 3462 m",
+     61.75212,
+     -143.30839,
+     3462
+    ],
+    [
+     "Punkt auf 3537 m",
+     61.75034,
+     -143.3075,
+     3537
+    ],
+    [
+     "Punkt auf 3710 m",
+     61.74855,
+     -143.30698,
+     3710
+    ],
+    [
+     "Rime Peak",
+     61.74672,
+     -143.30637,
+     3866
+    ],
+    [
+     "Punkt auf 3782 m",
+     61.74528,
+     -143.30939,
+     3782
+    ],
+    [
+     "Punkt auf 3668 m",
+     61.74486,
+     -143.31315,
+     3668
+    ],
+    [
+     "Senke im Ostgrat",
+     61.74408,
+     -143.3165,
+     3648
+    ],
+    [
+     "Punkt auf 3689 m",
+     61.7426,
+     -143.31942,
+     3689
+    ],
+    [
+     "Punkt auf 3711 m",
+     61.74148,
+     -143.32198,
+     3711
+    ],
+    [
+     "Punkt auf 3726 m",
+     61.74016,
+     -143.32529,
+     3726
+    ],
+    [
+     "Punkt auf 3788 m",
+     61.73903,
+     -143.32824,
+     3788
+    ],
+    [
+     "Punkt auf 3888 m",
+     61.73755,
+     -143.33116,
+     3888
+    ],
+    [
+     "Punkt auf 4026 m",
+     61.73624,
+     -143.33409,
+     4026
+    ],
+    [
+     "Punkt auf 4184 m",
+     61.73529,
+     -143.33705,
+     4184
+    ],
+    [
+     "Punkt auf 4343 m",
+     61.73381,
+     -143.33996,
+     4343
+    ],
+    [
+     "Punkt auf 4433 m",
+     61.7325,
+     -143.34289,
+     4433
+    ],
+    [
+     "Schulter im Ostgrat",
+     61.7322,
+     -143.3465,
+     4437
+    ]
+   ],
+   "enden": [
+    3866
+   ]
+  },
+  "ROUTE_MOUNT_BLACKBURN_NORTH_FACE_NABESNA_SIDE": {
+   "punkte": [
+    [
+     "Fuß der Nordwand",
+     61.755,
+     -143.4,
+     3046
+    ],
+    [
+     "Mitte der Nordwand",
+     61.743,
+     -143.415,
+     4047
+    ],
+    [
+     "Ausstieg oben in der Nordwand",
+     61.738,
+     -143.425,
+     4413
+    ],
+    [
+     "Punkt auf 4698 m",
+     61.7348,
+     -143.4318,
+     4698
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    4047,
+    4413
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_OSTFLANKE_1912": {
+   "punkte": [
+    [
+     "Kennicott-Gletscher unter der Ostflanke",
+     61.7093,
+     -143.2975,
+     2128
+    ],
+    [
+     "Punkt auf 2223 m",
+     61.70966,
+     -143.30181,
+     2223
+    ],
+    [
+     "Punkt auf 2337 m",
+     61.70977,
+     -143.30598,
+     2337
+    ],
+    [
+     "Punkt auf 2431 m",
+     61.7108,
+     -143.30908,
+     2431
+    ],
+    [
+     "Punkt auf 2489 m",
+     61.71127,
+     -143.3129,
+     2489
+    ],
+    [
+     "Punkt auf 2633 m",
+     61.71138,
+     -143.31707,
+     2633
+    ],
+    [
+     "Punkt auf 2749 m",
+     61.7125,
+     -143.32,
+     2749
+    ],
+    [
+     "Punkt auf 2819 m",
+     61.71289,
+     -143.32362,
+     2819
+    ],
+    [
+     "Punkt auf 2869 m",
+     61.713,
+     -143.32741,
+     2869
+    ],
+    [
+     "Punkt auf 2910 m",
+     61.71348,
+     -143.33085,
+     2910
+    ],
+    [
+     "Punkt auf 2989 m",
+     61.7135,
+     -143.3345,
+     2989
+    ],
+    [
+     "Punkt auf 3174 m",
+     61.713,
+     -143.34,
+     3174
+    ],
+    [
+     "Punkt auf 3260 m",
+     61.713,
+     -143.3455,
+     3260
+    ],
+    [
+     "Punkt auf 3608 m",
+     61.7135,
+     -143.3515,
+     3608
+    ],
+    [
+     "Schneehöhlen in der Ostflanke (etwa 3.780 m)",
+     61.7141,
+     -143.358,
+     3799
+    ],
+    [
+     "Punkt auf 4068 m",
+     61.7168,
+     -143.368,
+     4068
+    ],
+    [
+     "Obere Ostflanke",
+     61.72,
+     -143.3752,
+     4402
+    ],
+    [
+     "Punkt auf 4691 m",
+     61.7222,
+     -143.3835,
+     4691
+    ],
+    [
+     "Ostgipfel (Kennedy Peak)",
+     61.72363,
+     -143.39097,
+     4959
+    ]
+   ],
+   "enden": [
+    3799,
+    4402
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_SUEDOSTGRAT": {
+   "punkte": [
+    [
+     "Ansatz des Südostgrats (etwa 9.000 Fuß)",
+     61.6675,
+     -143.37,
+     2735
+    ],
+    [
+     "Punkt auf 2971 m",
+     61.66901,
+     -143.36869,
+     2971
+    ],
+    [
+     "Punkt auf 3064 m",
+     61.67079,
+     -143.36959,
+     3064
+    ],
+    [
+     "Punkt auf 3198 m",
+     61.67259,
+     -143.36897,
+     3198
+    ],
+    [
+     "Punkt auf 3267 m",
+     61.67438,
+     -143.36948,
+     3267
+    ],
+    [
+     "Punkt auf 3252 m",
+     61.6762,
+     -143.36849,
+     3252
+    ],
+    [
+     "Punkt auf 3318 m",
+     61.678,
+     -143.36787,
+     3318
+    ],
+    [
+     "Punkt auf 3417 m",
+     61.67982,
+     -143.36688,
+     3417
+    ],
+    [
+     "Punkt auf 3577 m",
+     61.6818,
+     -143.36627,
+     3577
+    ],
+    [
+     "Punkt auf 3646 m",
+     61.68302,
+     -143.36863,
+     3646
+    ],
+    [
+     "Punkt auf 3756 m",
+     61.68422,
+     -143.37175,
+     3756
+    ],
+    [
+     "Punkt auf 3879 m",
+     61.68524,
+     -143.37523,
+     3879
+    ],
+    [
+     "Punkt auf 3971 m",
+     61.6859,
+     -143.37869,
+     3971
+    ],
+    [
+     "Punkt auf 4052 m",
+     61.68711,
+     -143.38105,
+     4052
+    ],
+    [
+     "Punkt auf 4158 m",
+     61.68891,
+     -143.38119,
+     4158
+    ],
+    [
+     "Punkt auf 4184 m",
+     61.69088,
+     -143.38134,
+     4184
+    ],
+    [
+     "Punkt auf 4174 m",
+     61.6927,
+     -143.37997,
+     4174
+    ],
+    [
+     "Punkt auf 4233 m",
+     61.69435,
+     -143.3782,
+     4233
+    ],
+    [
+     "Unterer Südostgrat",
+     61.69579,
+     -143.37794,
+     4273
+    ],
+    [
+     "Punkt auf 4230 m",
+     61.69776,
+     -143.37846,
+     4230
+    ],
+    [
+     "Punkt auf 4228 m",
+     61.69935,
+     -143.37972,
+     4228
+    ],
+    [
+     "Punkt auf 4255 m",
+     61.70094,
+     -143.38136,
+     4255
+    ],
+    [
+     "Punkt auf 4358 m",
+     61.70257,
+     -143.38073,
+     4358
+    ],
+    [
+     "Punkt auf 4469 m",
+     61.70435,
+     -143.38162,
+     4469
+    ],
+    [
+     "Punkt auf 4513 m",
+     61.70538,
+     -143.38435,
+     4513
+    ],
+    [
+     "Punkt auf 4595 m",
+     61.7064,
+     -143.38746,
+     4595
+    ],
+    [
+     "Aufschwung im Südostgrat",
+     61.708,
+     -143.3888,
+     4662
+    ],
+    [
+     "Punkt auf 4691 m",
+     61.70997,
+     -143.38887,
+     4691
+    ],
+    [
+     "Punkt auf 4654 m",
+     61.71194,
+     -143.3894,
+     4654
+    ],
+    [
+     "Punkt auf 4700 m",
+     61.7139,
+     -143.39031,
+     4700
+    ],
+    [
+     "Punkt auf 4775 m",
+     61.71567,
+     -143.39158,
+     4775
+    ],
+    [
+     "Punkt auf 4829 m",
+     61.71746,
+     -143.39172,
+     4829
+    ],
+    [
+     "Punkt auf 4876 m",
+     61.71946,
+     -143.39036,
+     4876
+    ],
+    [
+     "Punkt auf 4912 m",
+     61.72094,
+     -143.3882,
+     4912
+    ],
+    [
+     "Punkt auf 4923 m",
+     61.72274,
+     -143.38796,
+     4923
+    ],
+    [
+     "Ostgipfel (Kennedy Peak)",
+     61.72363,
+     -143.39097,
+     4959
+    ],
+    [
+     "Punkt auf 4916 m",
+     61.72227,
+     -143.39436,
+     4916
+    ],
+    [
+     "Punkt auf 4896 m",
+     61.72096,
+     -143.39729,
+     4896
+    ],
+    [
+     "Punkt auf 4870 m",
+     61.72144,
+     -143.40073,
+     4870
+    ],
+    [
+     "Punkt auf 4839 m",
+     61.7221,
+     -143.40419,
+     4839
+    ],
+    [
+     "Punkt auf 4823 m",
+     61.72257,
+     -143.40801,
+     4823
+    ],
+    [
+     "Senke zwischen den Gipfeln",
+     61.72286,
+     -143.41182,
+     4795
+    ],
+    [
+     "Punkt auf 4816 m",
+     61.72424,
+     -143.41496,
+     4816
+    ],
+    [
+     "Punkt auf 4810 m",
+     61.72508,
+     -143.41843,
+     4810
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72667,
+     -143.42007,
+     4824
+    ],
+    [
+     "Punkt auf 4820 m",
+     61.7275,
+     -143.42355,
+     4820
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72889,
+     -143.42631,
+     4824
+    ],
+    [
+     "Punkt auf 4819 m",
+     61.73067,
+     -143.42758,
+     4819
+    ],
+    [
+     "Punkt auf 4884 m",
+     61.73096,
+     -143.43139,
+     4884
+    ],
+    [
+     "Punkt auf 4942 m",
+     61.73108,
+     -143.43481,
+     4942
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    4273,
+    4662,
+    4959,
+    4795
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_NORDOSTWAND": {
+   "punkte": [
+    [
+     "Fuß der Nordostwand",
+     61.745,
+     -143.36,
+     3045
+    ],
+    [
+     "Mitte der Nordostwand",
+     61.737,
+     -143.37,
+     3774
+    ],
+    [
+     "Punkt auf 4240 m",
+     61.7325,
+     -143.378,
+     4240
+    ],
+    [
+     "Punkt auf 4705 m",
+     61.7285,
+     -143.385,
+     4705
+    ],
+    [
+     "Ostgipfel (Kennedy Peak)",
+     61.72363,
+     -143.39097,
+     4959
+    ],
+    [
+     "Punkt auf 4916 m",
+     61.72227,
+     -143.39436,
+     4916
+    ],
+    [
+     "Punkt auf 4896 m",
+     61.72096,
+     -143.39729,
+     4896
+    ],
+    [
+     "Punkt auf 4870 m",
+     61.72144,
+     -143.40073,
+     4870
+    ],
+    [
+     "Punkt auf 4839 m",
+     61.7221,
+     -143.40419,
+     4839
+    ],
+    [
+     "Punkt auf 4823 m",
+     61.72257,
+     -143.40801,
+     4823
+    ],
+    [
+     "Senke zwischen den Gipfeln",
+     61.72286,
+     -143.41182,
+     4795
+    ],
+    [
+     "Punkt auf 4816 m",
+     61.72424,
+     -143.41496,
+     4816
+    ],
+    [
+     "Punkt auf 4810 m",
+     61.72508,
+     -143.41843,
+     4810
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72667,
+     -143.42007,
+     4824
+    ],
+    [
+     "Punkt auf 4820 m",
+     61.7275,
+     -143.42355,
+     4820
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72889,
+     -143.42631,
+     4824
+    ],
+    [
+     "Punkt auf 4819 m",
+     61.73067,
+     -143.42758,
+     4819
+    ],
+    [
+     "Punkt auf 4884 m",
+     61.73096,
+     -143.43139,
+     4884
+    ],
+    [
+     "Punkt auf 4942 m",
+     61.73108,
+     -143.43481,
+     4942
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    3774,
+    4959,
+    4795
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_SUEDWESTFLANKE": {
+   "punkte": [
+    [
+     "Kuskulana-Gletscher im Südwesten",
+     61.695,
+     -143.49,
+     2702
+    ],
+    [
+     "Unteres Drittel der Südwestflanke",
+     61.71,
+     -143.47,
+     3871
+    ],
+    [
+     "Oberkante der Südwestflanke",
+     61.72,
+     -143.455,
+     4459
+    ],
+    [
+     "Punkt auf 4751 m",
+     61.7262,
+     -143.4465,
+     4751
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    3871,
+    4459
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_SUEDRIPPE": {
+   "punkte": [
+    [
+     "Gletscher unter der Südrippe",
+     61.695,
+     -143.42,
+     2941
+    ],
+    [
+     "Punkt auf 3017 m",
+     61.69681,
+     -143.42227,
+     3017
+    ],
+    [
+     "Punkt auf 3118 m",
+     61.69877,
+     -143.42318,
+     3118
+    ],
+    [
+     "Punkt auf 3167 m",
+     61.7005,
+     -143.4245,
+     3167
+    ],
+    [
+     "Punkt auf 3224 m",
+     61.70233,
+     -143.42498,
+     3224
+    ],
+    [
+     "Punkt auf 3320 m",
+     61.70375,
+     -143.42584,
+     3320
+    ],
+    [
+     "Fuß der Südrippe",
+     61.705,
+     -143.4285,
+     3518
+    ],
+    [
+     "Punkt auf 3765 m",
+     61.7075,
+     -143.43,
+     3765
+    ],
+    [
+     "Punkt auf 3851 m",
+     61.70911,
+     -143.4274,
+     3851
+    ],
+    [
+     "Punkt auf 3901 m",
+     61.71025,
+     -143.42408,
+     3901
+    ],
+    [
+     "Punkt auf 3972 m",
+     61.71172,
+     -143.42193,
+     3972
+    ],
+    [
+     "Punkt auf 4031 m",
+     61.71338,
+     -143.41979,
+     4031
+    ],
+    [
+     "Punkt auf 4078 m",
+     61.71487,
+     -143.41688,
+     4078
+    ],
+    [
+     "Punkt auf 4255 m",
+     61.71667,
+     -143.41626,
+     4255
+    ],
+    [
+     "Punkt auf 4436 m",
+     61.71863,
+     -143.41755,
+     4436
+    ],
+    [
+     "Oberes Ende der Südrippe",
+     61.72,
+     -143.42,
+     4521
+    ],
+    [
+     "Punkt auf 4646 m",
+     61.72166,
+     -143.41892,
+     4646
+    ],
+    [
+     "Punkt auf 4741 m",
+     61.72345,
+     -143.41906,
+     4741
+    ],
+    [
+     "Punkt auf 4810 m",
+     61.72491,
+     -143.41804,
+     4810
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72667,
+     -143.42007,
+     4824
+    ],
+    [
+     "Punkt auf 4820 m",
+     61.7275,
+     -143.42355,
+     4820
+    ],
+    [
+     "Punkt auf 4824 m",
+     61.72889,
+     -143.42631,
+     4824
+    ],
+    [
+     "Punkt auf 4819 m",
+     61.73067,
+     -143.42758,
+     4819
+    ],
+    [
+     "Punkt auf 4873 m",
+     61.73096,
+     -143.43101,
+     4873
+    ],
+    [
+     "Punkt auf 4942 m",
+     61.73108,
+     -143.43481,
+     4942
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    3518,
+    4521
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_SUEDSEITE_1978": {
+   "punkte": [
+    [
+     "Oberer Kuskulana-Gletscher unter der Südwand",
+     61.7,
+     -143.44,
+     3287
+    ],
+    [
+     "Punkt auf 3625 m",
+     61.7075,
+     -143.442,
+     3625
+    ],
+    [
+     "Steilstufe der Südseite",
+     61.715,
+     -143.4425,
+     4043
+    ],
+    [
+     "Punkt auf 4498 m",
+     61.7225,
+     -143.4405,
+     4498
+    ],
+    [
+     "Punkt auf 4788 m",
+     61.7275,
+     -143.4395,
+     4788
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    4043
+   ]
+  },
+  "MM_NEU_MOUNT_BLACKBURN_NORDGRAT_VON_WESTEN": {
+   "punkte": [
+    [
+     "Erster Arm des Kuskulana-Gletschers",
+     61.76,
+     -143.5,
+     2349
+    ],
+    [
+     "Hang zum Nordgrat",
+     61.7565,
+     -143.4755,
+     3544
+    ],
+    [
+     "Nordgrat",
+     61.7545,
+     -143.4575,
+     4280
+    ],
+    [
+     "Punkt auf 4442 m",
+     61.7505,
+     -143.4515,
+     4442
+    ],
+    [
+     "Punkt auf 4523 m",
+     61.7475,
+     -143.4465,
+     4523
+    ],
+    [
+     "Punkt auf 4583 m",
+     61.7448,
+     -143.4452,
+     4583
+    ],
+    [
+     "Punkt auf 4634 m",
+     61.7422,
+     -143.4448,
+     4634
+    ],
+    [
+     "Punkt auf 4710 m",
+     61.7396,
+     -143.4445,
+     4710
+    ],
+    [
+     "Punkt auf 4816 m",
+     61.7372,
+     -143.4432,
+     4816
+    ],
+    [
+     "Punkt auf 4915 m",
+     61.7348,
+     -143.4418,
+     4915
+    ],
+    [
+     "Punkt auf 4970 m",
+     61.7331,
+     -143.4401,
+     4970
+    ],
+    [
+     "Gipfel Mount Blackburn",
+     61.73169,
+     -143.43836,
+     4996
+    ]
+   ],
+   "enden": [
+    3544,
+    4280
+   ]
+  }
+ },
+ "wegpunkte_grund": "von Hand nach den Höhen (IfSAR) und den Beschreibungen gelegt, Grate auf der Gratschneide",
+ "leichteste_frei_grund": {
+  "e01a023": "Die Route „Ostflanke zum Ostgipfel“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a023": 3
+ },
+ "offen_punkte": [
+  "Gestein als Granit angenommen (fest 1). Der Berg ist ein alter, abgetragener Schildvulkan, sein Kern besteht aus Granit und Granodiorit, am Rand liegt Andesit. Eine geologische Karte ist nicht eingebaut.",
+  "Baumgrenze 1000 m und Firnlinie 1900 m sind Schätzwerte für die Wrangell Mountains.",
+  "Höhen aus dem Radar von Alaska (IfSAR, 5 m, gebaut mit 10 m Raster). Hauptgipfel im Modell 4987 m, auf 4996 m gehoben. Ostgipfel im Modell 4959 m, echt 4964 m.",
+  "Der Hauptgipfel liegt in der Recherche 250 m zu weit östlich, die Kartenliste stimmt. Der Ostgipfel liegt in der Landkarte 190 m neben der höchsten Stelle. Alle Routen enden auf den höchsten Stellen der Höhen.",
+  "Alle Routenlinien sind von Hand nach Gelände und Beschreibung gelegt und geschätzt. Genaue Linien sind für keine Route belegt.",
+  "Nordwestgrat (Weg der Erstbesteiger). Der Sattel liegt auf der Schulter des Grats bei 3295 m, der Felspass an der Spitze der Felsrippe bei 2237 m (beschrieben 2300 m).",
+  "Ostflanke von 1912. Die Recherche führte die Linie quer über einen Seitengrat. Sie liegt jetzt in dem Gletscherkessel, der vom Ostgipfel nach Osten zum Kennicott Gletscher fließt, der Einstieg liegt 5 km weiter nördlich als in der Recherche.",
+  "Südostgrat. Der Ansatz liegt auf 2735 m (etwa 9.000 Fuß) am Fuß des Grats, 800 m südwestlich der Recherche. Die Recherche nannte 3035 m.",
+  "Südrippe. Sie mündet in den Kamm zwischen den beiden Gipfeln und liegt deshalb südöstlich des Hauptgipfels, die Lageprüfung meldet das als Hinweis.",
+  "Nordwand, Nordostwand, Südwestflanke, Von Süden und Nordgrat von Westen. Nur die Namen sind belegt, die Linien folgen der Recherche und passen zu den Höhen.",
+  "Am Südrand stößt die Grenze auf einem kurzen Stück an den Rand der groben Höhen und läuft dort gerade über den Kennicott Gletscher."
+ ]
+}

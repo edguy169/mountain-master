@@ -7,6 +7,7 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 202.1 | Mount Saint Elias | 318 | 110.196 | 8, 2 | 17 | ja, ja | keine auf der falschen Seite, alle 8 Linien und 4 Orte bis 500 m gerückt | Höhen ArcticDEM, Gipfel 5.491 statt 5.489 m. Schiefer, brüchig. Unterer Nordwestgrat und Südwand geschätzt |
 | 201.1 | Mount Fairweather | 198 | 78.385 | 11, 5 | 22 | ja, ja | 13 Punkte auf 4 Routen, bis 900 m daneben. In der Kartenliste lag der Quincy Adams 4,4 km falsch, berichtigt | Höhen ArcticDEM, Gipfel 4.668 statt 4.671 m. Schiefer, sehr brüchig. Alle Linien geschätzt, es gibt dort keine Wege in der Landkarte |
 | 200.1 | Mount Logan und King Peak | 808 | 236.245 | 21, 4 | 35,5 | ja, ja | 75 von 102 Punkten gerückt, der weiteste 2,3 km. Südsüdwestgrat lag 4 km daneben, vier Lager auf falschen Graten | Höhen ArcticDEM 99 %, Gipfel 5.953 statt 5.959 m. Granodiorit. Zehn Nebengipfel benannt. Nordseite und King Peak folgen den geschätzten Lagen |
+| 203.1 | Mount Blackburn | 272 | 81.791 | 11, 2 | 10,9 | ja, ja | 4 von 11 Routen deutlich neu gelegt, der Einstieg der Ostflanke lag 5 km daneben, Hauptgipfel 250 m | Höhen Alaska-Radar 5 m, Gipfel 4.987 statt 4.996 m. Granit im Kern eines alten Vulkans, kein junger Aschekegel. Kurzes gerades Stück der Grenze auf dem Kennicott-Gletscher |
 
 ## Hängt
 
