@@ -43,4 +43,6 @@ Noch nicht begonnen, kommt nach der Liste.
 
 ## Funde im Programm
 
+Behoben: gleichzeitiges Laden derselben Kachel, alte Höhendatei nach geänderter Grenze, Gräben zwischen den Blättern der 8-m-Höhen von Neuseeland, Punkte ohne Namen. Offen sind die Einträge der Liste E in `PROGRAMM_FUNDE.md`.
+
 ## Fragen mit Vorschlag

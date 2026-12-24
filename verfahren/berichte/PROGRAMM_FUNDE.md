@@ -50,3 +50,9 @@
 - **Vier freie Höhenquellen mit demselben Loch (Liste N).** Am Namcha Barwa zeigen NASA, Copernicus, ASTER und ALOS auf 3 mal 3 km ein Tal statt des Gipfels. `gipfel_heben` zieht dann auch den Nachbargipfel mit hoch. Geholfen haben `luecke_glatt` und `grat_nachformen`.
 
 - **Einzelner Vulkan mit mehr als zwei Zielen wird viel zu groß (Liste H, 25.12.2026, nicht geändert).** `neu.py` setzt `grenze_ring` nur bis zwei Ziele, am Mount Kenya kamen 844 km² heraus. Vorschlag: nach dem Abstand der Ziele entscheiden. Umgehung: `grenze_ring` von Hand.
+
+- **Gipfelsperre schaltet sich still ab (Liste E, 25.12.2026, nicht geändert).** Liegt der Gipfel im Raster mehr als 15 m unter der amtlichen Höhe, zählt keine Route als Gipfelroute und `gipfel_sperren` (`bau.py`) tut nichts, ohne Warnung. Betroffen waren Hicks, Dampier, Tasman. Vorschlag: letzten Wegpunkt am Gipfel nach dem Abstand zum Ziel erkennen, nicht nach der Höhe. Umgehung: Punkt mit eigener Höhe in `massiv_X_wege.json`.
+- **Routen ohne Wegpunkte verschwinden (Liste E, 25.12.2026, nicht geändert).** Routen der Recherche mit `ohne_linie` stehen weder in `routen.json` noch unter `raus`. Am Mount Cook sind es Gledhill Buttress, Terminator, Tom and Bill, insgesamt haben rund 60 Dateien der Recherche solche. Vorschlag: am Ende von `bau.py` als Eintrag mit leeren Feldern anhängen.
+- **Dunkler Schotter wird Wald (Liste E, 25.12.2026, nicht geändert).** Breite Kiesbetten in Neuseeland (Rakaia) erscheinen teils als Wald (`bau.py`, um Zeile 108). Vorschlag: sehr flacher Boden neben Flüssen ist Schotter.
+- **`grenze_punkte` rückt bis 360 m (Liste E, nicht geändert)**, und ohne Schalter lief `grenze.py` am Mount Cook über 1.568 km² bis zur Küste. Umgehung: Punkte dichter setzen.
+- **Zwischenpunkt ohne Namen (Liste E, behoben).** `recherche.py` brach bei neuen Punkten mit leerem Namen ab. Sie heißen jetzt Zwischenpunkt.

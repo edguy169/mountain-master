@@ -166,7 +166,7 @@ def lagen(K,R):
                 dazu(r,K.get('wegpunkte_grund'))
             if isinstance(wk,dict):
                 for x in wk.get(r['id'],[]):
-                    if x.get('neu'):r['wegpunkte'].insert(x['nach']+1,dict(name=x['name'],lat=x['lat'],lon=x['lon'],z=x['z'],genau='geschätzt',_neu=True))
+                    if x.get('neu'):r['wegpunkte'].insert(x['nach']+1,dict(name=x.get('name') or 'Zwischenpunkt',lat=x['lat'],lon=x['lon'],z=x['z'],genau='geschätzt',_neu=True))
                     elif x.get('weg'):r['wegpunkte']=[p for p in r['wegpunkte'] if p['name']!=x['name']]
                     else:p=next(p for p in r['wegpunkte'] if p['name']==x['name']);p.update({k:x[k] for k in ('lat','lon','z') if k in x},genau='geschätzt',_neu=True)
                     dazu(r,x.get('grund'))
