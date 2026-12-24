@@ -1,8 +1,8 @@
 # Verteilung für die Nacht vom 24.12.2026, alle offenen Karten
 
-Freigegeben vom Auftraggeber. Zwölf Karten-Chats, jeder findet seine Liste über die Karten, die er schon gebaut hat. Himalaya, Karakorum, Hindukusch, Pamir, Tian Shan und China (W17) baut der Betreuer.
+Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, ist egal**, alte wie neue. Jeder reserviert sich selbst eine freie. Himalaya, Karakorum, Hindukusch, Pamir, Tian Shan und China (W17) baut der Betreuer.
 
-| Liste | Du hast gebaut | Deine Gegend | Karten | ungefähr Stunden |
+| Liste | Alte Karten zum Berichtigen (Regel 9) | Deine Gegend | Karten | ungefähr Stunden |
 |---|---|---|---|---|
 | **A** | Cotopaxi, dann Alaska (G9) | Vulkane in Süd- und Mittelamerika | 20 | 7,5 |
 | **B** | Südpol und die Abenteuerkarten | Vulkane in der übrigen Welt | 19 | 5,2 |
@@ -17,6 +17,14 @@ Freigegeben vom Auftraggeber. Zwölf Karten-Chats, jeder findet seine Liste übe
 | **K** | Fränkische Schweiz, Eldorado, Front Range (G8) | Klettergärten weltweit | 21 | 7,3 |
 | **L** | Dolomiten, Drei Zinnen | Marmolada, Kalkalpen, Japan, Huangshan | 16 | 7,2 |
 
+## Zuerst eine Liste reservieren
+
+1. Frisch holen. In `verfahren/nacht/` nachsehen, welche Buchstaben schon eine Datei haben, die sind vergeben.
+2. Hast du die alten Karten einer freien Zeile selbst gebaut, nimm diese. Sonst irgendeine freie.
+3. Datei `verfahren/nacht/<Buchstabe>.txt` anlegen (eine Zeile mit Uhrzeit), nur sie einchecken und sofort hochladen.
+4. Meldet das Holen einen Konflikt bei dieser Datei oder liegt sie nach dem Holen schon da, war ein anderer schneller. Eigenen Eintrag zurücknehmen und die nächste freie nehmen. Gebaut wird erst, wenn die eigene Datei oben ist.
+5. Sind alle zwölf vergeben, kurz melden und nichts bauen.
+
 ## So wird gearbeitet
 
 1. **Nur mit `verfahren/programm/`** und seiner Anleitung, nicht mit der eigenen alten Kopie. Vorher beide Projekte frisch holen. Zwischendurch oft holen, Verbesserungen am Programm gelten für alle.
@@ -27,7 +35,7 @@ Freigegeben vom Auftraggeber. Zwölf Karten-Chats, jeder findet seine Liste übe
 6. **Fehler im Programm:** kleine behebt der Chat (nicht der Agent), prüft mit einem Ausschnitt und lädt sofort hoch, damit alle ihn haben. Vorher holen, nur die eigene Stelle ändern. Größeres in `verfahren/berichte/PROGRAMM_FUNDE.md` schreiben und drumherum bauen.
 7. **Lagen aus der Recherche** sind geschätzt und oft falsch. Jede Route und jede Hütte prüfen. „Gipfel weit weg“ in der Liste heißt, Kartenliste und Recherche nennen verschiedene Stellen. Dann zuerst nachschlagen, welche stimmt, danach die Grenze der Karte passend setzen und `daten/massivliste.json` berichtigen. „Ohne Lage“ heißt, die Recherche hat dafür keine Datei mit Koordinaten unter dieser Kennung. Nachsehen, sonst selbst suchen und als geschätzt kennzeichnen.
 8. **Platz auf dem Rechner:** Rohdaten und Zwischenstände einer Karte löschen, sobald sie oben ist. Sparsame Klone wie in der Anleitung.
-9. **Am Ende,** wenn die Liste durch ist: die Funde in den eigenen fertigen Karten berichtigen (Tabelle in `verfahren/berichte/BP.md`) und dort nachsehen, ob Höhenkacheln fehlten (`PROBE.md`, Frage 1). Den Eiger macht Liste E.
+9. **Am Ende,** wenn die Liste durch ist: die Funde in den alten Karten deiner Zeile berichtigen, egal wer sie gebaut hat (Tabelle in `verfahren/berichte/BP.md`) und dort nachsehen, ob Höhenkacheln fehlten (`PROBE.md`, Frage 1). Den Eiger macht Liste E.
 10. **Bericht** `verfahren/berichte/NACHT_<Liste>.md`, eine Zeile je Karte, laufend ergänzt: Felder, Routen, MB, beide Prüfungen, falsche Lagen, Annahmen. Fragen mit Vorschlag am Ende.
 
 ## Liste A, Vulkane in Süd- und Mittelamerika
