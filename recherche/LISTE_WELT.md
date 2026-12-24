@@ -368,7 +368,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 62.1 Julische Alpen (3 Ziele, 15 Einträge)
 
-- [ ] Triglav (2864 m), 11, `recherche/massiv_69/OBJ_ALPS_JULIAN_ALPS_TRIGLAV.json`
+- [x] Triglav (2864 m), 11, `recherche/massiv_69/OBJ_ALPS_JULIAN_ALPS_TRIGLAV.json`
 - [ ] Škrlatica (2740 m), 2, `recherche/massiv_69/OBJ_ALPS_JULIAN_ALPS_SKRLATICA.json`
 - [ ] Jalovec (2645 m), 2, `recherche/massiv_69/OBJ_ALPS_JULIAN_ALPS_JALOVEC.json`
 

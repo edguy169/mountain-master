@@ -1,0 +1,2629 @@
+{
+ "ziel": "OBJ_ALPS_JULIAN_ALPS_TRIGLAV",
+ "name": "Triglav",
+ "hoehe": 2864,
+ "lat": 46.37833,
+ "lon": 13.83667,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Aljažev dom v Vratih",
+   "lat": 46.41358,
+   "lon": 13.84812,
+   "z": 1015,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://hribovc.si/poti-na-triglav/"
+  },
+  {
+   "art": "huette",
+   "name": "Triglavski dom na Kredarici",
+   "lat": 46.3789,
+   "lon": 13.8488,
+   "z": 2515,
+   "genau": "belegt",
+   "baujahr": 1896,
+   "lager": null,
+   "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+  },
+  {
+   "art": "huette",
+   "name": "Staničevo zavetišče",
+   "lat": 46.37803,
+   "lon": 13.83685,
+   "z": 2846,
+   "genau": "belegt",
+   "baujahr": 1895,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Luknja",
+   "lat": 46.38796,
+   "lon": 13.81488,
+   "z": 1766,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Triglavska škrbina",
+   "lat": 46.37584,
+   "lon": 13.83576,
+   "z": 2655,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mali Triglav",
+   "lat": 46.37697,
+   "lon": 13.84295,
+   "z": 2738,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TRIGLAV_KRMA_VALLEY_KREDARICA_NORMAL_ROUTE",
+   "name": "Durch die Krma und über Kredarica",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "markierter Weg, Gipfelgrat gesichert",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Dolina Krma",
+     "lat": 46.389,
+     "lon": 13.887,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Krma",
+     "lat": 46.377,
+     "lon": 13.865,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Talweg durch die Krma",
+     "von_z": 930,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hribovc.si/poti-na-triglav/"
+    },
+    {
+     "name": "Hinauf nach Kredarica",
+     "von_z": 1800,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hribovc.si/poti-na-triglav/"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://hribovc.si/poti-na-triglav/",
+    "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://hribovc.si/poti-na-triglav/ (Iz doline Krma)",
+    "Triglav pristopi iz Vrat čez Prag, Tominškova pot, čez Plemenice, iz Krme mimo Kredarice opis poti višine",
+    "vnaravo Najlažja pot na Triglav Krma Kredarica (Suchtreffer gelesen)"
+   ],
+   "offen": "Kein Jahr für den Weg gefunden, die Hütte Kredarica steht seit 1896. 6 bis 7 Stunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_VRATA_PRAG_ROUTE",
+   "name": "Von Vrata über den Prag",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoller markierter Weg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Izvir Bistrice",
+     "lat": 46.397,
+     "lon": 13.849,
+     "z": 1160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Begunjski studenec",
+     "lat": 46.39019,
+     "lon": 13.85105,
+     "z": 2091,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kotel",
+     "lat": 46.387,
+     "lon": 13.851,
+     "z": 2166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am Bach zum Fuß der Stufe",
+     "von_z": 1015,
+     "bis_z": 1160,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Prag mit 15 Meter Kamin, Seile und Klammern",
+     "von_z": 1160,
+     "bis_z": 2091,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Steil in den Kotel",
+     "von_z": 2091,
+     "bis_z": 2166,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Über die Triglavski podi nach Kredarica",
+     "von_z": 2166,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126",
+    "https://hribovc.si/poti-na-triglav/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126 (čez Prag)",
+    "Seite geöffnet: https://hribovc.si/poti-na-triglav/ (čez Prag)",
+    "Triglav pristopi iz Vrat čez Prag, Tominškova pot, čez Plemenice, iz Krme mimo Kredarice opis poti višine"
+   ],
+   "offen": "6 Stunden 20. Kein Jahr gefunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_VRATA_TOMIN_EK_ROUTE",
+   "name": "Von Vrata über den Tominšek-Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoller markierter Weg",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Cmir",
+     "lat": 46.395,
+     "lon": 13.855,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Begunjski studenec",
+     "lat": 46.39019,
+     "lon": 13.85105,
+     "z": 2091,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg in die Hänge des Cmir",
+     "von_z": 1015,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hribovc.si/poti-na-triglav/"
+    },
+    {
+     "name": "Gesicherte Querungen unter dem Cmir",
+     "von_z": 1700,
+     "bis_z": 2091,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://hribovc.si/poti-na-triglav/"
+    },
+    {
+     "name": "Nach Kredarica",
+     "von_z": 2091,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 27,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://hribovc.si/poti-na-triglav/",
+    "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://hribovc.si/poti-na-triglav/ (Tominškova pot)",
+    "Seite geöffnet: https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126 (odcep Tominškove poti)",
+    "Triglav pristopi iz Vrat čez Prag, Tominškova pot, čez Plemenice, iz Krme mimo Kredarice opis poti višine",
+    "kofler-sport Vrata Tominškova pot Cmir (Suchtreffer gelesen)"
+   ],
+   "offen": "Schwerer als der Prag, eher für den Aufstieg. Kein Jahr gefunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_VRATA_PLEMENICE_ROUTE",
+   "name": "Von Vrata über die Plemenice (Bamberg-Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoller markierter Weg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Luknja",
+     "lat": 46.38796,
+     "lon": 13.81488,
+     "z": 1766,
+     "genau": "belegt"
+    },
+    {
+     "name": "Plemenice",
+     "lat": 46.38264,
+     "lon": 13.82246,
+     "z": 2372,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zaplanja",
+     "lat": 46.379,
+     "lon": 13.829,
+     "z": 2428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglavska škrbina",
+     "lat": 46.37584,
+     "lon": 13.83576,
+     "z": 2655,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal und Schutt zur Luknja",
+     "von_z": 1015,
+     "bis_z": 1766,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127"
+    },
+    {
+     "name": "Gesicherte Stufe und schmales Band, dann Grat",
+     "von_z": 1766,
+     "bis_z": 2372,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127"
+    },
+    {
+     "name": "Karren zur Zaplanja",
+     "von_z": 2372,
+     "bis_z": 2428,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127"
+    },
+    {
+     "name": "Schutt und gesicherte Stelle zur Scharte",
+     "von_z": 2428,
+     "bis_z": 2655,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127"
+    },
+    {
+     "name": "Gesicherter Gipfelaufschwung",
+     "von_z": 2655,
+     "bis_z": 2864,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127",
+    "https://hribovc.si/poti-na-triglav/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127 (čez Plemenice)",
+    "Seite geöffnet: https://hribovc.si/poti-na-triglav/ (čez Plemenice)",
+    "Triglav pristopi iz Vrat čez Prag, Tominškova pot, čez Plemenice, iz Krme mimo Kredarice opis poti višine"
+   ],
+   "offen": "6 bis 7 Stunden, keine Hütte unterwegs. Kein Jahr gefunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_NORTH_FACE_SLOVENIAN_ROUTE",
+   "name": "Nordwand: Slowenische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ivan Berginc",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "III/II-III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bele plati",
+     "lat": 46.387,
+     "lon": 13.841,
+     "z": 1871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zlatorogovi Bänder",
+     "lat": 46.386,
+     "lon": 13.842,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fenster (Okno)",
+     "lat": 46.385,
+     "lon": 13.843,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 46.384,
+     "lon": 13.844,
+     "z": 2267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/"
+    },
+    {
+     "name": "Untere Stufen und weiße Platten",
+     "von_z": 1380,
+     "bis_z": 1871,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/"
+    },
+    {
+     "name": "Rinne und Zlatorog-Band",
+     "von_z": 1871,
+     "bis_z": 1990,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/"
+    },
+    {
+     "name": "Slowenische Rinne und Querung unter dem Fenster",
+     "von_z": 1990,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/"
+    },
+    {
+     "name": "Durch das Fenster zum Grat",
+     "von_z": 2150,
+     "bis_z": 2267,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/"
+    },
+    {
+     "name": "Über Schutt nach Kredarica",
+     "von_z": 2267,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mladinska-knjiga.si/dobrezgodbe/prosti-cas/v-severni-triglavski-steni"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/",
+    "https://www.mladinska-knjiga.si/dobrezgodbe/prosti-cas/v-severni-triglavski-steni"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://bojanambrozic.com/2008/09/06/slovenska-smer-v-triglavski-severni-steni/ (Slovenska smer)",
+    "Triglav severna stena Slovenska smer, Nemška smer, Čopov steber, Zimmer-Jahn smer opis poteka prvi plezalci",
+    "Suchtreffer gelesen: https://www.mladinska-knjiga.si/dobrezgodbe/prosti-cas/v-severni-triglavski-steni (Slovenska smer 750 m, III/II-III)"
+   ],
+   "offen": "750 Meter. 1890 nach der Mehrzahl der Quellen, andere nennen Jože Komac-Pavr 1909 oder das Jahr 1908. Bergincs genauer Weg ist unsicher. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_NORTH_FACE_GERMAN_ROUTE",
+   "name": "Nordwand: Deutsche Route (Nemška smer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Karl Domenigg, Felix König, Hans Reinl",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV-/III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel nach der Wagner-Rinne",
+     "lat": 46.3875,
+     "lon": 13.838,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deutscher Turm",
+     "lat": 46.384,
+     "lon": 13.836,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf die Plateauhänge",
+     "lat": 46.3815,
+     "lon": 13.8345,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer"
+    },
+    {
+     "name": "Querung nach rechts durch die Wagner-Rinne",
+     "von_z": 1380,
+     "bis_z": 1550,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer"
+    },
+    {
+     "name": "Immer auf der Kante zum Deutschen Turm",
+     "von_z": 1550,
+     "bis_z": 2100,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer"
+    },
+    {
+     "name": "Ausstiegsvarianten",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer"
+    },
+    {
+     "name": "Vom Wandausstieg zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer",
+    "https://triglavskasevernastenablog.wordpress.com/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-nemska-smer (Nemška smer)",
+    "Suchtreffer gelesen: https://triglavskasevernastenablog.wordpress.com/ (Nemška smer 9.-10. Juli 1906)",
+    "Triglav severna stena Slovenska smer, Nemška smer, Čopov steber, Zimmer-Jahn smer opis poteka prvi plezalci"
+   ],
+   "offen": "1000 Meter, 9. und 10. Juli 1906, 5 bis 10 Stunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_NORTH_FACE_ZIMMER_JAHN_ROUTE",
+   "name": "Nordwand: Kurze Deutsche Route (Zimmer-Jahn)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Franz Zimmer, Gustav Jahn",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV-/II-III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegsgrat rechts der Slowenischen",
+     "lat": 46.3878,
+     "lon": 13.8382,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deutscher Turm",
+     "lat": 46.384,
+     "lon": 13.836,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zimmer-Jahn-Ausstieg",
+     "lat": 46.3833,
+     "lon": 13.839,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/"
+    },
+    {
+     "name": "Ausgesetzte erste Länge",
+     "von_z": 1380,
+     "bis_z": 1550,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/"
+    },
+    {
+     "name": "Türme zum Deutschen Turm",
+     "von_z": 1550,
+     "bis_z": 2100,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/"
+    },
+    {
+     "name": "Nach links zum Zimmer-Jahn-Ausstieg",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/"
+    },
+    {
+     "name": "Zum Haus Kredarica",
+     "von_z": 2350,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/",
+    "https://www.mladinska-knjiga.si/dobrezgodbe/prosti-cas/v-severni-triglavski-steni"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://bojanambrozic.com/2019/08/04/kratka-nemska-smer-zimmer-jahn/ (Kratka nemška Zimmer-Jahn)",
+    "Suchtreffer gelesen: https://www.mladinska-knjiga.si/dobrezgodbe/prosti-cas/v-severni-triglavski-steni (smer Zimmer-Jahn)",
+    "Triglav severna stena Slovenska smer, Nemška smer, Čopov steber, Zimmer-Jahn smer opis poteka prvi plezalci"
+   ],
+   "offen": "Rund 800 Meter, einen Monat nach der langen Route. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_NORTH_FACE_OP_PILLAR",
+   "name": "Nordwand: Čop-Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1945,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Joža Čop, Pavla Jesih",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "VI+/V",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gorenjski turnc",
+     "lat": 46.385,
+     "lon": 13.833,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Mittelpfeiler",
+     "lat": 46.384,
+     "lon": 13.8325,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": 46.38269,
+     "lon": 13.83178,
+     "z": 2470,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gorniskevasi.pzs.si/alpinizem-dm.php"
+    },
+    {
+     "name": "Untere Wandroute bis zum Turm",
+     "von_z": 1380,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gorniskevasi.pzs.si/alpinizem-dm.php"
+    },
+    {
+     "name": "Übergang zum Pfeiler",
+     "von_z": 1900,
+     "bis_z": 2000,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+    },
+    {
+     "name": "Pfeiler mit 450 Metern Kletterei",
+     "von_z": 2000,
+     "bis_z": 2470,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.friko.si/alpinizem/ste-ze-preplezali-copov-steber"
+    },
+    {
+     "name": "Vom Wandausstieg zum Gipfel",
+     "von_z": 2470,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.friko.si/alpinizem/ste-ze-preplezali-copov-steber"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gorniskevasi.pzs.si/alpinizem-dm.php",
+    "https://www.friko.si/alpinizem/ste-ze-preplezali-copov-steber"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://gorniskevasi.pzs.si/alpinizem-dm.php (Čopov steber)",
+    "Suchtreffer gelesen: https://www.friko.si/alpinizem/ste-ze-preplezali-copov-steber (Čop-Jesihova 1945)",
+    "Triglav severna stena Slovenska smer, Nemška smer, Čopov steber, Zimmer-Jahn smer opis poteka prvi plezalci"
+   ],
+   "offen": "450 Meter Pfeiler, 26. bis 30. Juni 1945. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_OBRAZ_SFINGE",
+   "name": "Sfinga: Obraz Sfinge (Gesicht der Sphinx)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ante Mahkota, Peter Ščetinin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "technisch, später frei geklettert",
+   "grad_uiaa": "VI+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der Sfinga",
+     "lat": 46.383,
+     "lon": 13.8265,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Sfinga (Obraz Sfinge (Gesicht der Sphinx))",
+     "lat": 46.3814,
+     "lon": 13.82455,
+     "z": 2384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Untere Wand bis unter die Sfinga",
+     "von_z": 1380,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Überhängende Gipfelwand der Sfinga",
+     "von_z": 2050,
+     "bis_z": 2384,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Vom Rand über das Plateau zum Gipfel",
+     "von_z": 2384,
+     "bis_z": 2864,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.pzs.si/novice.php?pid=3145",
+    "https://www.rtvslo.si/kultura/film-in-tv/ljubitelje-gora-in-filma-prepricala-skrivnostna-triglavska-sfinga/255458"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.pzs.si/novice.php?pid=3145 (Obraz Sfinge 1966)",
+    "Suchtreffer gelesen: https://www.rtvslo.si/kultura/film-in-tv/ljubitelje-gora-in-filma-prepricala-skrivnostna-triglavska-sfinga/255458 (Sfinga obraz 300 m)",
+    "Obraz sfinge Triglav Kunaver Drašler 1966 opis; Diretissima v Sfingi 1985; Čopov steber opis poteka Kugyjeva polica"
+   ],
+   "offen": "Rund 300 Meter, damals technisch geklettert. Grad nach Zahlen nicht belegt, Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_DIRETISSIMA_V_SFINGI",
+   "name": "Sfinga: Diretissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der Sfinga",
+     "lat": 46.383,
+     "lon": 13.826799999999999,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Sfinga (Diretissima)",
+     "lat": 46.3814,
+     "lon": 13.82485,
+     "z": 2384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Untere Wand, rechter Teil",
+     "von_z": 1380,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Rechte Seite der Sfinga",
+     "von_z": 2050,
+     "bis_z": 2384,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Vom rechten Rand zum Gipfel",
+     "von_z": 2384,
+     "bis_z": 2864,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.pzs.si/novice.php?pid=3145",
+    "https://www.muzej-nz.si/sfinga/"
+   ],
+   "gesucht": [
+    "Obraz sfinge Triglav Kunaver Drašler 1966 opis; Diretissima v Sfingi 1985; Čopov steber opis poteka Kugyjeva polica",
+    "Triglav Sfinga Direktna Diretissima 1985 prvi plezalci; Jubilejna smer Triglavska stena 1985 opis",
+    "Suchtreffer gelesen: https://www.pzs.si/novice.php?pid=3145 (Sfinga Übersicht)"
+   ],
+   "offen": "Keine Quelle zu Jahr, Grad, Erstbegehern oder Verlauf gefunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_TRIGLAV_JUBILEJNA",
+   "name": "Sfinga: Jubilejna",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter der Sfinga",
+     "lat": 46.383,
+     "lon": 13.8262,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Sfinga (Jubilejna)",
+     "lat": 46.3814,
+     "lon": 13.824250000000001,
+     "z": 2384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Untere Wand, linker Teil",
+     "von_z": 1380,
+     "bis_z": 2050,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Linke Seite der Sfinga",
+     "von_z": 2050,
+     "bis_z": 2384,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    },
+    {
+     "name": "Vom linken Rand zum Gipfel",
+     "von_z": 2384,
+     "bis_z": 2864,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pzs.si/novice.php?pid=3145"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.pzs.si/novice.php?pid=3145",
+    "https://www.muzej-nz.si/sfinga/"
+   ],
+   "gesucht": [
+    "Triglav Sfinga Direktna Diretissima 1985 prvi plezalci; Jubilejna smer Triglavska stena 1985 opis",
+    "Obraz sfinge Triglav Kunaver Drašler 1966 opis; Diretissima v Sfingi 1985; Čopov steber opis poteka Kugyjeva polica",
+    "Suchtreffer gelesen: https://www.pzs.si/novice.php?pid=3145 (Sfinga Übersicht)"
+   ],
+   "offen": "Keine Quelle zu einer Jubilejna am Triglav gefunden (die Jubilejna auf slovenskestene liegt am Dolgi hrbet). Linie ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_TRIGLAV_BAVARSKA",
+   "name": "Nordwand: Bavarska smer (Bayerische)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1926,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Georg Kuglstatter, Hans Unger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Links vom Schwarzen Graben",
+     "lat": 46.3872,
+     "lon": 13.8345,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt mit der Deutschen",
+     "lat": 46.3845,
+     "lon": 13.8355,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Bayerischen",
+     "lat": 46.3818,
+     "lon": 13.834,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer"
+    },
+    {
+     "name": "Zum Einstieg links vom Schwarzen Graben",
+     "von_z": 1380,
+     "bis_z": 1550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer"
+    },
+    {
+     "name": "Steile Wand links der weißen Platten",
+     "von_z": 1550,
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer"
+    },
+    {
+     "name": "Weiter auf der Deutschen Route",
+     "von_z": 2000,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer"
+    },
+    {
+     "name": "Vom Wandausstieg zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer",
+    "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.visitmojstrana.si/sl/ture/triglavska-severna-stena-bavarska-smer (Bavarska smer)",
+    "Suchtreffer gelesen: https://julijci.pzs.si/files/assets/basic-html/page21.html (Bavarska)",
+    "Triglav severna stena smeri Prusik-Szalay, Bavarska smer, Skalaška smer z Ladjo, Gorenjska smer prvi plezalci leto"
+   ],
+   "offen": "500 Meter, 1926. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_TRIGLAV_SKALASKA_GORENJSKA",
+   "name": "Nordwand: Skalaška mit Ladja (Gorenjska)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Milan Gostiša, Pavla Jesih (unten), Joža Čop, Miha Potočnik, Stanko Tominšek (oben, 1928)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V+/IV",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gorenjski turnc",
+     "lat": 46.3856,
+     "lon": 13.8333,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über dem Gorenjski turnc",
+     "lat": 46.3848,
+     "lon": 13.8328,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ladja",
+     "lat": 46.3837,
+     "lon": 13.8328,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des linken Grats",
+     "lat": 46.3825,
+     "lon": 13.8325,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer"
+    },
+    {
+     "name": "Skalaška unterer Teil",
+     "von_z": 1380,
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer"
+    },
+    {
+     "name": "Zum Gorenjski turnc",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer"
+    },
+    {
+     "name": "Die Ladja (Schiffsbug)",
+     "von_z": 1950,
+     "bis_z": 2250,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer"
+    },
+    {
+     "name": "Oberer linker Grat",
+     "von_z": 2250,
+     "bis_z": 2470,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer"
+    },
+    {
+     "name": "Vom Wandausstieg zum Gipfel",
+     "von_z": 2470,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer",
+    "https://gorniskevasi.pzs.si/alpinizem-dm.php"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.visitmojstrana.si/sl/ture/skalaska-smer-z-ladjo-gorenjska-smer (Skalaška smer z Ladjo)",
+    "Suchtreffer gelesen: https://gorniskevasi.pzs.si/alpinizem-dm.php (Skalaška z Ladjo)",
+    "Triglav severna stena smeri Prusik-Szalay, Bavarska smer, Skalaška smer z Ladjo, Gorenjska smer prvi plezalci leto"
+   ],
+   "offen": "1000 Meter. Oberer Teil Ende August 1928, unterer 1929. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_TRIGLAV_PRUSIK_SZALAY",
+   "name": "Nordwand: Prusik-Szalay (Westgrat des Mittelpfeilers)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Karl Prusik, Roman Szalay",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Wand",
+     "lat": 46.389,
+     "lon": 13.839,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am rechten Grat",
+     "lat": 46.386,
+     "lon": 13.8325,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat des Mittelpfeilers",
+     "lat": 46.384,
+     "lon": 13.8308,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des rechten Grats",
+     "lat": 46.3825,
+     "lon": 13.831,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Vrata zum Wandfuß",
+     "von_z": 1015,
+     "bis_z": 1380,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+    },
+    {
+     "name": "Zum rechten Grat",
+     "von_z": 1380,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 1500,
+     "bis_z": 2100,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "von_z": 2100,
+     "bis_z": 2450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+    },
+    {
+     "name": "Vom Wandausstieg zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://julijci.pzs.si/files/assets/basic-html/page21.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://julijci.pzs.si/files/assets/basic-html/page21.html",
+    "https://triglavskasevernastenablog.wordpress.com/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://julijci.pzs.si/files/assets/basic-html/page21.html (Prusik-Szalay 1929)",
+    "Suchtreffer gelesen: https://triglavskasevernastenablog.wordpress.com/ (desni raz 1929)",
+    "Triglav severna stena smeri Prusik-Szalay, Bavarska smer, Skalaška smer z Ladjo, Gorenjska smer prvi plezalci leto"
+   ],
+   "offen": "Grad nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_TRIGLAV_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch die Krma",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "markierter Weg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Dolina Krma",
+     "lat": 46.389,
+     "lon": 13.887,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Krma",
+     "lat": 46.377,
+     "lon": 13.865,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Talweg durch die Krma",
+     "von_z": 930,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hribovc.si/poti-na-triglav/"
+    },
+    {
+     "name": "Hinauf nach Kredarica",
+     "von_z": 1800,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hribovc.si/poti-na-triglav/"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://hribovc.si/poti-na-triglav/"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Weg durch die Krma.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TRIGLAV_KRMA_VALLEY_KREDARICA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TRIGLAV_ABSTIEG",
+   "name": "Abstieg über den Prag nach Vrata",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Izvir Bistrice",
+     "lat": 46.397,
+     "lon": 13.849,
+     "z": 1160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Begunjski studenec",
+     "lat": 46.39019,
+     "lon": 13.85105,
+     "z": 2091,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kotel",
+     "lat": 46.387,
+     "lon": 13.851,
+     "z": 2166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kredarica (Triglavski dom)",
+     "lat": 46.3789,
+     "lon": 13.8488,
+     "z": 2515,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mali Triglav",
+     "lat": 46.37697,
+     "lon": 13.84295,
+     "z": 2725,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triglav",
+     "lat": 46.37833,
+     "lon": 13.83667,
+     "z": 2864,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am Bach zum Fuß der Stufe",
+     "von_z": 1015,
+     "bis_z": 1160,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Prag mit 15 Meter Kamin, Seile und Klammern",
+     "von_z": 1160,
+     "bis_z": 2091,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Steil in den Kotel",
+     "von_z": 2091,
+     "bis_z": 2166,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Über die Triglavski podi nach Kredarica",
+     "von_z": 2166,
+     "bis_z": 2515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Vom Ledeniški preval auf den Mali Triglav",
+     "von_z": 2515,
+     "bis_z": 2725,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    },
+    {
+     "name": "Gesicherter Grat zum Gipfel",
+     "von_z": 2725,
+     "bis_z": 2864,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_prag/1/1/126"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.hribi.net/izlet/aljazev_dom_v_vratih_triglav_cez_plemenice/1/1/127"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg aus der Wand.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TRIGLAV_VRATA_PRAG_ROUTE"
+  }
+ ]
+}
