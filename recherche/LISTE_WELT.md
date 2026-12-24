@@ -1341,8 +1341,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 228.1 Central Mexican Volcanoes, Popocatépetl (2 Ziele, 6 Einträge)
 
-- [ ] Popocatépetl (5426 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_POPOCATEPETL.json`
-- [ ] Iztaccíhuatl (5230 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_IZTACCIHUATL.json`
+- [x] Popocatépetl (5426 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_POPOCATEPETL.json`
+- [x] Iztaccíhuatl (5230 m), 3, `recherche/massiv_185/OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_IZTACCIHUATL.json`
 
 ### Stück 230.1 Central Mexican Volcanoes, Nevado de Toluca (1 Ziele, 3 Einträge)
 

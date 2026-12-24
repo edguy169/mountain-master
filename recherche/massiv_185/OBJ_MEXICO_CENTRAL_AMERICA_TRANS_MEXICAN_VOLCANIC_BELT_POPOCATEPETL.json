@@ -1,0 +1,826 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_POPOCATEPETL",
+ "name": "Popocatépetl",
+ "hoehe": 5426,
+ "lat": 19.0225,
+ "lon": -98.62806,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Dazit, lose Asche, Bims und Basaltzacken",
+   "fest": "sehr brüchig",
+   "quelle": "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pico Mayor",
+   "lat": 19.0225,
+   "lon": -98.62806,
+   "z": 5426,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://muse.jhu.edu/article/470631"
+  },
+  {
+   "art": "ort",
+   "name": "Tlamacas (Unterkunft Vicente Guerrero, seit 1994 gesperrt)",
+   "lat": 19.06389,
+   "lon": -98.62972,
+   "z": 3950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://media.library.caltech.edu/CaltechBOOK:2007.004/mstory/volcano.htm"
+  },
+  {
+   "art": "markant",
+   "name": "Ventorrillo",
+   "lat": 19.034,
+   "lon": -98.6375,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_POPOCATPETL_NORTH_TLAMACAS_ROUTE",
+   "name": "Nordseite von Tlamacas über Las Cruces",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; 1896 (Douglass) und 1932 (Hall) als üblicher Weg belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichter Firn, höchstens 40 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tlamacas",
+     "lat": 19.06389,
+     "lon": -98.62972,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Cruces (Kreuze, Ende des Wanderwegs)",
+     "lat": 19.04056,
+     "lon": -98.61972,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aschen- und Firnhang",
+     "lat": 19.0335,
+     "lon": -98.62263,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordflanke",
+     "lat": 19.02917,
+     "lon": -98.62431,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand im Norden",
+     "lat": 19.02617,
+     "lon": -98.62625,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Mayor am Westrand des Kraters",
+     "lat": 19.0225,
+     "lon": -98.62806,
+     "z": 5426,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald, Barranca und Querweg nach Osten",
+     "von_z": 3950,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Lange Aschenhänge",
+     "von_z": 4350,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Gefrorener Firn mit Büßerschnee",
+     "von_z": 4700,
+     "bis_z": 5050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Steilster Teil unter dem Kraterrand",
+     "von_z": 5050,
+     "bis_z": 5230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=162898"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt",
+     "von_z": 5230,
+     "bis_z": 5426,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=162898",
+    "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/",
+    "https://ltrr.arizona.edu/sites/ltrr.arizona.edu/files/bibliodocs/Douglass%2C%20AE_An%20Ascent%20of%20Popocatepetl_1897.pdf"
+   ],
+   "offen": "Erstbegehung dieses Wegs nicht bekannt. Seit 1994 ist der Berg wegen Ausbrüchen gesperrt, die Gletscher sind weg. Zwischenhöhen aus dem Raster geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/view_object.php?object_id=162898 (Las Cruces)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/ (1932)",
+    "Seite geöffnet: https://ltrr.arizona.edu/sites/ltrr.arizona.edu/files/bibliodocs/Douglass%2C%20AE_An%20Ascent%20of%20Popocatepetl_1897.pdf (1896)"
+   ]
+  },
+  {
+   "id": "ROUTE_POPOCATPETL_VENTORRILLO_ROUTE",
+   "name": "Ventorrillo-Route (Nordwestseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gletscher und Firn, etwa PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Tlamacas",
+     "lat": 19.06389,
+     "lon": -98.62972,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Barranca del Ventorrillo",
+     "lat": 19.03512,
+     "lon": -98.63576,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ventorrillo-Felsens",
+     "lat": 19.02774,
+     "lon": -98.63421,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ventorrillo-Gletscher",
+     "lat": 19.02631,
+     "lon": -98.63169,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand im Nordwesten",
+     "lat": 19.02422,
+     "lon": -98.62988,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Mayor am Westrand des Kraters",
+     "lat": 19.0225,
+     "lon": -98.62806,
+     "z": 5426,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung von Tlamacas nach Westen",
+     "von_z": 3950,
+     "bis_z": 4450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader"
+    },
+    {
+     "name": "Geröll und Sand zum Ventorrillo",
+     "von_z": 4450,
+     "bis_z": 4770,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader"
+    },
+    {
+     "name": "Am Felsturm Ventorrillo vorbei",
+     "von_z": 4770,
+     "bis_z": 5000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader"
+    },
+    {
+     "name": "Ventorrillo-Gletscher",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader"
+    },
+    {
+     "name": "Kraterrand zum höchsten Punkt",
+     "von_z": 5250,
+     "bis_z": 5426,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader",
+    "https://Summitpost.org/popocat-petl/climbers-log/150324/d-7386"
+   ],
+   "offen": "Nur Name, Lage (Gletscher und Barranca del Ventorrillo auf der Nordwestseite) und Begehungen (z. B. 8. Februar 1990) belegt. Linie, Grad und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.cambridge.org/core/product/BFD43AB36415D3813A53419FA00FE599/core-reader (Ventorrillo-Gletscher)",
+    "Popocatépetl Ventorrillo ruta Teopixcalco refugio 5000 m alpinismo historia primera ascensión cara norte Abanico",
+    "Seite geöffnet: https://Summitpost.org/popocat-petl/climbers-log/150324/d-7386 (El Ventorillo)"
+   ]
+  },
+  {
+   "id": "ROUTE_POPOCATPETL_SOUTH_PASO_DE_CORTS_ROUTE",
+   "name": "Südwestseite (Weg der Brüder Glennie)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1827,
+   "erstbegeher": "William Glennie, Frederick Glennie (20. April 1827, Kraterrand)",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Sand, Bims und Schneehang",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Waldgrenze über der Hacienda Santa Catalina",
+     "lat": 18.99327,
+     "lon": -98.63351,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sand- und Bimshänge im Süden",
+     "lat": 19.00602,
+     "lon": -98.6344,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basaltkessel",
+     "lat": 19.01388,
+     "lon": -98.63444,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dunkler Basaltzacken (Picacho de San Guillermo)",
+     "lat": 19.01889,
+     "lon": -98.6323,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehang zum Kraterrand",
+     "lat": 19.02048,
+     "lon": -98.63177,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Mayor am Westrand des Kraters",
+     "lat": 19.0225,
+     "lon": -98.62806,
+     "z": 5426,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg über der Baumgrenze",
+     "von_z": 3900,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901"
+    },
+    {
+     "name": "Bimshänge von Süden nach Westen",
+     "von_z": 4400,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901"
+    },
+    {
+     "name": "Am Basaltkessel",
+     "von_z": 4800,
+     "bis_z": 5100,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901"
+    },
+    {
+     "name": "Letzter Schneehang zum Rand",
+     "von_z": 5100,
+     "bis_z": 5250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901"
+    },
+    {
+     "name": "Kraterrand zum höchsten Punkt",
+     "von_z": 5250,
+     "bis_z": 5426,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901",
+    "https://muse.jhu.edu/article/470631"
+   ],
+   "offen": "Der alte Name in der Liste (South / Paso de Cortés) passt nicht genau: der Paso de Cortés liegt im Norden. Hier ist der belegte Südweg von 1827 eingetragen. Die Glennies erreichten den Kraterrand, Weiterweg zum höchsten Punkt geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://revistas.inah.gob.mx/index.php/historias/article/download/2297/2214/3901 (Glennie 1827)",
+    "Popocatépetl first ascent 1827 Glennie route Ventorrillo AAJ Mexican volcanoes climbing south face Tlamacas 1930s",
+    "Popocatépetl climbing routes Las Cruces Ventorrillo Teopixcalco first ascent history 1827 Glennie"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POPO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über Las Cruces",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; 1896 (Douglass) und 1932 (Hall) als üblicher Weg belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichter Firn, höchstens 40 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tlamacas",
+     "lat": 19.06389,
+     "lon": -98.62972,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Cruces (Kreuze, Ende des Wanderwegs)",
+     "lat": 19.04056,
+     "lon": -98.61972,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aschen- und Firnhang",
+     "lat": 19.0335,
+     "lon": -98.62263,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordflanke",
+     "lat": 19.02917,
+     "lon": -98.62431,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand im Norden",
+     "lat": 19.02617,
+     "lon": -98.62625,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Mayor am Westrand des Kraters",
+     "lat": 19.0225,
+     "lon": -98.62806,
+     "z": 5426,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald, Barranca und Querweg nach Osten",
+     "von_z": 3950,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Lange Aschenhänge",
+     "von_z": 4350,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Gefrorener Firn mit Büßerschnee",
+     "von_z": 4700,
+     "bis_z": 5050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Steilster Teil unter dem Kraterrand",
+     "von_z": 5050,
+     "bis_z": 5230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=162898"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt",
+     "von_z": 5230,
+     "bis_z": 5426,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=162898",
+    "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/",
+    "https://ltrr.arizona.edu/sites/ltrr.arizona.edu/files/bibliodocs/Douglass%2C%20AE_An%20Ascent%20of%20Popocatepetl_1897.pdf"
+   ],
+   "offen": "Früher der Normalweg, gleiche Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/view_object.php?object_id=162898 (standard route)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/ (Popo)"
+   ],
+   "gleich_wie": "ROUTE_POPOCATPETL_NORTH_TLAMACAS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_POPO_ABSTIEG",
+   "name": "Abstieg über Las Cruces",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; 1896 (Douglass) und 1932 (Hall) als üblicher Weg belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichter Firn, höchstens 40 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tlamacas",
+     "lat": 19.06389,
+     "lon": -98.62972,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Las Cruces (Kreuze, Ende des Wanderwegs)",
+     "lat": 19.04056,
+     "lon": -98.61972,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aschen- und Firnhang",
+     "lat": 19.0335,
+     "lon": -98.62263,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordflanke",
+     "lat": 19.02917,
+     "lon": -98.62431,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand im Norden",
+     "lat": 19.02617,
+     "lon": -98.62625,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Mayor am Westrand des Kraters",
+     "lat": 19.0225,
+     "lon": -98.62806,
+     "z": 5426,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald, Barranca und Querweg nach Osten",
+     "von_z": 3950,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Lange Aschenhänge",
+     "von_z": 4350,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Gefrorener Firn mit Büßerschnee",
+     "von_z": 4700,
+     "bis_z": 5050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Steilster Teil unter dem Kraterrand",
+     "von_z": 5050,
+     "bis_z": 5230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=162898"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt",
+     "von_z": 5230,
+     "bis_z": 5426,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=162898",
+    "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/",
+    "https://ltrr.arizona.edu/sites/ltrr.arizona.edu/files/bibliodocs/Douglass%2C%20AE_An%20Ascent%20of%20Popocatepetl_1897.pdf"
+   ],
+   "offen": "Üblicher Abstieg auf dem Normalweg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://Summitpost.org/popocat-petl/climbers-log/150324/d-7386 (descent via Las Cruces)",
+    "Seite geöffnet: https://summitpost.org/mountain/150324 (Tlamacas)"
+   ],
+   "gleich_wie": "ROUTE_POPOCATPETL_NORTH_TLAMACAS_ROUTE"
+  }
+ ]
+}

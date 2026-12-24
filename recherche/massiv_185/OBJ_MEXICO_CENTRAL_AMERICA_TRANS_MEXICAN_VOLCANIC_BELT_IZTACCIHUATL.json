@@ -1,0 +1,1591 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_IZTACCIHUATL",
+ "name": "Iztaccíhuatl",
+ "hoehe": 5230,
+ "lat": 19.17611,
+ "lon": -98.64083,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Andesit und Dazit, Lavadecken und Tuff, viel loser Schutt",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Iztaccihuatl"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "El Pecho",
+   "lat": 19.17611,
+   "lon": -98.64083,
+   "z": 5230,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/"
+  },
+  {
+   "art": "ort",
+   "name": "La Joya (Parkplatz)",
+   "lat": 19.13583,
+   "lon": -98.64111,
+   "z": 3930,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Grupo de los Cien",
+   "lat": 19.158,
+   "lon": -98.637,
+   "z": 4725,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/"
+  },
+  {
+   "art": "huette",
+   "name": "Ayoloco-Hütte",
+   "lat": 19.17361,
+   "lon": -98.65139,
+   "z": 4680,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+  },
+  {
+   "art": "markant",
+   "name": "La Cabeza (Kopf)",
+   "lat": 19.1855,
+   "lon": -98.644,
+   "z": 5146,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_IZTACCHUATL_ARISTA_DEL_SOL_STANDARD_RIDGE_ROUTE",
+   "name": "Arista del Sol (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; erste belegte Gipfelbesteigung 1889 James de Salis, Weg nicht belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Kraxelei Klasse 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portillos (Sättel)",
+     "lat": 19.15,
+     "lon": -98.63639,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte Grupo de los Cien",
+     "lat": 19.158,
+     "lon": -98.637,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knie (Ruinen der Hütte Luis Méndez)",
+     "lat": 19.162,
+     "lon": -98.63694,
+     "z": 5034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bauch (Ayoloco-Firnfeld)",
+     "lat": 19.17,
+     "lon": -98.63667,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand vor dem Pecho",
+     "lat": 19.1735,
+     "lon": -98.64056,
+     "z": 5137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über die ersten Sättel",
+     "von_z": 3930,
+     "bis_z": 4533,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Geröll zur Hütte",
+     "von_z": 4533,
+     "bis_z": 4725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Steiler Anstieg zum Knie",
+     "von_z": 4725,
+     "bis_z": 5034,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Abstieg in den Sattel und Querung zum Bauch",
+     "von_z": 5034,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Zweites Firnfeld zum Kraterrand",
+     "von_z": 5080,
+     "bis_z": 5137,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 5137,
+     "bis_z": 5230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/la-arista-del-sol/162570",
+    "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/",
+    "https://en.wikipedia.org/wiki/Iztaccihuatl"
+   ],
+   "offen": "Erstbegehung des Grats nicht belegt. Höhen der Sättel aus dem Raster, Hütte 4725 m belegt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/la-arista-del-sol/162570 (Arista del Sol)",
+    "Seite geöffnet: https://globalsummitguide.com/mountains-iztaccihuatl-mexico/ (Arista del Sol)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Iztaccihuatl (first ascent)",
+    "James de Salis 1889 first ascent Iztaccihuatl route El Pecho Ayoloco glacier history"
+   ]
+  },
+  {
+   "id": "ROUTE_IZTACCHUATL_AYOLOCO_GLACIER_ROUTE",
+   "name": "Ayoloco-Gletscher (Westseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD-, 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal Tlaltipatango und Boca de Tiburón",
+     "lat": 19.16108,
+     "lon": -98.65197,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ayoloco-Hütte",
+     "lat": 19.17361,
+     "lon": -98.65139,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne auf den Gletscher",
+     "lat": 19.17362,
+     "lon": -98.64808,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ayoloco-Gletscher",
+     "lat": 19.17429,
+     "lon": -98.64497,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsenke südlich des Pecho",
+     "lat": 19.1745,
+     "lon": -98.64098,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch das Tal und die Scharte",
+     "von_z": 3930,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+    },
+    {
+     "name": "Moränenweg zur Hütte",
+     "von_z": 4400,
+     "bis_z": 4680,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+    },
+    {
+     "name": "Moränenkamm und Rinne",
+     "von_z": 4680,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 2,
+     "haken": null,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+    },
+    {
+     "name": "Gletscher von rechts nach links",
+     "von_z": 4850,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+    },
+    {
+     "name": "Oberer Gletscher zur Gratsenke",
+     "von_z": 5000,
+     "bis_z": 5130,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+    },
+    {
+     "name": "Grat mit leichter Kletterei zum Gipfel",
+     "von_z": 5130,
+     "bis_z": 5230,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/glacier-de-ayoloco/156086"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/glacier-de-ayoloco/156086",
+    "https://www.summitpost.org/iztaccihuatl/climbers-log/150193/p7"
+   ],
+   "offen": "Erstbegehung nicht belegt. Der Gletscher ist heute stark geschrumpft. Lage der Hütte aus dem Raster geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/glacier-de-ayoloco/156086 (Ayoloco)",
+    "Seite geöffnet: https://www.summitpost.org/iztaccihuatl/climbers-log/150193/p7 (Ayoloco)",
+    "Iztaccíhuatl routes La Joya Portillo Arista del Sol Ayoloco glacier first ascent 1889"
+   ]
+  },
+  {
+   "id": "ROUTE_IZTACCHUATL_LOS_PORTILLOS_RIDGE",
+   "name": "Los Portillos (Grat über die Sättel bis zur Hütte)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit leichten Stufen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Sattel",
+     "lat": 19.145,
+     "lon": -98.63333,
+     "z": 4645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portillos (Sättel)",
+     "lat": 19.15,
+     "lon": -98.63639,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte Grupo de los Cien",
+     "lat": 19.158,
+     "lon": -98.637,
+     "z": 4725,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum ersten Sattel",
+     "von_z": 3930,
+     "bis_z": 4645,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 24,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/"
+    },
+    {
+     "name": "Auf und ab über die Sättel",
+     "von_z": 4645,
+     "bis_z": 4533,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/"
+    },
+    {
+     "name": "Geröll und Blöcke zur Hütte",
+     "von_z": 4533,
+     "bis_z": 4725,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/",
+    "https://www.gaiagps.com/hike/351899/iztaccihuatl/"
+   ],
+   "offen": "Als unterer Teil des Normalwegs eingetragen (die Sättel zwischen La Joya und der Hütte, zwischen ihnen geht es immer wieder runter). Der Abschnitt endet unter dem Gipfel, darüber weiter wie Arista del Sol.",
+   "gesucht": [
+    "Seite geöffnet: https://globalsummitguide.com/mountains-iztaccihuatl-mexico/ (Los Portillos)",
+    "Iztaccíhuatl Ruta de los Portillos Ruta de los Refugios",
+    "Iztaccíhuatl normal route Los Portillos gaiagps"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_IZTA_DIRECTA_AL_PECHO",
+   "name": "Directa al Pecho (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Fernando Lipkau, Lenin Zabre Ramírez",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "schwierig, Eis und Fels",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 19.1775,
+     "lon": -98.66222,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 19.1807,
+     "lon": -98.64924,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 19.17908,
+     "lon": -98.64627,
+     "z": 4970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherrand oben",
+     "lat": 19.17814,
+     "lon": -98.64487,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Westen",
+     "von_z": 3930,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4750,
+     "bis_z": 4970,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Steiles Eis in der Wandmitte",
+     "von_z": 4970,
+     "bis_z": 5130,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Ausstieg über Firn",
+     "von_z": 5130,
+     "bis_z": 5230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/",
+    "https://publications.americanalpineclub.org/articles/13201214699"
+   ],
+   "offen": "Nur Wand (Nordwest), Name, Jahr und Erstbegeher belegt. Linie, Grade und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/ (Directa al Pecho)",
+    "Iztaccíhuatl Directa al Pecho 1955 Lipkau Zabre northwest face"
+   ]
+  },
+  {
+   "id": "MM_NEU_IZTA_LA_HERNIA",
+   "name": "La Hernia (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Max Álvarez, Diego Montaño (Mai 2017)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4 M4 AI3",
+   "grad_uiaa": "WI4 M4",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 19.1775,
+     "lon": -98.66222,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts der Directa",
+     "lat": 19.1782,
+     "lon": -98.64911,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste steile Mixedlänge",
+     "lat": 19.17779,
+     "lon": -98.64745,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alpineis zur Gletscherstirn",
+     "lat": 19.17712,
+     "lon": -98.64586,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 3930,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Zwei steile Mixedlängen",
+     "von_z": 4800,
+     "bis_z": 4900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Alpineis",
+     "von_z": 4900,
+     "bis_z": 5080,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    },
+    {
+     "name": "Gletscherwand und Ausstieg",
+     "von_z": 5080,
+     "bis_z": 5230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/",
+    "https://publications.americanalpineclub.org/articles/13201214699"
+   ],
+   "offen": "Liegt laut AAJ nicht weit rechts der Directa al Pecho. Höhen und Koordinaten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/pico-de-orizaba-itzaccihuatl-and-nevado-de-toluca-new-routes/ (La Hernia)",
+    "Itzaccihuatl La Hernia WI4 M4 Alvarez Montaño 2017"
+   ]
+  },
+  {
+   "id": "MM_NEU_IZTA_ORGASMO_DEL_CERDO",
+   "name": "El Orgasmo del Cerdo (Westgletscher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Leonardo Torres, Gustavo Montalvo, Alejandro Pérez Rayón",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI3, AI3/4, Fels Klasse 4",
+   "grad_uiaa": "WI3",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 19.1775,
+     "lon": -98.66222,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "70-m-Wasserfall",
+     "lat": 19.17496,
+     "lon": -98.65477,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe",
+     "lat": 19.17524,
+     "lon": -98.65136,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Eisfall und Mixed",
+     "lat": 19.17521,
+     "lon": -98.64762,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisabbruch (Serac)",
+     "lat": 19.17559,
+     "lon": -98.64392,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3930,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "70 m Wassereis",
+     "von_z": 4500,
+     "bis_z": 4570,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "Felsrippe mit zwei 20-m-Stufen",
+     "von_z": 4570,
+     "bis_z": 4800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "Eisfall und Mixedgelände",
+     "von_z": 4800,
+     "bis_z": 5050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "Seracstufe",
+     "von_z": 5050,
+     "bis_z": 5120,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "Spaltiger Ausstieg",
+     "von_z": 5120,
+     "bis_z": 5230,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/",
+    "https://publications.americanalpineclub.org/articles/12200229200"
+   ],
+   "offen": "Jahr 2001 aus dem AAJ-Jahrgang 2002 geschlossen. Start bei 4500 m belegt, Lage am Westgletscher geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/ (Orgasmo del Cerdo)",
+    "Iztaccihuatl El Orgasmo del Cerdo Oz Perez Rayon"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_IZTA_OZ",
+   "name": "Oz (Nordwestgletscher)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Alejandro Pérez Rayón, Salvador Camacho (Oktober)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4 M3, technischer Teil 330 m",
+   "grad_uiaa": "WI4 M3",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Westfuß",
+     "lat": 19.1775,
+     "lon": -98.66222,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querrampen Anfang",
+     "lat": 19.19047,
+     "lon": -98.65148,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Technik",
+     "lat": 19.18253,
+     "lon": -98.64695,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des 330-m-Teils",
+     "lat": 19.17972,
+     "lon": -98.64508,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3930,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "Ansteigende Querung auf 40-Grad-Rampen",
+     "von_z": 4600,
+     "bis_z": 4800,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "330 m Eis und Mixed",
+     "von_z": 4800,
+     "bis_z": 5070,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    },
+    {
+     "name": "200 m 60-Grad-Rampen",
+     "von_z": 5070,
+     "bis_z": 5230,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/",
+    "https://publications.americanalpineclub.org/articles/12200229200"
+   ],
+   "offen": "Jahr 2001 aus dem AAJ-Jahrgang 2002 geschlossen. Höhen 4600 bis 4800 m der Querung belegt, Rest geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-mexico-elsewhere-in-north-america-mexico-iztaccihuatl-el-orgasmo-del-cerdo-and-oz/ (Oz)",
+    "Iztaccihuatl Oz WI-4 M3 northwest glacier Camacho"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_IZTA_WESTGLETSCHER_NORDGRAT",
+   "name": "Westgletscher und Nordgrat (1932)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt; 1932 begangen von Hall, Cabot, Wood, McAllister",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Firn 25 bis 30 Grad, Wechte",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherfuß bei 14300 Fuß",
+     "lat": 19.1865,
+     "lon": -98.65988,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Kopf",
+     "lat": 19.18108,
+     "lon": -98.64448,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ritt und Pfad zum Westfuß",
+     "von_z": 3930,
+     "bis_z": 4360,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Gletscher auf der Westseite, nie steiler als 30 Grad",
+     "von_z": 4360,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    },
+    {
+     "name": "Firniger Nordgrat mit Wechten nach Westen",
+     "von_z": 5050,
+     "bis_z": 5230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/",
+    "https://publications.americanalpineclub.org/articles/12193247000"
+   ],
+   "offen": "Aus dem Bericht von Henry S. Hall 1932. Lage von Gletscherfuß und Sattel geschätzt. Erstbegehung nicht bekannt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/climbs-in-mexico-1932/ (Iztaccihuatl 1932)",
+    "Iztaccihuatl 1932 Henry Hall glacier saddle north ridge"
+   ]
+  },
+  {
+   "id": "MM_NEU_IZTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Arista del Sol",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; erste belegte Gipfelbesteigung 1889 James de Salis, Weg nicht belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Kraxelei Klasse 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portillos (Sättel)",
+     "lat": 19.15,
+     "lon": -98.63639,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte Grupo de los Cien",
+     "lat": 19.158,
+     "lon": -98.637,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knie (Ruinen der Hütte Luis Méndez)",
+     "lat": 19.162,
+     "lon": -98.63694,
+     "z": 5034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bauch (Ayoloco-Firnfeld)",
+     "lat": 19.17,
+     "lon": -98.63667,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand vor dem Pecho",
+     "lat": 19.1735,
+     "lon": -98.64056,
+     "z": 5137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über die ersten Sättel",
+     "von_z": 3930,
+     "bis_z": 4533,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Geröll zur Hütte",
+     "von_z": 4533,
+     "bis_z": 4725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Steiler Anstieg zum Knie",
+     "von_z": 4725,
+     "bis_z": 5034,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Abstieg in den Sattel und Querung zum Bauch",
+     "von_z": 5034,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Zweites Firnfeld zum Kraterrand",
+     "von_z": 5080,
+     "bis_z": 5137,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 5137,
+     "bis_z": 5230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/la-arista-del-sol/162570",
+    "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/",
+    "https://en.wikipedia.org/wiki/Iztaccihuatl"
+   ],
+   "offen": "Normalweg, gleiche Linie.",
+   "gesucht": [
+    "Seite geöffnet: https://globalsummitguide.com/mountains-iztaccihuatl-mexico/ (standard climb)",
+    "Seite geöffnet: https://summitpost.org/la-arista-del-sol/162570 (route)"
+   ],
+   "gleich_wie": "ROUTE_IZTACCHUATL_ARISTA_DEL_SOL_STANDARD_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_IZTA_ABSTIEG",
+   "name": "Abstieg über die Arista del Sol",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt; erste belegte Gipfelbesteigung 1889 James de Salis, Weg nicht belegt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Kraxelei Klasse 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "La Joya",
+     "lat": 19.13583,
+     "lon": -98.64111,
+     "z": 3930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portillos (Sättel)",
+     "lat": 19.15,
+     "lon": -98.63639,
+     "z": 4533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hütte Grupo de los Cien",
+     "lat": 19.158,
+     "lon": -98.637,
+     "z": 4725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knie (Ruinen der Hütte Luis Méndez)",
+     "lat": 19.162,
+     "lon": -98.63694,
+     "z": 5034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bauch (Ayoloco-Firnfeld)",
+     "lat": 19.17,
+     "lon": -98.63667,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand vor dem Pecho",
+     "lat": 19.1735,
+     "lon": -98.64056,
+     "z": 5137,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "El Pecho",
+     "lat": 19.17611,
+     "lon": -98.64083,
+     "z": 5230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über die ersten Sättel",
+     "von_z": 3930,
+     "bis_z": 4533,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Geröll zur Hütte",
+     "von_z": 4533,
+     "bis_z": 4725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Steiler Anstieg zum Knie",
+     "von_z": 4725,
+     "bis_z": 5034,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Abstieg in den Sattel und Querung zum Bauch",
+     "von_z": 5034,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Zweites Firnfeld zum Kraterrand",
+     "von_z": 5080,
+     "bis_z": 5137,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 5137,
+     "bis_z": 5230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/la-arista-del-sol/162570"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/la-arista-del-sol/162570",
+    "https://globalsummitguide.com/mountains-iztaccihuatl-mexico/",
+    "https://en.wikipedia.org/wiki/Iztaccihuatl"
+   ],
+   "offen": "Üblicher Abstieg auf dem Normalweg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/two-days-acclimatization-on-the-iztacc-huatl-volcano/1084356 (descent)",
+    "Seite geöffnet: https://summitpost.org/la-arista-del-sol/162570 (descent)"
+   ],
+   "gleich_wie": "ROUTE_IZTACCHUATL_ARISTA_DEL_SOL_STANDARD_RIDGE_ROUTE"
+  }
+ ]
+}
