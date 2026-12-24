@@ -38,7 +38,7 @@ if __name__=='__main__':
     for spiel in range(3):
         r=Zufall(spiel);V=set();G=[];z=spiel*100000
         def neu(jahr,alter):
-            global z;z+=1;j=str(min([1963,1970,1980,1990,2000,2010,2020],key=lambda q:abs(q-jahr)));P=D['anteile_prozent'];l=r.choices(list(P),[P[k][j] for k in P])[0];o=[x for x in O if x['herkunft']==l];S=[h for h in N['heimat'][l] if not h.startswith('SUB_')];o=r.choice(S) if r.random()<(.1 if l in('NEPALESE','PAKISTANI') else .6) else r.choices(o,[9 if x['wie_oft']=='häufig' else 1 for x in o])[0]['gegend'];f=r.random()<.1;k=kultur(z,l,o,jahr-alter);n=name(z,k,f,jahr-alter,l,V);V.add(n);G.append((l,o,k,n,jahr))
+            global z;z+=1;j=str(min([1963,1970,1980,1990,2000,2010,2020],key=lambda q:abs(q-jahr)));P=D['anteile_prozent'];l=r.choices(list(P),[P[k][j] for k in P])[0];o=[x for x in O if x['herkunft']==l];S=[h for h in N['heimat'][l] if not h.startswith('SUB_')];o=r.choice(S) if not o or r.random()<(.1 if l in('NEPALESE','PAKISTANI') else .6) else r.choices(o,[9 if x['wie_oft']=='häufig' else 1 for x in o])[0]['gegend'];f=r.random()<.1;k=kultur(z,l,o,jahr-alter);n=name(z,k,f,jahr-alter,l,V);V.add(n);G.append((l,o,k,n,jahr))
         for _ in range(620):neu(1963,r.randint(18,45))
         for j in range(1964,2021):
             for _ in range(42):neu(j,18)

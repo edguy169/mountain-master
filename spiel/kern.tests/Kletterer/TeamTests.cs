@@ -20,6 +20,7 @@ public static class TeamTests
         var routen = kern.Gelaende!.Routen;
         Ist.Gleich(soViele, routen.Count, "Routen");
         var ohne = new List<string>();
+        var ohneAbschnitte = new List<string>();
         int zweiteZuSchwer = 0;
         var je = new SortedDictionary<string, int>(StringComparer.Ordinal);
         foreach (var route in routen)
@@ -35,7 +36,11 @@ public static class TeamTests
             var werte = team.Select(k => (int)k[a.Faehigkeit]).ToList();
             int elite = werte.Count(w => w == 8);
             Ist.Wahr(elite == (a.Schwerste > 7 ? 1 : 0), $"{route.Id}: {elite} Elite bei {a.Schwerste}");
-            int soll = Math.Clamp(a.Schwerste, 4, 7);
+            // Die schweren Höhenmeter noch einmal selbst gezählt.
+            double schwer = route.Abschnitte.Where(x => x.Fels >= 4 || x.Eis >= 4).Sum(x => Math.Abs(x.Bis - x.Von));
+            int wand = schwer >= 600 ? 6 : schwer >= 300 ? 5 : 4;
+            int soll = Math.Clamp(Math.Max(a.Schwerste, wand), 4, 7);
+            if (route.Abschnitte.Length == 0) ohneAbschnitte.Add(route.Id);
             Ist.Wahr(werte.Where(w => w != 8).All(w => w == soll), $"{route.Id}: Stufe {string.Join(",", werte)} statt {soll}");
             foreach (var k in team)
             {
@@ -51,6 +56,7 @@ public static class TeamTests
         }
         Ist.Gleich(0, zweiteZuSchwer, "auch das Eis neben dem Fels ist zu schaffen");
         Console.WriteLine($"    {gegend}: " + string.Join(", ", je.Select(x => $"{x.Key} {x.Value}")));
+        Console.WriteLine($"    ohne Abschnitte: {ohneAbschnitte.Count} {string.Join(", ", ohneAbschnitte)}");
         Console.WriteLine($"    ohne schwerste Stelle: {(ohne.Count == 0 ? "keine" : string.Join(", ", ohne))}");
     }
 
@@ -75,16 +81,44 @@ public static class TeamTests
         Ist.Gleich(Schwerpunkt.FelsBigWall, Anspruch.Aus(5, 3, 4000).Schwerpunkt, "3 im Eis schaffen Felsleute");
     }
 
+    [Pruefung]
+    public static void Grosse_Waende_verlangen_mehr_als_die_schwerste_Stelle()
+    {
+        Vorlagenstufe Stufe(int fels, double schwerM) => Teamwahl.Stufen(Anspruch.Aus(fels, 0, 3000, schwerM), 2)[1];
+        Ist.Gleich(Vorlagenstufe.Amateur, Stufe(4, 299), "unter 300 m");
+        Ist.Gleich(Vorlagenstufe.GuterAmateur, Stufe(4, 300), "ab 300 m");
+        Ist.Gleich(Vorlagenstufe.GuterAmateur, Stufe(4, 599), "unter 600 m");
+        Ist.Gleich(Vorlagenstufe.SehrGut, Stufe(4, 600), "ab 600 m");
+        Ist.Gleich(Vorlagenstufe.ImLandVorn, Stufe(7, 1000), "die schwerste Stelle verlangt mehr");
+        Ist.Folge(new[] { Vorlagenstufe.Elite, Vorlagenstufe.ImLandVorn }, Teamwahl.Stufen(Anspruch.Aus(8, 0, 3000, 1000), 2), "die Obergrenze bleibt");
+    }
+
     [Pruefung("gegend")]
-    public static void Die_Nose_mit_Haken_und_frei()
+    public static void Die_genannten_Routen()
     {
         var kern = KletterHilfe.Neu(72);
-        kern.Betrete("massiv_09_yosemite");
+        void Gegend(string name) => Ist.Wahr(kern.Betrete(name).Ok, name);
+        // Werte im Schwerpunkt je Person, die stärkste zuerst.
+        void Soll(string route, Faehigkeit f, int[] werte, string text)
+        {
+            var team = kern.Zufallsteam(route, 3);
+            Ist.Folge(werte, team.Select(k => (int)k[f]).ToArray(), text);
+            kern.Kartei.Leeren();
+        }
+
+        Gegend("massiv_09_yosemite");
         const string nose = "ROUTE_EL_CAPITAN_THE_NOSE";
-        Ist.Gleich(6, kern.Anspruch(nose).Schwerste, "mit Haken");
-        Ist.Gleich(8, kern.Anspruch(nose, frei: true).Schwerste, "frei");
-        Ist.Wahr(kern.Zufallsteam(nose, 3).All(k => k[Faehigkeit.Fels] == 6), "sehr gut");
+        Soll(nose, Faehigkeit.Fels, new[] { 6, 6, 6 }, "Nose");
+        Soll("ROUTE_EL_CAPITAN_SALATH_WALL", Faehigkeit.Fels, new[] { 6, 6, 6 }, "Salathé Wall");
+        Soll("ROUTE_HALF_DOME_SNAKE_DIKE", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Snake Dike");
+        Ist.Gleich(8, kern.Anspruch(nose, frei: true).Schwerste, "Nose frei");
         Ist.Gleich(1, kern.Zufallsteam(nose, 3, frei: true).Count(k => k[Faehigkeit.Fels] == 8), "frei: ein Elite");
         Ist.Wirft<ArgumentException>(() => kern.Zufallsteam("GIBT_ES_NICHT", 2), "Route unbekannt");
+
+        Gegend("massiv_06_eiger_moench_jungfrau");
+        Soll("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Faehigkeit.Eis, new[] { 6, 6, 6 }, "Heckmair");
+        Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 8, 7, 7 }, "Japaner: Bohrhaken zählen nicht");
+        Soll("ROUTE_EIGER_WEST_FLANK", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Westflanke");
+        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Mittellegigrat");
     }
 }

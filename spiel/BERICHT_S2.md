@@ -1,6 +1,6 @@
 # Bericht S2, Kletterer
 
-Stand 24.12.2026. Alle vier Pakete und der Nachtrag S2.5 sind fertig und hochgeladen. Der letzte Gesamtlauf hatte 114 Prüfungen ohne Fehler, alle Proben sind gleich wie die Vorlagen. Gelaufen ist alles unter Linux, nicht unter Windows.
+Stand 24.12.2026. Alle vier Pakete und die Nachträge S2.5 und S2.6 sind fertig und hochgeladen. Der letzte Gesamtlauf hatte 115 Prüfungen ohne Fehler, alle Proben sind gleich wie die Vorlagen. Gelaufen ist alles unter Linux, nicht unter Windows.
 
 ## Die vier Pakete
 
@@ -39,25 +39,6 @@ Mit dem Nachtrag umgesetzt, weil es im Konzept steht: Aus Osteuropa hat ab 24 ni
 
 Die Stelle für das genaue Einschätzen nach P170 (S4.1) ist `Teamwahl.Gewachsen` in `spiel/kern/Kletterer/Teamwahl.cs`.
 
-### Geprüft: jede Route einmal gewürfelt
-
-Nie mehr als ein Elite, Schwerpunkt passt, zu leicht gibt Amateur, zu schwer gibt einen Elite und sonst Land vorn.
-
-| Stufe des Teams | Yosemite (71 Routen) | Eiger, Mönch, Jungfrau (67 Routen) |
-|---|---|---|
-| Amateur | 17 | 34 |
-| guter Amateur | 2 | 15 |
-| sehr gut | 30 | 11 |
-| im Land vorn | 2 | 1 |
-| Land vorn und ein Elite | 20 | 6 |
-| Leute für Eis und Mixed | 0 | 46 |
-
-Routen ohne schwerste Stelle (dort kommt ein Amateur Team):
-
-- El Capitan, Wanderweg (`MM_NEU_EL_CAPITAN_WANDERWEG`)
-- Lost Arrow, Seilquergang (`MM_NEU_LOST_ARROW_SEILQUERGANG`)
-- Mount Watkins, Nordrücken (`MM_NEU_MOUNT_WATKINS_NORDRUECKEN`)
-
 ### Südkorea, die Rechnung
 
 | Spalte | Rechnung | Anteil |
@@ -67,16 +48,48 @@ Routen ohne schwerste Stelle (dort kommt ein Amateur Team):
 
 Die anderen 34 Länder sind in jeder Spalte im gleichen Verhältnis verkleinert, jede Spalte ergibt 100 %.
 
-Nebenwirkung: Der Probelauf am Ende von `verfahren/spiel/namen.py` (nur beim direkten Starten) bricht jetzt ab, weil er für Südkorea keine Bergregion findet. Die Proben und das Spiel sind nicht betroffen. Die Vorlage bleibt laut Auftrag unverändert.
+## Nachtrag S2.6: Große Wände und Bohrhaken
+
+| Punkt | Stand |
+|---|---|
+| An reinen Bohrhakenstellen gilt der Felswert, Haken in Rissen zählen weiter | fertig |
+| Übergangsregel große Wände (ab 300 m schwer mindestens guter Amateur, ab 600 m mindestens sehr gut) | fertig, als Übergang markiert bei `Teamwahl.Gewachsen` |
+| Probelauf von `verfahren/spiel/namen.py` mit Südkorea | behoben (ohne Bergregion kommt immer die Stadt), läuft durch, Namensprobe weiter gleich |
+
+Schwere Höhenmeter sind je Abschnitt der Unterschied zwischen Anfang und Ende, gezählt wenn Fels oder Eis mindestens 4 ist.
+
+### Die genannten Routen
+
+| Route | Team zu dritt (Werte im Schwerpunkt) |
+|---|---|
+| The Nose | Fels, 6, 6, 6 (sehr gut) |
+| Salathé Wall | Fels, 6, 6, 6 (sehr gut, vorher Amateur) |
+| Snake Dike | Fels, 5, 5, 5 (guter Amateur) |
+| Eiger, Heckmair-Route | Eis und Mixed, 6, 6, 6 (sehr gut, vorher guter Amateur) |
+| Eiger, Japaner-Direttissima | Fels, 8, 7, 7 (ein Elite, sonst Land vorn) |
+| Eiger, Westflanke | Eis und Mixed, 4, 4, 4 (Amateur) |
+| Eiger, Mittellegigrat | Eis und Mixed, 4, 4, 4 (Amateur) |
+
+### Alle Routen neu gewürfelt
+
+| Stufe des Teams | Yosemite (71 Routen) | Eiger, Mönch, Jungfrau (67 Routen) |
+|---|---|---|
+| Amateur | 12 | 20 |
+| guter Amateur | 4 | 9 |
+| sehr gut | 25 | 18 |
+| im Land vorn | 5 | 2 |
+| Land vorn und ein Elite | 25 | 18 |
+| davon Leute für Eis und Mixed | 0 | 36 |
+
+Ohne schwerste Stelle (Amateur Team): El Capitan Wanderweg, Lost Arrow Seilquergang, Mount Watkins Nordrücken.
+
+Ohne Abschnitte, deshalb greift die Regel für große Wände dort nicht: 13 Routen an Eiger, Mönch und Jungfrau (Lauper in der Eiger-Nordostwand, Hiebeler-Gedächtnisweg, Russen-Direttissima, Rotstock-Klettersteig, Guggi-Route, Rubi-Route, Fischerrippe, Nollen, Lauper in der Mönch-Nordwand, Mönchexpress, Renshaw-Wilkinson, Hutton/Inäbnit/Rubi, Nordostarm des Ostgrats).
 
 ## Offene Fragen, jeweils mit Vorschlag
 
 | Nr. | Frage | Jetzt gebaut | Vorschlag |
 |---|---|---|---|
-| 1 | Zählen Haken beim Würfeln? Sie ändern die Stufe bei 39 Routen in Yosemite und 25 am Eiger. Stellen nur mit Bohrhaken zählen dabei als leicht (Wert 4), die Japaner-Direttissima am Eiger bekommt so nur gute Amateure | Ja, alle Haken zählen, wie bei „schaffst du“ | Haken in Rissen zählen, reine Bohrhakenstellen beim Würfeln nicht |
-| 2 | Ab welcher Höhe zählt statt Fels oder Eis die Höhe? | ab 7.000 m Gipfel, wie bei Vereinen und Stiftungen | so lassen |
-| 3 | Gemischte Routen: Welche Leute kommen? Felsleute wären im Eis oft zu schwach | Eis und Mixed, sobald das Eis höchstens 1 unter dem Fels liegt | so lassen |
-| 4 | Stellt der Spieler selbst auf Elite, sind dann alle Elite? | ja, seine Wahl gilt für alle | so lassen |
+| 1 | 13 Routen an Eiger, Mönch und Jungfrau haben in der Karte keine Abschnitte. Große Wände wie der Lauper in der Mönch-Nordwand bekommen deshalb nur Amateure | Es zählt dort nur die schwerste Stelle | Der Recherche Chat ergänzt die Abschnitte |
 
 ## Annahmen, weil das Konzept nichts sagt
 
