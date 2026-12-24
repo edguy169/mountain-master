@@ -1,0 +1,1217 @@
+{
+ "ziel": "NEU|Steiner Alpen|Grintovec",
+ "name": "Grintovec",
+ "hoehe": 2558,
+ "lat": 46.35713,
+ "lon": 14.5354,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://summitpost.org/mlinarsko-sedlo/539569"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Cojzova koča",
+   "lat": 46.34424,
+   "lon": 14.54694,
+   "z": 1793,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+  },
+  {
+   "art": "huette",
+   "name": "Češka koča",
+   "lat": 46.36958,
+   "lon": 14.53418,
+   "z": 1560,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Mlinarsko sedlo",
+   "lat": 46.36209,
+   "lon": 14.54133,
+   "z": 2334,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Dolška škrbina",
+   "lat": 46.3608,
+   "lon": 14.52704,
+   "z": 2279,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "lager",
+   "name": "Bivak Pavla Kemperla",
+   "lat": 46.35335,
+   "lon": 14.54729,
+   "z": 2102,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_GRINTOVEC_KOKRSKO_SEDLO",
+   "name": "Südweg über das Kokrsko sedlo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, markierter Weg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südhang unter dem Gipfel",
+     "lat": 46.352,
+     "lon": 14.54,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und Schutt zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    },
+    {
+     "name": "Markierter Weg über die Südflanke",
+     "von_z": 1793,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    },
+    {
+     "name": "Schrofen und Gipfeldach",
+     "von_z": 2180,
+     "bis_z": 2558,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.burger.si/KSA/Grintovec/uvod.html",
+    "https://www.summitpost.org/grintovec/151133"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.burger.si/KSA/Grintovec/uvod.html (Pristop čez Kokrsko sedlo)",
+    "Seite geöffnet: https://www.summitpost.org/grintovec/151133 (Kokrsko sedlo)",
+    "Grintovec pristopi Češka koča Dolci, Kokrško sedlo, Jezersko, Kamniška Bistrica, severna stena smer prvi vzpon"
+   ],
+   "offen": "Beliebtester Weg. Erste belegte Besteigung des Berges 1759 durch Giovanni Antonio Scopoli, sein Weg ist nicht belegt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_MLINARSKO_SEDLO",
+   "name": "Über das Mlinarsko sedlo (Frischauf-Weg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "gesicherter Steig A/B",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Teil der Nordwandstufe",
+     "lat": 46.3643,
+     "lon": 14.538,
+     "z": 1918,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mlinarsko sedlo",
+     "lat": 46.36209,
+     "lon": 14.54133,
+     "z": 2334,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ostgrat des Grintovec",
+     "lat": 46.3595,
+     "lon": 14.5376,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt über den Ravni",
+     "von_z": 1560,
+     "bis_z": 1918,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ferrataguide.com/de/ferrata/Frischaufova_pot"
+    },
+    {
+     "name": "Gesicherte Felsstufen zum Sattel",
+     "von_z": 1918,
+     "bis_z": 2334,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://ferrataguide.com/de/ferrata/Frischaufova_pot"
+    },
+    {
+     "name": "Grat vom Sattel zum Gipfel",
+     "von_z": 2334,
+     "bis_z": 2558,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hiking-trail.net/hiking_trip/ravenska_kocna_grintovec_on_ferrata_and_kremzarjeva_pot/3/16/5476"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ferrataguide.com/de/ferrata/Frischaufova_pot",
+    "https://www.hiking-trail.net/hiking_trip/ravenska_kocna_grintovec_on_ferrata_and_kremzarjeva_pot/3/16/5476",
+    "https://www.summitpost.org/grintovec/151133"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://ferrataguide.com/de/ferrata/Frischaufova_pot (Frischaufova pot)",
+    "Grintovec Kremžarjeva pot Frischaufova pot Mlinarsko sedlo Šprem Dolška škrbina Streha opis poti višine",
+    "Grintovec pristopi Češka koča Dolci, Kokrško sedlo, Jezersko, Kamniška Bistrica, severna stena smer prvi vzpon"
+   ],
+   "offen": "Einer der ältesten gesicherten Steige Sloweniens (Ende 19. Jahrhundert). Genaues Jahr nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_DOLSKA_SKRBINA",
+   "name": "Über die Dolška škrbina (Kremžar- und Šprem-Weg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "gesicherter Steig",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zgornje Ravni",
+     "lat": 46.366,
+     "lon": 14.536,
+     "z": 1756,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dolška škrbina",
+     "lat": 46.3608,
+     "lon": 14.52704,
+     "z": 2279,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westgrat des Grintovec",
+     "lat": 46.3584,
+     "lon": 14.532,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zu den Zgornje Ravni",
+     "von_z": 1560,
+     "bis_z": 1756,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    },
+    {
+     "name": "Gesicherter Steig zur Scharte",
+     "von_z": 1756,
+     "bis_z": 2279,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    },
+    {
+     "name": "Westgrat, stellenweise gesichert",
+     "von_z": 2279,
+     "bis_z": 2558,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/spremova-pot-grintovec-w/536314"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/grintovec/151133",
+    "https://summitpost.org/spremova-pot-grintovec-w/536314"
+   ],
+   "gesucht": [
+    "Grintovec Kremžarjeva pot Frischaufova pot Mlinarsko sedlo Šprem Dolška škrbina Streha opis poti višine",
+    "Seite geöffnet: https://www.summitpost.org/grintovec/151133 (Kremžar und Šprem)",
+    "summitpost Špremova pot Grintovec W (in der Suche gelesen)"
+   ],
+   "offen": "Jahr der Anlage nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_DOLGE_STENE",
+   "name": "Dolge stene (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA I+ bis II-",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dolge stene",
+     "lat": 46.349,
+     "lon": 14.546,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    },
+    {
+     "name": "Leichter Gratrücken",
+     "von_z": 1793,
+     "bis_z": 2450,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    },
+    {
+     "name": "Kletterei an den Gipfelfelsen",
+     "von_z": 2450,
+     "bis_z": 2558,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grintovec/151133"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/grintovec/151133 (Greben Dolge stene)",
+    "Grintovec pristopi Češka koča Dolci, Kokrško sedlo, Jezersko, Kamniška Bistrica, severna stena smer prvi vzpon"
+   ],
+   "offen": "Ohne Markierung und Sicherungen. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_SAAR_SATTLER",
+   "name": "Nordwand: Smer Saar-Sattler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1907,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gunter Saar, Herman Sattler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandfuß unter der großen Schlucht",
+     "lat": 46.3607,
+     "lon": 14.5359,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelber Kamin",
+     "lat": 46.3594,
+     "lon": 14.5362,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schotterdach",
+     "lat": 46.3584,
+     "lon": 14.5364,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur großen Terrasse",
+     "von_z": 1560,
+     "bis_z": 2130,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-saar-sattler/"
+    },
+    {
+     "name": "Nach rechts in die Scharte und enger gelber Kamin",
+     "von_z": 2130,
+     "bis_z": 2300,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-saar-sattler/"
+    },
+    {
+     "name": "Kamine und Rinnen leicht nach links",
+     "von_z": 2300,
+     "bis_z": 2420,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-saar-sattler/"
+    },
+    {
+     "name": "Schräg nach rechts zum Grat und Gipfel",
+     "von_z": 2420,
+     "bis_z": 2558,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-saar-sattler/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/smer-saar-sattler/",
+    "https://www.slovenskestene.si/stena/grintovec-severna-stena/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/smer-saar-sattler/ (Smer Saar-Sattler)",
+    "Seite geöffnet: https://www.slovenskestene.si/stena/grintovec-severna-stena/ (Severna stena)",
+    "Grintovec severna stena Jezerska smer, Nemška smer, smer Saar-Sattler prvi preplezali leto"
+   ],
+   "offen": "400 Meter, am 11. Juli 1907. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_GRINTOVCEV_STEBER",
+   "name": "Nordwand: Grintovčev steber",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Vinko Grilc, Štefan Lisec, Jože Žvokelj",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V/IV",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandfuß unter dem Pfeiler",
+     "lat": 46.3604,
+     "lon": 14.5356,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Grintovčev steber",
+     "lat": 46.359,
+     "lon": 14.536,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeilerfuß",
+     "von_z": 1560,
+     "bis_z": 2130,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/grintovcev-steber/"
+    },
+    {
+     "name": "Fester Pfeilerfels",
+     "von_z": 2130,
+     "bis_z": 2380,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/grintovcev-steber/"
+    },
+    {
+     "name": "Ausstiegsschrofen zum Gipfel",
+     "von_z": 2380,
+     "bis_z": 2558,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/grintovec-severna-stena/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/grintovcev-steber/",
+    "https://www.slovenskestene.si/stena/grintovec-severna-stena/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/stena/grintovec-severna-stena/ (Grintovčev steber)",
+    "slovenskestene Grintovčev steber prvi plezalci 1957 (in der Suche gelesen)",
+    "Grintovec severna stena Jezerska smer, Nemška smer, smer Saar-Sattler prvi preplezali leto"
+   ],
+   "offen": "250 Meter, am 14. September 1957, meistbegangene Route der Wand. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_TOMAZEV_STEBER",
+   "name": "Nordwand: Tomažev steber",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Franci Šter, Nejc Zaplotnik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI-/V",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandfuß unter Tomažs Pfeiler",
+     "lat": 46.360099999999996,
+     "lon": 14.5353,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langes Band",
+     "lat": 46.3596,
+     "lon": 14.5348,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Pfeilerkopf",
+     "lat": 46.3587,
+     "lon": 14.5349,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeiler",
+     "von_z": 1560,
+     "bis_z": 2130,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/tomazev-steber/"
+    },
+    {
+     "name": "Kamin, steile Rinne und Grasplatten",
+     "von_z": 2130,
+     "bis_z": 2270,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/tomazev-steber/"
+    },
+    {
+     "name": "Risse und Schuppe zum kleinen Pfeiler",
+     "von_z": 2270,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/tomazev-steber/"
+    },
+    {
+     "name": "Weitere Risse und Platten zum Gipfel",
+     "von_z": 2400,
+     "bis_z": 2558,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/tomazev-steber/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/tomazev-steber/",
+    "https://www.slovenskestene.si/stena/grintovec-severna-stena/",
+    "https://www.summitpost.org/grintovec/151133"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/tomazev-steber/ (Tomažev steber)",
+    "Seite geöffnet: https://www.summitpost.org/grintovec/151133 (Tomažev steber)",
+    "Grintovec severna stena Jezerska smer, Nemška smer, smer Saar-Sattler prvi preplezali leto"
+   ],
+   "offen": "350 Meter, am 16. Juli 1971. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_KOSUTOVA_SPOMINSKA",
+   "name": "Nordwand: Košutova spominska smer",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "jahr_genau": "belegt",
+   "erstbegeher": "S. Bergant, M. Ručigaj",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+/IV",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Češka koča",
+     "lat": 46.36958,
+     "lon": 14.53418,
+     "z": 1560,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandfuß unter der Košuta-Route",
+     "lat": 46.3611,
+     "lon": 14.5363,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Košuta-Route",
+     "lat": 46.3594,
+     "lon": 14.5369,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Einstieg",
+     "von_z": 1560,
+     "bis_z": 2130,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    },
+    {
+     "name": "Untere Wandhälfte",
+     "von_z": 2130,
+     "bis_z": 2320,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grintovec/151133"
+    },
+    {
+     "name": "Obere Wandhälfte",
+     "von_z": 2320,
+     "bis_z": 2558,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/stena/grintovec-severna-stena/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/grintovec/151133",
+    "https://www.slovenskestene.si/stena/grintovec-severna-stena/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.summitpost.org/grintovec/151133 (Košutova spominska smer)",
+    "Seite geöffnet: https://www.slovenskestene.si/stena/grintovec-severna-stena/ (Severna stena)"
+   ],
+   "offen": "Rund 350 Meter. Nur die Wand ist belegt, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über das Kokrsko sedlo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südhang unter dem Gipfel",
+     "lat": 46.352,
+     "lon": 14.54,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und Schutt zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    },
+    {
+     "name": "Markierter Weg über die Südflanke",
+     "von_z": 1793,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    },
+    {
+     "name": "Schrofen und Gipfeldach",
+     "von_z": 2180,
+     "bis_z": 2558,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.burger.si/KSA/Grintovec/uvod.html"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Südweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_GRINTOVEC_KOKRSKO_SEDLO"
+  },
+  {
+   "id": "MM_NEU_GRINTOVEC_ABSTIEG",
+   "name": "Abstieg über das Kokrsko sedlo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Kamniška Bistrica",
+     "lat": 46.33,
+     "lon": 14.585,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kokrsko sedlo (Cojzova koča)",
+     "lat": 46.34424,
+     "lon": 14.54694,
+     "z": 1793,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südhang unter dem Gipfel",
+     "lat": 46.352,
+     "lon": 14.54,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grintovec",
+     "lat": 46.35713,
+     "lon": 14.5354,
+     "z": 2558,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg und Schutt zum Kokrsko sedlo",
+     "von_z": 660,
+     "bis_z": 1793,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    },
+    {
+     "name": "Markierter Weg über die Südflanke",
+     "von_z": 1793,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    },
+    {
+     "name": "Schrofen und Gipfeldach",
+     "von_z": 2180,
+     "bis_z": 2558,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.burger.si/KSA/Grintovec/uvod.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.burger.si/KSA/Grintovec/uvod.html"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_GRINTOVEC_KOKRSKO_SEDLO"
+  }
+ ]
+}
