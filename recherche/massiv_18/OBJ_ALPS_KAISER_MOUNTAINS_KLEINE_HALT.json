@@ -67,24 +67,31 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Kaiserschützensteig am Unteren Scharlinger Boden",
-     "lat": 47.57,
-     "lon": 12.2925,
-     "z": 1600,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Oberer Scharlinger Boden",
+     "name": "Tafel am Oberen Scharlinger Boden",
      "lat": 47.5668,
      "lon": 12.2935,
-     "z": 1800,
+     "z": 1650,
      "genau": "geschätzt"
     },
     {
-     "name": "Südflanke unter dem Gipfel",
+     "name": "Einstieg an der Haltplatte",
      "lat": 47.5665,
-     "lon": 12.2958,
-     "z": 1980,
+     "lon": 12.2937,
+     "z": 1700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Haltplatte",
+     "lat": 47.5663,
+     "lon": 12.2942,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrofenrippe über der Grünen Rinne",
+     "lat": 47.5664,
+     "lon": 12.2955,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
@@ -92,75 +99,88 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig mit Drahtseil B/C",
-     "von_z": 1600,
-     "bis_z": 1800,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "name": "Weg zum Einstieg",
+     "von_z": 1650,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Kleine_Halt"
-    },
-    {
-     "name": "Schrofen in den Sattel",
-     "von_z": 1800,
-     "bis_z": 1980,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Kleine_Halt"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/"
     },
     {
-     "name": "Gipfelschrofen",
-     "von_z": 1980,
-     "bis_z": 2116,
-     "baustein": "Leichter Fels",
+     "name": "Haltplatte mit Drahtseil B/C",
+     "von_z": 1700,
+     "bis_z": 1780,
+     "baustein": "Platte",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Kleine_Halt"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/"
+    },
+    {
+     "name": "Steiles Kar und Grüne Rinne mit Drahtseil",
+     "von_z": 1780,
+     "bis_z": 1920,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    },
+    {
+     "name": "Steile Flanke zum Gipfel, Stellen I",
+     "von_z": 1920,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Kleine_Halt",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
+    "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/vgoxioNKbLZwcq0spi0NPg/kaiserschuetzensteig.pdf",
+    "https://de.wikipedia.org/wiki/Kleine_Halt",
     "https://planetoutdoor.de/touren/klettern/wilder-kaiser-kleine-halt-2116-m-klettergeheimnis"
    ],
-   "offen": "Jahr des Steigs nicht gefunden. Punkte geschätzt",
+   "offen": "Zwischenhöhen und Lage der Punkte geschätzt, nur der Einstieg an der Haltplatte ist mit 1700 m genannt. Jahr des Steigs nicht gefunden",
    "gesucht": [
+    "Kleine Halt Kaiserschützensteig Klettersteig Verlauf Scharlinger Boden Beschreibung",
     "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold"
    ],
    "vor_1963": true
   },
@@ -175,37 +195,37 @@
    "frei_bis_1962": true,
    "grad_original": "III+, Grad geschätzt",
    "grad_uiaa": "III+",
-   "wert_fels": 4,
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Einstieg Enzensperger-Führe",
+     "name": "Einstieg Totensesselschlucht",
      "lat": 47.5712,
-     "lon": 12.2985,
-     "z": 1600,
+     "lon": 12.299,
+     "z": 1300,
      "genau": "geschätzt"
     },
     {
-     "name": "Enzensperger-Führe, Zustieg durch die Totensesselschlucht oben",
+     "name": "Ausstieg aus der Totensesselschlucht",
      "lat": 47.57,
-     "lon": 12.2968,
-     "z": 1750,
+     "lon": 12.2978,
+     "z": 1620,
      "genau": "geschätzt"
     },
     {
-     "name": "Enzensperger-Führe, Plattige Rinnen oben",
-     "lat": 47.5688,
-     "lon": 12.2955,
-     "z": 1900,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Enzensperger-Führe, Querung zum Frühstücksplatz oben",
-     "lat": 47.568,
+     "name": "Frühstücksplatz an der Nordwestkante",
+     "lat": 47.5697,
      "lon": 12.2958,
-     "z": 2000,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enzensperger-Führe, Ausstieg am Westgrat",
+     "lat": 47.5676,
+     "lon": 12.2957,
+     "z": 2036,
      "genau": "geschätzt"
     },
     {
@@ -213,68 +233,69 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg durch die Totensesselschlucht",
-     "von_z": 1600,
-     "bis_z": 1750,
+     "name": "Totensesselschlucht, brüchig",
+     "von_z": 1300,
+     "bis_z": 1620,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/enzenspergerfuehre.html"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
+     "laenge_m": 500
     },
     {
-     "name": "Plattige Rinnen",
-     "von_z": 1750,
-     "bis_z": 1900,
-     "baustein": "Rinne",
+     "name": "Umgehung über die Nordseite",
+     "von_z": 1620,
+     "bis_z": 1700,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    },
+    {
+     "name": "Nordwestwand auf dem leichtesten Weg",
+     "von_z": 1700,
+     "bis_z": 2036,
+     "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/enzenspergerfuehre.html"
-    },
-    {
-     "name": "Querung zum Frühstücksplatz",
-     "von_z": 1900,
-     "bis_z": 2000,
-     "baustein": "Quergang",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 65,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/enzenspergerfuehre.html"
-    },
-    {
-     "name": "Weg durch die obere Wand zum Westgrat",
-     "von_z": 2000,
-     "bis_z": 2116,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/enzenspergerfuehre.html"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 2036,
+     "bis_z": 2116,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -285,18 +306,14 @@
    "stufe": "A",
    "quellen": [
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/enzenspergerfuehre.html",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=84"
    ],
-   "offen": "Grad nicht gefunden. Der untere Wandteil wird über die Totensesselschlucht umgangen",
+   "offen": "Höhe des Frühstücksplatzes nennt keine Quelle. Der Ausstieg liegt etwa 80 m unter dem Gipfel",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Enzenspergerführe Kleine Halt Nordwestwand Routenbeschreibung Totensessel",
+    "\"Frühstücksplatz\" Kleine Halt Nordwestwand Enzensperger Einstieg Höhe Tourenbericht",
+    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -421,20 +438,15 @@
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
     "https://www.alpenverein.at/portal/news/aktuelle_news_kurz/2015/2015_11_04_hans-duelfer.php",
-    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=84",
-    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=84"
    ],
-   "offen": "Vorher 1913 eine erste Fassung in der Nordwand. Lage an der Wand geschätzt",
+   "offen": "Vorher 1913 eine erste Fassung in der Nordwand. Lage an der Wand geschätzt. 1000 m Kletterlänge laut Quelle. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Dülfer Kleine Halt Nordwestwand Routenverlauf Seillängen Tourenbericht",
+    "\"Dülferführe\" Kleine Halt Nordwestwand Band Verschneidung Kamin Begehung Bericht",
+    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -450,37 +462,44 @@
    "frei_bis_1962": null,
    "grad_original": "6-, 27 Seillängen",
    "grad_uiaa": "VI-",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg Plattendirettissima",
+     "name": "Einstieg Plattendirettissima unter dem 1. Hufeisen",
      "lat": 47.5719,
      "lon": 12.2952,
-     "z": 1350,
-     "genau": "geschätzt"
+     "z": 1400,
+     "genau": "belegt"
     },
     {
      "name": "Plattendirettissima, Sockelplatten oben",
      "lat": 47.5705,
      "lon": 12.2952,
-     "z": 1550,
+     "z": 1580,
      "genau": "geschätzt"
     },
     {
      "name": "Plattendirettissima, Erste Plattenflucht oben",
      "lat": 47.5695,
      "lon": 12.2955,
-     "z": 1750,
+     "z": 1770,
      "genau": "geschätzt"
     },
     {
      "name": "Plattendirettissima, Dachriegel mit Risskamin oben",
      "lat": 47.5683,
      "lon": 12.2962,
-     "z": 1950,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattendirettissima, Ausstieg am Westgrat",
+     "lat": 47.5676,
+     "lon": 12.2958,
+     "z": 2040,
      "genau": "geschätzt"
     },
     {
@@ -488,36 +507,36 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Sockelplatten",
-     "von_z": 1350,
-     "bis_z": 1550,
+     "von_z": 1400,
+     "bis_z": 1580,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
+     "steil_grad": 55,
+     "griffe": 4,
      "haken": 1,
      "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/"
     },
     {
      "name": "Erste Plattenflucht",
-     "von_z": 1550,
-     "bis_z": 1750,
+     "von_z": 1580,
+     "bis_z": 1770,
      "baustein": "Platte",
-     "fels": 6,
+     "fels": 5,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -526,14 +545,30 @@
     },
     {
      "name": "Dachriegel mit Risskamin",
-     "von_z": 1750,
-     "bis_z": 1950,
+     "von_z": 1770,
+     "bis_z": 1900,
      "baustein": "Kamin",
-     "fels": 7,
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 85,
+     "steil_grad": 75,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/"
+    },
+    {
+     "name": "Leichtere Längen zum Westgrat",
+     "von_z": 1900,
+     "bis_z": 2040,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
@@ -541,13 +576,13 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/"
     },
     {
-     "name": "Ausstieg zum Westgrat",
-     "von_z": 1950,
+     "name": "Westgrat zum Gipfel, I bis II",
+     "von_z": 2040,
      "bis_z": 2116,
      "baustein": "Felsgrat",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -562,16 +597,11 @@
     "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Einstieg und Ausstieg belegt, 27 Seillängen. Die Reihenfolge der Stellen dazwischen nennt keine Quelle. Länge je nach Quelle 700 oder 1000 m",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Plattendirettissima Kleine Halt Seillängen Beschreibung Tourenbericht",
+    "Plattendirettissima Topo Hufeisen Risskamin Westgrat Tourenbericht Kaisertal",
+    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -696,18 +726,14 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.bergsteigen.com/touren/klettern/wetterhex/"
+    "https://www.bergsteigen.com/touren/klettern/wetterhex/",
+    "https://climbing.place/climbing/detail/kleine-halt/wetterhex-113393"
    ],
    "offen": "Jahr nicht gefunden. Die Route endet üblich unter dem Gipfel, hier über den Westgrat weiter",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
+    "\"Wetterhex\" Kleine Halt Seillängen Topo Tourenbericht",
     "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
    "vor_1963": false
   },
@@ -836,14 +862,11 @@
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
+    "\"Genial diagonal\" Kleine Halt Route Seillängen Erstbegehung 2005",
+    "\"Genial diagonal\" Kaisertal Kletterei Platten Erstbegeher Topo",
     "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
     "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -949,14 +972,11 @@
    ],
    "offen": "Jahr und voller Name nicht gefunden. Lage geschätzt",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
+    "\"Zechpreller\" Kleine Halt Kletterroute Seillängen",
+    "\"Zechpreller\" Ostwand Kaisergebirge 1000 m Kletterlänge Erstbegehung",
+    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus",
     "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
    "vor_1963": false
   },
@@ -970,8 +990,8 @@
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "7-, 1000 m, 24 Seillängen",
-   "grad_uiaa": "VII-",
-   "wert_fels": 8,
+   "grad_uiaa": 7,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -981,27 +1001,41 @@
      "lat": 47.572,
      "lon": 12.2949,
      "z": 1300,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Via Aqua, Erstes Hufeisen oben",
-     "lat": 47.5706,
+     "name": "Via Aqua, Stand unter der Grauen Wand",
+     "lat": 47.5708,
      "lon": 12.2949,
-     "z": 1560,
+     "z": 1522,
      "genau": "geschätzt"
     },
     {
-     "name": "Via Aqua, Drei Dachriegel oben",
-     "lat": 47.5694,
-     "lon": 12.2951,
-     "z": 1780,
+     "name": "Via Aqua, Graue Wand oben",
+     "lat": 47.5702,
+     "lon": 12.295,
+     "z": 1633,
      "genau": "geschätzt"
     },
     {
-     "name": "Via Aqua, Wasserrillenplatten oben",
-     "lat": 47.5684,
-     "lon": 12.2956,
-     "z": 1940,
+     "name": "Via Aqua, Ende der Wasserrillenplatten",
+     "lat": 47.569,
+     "lon": 12.2953,
+     "z": 1837,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Via Aqua, Obere Schlüsselstelle oben",
+     "lat": 47.5686,
+     "lon": 12.2955,
+     "z": 1903,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Via Aqua, Ausstieg am Westgrat",
+     "lat": 47.5676,
+     "lon": 12.2959,
+     "z": 2040,
      "genau": "geschätzt"
     },
     {
@@ -1009,90 +1043,123 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Erstes Hufeisen",
+     "name": "Seillängen 1 bis 8, Platten mit Dach, bis VI+",
      "von_z": 1300,
-     "bis_z": 1560,
+     "bis_z": 1522,
      "baustein": "Platte",
-     "fels": 7,
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 72,
+     "steil_grad": 65,
      "griffe": 4,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
-    },
-    {
-     "name": "Drei Dachriegel",
-     "von_z": 1560,
-     "bis_z": 1780,
-     "baustein": "Dach und Überhang",
-     "fels": 8,
-     "eis": 0,
-     "steil_grad": 95,
-     "griffe": 4,
-     "haken": 3,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+     "quelle": "https://www.gulliver.it/itinerari/kleine-halt-wilder-kaiser-aqua/",
+     "laenge_m": 300
     },
     {
-     "name": "Wasserrillenplatten",
-     "von_z": 1780,
-     "bis_z": 1940,
-     "baustein": "Platte",
+     "name": "Seillängen 9 bis 12, Graue Wand mit Riss und Quergang, bis VII-",
+     "von_z": 1522,
+     "bis_z": 1633,
+     "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/kleine-halt-wilder-kaiser-aqua/",
+     "laenge_m": 150
+    },
+    {
+     "name": "Seillängen 13 bis 18, Wasserrillenplatten, bis V+",
+     "von_z": 1633,
+     "bis_z": 1837,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 4,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+     "quelle": "https://www.gulliver.it/itinerari/kleine-halt-wilder-kaiser-aqua/",
+     "laenge_m": 275
     },
     {
-     "name": "Schluss bis zur Herzogkante",
-     "von_z": 1940,
-     "bis_z": 2116,
-     "baustein": "Leichter Fels",
-     "fels": 4,
+     "name": "Seillängen 19 und 20, obere Schlüsselstelle, VII-",
+     "von_z": 1837,
+     "bis_z": 1903,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/kleine-halt-wilder-kaiser-aqua/",
+     "laenge_m": 90
+    },
+    {
+     "name": "Seillängen 21 bis 24, leichtere Platten, bis V",
+     "von_z": 1903,
+     "bis_z": 2040,
+     "baustein": "Platte",
+     "fels": 5,
      "eis": 0,
      "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/kleine-halt-wilder-kaiser-aqua/",
+     "laenge_m": 185
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 2040,
+     "bis_z": 2116,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.gulliver.it/itinerari/kleine-halt-wilder-kaiser-aqua/",
     "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/",
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/via-aqua.html"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Seillängen und Grade belegt, Höhen der Stände aus den Längen gerechnet, Lage an der Wand geschätzt",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Via Aqua Kleine Halt Seillängen Hufeisen Dachriegel Tourenbericht",
+    "\"Via Aqua\" Kleine Halt Kaisertal relazione tiri placche",
+    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1222,14 +1289,11 @@
    ],
    "offen": "Lage an der Wand geschätzt",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
+    "\"Kolosseum\" Kleine Halt Nordwestwand Route 2013 Seillängen Erstbegeher",
+    "\"Kolosseum\" Kaisertal Nordwestwand 7- A0 neue Route Stadler Kleine Halt",
     "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
     "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1245,37 +1309,37 @@
    "frei_bis_1962": true,
    "grad_original": "IV+, 300 m",
    "grad_uiaa": "IV+",
-   "wert_fels": 5,
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Einstieg Herzogkante",
+     "name": "Einstieg Totensesselschlucht",
+     "lat": 47.5712,
+     "lon": 12.299,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Totensesselschlucht",
      "lat": 47.57,
-     "lon": 12.2938,
-     "z": 1700,
+     "lon": 12.2978,
+     "z": 1620,
      "genau": "geschätzt"
     },
     {
-     "name": "Herzogkante, Unterer Kantenaufschwung oben",
-     "lat": 47.5692,
-     "lon": 12.2946,
-     "z": 1830,
+     "name": "Einstieg Herzogkante",
+     "lat": 47.5699,
+     "lon": 12.294,
+     "z": 1736,
      "genau": "geschätzt"
     },
     {
-     "name": "Herzogkante, Kantenrisse oben",
-     "lat": 47.5685,
-     "lon": 12.2954,
-     "z": 1940,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Herzogkante, Plattige Kante oben",
-     "lat": 47.5679,
-     "lon": 12.2961,
-     "z": 2030,
+     "name": "Herzogkante, oberes Ende am Westgrat",
+     "lat": 47.5677,
+     "lon": 12.2958,
+     "z": 2036,
      "genau": "geschätzt"
     },
     {
@@ -1283,90 +1347,85 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Unterer Kantenaufschwung",
-     "von_z": 1700,
-     "bis_z": 1830,
-     "baustein": "Felsgrat",
-     "fels": 5,
+     "name": "Totensesselschlucht, brüchig",
+     "von_z": 1300,
+     "bis_z": 1620,
+     "baustein": "Rinne",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 45,
      "griffe": 3,
      "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herzogkante.html"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
+     "laenge_m": 500
     },
     {
-     "name": "Kantenrisse",
-     "von_z": 1830,
-     "bis_z": 1940,
-     "baustein": "Riss",
-     "fels": 5,
+     "name": "Umgehung über die Nordseite",
+     "von_z": 1620,
+     "bis_z": 1736,
+     "baustein": "Quergang",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 80,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herzogkante.html"
-    },
-    {
-     "name": "Plattige Kante",
-     "von_z": 1940,
-     "bis_z": 2030,
-     "baustein": "Platte",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herzogkante.html"
-    },
-    {
-     "name": "Westgrat zum Gipfel",
-     "von_z": 2030,
-     "bis_z": 2116,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herzogkante.html"
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    },
+    {
+     "name": "Herzogkante, IV+",
+     "von_z": 1736,
+     "bis_z": 2036,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 2036,
+     "bis_z": 2116,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herzogkante.html",
-    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/herzogkante.html"
    ],
-   "offen": "Lage an der Wand geschätzt",
+   "offen": "Zugang über Totensesselschlucht und Nordseite belegt, an der Kante selbst nennt keine Quelle Einzelheiten. 300 m Wandhöhe",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Herzogkante Kleine Halt Seillängen Tourenbericht Otto Herzog",
+    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1472,16 +1531,7 @@
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/enzenspergerfuehre.html"
    ],
    "offen": "Lage an der Wand geschätzt",
-   "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
-   ],
+   "gesucht": [],
    "vor_1963": true,
    "jahr_genau": "belegt"
   },
@@ -1609,16 +1659,7 @@
     "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/via-aqua.html"
    ],
    "offen": "Grad geschätzt",
-   "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -1639,24 +1680,31 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Kaiserschützensteig am Unteren Scharlinger Boden",
-     "lat": 47.57,
-     "lon": 12.2925,
-     "z": 1600,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Oberer Scharlinger Boden",
+     "name": "Tafel am Oberen Scharlinger Boden",
      "lat": 47.5668,
      "lon": 12.2935,
-     "z": 1800,
+     "z": 1650,
      "genau": "geschätzt"
     },
     {
-     "name": "Südflanke unter dem Gipfel",
+     "name": "Einstieg an der Haltplatte",
      "lat": 47.5665,
-     "lon": 12.2958,
-     "z": 1980,
+     "lon": 12.2937,
+     "z": 1700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Haltplatte",
+     "lat": 47.5663,
+     "lon": 12.2942,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrofenrippe über der Grünen Rinne",
+     "lat": 47.5664,
+     "lon": 12.2955,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
@@ -1664,74 +1712,89 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig mit Drahtseil B/C",
-     "von_z": 1600,
-     "bis_z": 1800,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "name": "Weg zum Einstieg",
+     "von_z": 1650,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Kleine_Halt"
-    },
-    {
-     "name": "Schrofen in den Sattel",
-     "von_z": 1800,
-     "bis_z": 1980,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Kleine_Halt"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/"
     },
     {
-     "name": "Gipfelschrofen",
-     "von_z": 1980,
-     "bis_z": 2116,
-     "baustein": "Leichter Fels",
+     "name": "Haltplatte mit Drahtseil B/C",
+     "von_z": 1700,
+     "bis_z": 1780,
+     "baustein": "Platte",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Kleine_Halt"
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/"
+    },
+    {
+     "name": "Steiles Kar und Grüne Rinne mit Drahtseil",
+     "von_z": 1780,
+     "bis_z": 1920,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
+    },
+    {
+     "name": "Steile Flanke zum Gipfel, Stellen I",
+     "von_z": 1920,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Kleine_Halt",
-    "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/"
+    "https://www.bergsteigen.com/touren/klettern/plattendirettissima-kleine-halt/",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterrouten/kleine-halt.html",
+    "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/vgoxioNKbLZwcq0spi0NPg/kaiserschuetzensteig.pdf",
+    "https://planetoutdoor.de/touren/klettern/wilder-kaiser-kleine-halt-2116-m-klettergeheimnis"
    ],
    "offen": "Gleiche Linie wie der Normalweg",
    "gesucht": [
+    "Kleine Halt Kaiserschützensteig Klettersteig Verlauf Scharlinger Boden Beschreibung",
     "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold"
    ],
    "vor_1963": true,
    "gleich_wie": "ROUTE_KLEINE_HALT_KAISERSCHUETZENSTEIG_NORMAL_ROUTE"
@@ -1760,17 +1823,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Kar unter der Westseite",
-     "lat": 47.5669,
-     "lon": 12.293,
+     "name": "Tafel am Oberen Scharlinger Boden",
+     "lat": 47.5668,
+     "lon": 12.2935,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg an der Haltplatte",
+     "lat": 47.5665,
+     "lon": 12.2937,
+     "z": 1700,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende der Haltplatte",
+     "lat": 47.5663,
+     "lon": 12.2942,
      "z": 1780,
      "genau": "geschätzt"
     },
     {
-     "name": "Südflanke oben",
+     "name": "Schrofenrippe über der Grünen Rinne",
      "lat": 47.5664,
-     "lon": 12.296,
-     "z": 1990,
+     "lon": 12.2955,
+     "z": 1920,
      "genau": "geschätzt"
     },
     {
@@ -1778,74 +1855,100 @@
      "lat": 47.5674,
      "lon": 12.2969,
      "z": 2116,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Drahtseile, Abstieg",
+     "name": "Markierter Weg im Boden",
      "von_z": 1560,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+    },
+    {
+     "name": "Weg zum unteren Ende des Steigs",
+     "von_z": 1650,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+    },
+    {
+     "name": "Haltplatte mit Drahtseil, Abstieg",
+     "von_z": 1700,
      "bis_z": 1780,
-     "baustein": "Leichter Fels",
+     "baustein": "Platte",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/runsenrutscher.html"
-    },
-    {
-     "name": "Geröll im oberen Boden",
-     "von_z": 1780,
-     "bis_z": 1990,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/runsenrutscher.html"
-    },
-    {
-     "name": "Schrofige Steigspuren",
-     "von_z": 1990,
-     "bis_z": 2116,
-     "baustein": "Weg und Geröll",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 55,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/runsenrutscher.html"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+    },
+    {
+     "name": "Grüne Rinne und Kar mit Drahtseil",
+     "von_z": 1780,
+     "bis_z": 1920,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+    },
+    {
+     "name": "Markierte schrofige Steigspuren",
+     "von_z": 1920,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/runsenrutscher.html",
-    "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/"
+    "https://www.bergsteigen.com/touren/klettern/via-aqua-kleine-halt/",
+    "https://www.bergsteigen.com/touren/klettersteig/kaiserschuetzensteig/",
+    "https://www.stadler-markus.de/alpinklettern/wilder-kaiser/kletterroute/runsenrutscher.html"
    ],
-   "offen": "Von unten nach oben beschrieben",
+   "offen": "Von unten nach oben beschrieben. Zwischenhöhen geschätzt",
    "gesucht": [
-    "thecrag Kleine Halt Nordwestwand Routen Erstbegehung Enzensperger Kaiserschützensteig",
-    "Kleine Halt Nordwestwand Erstdurchsteigung Plattendirettissima 1968 Enzensperger 1900 Kaiserschützensteig Geschichte Route Schmitt Bechtold",
-    "thecrag Kleine Halt Nordwestwand \"Enzensperger\" Erstbegehung 1900 \"Kolosseum\" \"Via Aqua\" \"Genial diagonal\" Erstbegeher Jahr",
-    "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
-    "Dülfer Kleine Halt Nordwestwand Erstbegehung 1913 \"Dülferführe\" Kleine Halt Ersbegehungen Hans Dülfer Sonnjoch",
-    "Kleine Halt Nordwestwand Enzensperger Weg erste Durchsteigung Ernst Enzensperger 1900 Kaisergebirge Wandflucht",
-    "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex",
-    "\"Zechpreller\" Kleine Halt Ostwand 6+ Erstbegeher stadler-markus"
+    "Kleine Halt Abstieg Westgrat Kaiserschützensteig Kletterer Beschreibung Scharlinger Boden drahtseilversichert"
    ],
    "vor_1963": null
   }
