@@ -1,0 +1,1559 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_SUR",
+ "name": "Illiniza Sur",
+ "hoehe": 5248,
+ "lat": -0.66301,
+ "lon": -78.71585,
+ "gestein": [
+  {
+   "was": "Berg allgemein",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Illiniza Sur",
+   "lat": -0.66301,
+   "lon": -78.71585,
+   "z": 5248,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Nuevos Horizontes",
+   "lat": -0.65515,
+   "lon": -78.71274,
+   "z": 4770,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Südwest",
+   "lat": -0.671,
+   "lon": -78.723,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Hütte nach OpenStreetMap.",
+ "bemerkung_fehlend": "Die einzelnen Felsrouten der Südostwand sind nicht einzeln belegt.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_ILLINIZA_SUR_NORTH_NORMAL_GLACIER_ROUTE",
+   "name": "Normalweg über die Nordflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgletscher",
+     "lat": -0.659,
+     "lon": -78.715,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrampen neben den Seracs",
+     "lat": -0.6605,
+     "lon": -78.717,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband unter dem Gipfel",
+     "lat": -0.662,
+     "lon": -78.7166,
+     "z": 5170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 4770,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Eisrampen",
+     "von_z": 4900,
+     "bis_z": 5050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Steile Wand aus Eis",
+     "von_z": 5050,
+     "bis_z": 5170,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 5170,
+     "bis_z": 5248,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/151054",
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Die alte Liste nennt 1950, nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
+    "Seite geöffnet https://summitpost.org/mountain/151054 Normal Route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf normal route"
+   ]
+  },
+  {
+   "id": "ROUTE_ILLINIZA_SUR_SOUTH_TECHNICAL_RIDGE_ROUTE",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": [
+    "Joseph Berge",
+    "Marco Cruz"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager im Süden",
+     "lat": -0.675,
+     "lon": -78.716,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": -0.67,
+     "lon": -78.716,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat Mitte",
+     "lat": -0.667,
+     "lon": -78.716,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat oben",
+     "lat": -0.6648,
+     "lon": -78.7159,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 5000,
+     "bis_z": 5150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5150,
+     "bis_z": 5248,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf",
+    "https://en.wikipedia.com/wiki/Iliniza"
+   ],
+   "offen": "Die alte Liste nennt 1960, der Bericht nennt 1973. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf south ridge",
+    "Seite geöffnet https://summitpost.org/mountain/151054 routes"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_ERSTBESTEIGUNG_1880",
+   "name": "Erstbesteigung 1880 (Brüder Carrel)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Jean-Antoine Carrel",
+    "Louis Carrel"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.com/wiki/Iliniza"
+   ],
+   "ohne_linie": true,
+   "offen": "Mai 1880. Der Weg war nicht zu lesen.",
+   "gesucht": [
+    "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_LA_RAMPA",
+   "name": "La Rampa (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D bis D+, 80 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rampe",
+     "lat": -0.6592,
+     "lon": -78.7141,
+     "z": 4920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband unter Cumbre Ambato",
+     "lat": -0.6614,
+     "lon": -78.7149,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4770,
+     "bis_z": 4920,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Eisrampe",
+     "von_z": 4920,
+     "bis_z": 5150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Querung mit Wechten",
+     "von_z": 5150,
+     "bis_z": 5248,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/151054",
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Wird wegen des Gletscherschwunds kaum noch begangen. Linie geschätzt.",
+   "gesucht": [
+    "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
+    "Seite geöffnet https://summitpost.org/mountain/151054 La Rampa"
+   ]
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_LA_ARANA",
+   "name": "La Araña (Westflanke)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach Westen",
+     "lat": -0.66,
+     "lon": -78.7185,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": -0.6625,
+     "lon": -78.718,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung",
+     "von_z": 4770,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Westflanke",
+     "von_z": 4900,
+     "bis_z": 5080,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5080,
+     "bis_z": 5248,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Rechts vom Normalweg. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf La Araña"
+   ]
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_RAZUYAKU_2020",
+   "name": "Razuyaku (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2020,
+   "erstbegeher": [
+    "Felipe Proaño",
+    "Nicolas Davalos"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, WI5, M5, 400 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hochlager Südwest",
+     "lat": -0.671,
+     "lon": -78.723,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Razuyaku",
+     "lat": -0.667,
+     "lon": -78.7195,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Razuyaku",
+     "lat": -0.665,
+     "lon": -78.7178,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzes Couloir",
+     "von_z": 4850,
+     "bis_z": 4950,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Schneerampen und gemischte Stufen",
+     "von_z": 4950,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5100,
+     "bis_z": 5248,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf",
+    "https://summitpost.org/mountain/151054"
+   ],
+   "offen": "19. und 20. September. Sieben Stunden vom Hochlager. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf Razuyaku"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_SUEDWEST_1977",
+   "name": "Südwestwand 1977 (Anhalzer)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Jorge Anhalzer"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hochlager Südwest",
+     "lat": -0.671,
+     "lon": -78.723,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwestwand 1977",
+     "lat": -0.667,
+     "lon": -78.7201,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Südwestwand 1977",
+     "lat": -0.665,
+     "lon": -78.7184,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Einstieg",
+     "von_z": 4850,
+     "bis_z": 4950,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Felsen und Rampen",
+     "von_z": 4950,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5100,
+     "bis_z": 5248,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf",
+    "https://summitpost.org/mountain/151054"
+   ],
+   "offen": "Mit Begleitern, 1998 wiederholt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf southwest face 1977"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_SUEDWEST_1983",
+   "name": "Südwestwand 1983 (Hunt und Montopoli)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": [
+    "Thomas Hunt",
+    "Jorge Montopoli",
+    "Delia Montopoli"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hochlager Südwest",
+     "lat": -0.671,
+     "lon": -78.723,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwestwand 1983",
+     "lat": -0.667,
+     "lon": -78.7207,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Südwestwand 1983",
+     "lat": -0.665,
+     "lon": -78.719,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir rechts",
+     "von_z": 4850,
+     "bis_z": 4950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Rinnen",
+     "von_z": 4950,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5100,
+     "bis_z": 5248,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf",
+    "https://summitpost.org/mountain/151054"
+   ],
+   "offen": "Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf southwest face 1983"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_OSTGRAT_ZUQUILLO",
+   "name": "Ostgrat (Celso Zuquillo)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig am grünen See",
+     "lat": -0.6585,
+     "lon": -78.7115,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": -0.6625,
+     "lon": -78.712,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat oben",
+     "lat": -0.663,
+     "lon": -78.7145,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Grat",
+     "von_z": 4770,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "von_z": 5000,
+     "bis_z": 5150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 5150,
+     "bis_z": 5248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mountain/151054",
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/mountain/151054 East Ridge"
+   ]
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_OSTWAND_QUINTERO",
+   "name": "Ostwand (Alleingang Quintero)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Santiago Quintero"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -0.665,
+     "lon": -78.7115,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Mitte",
+     "lat": -0.6644,
+     "lon": -78.7135,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4770,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 4850,
+     "bis_z": 5050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5050,
+     "bis_z": 5248,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Jahr nicht bekannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf east face solo"
+   ]
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_SUEDOSTWAND_FELSROUTEN",
+   "name": "Felsrouten in der Südostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Nicolas Corti",
+    "Andres Herrera"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis TD+, 6b+, etwa 200 m",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südost",
+     "lat": -0.673,
+     "lon": -78.711,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südost",
+     "lat": -0.669,
+     "lon": -78.7135,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Grat",
+     "lat": -0.6672,
+     "lon": -78.7148,
+     "z": 5000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    },
+    {
+     "name": "Felswand",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Mindestens vier Routen, Namen und Jahre nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf southeast wall"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_NORDOST_1974",
+   "name": "Neuer Weg von Nordosten (Spanier)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostseite",
+     "lat": -0.661,
+     "lon": -78.712,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostseite oben",
+     "lat": -0.6622,
+     "lon": -78.7142,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4770,
+     "bis_z": 4880,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647901"
+    },
+    {
+     "name": "Nordostflanke",
+     "von_z": 4880,
+     "bis_z": 5080,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647901"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 5080,
+     "bis_z": 5248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197647901"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197647901"
+   ],
+   "offen": "August 1974, Gruppe aus Granada. Die genaue Seite war nur teilweise zu lesen. Linie geschätzt.",
+   "gesucht": [
+    "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgletscher",
+     "lat": -0.659,
+     "lon": -78.715,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrampen neben den Seracs",
+     "lat": -0.6605,
+     "lon": -78.717,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband unter dem Gipfel",
+     "lat": -0.662,
+     "lon": -78.7166,
+     "z": 5170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum Gletscher",
+     "von_z": 4770,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Eisrampen",
+     "von_z": 4900,
+     "bis_z": 5050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Steile Wand aus Eis",
+     "von_z": 5050,
+     "bis_z": 5170,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 5170,
+     "bis_z": 5248,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/151054",
+    "https://publications.americanalpineclub.org/articles/13201215740.pdf"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
+    "Seite geöffnet https://summitpost.org/mountain/151054 normal"
+   ],
+   "gleich_wie": "ROUTE_ILLINIZA_SUR_NORTH_NORMAL_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ILLINIZA_SUR_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refugio Nuevos Horizontes",
+     "lat": -0.65515,
+     "lon": -78.71274,
+     "z": 4770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgletscher",
+     "lat": -0.659,
+     "lon": -78.715,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband",
+     "lat": -0.662,
+     "lon": -78.7166,
+     "z": 5170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Illiniza Sur",
+     "lat": -0.66301,
+     "lon": -78.71585,
+     "z": 5248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne hinab",
+     "von_z": 4770,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Rampen hinab",
+     "von_z": 4900,
+     "bis_z": 5170,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    },
+    {
+     "name": "Vom Gipfel zum Felsband",
+     "von_z": 5170,
+     "bis_z": 5248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/151054"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/151054"
+   ],
+   "offen": "Teils abseilen.",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/mountain/151054 descent"
+   ]
+  }
+ ]
+}

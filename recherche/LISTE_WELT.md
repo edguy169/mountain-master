@@ -822,7 +822,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 109.1 Ecuadorian Andes, Chimborazo (2 Ziele, 4 Einträge)
 
 - [x] Chimborazo (6263 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CHIMBORAZO.json`
-- [ ] Carihuairazo (5018 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CARIHUAIRAZO.json`
+- [x] Carihuairazo (5018 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_CARIHUAIRAZO.json`
 
 ### Stück 110.1 Ecuadorian Andes, Cotopaxi (1 Ziele, 2 Einträge)
 
@@ -830,8 +830,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 115.1 Ecuadorian Andes, Illiniza Sur (2 Ziele, 4 Einträge)
 
-- [ ] Illiniza Sur (5248 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_SUR.json`
-- [ ] Illiniza Norte (5126 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_NORTE.json`
+- [x] Illiniza Sur (5248 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_SUR.json`
+- [x] Illiniza Norte (5126 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_ILLINIZA_NORTE.json`
 
 ### Stück 111.1 Ecuadorian Andes, Antisana (1 Ziele, 3 Einträge)
 

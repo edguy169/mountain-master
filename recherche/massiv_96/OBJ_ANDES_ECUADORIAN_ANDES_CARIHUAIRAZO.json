@@ -1,0 +1,674 @@
+{
+ "ziel": "OBJ_ANDES_ECUADORIAN_ANDES_CARIHUAIRAZO",
+ "name": "Carihuairazo",
+ "hoehe": 5018,
+ "lat": -1.40781,
+ "lon": -78.75089,
+ "gestein": [
+  {
+   "was": "Gipfelturm",
+   "gestein": "Vulkangestein",
+   "fest": "brüchig",
+   "quelle": "https://mountainproject.com/area/120235176/carihuairazo"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Carihuairazo Maxima",
+   "lat": -1.40781,
+   "lon": -78.75089,
+   "z": 5018,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager Südwest",
+   "lat": -1.416,
+   "lon": -78.759,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach OpenStreetMap, Lager geschätzt.",
+ "bemerkung_fehlend": "Eisrouten aus schneereichen Zeiten sind nicht gelesen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CARIHUAIRAZO_HISTORIC_NORMAL_ROUTE",
+   "name": "Weg von 1880 (Whymper, wohl nur Nebengipfel)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "erstbegeher": [
+    "Edward Whymper",
+    "Louis Carrel",
+    "Jean-Antoine Carrel",
+    "David Beltran",
+    "Francisco Campaña"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager im Süden",
+     "lat": -1.42,
+     "lon": -78.75,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher im Süden",
+     "lat": -1.4145,
+     "lon": -78.7485,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nebengipfel Mocha",
+     "lat": -1.4095,
+     "lon": -78.7475,
+     "z": 4960,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4500,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.Wikipedia.org/wiki/Carihuairazo"
+    },
+    {
+     "name": "Gletscher zum Gipfel",
+     "von_z": 4750,
+     "bis_z": 4960,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.Wikipedia.org/wiki/Carihuairazo"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.Wikipedia.org/wiki/Carihuairazo",
+    "https://www.markhorrell.com/blog/2019/did-edward-whymper-make-the-first-ascent-of-carihuairazo/",
+    "https://de.wikivoyage.org/wiki/Carihuairazo"
+   ],
+   "offen": "Im Nebel gegangen. Ob Mocha, ein Mittelgipfel oder der höchste Punkt erreicht wurde, ist offen. Linie geschätzt.",
+   "gesucht": [
+    "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description",
+    "Seite geöffnet https://www.Wikipedia.org/wiki/Carihuairazo first ascent",
+    "Seite geöffnet https://www.markhorrell.com/blog/2019/did-edward-whymper-make-the-first-ascent-of-carihuairazo/ Whymper 1880"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CARIHUAIRAZO_MAXIMA_1951",
+   "name": "Höchster Gipfel über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "Arturo Eichler",
+    "Horacio Lopez Uribe",
+    "Jean Morawiecki"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südwest",
+     "lat": -1.416,
+     "lon": -78.759,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Fuß",
+     "lat": -1.4125,
+     "lon": -78.756,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -1.41,
+     "lon": -78.7535,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": -1.4083,
+     "lon": -78.7515,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Carihuairazo Maxima",
+     "lat": -1.40781,
+     "lon": -78.75089,
+     "z": 5018,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grat",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 4750,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Grat zum Turm",
+     "von_z": 4850,
+     "bis_z": 4940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 4940,
+     "bis_z": 5018,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html",
+    "https://www.Wikipedia.org/wiki/Carihuairazo",
+    "https://de.wikivoyage.org/wiki/Carihuairazo"
+   ],
+   "offen": "1951 erstmals sicher erreicht. Welchen Weg die Ersten gingen, ist nicht belegt, gezeichnet ist der heutige Normalweg. Linie geschätzt.",
+   "gesucht": [
+    "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description",
+    "Seite geöffnet https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html normal route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CARIHUAIRAZO_WESTGLETSCHER",
+   "name": "Höchster Gipfel von Westen über den Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südwest",
+     "lat": -1.416,
+     "lon": -78.759,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgletschers",
+     "lat": -1.409,
+     "lon": -78.758,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgletscher oben",
+     "lat": -1.408,
+     "lon": -78.7535,
+     "z": 4880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Turms von Westen",
+     "lat": -1.4078,
+     "lon": -78.7518,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Carihuairazo Maxima",
+     "lat": -1.40781,
+     "lon": -78.75089,
+     "z": 5018,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4600,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 4700,
+     "bis_z": 4880,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Firn zum Turm",
+     "von_z": 4880,
+     "bis_z": 4950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 4950,
+     "bis_z": 5018,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+   ],
+   "offen": "Der Gletscher ist stark geschrumpft. Linie geschätzt.",
+   "gesucht": [
+    "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description"
+   ]
+  },
+  {
+   "id": "ROUTE_CARIHUAIRAZO_RIDGE_TRAVERSE_ALTERNATE_SUMMIT_ROUTE",
+   "name": "Gratüberschreitung mit Nebengipfel (alte Liste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.Wikipedia.org/wiki/Carihuairazo",
+    "https://de.wikivoyage.org/wiki/Carihuairazo"
+   ],
+   "ohne_linie": true,
+   "offen": "Die alte Liste nennt 1955. Eine solche Überschreitung kommt in den gelesenen Texten nicht vor.",
+   "gesucht": [
+    "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description",
+    "Seite geöffnet https://www.Wikipedia.org/wiki/Carihuairazo routes",
+    "Seite geöffnet https://de.wikivoyage.org/wiki/Carihuairazo routes"
+   ]
+  },
+  {
+   "id": "MM_NEU_CARIHUAIRAZO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "Arturo Eichler",
+    "Horacio Lopez Uribe",
+    "Jean Morawiecki"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südwest",
+     "lat": -1.416,
+     "lon": -78.759,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Fuß",
+     "lat": -1.4125,
+     "lon": -78.756,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -1.41,
+     "lon": -78.7535,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": -1.4083,
+     "lon": -78.7515,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Carihuairazo Maxima",
+     "lat": -1.40781,
+     "lon": -78.75089,
+     "z": 5018,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grat",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 4750,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Grat zum Turm",
+     "von_z": 4850,
+     "bis_z": 4940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 4940,
+     "bis_z": 5018,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html",
+    "https://de.wikivoyage.org/wiki/Carihuairazo"
+   ],
+   "offen": "Gleich wie der übliche Weg.",
+   "gesucht": [
+    "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description",
+    "Seite geöffnet https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html normal route"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_CARIHUAIRAZO_MAXIMA_1951"
+  },
+  {
+   "id": "MM_NEU_CARIHUAIRAZO_ABSTIEG",
+   "name": "Abstieg vom Turm und über den Grat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Südwest",
+     "lat": -1.416,
+     "lon": -78.759,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Fuß",
+     "lat": -1.4125,
+     "lon": -78.756,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": -1.4083,
+     "lon": -78.7515,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Carihuairazo Maxima",
+     "lat": -1.40781,
+     "lon": -78.75089,
+     "z": 5018,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Lager",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Grat hinab",
+     "von_z": 4750,
+     "bis_z": 4940,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    },
+    {
+     "name": "Abseilen vom Turm",
+     "von_z": 4940,
+     "bis_z": 5018,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html"
+   ],
+   "offen": "Vom Turm wird abgeseilt. Geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://wikipedia2006.classicistranieri.com/en/c/a/r/Carihuairazo.html summit tower"
+   ]
+  }
+ ]
+}
