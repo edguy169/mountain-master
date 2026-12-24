@@ -252,7 +252,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Aguja de la Silla (2938 m), 3, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DE_LA_SILLA.json`
 - [x] Cerro Pollone (2579 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_POLLONE.json`
 - [x] Cerro Marconi Central (2401 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_CERRO_MARCONI_CENTRAL.json`
-- [ ] Aguja de l'S (2335 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DE_L_S.json`
+- [x] Aguja de l'S (2335 m), 2, `recherche/massiv_10/OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DE_L_S.json`
 
 ## Stück 7.1 Annapurna (8 Ziele, 29 Einträge)
 

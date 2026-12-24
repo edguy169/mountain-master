@@ -1,0 +1,1782 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DE_L_S",
+ "name": "Aguja de l'S",
+ "hoehe": 2335,
+ "lat": -49.2928,
+ "lon": -73.0397,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide)",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aguja de l'S",
+   "lat": -49.2928,
+   "lon": -73.0397,
+   "z": 2335,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+  },
+  {
+   "art": "lager",
+   "name": "Niponino (Basislager im Torre-Tal)",
+   "lat": -49.2985,
+   "lon": -73.064,
+   "z": 1000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/maipo.html"
+  },
+  {
+   "art": "lager",
+   "name": "Polacos (Lager)",
+   "lat": -49.29,
+   "lon": -73.051,
+   "z": 1600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col de los Austriacos",
+   "lat": -49.2905,
+   "lon": -73.039,
+   "z": 2050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter über dem Col de los Austriacos",
+   "lat": -49.2918,
+   "lon": -73.0393,
+   "z": 2185,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand (Cara Este)",
+   "lat": -49.2925,
+   "lon": -73.036,
+   "z": 1885,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+   "lat": -49.295,
+   "lon": -73.048,
+   "z": 1435,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2335 m in der Massivliste, Pataclimb nennt ca. 2330 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet, die Koordinaten außer dem Gipfel sind geschätzt. Der Fuß der Ostwand liegt mit 1885 m auf den 450 m der Cara Este, der Fuß der Westwand mit 1435 m auf den 900 m der Thaws not Houlding Wright. Die Schulter über dem Col de los Austriacos liegt mit 2185 m auf den 150 m der oberen Längen der Austriaca. Die Südwandrouten beginnen auf einer großen Terrasse, die nach dem AAJ nach rund 1500 Fuß leichter Platten erreicht wird. Polacos und der Col de los Austriacos haben dieselben Werte wie in den Dateien der Nachbarberge.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, deshalb haben die meisten Routen nur einen oder zwei Abschnitte. Der Zustieg zu den Ostwandrouten vom Laguna Sucia und zu den West und Südwandrouten von Niponino ist nur bei der Austriaca als Abschnitt aufgeführt. Eine Route von Ted Coates und Hugh Logan (Neuseeland) im Februar 1976, die von der Cerro Torre Seite durch die Rinne zwischen Mojón Rojo und Aguja de l'S aufstieg, ist auf Pataclimb ohne Linie genannt und steht nicht in der Datei. Bei den Routen der Südwand ist die Höhe der Terrasse angesetzt. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_AGUJA_DE_L_S_HISTORIC_FIRST_ASCENT_ROUTE",
+   "name": "Cara Este (rote Verschneidung, erste Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Vincent Bourges und Jacques Kelle (Frankreich), Februar 1968, nach Pataclimb wahrscheinlich die Erstbesteiger (nicht sicher)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 m, 6a, 30 Grad (Pataclimb)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der roten Verschneidung",
+     "lat": -49.29265,
+     "lon": -73.03785,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder zum Südgrat des Gipfelturms",
+     "lat": -49.29274,
+     "lon": -73.039,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rote Verschneidung links in der Ostwand, dann Bänder und Stufen zum Südgrat des Gipfelturms (Gesamtgrad)",
+     "von_z": 1885,
+     "bis_z": 2335,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Zustieg vom Laguna Sucia, Abstieg auf derselben Route. Die Zahl 30 Grad neben dem Grad hat auf der Seite keine erklärte Bedeutung. Die Haken Angabe ist angesetzt. Der Fuß der Wand liegt hier mit 1885 m nur auf den 450 m gesetzt. 1989 stiegen Miroslav Sevilevski und Valentin Trenev (Bulgarien) eine mögliche Variante in der Mitte der Südostwand, die Seite nennt nichts weiter, sie steht nicht als eigener Eintrag. Der alte Eintrag trug 1960, die Seite nennt 1968.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_JOSH_AIKE",
+   "name": "Josh Aike (Südostwand links)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Kako Pardiñas und Omar Moscoso (Argentinien), Anfang 1994",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Meist leicht, eine Stelle 6a+ (Pataclimb)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südostwand",
+     "lat": -49.29264,
+     "lon": -73.03777,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt",
+     "lat": -49.29278,
+     "lon": -73.03941,
+     "z": 2300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route ganz links an der Südostwand, meist leicht, eine Stelle 6a+ (Gesamtgrad)",
+     "von_z": 1885,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Seite nennt weder Länge noch Ziel. Ob die Route den Gipfel erreicht, ist nicht belegt, der Eintrag endet deshalb unter dem Gipfel. Länge und Höhen sind nach der Cara Este angesetzt, ebenso die Haken Angabe. Zustieg vom Laguna Sucia.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_BABY_FACE",
+   "name": "Baby Face (Querung der Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Rolf Thausing (Deutschland), allein, März 1993",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Meist leicht, eine Stelle 5 (Pataclimb)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Querung",
+     "lat": -49.29257,
+     "lon": -73.03686,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Querung",
+     "lat": -49.29264,
+     "lon": -73.03777,
+     "z": 2100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung quer durch die Ostwand, meist leicht, eine Stelle 5 (Gesamtgrad)",
+     "von_z": 1885,
+     "bis_z": 2100,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Seite nennt nur, dass die Route die Ostwand quert, weder Länge noch Ziel. Der Eintrag zeigt einen angesetzten Anfang, Höhen und Ende sind nicht belegt. Die Haizea beginnt auf der Baby Face. Zustieg vom Laguna Sucia.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_VOIE_FISHER",
+   "name": "Voie Fisher (roter Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Cameron Burns (Australien), Julian Fisher und Charlie French (Großbritannien), Ende 1995",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Sechs neue Längen, 5+ (Pataclimb)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des roten Pfeilers",
+     "lat": -49.29258,
+     "lon": -73.03703,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der sechsten Länge",
+     "lat": -49.29266,
+     "lon": -73.03797,
+     "z": 2125,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs neue Längen am roten Pfeiler rechts der ersten Route, guter Fels (Gesamtgrad)",
+     "von_z": 1885,
+     "bis_z": 2125,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Seite nennt sechs neue Längen auf dem roten Pfeiler rechts der Cara Este und den Grad 5+, aber kein Ziel. Der Eintrag endet deshalb unter dem Gipfel, Höhen und Haken Angabe sind angesetzt. Zustieg vom Laguna Sucia.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_QUI_SE_SOUVIENT_DES_HOMMES",
+   "name": "Qui se souvient des Hommes (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Lionel Daudet (Frankreich), allein, 24. Dezember 1994, drei Tage mit Fixseilen, die Schlüssellänge frei mit Jérôme Arpin im Anschluss",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "300 m, mit dem gemeinsamen Teil rund 400 m, 6c+ (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Linie links der Mitte",
+     "lat": -49.29253,
+     "lon": -73.03641,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Cara Este am Südgrat",
+     "lat": -49.29273,
+     "lon": -73.03884,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Linie links der Mitte der Ostwand bis zum Südgrat des Gipfelturms, fünf Bohrhaken (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2335,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/qui.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/qui.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/qui.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Linie beginnt etwas links der Mitte der Ostwand und mündet über den Südgrat des Gipfelturms in die Cara Este, insgesamt rund 400 m. Fünf Bohrhaken stecken auf der Route. Der Name stammt aus einem Buch von Jean Raspail über die Kaweskar. Zustieg vom Laguna Sucia, Abstieg auf derselben Route. Höhen sind angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_LA_FEMME_DE_MA_VIE",
+   "name": "La Femme de ma Vie (Ostwand, Mitte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Lionel Daudet (Frankreich), allein, 9. Januar 1995, vier Tage mit Fixseilen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "400 m, 7a A1 (Pataclimb)",
+   "grad_uiaa": "VIII, A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Linie in der Mitte",
+     "lat": -49.29253,
+     "lon": -73.03641,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": -49.29267,
+     "lon": -73.03806,
+     "z": 2135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Linie durch die Mitte der Ostwand, gute Wandkletterei, sieben Bohrhaken (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2335,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/femme.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/femme.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/femme.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Auf der Seite steckten bis 2010 sieben Bohrhaken, bis dahin gab es keine Wiederholung. Daudet benannte die Route nach seiner Frau. Zustieg vom Laguna Sucia, Abstieg auf derselben Route. Höhen sind angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_HAIZEA",
+   "name": "Haizea (Ostwand, rechts der Femme de ma Vie)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "erstbegeher": "Iker und Eneko Pou (Spanien), Februar 2019, in rund 12 Stunden; erste freie Begehung Naoki Komine und Keisuke Ohkura (Japan) 2023 als 7b",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "250 m neu, 350 m insgesamt, 7a C1 (Pataclimb); frei 7b (AAJ)",
+   "grad_uiaa": "VIII, C1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand (Cara Este)",
+     "lat": -49.2925,
+     "lon": -73.036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Baby Face Längen",
+     "lat": -49.29258,
+     "lon": -73.03695,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der gemeinsamen Länge mit der Femme",
+     "lat": -49.29271,
+     "lon": -73.03859,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Start auf der Baby Face, sieben neue Längen rechts der Femme de ma Vie, gemeinsamer Ausstieg (Gesamtgrad)",
+     "von_z": 1985,
+     "bis_z": 2335,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/haizea.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/haizea.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "https://publications.americanalpineclub.org/articles/13201215036",
+    "https://publications.americanalpineclub.org/articles/13201216584"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/haizea.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215036",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216584"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Pataclimb nennt sieben neue Längen, das AAJ fünf. Die Besteiger schätzten die Route auf 7b frei, 2023 gelang die freie Begehung (AAJ). Absicherung doppelte Friends bis Größe 3 und Keile. Zustieg vom Laguna Sucia, Abstieg durch Abseilen über die Austriaca. Höhen sind angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_AUSTRIACA",
+   "name": "Austriaca (Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Hans Bärnthaler und Ewald Lidl (Österreich), 5. und 6. November 1987; erste Alleinbegehung von Westen Charlie Fowler (USA) am 15. Januar 1996; Colin Haley von Westen 2011; Josh McClure 2012 allein in einer Verbindung mit der Saint-Exupéry, 18 Stunden ab Polacos",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 6a mit 50 Grad Schneeweg, obere Längen 5+ (Pataclimb)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Beginn der Austriaca an der Ostwand",
+     "lat": -49.29227,
+     "lon": -73.0371,
+     "z": 1985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über dem Col de los Austriacos",
+     "lat": -49.2918,
+     "lon": -73.0393,
+     "z": 2185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei Felslängen bis 6a zu einer auffälligen Ecke, dann zur Schulter, davor leichter Schnee mit 50 Grad",
+     "von_z": 1985,
+     "bis_z": 2185,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+    },
+    {
+     "name": "Vier Längen zum Gipfel, rund 150 m, 5+",
+     "von_z": 2185,
+     "bis_z": 2335,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/maipo.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+   ],
+   "offen": "Die Seite führt zwei Zustiege auf. Von Osten vom Laguna Sucia über leichten Schnee rechts der Ostwand zur Ecke (der Eintrag nimmt diesen Weg, die Höhe des Fußes ist angesetzt) und von Westen von Polacos durch ein langes Couloir am Fuß der Westwand der Saint-Exupéry (300 m, Stufe 3, 45 Grad), dann eine kurze Länge 4+ zum Col de los Austriacos und zur Schulter. Die Erstbesteiger stiegen auf derselben Reise auch den Südgrat der Saint-Exupéry. Die Austriaca gilt als Abstiegsroute der Westwand und Südwandrouten (am Nordgrat). Abstieg auf derselben Route. Die Haken Angabe ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_LOS_DEL_MAIPO",
+   "name": "Los del Maipo (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "erstbegeher": "Nico Gutiérrez und Carlos Vasquez (Chile), Dezember 2015, in 24 Stunden ab Niponino",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 Längen, davon 18 neu, rund 1000 m Gelände, 6c (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des untersten Pfeilers",
+     "lat": -49.2958,
+     "lon": -73.05168,
+     "z": 1335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des zweiten Pfeilers",
+     "lat": -49.29411,
+     "lon": -73.04463,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Austriaca am Gipfelturm",
+     "lat": -49.29313,
+     "lon": -73.04094,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route über zwei Pfeiler mit orangen Rissen und einem Dachriss als Schlüsselstelle, dann Gipfelturm über die Austriaca (Gesamtgrad)",
+     "von_z": 1335,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/maipo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/maipo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/maipo.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Der erste Pfeiler hat neun Längen bis 6a+ mit orangen Rissen, nach einer Querung nach rechts folgt der zweite mit neun Längen und der Schlüsselstelle, einem Dachriss, dann eine weitere Querung nach rechts zum Gipfelturm, der über die Austriaca bestiegen wird. Zwischen einigen Längen ist Gehgelände. Zustieg kurz von Niponino. Die Höhen und die Haken Angabe sind angesetzt (rund 1000 m Gelände).",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_JUGO_DE_HIELO",
+   "name": "Jugo de Hielo (Westwand, Eisrinne)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Gian Carlo Grassi, Roberto Pe und Mauro Rossi (Italien), 30. November 1986, in 13 Stunden; seitdem einige Wiederholungen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 600 m, 6a, 85 Grad (Pataclimb)",
+   "grad_uiaa": "VII-, Eis 85 Grad",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+     "lat": -49.295,
+     "lon": -73.048,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Couloirs",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eisfahne",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Eisfahne",
+     "lat": -49.29304,
+     "lon": -73.04062,
+     "z": 2235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir in das Innere der Westwand, rund 45 Grad",
+     "von_z": 1435,
+     "bis_z": 1935,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html"
+    },
+    {
+     "name": "Eisfahne mit 75 bis 85 Grad, rund 300 m, bildet sich nicht oft",
+     "von_z": 1935,
+     "bis_z": 2235,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html"
+    },
+    {
+     "name": "Letzte rund 100 m Fels, 6a, zur Gipfelpyramide",
+     "von_z": 2235,
+     "bis_z": 2335,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html"
+   ],
+   "offen": "Die Seite nennt ein Couloir bis zu einem Punkt nach rund 700 m (45 Grad), danach eine rund 300 m lange Eisfahne und rund 100 m Fels zur Gipfelpyramide. Die Zahlen passen nicht zu den rund 600 m der Überschrift, die Höhen sind aus den Längen der drei Teile und den 900 m der Nachbarroute angesetzt. Zustieg über Niponino. Abstieg nach Pataclimb über die Austriaca am Nordgrat. Haken Angabe angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AGUJA_DE_L_S_THE_THAW_S_NOT_HOULDING_WRIGHT",
+   "name": "Thaws not Houlding Wright (Westwand, breiter Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": "Leo Houlding und Kevin Thaw (Großbritannien) mit Cedar Wright (USA), März 2004, an einem Tag ab dem Talboden; Colin Haley und Austin Siadak 2018 (AAJ, nicht auf der Seite)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m, 6b (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+     "lat": -49.295,
+     "lon": -73.048,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse der Westwand",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": -49.29289,
+     "lon": -73.04002,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rund 500 m mäßige Platten bis zur Terrasse",
+     "von_z": 1435,
+     "bis_z": 1935,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html"
+    },
+    {
+     "name": "Obere Steilwand, Risse links eines roten Streifens (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "https://publications.americanalpineclub.org/articles/13201215473"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215473"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Vom Südgipfel klettert man über einen Mantle (5.9) ab und quert den Grat zum höheren Gipfel, das ist nicht als Abschnitt aufgeführt. Zustieg vor Niponino. Abstieg nach Pataclimb über die Austriaca am Nordgrat. Die Haken Angabe ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_LINEA_ROJA",
+   "name": "Línea Roja (Westwand, obere Steilwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2020,
+   "erstbegeher": "Matías Korten und Agustín Mailing (Argentinien), Saison 2019 bis 2020",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 5.10 (AAJ)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der oberen Steilwand",
+     "lat": -49.29366,
+     "lon": -73.04293,
+     "z": 1985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Steilwand Linea Roja",
+     "lat": -49.29323,
+     "lon": -73.04131,
+     "z": 2160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze obere Steilwand entlang des auffälligen roten Streifens rechts der Thaws not Houlding Wright (Gesamtgrad)",
+     "von_z": 1985,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215473"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215473",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201215473"
+   ],
+   "offen": "Die Route ist nur im AAJ (Saison 2019 bis 2020) genannt und nicht auf Pataclimb. Sie folgt dem roten Streifen der oberen Steilwand rechts der Thaws not Houlding Wright. Das AAJ sagt nicht, ob sie den Gipfel erreicht, der Eintrag endet deshalb unter dem Gipfel. Die Quellen nennen keine Aufteilung. Der Fuß liegt hier mit 1985 m auf den 350 m, die Haken Angabe ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_THE_ART_OF_WAR",
+   "name": "The Art of War (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": "Crystal Davis-Robbins und Ryan Nelson (USA), Februar 2007, im Alpinstil in einem 35 Stunden langen Vorstoß an zwei Tagen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "750 m, 7a A2 (Pataclimb)",
+   "grad_uiaa": "VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des ersten Pfeilers",
+     "lat": -49.29463,
+     "lon": -73.04662,
+     "z": 1585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse",
+     "lat": -49.29362,
+     "lon": -73.04279,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Ecke",
+     "lat": -49.29325,
+     "lon": -73.04141,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route, erster Pfeiler mit dem besten Fels, Platte zum Westgrat, Terrasse, Querung zur steilen Ecke, Rissystem mit Breitrissen und Kaminen (Gesamtgrad)",
+     "von_z": 1585,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theArt.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theArt.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theArt.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Der erste Pfeiler hat meist 6a mit einer Stelle um 7a, die oberen Längen sind oft nass und brauchen etwas Hakenhilfe, ein paar Längen teilt die Route mit der Thaws not Houlding Wright. Zustieg vor Niponino. Abstieg nach Pataclimb über die Austriaca am Nordgrat. Die Haken Angabe ist angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_BESOS_TO_PESOS",
+   "name": "Besos to Pesos (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "David Allfrey und Jonathan Schaffer (USA), Ende Januar 2013, ein Biwak am Fuß der oberen Steilwand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "320 m Steilwand (Überschrift), zehn Längen, 7b A0 (Pataclimb)",
+   "grad_uiaa": "VIII+, A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+     "lat": -49.295,
+     "lon": -73.048,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse der Südwand",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Steilwand Besos",
+     "lat": -49.29329,
+     "lon": -73.04154,
+     "z": 2135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Platten bis zur großen Terrasse der Südwand, rund 500 m (Beginn der Thaws not Houlding Wright)",
+     "von_z": 1435,
+     "bis_z": 1935,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/besos.html"
+    },
+    {
+     "name": "Obere Steilwand, zwei Längen der Art of War, dann Ecke und Rissystem links davon, drei Züge Hakenhilfe (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/besos.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/besos.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "https://publications.americanalpineclub.org/articles/13201212152/De-lS-south-face-Besos-to-Pesos-Aguja-Bifida-north-face-Gunnison-Direct"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/besos.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212152/De-lS-south-face-Besos-to-Pesos-Aguja-Bifida-north-face-Gunnison-Direct"
+   ],
+   "offen": "Die Längen sind nach der Seite 6c bis 7b, mindestens drei mit 7a+ oder schwerer, das Dach über der vorletzten Länge geht vielleicht frei in 7c, wurde aber mit drei Zügen Hakenhilfe geklettert. Absicherung meist mit eigenen Keilen und Friends in Hand und Fingerrissen, Breitrissen und Verschneidungen, eine Länge mit Friends 0,5 bis 0,75 über dem Dach. Die Besteiger stiegen nach dem AAJ die ersten 1500 Fuß am Morgen auf, bis zur Terrasse, auf der die meisten Südwandrouten beginnen. Zustieg vor Niponino. Abstieg nach Pataclimb über die Austriaca am Nordgrat. Die Höhen sind angesetzt, die obere Wand ist 400 m statt der 320 m der Überschrift gesetzt, weil die Seite zehn Längen nennt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_THE_GENTLEMENS_CLUB",
+   "name": "The Gentlemen's Club (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Hayden Kennedy (USA) und Jason Kruk (Kanada), Dezember 2011, Start am späten Nachmittag, Biwak am Fuß der oberen Steilwand, Gipfel am nächsten Morgen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m insgesamt (Überschrift 400 m), 7a (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+     "lat": -49.295,
+     "lon": -73.048,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse der Südwand",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der sieben Steilwandlängen",
+     "lat": -49.29291,
+     "lon": -73.04012,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Platten bis zur großen Terrasse der Südwand, rund 500 m (Beginn der Thaws not Houlding Wright)",
+     "von_z": 1435,
+     "bis_z": 1935,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theGentle.html"
+    },
+    {
+     "name": "Sieben lange Längen in der Steilwand, zwei davon um 7a, die übrigen um 6b, dann eine Länge zum Gipfel nach einer Querung nach Norden (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theGentle.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theGentle.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theGentle.html"
+   ],
+   "offen": "Nach den rund 500 m Platten quert man nach rechts entlang der Art of War zu einem Rissystem der oberen Steilwand. Zustieg über Niponino. Abstieg nach Pataclimb über die Austriaca am Nordgrat. Die Seite nennt keine Absicherung (nur einen Scherz), die Haken Angabe ist angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_THE_WORMHOLE_THEORY",
+   "name": "The Wormhole Theory (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Josh McClure, Miranda Oakley und John Rambo (USA), Januar 2012, ein Biwak am Fuß der oberen Steilwand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "900 m insgesamt (Überschrift 400 m), 7a (Pataclimb)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+     "lat": -49.295,
+     "lon": -73.048,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse der Wormhole Theory",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rote Felsen der Steilwand",
+     "lat": -49.29313,
+     "lon": -73.04094,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Platten bis zur großen Terrasse der Südwand, rund 500 m (Beginn der Thaws not Houlding Wright)",
+     "von_z": 1435,
+     "bis_z": 1935,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theWormhole.html"
+    },
+    {
+     "name": "Sieben lange Längen in der Steilwand, Rissystem nach rechts oben an roten Felsen vorbei, dann eine Länge zum Gipfel nach einer Querung nach Norden (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2335,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theWormhole.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theWormhole.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/theWormhole.html"
+   ],
+   "offen": "Nach den rund 500 m Platten quert man nach rechts entlang der Art of War zu einem Rissystem, das nach rechts oben an roten Felsen vorbeiführt. Die Seite nennt keine Aufteilung der Grade. Zustieg vor Niponino. Abstieg nach Pataclimb über die Austriaca am Nordgrat. Die Haken Angabe ist angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_CARNE_Y_PAPAS",
+   "name": "Carne y Papas (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Josh Huckaby und Mikey Schaefer (USA), Januar 2013, von Schaefer bis auf wenige Stellen frei geklettert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 300 m, 7a+ mit A0 (Pataclimb)",
+   "grad_uiaa": "VIII+, A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (breiter Pfeiler rechts der Jugo de Hielo Rinne)",
+     "lat": -49.295,
+     "lon": -73.048,
+     "z": 1435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse der Südwand",
+     "lat": -49.29378,
+     "lon": -73.04339,
+     "z": 1935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Steilwand Carne",
+     "lat": -49.29341,
+     "lon": -73.04201,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende zwei Längen unter dem Grat",
+     "lat": -49.29304,
+     "lon": -73.04062,
+     "z": 2235,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Platten bis zur großen Terrasse der Südwand, rund 500 m (Beginn der Thaws not Houlding Wright)",
+     "von_z": 1435,
+     "bis_z": 1935,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/carne.html"
+    },
+    {
+     "name": "Obere Steilwand, zwei Längen der Art of War, Querung nach rechts, auffälliges Rissystem zwischen Gentlemens Club und Wormhole Theory (Gesamtgrad)",
+     "von_z": 1935,
+     "bis_z": 2235,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/carne.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/carne.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/carne.html"
+   ],
+   "offen": "Die Route endet zwei Längen unter dem Grat und führt deshalb nicht auf den Gipfel. Der Zustieg beginnt mit rund 500 m leichter Platten, geteilt mit der Thaws not Houlding Wright. Die Seite nennt keinen üblichen Abstieg, nur eine Spaßrunde über sechs Gipfel (Saint-Exupéry bis Guillaumet), die nicht als Abstieg gedacht ist. Die Haken Angabe ist angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Austriaca",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Hans Bärnthaler und Ewald Lidl (Österreich), 5. und 6. November 1987; erste Alleinbegehung von Westen Charlie Fowler (USA) am 15. Januar 1996; Colin Haley von Westen 2011; Josh McClure 2012 allein in einer Verbindung mit der Saint-Exupéry, 18 Stunden ab Polacos",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "350 m, 6a mit 50 Grad Schneeweg, obere Längen 5+ (Pataclimb)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Beginn der Austriaca an der Ostwand",
+     "lat": -49.29227,
+     "lon": -73.0371,
+     "z": 1985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über dem Col de los Austriacos",
+     "lat": -49.2918,
+     "lon": -73.0393,
+     "z": 2185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei Felslängen bis 6a zu einer auffälligen Ecke, dann zur Schulter, davor leichter Schnee mit 50 Grad",
+     "von_z": 1985,
+     "bis_z": 2185,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+    },
+    {
+     "name": "Vier Längen zum Gipfel, rund 150 m, 5+",
+     "von_z": 2185,
+     "bis_z": 2335,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/east.html"
+   ],
+   "offen": "Die Austriaca ist mit 350 m und den oberen Längen 5+ der kürzeste Weg auf den Gipfel mit mäßigem Grad. Die Baby Face und die Voie Fisher haben leichtere Grade, die Seite nennt bei ihnen aber kein Ziel. Dass die Austriaca der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Austriaca.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_AGUJA_DE_L_S_AUSTRIACA"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_L_S_ABSTIEG",
+   "name": "Üblicher Abstieg über die Austriaca (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Hans Bärnthaler und Ewald Lidl (Österreich), 1987, Abstieg auf derselben Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Austriaca am Nordgrat (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col de los Austriacos",
+     "lat": -49.2905,
+     "lon": -73.039,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über dem Col de los Austriacos",
+     "lat": -49.2918,
+     "lon": -73.0393,
+     "z": 2185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de l'S",
+     "lat": -49.2928,
+     "lon": -73.0397,
+     "z": 2335,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die unteren Längen zum Col de los Austriacos",
+     "von_z": 2050,
+     "bis_z": 2185,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+     "abseilen": true,
+     "hoehe_m": 135
+    },
+    {
+     "name": "Abseilen über die oberen Längen vom Gipfel",
+     "von_z": 2185,
+     "bis_z": 2335,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+     "abseilen": true,
+     "hoehe_m": 150
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels.html",
+    "pataclimb Aguja de l'S routes east west south face Chaltén",
+    "Aguja de l'S Austriaca Bärnthaler Lidl 1987 Fowler Haley McClure",
+    "Aguja de l'S south face Thaws not Houlding Wright Art of War Besos to Pesos Gentlemen's Club",
+    "Aguja de l'S Haizea Pou 2019 east face Femme de ma Vie Daudet",
+    "Aguja de l'S new route AAJ Linea Roja Korten Mailing 2020",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/austrian.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/jugo.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/dels/thaws.html"
+   ],
+   "offen": "Pataclimb nennt bei den West und Südwandrouten und bei der Haizea die Austriaca am Nordgrat als Abstieg. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Zahl der Abseilstellen und die Längen sind aus den Höhen gerechnet und nicht belegt. Der Weg zum Col de los Austriacos und weiter nach Polacos oder zum Laguna Sucia ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
