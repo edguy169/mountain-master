@@ -1,0 +1,1619 @@
+{
+ "ziel": "OBJ_SOUTH_AMERICA_GUIANA_HIGHLANDS_MOUNT_RORAIMA",
+ "name": "Mount Roraima",
+ "hoehe": 2810,
+ "lat": 5.14333,
+ "lon": -60.7625,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "quarzreicher Sandstein (Quarzit)",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Roraima"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Venezuela",
+   "lat": 5.122,
+   "lon": -60.782,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Roraima"
+  },
+  {
+   "art": "markant",
+   "name": "Nordsporn La Proa",
+   "lat": 5.2445,
+   "lon": -60.7394,
+   "z": 2700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte am Plateaurand",
+   "lat": 5.14,
+   "lon": -60.766,
+   "z": 2700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_1884_RAMP_IM_THURN_PERKINS_ROUTE",
+   "name": "Rampe von Venezuela (Im Thurn und Perkins)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1884,
+   "erstbegeher": "Everard im Thurn, Harry Perkins",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Venezuela",
+     "lat": 5.122,
+     "lon": -60.782,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rampe",
+     "lat": 5.13,
+     "lon": -60.774,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserfallrinne auf der Rampe",
+     "lat": 5.1345,
+     "lon": -60.771,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rampe",
+     "lat": 5.138,
+     "lon": -60.768,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Plateaurand",
+     "lat": 5.14,
+     "lon": -60.766,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Roraima",
+     "lat": 5.14333,
+     "lon": -60.7625,
+     "z": 2810,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald",
+     "von_z": 2000,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Bewachsene Rampe unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Unter dem Wasserfall",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Obere Rampe zur Scharte",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Über das Plateau",
+     "von_z": 2700,
+     "bis_z": 2810,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world Rampe 1884",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Roraima Rampe 1884",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/venezuela/area/2961251814 Rampe 1884",
+    "Im Thurn 1884 ascent Roraima ramp Perkins",
+    "Roraima La Rampa first ascent ledge waterfall"
+   ],
+   "quellen": [
+    "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world",
+    "https://en.wikipedia.org/wiki/Mount_Roraima"
+   ],
+   "offen": "18. Dezember 1884. Koordinaten der Rampe und Zwischenhöhen geschätzt. Das Höhenraster liest hier rund 400 m zu tief, darum Höhen nach Literatur (Lager um 2000 m, höchster Punkt 2810 m). Heute Normalweg."
+  },
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_GREAT_PROW_BRITISH_ROUTE",
+   "name": "Nordsporn, britische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1973,
+   "erstbegeher": "Hamish MacInnes, Joe Brown, Don Whillans, Mo Anthoine",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A3, 460 m",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Britenroute",
+     "lat": 5.2495,
+     "lon": -60.7385,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Britenroute",
+     "lat": 5.2483,
+     "lon": -60.7387,
+     "z": 2332,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Britenroute",
+     "lat": 5.2471,
+     "lon": -60.7389,
+     "z": 2424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Britenroute",
+     "lat": 5.2459,
+     "lon": -60.7391,
+     "z": 2516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Britenroute",
+     "lat": 5.2447,
+     "lon": -60.7393,
+     "z": 2608,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Britenroute",
+     "lat": 5.2435,
+     "lon": -60.7395,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bewachsener Vorbau",
+     "von_z": 2240,
+     "bis_z": 2332,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Risse zum ersten Dach",
+     "von_z": 2332,
+     "bis_z": 2424,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Bohrhakenleiter",
+     "von_z": 2424,
+     "bis_z": 2516,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Überhänge",
+     "von_z": 2516,
+     "bis_z": 2608,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Ausstieg am Sporn",
+     "von_z": 2608,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57947 britische Route",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-great-northern-prow/ britische Route",
+    "Seite geöffnet https://alpinist.com/?p=54296 britische Route",
+    "Roraima Great Prow 1973 MacInnes Brown Whillans",
+    "Roraima North Prow VI A3 460m"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=57947",
+    "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+   ],
+   "offen": "Erste Begehung der Guyana-Seite, technisch mit A3. Stände und Neigungen geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_SCORPION_WALL",
+   "name": "The Scorpion Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "erstbegeher": "Mark Synnott, Jared Ogden, John Catto",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11d A0",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Skorpionwand",
+     "lat": 5.2492,
+     "lon": -60.7395,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Skorpionwand",
+     "lat": 5.24802,
+     "lon": -60.7396,
+     "z": 2308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Skorpionwand",
+     "lat": 5.24684,
+     "lon": -60.7397,
+     "z": 2406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Skorpionwand",
+     "lat": 5.24566,
+     "lon": -60.7398,
+     "z": 2504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Skorpionwand",
+     "lat": 5.24448,
+     "lon": -60.7399,
+     "z": 2602,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Skorpionwand",
+     "lat": 5.2433,
+     "lon": -60.74,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung unten",
+     "von_z": 2210,
+     "bis_z": 2308,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Überhängende Ecken",
+     "von_z": 2308,
+     "bis_z": 2406,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Steile Ecken Mitte",
+     "von_z": 2406,
+     "bis_z": 2504,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Dächer",
+     "von_z": 2504,
+     "bis_z": 2602,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    },
+    {
+     "name": "Anschluss an die britische Route",
+     "von_z": 2602,
+     "bis_z": 2700,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57947"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57947 Scorpion Wall",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216163.pdf Scorpion Wall",
+    "Mark Synnott Scorpion Wall first ascent 2003",
+    "Cutting the Line Scorpion Wall Roraima 2006",
+    "Synnott Ogden Catto Roraima Prow"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=57947",
+    "https://publications.americanalpineclub.org/articles/13201216163.pdf"
+   ],
+   "offen": "Überhängende Ecken links des Nordsporns, 9 Seillängen. Stände geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_CUTTING_THE_LINE",
+   "name": "Cutting the Line",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": "Greg Child, Jared Ogden, Mark Synnott",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.12a A2+ J5",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Child Linie",
+     "lat": 5.2488,
+     "lon": -60.7405,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Child Linie",
+     "lat": 5.2473,
+     "lon": -60.74052,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Child Linie",
+     "lat": 5.2458,
+     "lon": -60.74055,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Child Linie",
+     "lat": 5.2443,
+     "lon": -60.74057,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Child Linie",
+     "lat": 5.2428,
+     "lon": -60.7406,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Start links der Skorpionwand",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216163.pdf"
+    },
+    {
+     "name": "Quergänge unter Dächern",
+     "von_z": 2400,
+     "bis_z": 2500,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216163.pdf"
+    },
+    {
+     "name": "Freie Überhänge",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216163.pdf"
+    },
+    {
+     "name": "Wasserfallseillänge",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216163.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216163.pdf Cutting the Line",
+    "Cutting the Line Roraima 2006 Child Ogden Synnott",
+    "Cutting the Line 5.12a A2+ Roraima desnivel",
+    "Roraima east face 2006 new route AAJ 2007",
+    "Greg Child Roraima 10 pitches"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216163.pdf",
+    "https://wspinanie.pl/2007/02/cutting-the-line-w-gujanie/"
+   ],
+   "offen": "10 Seillängen, rund 400 m. Die Quellen nennen Ostwand und Nordsporn, hier links der Skorpionwand. Stände geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_SOUTH_AMERICA_GUIANA_HIGHLANDS_MOUNT_RORAIMA_DEUTSCHE_ROUTE",
+   "name": "Deutsche Route (Venezuela)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.12",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Deutsche Route",
+     "lat": 5.136,
+     "lon": -60.77,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Deutsche Route",
+     "lat": 5.137,
+     "lon": -60.769,
+     "z": 2466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Deutsche Route",
+     "lat": 5.138,
+     "lon": -60.768,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Deutsche Route",
+     "lat": 5.139,
+     "lon": -60.767,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse nahe dem Wanderweg",
+     "von_z": 2350,
+     "bis_z": 2466,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-venezuela-mt-roraima-german-route-and-bungle-in-the-jungle/"
+    },
+    {
+     "name": "Steile Wand Mitte",
+     "von_z": 2466,
+     "bis_z": 2583,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-venezuela-mt-roraima-german-route-and-bungle-in-the-jungle/"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "von_z": 2583,
+     "bis_z": 2700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-venezuela-mt-roraima-german-route-and-bungle-in-the-jungle/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-venezuela-mt-roraima-german-route-and-bungle-in-the-jungle/ Deutsche Route",
+    "Roraima German Route 5.12 first ascent",
+    "Roraima deutsche Route Erstbegehung Venezuela Wand",
+    "Barr Nielsen Mortimer Roraima 2000",
+    "Roraima pared Venezuela via alemana"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-venezuela-mt-roraima-german-route-and-bungle-in-the-jungle/"
+   ],
+   "offen": "Nur belegt, dass sie nahe dem Wanderweg beginnt und IV 5.12 hat. Erstbegeher und Jahr unbekannt, im Dezember 2000 wiederholt. Lage und Länge geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_GUERRA_DE_LUZ_E_TREVAS",
+   "name": "Guerra de Luz e Trevas",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Eliseu Frechou, Marcio Bruno, Fernando Leal",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11a A3",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Guerra",
+     "lat": 5.235,
+     "lon": -60.73,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Guerra",
+     "lat": 5.23475,
+     "lon": -60.73075,
+     "z": 2158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Guerra",
+     "lat": 5.2345,
+     "lon": -60.7315,
+     "z": 2266,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Guerra",
+     "lat": 5.23425,
+     "lon": -60.73225,
+     "z": 2375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Guerra",
+     "lat": 5.234,
+     "lon": -60.733,
+     "z": 2483,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 5 Guerra",
+     "lat": 5.23375,
+     "lon": -60.73375,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Guerra",
+     "lat": 5.2335,
+     "lon": -60.7345,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Brüchiger bewachsener Vorbau",
+     "von_z": 2050,
+     "bis_z": 2158,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54296"
+    },
+    {
+     "name": "Wand neben dem Wasserfall",
+     "von_z": 2158,
+     "bis_z": 2266,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54296"
+    },
+    {
+     "name": "Techno-Überhänge",
+     "von_z": 2266,
+     "bis_z": 2375,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54296"
+    },
+    {
+     "name": "Quarzitwand",
+     "von_z": 2375,
+     "bis_z": 2483,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54296"
+    },
+    {
+     "name": "Scharfer Quarzit oben",
+     "von_z": 2483,
+     "bis_z": 2591,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54296"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2591,
+     "bis_z": 2700,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54296"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=54296 Guerra de Luz",
+    "Seite geöffnet https://alpinist.com/newswire/deep-in-jungle-brazilians-climb-new-tepui-route/ Guerra de Luz",
+    "Guerra de Luz e Trevas Roraima Frechou",
+    "Frechou Roraima Guyana 2010 new route",
+    "Márcio Bruno Fernando Leal Monte Roraima"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=54296",
+    "https://www.climbing.co.za/2010/02/big-new-tepui-route/"
+   ],
+   "offen": "Januar 2010, 12 Seillängen, 650 m, Start unter dem höchsten Wasserfall. Die genaue Stelle ist geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_BEHIND_THE_RAINBOW",
+   "name": "Behind the Rainbow",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Stefan Glowacz, Holger Heuber",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13d (8b)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Rainbow",
+     "lat": 5.2496,
+     "lon": -60.7378,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Rainbow",
+     "lat": 5.24863,
+     "lon": -60.738,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Rainbow",
+     "lat": 5.24767,
+     "lon": -60.7382,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Rainbow",
+     "lat": 5.2467,
+     "lon": -60.7384,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Rainbow",
+     "lat": 5.24573,
+     "lon": -60.7386,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 5 Rainbow",
+     "lat": 5.24477,
+     "lon": -60.7388,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Rainbow",
+     "lat": 5.2438,
+     "lon": -60.739,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel der Proa",
+     "von_z": 2100,
+     "bis_z": 2200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html"
+    },
+    {
+     "name": "Erste Dächer",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html"
+    },
+    {
+     "name": "Glatte Platten",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html"
+    },
+    {
+     "name": "Große Überhänge",
+     "von_z": 2400,
+     "bis_z": 2500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html"
+    },
+    {
+     "name": "Kante oben",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html"
+    },
+    {
+     "name": "Ausstieg zum Plateau",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216163.pdf Behind the Rainbow",
+    "Behind the Rainbow Roraima Glowacz Heuber",
+    "Glowacz Venezuela La Proa 16 pitches 8b",
+    "Kurt Albert Roraima 2010 attempt",
+    "Erstbegehung Roraima Tepui Behind the Rainbow"
+   ],
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/behind-the-rainbow-new-route-on-roraima-tepuis-by-glowacz-and-heuber.html",
+    "https://publications.americanalpineclub.org/articles/13201216163.pdf",
+    "https://www.glowacz.de/en/the-expeditions/venezuela/"
+   ],
+   "offen": "Dezember 2010, 16 Seillängen, bis 8b. Erster Versuch im Frühjahr 2010 mit Kurt Albert. Stände geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_RORAIMA_GREAT_NORTHERN_PROW",
+   "name": "Great Northern Prow",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "erstbegeher": "Leo Houlding, Anna Taylor, Waldo Etherington, Wilson Cutbirth, Dan Howard, Matt Pycroft, Troy Henry, Edward James",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E6 6c / 5.12+ R",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Houlding Linie",
+     "lat": 5.2498,
+     "lon": -60.7392,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Houlding Linie",
+     "lat": 5.24877,
+     "lon": -60.73928,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Houlding Linie",
+     "lat": 5.24773,
+     "lon": -60.73937,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Houlding Linie",
+     "lat": 5.2467,
+     "lon": -60.73945,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Houlding Linie",
+     "lat": 5.24567,
+     "lon": -60.73953,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 5 Houlding Linie",
+     "lat": 5.24463,
+     "lon": -60.73962,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaurand Houlding Linie",
+     "lat": 5.2436,
+     "lon": -60.7397,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nasser Sockel",
+     "von_z": 2100,
+     "bis_z": 2200,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+    },
+    {
+     "name": "Gemeinsamer Beginn",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+    },
+    {
+     "name": "Blanke Wand an der Bohrhakenleiter",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+    },
+    {
+     "name": "Riesige Dächer",
+     "von_z": 2400,
+     "bis_z": 2500,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+    },
+    {
+     "name": "Neuland links",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-great-northern-prow/ Great Northern Prow",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216163.pdf Great Northern Prow",
+    "Great Northern Prow Houlding 2019 Roraima",
+    "Anna Taylor Roraima free pitch 5.12+",
+    "Houlding Roraima E6 14 pitches"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-great-northern-prow/",
+    "https://publications.americanalpineclub.org/articles/13201216163.pdf"
+   ],
+   "offen": "24. November bis 5. Dezember 2019, 14 Seillängen, 10 davon neu, links der britischen Route. Stände geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_SOUTH_AMERICA_GUIANA_HIGHLANDS_MOUNT_RORAIMA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Rampe)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1884,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Venezuela",
+     "lat": 5.122,
+     "lon": -60.782,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rampe",
+     "lat": 5.13,
+     "lon": -60.774,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserfallrinne auf der Rampe",
+     "lat": 5.1345,
+     "lon": -60.771,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rampe",
+     "lat": 5.138,
+     "lon": -60.768,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Plateaurand",
+     "lat": 5.14,
+     "lon": -60.766,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Roraima",
+     "lat": 5.14333,
+     "lon": -60.7625,
+     "z": 2810,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald",
+     "von_z": 2000,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Bewachsene Rampe unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Unter dem Wasserfall",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Obere Rampe zur Scharte",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Über das Plateau",
+     "von_z": 2700,
+     "bis_z": 2810,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Roraima easiest route Paraitepui trek",
+    "Seite geöffnet https://summitpost.org/mountain/151790 leichtester Weg",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Roraima leichtester Weg",
+    "Roraima trek La Rampa"
+   ],
+   "quellen": [
+    "https://summitpost.org/mountain/151790",
+    "https://en.wikipedia.org/wiki/Mount_Roraima"
+   ],
+   "offen": "Gleiche Linie wie die Rampe.",
+   "gleich_wie": "ROUTE_MOUNT_RORAIMA_1884_RAMP_IM_THURN_PERKINS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_SOUTH_AMERICA_GUIANA_HIGHLANDS_MOUNT_RORAIMA_ABSTIEG",
+   "name": "Abstieg über die Rampe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1884,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Venezuela",
+     "lat": 5.122,
+     "lon": -60.782,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rampe",
+     "lat": 5.13,
+     "lon": -60.774,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserfallrinne auf der Rampe",
+     "lat": 5.1345,
+     "lon": -60.771,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rampe",
+     "lat": 5.138,
+     "lon": -60.768,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Plateaurand",
+     "lat": 5.14,
+     "lon": -60.766,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Roraima",
+     "lat": 5.14333,
+     "lon": -60.7625,
+     "z": 2810,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald",
+     "von_z": 2000,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Bewachsene Rampe unten",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Unter dem Wasserfall",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Obere Rampe zur Scharte",
+     "von_z": 2550,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    },
+    {
+     "name": "Über das Plateau",
+     "von_z": 2700,
+     "bis_z": 2810,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rsgs.org/blog/sir-everard-im-thurn-and-an-expedition-to-the-lost-world"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Roraima descent ramp trek",
+    "Seite geöffnet https://summitpost.org/mountain/151790 Abstieg",
+    "Seite geöffnet https://www.thecrag.com/en/climbing/venezuela/area/2961251814 Abstieg",
+    "Roraima bajada La Rampa"
+   ],
+   "quellen": [
+    "https://summitpost.org/mountain/151790",
+    "https://en.wikipedia.org/wiki/Mount_Roraima"
+   ],
+   "offen": "Gleiche Linie wie die Rampe.",
+   "gleich_wie": "ROUTE_MOUNT_RORAIMA_1884_RAMP_IM_THURN_PERKINS_ROUTE"
+  }
+ ]
+}

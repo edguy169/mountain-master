@@ -1501,4 +1501,4 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 214.1 Guiana Highlands (1 Ziele, 7 Einträge)
 
-- [ ] Mount Roraima (2810 m), 7, `recherche/massiv_173/OBJ_SOUTH_AMERICA_GUIANA_HIGHLANDS_MOUNT_RORAIMA.json`
+- [x] Mount Roraima (2810 m), 7, `recherche/massiv_173/OBJ_SOUTH_AMERICA_GUIANA_HIGHLANDS_MOUNT_RORAIMA.json`
