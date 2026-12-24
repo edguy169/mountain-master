@@ -32,8 +32,8 @@ public sealed partial class Bergtour
         if (bleiben && Naechte(b.G, b.Leute, energie, b.Braucht!) is > 0 and var ohne)
         {
             var g = b.G; var kraft = new double[n]; var braucht = Array.ConvertAll(b.Braucht!, x => x * Ausgeruht); double Danach(Func<int, double> dazu) { for (int i = 0; i < n; i++) kraft[i] = Math.Min(b.Leute[i].Koerper.Obergrenze, energie[i] + dazu(i)); return Naechte(g, b.Leute, kraft, braucht); }
-            var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) <= ohne) return false;
-            var u = Um(g.Feld, g.Jetzt); if (1 + Danach(i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) <= ohne) return false;
+            var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) > ohne) b.OhneBiwak = true;
+            var u = Um(g.Feld, g.Jetzt); if (1 + Danach(i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) > ohne) b.OhnePause = true; if (!b.OhneBiwak || !b.OhnePause) return false;
         }
         if ((Fernblick.Test & 32) != 0) { KlarTest = (b, wahl); return false; }
         b.Klar = wahl; return true;
@@ -51,6 +51,18 @@ public sealed partial class Bergtour
         }
         b.Klar = wahl; return true;
     }
+
+    /// <summary>Den Rückweg derselben Route plant eine ferne Gruppe erst, wenn sie ihn braucht, aber so, wie sie es beim Losgehen getan hätte: ausgeruht wie damals.</summary>
+    private void PlaneSpaeter(Berggruppe g, DateTime gut)
+    {
+        var auf = g.Auf; var leute = g.Leute.ToArray(); var kraft = leute.Select(l => l.Koerper.Energie).ToArray();
+        g.ZurueckSpaeter = () => { var jetzt = leute.Select(l => l.Koerper.Energie).ToArray(); for (int i = 0; i < jetzt.Length; i++) leute[i].Koerper.Energie = kraft[i]; try { return PlanHinunter(g, auf.Zurueck(), gut); } finally { for (int i = 0; i < jetzt.Length; i++) leute[i].Koerper.Energie = jetzt[i]; } };
+    }
+
+    // Gab es ab hier schon keinen Umweg, gibt es weiter oben auf derselben Linie am selben Tag auch keinen
+    private (Weg?, DateTime) _ohneUmweg;
+    private bool KeinUmweg(Berggruppe g) => (Fernblick.Test & 64) != 0 || Fern is not null && ReferenceEquals(_ohneUmweg.Item1, g.Auf) && _ohneUmweg.Item2 == g.Jetzt.Date;
+    private (Weg Weg, int Stelle)? SucheUmweg(Berggruppe g) { var u = Umweg!(g); if (u is null && Fern is not null) _ohneUmweg = (g.Auf, g.Jetzt.Date); return u; }
 
     /// <summary>So viel weniger Kraft könnte der Rest des Wegs höchstens kosten, wenn sie ausgeruht sind.</summary>
     private const double Ausgeruht = .7;

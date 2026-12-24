@@ -22,7 +22,7 @@ public static class Vergleich
 
     public static Spielkern Karte(string gegend) { var k = KletterHilfe.Neu(1); var b = k.Betrete(Ort.Karte(gegend) ?? throw new PruefungFaelltAus($"die Karte {gegend} liegt nur in mountain-master-maps und ist hier nicht da")); Ist.Wahr(b.Ok, "Gegend " + gegend); return k; }
 
-    public sealed class Ausgang { public bool Oben; public int Tote, Schwer, Frost; public double Stunden; public Bergtour Tour = null!; public int Ereignisse; }
+    public sealed class Ausgang { public bool Oben; public int Tote, Schwer, Frost; public double Stunden; public Bergtour Tour = null!; public int Ereignisse; public double Ms; }
 
     /// <summary>Eine Tour mit diesen Leuten in der gebauten Welt eines Kerns, nah oder fern. Die Leute werden aus der Nummer gewürfelt, also sind es beide Male dieselben.</summary>
     public static Bergtour Beginne(Spielkern k, Spielkern haupt, Fall t, int nr, int leute = 2)
@@ -124,19 +124,20 @@ public static class Vergleich
     {
         using var haupt = KletterHilfe.Neu(1); var uhr = Stopwatch.StartNew(); var roh = Directory.GetFiles(ordner, "*" + Blattdatei.Endung).OrderBy(f => f, StringComparer.Ordinal).Select(File.ReadAllBytes).ToArray(); double lesen = uhr.Elapsed.TotalMilliseconds; uhr.Restart(); var blaetter = roh.Select(Blattdatei.Lies).ToArray(); double aufmachen = uhr.Elapsed.TotalMilliseconds; uhr.Restart(); foreach (var b in blaetter) _ = b.Gelaende; aus.WriteLine($"{blaetter.Length} Blätter: lesen {lesen:0} ms, auspacken {aufmachen:0} ms, Gelände {uhr.Elapsed.TotalMilliseconds:0} ms");
         uhr.Restart(); var kerne = blaetter.Select(b => { try { return FuerBlatt(haupt, b, 1975, 77); } catch (System.Reflection.TargetInvocationException e) { aus.WriteLine("  " + e.InnerException!.Message); return null!; } }).ToArray(); blaetter = blaetter.Where((_, i) => kerne[i] is not null).ToArray(); kerne = kerne.Where(k => k is not null).ToArray(); aus.WriteLine($"Welten bauen {uhr.Elapsed.TotalMilliseconds:0} ms");
+        var letzte = new List<Ausgang>();
         for (int runde = 0; runde < runden; runde++)
         {
             var w = new Zufall("woche" + (Environment.GetEnvironmentVariable("MM_ZWEIMAL") is null ? runde : runde / 2)); var plan = Enumerable.Range(0, zahl).Select(i => { while (true) { int b = (int)w.RandRange(blaetter.Length); var rs = blaetter[b].Routen.Where(r => r.Felder.Length > 3 && !r.Versuch && r.Hoehenmeter < 2500).ToArray(); if (rs.Length == 0) continue; var r = rs[(int)w.RandRange(rs.Length)]; double hoch = r.Felder.Max(f => kerne[b].Gelaende!.Z[f]); if (hoch > 6500) continue; return (B: b, R: kerne[b].Gelaende!.Route(r.Id)!, Leute: Leute(haupt, r, hoch, i + runde * zahl, w, 1975), Tag: new DateOnly(1975, 7, 1).AddDays(7 * runde + (int)w.RandRange(7))); } }).OrderBy(x => x.Tag).ToArray();
             var alle = new Ausgang[zahl]; double Lauf(int faeden)
             {
                 var u = Stopwatch.StartNew(); System.Threading.Tasks.Parallel.ForEach(System.Collections.Concurrent.Partitioner.Create(Enumerable.Range(0, zahl).GroupBy(i => plan[i].B).OrderByDescending(g => g.Count()).ToArray(), true), new System.Threading.Tasks.ParallelOptions { MaxDegreeOfParallelism = faeden }, g =>
-                { foreach (int i in g) { var x = plan[i]; var k = kerne[x.B]; var t = BeginneFern(k, x.Leute, x.R, x.Tag, Zielgewicht.Gross, new Zufall(x.Leute[0].Nummer)); t.Laufe(); alle[i] = Werte(t); alle[i].Tour = null!; BeendeFern(k, x.Leute); } });
+                { foreach (int i in g) { long t0 = Stopwatch.GetTimestamp(); var x = plan[i]; var k = kerne[x.B]; var t = BeginneFern(k, x.Leute, x.R, x.Tag, Zielgewicht.Gross, new Zufall(x.Leute[0].Nummer)); t.Laufe(); alle[i] = Werte(t); alle[i].Tour = null!; BeendeFern(k, x.Leute); alle[i].Ms = Stopwatch.GetElapsedTime(t0).TotalMilliseconds; } });
                 return u.Elapsed.TotalMilliseconds;
             }
-            int faeden = int.Parse(Environment.GetEnvironmentVariable("MM_FAEDEN") ?? Environment.ProcessorCount.ToString()); var p0 = GC.GetTotalPauseDuration(); int g0 = GC.CollectionCount(0), g1 = GC.CollectionCount(1), g2 = GC.CollectionCount(2); long a0 = GC.GetTotalAllocatedBytes(); double ms = Lauf(faeden); string gc = $"Speicher {(GC.GetTotalAllocatedBytes() - a0) / 1024 / zahl} KB je Tour, aufgeräumt {GC.CollectionCount(0) - g0}/{GC.CollectionCount(1) - g1}/{GC.CollectionCount(2) - g2} mal {(GC.GetTotalPauseDuration() - p0).TotalMilliseconds:0} ms, mitgenommen {GC.GetGCMemoryInfo(GCKind.Any).PromotedBytes / 1e6:0} MB, belegt {GC.GetTotalMemory(true) / 1e6:0} MB"; var l = alle.ToList(); uhr.Reset();
+            int faeden = int.Parse(Environment.GetEnvironmentVariable("MM_FAEDEN") ?? Environment.ProcessorCount.ToString()); var p0 = GC.GetTotalPauseDuration(); int g0 = GC.CollectionCount(0), g1 = GC.CollectionCount(1), g2 = GC.CollectionCount(2); long a0 = GC.GetTotalAllocatedBytes(); double ms = Lauf(faeden); string gc = $"Speicher {(GC.GetTotalAllocatedBytes() - a0) / 1024 / zahl} KB je Tour, aufgeräumt {GC.CollectionCount(0) - g0}/{GC.CollectionCount(1) - g1}/{GC.CollectionCount(2) - g2} mal {(GC.GetTotalPauseDuration() - p0).TotalMilliseconds:0} ms, mitgenommen {GC.GetGCMemoryInfo(GCKind.Any).PromotedBytes / 1e6:0} MB, belegt {GC.GetTotalMemory(true) / 1e6:0} MB"; var l = alle.ToList(); letzte = l; uhr.Reset();
             aus.WriteLine($"Woche {runde + 1}: {zahl} Touren in {ms:0} ms mit {faeden} Fäden ({gc}); oben {l.Count(x => x.Oben)}, Tote {l.Sum(x => x.Tote)}, schwer {l.Sum(x => x.Schwer)}, im Schnitt {l.Average(x => x.Stunden):0.0} h");
         }
-        if (Environment.GetEnvironmentVariable("MM_WARTE") is { } warte) { GC.Collect(); Thread.Sleep(int.Parse(warte) * 1000); GC.KeepAlive(kerne); }
+        aus.WriteLine(string.Join("\n", letzte.OrderByDescending(x => x.Ms).Select((x, i) => (x, i)).Where(x => x.i < 12 || x.i % 25 == 0).Select(x => $"   {x.i,3}: {x.x.Ms:0.00} ms, {x.x.Stunden:0} h, oben {x.x.Oben}"))); if (Environment.GetEnvironmentVariable("MM_WARTE") is { } warte) { GC.Collect(); Thread.Sleep(int.Parse(warte) * 1000); GC.KeepAlive(kerne); }
     }
 
     public static void Zeige(string nur, int zahl, TextWriter aus)

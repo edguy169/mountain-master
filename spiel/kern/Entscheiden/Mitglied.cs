@@ -56,6 +56,8 @@ public sealed class Mitglied
     public static Mitglied Von(Geher g, Eigenschaften alle, WeltAmBerg? welt = null) => new(g, Wesenszuege.Von(g.Wer, alle)) { Blick = Blick.Von(g.Wer, alle), Karte = welt?.Karte(g.Wer.Nummer) };
 
     /// <summary>Wie es ihm in diesem Moment geht, so geht er in die Entscheidung.</summary>
+    /// <summary>Auf diesem Weg kennt er schon alles bis vor diese Stelle. Was man weiß, vergisst man auf einer Tour nicht.</summary>
+    internal (Weg? Weg, int Bis) Kennt;
     public Person Jetzt(DateTime jetzt) => Person.Von(Koerper, Wesen, Gemuet, Vertraut, Mag, jetzt);
 
     /// <summary>Er kommt nicht mehr von der Stelle, auch nicht nach einer Pause.</summary>

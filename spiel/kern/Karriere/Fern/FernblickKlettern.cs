@@ -188,7 +188,7 @@ public sealed partial class Fernblick
         public double Alles => Stein * Lawine * Serac * Spalte * Wechte * Blitz;
     }
 
-    private void Drohen(Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, double stunden, bool aus, int amSeil, Gangart gang, int vorn, double hinueber, ReadOnlySpan<Spurstand> spur, out Heil v, out Heil a)
+    private void Drohen(Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, double stunden, bool aus, int amSeil, Gangart gang, int vorn, double hinueber, ReadOnlySpan<Spurstand> spur, out Heil v, out Heil a, bool grob = false)
     {
         v = Heil.Ganz; a = Heil.Ganz; if (m.Droht == 0) return; int n = k.Length, tagNr = Wetter.TagNr(tag); double ab = uhr, wirft = aus ? _stein.Schwer + _stein.Leicht * _gr.SteinLeichtFaellt : 0, L = m.St.LaengeM; bool wissen = true; for (int i = 0; i < n; i++) wissen &= k[i].M.Karte is not null; Drohlage? d = null;
         for (int g = 0; g < m.N; g++)
@@ -203,7 +203,7 @@ public sealed partial class Fernblick
             bool spurGut = spur.Length > 0 && spur[g] == Spurstand.Gut;
             for (double t = ab; ;)
             {
-                double voll = Math.Floor(t + 1e-9), ende = Math.Min(bis, voll + 1), dt = ende - t; int dz = (int)Math.Floor(voll / 24), hier = (int)voll - dz * 24; var heute = dz == 0 ? tag : tag.AddDays(dz); if (d is null || d.Stunde != (tagNr + dz) * 24 + hier) d = Drohung(m, tagNr + dz, heute, hier);
+                double voll = Math.Floor((grob ? (t + bis) / 2 : t) + 1e-9), ende = grob ? bis : Math.Min(bis, voll + 1), dt = ende - t; int dz = (int)Math.Floor(voll / 24), hier = (int)voll - dz * 24; var heute = dz == 0 ? tag : tag.AddDays(dz); if (d is null || d.Stunde != (tagNr + dz) * 24 + hier) d = Drohung(m, tagNr + dz, heute, hier);
                 ref var e = ref Echt(m, d, g, heute, tagNr + dz, hier); if (wechteFeld) { schlecht = _v.Um(f, tag, t).SchlechteSicht; wechteDa = false; if (wissen && (e.Wechte > 0 || e.WechteMittel > 0 || e.WechteGross > 0)) for (int i = 0; i < n && !wechteDa; i++) wechteDa = _gef.SiehtWechte(k[i].G, f, tag, schlecht); }
                 double lt = _g.LawinenWand[f] != 0 ? _lawTotWand : _lawTot, la = law ? e.Lawine * dt : 0, sp = 0, spT = 0, spA = 0, spAT = 0, we = 0, weA = 0;
                 if (t == ab)
@@ -242,13 +242,13 @@ public sealed partial class Fernblick
     }
 
     private readonly Dictionary<int, Form> _plaetze = new();
-    /// <summary>Wie <see cref="Vorausschau.Bleiben"/>: was ihnen droht, wenn sie so lange hierbleiben, alle drei Stunden neu nachgesehen.</summary>
+    /// <summary>Wie <see cref="Vorausschau.Bleiben"/>: was ihnen droht, wenn sie so lange hierbleiben, alle drei Stunden neu nachgesehen und dazwischen gleich angenommen.</summary>
     internal double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)
     {
         int n = leute.Count; var heil = new double[n]; if (_droht[feld] == 0) return heil; Array.Fill(heil, 1);
         if (!_plaetze.TryGetValue(feld, out var m)) { var st = new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, .01, 0) }, LaengeM = .01, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }; _plaetze[feld] = m = new Form { Von = this, St = st, N = 1, Feld = new[] { feld }, Laenge = new[] { .01 }, Hoch = new double[1], HVon = _g.Z[feld], HBis = _g.Z[feld], Droht = _droht[feld] }; }
         var k = new Kopf[n]; for (int i = 0; i < n; i++) k[i] = Lies(leute[i]);
-        for (double t = 0; t < stunden - 1e-9; t += 3) { var (tag, uhr) = Vorausschau.Zeit(wann.AddHours(t + Math.Min(1.5, (stunden - t) / 2))); Drohen(k, m, Array.Empty<Feldlage>(), tag, uhr, Math.Min(3, stunden - t), false, 1, Gangart.Normal, 0, 1, default, out var v, out var a); for (int i = 0; i < n; i++) heil[i] *= i == 0 ? v.Alles : a.Alles; }
+        for (double t = 0; t < stunden - 1e-9; t += 3) { var (tag, uhr) = Vorausschau.Zeit(wann.AddHours(t + Math.Min(1.5, (stunden - t) / 2))); Drohen(k, m, Array.Empty<Feldlage>(), tag, uhr, Math.Min(3, stunden - t), false, 1, Gangart.Normal, 0, 1, default, out var v, out var a, true); for (int i = 0; i < n; i++) heil[i] *= i == 0 ? v.Alles : a.Alles; }
         for (int i = 0; i < n; i++) heil[i] = 1 - heil[i]; return heil;
     }
 

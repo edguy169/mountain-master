@@ -16,7 +16,7 @@ public sealed partial class Bergtour
         public required Berggruppe G; public required List<Mitglied> Leute; public required Lagenart Lage;
         public readonly List<Wahl> Wahlen = new(); public readonly List<Moeglichkeit[]> Je = new();       // je Wahl, je Person
         public required Person[] Personen; public required double[] Grenzen; public Dictionary<Technik, Stueckblick[]> Blicke = new(); public List<Mitglied[]> Seile = new();
-        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht;
+        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public bool OhneBiwak, OhnePause;
         public IReadOnlyList<IReadOnlyList<Moeglichkeit>> JePerson() { var r = new IReadOnlyList<Moeglichkeit>[Leute.Count]; for (int i = 0; i < r.Length; i++) r[i] = Je.Select(x => x[i]).ToArray(); return r; }
     }
 
@@ -160,8 +160,8 @@ public sealed partial class Bergtour
         var vorhersage = _welt.Vorhersage.Fuer(_welt.Zone, DateOnly.FromDateTime(jetzt), 5, Wetterquelle.NurHimmel, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
         bool Gut(DateTime t) { int d = DateOnly.FromDateTime(t).DayNumber - DateOnly.FromDateTime(jetzt).DayNumber; return d < vorhersage.Length && vorhersage[d] == Phase.Gut; }
         double[] NachNacht(double stunden) => leute.Select((l, i) => Math.Min(l.Koerper.Obergrenze, energie[i] + NachtBringt(g, leute, i) * Math.Min(1, stunden / 8))).ToArray();
-        if (dunkelt || min < 45 || ueblich is null || lage == Lagenart.Koerper || schlecht && jetzt.Hour >= 15) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Biwak, h, NachNacht(h), !schlecht && Gut(hell) || schlecht && Gut(hell), new Wahl(Was.Biwak, Technik.Ueblich, h)); }
-        if (!nacht && min < 45 && ueblich is not null)
+        if (!b.OhneBiwak && (dunkelt || min < 45 || ueblich is null || lage == Lagenart.Koerper || schlecht && jetzt.Hour >= 15)) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Biwak, h, NachNacht(h), !schlecht && Gut(hell) || schlecht && Gut(hell), new Wahl(Was.Biwak, Technik.Ueblich, h)); }
+        if (!b.OhnePause && !nacht && min < 45 && ueblich is not null)
         {
             var (d, h) = Vorausschau.Zeit(jetzt); var u = Umgebung.Aus(_welt.Wetter, _welt.Zone, _g.Z[g.Feld], d, h); Bleiben(Was.Pause, 1, leute.Select((l, i) => Math.Min(l.Koerper.Obergrenze, energie[i] + _k.PauseBringt(l.Koerper, 1, u, l.Koerper.Flasche))).ToArray(), false, new Wahl(Was.Pause, Technik.Ueblich, 1));
         }
@@ -175,7 +175,7 @@ public sealed partial class Bergtour
 
         Sackgasse(b, ueblich is not null || haken is not null);
         // 4 außen herum und Sauerstoff, beides erst, wenn sich jemand sonst mit nichts wohlfühlt
-        if (!g.Abwaerts && !sucht && Umweg is not null && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => !b.Je[w][i].ZumZiel || E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))) && Umweg(g) is { } um && Blick(b, Technik.Ueblich, jetzt, um.Weg, um.Stelle, false) is { } ux)
+        if (!g.Abwaerts && !sucht && Umweg is not null && !KeinUmweg(g) && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => !b.Je[w][i].ZumZiel || E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))) && SucheUmweg(g) is { } um && Blick(b, Technik.Ueblich, jetzt, um.Weg, um.Stelle, false) is { } ux)
             Weiter(Was.Umweg, Technik.Ueblich, ux, new Wahl(Was.Umweg, Technik.Ueblich, 0, um), anders: PlanHinauf(g, um.Weg, g.Gut));
         // Oben genauso: Kennen sie einen leichteren Weg hinunter als den geplanten, können sie den nehmen (P170, Abstieg)
         if (g.Abwaerts && g.Stelle == 0 && !g.Umgekehrt && !g.NurHinunter && AndereWegeHinunter is not null && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))))

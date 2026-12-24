@@ -168,9 +168,9 @@ public sealed partial class Fernblick
             sieh(genau, ich, $"{technik} {(abwaerts ? "ab" : "auf")} Wert {st.Wert} {w:dd.MM. HH:mm} n {seil.Count} lauf {(neu ? lauf!.Verfehlt : null)}"); return genau;
         }
         if (neu) return Rechne(seil, k, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
-        var m = Von(st); long fach = (wann.Ticks - DateTime.UnixEpoch.Ticks) / (2 * TimeSpan.TicksPerHour); h = Mal(Mal(h, fach), Wissen(k, m));
+        var m = Von(st); long fach = (wann.Ticks - DateTime.UnixEpoch.Ticks) / (2 * TimeSpan.TicksPerHour); h = Mal(h, fach); var mitte = DateTime.UnixEpoch.AddTicks((fach * 2 + 1) * TimeSpan.TicksPerHour);
         for (int i = 0; i < m.Merk.Length; i++) if (m.Merk[i].Kennung == h && m.Merk[i].Epoche == _epoche) return m.Merk[i].Blick;
-        var b = Rechne(seil, k, st, technik, DateTime.UnixEpoch.AddTicks((fach * 2 + 1) * TimeSpan.TicksPerHour), abwaerts, null, nachziehen, neuland); m.Merk[m.MerkStelle] = (h, _epoche, b); m.MerkStelle = (m.MerkStelle + 1) % m.Merk.Length; return b;
+        var b = Rechne(seil, k, st, technik, mitte, abwaerts, null, nachziehen, neuland); m.Merk[m.MerkStelle] = (h, _epoche, b); m.MerkStelle = (m.MerkStelle + 1) % m.Merk.Length; return b;
     }
 
     /// <summary>Wie <see cref="Vorausschau.Strecke"/>. Beim Planen zählen nur Zeit und Kraft, was von außen droht, wird gar nicht erst gerechnet.</summary>
@@ -204,17 +204,10 @@ public sealed partial class Fernblick
         return new Stueckblick(technik, von, i, stunden, an, heil, 1 - sturz, 1 - draussen, energie, summe, _vor.Erwartet(feld, jetzt, an, _vor.MerktStunden(seil)), _vor.Lage(feld, an).Dunkel && (warHell || an.Date == jetzt.Date && _vor.Lage(feld, jetzt).Dunkel), haken, gleich);
     }
 
-    /// <summary>Was sie zusammen von den Gefahren dieses Stücks wissen, als Zahl. Ändert es sich, wird neu geschätzt, deshalb muss sonst nichts vergessen werden, wenn jemand etwas Neues sieht.</summary>
-    private int Wissen(Kopf[] k, Form m)
-    {
-        if (m.Droht == 0) return 0; for (int i = 0; i < k.Length; i++) if (k[i].M.Karte is null) return 0; int h = 1;
-        foreach (int f in m.Feld) { if (_droht[f] == 0) continue; var u = Gefahrenart.Alle; bool eine = false; for (int i = 0; i < k.Length; i++) { byte r = k[i].M.Karte!.Roh(f); if (Welt.Wissen.Gefahr(r) == 0) continue; eine = true; u &= Welt.Wissen.Uebersehen(r); } h = h * 31 + (eine ? (int)u + 1 : 0); }
-        return h;
-    }
     private double _hakenZahl = -1;
-    /// <summary>Statt alles zu vergessen: Neu geschätzt wird nur, wo jemand etwas anderes weiß als vorher, und bei neuen Haken.</summary>
+    /// <summary>Jemand weiß mehr über den Berg: Alles wird neu geschätzt, wie beim Spieler. Was wo steckt, nur wenn Haken dazukamen.</summary>
     internal static int Test = int.Parse(Environment.GetEnvironmentVariable("MM_TEST") ?? "0");
-    internal void NeuesWissen(double haken) { if ((Test & 8) != 0) { Vergiss(); NeueHaken(); return; } if (haken != _hakenZahl) { _hakenZahl = haken; NeueHaken(); } }
+    internal void NeuesWissen(double haken) { _epoche++; if (haken != _hakenZahl) { _hakenZahl = haken; NeueHaken(); } }
 
     /// <summary>Was beim Klettern selbst herauskommt, je Person.</summary>
     private sealed class Klettern

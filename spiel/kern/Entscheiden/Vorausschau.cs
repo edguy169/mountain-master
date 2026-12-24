@@ -304,10 +304,12 @@ public sealed class Vorausschau
         if (m.Karte is not { } k || ab >= weg.Stellen.Count) return false;
         bool neu = false;
         int hier = weg.Stellen[ab].FeldVon; FesterWurf? w = null; bool frei = !Lage(hier, jetzt).SchlechteSicht; var r = U.Welt.Regeln; double erkennt = r.Erkennt(m.Koerper.Koennen(Faehigkeit.Risiko));
-        for (int i = ab; i < bis && i < weg.Stellen.Count; i++)
+        int schon = ReferenceEquals(m.Kennt.Weg, weg) ? m.Kennt.Bis : 0; bool luecke = false; if (schon < ab) schon = ab;
+        for (int i = schon; i < bis && i < weg.Stellen.Count; i++)
+        {
             foreach (var x in weg.Stellen[i].Glieder)
             {
-                int f = x.Feld; if (k.Gefahr(f) != Wissensstufe.Grau && k.Schwierigkeit(f) >= Wissensstufe.ZiemlichSicher) continue;
+                int f = x.Feld; if (k.Gefahr(f) != Wissensstufe.Grau && k.Schwierigkeit(f) >= Wissensstufe.ZiemlichSicher) continue; luecke = true;
                 double dx = _g.X[f] - _g.X[hier], dy = _g.Y[f] - _g.Y[hier], dz = _g.Z[f] - _g.Z[hier]; bool nah = dx * dx + dy * dy + dz * dz <= Lernen.Nah * Lernen.Nah;
                 if (!nah && !frei) continue;
                 w ??= new FesterWurf($"umsehen|{k.Kennung}|{_g.WurfNr(hier)}|{Wetter.TagNr(DateOnly.FromDateTime(jetzt))}");
@@ -317,6 +319,9 @@ public sealed class Vorausschau
                 if (_g.StufeSerac[f] > 0 && w.Value[2 * n + nr] >= chance) u |= Gefahrenart.Serac;
                 k.Lerne(f, Wissen.Packe(nah ? 2 : 1, nah ? 2 : 1, nah, u)); neu = true;
             }
+            if (!luecke) schon = i + 1;
+        }
+        m.Kennt = (weg, schon);
         return neu;
     }
 }

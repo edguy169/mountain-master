@@ -109,7 +109,10 @@ public sealed class Berggruppe
     /// <summary>Haken, die sie bisher stecken ließen.</summary>
     public double Haken { get; internal set; }
     internal double[] NachtBringt = Array.Empty<double>(); internal int NachtFuer = -1; internal Weg? NachtWeg;
-    internal Streckenplan? PlanAuf, PlanAb, PlanZurueck;
+    internal Streckenplan? PlanAuf, PlanAb;
+    /// <summary>Den Rückweg planen ferne Gruppen erst, wenn es darauf ankommt (WM-E).</summary>
+    internal Streckenplan? PlanZurueck { get { if (_planZurueck is null && ZurueckSpaeter is { } s) { ZurueckSpaeter = null; _planZurueck = s(); } return _planZurueck; } set { _planZurueck = value; ZurueckSpaeter = null; } }
+    private Streckenplan? _planZurueck; internal Func<Streckenplan>? ZurueckSpaeter;
 
     /// <summary>Ist das der Gipfelgang einer Expedition? Dann nehmen die ihre Flasche, die es so geplant haben.</summary>
     public bool Gipfeltag { get; init; }
@@ -128,6 +131,7 @@ public sealed class Berggruppe
     /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>
     public Kern.Notfall.Suche? Suche { get; internal set; }
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
+    internal (int Gruppen, DateTime Ab) VermisstStand;           // nur auf fernen Touren gemerkt
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>
