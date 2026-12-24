@@ -48,7 +48,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Nordwand (`ROUTE_BLUEEMLISALPHORN_NORTH_FACE`)
 - [x] Doldenhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_DOLDENHORN.json`
   - Ostgrat vom Fründenjoch (`ROUTE_DOLDENHORN_EAST_RIDGE`)
-- [ ] Altels, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALTELS.json`
+- [x] Altels, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALTELS.json`
   - Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat) (`ROUTE_ALTELS_SOUTHEAST_RIDGE_FROM_BALMHORN`)
 - [ ] Rinderhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_RINDERHORN.json`
   - Ostgrat vom Zackenpass (`ROUTE_RINDERHORN_EAST_RIDGE`)

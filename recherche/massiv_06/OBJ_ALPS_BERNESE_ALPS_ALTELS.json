@@ -194,8 +194,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS (AD) von der Balmhornhütte über den Wildelsiggrat, ZS- (AD-) von Schwarenbach über den Zackengrat (SummitPost, Bergwelten ZS)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -372,18 +372,21 @@
     "https://summitpost.org/altels-3629m/362615",
     "https://www.bergwelten.com/t/b/35353",
     "https://summitpost.org/balmhorn/151467",
-    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/balmhorn-126/alpinism/southwest-ridge-zackengrat-47"
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/balmhorn-126/alpinism/southwest-ridge-zackengrat-47",
+    "https://www.sac-cas.ch/de/die-alpen/balmhorn-gitzigrat-altels-6619/"
    ],
-   "offen": "Jahr und Erstbegeher der Überschreitung fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930) war gewürfelt. SummitPost nennt die Linie Balmhornhütte, Wildelsiggrat, Balmhorn, Südostgrat zum Altels (ZS), Bergwelten spricht vom Übergang über den Firngrat und Felsen bei Punkt 3528 zum Südwestgrat des Altels (6 bis 7 Stunden bis zum Balmhorn, 1 bis 2 Stunden zum Altels, Abstieg 3 bis 4 Stunden). Südostgrat und Südwestgrat sind zwei Namen für dieselbe Linie, die Quellen widersprechen sich. Der Weg steigt zwischen den Gipfeln ab (runter vom Balmhorn in den Sattel), die Höhe des Sattels (3470 m) nennt keine Quelle und ist aus dem Höhengitter geschätzt (dort 3457 m). Punkt 3528 und 3008 und 3402 stehen bei Bergwelten. Die Strecke bis zum Balmhorn ist die des Wildelsiggrats (siehe Balmhorn). Abstieg über die Nordwestflanke des Altels (SAC, Bergwelten). vor_1963 ist offen, eine Quelle für die Zeit vor 1963 fehlt. Rang und frei bleiben leer.",
+   "offen": "Jahr und Erstbegeher der Überschreitung fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930) war gewürfelt. SummitPost nennt die Linie Balmhornhütte, Wildelsiggrat, Balmhorn, Südostgrat zum Altels (ZS), Bergwelten spricht vom Übergang über den Firngrat und Felsen bei Punkt 3528 zum Südwestgrat des Altels (6 bis 7 Stunden bis zum Balmhorn, 1 bis 2 Stunden zum Altels, Abstieg 3 bis 4 Stunden). Südostgrat und Südwestgrat sind zwei Namen für dieselbe Linie, die Quellen widersprechen sich. Der Weg steigt zwischen den Gipfeln ab (runter vom Balmhorn in den Sattel), die Höhe des Sattels (3470 m) nennt keine Quelle und ist aus dem Höhengitter geschätzt (dort 3457 m). Punkt 3528 und 3008 und 3402 stehen bei Bergwelten. Die Strecke bis zum Balmhorn ist die des Wildelsiggrats (siehe Balmhorn). Abstieg über die Nordwestflanke des Altels (SAC, Bergwelten). Nachtrag 1963. vor_1963 true, weil ein Aufsatz in Die Alpen von 1952 die Überschreitung zum Altels als eine der schönsten kombinierten Touren der Gegend nennt. Jahr und Begeher bleiben offen.",
    "gesucht": [
     "Altels Südostgrat Balmhorn Überschreitung Altels Balmhorn traverse ridge",
     "Altels Nordgrat Gasterntal Balmhornhütte Altelsgletscher Tour Hochtour Erstbegehung",
     "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
     "Abruf https://summitpost.org/altels-3629m/362615",
     "Abruf https://www.bergwelten.com/t/b/35353",
-    "Abruf https://summitpost.org/balmhorn/151467"
+    "Abruf https://summitpost.org/balmhorn/151467",
+    "Balmhorn Altels Überschreitung Gratübergang Wildelsiggrat Erstbegehung Jahr erstmals",
+    "Altels Balmhorn Überschreitung 19. Jahrhundert erste Gratüberschreitung Balmhorn–Altels Jahrbuch SAC Erstbegehung Verbindungsgrat"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_ALTELS_NORTH_RIDGE_FROM_GASTERETAL",
