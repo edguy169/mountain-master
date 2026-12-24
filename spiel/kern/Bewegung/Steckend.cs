@@ -214,13 +214,13 @@ public sealed class Steckend
 
     // ---- Nachschlagen --------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Was in diesem Feld steckt. Führen mehrere Routen hindurch, zählt die, in der am meisten steckt.</summary>
+    /// <summary>Was in diesem Feld steckt. Führen mehrere Routen hindurch, zählt die, in der am meisten steckt. Eine Route, die es offiziell erst später gibt, zählt, sobald im Spiel jemand dort war.</summary>
     public Steckfeld An(int feld)
     {
         lock (_schloss)
         {
             Steckfeld b = default;
-            foreach (int nr in _g.RoutenAmFeld(feld)) if (_g.Routen[nr] is { GleichWie: null, OhneLinie: false } r && r.Jahr <= Jahr && r.Felder.Length > 1) Besser(Felder(Hole(r)));
+            foreach (int nr in _g.RoutenAmFeld(feld)) if (_g.Routen[nr] is { GleichWie: null, OhneLinie: false } r && r.Felder.Length > 1 && (r.Jahr <= Jahr || _linien.TryGetValue(r.Id, out var eigen) && eigen.Dazu.Count > 0)) Besser(Felder(Hole(r)));
             if (_neueAmFeld.TryGetValue(feld, out var neue)) foreach (var l in neue) Besser(Felder(l));
             return b;
             void Besser(Dictionary<int, Steckfeld> d) { if (d.TryGetValue(feld, out var x) && (b.Plaetze == 0 || (double)x.Gut / x.Plaetze > (double)b.Gut / b.Plaetze || x.Gut * b.Plaetze == b.Gut * x.Plaetze && x.Alt * b.Plaetze > b.Alt * x.Plaetze)) b = x; }
@@ -259,7 +259,7 @@ public sealed class Steckend
         lock (_schloss)
         {
             Linie l;
-            if (_g.Route(id) is { } r) { if (haken + bohrhaken + sicherung <= 0) return; l = Hole(r); }
+            if ((_g.Route(id) is { GleichWie: { } wie } ? _g.Route(wie) ?? _g.Route(id) : _g.Route(id)) is { } r) { if (haken + bohrhaken + sicherung <= 0) return; l = Hole(r); }
             else
             {
                 if (!_linien.TryGetValue(id, out l!)) l = _linien[id] = new Linie { Id = id };
@@ -280,6 +280,7 @@ public sealed class Steckend
 
     // ---- Spielstand ----------------------------------------------------------------------------------------------------------------------
 
+    // Nichts wird gerundet, sonst zählt nach dem Laden ein Haken mehr oder weniger
     public JsonObject Speichern()
     {
         lock (_schloss)
@@ -288,8 +289,8 @@ public sealed class Steckend
             foreach (var l in _linien.Values.OrderBy(l => l.Id, StringComparer.Ordinal))
             {
                 if (l.Dazu.Count == 0) continue;
-                linien[l.Id] = new JsonArray(l.Dazu.Select(d => (JsonNode?)(d.Value.Sicherung > 0 ? new JsonArray(d.Key, Math.Round(d.Value.Haken, 3), Math.Round(d.Value.Bohrhaken, 3), Math.Round(d.Value.Sicherung, 3)) : new JsonArray(d.Key, Math.Round(d.Value.Haken, 3), Math.Round(d.Value.Bohrhaken, 3)))).ToArray());
-                if (l.Route is null) neu[l.Id] = new JsonArray(l.Glieder.Select(g => (JsonNode?)(l.Frei.Contains(g.Feld) ? new JsonArray(g.Feld, Math.Round(g.LaengeM, 2), 1) : new JsonArray(g.Feld, Math.Round(g.LaengeM, 2)))).ToArray());
+                linien[l.Id] = new JsonArray(l.Dazu.Select(d => (JsonNode?)(d.Value.Sicherung > 0 ? new JsonArray(d.Key, d.Value.Haken, d.Value.Bohrhaken, d.Value.Sicherung) : new JsonArray(d.Key, d.Value.Haken, d.Value.Bohrhaken))).ToArray());
+                if (l.Route is null) neu[l.Id] = new JsonArray(l.Glieder.Select(g => (JsonNode?)(l.Frei.Contains(g.Feld) ? new JsonArray(g.Feld, g.LaengeM, 1) : new JsonArray(g.Feld, g.LaengeM))).ToArray());
             }
             return new JsonObject { ["seit"] = Seit, ["linien"] = linien, ["neu"] = neu };
         }

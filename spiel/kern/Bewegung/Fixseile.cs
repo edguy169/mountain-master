@@ -100,8 +100,8 @@ public sealed class Fixseile
 
     /// <summary>Ein Schaden, etwa durch einen Stein.</summary>
     public void Beschaedige(Fixseilstueck s, bool sichtbar) { if (s.Zustand < Geraetezustand.Kaputt) s.Zustand++; s.SchadenSichtbar = sichtbar; }
-    /// <summary>Ausgebessert ist es wieder gut.</summary>
-    public void BessereAus(Stelle st) { foreach (var g in st.Glieder) if (_amFeld.TryGetValue(g.Feld, out var s)) foreach (int i in s) _stuecke[i].Zustand = Geraetezustand.Gut; }
+    /// <summary>Ausgebessert ist es an diesem Tag wieder gut. Die Wochen bis dahin sind damit abgegolten und werden nicht später nachgeholt.</summary>
+    public void BessereAus(Stelle st, DateOnly tag) { foreach (var s in An(st, tag)) { s.Zustand = Geraetezustand.Gut; s.SchadenSichtbar = false; } }
 
     /// <summary>
     /// Bemerkt er den Schaden (P99)? Sichtbares sieht jeder, der daran geht, je nach Risikoeinschätzung. Versteckte Schäden findet nur, wer gezielt prüft. Einmal je Kletterer, Stück und Tag.

@@ -164,4 +164,47 @@ public static class FixTests
         }
         Ist.Wahr(da > 10, "genug Stellen");
     }
+
+    [Pruefung]
+    public static void B1_Eigene_Haken_auf_Routen_die_es_noch_nicht_gibt()
+    {
+        foreach (var (gegend, jahr) in new[] { (Ort.Yosemite, 1963), (Ort.Yosemite, 1975), (Ort.Eiger, 1963), (Ort.Eiger, 1975) })
+        {
+            int routen = 0; var g0 = Probenhilfe.Gelaende(gegend);
+            foreach (var r in g0.Routen)
+            {
+                if (r.OhneLinie || r.Felder.Length < 2) continue;
+                var u = BewegungHilfe.Unterwegs(gegend, jahr); var g = u.Rechnung.G; var stecken = u.Rechnung.Stecken!; var weg = Weg.Auf(g, g.Route(r.Id)!, u.Regeln);
+                if (weg.Stellen.FirstOrDefault(x => x.Klettern && x.Glieder.Any(y => stecken.MitHaken(y.Feld) && u.Rechnung.Risse(y.Feld) != 4)) is not { } st) continue;
+                routen++; var felder = weg.Stellen.SelectMany(x => x.Glieder).Select(x => x.Feld).Distinct().ToArray(); int Gut() => felder.Sum(f => stecken.An(f).Gut); int plaetze = stecken.Plaetze(g.Route(r.Id)!, jahr).Count(x => !x.Glatt && !x.Sicherung);
+                if (plaetze == 0) continue;
+                stecken.Setzt(st, 500, 0); Ist.Wahr(felder.Any(f => stecken.An(f) is { Gut: > 0, Bohrhaken: false }), $"{gegend} {jahr}, {r.Id}: die eigenen Haken stecken");
+                // Und nach dem Laden auch
+                if (routen % 5 != 1) continue;
+                int vorher = Gut(); var neu = BewegungHilfe.Unterwegs(gegend, jahr).Rechnung.Stecken!; neu.Laden((JsonObject)JsonNode.Parse(stecken.Speichern().ToJsonString())!); Ist.Gleich(vorher, felder.Sum(f => neu.An(f).Gut), "nach dem Laden gleich");
+            }
+            Ist.Wahr(routen > 10, "genug Routen");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void B3_Nach_dem_Laden_steckt_genau_gleich_viel()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Yosemite, 1963); var g = u.Rechnung.G; var weg = Weg.Auf(g, g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!, u.Regeln); var st = weg.Stellen.First(x => x.Klettern); var stecken = u.Rechnung.Stecken!; var felder = weg.Stellen.SelectMany(x => x.Glieder).Select(x => x.Feld).Distinct().ToArray();
+        foreach (double n in new[] { 8.99954, 53.99998, 1.99982, 0.9996, .33333333 })
+        {
+            stecken.Setzt(st, n, n / 3); var neu = BewegungHilfe.Unterwegs(Ort.Yosemite, 1963).Rechnung.Stecken!; string stand = stecken.Speichern().ToJsonString(); neu.Laden((JsonObject)JsonNode.Parse(stand)!);
+            Ist.Gleich(felder.Sum(f => stecken.An(f).Gut), felder.Sum(f => neu.An(f).Gut), "gleich viele Haken"); Ist.Gleich(stand, neu.Speichern().ToJsonString(), "derselbe Spielstand");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void C2_Frisch_ausgebessert_ist_gut()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var weg = Weg.Auf(g, g.Route("ROUTE_EIGER_WEST_FLANK")!, u.Regeln); var tag = new DateOnly(1966, 1, 5); int schlecht = 0, alle = 0;
+        foreach (var st in weg.Stellen) u.Fixseile.Lege(st, tag);
+        var heute = tag.AddDays(210); foreach (var st in weg.Stellen) u.Fixseile.BessereAus(st, heute);
+        foreach (var st in weg.Stellen) foreach (var s in u.Fixseile.An(st, heute)) { alle++; if (s.Zustand != Geraetezustand.Gut) schlecht++; }
+        Ist.Wahr(alle > 30, "genug Seile"); Ist.Gleich(0, schlecht, "frisch ausgebessert"); foreach (var st in weg.Stellen) u.Fixseile.An(st, heute.AddDays(400)); Ist.Wahr(u.Fixseile.Stuecke.Any(s => s.Zustand != Geraetezustand.Gut), "danach altern sie weiter");
+    }
 }
