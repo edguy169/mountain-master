@@ -1,0 +1,1740 @@
+{
+ "nr": 166,
+ "name": "Saint Elias Mountains, Mount Saint Elias",
+ "ordner": "massiv_166_saint_elias_mountains_mount_saint_elias",
+ "stueck": "202.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  166
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32607,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 600,
+ "schneegrenze": 1100,
+ "hauptwind_grad": 225,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Saint Elias",
+   "lat": 60.292913,
+   "lon": -140.930812,
+   "z": 5489,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_SAINT_ELIAS",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 85 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "orte_korrektur": {
+  "Russell-Sattel": {
+   "lat": 60.31656,
+   "lon": -140.912,
+   "z": 3647
+  },
+  "Lager 1897 auf dem Russell-Sattel": {
+   "lat": 60.31656,
+   "lon": -140.912,
+   "z": 3647
+  },
+  "Haydon-Sattel": {
+   "lat": 60.26729,
+   "lon": -140.96602,
+   "z": 3088
+  },
+  "Basislager Columbus-Gletscher unter dem Nordwestgrat": {
+   "lat": 60.35995,
+   "lon": -140.99,
+   "z": 2163
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGE": {
+   "punkte": [
+    [
+     "Lager 7 am Fuß des Felsgrats (gut 3.000 Fuß)",
+     60.234,
+     -141.042,
+     1499
+    ],
+    [
+     "Punkt auf 1720 m",
+     60.23649,
+     -141.04045,
+     1720
+    ],
+    [
+     "Punkt auf 1961 m",
+     60.23901,
+     -141.03756,
+     1961
+    ],
+    [
+     "Lager 8 auf dem Felsgrat (7.300 Fuß)",
+     60.24089,
+     -141.03179,
+     2244
+    ],
+    [
+     "Punkt auf 2315 m",
+     60.24341,
+     -141.03395,
+     2315
+    ],
+    [
+     "Punkt auf 2353 m",
+     60.24592,
+     -141.0354,
+     2353
+    ],
+    [
+     "Punkt auf 2366 m",
+     60.24844,
+     -141.03613,
+     2366
+    ],
+    [
+     "Punkt auf 2464 m",
+     60.25086,
+     -141.03956,
+     2464
+    ],
+    [
+     "Punkt auf 2532 m",
+     60.25337,
+     -141.03993,
+     2532
+    ],
+    [
+     "Punkt auf 2712 m",
+     60.25589,
+     -141.03993,
+     2712
+    ],
+    [
+     "Punkt auf 2956 m",
+     60.25813,
+     -141.03776,
+     2956
+    ],
+    [
+     "Punkt auf 2977 m",
+     60.25939,
+     -141.03307,
+     2977
+    ],
+    [
+     "Punkt auf 2977 m",
+     60.26164,
+     -141.02891,
+     2977
+    ],
+    [
+     "Punkt auf 3016 m",
+     60.26388,
+     -141.0244,
+     3016
+    ],
+    [
+     "Punkt auf 3059 m",
+     60.26577,
+     -141.01934,
+     3059
+    ],
+    [
+     "Punkt auf 3140 m",
+     60.26694,
+     -141.01428,
+     3140
+    ],
+    [
+     "Lager 9 am Haydon-Grat (rund 10.000 Fuß)",
+     60.26792,
+     -141.01175,
+     3165
+    ],
+    [
+     "Punkt auf 3168 m",
+     60.26721,
+     -141.00669,
+     3168
+    ],
+    [
+     "Punkt auf 3195 m",
+     60.2664,
+     -141.00163,
+     3195
+    ],
+    [
+     "Punkt auf 3253 m",
+     60.26442,
+     -140.99657,
+     3253
+    ],
+    [
+     "Punkt auf 3458 m",
+     60.26245,
+     -140.99151,
+     3458
+    ],
+    [
+     "Haydon Peak",
+     60.26083,
+     -140.98825,
+     3617
+    ],
+    [
+     "Punkt auf 3403 m",
+     60.26236,
+     -140.98374,
+     3403
+    ],
+    [
+     "Punkt auf 3276 m",
+     60.26281,
+     -140.97868,
+     3276
+    ],
+    [
+     "Punkt auf 3263 m",
+     60.26298,
+     -140.97361,
+     3263
+    ],
+    [
+     "Punkt auf 3168 m",
+     60.2646,
+     -140.97,
+     3168
+    ],
+    [
+     "Haydon-Sattel",
+     60.26729,
+     -140.96602,
+     3088
+    ],
+    [
+     "Punkt auf 3279 m",
+     60.26963,
+     -140.96204,
+     3279
+    ],
+    [
+     "Punkt auf 3497 m",
+     60.27214,
+     -140.9615,
+     3497
+    ],
+    [
+     "Punkt auf 3672 m",
+     60.27465,
+     -140.96348,
+     3672
+    ],
+    [
+     "Punkt auf 3984 m",
+     60.2769,
+     -140.9595,
+     3984
+    ],
+    [
+     "Lager 10 über der Eiswand (13.400 Fuß)",
+     60.27788,
+     -140.95263,
+     4066
+    ],
+    [
+     "Punkt auf 4236 m",
+     60.27959,
+     -140.94756,
+     4236
+    ],
+    [
+     "Punkt auf 4444 m",
+     60.28039,
+     -140.9425,
+     4444
+    ],
+    [
+     "Punkt auf 4675 m",
+     60.28255,
+     -140.93743,
+     4675
+    ],
+    [
+     "Lager 11 (rund 15.500 Fuß)",
+     60.28398,
+     -140.93472,
+     4773
+    ],
+    [
+     "Punkt auf 4901 m",
+     60.28649,
+     -140.93381,
+     4901
+    ],
+    [
+     "Punkt auf 5121 m",
+     60.28901,
+     -140.93326,
+     5121
+    ],
+    [
+     "Punkt auf 5315 m",
+     60.29152,
+     -140.93308,
+     5315
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    2244,
+    3165,
+    3617,
+    3088,
+    4066,
+    4773
+   ]
+  },
+  "ROUTE_MOUNT_SAINT_ELIAS_SOUTH_RIDGERUSSELL_COL_TRAVERSE": {
+   "punkte": [
+    [
+     "Lager 7 am Fuß des Felsgrats (gut 3.000 Fuß)",
+     60.234,
+     -141.042,
+     1499
+    ],
+    [
+     "Punkt auf 1720 m",
+     60.23649,
+     -141.04045,
+     1720
+    ],
+    [
+     "Punkt auf 1961 m",
+     60.23901,
+     -141.03756,
+     1961
+    ],
+    [
+     "Lager 8 auf dem Felsgrat (7.300 Fuß)",
+     60.24089,
+     -141.03179,
+     2244
+    ],
+    [
+     "Punkt auf 2315 m",
+     60.24341,
+     -141.03395,
+     2315
+    ],
+    [
+     "Punkt auf 2353 m",
+     60.24592,
+     -141.0354,
+     2353
+    ],
+    [
+     "Punkt auf 2366 m",
+     60.24844,
+     -141.03613,
+     2366
+    ],
+    [
+     "Punkt auf 2464 m",
+     60.25086,
+     -141.03956,
+     2464
+    ],
+    [
+     "Punkt auf 2532 m",
+     60.25337,
+     -141.03993,
+     2532
+    ],
+    [
+     "Punkt auf 2712 m",
+     60.25589,
+     -141.03993,
+     2712
+    ],
+    [
+     "Punkt auf 2956 m",
+     60.25813,
+     -141.03776,
+     2956
+    ],
+    [
+     "Punkt auf 2977 m",
+     60.25939,
+     -141.03307,
+     2977
+    ],
+    [
+     "Punkt auf 2977 m",
+     60.26164,
+     -141.02891,
+     2977
+    ],
+    [
+     "Punkt auf 3016 m",
+     60.26388,
+     -141.0244,
+     3016
+    ],
+    [
+     "Punkt auf 3059 m",
+     60.26577,
+     -141.01934,
+     3059
+    ],
+    [
+     "Punkt auf 3140 m",
+     60.26694,
+     -141.01428,
+     3140
+    ],
+    [
+     "Lager 9 am Haydon-Grat (rund 10.000 Fuß)",
+     60.26792,
+     -141.01175,
+     3165
+    ],
+    [
+     "Punkt auf 3168 m",
+     60.26721,
+     -141.00669,
+     3168
+    ],
+    [
+     "Punkt auf 3195 m",
+     60.2664,
+     -141.00163,
+     3195
+    ],
+    [
+     "Punkt auf 3253 m",
+     60.26442,
+     -140.99657,
+     3253
+    ],
+    [
+     "Punkt auf 3458 m",
+     60.26245,
+     -140.99151,
+     3458
+    ],
+    [
+     "Haydon Peak",
+     60.26083,
+     -140.98825,
+     3617
+    ],
+    [
+     "Punkt auf 3403 m",
+     60.26236,
+     -140.98374,
+     3403
+    ],
+    [
+     "Punkt auf 3276 m",
+     60.26281,
+     -140.97868,
+     3276
+    ],
+    [
+     "Punkt auf 3263 m",
+     60.26298,
+     -140.97361,
+     3263
+    ],
+    [
+     "Punkt auf 3168 m",
+     60.2646,
+     -140.97,
+     3168
+    ],
+    [
+     "Haydon-Sattel",
+     60.26729,
+     -140.96602,
+     3088
+    ],
+    [
+     "Punkt auf 3279 m",
+     60.26963,
+     -140.96204,
+     3279
+    ],
+    [
+     "Punkt auf 3497 m",
+     60.27214,
+     -140.9615,
+     3497
+    ],
+    [
+     "Punkt auf 3672 m",
+     60.27465,
+     -140.96348,
+     3672
+    ],
+    [
+     "Punkt auf 3984 m",
+     60.2769,
+     -140.9595,
+     3984
+    ],
+    [
+     "Lager 10 über der Eiswand (13.400 Fuß)",
+     60.27788,
+     -140.95263,
+     4066
+    ],
+    [
+     "Punkt auf 4236 m",
+     60.27959,
+     -140.94756,
+     4236
+    ],
+    [
+     "Punkt auf 4444 m",
+     60.28039,
+     -140.9425,
+     4444
+    ],
+    [
+     "Punkt auf 4675 m",
+     60.28255,
+     -140.93743,
+     4675
+    ],
+    [
+     "Lager 11 (rund 15.500 Fuß)",
+     60.28398,
+     -140.93472,
+     4773
+    ],
+    [
+     "Punkt auf 4901 m",
+     60.28649,
+     -140.93381,
+     4901
+    ],
+    [
+     "Punkt auf 5121 m",
+     60.28901,
+     -140.93326,
+     5121
+    ],
+    [
+     "Punkt auf 5315 m",
+     60.29152,
+     -140.93308,
+     5315
+    ],
+    [
+     "Höchster Punkt (Überschreitung)",
+     60.29296,
+     -140.9309,
+     5491
+    ],
+    [
+     "Punkt auf 5369 m",
+     60.29457,
+     -140.92746,
+     5369
+    ],
+    [
+     "Punkt auf 5148 m",
+     60.29709,
+     -140.92529,
+     5148
+    ],
+    [
+     "Abstieg auf dem Gipfelgrat (16.400 Fuß)",
+     60.29879,
+     -140.92528,
+     5050
+    ],
+    [
+     "Punkt auf 4858 m",
+     60.30131,
+     -140.92618,
+     4858
+    ],
+    [
+     "Punkt auf 4622 m",
+     60.30364,
+     -140.9231,
+     4622
+    ],
+    [
+     "Punkt auf 4425 m",
+     60.30615,
+     -140.92092,
+     4425
+    ],
+    [
+     "Punkt auf 4260 m",
+     60.30866,
+     -140.91911,
+     4260
+    ],
+    [
+     "Punkt auf 4068 m",
+     60.31118,
+     -140.91729,
+     4068
+    ],
+    [
+     "Punkt auf 3860 m",
+     60.3136,
+     -140.91873,
+     3860
+    ],
+    [
+     "Punkt auf 3627 m",
+     60.31612,
+     -140.91963,
+     3627
+    ],
+    [
+     "Punkt auf 3621 m",
+     60.31656,
+     -140.91456,
+     3621
+    ],
+    [
+     "Russell-Sattel (12.300 Fuß)",
+     60.31656,
+     -140.912,
+     3647
+    ]
+   ],
+   "enden": [
+    2244,
+    3617,
+    3088,
+    4066,
+    4773,
+    5491
+   ]
+  },
+  "ROUTE_MOUNT_SAINT_ELIAS_ABRUZZI_RIDGE": {
+   "punkte": [
+    [
+     "Lager auf dem Newton-Gletscher",
+     60.305,
+     -140.86,
+     2624
+    ],
+    [
+     "Punkt auf 2661 m",
+     60.30709,
+     -140.865,
+     2661
+    ],
+    [
+     "Punkt auf 2719 m",
+     60.3071,
+     -140.87007,
+     2719
+    ],
+    [
+     "Punkt auf 2770 m",
+     60.3071,
+     -140.87514,
+     2770
+    ],
+    [
+     "Oberes Newton-Becken",
+     60.30909,
+     -140.88128,
+     2849
+    ],
+    [
+     "Punkt auf 2898 m",
+     60.31151,
+     -140.88598,
+     2898
+    ],
+    [
+     "Punkt auf 2999 m",
+     60.31322,
+     -140.89104,
+     2999
+    ],
+    [
+     "Eiswand unter dem Russell-Sattel",
+     60.31287,
+     -140.89719,
+     3176
+    ],
+    [
+     "Punkt auf 3440 m",
+     60.31207,
+     -140.90227,
+     3440
+    ],
+    [
+     "Punkt auf 3693 m",
+     60.3136,
+     -140.90715,
+     3693
+    ],
+    [
+     "Russell-Sattel (12.300 Fuß)",
+     60.31656,
+     -140.912,
+     3647
+    ],
+    [
+     "Punkt auf 3537 m",
+     60.31719,
+     -140.91709,
+     3537
+    ],
+    [
+     "Punkt auf 3753 m",
+     60.31486,
+     -140.91945,
+     3753
+    ],
+    [
+     "Punkt auf 3979 m",
+     60.31243,
+     -140.91747,
+     3979
+    ],
+    [
+     "Punkt auf 4169 m",
+     60.30992,
+     -140.91747,
+     4169
+    ],
+    [
+     "Breiter Gipfelgrat (rund 14.000 Fuß)",
+     60.30759,
+     -140.91911,
+     4319
+    ],
+    [
+     "Punkt auf 4508 m",
+     60.30507,
+     -140.92111,
+     4508
+    ],
+    [
+     "Punkt auf 4709 m",
+     60.30256,
+     -140.92328,
+     4709
+    ],
+    [
+     "Punkt auf 4968 m",
+     60.30023,
+     -140.92618,
+     4968
+    ],
+    [
+     "Rast unter einem Eisturm (16.400 Fuß)",
+     60.29879,
+     -140.92528,
+     5050
+    ],
+    [
+     "Punkt auf 5232 m",
+     60.29628,
+     -140.92655,
+     5232
+    ],
+    [
+     "Punkt auf 5419 m",
+     60.29376,
+     -140.92746,
+     5419
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    2849,
+    3176,
+    3647,
+    4319,
+    5050
+   ]
+  },
+  "ROUTE_MOUNT_SAINT_ELIAS_RUSSELL_COL_NORTH_ROUTE": {
+   "punkte": [
+    [
+     "Basislager nördlich des Mount Newton (7.000 Fuß)",
+     60.3636,
+     -140.83,
+     2089
+    ],
+    [
+     "Punkt auf 2124 m",
+     60.36129,
+     -140.83342,
+     2124
+    ],
+    [
+     "Punkt auf 2207 m",
+     60.35878,
+     -140.83361,
+     2207
+    ],
+    [
+     "Punkt auf 2244 m",
+     60.35626,
+     -140.83363,
+     2244
+    ],
+    [
+     "Punkt auf 2281 m",
+     60.35375,
+     -140.83581,
+     2281
+    ],
+    [
+     "Punkt auf 2305 m",
+     60.35124,
+     -140.83583,
+     2305
+    ],
+    [
+     "Punkt auf 2360 m",
+     60.34873,
+     -140.83964,
+     2360
+    ],
+    [
+     "Punkt auf 2427 m",
+     60.34622,
+     -140.84473,
+     2427
+    ],
+    [
+     "Punkt auf 2481 m",
+     60.34461,
+     -140.84981,
+     2481
+    ],
+    [
+     "Punkt auf 2546 m",
+     60.34542,
+     -140.85488,
+     2546
+    ],
+    [
+     "Punkt auf 2596 m",
+     60.34588,
+     -140.85995,
+     2596
+    ],
+    [
+     "Punkt auf 2662 m",
+     60.34409,
+     -140.86503,
+     2662
+    ],
+    [
+     "Lager 1 (9.000 Fuß)",
+     60.34221,
+     -140.87083,
+     2802
+    ],
+    [
+     "Punkt auf 2944 m",
+     60.34024,
+     -140.87555,
+     2944
+    ],
+    [
+     "Punkt auf 3044 m",
+     60.33773,
+     -140.87882,
+     3044
+    ],
+    [
+     "Lager 2 über der Eisstufe (10.500 Fuß)",
+     60.33485,
+     -140.8772,
+     3285
+    ],
+    [
+     "Punkt auf 3491 m",
+     60.33234,
+     -140.87721,
+     3491
+    ],
+    [
+     "Punkt auf 3698 m",
+     60.32991,
+     -140.87487,
+     3698
+    ],
+    [
+     "Lager 4 am Newton-Grat (13.000 Fuß)",
+     60.32739,
+     -140.87089,
+     3916
+    ],
+    [
+     "Punkt auf 4134 m",
+     60.32497,
+     -140.86909,
+     4134
+    ],
+    [
+     "Mount Newton (Schulter)",
+     60.32255,
+     -140.8749,
+     4195
+    ],
+    [
+     "Punkt auf 4062 m",
+     60.32318,
+     -140.87996,
+     4062
+    ],
+    [
+     "Punkt auf 3991 m",
+     60.32319,
+     -140.88503,
+     3991
+    ],
+    [
+     "Punkt auf 3909 m",
+     60.32238,
+     -140.8901,
+     3909
+    ],
+    [
+     "Punkt auf 3933 m",
+     60.32023,
+     -140.89518,
+     3933
+    ],
+    [
+     "Punkt auf 3819 m",
+     60.31898,
+     -140.90025,
+     3819
+    ],
+    [
+     "Punkt auf 3765 m",
+     60.31647,
+     -140.90533,
+     3765
+    ],
+    [
+     "Russell-Sattel (12.300 Fuß)",
+     60.31656,
+     -140.912,
+     3647
+    ],
+    [
+     "Punkt auf 3537 m",
+     60.31719,
+     -140.91709,
+     3537
+    ],
+    [
+     "Punkt auf 3753 m",
+     60.31486,
+     -140.91945,
+     3753
+    ],
+    [
+     "Punkt auf 3979 m",
+     60.31243,
+     -140.91747,
+     3979
+    ],
+    [
+     "Punkt auf 4169 m",
+     60.30992,
+     -140.91747,
+     4169
+    ],
+    [
+     "Breiter Gipfelgrat (rund 14.000 Fuß)",
+     60.30759,
+     -140.91911,
+     4319
+    ],
+    [
+     "Punkt auf 4508 m",
+     60.30507,
+     -140.92111,
+     4508
+    ],
+    [
+     "Punkt auf 4709 m",
+     60.30256,
+     -140.92328,
+     4709
+    ],
+    [
+     "Punkt auf 4968 m",
+     60.30023,
+     -140.92618,
+     4968
+    ],
+    [
+     "Punkt auf 5108 m",
+     60.29771,
+     -140.92528,
+     5108
+    ],
+    [
+     "Punkt auf 5325 m",
+     60.2952,
+     -140.92746,
+     5325
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    2802,
+    3285,
+    3916,
+    4195,
+    3647,
+    4319
+   ]
+  },
+  "ROUTE_MOUNT_SAINT_ELIAS_NORTHWEST_RIDGE": {
+   "punkte": [
+    [
+     "Landeplatz auf dem Columbus-Gletscher (7.000 Fuß)",
+     60.35995,
+     -140.99,
+     2163
+    ],
+    [
+     "Punkt auf 2227 m",
+     60.35744,
+     -140.99003,
+     2227
+    ],
+    [
+     "Punkt auf 2305 m",
+     60.35493,
+     -140.9913,
+     2305
+    ],
+    [
+     "Punkt auf 2359 m",
+     60.35242,
+     -140.9933,
+     2359
+    ],
+    [
+     "Punkt auf 2454 m",
+     60.3499,
+     -140.99493,
+     2454
+    ],
+    [
+     "Punkt auf 2604 m",
+     60.34739,
+     -140.99293,
+     2604
+    ],
+    [
+     "Punkt auf 2875 m",
+     60.34604,
+     -140.98786,
+     2875
+    ],
+    [
+     "Unterer Grat",
+     60.34415,
+     -140.98261,
+     3117
+    ],
+    [
+     "Punkt auf 3268 m",
+     60.34361,
+     -140.97754,
+     3268
+    ],
+    [
+     "Punkt auf 3444 m",
+     60.34343,
+     -140.97246,
+     3444
+    ],
+    [
+     "Lager 2 im Sattel (12.000 Fuß)",
+     60.34164,
+     -140.96631,
+     3692
+    ],
+    [
+     "Punkt auf 3694 m",
+     60.34038,
+     -140.97138,
+     3694
+    ],
+    [
+     "Punkt auf 3886 m",
+     60.33796,
+     -140.97428,
+     3886
+    ],
+    [
+     "Lager 3 über der großen Flanke (13.500 Fuß)",
+     60.33625,
+     -140.977,
+     4111
+    ],
+    [
+     "Punkt auf 4311 m",
+     60.33374,
+     -140.97935,
+     4311
+    ],
+    [
+     "Punkt auf 4422 m",
+     60.33122,
+     -140.98261,
+     4422
+    ],
+    [
+     "Punkt auf 4417 m",
+     60.32871,
+     -140.98388,
+     4417
+    ],
+    [
+     "Lager 5 (rund 15.000 Fuß)",
+     60.32727,
+     -140.98624,
+     4571
+    ],
+    [
+     "Punkt auf 4588 m",
+     60.32476,
+     -140.98624,
+     4588
+    ],
+    [
+     "Punkt auf 4666 m",
+     60.32225,
+     -140.98624,
+     4666
+    ],
+    [
+     "Punkt auf 4868 m",
+     60.31973,
+     -140.98624,
+     4868
+    ],
+    [
+     "Punkt auf 4938 m",
+     60.31722,
+     -140.98624,
+     4938
+    ],
+    [
+     "Hochplateau (16.500 Fuß)",
+     60.31381,
+     -140.98136,
+     5034
+    ],
+    [
+     "Punkt auf 5068 m",
+     60.31174,
+     -140.97629,
+     5068
+    ],
+    [
+     "Punkt auf 5119 m",
+     60.30878,
+     -140.97068,
+     5119
+    ],
+    [
+     "Punkt auf 5109 m",
+     60.30626,
+     -140.96743,
+     5109
+    ],
+    [
+     "Punkt auf 5097 m",
+     60.30384,
+     -140.96236,
+     5097
+    ],
+    [
+     "Punkt auf 5047 m",
+     60.30231,
+     -140.9573,
+     5047
+    ],
+    [
+     "Punkt auf 5014 m",
+     60.3015,
+     -140.95223,
+     5014
+    ],
+    [
+     "Punkt auf 5007 m",
+     60.30123,
+     -140.94717,
+     5007
+    ],
+    [
+     "Punkt auf 5078 m",
+     60.29916,
+     -140.94211,
+     5078
+    ],
+    [
+     "Punkt auf 5161 m",
+     60.29664,
+     -140.93849,
+     5161
+    ],
+    [
+     "Punkt auf 5352 m",
+     60.29431,
+     -140.93361,
+     5352
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    3117,
+    3692,
+    4111,
+    4571,
+    5034
+   ]
+  },
+  "MM_NEU_SAINT_ELIAS_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Fuß des Ostgrats am Newton-Gletscher",
+     60.301,
+     -140.855,
+     2617
+    ],
+    [
+     "Basislager am Ende des Ostgrats (9.000 Fuß)",
+     60.29748,
+     -140.85473,
+     2794
+    ],
+    [
+     "Punkt auf 2933 m",
+     60.29811,
+     -140.85979,
+     2933
+    ],
+    [
+     "Punkt auf 3079 m",
+     60.29829,
+     -140.86486,
+     3079
+    ],
+    [
+     "Lager 1 am Ostgrat",
+     60.29632,
+     -140.86884,
+     3177
+    ],
+    [
+     "Punkt auf 3332 m",
+     60.29633,
+     -140.87391,
+     3332
+    ],
+    [
+     "Punkt auf 3526 m",
+     60.29624,
+     -140.87898,
+     3526
+    ],
+    [
+     "Lager 2 in einer Schneehöhle (12.000 Fuß)",
+     60.29481,
+     -140.88242,
+     3633
+    ],
+    [
+     "Punkt auf 3884 m",
+     60.29481,
+     -140.88748,
+     3884
+    ],
+    [
+     "Punkt auf 4040 m",
+     60.29482,
+     -140.89255,
+     4040
+    ],
+    [
+     "Punkt auf 4233 m",
+     60.29482,
+     -140.89761,
+     4233
+    ],
+    [
+     "Lager 3 (15.000 Fuß)",
+     60.29258,
+     -140.90377,
+     4597
+    ],
+    [
+     "Punkt auf 4826 m",
+     60.2916,
+     -140.90884,
+     4826
+    ],
+    [
+     "Punkt auf 5048 m",
+     60.29034,
+     -140.91391,
+     5048
+    ],
+    [
+     "Punkt auf 5243 m",
+     60.29035,
+     -140.91897,
+     5243
+    ],
+    [
+     "Punkt auf 5392 m",
+     60.29188,
+     -140.92403,
+     5392
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    2794,
+    3177,
+    3633,
+    4597
+   ]
+  },
+  "MM_NEU_SAINT_ELIAS_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Libbey-Gletscher unter der Südwand",
+     60.256,
+     -140.905,
+     2125
+    ],
+    [
+     "Punkt auf 2326 m",
+     60.25855,
+     -140.90712,
+     2326
+    ],
+    [
+     "Punkt auf 2539 m",
+     60.26107,
+     -140.90928,
+     2539
+    ],
+    [
+     "Punkt auf 2615 m",
+     60.26359,
+     -140.91127,
+     2615
+    ],
+    [
+     "Punkt auf 2810 m",
+     60.2661,
+     -140.91343,
+     2810
+    ],
+    [
+     "Unterer Wandpfeiler",
+     60.268,
+     -140.915,
+     3023
+    ],
+    [
+     "Punkt auf 3452 m",
+     60.2705,
+     -140.91721,
+     3452
+    ],
+    [
+     "Schneehöhle am Ausstieg der großen Rinne (11.500 Fuß)",
+     60.2722,
+     -140.9186,
+     3649
+    ],
+    [
+     "Punkt auf 3707 m",
+     60.27472,
+     -140.91575,
+     3707
+    ],
+    [
+     "Punkt auf 3927 m",
+     60.27723,
+     -140.91286,
+     3927
+    ],
+    [
+     "Punkt auf 4259 m",
+     60.27975,
+     -140.90996,
+     4259
+    ],
+    [
+     "Biwak unter dem Südostgrat (14.400 Fuß)",
+     60.2815,
+     -140.908,
+     4467
+    ],
+    [
+     "Punkt auf 4605 m",
+     60.28406,
+     -140.91012,
+     4605
+    ],
+    [
+     "Punkt auf 4818 m",
+     60.28657,
+     -140.91355,
+     4818
+    ],
+    [
+     "Messerscharfer Südostgrat",
+     60.2885,
+     -140.9162,
+     5044
+    ],
+    [
+     "Punkt auf 5218 m",
+     60.29008,
+     -140.91915,
+     5218
+    ],
+    [
+     "Punkt auf 5349 m",
+     60.29152,
+     -140.92421,
+     5349
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    3023,
+    3649,
+    4467,
+    5044
+   ]
+  },
+  "MM_NEU_SAINT_ELIAS_MIRA_FACE": {
+   "punkte": [
+    [
+     "Columbus-Eisfeld am Westende (7.000 Fuß)",
+     60.356,
+     -141.022,
+     2198
+    ],
+    [
+     "Punkt auf 2228 m",
+     60.35349,
+     -141.02193,
+     2228
+    ],
+    [
+     "Punkt auf 2260 m",
+     60.35098,
+     -141.02174,
+     2260
+    ],
+    [
+     "Punkt auf 2283 m",
+     60.34846,
+     -141.02174,
+     2283
+    ],
+    [
+     "Punkt auf 2341 m",
+     60.34595,
+     -141.02156,
+     2341
+    ],
+    [
+     "Punkt auf 2440 m",
+     60.34344,
+     -141.02156,
+     2440
+    ],
+    [
+     "Punkt auf 2513 m",
+     60.34092,
+     -141.02138,
+     2513
+    ],
+    [
+     "Punkt auf 2495 m",
+     60.338,
+     -141.0214,
+     2495
+    ],
+    [
+     "Punkt auf 2565 m",
+     60.33544,
+     -141.02228,
+     2565
+    ],
+    [
+     "Punkt auf 2612 m",
+     60.33293,
+     -141.02065,
+     2612
+    ],
+    [
+     "Punkt auf 2702 m",
+     60.33042,
+     -141.01901,
+     2702
+    ],
+    [
+     "Punkt auf 2752 m",
+     60.3279,
+     -141.02245,
+     2752
+    ],
+    [
+     "Punkt auf 2873 m",
+     60.32691,
+     -141.02752,
+     2873
+    ],
+    [
+     "Punkt auf 3028 m",
+     60.3244,
+     -141.02788,
+     3028
+    ],
+    [
+     "Punkt auf 3111 m",
+     60.32198,
+     -141.02553,
+     3111
+    ],
+    [
+     "Punkt auf 3220 m",
+     60.31955,
+     -141.02353,
+     3220
+    ],
+    [
+     "Punkt auf 3321 m",
+     60.31758,
+     -141.01846,
+     3321
+    ],
+    [
+     "Nordhang über dem Gletscher",
+     60.31686,
+     -141.01539,
+     3386
+    ],
+    [
+     "Punkt auf 3516 m",
+     60.31461,
+     -141.01032,
+     3516
+    ],
+    [
+     "Punkt auf 3617 m",
+     60.3121,
+     -141.00995,
+     3617
+    ],
+    [
+     "Punkt auf 3754 m",
+     60.30959,
+     -141.00688,
+     3754
+    ],
+    [
+     "Hochlager am Vermesser-Höhepunkt (13.500 Fuß)",
+     60.30635,
+     -141.00199,
+     3936
+    ],
+    [
+     "Punkt auf 3953 m",
+     60.30653,
+     -140.99692,
+     3953
+    ],
+    [
+     "Punkt auf 4056 m",
+     60.30662,
+     -140.99186,
+     4056
+    ],
+    [
+     "Punkt auf 4241 m",
+     60.3068,
+     -140.98679,
+     4241
+    ],
+    [
+     "Punkt auf 4435 m",
+     60.30689,
+     -140.98172,
+     4435
+    ],
+    [
+     "Punkt auf 4750 m",
+     60.30707,
+     -140.97666,
+     4750
+    ],
+    [
+     "Ausstieg aus der Mira-Wand auf den Grat",
+     60.3072,
+     -140.9735,
+     4963
+    ],
+    [
+     "Punkt auf 5112 m",
+     60.3068,
+     -140.96851,
+     5112
+    ],
+    [
+     "Punkt auf 5102 m",
+     60.30428,
+     -140.96345,
+     5102
+    ],
+    [
+     "Punkt auf 5059 m",
+     60.30258,
+     -140.95838,
+     5059
+    ],
+    [
+     "Punkt auf 5019 m",
+     60.3015,
+     -140.95332,
+     5019
+    ],
+    [
+     "Punkt auf 5007 m",
+     60.3015,
+     -140.94825,
+     5007
+    ],
+    [
+     "Punkt auf 5062 m",
+     60.29934,
+     -140.94319,
+     5062
+    ],
+    [
+     "Langer Gipfelgrat",
+     60.29727,
+     -140.93867,
+     5144
+    ],
+    [
+     "Punkt auf 5297 m",
+     60.29476,
+     -140.93488,
+     5297
+    ],
+    [
+     "Gipfel Mount Saint Elias",
+     60.29296,
+     -140.9309,
+     5491
+    ]
+   ],
+   "enden": [
+    3386,
+    3936,
+    4963,
+    5144
+   ]
+  }
+ },
+ "wegpunkte_grund": "Linien am Höhenmodell auf Grate, Sättel und Gletscher gelegt, Lager nach den Höhen der Berichte",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "namen_dazu": [
+  {
+   "name": "Mount Newton",
+   "lat": 60.32255,
+   "lon": -140.8749,
+   "z": 4210
+  }
+ ],
+ "offen_punkte": [
+  "Höhen ganz aus ArcticDEM (2 m, auf 10 m gerechnet). Das Radar von Alaska hat am Gipfel ein kaputtes Rechteck (Gipfel dort nur 5300 m) und fehlt in Kanada, darum nicht benutzt. Eine Stufe an der Grenze gibt es so nicht. Gipfel im Modell 5491 m, echt 5489 m.",
+  "Alle Routen von Hand auf die Grate, Sättel und Gletscher des Höhenmodells gelegt. Die Lagen der Recherche stimmten auf der Bergseite, lagen aber bis rund 500 m neben Grat oder Sattel.",
+  "Russell-Sattel liegt im Modell auf 3647 m, die Berichte nennen 3750 m. Haydon-Sattel im Modell 3088 m, Recherche 2956 m.",
+  "Lager 7 der Harvard-Route liegt laut Bericht auf gut 900 m am Tyndall-Gletscher. Die Karte beginnt wie die Recherche erst auf rund 1500 m am Fuß des Felsgrats.",
+  "Nordwestgrat, unterer Teil: Der Weg vom Columbus-Gletscher in den Sattel auf 3690 m ist geschätzt (durch das Becken westlich des Sattels).",
+  "Mira Face: Die Wand ist als gerade Linie vom Boundary Peak 187 nach Osten auf die Schulter (5112 m) gelegt, geschätzt. Der Zustieg von Norden ist ebenfalls geschätzt.",
+  "Südwand: Rinne, Quergang und Rampe sind nach dem Bericht geschätzt. Der Südostgrat wird auf rund 4470 m erreicht.",
+  "Gestein überall Schiefer, brüchig. Der feste Diorit am Newton-Gletscher ist nicht eigens eingetragen.",
+  "Baumgrenze 600 m und Firnlinie 1100 m sind für die Küste am Golf von Alaska geschätzt.",
+  "Die Karte ist mit 318 km² größer als in der Liste (113 km²), weil die Routen bis auf den Columbus-, Newton- und Libbey-Gletscher reichen."
+ ]
+}
