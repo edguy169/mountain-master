@@ -81,6 +81,39 @@ public static class SzenenTests
         Ist.Gleich(Szenentouren.Lauf(a), Szenentouren.Lauf(b, sieh: _ => b.Speicherstand()), "derselbe Text"); Ist.Wahr(gespeichert > 1, "zwischendurch wurde gespeichert");
     }
 
+    /// <summary>FIX-5c, C2, C3 und C5: Über der Auswahl steht nur, was eben gesagt wurde, der Kopf nennt den Ort, von dem der Satz redet, und die Sätze passen zur Tageszeit.</summary>
+    [Pruefung("test")]
+    public static void Rede_Ort_und_Tageszeit_passen_zur_Szene()
+    {
+        int rede = 0, orte = 0, dunkel = 0; var falsch = new List<string>();
+        foreach (var t in Szenentouren.Alle.Where(t => Ort.Karte(t.Gegend) is not null)) for (int i = 0; i < 6; i++)
+        {
+            using var k = Szenentouren.Kern(t, 900 + i, Spielweise.Selbst, 2 + i % 2); var f = k.Szenen!;
+            Szenentouren.Lauf(k, sieh: s =>
+            {
+                var um = s.Tag.ToDateTime(TimeOnly.MinValue).AddHours(s.Uhr); string text(Satz x) => $"{t.Name} {900 + i}: {f.Text(x)}";
+                foreach (var x in s.Gesagt.Where(x => x.Gesprochen)) { rede++; if ((um - x.Zeit).TotalMinutes > 31) falsch.Add($"{(um - x.Zeit).TotalHours:0.0} h alt, " + text(x)); }
+                foreach (var x in s.Saetze.Where(x => x.Kennung == "berg.platz_erreicht" && x.Ort is >= 0)) { orte++; if (x.Ort != s.Ort && !k.Gelaende!.OrteAmFeld(s.Feld).Contains(x.Ort!.Value)) falsch.Add($"im Kopf steht {f.Erzaehler.Ortsname(s.Ort)}, " + text(x)); }
+                foreach (var x in s.Saetze.Where(x => x.Kennung == "berg.wird_dunkel" && f.Erzaehler.Zeitwort(x.Tag, x.Um) == "nachmittag")) { dunkel++; if (x.Schluessel is "berg.wird_dunkel_2" or "berg.wird_dunkel_3" or "berg.wird_dunkel_6" or "berg.wird_dunkel_9") falsch.Add($"um {x.Um:0} Uhr, " + text(x)); }
+            });
+        }
+        Console.WriteLine($"       {rede} wörtliche Sätze, {orte} erreichte Orte, {dunkel} mal bald dunkel am Nachmittag"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} falsche: " + string.Join(" / ", falsch.Take(6))); Ist.Wahr(rede > 20 && orte > 5, "genug, um es zu prüfen");
+    }
+
+    /// <summary>FIX-5c, C4 (K836): Im englischen Text steht keine deutsche Beschreibung, auf keiner Karte, die da ist.</summary>
+    [Pruefung]
+    public static void Im_englischen_Text_steht_kein_deutscher_Name()
+    {
+        using var k = KletterHilfe.Neu(1); var n = k.Bergnamen; var deutsch = new System.Text.RegularExpressions.Regex(@"\b(der|dem|den|am|auf|beim|im|mit|über|unter|und|vom|zum|zur|zwischen|Lager|Basislager|Hochlager|Biwak|Fuß|Nordsattel|Südsattel|Südgipfel|Nordgrat|Südwand)\b"); var falsch = new List<string>(); int orte = 0, ohne = 0;
+        foreach (string karte in new[] { Ort.Eiger, Ort.Yosemite, Ort.Everest, Ort.WadiRum, "massiv_95_kangchenjunga", "massiv_10_fitz_roy_cerro_torre", "massiv_05_mont_blanc", "massiv_24_grossglockner_zillertal" })
+        {
+            if (Ort.Karte(karte) is not { } ordner) continue; IEnumerable<System.Text.Json.JsonElement> Liste(string datei) { var d = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(ordner, datei + ".json"))).RootElement; return (d.ValueKind == System.Text.Json.JsonValueKind.Array ? d : d.GetProperty(datei)).EnumerateArray(); }
+            foreach (var o in Liste("orte")) { orte++; string name = o.GetProperty("name").GetString()!; if (n.OrtImSatz(karte, name, true) is not { } en) { ohne++; continue; } if (deutsch.IsMatch(en)) falsch.Add($"{karte}: {name} heißt {en}"); }
+        }
+        Console.WriteLine($"       {orte} Orte, {ohne} davon ohne eigenen Namen"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} deutsche: " + string.Join(" / ", falsch.Take(10)));
+        Ist.Gleich("the South Col", n.OrtImSatz(Ort.Everest, "Südsattel", true), "Südsattel"); Ist.Gleich("the Khumbu Base Camp", n.OrtImSatz(Ort.Everest, "Basislager Süd im Khumbu", true), "Basislager"); Ist.Gleich("Südsattel", n.OrtImSatz(Ort.Everest, "Südsattel", false), "auf Deutsch bleibt er"); Ist.Gleich("the North Ridge", n.OrtImSatz("massiv_95_kangchenjunga", "Nordgrat unter dem Gipfel", true), "auch auf Karten ohne eigene Liste");
+    }
+
     /// <summary>
     /// FIX-5c, Fund A1: Am Everest stand mit "you" da, was andere getan haben. Jetzt steht dort nur, wobei der Spieler dabei war. Was andere tun, kommt höchstens als Nachricht mit eigenem Satz, und nur, wenn sie ihn erreicht hat.
     /// Wer dabei war, wird hier aus dem gerechnet, was die Expedition selbst meldet, und nicht so, wie es die Szenen tun.
