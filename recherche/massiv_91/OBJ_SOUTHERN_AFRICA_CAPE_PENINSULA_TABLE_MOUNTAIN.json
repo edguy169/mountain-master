@@ -464,14 +464,14 @@
     "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/front-face-north/india-venster-path-b",
     "https://www.summitpost.org/table-mountain/150750",
     "https://www.mcsacapetown.co.za/2026/01/kloof-corner-ridge-2/",
-    "https://www.thetablemountainfund.org.za/a-table-mountain-glossary-mysteries-behind-the-mountains-many-names/"
+    "https://www.thetablemountainfund.org.za/a-table-mountain-glossary-mysteries-behind-the-mountains-many-names/",
+    "https://bbqboy.net/hiking-the-india-venster-route-up-table-mountain/"
    ],
    "offen": "Keine Quelle mit Jahr oder Erstbegehern gefunden. Die Liste führt den Weg als vor 1963 bestehend, eine Quelle von vor 1963 dafür fehlt. Die Ketten wurden erst nach 2009 angebracht. Endet an der oberen Seilbahnstation, nicht am höchsten Punkt.",
    "gesucht": [
-    "Platteklip Gorge India Venster Kasteelspoort history",
     "India Venster route description scramble chains Kloof Corner ridge elevation",
-    "mountainmeanderswiki India-Venster B route description cable station contour path chains",
-    "India Venster route history who first climbed India ravine Table Mountain 1890s Mountain Club"
+    "India Venster route Table Mountain stages chains ledge traverse to plateau description",
+    "Platteklip Gorge India Venster Kasteelspoort history"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true,
@@ -544,7 +544,8 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort"
+     "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort",
+     "laenge_m": 1300
     },
     {
      "name": "Schräger Aufstieg über Valken Ravine",
@@ -583,13 +584,14 @@
    "quellen": [
     "https://sites.google.com/site/mountainmeanderswiki/Home/Table-Mountain/atlantic-west/kasteelspoort",
     "https://www.kbha.co.za/BULLETINS/17/files/basic-html/page80.html",
-    "https://www.timeout.com/cape-town/things-to-do/table-mountain-dams-history"
+    "https://www.timeout.com/cape-town/things-to-do/table-mountain-dams-history",
+    "https://cape-town-trails.vercel.app/routes/kasteelspoort"
    ],
-   "offen": "Alter Zugang zur Hochfläche, 1891 trugen Träger darüber das Material für den Woodhead-Damm, ab 1893 lief eine Lastenseilbahn hinauf. Ein Erstbegeher ist nicht bekannt. Endet am Back Table, nicht am höchsten Punkt des Tafelbergs. Lage der Wegpunkte geschätzt.",
+   "offen": "Alter Zugang zur Hochfläche, 1891 trugen Träger darüber das Material für den Woodhead-Damm, ab 1893 lief eine Lastenseilbahn hinauf. Ein Erstbegeher ist nicht bekannt. Endet am Back Table, nicht am höchsten Punkt des Tafelbergs. Lage der Wegpunkte geschätzt. Von der Theresa Road sind es rund 1,3 km Fahrweg bis zum Beginn des steilen Aufstiegs.",
    "gesucht": [
-    "Platteklip Gorge India Venster Kasteelspoort history",
     "Kasteelspoort history Woodhead dam 1890s aerial ropeway path up Twelve Apostles used before 1900",
-    "India Venster route description scramble chains Kloof Corner ridge elevation; Kasteelspoort 1963 path history Twelve Apostles"
+    "Kasteelspoort hike route Pipe Track to top description metres elevation",
+    "Platteklip Gorge India Venster Kasteelspoort history"
    ],
    "vor_1963": true,
    "endet_unter_gipfel": true,
@@ -1276,7 +1278,21 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Luftige Querung zur India Venster",
+     "name": "Breiter Riss",
+     "lat": -33.95665,
+     "lon": 18.4058,
+     "z": 780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgesetztes Band",
+     "lat": -33.9568,
+     "lon": 18.4054,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enger Riss",
      "lat": -33.9569,
      "lon": 18.4048,
      "z": 916,
@@ -1298,7 +1314,7 @@
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
@@ -1314,7 +1330,7 @@
      "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
@@ -1324,33 +1340,65 @@
      "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
     },
     {
-     "name": "Steilstück zur Querung",
+     "name": "Erste, breitere Spalte durch den Fels",
      "von_z": 691,
-     "bis_z": 916,
-     "baustein": "Leichter Fels",
+     "bis_z": 780,
+     "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 75,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    },
+    {
+     "name": "Langes ausgesetztes Band",
+     "von_z": 780,
+     "bis_z": 850,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
     },
     {
-     "name": "Querung durch enge Höhlengänge",
+     "name": "Enge Spalte, sich durchzwängen",
+     "von_z": 850,
+     "bis_z": 916,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    },
+    {
+     "name": "Letzte schmale Bänder zur India Venster",
      "von_z": 916,
      "bis_z": 956,
      "baustein": "Quergang",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
-     "markant": true,
+     "fest": "normal",
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
@@ -1358,13 +1406,12 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/"
+    "https://www.mcsacapetown.co.za/2026/02/right-face-arrow-traverse-5/",
+    "https://www.thetablemountainfund.org.za/behind-the-cliff-face-table-mountains-right-face-arrow-face-traverse/"
    ],
-   "offen": "Verlauf nur in Stationen belegt, Linie und Höhen geschätzt. Grad geschätzt. Endet auf der India Venster unter dem Gipfelplateau.",
+   "offen": "Zwei enge Spalten und ausgesetzte Bänder sind aus zwei Berichten belegt, der eine geht die Strecke in Gegenrichtung. Längen nennt keine Quelle, Höhen und Grad geschätzt. Endet auf der India Venster unter dem Gipfelplateau.",
    "gesucht": [
-    "India Venster route history who first climbed India ravine Table Mountain 1890s Mountain Club",
-    "Table Mountain classic rock climbs first ascent history",
-    "India Venster route description scramble chains Kloof Corner ridge elevation"
+    "\"Right Face Arrow\" traverse Table Mountain route description Union Ravine Yellowstone Gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -1390,17 +1437,38 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Einstieg auf dem Band",
+     "name": "Vorbau unter dem Band",
      "lat": -33.95808,
      "lon": 18.40245,
      "z": 975,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte",
-     "lat": -33.9581,
-     "lon": 18.402630000000002,
-     "z": 1005,
+     "name": "Staircase Ledge",
+     "lat": -33.95809,
+     "lon": 18.4025,
+     "z": 983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der ersten Länge",
+     "lat": -33.95815,
+     "lon": 18.4026,
+     "z": 997,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilringe nach dem Quergang",
+     "lat": -33.95825,
+     "lon": 18.4027,
+     "z": 998,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des zweiten Risses",
+     "lat": -33.95835,
+     "lon": 18.40285,
+     "z": 1012,
      "genau": "geschätzt"
     },
     {
@@ -1415,41 +1483,94 @@
      "lat": -33.95731,
      "lon": 18.40311,
      "z": 1067,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Untere Seillängen",
+     "name": "Kraxeln auf das Staircase Ledge",
      "von_z": 975,
-     "bis_z": 1005,
-     "baustein": "Steile Wand",
-     "fels": 3,
+     "bis_z": 983,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 72,
+     "steil_grad": 45,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+     "quelle": "https://www.mountainproject.com/route/116573902/staircase",
+     "laenge_m": 10
     },
     {
-     "name": "Obere Seillängen mit der Schlüsselstelle",
-     "von_z": 1005,
-     "bis_z": 1050,
+     "name": "1. Seillänge, leicht nach rechts geneigter Riss",
+     "von_z": 983,
+     "bis_z": 997,
      "baustein": "Riss",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 72,
-     "griffe": 2,
+     "steil_grad": 80,
+     "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+     "quelle": "https://www.mountainproject.com/route/116573902/staircase",
+     "laenge_m": 15
+    },
+    {
+     "name": "2. Seillänge, Quergang nach rechts zu den Abseilringen",
+     "von_z": 997,
+     "bis_z": 998,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116573902/staircase",
+     "laenge_m": 15
+    },
+    {
+     "name": "3. Seillänge, zweiter Riss",
+     "von_z": 998,
+     "bis_z": 1012,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116573902/staircase",
+     "laenge_m": 15
+    },
+    {
+     "name": "Kraxeln zum Rand",
+     "von_z": 1012,
+     "bis_z": 1050,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116573902/staircase",
+     "laenge_m": 20
     },
     {
      "name": "Plateau zur Seilbahn",
@@ -1458,27 +1579,24 @@
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 10,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+     "quelle": "https://www.mountainproject.com/route/116573902/staircase"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
-    "https://www.mountainproject.com/route/116573902/staircase"
+    "https://www.mountainproject.com/route/116573902/staircase",
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
    ],
-   "offen": "Fountain Ledge. Lage und Höhen geschätzt.",
+   "offen": "Verlauf und Längen nach Mountain Project (10 m Vorstieg, dreimal rund 15 m, 20 m Kraxeln). Die Lage am Band und die Höhen sind geschätzt. Welche Länge die schwerste ist, nennt keine Quelle.",
    "gesucht": [
-    "Table Mountain classic rock climbs first ascent history",
-    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
-    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent",
-    "India Venster route description scramble chains Kloof Corner ridge elevation"
+    "Staircase climb Fountain Ledge Table Mountain 1922 pitch description 13"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -1929,11 +2047,9 @@
     "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
     "https://www.summitpost.org/table-mountain/150750"
    ],
-   "offen": "Africa Ledge. Griffschwung unter einem Überhang nahe dem Ausstieg. Lage und Höhen geschätzt.",
+   "offen": "Africa Ledge. Sechs Seillängen, zum Schluss ein Griffschwung unter einem Überhang. Ein weiterer Verlauf ist in keiner gefundenen Quelle beschrieben, darum grob, Lage und Höhen geschätzt.",
    "gesucht": [
-    "Table Mountain classic rock climbs first ascent history",
-    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
-    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent"
+    "Atlantic Crag Table Mountain 1951 David Bell pitches undercut handswing description"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -2041,13 +2157,12 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/668156568",
-    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.mountainproject.com/route/122548438/touch-and-go"
    ],
-   "offen": "Fountain Ledge. Einstieg nach den Koordinaten bei theCrag, Höhen geschätzt. theCrag nennt P. Williams, Cheesmond Rick Williams.",
+   "offen": "Fountain Ledge, 4 Seillängen, rund 80 m. Den Verlauf beschreibt keine gefundene Quelle, darum grob. Einstieg nach den Koordinaten bei theCrag, Höhen geschätzt. theCrag nennt P. Williams, Cheesmond Rick Williams.",
    "gesucht": [
-    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
-    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
-    "Table Mountain classic rock climbs first ascent history"
+    "thecrag Touch and Go Fountain Ledge Table Mountain 20 pitches description 1961"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -2178,13 +2293,12 @@
    "stufe": "B",
    "quellen": [
     "https://www.climbing.co.za/2018/09/africa-amphitheatre-an-historic-big-wall-on-table-mountain/",
-    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://samountain.co.za/roof-of-africa-the-story-of-a-climb-at-the-tip-of-the-african-continent/"
    ],
-   "offen": "Eine der größten Klettereien am Berg, erste direkte Begehung der Wandmitte, erste freie Begehung durch die Brüder Barley und Hartley. Verlauf in der Wand, Teillängen und Höhen geschätzt.",
+   "offen": "Erste gerade Begehung der steilen Wandmitte, 18 Seillängen. Die Quellen nennen 1967 und 1969. Teillängen und Verlauf beschreibt keine gefundene Quelle, darum grob, Höhen geschätzt.",
    "gesucht": [
-    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
-    "thecrag Table Mountain \"Arrow Final\" \"Africa Crag\" \"Atlantic Crag\" \"Barrier Frontal\" \"Staircase\" length pitches first ascent",
-    "Table Mountain classic rock climbs first ascent history"
+    "\"Africa Amphitheatre\" Table Mountain big wall route 18 pitches line description Barley Hartley"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -2293,11 +2407,9 @@
     "https://www.thecrag.com/en/climbing/south-africa/table-mountain/route/4017174738",
     "https://www.summitpost.org/table-mountain/150750"
    ],
-   "offen": "Fountain Ledge. Lage geschätzt, Höhen geschätzt.",
+   "offen": "Fountain Ledge, 4 Seillängen, rund 100 m. Den Verlauf beschreibt keine gefundene Quelle, darum grob. Lage und Höhen geschätzt.",
    "gesucht": [
-    "Table Mountain \"Arrow Final\" \"Africa Crag\" \"Jacob's Ladder\" first ascent year climbers",
-    "Table Mountain Jacob's Ladder Triple Indirect Touch and Go opened by 1960s Africa Ledge first ascent Mamacos",
-    "Table Mountain classic rock climbs first ascent history"
+    "thecrag Triple Indirect Fountain Ledge Table Mountain 21 pitches description"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
