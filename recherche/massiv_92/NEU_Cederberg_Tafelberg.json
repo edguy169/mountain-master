@@ -132,7 +132,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg der Rinne",
+     "name": "Spreizschritt in die Wasserrinne",
+     "lat": -32.4101,
+     "lon": 19.20405,
+     "z": 1928,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Kette",
      "lat": -32.4103,
      "lon": 19.2042,
      "z": 1945,
@@ -148,25 +155,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Zickzackpfad zur Welbedacht-Höhle",
+     "name": "Zickzackpfad durch die Welbedacht-Schlucht zur Höhle",
      "von_z": 1056,
      "bis_z": 1365,
-     "baustein": "Weg und Geröll",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 22,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
-    },
-    {
-     "name": "Aufstieg über die Fahrspur zur Spout-Höhle",
-     "von_z": 1365,
-     "bis_z": 1734,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -177,69 +168,117 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
     },
     {
-     "name": "Geröll zum Sattel und an den Wandfuß",
+     "name": "Steiler Pfad zur Fahrspur und zur Spout-Höhle",
+     "von_z": 1365,
+     "bis_z": 1734,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
+    },
+    {
+     "name": "Über den Sattel und am Wandfuß zur Pillar Box",
      "von_z": 1734,
      "bis_z": 1885,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 32,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
     },
     {
-     "name": "Enge Gipfelrinne mit Spreizschritt und Kettenrinne",
+     "name": "Geröllrinne mit Klettersteilen",
      "von_z": 1885,
+     "bis_z": 1922,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
+    },
+    {
+     "name": "Luftiger Spreizschritt über die Lücke in die glatte Wasserrinne",
+     "von_z": 1922,
+     "bis_z": 1928,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
+    },
+    {
+     "name": "Senkrechter, glatter Schluss mit Kette",
+     "von_z": 1928,
      "bis_z": 1945,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 4,
+     "steil_grad": 80,
+     "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/",
+     "laenge_m": 8
     },
     {
-     "name": "Gipfelplatte",
+     "name": "Gipfelplatte mit Steinmännern",
      "von_z": 1945,
      "bis_z": 1969,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 10,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html",
+    "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/",
     "https://sites.google.com/site/mountainmeanderswiki/Home/cape-country/cederberg/tafelberg-gully-route",
-    "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail",
+    "https://capetrek.co.za/tafelberg-hike-in-the-cederberg/",
+    "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html",
     "https://southafrica.co.za/cederberg-climbers-paradise.html"
    ],
-   "offen": "Die erste Besteigung 1896 lief über eine steile Rinne hinter der Spout-Säule mit einem rund 8 m hohen Kamin, das passt zu dieser Rinne. Wegpunkte am Höhenraster geschätzt, die Lage der Rinne ist nur beschrieben. Grad geschätzt.",
+   "offen": "Die erste Besteigung 1896 lief über eine steile Rinne hinter der Spout-Säule mit einem rund 8 m hohen Kamin, das passt zu dieser Rinne. Wanderbeschreibungen nennen oben drei kurze Kletterstellen mit festen Seilen oder Ketten. Höhen der Stellen nennt keine Quelle, am Höhenraster geschätzt. Grad nach der Quelle B (leicht).",
    "gesucht": [
-    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
-    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
-    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+    "Cederberg Tafelberg summit hike Welbedacht gully chimney scramble route description Spout Cave"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -303,7 +342,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg der Rinne",
+     "name": "Spreizschritt in die Wasserrinne",
+     "lat": -32.4101,
+     "lon": 19.20405,
+     "z": 1928,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Kette",
      "lat": -32.4103,
      "lon": 19.2042,
      "z": 1945,
@@ -319,25 +365,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Zickzackpfad zur Welbedacht-Höhle",
+     "name": "Zickzackpfad durch die Welbedacht-Schlucht zur Höhle",
      "von_z": 1056,
      "bis_z": 1365,
-     "baustein": "Weg und Geröll",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 22,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
-    },
-    {
-     "name": "Aufstieg über die Fahrspur zur Spout-Höhle",
-     "von_z": 1365,
-     "bis_z": 1734,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -348,69 +378,117 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
     },
     {
-     "name": "Geröll zum Sattel und an den Wandfuß",
+     "name": "Steiler Pfad zur Fahrspur und zur Spout-Höhle",
+     "von_z": 1365,
+     "bis_z": 1734,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
+    },
+    {
+     "name": "Über den Sattel und am Wandfuß zur Pillar Box",
      "von_z": 1734,
      "bis_z": 1885,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 32,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
     },
     {
-     "name": "Enge Gipfelrinne mit Spreizschritt und Kettenrinne",
+     "name": "Geröllrinne mit Klettersteilen",
      "von_z": 1885,
+     "bis_z": 1922,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
+    },
+    {
+     "name": "Luftiger Spreizschritt über die Lücke in die glatte Wasserrinne",
+     "von_z": 1922,
+     "bis_z": 1928,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
+    },
+    {
+     "name": "Senkrechter, glatter Schluss mit Kette",
+     "von_z": 1928,
      "bis_z": 1945,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 4,
+     "steil_grad": 80,
+     "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/",
+     "laenge_m": 8
     },
     {
-     "name": "Gipfelplatte",
+     "name": "Gipfelplatte mit Steinmännern",
      "von_z": 1945,
      "bis_z": 1969,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 10,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+     "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html",
+    "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail/",
     "https://sites.google.com/site/mountainmeanderswiki/Home/cape-country/cederberg/tafelberg-gully-route",
-    "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail",
+    "https://capetrek.co.za/tafelberg-hike-in-the-cederberg/",
+    "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html",
     "https://southafrica.co.za/cederberg-climbers-paradise.html"
    ],
    "offen": "Üblicher Rückweg, gilt als schwieriger als der Aufstieg. Wegpunkte in Aufstiegsrichtung.",
    "gesucht": [
-    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
-    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
-    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+    "Cederberg Tafelberg summit hike Welbedacht gully chimney scramble route description Spout Cave"
    ],
    "vor_1963": true,
    "gleich_wie": "MM_NEU_TAFELBERG_LEICHTESTER_WEG"
@@ -762,12 +840,12 @@
    "jahr": 1947,
    "erstbegeher": [
     "E. Keen",
-    "B. Russell",
+    "B. Russel",
     "H. Wong"
    ],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "SA 13, 6 Seillängen, rund 200 m",
+   "grad_original": "SA 13, 6 Seillängen, 197 m",
    "grad_uiaa": "IV+",
    "wert_fels": 4,
    "wert_eis": 0,
@@ -782,29 +860,43 @@
      "genau": "belegt"
     },
     {
-     "name": "Stand nach dem Quergang",
-     "lat": -32.41205,
-     "lon": 19.2043,
-     "z": 1840,
+     "name": "Band über dem grauen Riss",
+     "lat": -32.41219,
+     "lon": 19.20433,
+     "z": 1822,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg des Kamins auf das breite Band",
-     "lat": -32.4119,
+     "name": "Stand nach dem Quergang",
+     "lat": -32.41235,
+     "lon": 19.20435,
+     "z": 1835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band mit kurzem Kamin",
+     "lat": -32.41222,
      "lon": 19.2044,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites Band über dem langen Kamin",
+     "lat": -32.41215,
+     "lon": 19.20443,
      "z": 1905,
      "genau": "geschätzt"
     },
     {
      "name": "Ende des Bandquergangs",
      "lat": -32.4116,
-     "lon": 19.20425,
+     "lon": 19.2044,
      "z": 1915,
      "genau": "geschätzt"
     },
     {
      "name": "Oberer Wandrand",
-     "lat": -32.4115,
+     "lat": -32.41152,
      "lon": 19.20455,
      "z": 1958,
      "genau": "geschätzt"
@@ -819,68 +911,106 @@
    ],
    "abschnitte": [
     {
-     "name": "Graue Verschneidung und Quergang",
+     "name": "1. Seillänge, grauer Riss mit guten Griffen (SA 12)",
      "von_z": 1800,
-     "bis_z": 1840,
-     "baustein": "Quergang",
+     "bis_z": 1822,
+     "baustein": "Riss",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 75,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+     "laenge_m": 25
     },
     {
-     "name": "Linkswärts unter dem langen Dach und durch den Kamin",
-     "von_z": 1840,
+     "name": "2. Seillänge, Quergang rechts über Blöcke (SA 11)",
+     "von_z": 1822,
+     "bis_z": 1835,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+     "laenge_m": 45
+    },
+    {
+     "name": "3. Seillänge, links hinauf unter das lange Dach (SA 13)",
+     "von_z": 1835,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+     "laenge_m": 45
+    },
+    {
+     "name": "4. Seillänge, enger Kamin am Klemmblock und Riss (SA 12)",
+     "von_z": 1875,
      "bis_z": 1905,
      "baustein": "Kamin",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 78,
-     "griffe": 2,
+     "steil_grad": 85,
+     "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+     "laenge_m": 35
     },
     {
-     "name": "Gehen und Queren auf dem breiten Band",
+     "name": "5. Seillänge und 50 m Band nach links (SA 12)",
      "von_z": 1905,
      "bis_z": 1915,
      "baustein": "Quergang",
-     "fels": 3,
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+     "laenge_m": 62
     },
     {
-     "name": "Felsfinger und tiefer Riss zum Rand",
+     "name": "6. Seillänge, Felsfinger und tiefer Riss (SA 13)",
      "von_z": 1915,
      "bis_z": 1958,
      "baustein": "Riss",
      "fels": 4,
      "eis": 0,
      "steil_grad": 80,
-     "griffe": 2,
+     "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+     "laenge_m": 35
     },
     {
      "name": "Gipfelplatte",
@@ -889,7 +1019,7 @@
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 10,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
@@ -902,14 +1032,12 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
-    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces",
-    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
    ],
-   "offen": "theCrag nennt den 28.12.1947. Einstiegskoordinate von theCrag, Höhen am Raster geschätzt, die Seillängen ergeben mit den Quergängen mehr Länge als die Wandhöhe.",
+   "offen": "Am 28. Dezember 1947 von E. Keen, B. Russel und H. Wong eröffnet. Sechs Seillängen mit 25, 45, 45, 35, 12 und 35 m, dazu 20 m und 50 m Gehen auf dem Band. Einstieg nach theCrag, die übrigen Lagen und alle Höhen geschätzt.",
    "gesucht": [
-    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
-    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
-    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+    "Tafelberg Frontal Cederberg rock climb pitches route description 1947"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1039,8 +1167,8 @@
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "SA 16",
-   "grad_uiaa": "V+",
-   "wert_fels": 5,
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -1053,16 +1181,23 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte",
-     "lat": -32.41152,
-     "lon": 19.20402,
-     "z": 1875,
+     "name": "Erstes Band",
+     "lat": -32.41157,
+     "lon": 19.20396,
+     "z": 1835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter den Blöcken",
+     "lat": -32.41148,
+     "lon": 19.20412,
+     "z": 1915,
      "genau": "geschätzt"
     },
     {
      "name": "Oberer Wandrand",
      "lat": -32.4114,
-     "lon": 19.204250000000002,
+     "lon": 19.20425,
      "z": 1955,
      "genau": "geschätzt"
     },
@@ -1076,36 +1211,52 @@
    ],
    "abschnitte": [
     {
-     "name": "Untere Seillängen",
+     "name": "Erste Seillänge auf ein Band",
      "von_z": 1800,
-     "bis_z": 1875,
+     "bis_z": 1835,
      "baustein": "Steile Wand",
      "fels": 4,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 3,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
     },
     {
-     "name": "Obere Seillängen mit der Schlüsselstelle",
-     "von_z": 1875,
-     "bis_z": 1955,
+     "name": "Gute Längen mit großen Griffen (SA 15 bis 16)",
+     "von_z": 1835,
+     "bis_z": 1915,
      "baustein": "Steile Wand",
-     "fels": 5,
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 85,
      "griffe": 2,
      "haken": 0,
-     "fest": "fest",
+     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    },
+    {
+     "name": "Über Blöcke in die Verschneidung zum Rand",
+     "von_z": 1915,
+     "bis_z": 1955,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
     },
     {
      "name": "Gipfelplatte",
@@ -1114,26 +1265,26 @@
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 8,
+     "steil_grad": 10,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+     "quelle": "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces",
-    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/",
+    "https://www.climbing.co.za/wiki/Tafelberg_Main_Wall",
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
    ],
-   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "offen": "1952 von Mike Mamacos und Frank Villa eröffnet. Eine Quelle nennt drei gute Seillängen (SA 15 und 16), eine andere erwähnt eine vierte Länge über Blöcke in eine Verschneidung. Längen in Metern und die Lage der schwersten Stelle nennt keine Quelle, Verlauf darum grob und geschätzt.",
    "gesucht": [
-    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
-    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
-    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+    "Maiden's Prayer Cederberg Tafelberg climb pitch description MCSA journal 1952",
+    "thecrag \"Maiden's Prayer\" 16 Tafelberg Cederberg pitches 1952 Mamacos Villa"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
