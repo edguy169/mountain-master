@@ -2679,9 +2679,9 @@
    "bild": 102
   }
  ],
- "felder": 70569,
+ "felder": 70619,
  "felder_gelaende": 48449,
- "routen": 71,
+ "routen": 124,
  "quellen": [
   {
    "was": "Höhen",
@@ -2710,5 +2710,6 @@
   "flaeche_im_gebauten_km2": 161.2,
   "einheiten": 1,
   "nebengipfel": 17
- }
+ },
+ "felder_beim_bau": 70569
 }
