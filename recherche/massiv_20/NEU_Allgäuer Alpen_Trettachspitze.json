@@ -146,13 +146,13 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
-    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf",
+    "https://summitpost.org/trettachspitze/151166"
    ],
-   "offen": "Erste Begehung des Grates nicht belegt. Punkte geschätzt.",
+   "offen": "Keine Quelle nennt den Verlauf. Bekannt: II bis III-, einige gebohrte Abseilstellen. Die Abschnitte bleiben grob.",
    "gesucht": [
-    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
-    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
-    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+    "Trettachspitze Nordwestgrat Seillängen Topo III- Einstieg Tourenbericht",
+    "Trettachspitze Nordwestgrat hikr Platte Kamin Band Schlüsselstelle Abseilstellen Bericht"
    ],
    "vor_1963": true
   },
@@ -254,13 +254,13 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
-    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
+    "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf",
+    "https://summitpost.org/trettachspitze/151166"
    ],
    "offen": "Gleich dem üblichen Weg.",
    "gesucht": [
-    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
-    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
-    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+    "Trettachspitze Nordwestgrat Seillängen Topo III- Einstieg Tourenbericht",
+    "Trettachspitze Nordwestgrat hikr Platte Kamin Band Schlüsselstelle Abseilstellen Bericht"
    ],
    "vor_1963": true,
    "gleich_wie": "MM_NEU_TRETTACHSPITZE_LEICHTESTER_WEG"
@@ -277,7 +277,7 @@
    "grad_original": "III",
    "grad_uiaa": "III",
    "wert_fels": 3,
-   "wert_eis": 1,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -289,10 +289,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Band in der Nordwand",
+     "name": "Grat über den Wilden Gräben",
      "lat": 47.3043,
      "lon": 10.296,
      "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband unter dem Gipfelüberhang",
+     "lat": 47.3039,
+     "lon": 10.2958,
+     "z": 2540,
      "genau": "geschätzt"
     },
     {
@@ -305,36 +312,84 @@
    ],
    "abschnitte": [
     {
-     "name": "Band in die Nordwand",
+     "name": "Firnfeld zum Fuß der Wand",
      "von_z": 2330,
-     "bis_z": 2440,
-     "baustein": "Quergang",
-     "fels": 2,
-     "eis": 1,
-     "steil_grad": 48,
-     "griffe": 1,
+     "bis_z": 2370,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
     },
     {
-     "name": "Grat zum Gipfel, III",
+     "name": "Plattiger Fels, steiles Geröll und Schneefleck zum Grat",
+     "von_z": 2370,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Ausgesetzte Himmelsleiter am Grat (III)",
      "von_z": 2440,
-     "bis_z": 2595,
+     "bis_z": 2540,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
      "steil_grad": 55,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": "brüchig",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "loses Gestein, keine Haken",
      "alle_tage": null,
-     "quelle": "https://www.bergwelten.com/t/b/39968"
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Schmales Band in die Nordwand",
+     "von_z": 2540,
+     "bis_z": 2560,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
+    },
+    {
+     "name": "Breiteres Band und steile Rinnen zum Gipfel",
+     "von_z": 2560,
+     "bis_z": 2595,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/trettachspitze-ostwand/"
     }
    ],
    "stufe": "B",
@@ -343,11 +398,9 @@
     "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf",
     "https://www.bergwelten.com/t/b/39968"
    ],
-   "offen": "August 1855. Ob der genaue Weg von damals der heutige Grat ist, ist nicht sicher. Bergzeit nennt zwei Brüder, alpen-guide drei.",
+   "offen": "Verlauf nach der Erzählung der Erstbesteigung von 1855 (Bergzeit), Höhen geschätzt. Bergwelten: III, brüchig, keine Haken. Bergzeit nennt zwei Brüder, alpen-guide drei.",
    "gesucht": [
-    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
-    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
-    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+    "Trettachspitze Nordostgrat Nordwandband III Kletterei Seillängen Beschreibung"
    ],
    "vor_1963": true
   },
@@ -428,11 +481,9 @@
     "https://www.bergzeit.de/magazin/trettachspitze-ostwand/",
     "https://www.alpen-guide.de/reisefuehrer/poi/trettachspitze-oberstdorf"
    ],
-   "offen": "Etwa 400 m, 15 Seillängen, nur 16 Haken. UIAA VI ist aus der Beschreibung geschätzt.",
+   "offen": "Etwa 400 m, 15 Seillängen, nur 16 Haken, mitten durch den steilsten Wandteil. Keine Quelle nennt den Verlauf im Einzelnen. UIAA VI ist aus der Beschreibung geschätzt.",
    "gesucht": [
-    "Trettachspitze Erstbesteigung Routen Nordostgrat Nordwestgrat Südwand Westwand Erstbegehung",
-    "Trettachspitze Westwand Kletterroute Erstbegehung Heimhuber Schwarzer Riss Ostwand Orientexpress Südwand",
-    "Trettachspitze Geschichte 1855 Jochum Nordostgrat Nordwestgrat Hermann von Barth Erstbegehung Südwand Nordwand"
+    "Trettachspitze Ostwand Lobenhoffer Dusch 1934 Seillängen Verlauf Riss Kamin"
    ],
    "vor_1963": true
   },
