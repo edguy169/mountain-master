@@ -1,0 +1,1323 @@
+{
+ "ziel": "NEU|Krimgebirge|Ai-Petri",
+ "name": "Ai-Petri",
+ "hoehe": 1234,
+ "lat": 44.4492,
+ "lon": 34.0558,
+ "gestein": [
+  {
+   "was": "Südabbruch und Zacken",
+   "gestein": "Kalk (Riffkalk aus dem Oberjura)",
+   "fest": "fest",
+   "quelle": "https://www.poluostrov-krym.com/dostoprimechatelnosti/gory-doliny/ay-petri.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Ai-Petri",
+   "lat": 44.4492,
+   "lon": 34.0558,
+   "z": 1234,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://znanierussia.ru/articles/%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8"
+  },
+  {
+   "art": "gipfel",
+   "name": "Westgipfel",
+   "lat": 44.4478,
+   "lon": 34.0492,
+   "z": 1220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinist.biz/class/crimea"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ostgipfel",
+   "lat": 44.4496,
+   "lon": 34.059,
+   "z": 1100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpinist.biz/class/crimea"
+  },
+  {
+   "art": "ort",
+   "name": "Lichtung Chosta-Basch",
+   "lat": 44.4335,
+   "lon": 34.064,
+   "z": 300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64807451"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_AI_PETRI_SUEDGRAT",
+   "name": "Südgrat (По Ю гребню)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": "W. Braschkin, O. Grippa",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3Б (russisch)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lichtung Chosta-Basch",
+     "lat": 44.4335,
+     "lon": 34.064,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts der Hauptrinne",
+     "lat": 44.4456,
+     "lon": 34.0565,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Kiefer am Grat",
+     "lat": 44.4466,
+     "lon": 34.0562,
+     "z": 1020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter den Zacken",
+     "lat": 44.4485,
+     "lon": 34.056,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ai-Petri",
+     "lat": 44.4492,
+     "lon": 34.0558,
+     "z": 1234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald zur Wand",
+     "von_z": 300,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    },
+    {
+     "name": "Wand mit glatter Stelle, Leitern und Haken",
+     "von_z": 900,
+     "bis_z": 980,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 5,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807398"
+    },
+    {
+     "name": "Verschneidung mit vorspringendem Block und Riss",
+     "von_z": 980,
+     "bis_z": 1020,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 5,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807398"
+    },
+    {
+     "name": "Langer Grat an zwei Türmen vorbei",
+     "von_z": 1020,
+     "bis_z": 1200,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807398"
+    },
+    {
+     "name": "Rinne zum Sattel und zum Gipfel",
+     "von_z": 1200,
+     "bis_z": 1234,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807398"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/class/crimea",
+    "https://summitx.info/en/articles/64807398"
+   ],
+   "offen": "Lange Gratkletterei mit schwerem Anfang. Jahr und Namen aus dem Verzeichnis der Krim-Routen, das selbst vor Unsicherheiten warnt. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Ай-Петри по южному гребню 3Б первопрохождение год маршрут Главная вершина кто первым"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_ZENTRALWAND",
+   "name": "Zentralwand mit Überschreitung der Zacken",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": "S. Frolow, W. Gontscharow",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5А (russisch)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lichtung Chosta-Basch",
+     "lat": 44.4335,
+     "lon": 34.064,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiefer am schrägen Band",
+     "lat": 44.4452,
+     "lon": 34.0546,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Grotte",
+     "lat": 44.4462,
+     "lon": 34.0545,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das schräge Plateau",
+     "lat": 44.447,
+     "lon": 34.0544,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptzacken",
+     "lat": 44.4486,
+     "lon": 34.0548,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ai-Petri",
+     "lat": 44.4492,
+     "lon": 34.0558,
+     "z": 1234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald zur Wand",
+     "von_z": 300,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    },
+    {
+     "name": "Kamin über dem schrägen Band",
+     "von_z": 850,
+     "bis_z": 900,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+    },
+    {
+     "name": "Band und Verschneidungen bis zur Grotte",
+     "von_z": 900,
+     "bis_z": 980,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+    },
+    {
+     "name": "Ausstiegswand zum Plateau",
+     "von_z": 980,
+     "bis_z": 1050,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+    },
+    {
+     "name": "Schräges Plateau zur Schulter des ersten Zackens",
+     "von_z": 1050,
+     "bis_z": 1150,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+    },
+    {
+     "name": "Zacken mit brüchigem Fels",
+     "von_z": 1150,
+     "bis_z": 1200,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+    },
+    {
+     "name": "Sehr schwere Stelle und Wand zum Gipfelturm",
+     "von_z": 1200,
+     "bis_z": 1234,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/class/crimea",
+    "https://summitx.info/media/1/2yuQHQ9XJUpoGmJgGWNKmSKos2V1L247/%D0%9A%D1%80%D1%8B%D0%BC.%20%D0%90%D0%B9-%D0%9F%D0%B5%D1%82%D1%80%D0%B8%20(%D0%93%D0%BB.)%20%D1%86%D0%B5%D0%BD%D1%82%D1%80.%20%D1%81%20%D1%82%D1%80%D0%B0%D0%B2%D0%B5%D1%80%D1%81%D0%BE%D0%BC%20%D0%B7%D1%83%D0%B1%D1%86%D0%BE%D0%B2,%2055%D0%90.docx"
+   ],
+   "offen": "Rund 700 m Kletterstrecke, etwa 6 Stunden. Jahr und Namen aus dem Verzeichnis der Krim-Routen, das selbst vor Unsicherheiten warnt. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "классификатор скальных маршрутов Крыма Ай-Петри перечень автор первопрохождения год категория"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_SUEDOSTGRAT",
+   "name": "Südostgrat zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "W. Gontscharow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3Б (russisch)",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wald unter der Ostwand",
+     "lat": 44.443,
+     "lon": 34.0655,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratansatz in Wandmitte",
+     "lat": 44.4468,
+     "lon": 34.0628,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiefer am Grat",
+     "lat": 44.448,
+     "lon": 34.0612,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm unter dem Gipfel",
+     "lat": 44.4492,
+     "lon": 34.0596,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 44.4496,
+     "lon": 34.059,
+     "z": 1100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Küstenstraße bei Mischor",
+     "von_z": 500,
+     "bis_z": 720,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58783298/about"
+    },
+    {
+     "name": "Grat, Quergang und schräges Band zum Kamin",
+     "von_z": 720,
+     "bis_z": 900,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58783298/about"
+    },
+    {
+     "name": "Leichter Gratteil",
+     "von_z": 900,
+     "bis_z": 1070,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58783298/about"
+    },
+    {
+     "name": "Schwerer Turm unter dem Gipfel",
+     "von_z": 1070,
+     "bis_z": 1100,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58783298/about"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/class/crimea",
+    "https://summitx.info/ja/routes/58783298/about"
+   ],
+   "offen": "Länge 580 m, etwa 6 Stunden. Endet auf dem Ostgipfel (1100 m), dann aufs Plateau. Jahr und Namen aus dem Verzeichnis der Krim-Routen, das selbst vor Unsicherheiten warnt. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Ай-Петри по юго-восточному гребню 3Б Гончаров 1972 восхождение отчет Восточная вершина"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_WESTGRAT",
+   "name": "Westgrat zum Westgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": "W. Kostritschenko, W. Klatajewski",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3Б (russisch)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lichtung Chosta-Basch",
+     "lat": 44.4335,
+     "lon": 34.064,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts vom Kamin",
+     "lat": 44.4446,
+     "lon": 34.0486,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Kiefer",
+     "lat": 44.4452,
+     "lon": 34.0488,
+     "z": 925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Kamin",
+     "lat": 44.4462,
+     "lon": 34.049,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 44.4478,
+     "lon": 34.0492,
+     "z": 1220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald zur Wand",
+     "von_z": 300,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    },
+    {
+     "name": "Steilwand, Ecke und Kamin zur Kiefer",
+     "von_z": 850,
+     "bis_z": 925,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    },
+    {
+     "name": "Grat und Kamine von Kiefer zu Kiefer",
+     "von_z": 925,
+     "bis_z": 1050,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    },
+    {
+     "name": "Oberer Teil zum Westgipfel",
+     "von_z": 1050,
+     "bis_z": 1220,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/class/crimea",
+    "https://summitx.info/en/articles/64807451"
+   ],
+   "offen": "Schwerer Anfang mit Hakensicherung. Jahr und Namen aus dem Verzeichnis der Krim-Routen, das selbst vor Unsicherheiten warnt. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Ай-Петри Западная вершина по западной стене 4А западному гребню 3Б описание маршрута первопроход"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_WESTWAND",
+   "name": "Westwand zum Westgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1963,
+   "erstbegeher": "W. Gumenjuk, W. Gontscharow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4А (russisch)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lichtung Chosta-Basch",
+     "lat": 44.4335,
+     "lon": 34.064,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg links der Hauptrinne",
+     "lat": 44.4448,
+     "lon": 34.0518,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band mit Steinmann",
+     "lat": 44.4459,
+     "lon": 34.0512,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Gipfelturm",
+     "lat": 44.4466,
+     "lon": 34.0504,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": 44.4478,
+     "lon": 34.0492,
+     "z": 1220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald zur Wand",
+     "von_z": 300,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807451"
+    },
+    {
+     "name": "Ecke und Mulde zur Rinnenwand",
+     "von_z": 850,
+     "bis_z": 920,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807453"
+    },
+    {
+     "name": "Gerade Wand zum großen Band",
+     "von_z": 920,
+     "bis_z": 1000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807453"
+    },
+    {
+     "name": "Band nach links zum Grat",
+     "von_z": 1000,
+     "bis_z": 1080,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807453"
+    },
+    {
+     "name": "Grat mit zwei Türmen und Riss am Gipfelturm",
+     "von_z": 1080,
+     "bis_z": 1220,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807453"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/class/crimea",
+    "https://summitx.info/en/articles/64807453"
+   ],
+   "offen": "Länge 650 m, etwa 6 Stunden. Jahr und Namen aus dem Verzeichnis der Krim-Routen, das selbst vor Unsicherheiten warnt. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Ай-Петри Западная вершина по западной стене 4А западному гребню 3Б описание маршрута первопроход"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_ANOMALNY_SENTJABR",
+   "name": "Anomaler September (Аномальный сентябрь)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "Michail Sagirnjak, Sergei Pugatschow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6А (russisch), V, VI+, A2 bis A3",
+   "grad_uiaa": 6,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ostwand",
+     "lat": 44.447,
+     "lon": 34.0622,
+     "z": 580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiefer über der Platte",
+     "lat": 44.4477,
+     "lon": 34.0614,
+     "z": 680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasterrasse",
+     "lat": 44.4483,
+     "lon": 34.0606,
+     "z": 790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Baum über der Wand",
+     "lat": 44.4488,
+     "lon": 34.06,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 44.4496,
+     "lon": 34.059,
+     "z": 1100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Schrofen zur Platte",
+     "von_z": 580,
+     "bis_z": 630,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    },
+    {
+     "name": "Schräge Platte zur Kiefer",
+     "von_z": 630,
+     "bis_z": 680,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    },
+    {
+     "name": "Risse und Rinne mit künstlicher Kletterei",
+     "von_z": 680,
+     "bis_z": 760,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    },
+    {
+     "name": "Überhängender Kamin zur Grasterrasse",
+     "von_z": 760,
+     "bis_z": 810,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 6,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    },
+    {
+     "name": "Unter Platten durch Kamine und Risse",
+     "von_z": 810,
+     "bis_z": 900,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    },
+    {
+     "name": "Wald und Schrofen zum Weg nach Mischor",
+     "von_z": 900,
+     "bis_z": 1100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64807423",
+    "https://alpinist.biz/class/crimea"
+   ],
+   "offen": "Erstbegangen am 29. September 2013. 520 m Höhenunterschied, davon 270 m Wand. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Ай-Петри маршрут Перья юго-западная стена 5Б Аномальный сентябрь 6А первопрохождение команда"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_NOWOLUNIJE",
+   "name": "Neumond (Новолуние)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "Sergei Pugatschow, Stanislaw Tschetwerik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5Б (russisch), bis VI+, A2",
+   "grad_uiaa": 6,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rechter Teil der Rinne",
+     "lat": 44.4472,
+     "lon": 34.06,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Terrasse",
+     "lat": 44.4479,
+     "lon": 34.0598,
+     "z": 815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhänge in Wandmitte",
+     "lat": 44.4485,
+     "lon": 34.0595,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Wandende",
+     "lat": 44.4491,
+     "lon": 34.0592,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 44.4496,
+     "lon": 34.059,
+     "z": 1100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Vorbau",
+     "von_z": 700,
+     "bis_z": 815,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807411"
+    },
+    {
+     "name": "Erste steile Längen",
+     "von_z": 815,
+     "bis_z": 900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 5,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807411"
+    },
+    {
+     "name": "Überhängende Längen",
+     "von_z": 900,
+     "bis_z": 980,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807411"
+    },
+    {
+     "name": "Senkrechte Ausstiegslängen",
+     "von_z": 980,
+     "bis_z": 1060,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 6,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807411"
+    },
+    {
+     "name": "Ausstieg zum Ostgipfel",
+     "von_z": 1060,
+     "bis_z": 1100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807411"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/class/crimea",
+    "https://summitx.info/en/articles/64807411"
+   ],
+   "offen": "460 m lang. Das Verzeichnis nennt 2013, der Bericht nur Anfang November. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Ай-Петри маршрут Перья юго-западная стена 5Б Аномальный сентябрь 6А первопрохождение команда"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Taraktasch-Pfad",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Wasserfall Utschan-Su",
+     "lat": 44.4747,
+     "lon": 34.085,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsen des Taraktasch",
+     "lat": 44.463,
+     "lon": 34.0745,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaukante",
+     "lat": 44.457,
+     "lon": 34.061,
+     "z": 1170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ai-Petri",
+     "lat": 44.4492,
+     "lon": 34.0558,
+     "z": 1234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad zu den Felsen",
+     "von_z": 660,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://outdoorukraine.com/en/3470"
+    },
+    {
+     "name": "Steiler Felspfad mit Treppen und Geländern",
+     "von_z": 850,
+     "bis_z": 1170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://outdoorukraine.com/en/3470"
+    },
+    {
+     "name": "Über das Plateau zum Gipfel",
+     "von_z": 1170,
+     "bis_z": 1234,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://outdoorukraine.com/en/3470"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://outdoorukraine.com/en/3470"
+   ],
+   "offen": "Technisch nicht schwer, 3 bis 4 Stunden bis aufs Plateau. Alternativ fährt eine Seilbahn von Mischor nach oben. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Таракташская тропа от водопада Учан-Су на плато Ай-Петри высота начала длина подъема описание"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_AI_PETRI_ABSTIEG",
+   "name": "Abstieg auf dem Pfad nach Mischor",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mischor",
+     "lat": 44.433,
+     "lon": 34.08,
+     "z": 150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfad unter der Ostwand",
+     "lat": 44.444,
+     "lon": 34.069,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aufs Plateau",
+     "lat": 44.4525,
+     "lon": 34.0625,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ai-Petri",
+     "lat": 44.4492,
+     "lon": 34.0558,
+     "z": 1234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad von unten",
+     "von_z": 150,
+     "bis_z": 520,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58783298/about"
+    },
+    {
+     "name": "Steiler Pfad neben den Wänden",
+     "von_z": 520,
+     "bis_z": 1100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64807423"
+    },
+    {
+     "name": "Plateau bis zum Gipfel",
+     "von_z": 1100,
+     "bis_z": 1234,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/ja/routes/58783298/about"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/ja/routes/58783298/about",
+    "https://summitx.info/en/articles/64807423"
+   ],
+   "offen": "Üblicher Rückweg der Kletterer. Im Aufstiegssinn eingetragen. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "классификатор скальных маршрутов Крыма Ай-Петри перечень автор первопрохождения год категория"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_fehlend": "Ohne beschriebenen Verlauf nicht eingetragen, obwohl im Verzeichnis: Перья (5Б, 1971, Ch. Kornys), ЭКС 2005, Südwestgrat 2А 1971, Камины, Кенсицкого, Табличка 1968, Пиноккио 1994, Ostrinne 1Б 1970, Глаз 1982, Aschenwand 1973, Südpfeiler 1971 und 1975, Акула 2005, Лишаева. Dazu neuere 6А ohne Jahr und viele Sportrouten."
+}

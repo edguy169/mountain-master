@@ -405,7 +405,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 158.1 Krimgebirge (1 Ziele, 0 Einträge)
 
-- [ ] Ai-Petri (1234 m), 0, `recherche/massiv_125/NEU_Krimgebirge_Ai-Petri.json`
+- [x] Ai-Petri (1234 m), 0, `recherche/massiv_125/NEU_Krimgebirge_Ai-Petri.json`
 
 ### Stück 146.1 Southern Carpathians, Coștila (1 Ziele, 3 Einträge)
 
