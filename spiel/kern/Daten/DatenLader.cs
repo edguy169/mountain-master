@@ -38,6 +38,7 @@ public static class DatenLader
                 string T(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString()! : "";
                 int Z(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out int i) ? i : 0;
                 if (e.ValueKind != JsonValueKind.Object || T("ordner").Length == 0) { bericht.Fehler(anzeige, "laden.index_ohne_ordner"); continue; }
+                if (T("art") == "Abenteuer") continue;      // eigene Kartenart (FORMAT.md, Abenteuer), das Spiel kann sie noch nicht laden
                 liste.Add(new Gegend(Z("nr"), T("ordner"), T("name"), T("art"), Z("felder"), Z("routen"), Z("version"), Directory.Exists(Path.Combine(wurzel, "massive", T("ordner")))));
             }
         }
