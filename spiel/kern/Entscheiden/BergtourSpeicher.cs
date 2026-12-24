@@ -42,8 +42,8 @@ public sealed partial class Bergtour
 
     private const string Abseilen = "abseilen";       // statt eines Wegs hinunter: auf der eigenen Linie abgeseilt (P340)
     // Eine Route aus der Karte steht nur mit ihrer Kennung da, eine eigene Linie mit ihren Feldern
-    private static JsonNode Speichern(Weg w) => w.Route is { } r ? JsonValue.Create(r.Id) : new JsonObject { ["linie"] = w.Stellen[0].Linie, ["felder"] = Feld(w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) };
-    private Weg LadeWeg(JsonNode n, bool ab) => n is JsonObject o ? Weg.Ueber(_g, Nummern(o["felder"]), _u.Regeln, _welt.Jahr.Steht, o["linie"]?.GetValue<string>())
+    internal static JsonNode Speichern(Weg w) => w.Route is { } r ? JsonValue.Create(r.Id) : new JsonObject { ["linie"] = w.Stellen[0].Linie, ["felder"] = Feld(w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) };
+    internal Weg LadeWeg(JsonNode n, bool ab) => n is JsonObject o ? Weg.Ueber(_g, Nummern(o["felder"]), _u.Regeln, _welt.Jahr.Steht, o["linie"]?.GetValue<string>())
         : Weg.Auf(_g, _g.Route(n.GetValue<string>()) ?? throw new InvalidDataException("Route " + n), _u.Regeln, ab, _welt.Jahr.Steht);
 
     private static JsonObject Speichern(Streckenplan p) => new() { ["wer"] = Feld(p.Wer), ["h"] = Feld(p.StundenAb), ["e"] = new JsonArray(p.EnergieAb.Select(e => (JsonNode?)Feld(e)).ToArray()) };

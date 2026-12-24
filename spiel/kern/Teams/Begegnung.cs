@@ -8,7 +8,7 @@ namespace MountainMaster.Kern.AndereTeams;
 // Zwei Gruppen treffen sich: erzählen, warnen, zusammen weitergehen oder nicht (P167, P170, P285)
 public sealed partial class Gemeinschaft
 {
-    private readonly Dictionary<(int, int), DateOnly> _getroffen = new(); private readonly HashSet<(int, int)> _gesehen = new(), _gefragt = new();
+    private readonly Dictionary<(int, int, bool), DateOnly> _getroffen = new(); private readonly HashSet<(int, int)> _gesehen = new(), _gefragt = new();
     public int Getroffen { get; private set; }
 
     /// <summary>Wollen beide dasselbe, was nur einer haben kann (P285)?</summary>
@@ -24,9 +24,9 @@ public sealed partial class Gemeinschaft
             if (o == t || o.Fern || o.Tour is null) continue;
             foreach (var b in o.Tour.Gruppen.ToArray())
             {
-                if (b.Stand != Gruppenstand.Unterwegs || SindZusammen(g, b) || g.Stand != Gruppenstand.Unterwegs) continue; int dort = Ort(b, g.Jetzt); double weit = Abstand(hier, dort);
+                if (b.Stand != Gruppenstand.Unterwegs || b.Beginn > g.Jetzt || SindZusammen(g, b) || g.Stand != Gruppenstand.Unterwegs) continue; int dort = Ort(b, g.Jetzt); double weit = Abstand(hier, dort);
                 if (weit > ruf) { if (frei && (t == Spieler || o == Spieler)) Sieht(t, g, o, b, hier, dort, weit, tag); continue; }
-                var p = Paar(g, b); bool neu = !_getroffen.TryGetValue(p, out var zuletzt) || zuletzt != tag; if (neu) { _getroffen[p] = tag; Getroffen++; Treffen(t, g, o, b); }
+                var paar = Paar(g, b); var p = (paar.Item1, paar.Item2, g.Abwaerts != b.Abwaerts); bool neu = !_getroffen.TryGetValue(p, out var zuletzt) || zuletzt != tag; if (neu) { _getroffen[p] = tag; Getroffen++; Treffen(t, g, o, b); }
                 if (g.Stand == Gruppenstand.Unterwegs && Leute(g).Any() && Leute(b).Any()) ZusammenWeiter(t, g, o, b);
             }
         }
