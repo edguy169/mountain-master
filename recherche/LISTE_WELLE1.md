@@ -290,7 +290,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Mount Barrill (2320 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_BARRILL.json`
 - [x] Denali North Peak (5934 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI_NORTH_PEAK.json`
 - [x] Mount Silverthrone (4029 m), 2, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_SILVERTHRONE.json`
-- [ ] Mount Crosson (3883 m), 2, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON.json`
+- [x] Mount Crosson (3883 m), 2, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON.json`
 
 ## Stück 11.1 Alaska Range, Mount Deborah (3 Ziele, 10 Einträge)
 

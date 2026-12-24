@@ -1,0 +1,918 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_CROSSON",
+ "name": "Mount Crosson",
+ "hoehe": 3883,
+ "lat": 63.00841,
+ "lon": -151.27669,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Crosson",
+   "lat": 63.00841,
+   "lon": -151.27669,
+   "z": 3883,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakbook.org/peakbook-element/86537/Mount+Crosson.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 über dem Felsband",
+   "lat": 63.008,
+   "lon": -151.241,
+   "z": 2750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 am Horn",
+   "lat": 63.008,
+   "lon": -151.247,
+   "z": 2987,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Westgrat (11.500 Fuß)",
+   "lat": 63.0165,
+   "lon": -151.297,
+   "z": 3505,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel nach Peakbook (UTM 5V 587257 6987696), Höhe 3.883 m nach der Liste, das Höhengitter zeigt 3.886 m, MEF und AAJ nennen 3.901 m beziehungsweise 12.800 Fuß, Wikipedia 3.765 m. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
+ "bemerkung_fehlend": "Die Liste führt zwei Routen. Der Südostgrat ist als Normalweg belegt, Erstbegeher und Jahr sind nicht gefunden. Der Westgrat ist nur im Abstieg von Parks und Hancock (wahrscheinlich 1997) belegt und nicht der Normalweg, wie die Liste behauptet. Neu gefunden ist der Südgrat (MEF, erste Besteigung 1996, nur Kurzeintrag). Nicht aufgenommen sind die Nordostgrat-Überschreitung der Foraker über die Crosson im Winter der 1980er Jahre (NPS-Zusammenfassung, nur Foraker) und die Überschreitung Crosson und Foraker Nordseite, weil sie keine eigene Crosson-Linie ist. Nicht lesbar waren die NPS-Seite zur Sultana-Patrouille (leer), der Bericht MEF 96 25, der AAJ-Bericht von Parks im vollen Wortlaut (Jahr fehlt) und Berichte über den Südostgrat aus der Zeit vor 1990. Das Gestein ist in keiner Quelle genannt.",
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_CROSSON_SOUTHEAST_RIDGE",
+   "name": "Südostgrat über die Ostflanke vom Kahiltna-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade III, Steilschnee, 5.000 Fuß (Bericht 2021)",
+   "grad_uiaa": "Fels 4, Eis 4",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Gletscher am Fuß des Südostgrats (Lage und Höhe aus dem Gitter)",
+     "lat": 63.005,
+     "lon": -151.2,
+     "z": 2111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke, Beginn des Südostgrats (Lage aus dem Gitter)",
+     "lat": 63.006,
+     "lon": -151.224,
+     "z": 2157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der steilen Ostflanke unter dem Felsband (Lage aus dem Gitter)",
+     "lat": 63.009,
+     "lon": -151.236,
+     "z": 2553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Felsband (Höhe geschätzt)",
+     "lat": 63.008,
+     "lon": -151.241,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Horn (9.800 Fuß, Lage aus dem Gitter)",
+     "lat": 63.008,
+     "lon": -151.247,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat auf rund 3.500 m (Lage aus dem Gitter)",
+     "lat": 63.0085,
+     "lon": -151.262,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Crosson",
+     "lat": 63.00841,
+     "lon": -151.27669,
+     "z": 3883,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher vom Lager zum Fuß der Ostflanke (Schlitten, Spalten)",
+     "von_z": 2111,
+     "bis_z": 2157,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Ostflanke, 1.300 Fuß steiler werdender Schnee",
+     "von_z": 2157,
+     "bis_z": 2553,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Felsband (eine 70 m Seillänge), darüber 60 Grad Schnee und senkrechte Wechte zum Lager 1",
+     "von_z": 2553,
+     "bis_z": 2750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Gemischtes Gelände und steiler Schnee, danach flacher",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Steile Flanke unter dem Horn von Lager 2 (Schnee 60 Grad und mehr, schlecht gebunden)",
+     "von_z": 2900,
+     "bis_z": 2987,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Südostgrat mit mäßigem Alpineis und Wechten",
+     "von_z": 2987,
+     "bis_z": 3500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 3500,
+     "bis_z": 3883,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Crosson"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://express.adobe.com/page/s8hVAuRWQkjYY/",
+    "https://en.wikipedia.org/wiki/Mount_Crosson",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "https://wildsnow.com/?p=13197",
+    "https://mef.org.uk/expeditions/british-mount-foraker-alaska"
+   ],
+   "offen": "Zuordnung zur Listenroute ist sicher (Wikipedia nennt den Südostgrat den leichtesten Weg), die Erstbegeher und das Jahr sind aber nicht gefunden worden. Frühestens belegt ist die Begehung durch Robert Durran und Roy Ruddle im Mai und Juni 1990 (MEF), der Südostgrat wird sonst nur als Zugang zum Sultana-Grat der Foraker beschrieben. Ob er vor 1963 begangen wurde, ist offen. Zum Weg selbst. Der Bericht von 2021 (Adobe-Seite) nennt Alaska Grade III, 5.000 Fuß, die sonst übliche Zustiegsrinne über die Südseite war ausgeapert, die Gruppe stieg über die Ostflanke (1.300 Fuß steiler werdender Schnee, Felsband mit einer 70 m Seillänge, 60 Grad Schnee und eine senkrechte Wechte zum Lager 1, 500 Fuß gemischt, steile Flanke unter dem Horn von Lager 2) und drehte auf 9.700 Fuß um. Wildsnow 2014 stieg ebenfalls über die unteren Ostflanken, Lager auf 10.000 Fuß. Parks und Hancock brauchten acht Tage bis zum Gipfel. Oberhalb von 9.700 Fuß gibt es keinen gelesenen Bericht zu den Schwierigkeiten, die Abschnitte darüber sind aus dem Gitter geschätzt. Die Südseitenrinne (NPS 2015 erkundet) ist nicht als eigener Eintrag aufgenommen, weil keine Linie beschrieben ist. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.886 m gegen 3.883 m der Liste) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Das Gestein wird in keiner gelesenen Quelle genannt. Die Höhenangaben der Quellen schwanken (Wikipedia 3.765 m, MEF und Peakbook 3.901 m, Liste 3.883 m). ",
+   "gesucht": [
+    "Mt. Crosson Denali climb Kahiltna Glacier southeast ridge Crosson AAJ",
+    "Mount Crosson first ascent southeast ridge 1970s OR 1980s American Alpine Journal Crosson Kahiltna Glacier first ascent party",
+    "Mount Crosson Southeast Ridge mountainproject Alaska Grade 3 route description camps",
+    "Abruf https://express.adobe.com/page/s8hVAuRWQkjYY/",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "Abruf https://wildsnow.com/?p=13197",
+    "Abruf https://mef.org.uk/expeditions/british-mount-foraker-alaska",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Crosson",
+    "Treffer https://peakbook.org/peakbook-element/86537/Mount+Crosson.html"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MOUNT_CROSSON_SOUTH_RIDGE",
+   "name": "Südgrat vom Kahiltna-Gletscher (Briten 1996)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1996,
+   "erstbegeher": "zwei Briten der Gruppe Hornby, Brash, Ramsden und Sammut (Namen des Paares nicht genannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung genannt",
+   "grad_uiaa": "Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Gletscher am Fuß des Südgrats (Lage und Höhe aus dem Gitter)",
+     "lat": 62.98,
+     "lon": -151.28,
+     "z": 2062,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf rund 2.600 m (Lage aus dem Gitter)",
+     "lat": 62.99,
+     "lon": -151.284,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf rund 3.170 m (Lage aus dem Gitter)",
+     "lat": 62.998,
+     "lon": -151.282,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Crosson",
+     "lat": 63.00841,
+     "lon": -151.27669,
+     "z": 3883,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher zum Fuß des Südgrats",
+     "von_z": 2062,
+     "bis_z": 2285,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/british-central-alaska-range-1996"
+    },
+    {
+     "name": "Südgrat unten, Firnhänge",
+     "von_z": 2285,
+     "bis_z": 2584,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/british-central-alaska-range-1996"
+    },
+    {
+     "name": "Südgrat mit Wechten und Spalten",
+     "von_z": 2584,
+     "bis_z": 3170,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/british-central-alaska-range-1996"
+    },
+    {
+     "name": "Oberer Südgrat zum Gipfel",
+     "von_z": 3170,
+     "bis_z": 3883,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/british-central-alaska-range-1996"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/expeditions/british-central-alaska-range-1996",
+    "https://mef.org.uk/expeditions/british-mount-foraker-alaska"
+   ],
+   "offen": "Neu gefunden, nicht in der Liste. Belegt nur durch den MEF-Eintrag British Central Alaska Range 1996 (April und Mai 1996, erste Besteigung des Südgrats des Mt Crosson, 3.901 m, danach über den Sultana-Grat zur Foraker und auf demselben Weg zurück). Es gibt keinen Routenbericht, deshalb stammen Linie und Schwierigkeit allein aus dem Höhengitter und sind Annahmen. Der Südgrat ist hier der Grat unmittelbar südlich des Gipfels, ob die Briten ihn so meinten oder den Südostgrat über die Südseitenrinne, ist offen. Das Jahr 1996 stammt aus dem MEF-Eintrag. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.886 m gegen 3.883 m der Liste) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Das Gestein wird in keiner gelesenen Quelle genannt. Die Höhenangaben der Quellen schwanken (Wikipedia 3.765 m, MEF und Peakbook 3.901 m, Liste 3.883 m). ",
+   "gesucht": [
+    "Mount Crosson Alaska Range route west ridge first ascent",
+    "Mount Crosson first ascent southeast ridge 1970s OR 1980s American Alpine Journal Crosson Kahiltna Glacier first ascent party",
+    "Abruf https://www.mef.org.uk/expeditions/british-central-alaska-range-1996",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Crosson"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_MOUNT_CROSSON_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Westgrat vom Foraker-Gletscher (Parks und Hancock 1997, im Abstieg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Stuart Parks und Rod Hancock (im Abstieg vom Gipfel zur Nordseite der Foraker)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Wertung, mäßig aber interessant",
+   "grad_uiaa": "Eis 3 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Foraker-Gletscher am Fuß der Rinne (6.000 Fuß, Lage geschätzt)",
+     "lat": 63.01,
+     "lon": -151.42,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberende der Rinne am Westgrat (7.200 Fuß, Lage aus dem Gitter)",
+     "lat": 63.0015,
+     "lon": -151.375,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf rund 2.700 m (Lage aus dem Gitter)",
+     "lat": 63.008,
+     "lon": -151.35,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Westgrat (11.500 Fuß, Lage aus dem Gitter)",
+     "lat": 63.0165,
+     "lon": -151.297,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Crosson",
+     "lat": 63.00841,
+     "lon": -151.27669,
+     "z": 3883,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne vom Foraker-Gletscher zum Westgrat, 1.200 Fuß (Abstiegsweg von Parks und Hancock)",
+     "von_z": 1830,
+     "bis_z": 2195,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/"
+    },
+    {
+     "name": "Westgrat unten, Spalten umgehen, kurze luftige Eisstellen",
+     "von_z": 2195,
+     "bis_z": 2702,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/"
+    },
+    {
+     "name": "Westgrat oben, mäßige aber interessante Kletterei bis zum Lager auf 11.500 Fuß",
+     "von_z": 2702,
+     "bis_z": 3505,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/"
+    },
+    {
+     "name": "Teilgipfel und Grat zum Gipfel",
+     "von_z": 3505,
+     "bis_z": 3883,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "https://www.mef.org.uk/uploads/uploads/MEF-97-44.pdf",
+    "https://mef.org.uk/expeditions/british-mount-foraker-alaska"
+   ],
+   "offen": "Die Liste nennt den Westgrat Normalweg. Das stimmt nach den gelesenen Quellen nicht, der übliche Weg ist der Südostgrat (Wikipedia). Der Westgrat gilt nach dem MEF-Bericht von 1997 vor dieser Begehung als unbegangen, belegt ist er nur im Abstieg. Belegt durch den AAJ-Bericht von Parks (Jahr im Text nicht genannt, laut MEF Mai 1997 war eine zweite britische Gruppe zu spät dran, deshalb ist 1997 wahrscheinlich). Parks und Hancock stiegen vom Gipfel nach Westen über einige Teilgipfel zu einem Lager auf 11.500 Fuß am Westgrat, der Abstieg war mäßig aber interessant, kurze luftige Eisstellen und Spalten, dann eine 1.200 Fuß lange Rinne nach Südwesten auf 6.000 Fuß auf den Foraker-Gletscher. Die Wegpunkte stehen hier in Aufstiegsrichtung. Die Abschnittshöhen zwischen dem Lager und dem Gipfel und die Lage der Rinne unten sind geschätzt. Die Lage des Rinnenfußes liegt außerhalb des Höhengitters. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.886 m gegen 3.883 m der Liste) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Das Gestein wird in keiner gelesenen Quelle genannt. Die Höhenangaben der Quellen schwanken (Wikipedia 3.765 m, MEF und Peakbook 3.901 m, Liste 3.883 m). ",
+   "gesucht": [
+    "Crosson west ridge couloir Foraker Glacier Parks Hancock 1998 Foraker north face traverse Crosson",
+    "Mount Crosson Alaska Range route west ridge first ascent",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "Abruf https://www.mef.org.uk/uploads/uploads/MEF-97-44.pdf",
+    "Abruf https://mef.org.uk/expeditions/british-mount-foraker-alaska",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Crosson"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_CROSSON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Südostgrat über die Ostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade III, Steilschnee, 5.000 Fuß (Bericht 2021)",
+   "grad_uiaa": "Fels 4, Eis 4",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Gletscher am Fuß des Südostgrats (Lage und Höhe aus dem Gitter)",
+     "lat": 63.005,
+     "lon": -151.2,
+     "z": 2111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke, Beginn des Südostgrats (Lage aus dem Gitter)",
+     "lat": 63.006,
+     "lon": -151.224,
+     "z": 2157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der steilen Ostflanke unter dem Felsband (Lage aus dem Gitter)",
+     "lat": 63.009,
+     "lon": -151.236,
+     "z": 2553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Felsband (Höhe geschätzt)",
+     "lat": 63.008,
+     "lon": -151.241,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Horn (9.800 Fuß, Lage aus dem Gitter)",
+     "lat": 63.008,
+     "lon": -151.247,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat auf rund 3.500 m (Lage aus dem Gitter)",
+     "lat": 63.0085,
+     "lon": -151.262,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Crosson",
+     "lat": 63.00841,
+     "lon": -151.27669,
+     "z": 3883,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher vom Lager zum Fuß der Ostflanke (Schlitten, Spalten)",
+     "von_z": 2111,
+     "bis_z": 2157,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Ostflanke, 1.300 Fuß steiler werdender Schnee",
+     "von_z": 2157,
+     "bis_z": 2553,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Felsband (eine 70 m Seillänge), darüber 60 Grad Schnee und senkrechte Wechte zum Lager 1",
+     "von_z": 2553,
+     "bis_z": 2750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Gemischtes Gelände und steiler Schnee, danach flacher",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Steile Flanke unter dem Horn von Lager 2 (Schnee 60 Grad und mehr, schlecht gebunden)",
+     "von_z": 2900,
+     "bis_z": 2987,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Südostgrat mit mäßigem Alpineis und Wechten",
+     "von_z": 2987,
+     "bis_z": 3500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 3500,
+     "bis_z": 3883,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Crosson"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://express.adobe.com/page/s8hVAuRWQkjYY/",
+    "https://en.wikipedia.org/wiki/Mount_Crosson",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "https://wildsnow.com/?p=13197",
+    "https://mef.org.uk/expeditions/british-mount-foraker-alaska"
+   ],
+   "offen": "Als leichtester Weg gilt der Südostgrat, Wikipedia nennt ihn so, er ist auch der übliche Zugang zum Sultana-Grat der Foraker. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.886 m gegen 3.883 m der Liste) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Das Gestein wird in keiner gelesenen Quelle genannt. Die Höhenangaben der Quellen schwanken (Wikipedia 3.765 m, MEF und Peakbook 3.901 m, Liste 3.883 m). ",
+   "gesucht": [
+    "Mt. Crosson Denali climb Kahiltna Glacier southeast ridge Crosson AAJ",
+    "Mount Crosson Southeast Ridge mountainproject Alaska Grade 3 route description camps",
+    "Abruf https://express.adobe.com/page/s8hVAuRWQkjYY/",
+    "Treffer https://en.wikipedia.org/wiki/Mount_Crosson"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_CROSSON_SOUTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_CROSSON_ABSTIEG",
+   "name": "Üblicher Abstieg, Südostgrat zurück zum Kahiltna-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade III, Steilschnee, 5.000 Fuß (Bericht 2021)",
+   "grad_uiaa": "Fels 4, Eis 4",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kahiltna-Gletscher am Fuß des Südostgrats (Lage und Höhe aus dem Gitter)",
+     "lat": 63.005,
+     "lon": -151.2,
+     "z": 2111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostflanke, Beginn des Südostgrats (Lage aus dem Gitter)",
+     "lat": 63.006,
+     "lon": -151.224,
+     "z": 2157,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der steilen Ostflanke unter dem Felsband (Lage aus dem Gitter)",
+     "lat": 63.009,
+     "lon": -151.236,
+     "z": 2553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über dem Felsband (Höhe geschätzt)",
+     "lat": 63.008,
+     "lon": -151.241,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Horn (9.800 Fuß, Lage aus dem Gitter)",
+     "lat": 63.008,
+     "lon": -151.247,
+     "z": 2987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat auf rund 3.500 m (Lage aus dem Gitter)",
+     "lat": 63.0085,
+     "lon": -151.262,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Crosson",
+     "lat": 63.00841,
+     "lon": -151.27669,
+     "z": 3883,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kahiltna-Gletscher vom Lager zum Fuß der Ostflanke (Schlitten, Spalten)",
+     "von_z": 2111,
+     "bis_z": 2157,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Ostflanke, 1.300 Fuß steiler werdender Schnee",
+     "von_z": 2157,
+     "bis_z": 2553,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Felsband (eine 70 m Seillänge), darüber 60 Grad Schnee und senkrechte Wechte zum Lager 1",
+     "von_z": 2553,
+     "bis_z": 2750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Gemischtes Gelände und steiler Schnee, danach flacher",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Steile Flanke unter dem Horn von Lager 2 (Schnee 60 Grad und mehr, schlecht gebunden)",
+     "von_z": 2900,
+     "bis_z": 2987,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Südostgrat mit mäßigem Alpineis und Wechten",
+     "von_z": 2987,
+     "bis_z": 3500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://express.adobe.com/page/s8hVAuRWQkjYY/"
+    },
+    {
+     "name": "Gipfelhänge",
+     "von_z": 3500,
+     "bis_z": 3883,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Crosson"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://express.adobe.com/page/s8hVAuRWQkjYY/",
+    "https://en.wikipedia.org/wiki/Mount_Crosson",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "https://wildsnow.com/?p=13197",
+    "https://mef.org.uk/expeditions/british-mount-foraker-alaska"
+   ],
+   "offen": "Der Abstieg folgt dem Aufstieg über den Südostgrat (Parks hatte beim Rückweg Schneeklumpen an den Steigeisen und knapp Steinschlag, Foraker-Gruppen steigen über den Südostgrat ab). Wegpunkte in Aufstiegsrichtung. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.886 m gegen 3.883 m der Liste) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Das Gestein wird in keiner gelesenen Quelle genannt. Die Höhenangaben der Quellen schwanken (Wikipedia 3.765 m, MEF und Peakbook 3.901 m, Liste 3.883 m). ",
+   "gesucht": [
+    "Mt. Crosson Denali climb Kahiltna Glacier southeast ridge Crosson AAJ",
+    "Mount Crosson first ascent southeast ridge 1970s OR 1980s American Alpine Journal Crosson Kahiltna Glacier first ascent party",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-denali-national-park-mt-foraker-north-face-and-circumnavigation/",
+    "Abruf https://wildsnow.com/?p=13197"
+   ],
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_CROSSON_SOUTHEAST_RIDGE"
+  }
+ ]
+}
