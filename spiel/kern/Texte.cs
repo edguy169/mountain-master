@@ -52,6 +52,8 @@ public sealed class Texte
         var t = new Texte();
         t._en = LeseDatei(ordner, "en", bericht, fehlendIstFehler: true);
         t._de = LeseDatei(ordner, "de", bericht, fehlendIstFehler: false);
+        LeseKarriere(ordner, "en", t._en, bericht);
+        LeseKarriere(ordner, "de", t._de, bericht);
         if (t._en.Count == 0) t._en = new(t._de.Where(p => p.Value.Length > 0), StringComparer.Ordinal);   // ohne Englisch bleibt Deutsch, sonst könnte niemand lesen, was kaputt ist
         foreach (var (schluessel, text) in t._de.ToList())
         {
@@ -77,6 +79,18 @@ public sealed class Texte
         var t = new Texte { _en = new(en, StringComparer.Ordinal) };
         if (de is not null) t._de = new(de.Where(p => p.Value.Length > 0), StringComparer.Ordinal);
         return t;
+    }
+
+    /// <summary>Im World Mode hat jedes Thema seine eigenen Dateien, etwa karriere_geld.en.json, damit acht Chats nicht an derselben schreiben. Ihre Schlüssel beginnen wie die Datei.</summary>
+    private static void LeseKarriere(string ordner, string sprache, Dictionary<string, string> ziel, LadeBericht b)
+    {
+        if (!Directory.Exists(ordner)) return;
+        foreach (string pfad in Directory.GetFiles(ordner, $"karriere_*.{sprache}.json").Order(StringComparer.Ordinal))
+        {
+            string name = Path.GetFileNameWithoutExtension(pfad), anfang = name[..^(sprache.Length + 1)] + ".";
+            foreach (var (k, w) in LeseDatei(ordner, name, b, fehlendIstFehler: sprache == Grundsprache))
+                if (!k.StartsWith(anfang, StringComparison.Ordinal) || !ziel.TryAdd(k, w)) b.Hinweis($"texte/{name}.json", "texte.unbekannter_schluessel", ("schluessel", k));
+        }
     }
 
     private static Dictionary<string, string> LeseDatei(string ordner, string kuerzel, LadeBericht b, bool fehlendIstFehler)
