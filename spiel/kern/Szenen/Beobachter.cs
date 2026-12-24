@@ -126,7 +126,7 @@ public sealed class Beobachter
         // 2 Körper
         foreach (var m in meldungen)
         {
-            string? z = m.Zustand is { } a ? Koerpertexte.Schluessel(a)["koerper.zustand_".Length..] : null; bool lebt = leute[m.Kletterer].Lebt; if (!lebt) continue;
+            string? z = m.Zustand is { } a ? Erzaehler.Wort(a) : null; bool lebt = leute[m.Kletterer].Lebt; if (!lebt) continue;
             string? k = m.Was switch
             {
                 Koerperereignis.Taub => "berg.kalt", Koerperereignis.Erfroren => "berg.erfroren", Koerperereignis.Unterkuehlt => "berg.unterkuehlt", Koerperereignis.Hoehenkrank => m.Stufe == Stufe.Leicht ? "berg.kopfweh" : "berg.hoehenkrank", Koerperereignis.Oedem => "berg.oedem",
@@ -206,7 +206,7 @@ public sealed class Beobachter
     private object OrtAn(int feld) { var o = _k.Gelaende!.OrteAmFeld(feld); return o.Count > 0 ? o[0] : -1 - feld; }
     /// <summary>Wer ihn am Seil gehalten hat: der Partner, bei dreien der Nächste.</summary>
     private static int? Haelt(Berggruppe g, int wer) { foreach (var s in g.Seile) if (s.Leute.Any(l => l.Nummer == wer)) foreach (var l in s.Leute) if (l.Nummer != wer && l.Lebt) return l.Nummer; return null; }
-    private string? Bett(Berggruppe g) { var l = g.Lebende.ToArray(); return l.Length == 0 ? null : Lagertexte.Schluessel(_t.V.Nachtlager(l, g.Feld, g.Zelt, g.Jetzt).Was)["lager.unterkunft_".Length..]; }
+    private string? Bett(Berggruppe g) { var l = g.Lebende.ToArray(); return l.Length == 0 ? null : Erzaehler.Wort(Lagertexte.Schluessel(_t.V.Nachtlager(l, g.Feld, g.Zelt, g.Jetzt).Was)); }
 
     /// <summary>Hat die Stelle einen eigenen Satz, oder steht sie nur als Merkpunkt in der Karte?</summary>
     private (bool Allein, bool Eigen) Markant(object ort)

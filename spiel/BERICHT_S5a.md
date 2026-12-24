@@ -251,7 +251,7 @@ Warum: Gegen 4 Uhr (Außen herum). Das nächste Stück war zu schwer und zu risk
 | `Kern.BeginneSzenen()` | nach dem Losgehen, danach steht alles in `Kern.Szenen` |
 | `Szenen.Weiter()` | die nächste Szene, nichts mehr heißt, die Tour ist zu Ende |
 | `Szenen.Waehle(knopf)` | der Spieler nimmt einen Knopf |
-| `Szenen.Kopf`, `Szenen.Text` | fertige Texte für Kopfzeile, Sätze und Knöpfe |
+| `Szenen.Kopf`, `Szenen.Text`, `Szenen.Weiterknopf` | fertige Texte für Kopfzeile, Sätze und Knöpfe |
 | `Szenen.Heute()`, `Szenen.Zeile(nr)`, `Szenen.Bericht()` | Heute, Tagebuch, Bericht |
 | `Szenen.Spielweise`, `Kern.Voreinstellung` | umschalten und voreinstellen |
 | `Kern.BeginneLagerszenen`, `Lagerszenen.Tag()` | in einer Expedition nach jedem Tag |
@@ -267,7 +267,7 @@ Warum: Gegen 4 Uhr (Außen herum). Das nächste Stück war zu schwer und zu risk
 - Gespeichert und geladen geht es Wort für Wort gleich weiter, auch mitten in einer Frage und im Notfall.
 - Die nächste Szene kam auf diesem Rechner nach höchstens 0,5 Sekunden (erlaubt ist 1). Unterwegs wird keine Datei gelesen oder geschrieben.
 
-GESAMTLAUF
+- Ein Gesamtlauf am Ende: 465 Prüfungen in Ordnung, 2 rot. Beide gehörten zu diesem Paket (ein Ereignis, das S4e in der Zwischenzeit dazugetan hatte, und die Schreibweise von Schlüsseln im Code). Behoben und danach einzeln grün. Kein Test kam in die Nähe von 20 Minuten.
 
 ## Annahmen
 

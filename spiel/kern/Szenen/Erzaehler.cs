@@ -73,9 +73,9 @@ public sealed class Erzaehler
                 case "ort": ort = Convert.ToInt32(e.Werte[i], CultureInfo.InvariantCulture); break;
                 case "uhr": uhr = Convert.ToDouble(e.Werte[i], CultureInfo.InvariantCulture); break;
                 case "linie": linie = e.Werte[i] as string; break;
-                case "teil": teil = Wort(e.Werte[i], "welt.teil_"); break;
-                case "ursache": ursache = Wort(e.Werte[i], "koerper.tod_"); break;
-                case "verletzung": zustaende.Add(Wort(e.Werte[i], "koerper.zustand_")); break;
+                case "teil": teil = Wort(e.Werte[i]); break;
+                case "ursache": ursache = Wort(e.Werte[i]); break;
+                case "verletzung": zustaende.Add(Wort(e.Werte[i])); break;
             }
         if (zustand is not null) zustaende.Add(zustand);
         return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
@@ -107,10 +107,10 @@ public sealed class Erzaehler
     public void Gelesen(Satz s) => _dran[s.Schluessel] = ++_zahl;
 
     /// <summary>Ein Wert steht als Schlüssel, als Kürzel oder als Aufzählung im Ereignis. Gebraucht wird das kurze Wort dahinter.</summary>
-    private static string Wort(object w, string vorne)
+    internal static string Wort(object w)
     {
         string s = w switch { Zustandsart z => Koerpertexte.Schluessel(z), Todesursache t => Koerpertexte.Schluessel(t), _ => Convert.ToString(w, CultureInfo.InvariantCulture)! };
-        return s.StartsWith(vorne, StringComparison.Ordinal) ? s[vorne.Length..] : s;
+        return s.Contains('.') ? s[(s.IndexOf('_') + 1)..] : s;
     }
 
     // ---- Die Lage in Worten (daten/ereignisliste.json, am_berg.bedingungen) ----------------------------------------------------------------------------
@@ -138,7 +138,7 @@ public sealed class Erzaehler
 
     private string[] Eigenschaften(int wer)
     {
-        if (!_eig.TryGetValue(wer, out var e)) _eig[wer] = e = _k.Kartei.Finde(wer) is { } k ? k.Eigenschaften.Select(n => Bezeichnungen.Schluessel(_k.Eigenschaften[n])["kletterer.eig_".Length..]).ToArray() : Array.Empty<string>(); return e;
+        if (!_eig.TryGetValue(wer, out var e)) _eig[wer] = e = _k.Kartei.Finde(wer) is { } k ? k.Eigenschaften.Select(n => Wort(Bezeichnungen.Schluessel(_k.Eigenschaften[n]))).ToArray() : Array.Empty<string>(); return e;
     }
 
     // ---- Vorlesen -----------------------------------------------------------------------------------------------------------------------------------

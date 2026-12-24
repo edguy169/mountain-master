@@ -118,11 +118,15 @@ public sealed partial class Szenenfolge
         _zuletzt[schluessel] = t; _wartet.Add(s);
     }
 
+    private static readonly Dictionary<string, string> AnDich = new(StringComparer.Ordinal)
+    {
+        ["notfall.helfer_brechen_auf"] = "szene.du_helfer_brechen_auf", ["notfall.helfer_da"] = "szene.du_helfer_da", ["notfall.abgeholt"] = "szene.du_abgeholt", ["notfall.trupp_steigt_auf"] = "szene.du_trupp_steigt_auf", ["notfall.trupp_wartet"] = "szene.du_trupp_wartet", ["notfall.trupp_kommt_nicht_hin"] = "szene.du_trupp_kommt_nicht_hin", ["notfall.trupp_verunglueckt"] = "szene.du_trupp_verunglueckt", ["notfall.holt_hilfe"] = "szene.du_holt_hilfe", ["notfall.geht_weg"] = "szene.du_geht_weg", ["notfall.rettung_sucht"] = "szene.du_rettung_sucht", ["notfall.rettung_findet_lebend"] = "szene.du_rettung_findet_lebend",
+    };
     /// <summary>Meldungen aus dem Notfall haben eigene feste Texte. Erzählt wird, was die eigenen Leute angeht. Geht es um den Spieler selbst, steht dort "you".</summary>
     private void Merke(Berggruppe g, Notfallmeldung m)
     {
         if (!m.Wer.Any(w => g.Leute.Any(l => l.Nummer == w)) || !_r.Kennt(m.Schluessel)) return; int ich = Erzaehler.Spieler, platz = m.Wer.Count - 1 - m.Wer.Reverse().ToList().IndexOf(ich); string text = m.Schluessel; foreach (int p in m.Wer) Erzaehler.Kommt(p);
-        if (m.Wer.Contains(ich)) { text = "szene.du_" + m.Schluessel["notfall.".Length..]; if (platz < m.Wer.Count - 1 || !_k.Texte.Gibt(text)) return; }                 // was er selbst tut, hat er gerade gewählt
+        if (m.Wer.Contains(ich)) { if (platz < m.Wer.Count - 1 || !AnDich.TryGetValue(m.Schluessel, out string? du)) return; text = du; }                 // was er selbst tut, hat er gerade gewählt
         double t = Stunden(m.Tag.ToDateTime(TimeOnly.MinValue).AddHours(m.Uhr)); if (_zuletzt.TryGetValue(m.Schluessel, out double vor) && t - vor < _r.Pause(m.Schluessel) || Erzaehler.EbenErst(text) || _wartet.Any(s => s.Schluessel == text)) return;
         _zuletzt[m.Schluessel] = t; _wartet.Add(new Satz(m.Schluessel, text, m.Tag, m.Uhr, m.Feld, m.Wer.Count > 0 ? m.Wer[0] : null, m.Wer.Count > 1 ? m.Wer[1] : null));
     }
@@ -174,7 +178,7 @@ public sealed partial class Szenenfolge
             if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg && g.Naechste.Klettern && !(g.Abwaerts && g.Naechste.Abseilen) && f.Moeglich[f.Rat.Nr].Summe is < 3 || f.Lage == Lagenart.NeueStelle && f.Rat.Art != Wunschart.Gern) MerkeJetzt(g, g.Abwaerts ? "berg.abklettern" : "berg.neue_stelle", g.Abwaerts ? null : g.Seile.FirstOrDefault(s => !s.Drueber)?.Leute.FirstOrDefault(l => l.Lebt)?.Nummer ?? g.Lebende.First().Nummer, null, _wartet.Count == 0);
             if (g.Naechste.Klettern) _b.Gefragt = (g.Abwaerts, g.Naechste.Wert);
             // Was die anderen wollen, steht als ihr eigener Satz über der Auswahl. Zuerst, wer etwas anderes will als der eigene Kletterer
-            _wartet.RemoveAll(s => s.Kennung.StartsWith("berg.will_", StringComparison.Ordinal) && s.Kennung != "berg.will_nur_runter"); var rat = f.Moeglich[f.Rat.Nr].Art;
+            _wartet.RemoveAll(s => s.Kennung is "berg.will_weiter" or "berg.will_umkehren" or "berg.will_warten" or "berg.will_biwakieren" or "berg.will_umweg" or "berg.will_haken"); var rat = f.Moeglich[f.Rat.Nr].Art;
             foreach (var (wer, will) in f.Wuensche.OrderBy(w => f.Moeglich[w.Will.Nr].Art == rat ? 1 : 0))
             {
                 if (will.Nr >= f.Moeglich.Count || Beobachter.Wunsch(f.Moeglich[will.Nr], g.Abwaerts) is not { } k || !wer.Koerper.EntscheidetMit) continue; if (f.Moeglich[will.Nr].Art == rat && (gesagt.Count > 0 || f.Rat.Art == Wunschart.Gern && f.Moeglich.Count < 3)) continue;

@@ -11,6 +11,8 @@ public sealed partial class Szenenfolge
 {
     /// <summary>Kopf einer Szene, etwa "Around 6 am, the Swallow's Nest".</summary>
     public string Kopf(Szene s) { string ort = Erzaehler.Ortsname(s.Ort); return _k.Texte.Hole("szene.kopf", ("uhr", Erzaehler.Uhr(s.Uhr)), ("ort", ort)); }
+    /// <summary>Der Knopf unter einer Szene ohne Auswahl.</summary>
+    public string Weiterknopf => _k.Texte.Hole("szene.weiter");
     public string Text(Satz s) => Erzaehler.Text(s);
     /// <summary>Was auf einem Knopf steht: was man tut und wie lange es etwa dauert.</summary>
     public string Text(Szenenwahl w) => w.Dauer is { } d ? _k.Texte.Hole("szene.knopf", ("was", _k.Texte.Hole(w.Was)), ("dauer", _k.Texte.Hole(d))) : _k.Texte.Hole(w.Was);

@@ -14,7 +14,7 @@ public sealed class Szenenregeln
 
     public Szenenregeln(JsonElement d)
     {
-        foreach (string liste in new[] { "szene", "satz" }) foreach (var x in d.GetProperty(liste).EnumerateArray()) { string k = x.GetString()!; if (!k.StartsWith("notfall.", StringComparison.Ordinal)) k = Bergereignisse.Hole(k).Kennung; if (!_rang.TryAdd(k, _rang.Count)) throw new InvalidDataException("szenen: " + k + " steht zweimal"); if (liste == "szene") _szene.Add(k); }
+        foreach (string liste in new[] { "szene", "satz" }) foreach (var x in d.GetProperty(liste).EnumerateArray()) { string k = x.GetString()!; if (!k.StartsWith("notfall.", StringComparison.Ordinal)) k = Bergereignisse.Hole(k).Kennung; if (_rang.TryAdd(k, _rang.Count) && liste == "szene") _szene.Add(k); }
         HashSet<string> Menge(string n) => d.GetProperty(n).EnumerateArray().Select(x => Bergereignisse.Hole(x.GetString()!).Kennung).ToHashSet(StringComparer.Ordinal); _notfall = Menge("notfall"); _einmal = Menge("einmal");
         double Z(string n) => d.GetProperty(n).GetDouble(); var p = d.GetProperty("pause_stunden"); _pauseSzene = p.GetProperty("szene").GetDouble(); _pauseSatz = p.GetProperty("satz").GetDouble(); foreach (var x in p.GetProperty("einzeln").EnumerateObject()) _pause[Bergereignisse.Hole(x.Name).Kennung] = x.Value.GetDouble();
         Saetze = (int)Z("saetze"); SaetzeVomWeg = (int)Z("saetze_vom_weg"); Wiederholung = (int)Z("wiederholung_saetze"); WiederholungMindestens = (int)Z("wiederholung_mindestens"); GefahrAb = (int)Z("gefahr_erkannt_ab_stufe"); GruendeHoechstens = (int)Z("gruende_hoechstens");
@@ -22,13 +22,13 @@ public sealed class Szenenregeln
         MuedeUnter = Z("muede_unter"); AlleinAb = Z("allein_ab_stunden"); AbstiegLangAb = Z("abstieg_lang_ab_stunden"); LastAb = Z("last_zu_schwer_ab"); MomentChance = Z("moment_chance");
     }
 
-    /// <summary>Kommt dafür eine eigene Szene? Sonst reicht ein Satz in der nächsten.</summary>
-    public bool IstSzene(string kennung) => _szene.Contains(kennung);
+    /// <summary>Kommt dafür eine eigene Szene? Sonst reicht ein Satz in der nächsten. Not am Berg ist auch dann eine, wenn sie noch nicht in der Liste steht.</summary>
+    public bool IstSzene(string kennung) => _szene.Contains(kennung) || !_rang.ContainsKey(kennung) && Bergereignisse.Alle.Any(a => a.Kennung == kennung && a.Gruppe == Ereignisgruppe.Not);
     /// <summary>Not am Berg: Die Szene bekommt den roten Streifen (Konzept Oberfläche).</summary>
     public bool IstNotfall(string kennung) => _notfall.Contains(kennung);
     /// <summary>Höchstens einmal je Tour.</summary>
     public bool Einmal(string kennung) => _einmal.Contains(kennung);
-    /// <summary>Je kleiner, desto wichtiger. Was nicht in der Liste steht, ist am unwichtigsten.</summary>
+    /// <summary>Je kleiner, desto wichtiger. Was ein anderes Paket neu dazutut und noch nicht in der Liste steht, ist am unwichtigsten.</summary>
     public int Rang(string kennung) => _rang.GetValueOrDefault(kennung, 9999);
     public bool Kennt(string kennung) => _rang.ContainsKey(kennung);
     /// <summary>So viele Stunden lang wird dasselbe nicht noch einmal erzählt.</summary>
