@@ -1,0 +1,1104 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_GORKY_PEAK",
+ "name": "Gorky Peak",
+ "hoehe": 6050,
+ "lat": 42.186,
+ "lon": 80.086,
+ "gestein": [
+  {
+   "was": "Wände und Grate",
+   "gestein": "nicht genannt, gemischtes Gelände",
+   "fest": "normal",
+   "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pik Gorki",
+   "lat": 42.186,
+   "lon": 80.086,
+   "z": 6050,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+   "lat": 42.155,
+   "lon": 80.085,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_GORKY_PEAK_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Mannschaft Trud unter Boris Gawrilow, mit Boris Slobzow; andere Quelle nennt Wladimir Krylow als Leiter",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats (4300 m)",
+     "lat": 42.16778,
+     "lon": 80.08278,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 4900 m",
+     "lat": 42.17472,
+     "lon": 80.08833,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 5600 m",
+     "lat": 42.18194,
+     "lon": 80.08611,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Gorki",
+     "lat": 42.186,
+     "lon": 80.086,
+     "z": 6050,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 4300,
+     "bis_z": 4900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+    },
+    {
+     "name": "Steiler Grat mit Eisstufen",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 5600,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2003/pik_Gorky",
+    "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf",
+    "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
+   ],
+   "offen": "Beim Abstieg am 30.7.1962 von Lawinen rund 400 Höhenmeter mitgerissen. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ]
+  },
+  {
+   "id": "MM_NEU_GORKY_RECHTER_SUEDPFEILER",
+   "name": "Rechter Pfeiler des Südgrats",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "ukrainische Mannschaft unter W. Naugolny",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des rechten Südpfeilers (4300 m)",
+     "lat": 42.17083,
+     "lon": 80.09556,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Südpfeiler auf 5000 m",
+     "lat": 42.17694,
+     "lon": 80.09194,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Südpfeiler auf 5600 m",
+     "lat": 42.18222,
+     "lon": 80.08806,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Gorki",
+     "lat": 42.186,
+     "lon": 80.086,
+     "z": 6050,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gorki-Gletscher zum Pfeiler",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Gemischter Mittelteil",
+     "von_z": 5000,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 5600,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2003/pik_Gorky",
+    "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+   ],
+   "offen": "Zweite Besteigung des Berges. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ]
+  },
+  {
+   "id": "ROUTE_MX_GORKY_PEAK_SLOVENIA_DIRECT",
+   "name": "Slowenische Direkte (Südsüdostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Aleš Česen, Anže Marenče, Tine Marenče, Darko Podgornik, 11. und 12.8.2003",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V-VI, Eis 5, 50 bis 65 Grad, Stellen 90, 1700 m",
+   "grad_uiaa": "V+, WI4",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle in der Wand (4750 m)",
+     "lat": 42.175,
+     "lon": 80.09167,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsüdostwand auf 5400 m",
+     "lat": 42.17972,
+     "lon": 80.09,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel (6000 m)",
+     "lat": 42.185,
+     "lon": 80.0875,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Gorki",
+     "lat": 42.186,
+     "lon": 80.086,
+     "z": 6050,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Zustieg in die Wand",
+     "von_z": 4000,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Wasserfall und Felsband",
+     "von_z": 4750,
+     "bis_z": 5400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Obere Wand mit Eiskamin",
+     "von_z": 5400,
+     "bis_z": 6000,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Schlussgrat vom Vorgipfel",
+     "von_z": 6000,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2003/pik_Gorky",
+    "https://www.wikipedia.com/wiki/Ale%C5%A1_%C4%8Cesen"
+   ],
+   "offen": "Laut Bericht Ankunft auf dem Vorgipfel um 6000 m. Abstieg in Richtung Südgrat. Verlauf geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ]
+  },
+  {
+   "id": "MM_NEU_GORKY_NORDWESTWAND_ERMATSCHEK",
+   "name": "Nordwestwand zum Nordostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Mannschaft aus Swerdlowsk unter Ju. Jermatschek",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI, A1, Eis",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand (4500 m)",
+     "lat": 42.19806,
+     "lon": 80.08389,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand auf 5100 m",
+     "lat": 42.19417,
+     "lon": 80.08694,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand auf 5600 m",
+     "lat": 42.19167,
+     "lon": 80.09028,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel (6010 m)",
+     "lat": 42.1905,
+     "lon": 80.0925,
+     "z": 6010,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg um den Berg auf die Nordseite",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    },
+    {
+     "name": "Gemischte Steilzone",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    },
+    {
+     "name": "Ausstieg zum Nordostgipfel",
+     "von_z": 5600,
+     "bis_z": 6010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html",
+    "https://mountain.ru/eng/climb/2003/pik_Gorky"
+   ],
+   "offen": "Erster Wandweg am Berg, endet auf dem Nordostgipfel. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GORKY_NORDWESTWAND_LINKS_2004",
+   "name": "Linke Nordwestwand zum Nordostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "vier Bergsteiger aus dem Ural, 24.8.2004",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "rund 6. Kategorie (russisch), 1500 m, um 60 Grad",
+   "grad_uiaa": "VI, A1, Eis",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand (4500 m)",
+     "lat": 42.19806,
+     "lon": 80.08389,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Wandseite auf 5300 m",
+     "lat": 42.19167,
+     "lon": 80.08472,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Wandseite auf 5700 m",
+     "lat": 42.18972,
+     "lon": 80.0875,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel (6010 m)",
+     "lat": 42.1905,
+     "lon": 80.0925,
+     "z": 6010,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg auf die Nordseite",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    },
+    {
+     "name": "Unteres Eis",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    },
+    {
+     "name": "Felszone mit Stellen um 75 Grad",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 5700,
+     "bis_z": 6010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.open.kg/about-kyrgyzstan/nature/mountains-and-glaciers/peaks/34566-pik-gorkogo.html"
+   ],
+   "offen": "Zehn Tage, rund 35 Seillängen im Hauptteil. Verlauf geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GORKY_UEBERSCHREITUNG_KOTSCHETOW",
+   "name": "Überschreitung Gorki, Tschapajew, Khan Tengri (Aufstieg SSW-Grat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Mannschaft unter W. Kotschetow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des SSW-Grats (4300 m)",
+     "lat": 42.16972,
+     "lon": 80.0775,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "SSW-Grat auf 5000 m",
+     "lat": 42.18028,
+     "lon": 80.07861,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "SSW-Grat auf 5700 m",
+     "lat": 42.18444,
+     "lon": 80.08194,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Gorki",
+     "lat": 42.186,
+     "lon": 80.086,
+     "z": 6050,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Gratfuß",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Unterer SSW-Grat",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Gemischter Grat",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5700,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2003/pik_Gorky"
+   ],
+   "offen": "Nur der Teil bis zum Pik Gorki. Die ganze Überschreitung führt weiter zum Tschapajew und Khan Tengri. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ]
+  },
+  {
+   "id": "MM_NEU_GORKY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Mannschaft Trud unter Boris Gawrilow, mit Boris Slobzow; andere Quelle nennt Wladimir Krylow als Leiter",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats (4300 m)",
+     "lat": 42.16778,
+     "lon": 80.08278,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 4900 m",
+     "lat": 42.17472,
+     "lon": 80.08833,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 5600 m",
+     "lat": 42.18194,
+     "lon": 80.08611,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Gorki",
+     "lat": 42.186,
+     "lon": 80.086,
+     "z": 6050,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 4300,
+     "bis_z": 4900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+    },
+    {
+     "name": "Steiler Grat mit Eisstufen",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 5600,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2003/pik_Gorky",
+    "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf",
+    "http://www.mountain.ru/article/mainarticle.php?article_id=2604"
+   ],
+   "offen": "Kein leichter Weg am Berg, der Südgrat ist der gängige. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ],
+   "gleich_wie": "ROUTE_MX_GORKY_PEAK_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GORKY_ABSTIEG",
+   "name": "Abstieg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Linie der Erstbesteiger",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern und Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats (4300 m)",
+     "lat": 42.16778,
+     "lon": 80.08278,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 4900 m",
+     "lat": 42.17472,
+     "lon": 80.08833,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 5600 m",
+     "lat": 42.18194,
+     "lon": 80.08611,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Gorki",
+     "lat": 42.186,
+     "lon": 80.086,
+     "z": 6050,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher ins Basislager",
+     "von_z": 4000,
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+    },
+    {
+     "name": "Abseilen am unteren Grat",
+     "von_z": 4300,
+     "bis_z": 4900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf",
+     "abseilen": true,
+     "hoehe_m": 250
+    },
+    {
+     "name": "Abseilen am Steilstück",
+     "von_z": 4900,
+     "bis_z": 5600,
+     "baustein": "Felsgrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky",
+     "abseilen": true,
+     "hoehe_m": 350
+    },
+    {
+     "name": "Tiefer Schnee vom Gipfel",
+     "von_z": 5600,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2003/pik_Gorky"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2003/pik_Gorky",
+    "https://thenextchallenge.org/wp-content/uploads/2011/01/Tien-Shan-Report.pdf"
+   ],
+   "offen": "Die Slowenen beschreiben den Abstieg in hüfttiefem Schnee als sehr fordernd. Abseilhöhen geschätzt.",
+   "gesucht": [
+    "пик Горького 6050 Тянь-Шань первовосхождение 1962 северная стена маршрут по северному гребню категория Гаврилов Слобцов",
+    "Gorky Peak Tien Shan new route 2003 Slovenia Direct north face; other routes north ridge first ascent 1962",
+    "пик Горького южный гребень 5Б Наугольный 1970 Ермачек северо-западная стена 6А 2001",
+    "Slovenija Direct Gorky peak Cesen Marence Podgornik 2003 AAJ Tien Shan"
+   ]
+  }
+ ]
+}
