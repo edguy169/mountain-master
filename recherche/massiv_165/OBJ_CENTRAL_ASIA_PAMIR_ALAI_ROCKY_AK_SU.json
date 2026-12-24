@@ -1,0 +1,3018 @@
+{
+ "ziel": "OBJ_CENTRAL_ASIA_PAMIR_ALAI_ROCKY_AK_SU",
+ "name": "Rocky Ak-Su",
+ "hoehe": 5217,
+ "lat": 39.57028,
+ "lon": 70.07167,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%90_(%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0,_2006)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwand",
+   "lat": 39.57559,
+   "lon": 70.07045,
+   "z": 3780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%90_(%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0,_2006)"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ROCKY_AK_SU_ORIGINAL_NORTH_FACE_TROSHCHINENKO",
+   "name": "Nordwand Troschtschinenko",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Mannschaft L. Troschtschinenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß auf dem Ak-Su-Gletscher",
+     "lat": 39.57504,
+     "lon": 70.06838,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante unterer Pfeiler",
+     "lat": 39.57349,
+     "lon": 70.06946,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefleck Mitte Wand",
+     "lat": 39.57259,
+     "lon": 70.07008,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kalte Mixedzone",
+     "lat": 39.57173,
+     "lon": 70.07067,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg",
+     "lat": 39.571,
+     "lon": 70.07117,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler Troschtschinenko",
+     "von_z": 3780,
+     "bis_z": 4250,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Risse und Kamine zum Schneefleck",
+     "von_z": 4250,
+     "bis_z": 4520,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Querung links in die schattige Zone",
+     "von_z": 4520,
+     "bis_z": 4780,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 4780,
+     "bis_z": 5000,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Langer Gipfelgrat",
+     "von_z": 5000,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Troschinenko 1982",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Trostschinenko 1982",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6A, wohl schönste Linie mit Biwakplätzen, über 10 Begehungen. Nach dem Schneefleck stark links, oben Grat, dort zusammen mit Wedernikow. Punkte und Grade je Abschnitt geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_LEFT_PILLAR_KAVUNEKO",
+   "name": "Linker Pfeiler Kawunenko",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Mannschaft W. Kawunenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß links",
+     "lat": 39.57559,
+     "lon": 70.07289,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilersockel",
+     "lat": 39.57404,
+     "lon": 70.07253,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler unter den Wechten",
+     "lat": 39.57238,
+     "lon": 70.07215,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 39.57108,
+     "lon": 70.07185,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel des linken Pfeilers",
+     "von_z": 3780,
+     "bis_z": 4200,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Linker Pfeiler",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 74,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Unter den Wechten hinaus",
+     "von_z": 4650,
+     "bis_z": 5000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat vom Pfeilerkopf",
+     "von_z": 5000,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Kavuneko Left Pillar 1984",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Kawunenko gefährlichste Route",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6A, gilt als gefährlichste Wandroute wegen fallender Wechten, Eis und Blöcke. Verlauf über den linken Pfeiler, Punkte und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_MOSHNIKOVS_SPLIT",
+   "name": "Couloir Moschnikow (Moshnikov's Split)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Mannschaft A. Moschnikow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A/6B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem großen Couloir",
+     "lat": 39.57554,
+     "lon": 70.0701,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Couloir",
+     "lat": 39.57418,
+     "lon": 70.0705,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Abrisses",
+     "lat": 39.5729,
+     "lon": 70.07088,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moschnikow-Abriss",
+     "lat": 39.57181,
+     "lon": 70.07121,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 39.57096,
+     "lon": 70.07147,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Couloir",
+     "von_z": 3780,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Eisrinne im Couloir",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Abriss und Kamine",
+     "von_z": 4500,
+     "bis_z": 4800,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Verschneidungen zum Grat",
+     "von_z": 4800,
+     "bis_z": 5030,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 5030,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Moshnikov Split 1984",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Moschnikow Couloir 2053 m",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6A oder 6B je nach Quelle. 2053 m Kletterlänge, 1407 m Höhe, im Mittel 70 Grad. Punkte und Grade je Abschnitt geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_POPOV_CENTRAL_NORTH_FACE",
+   "name": "Zentrale Nordwand Popow",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Mannschaft W. Popow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mitte",
+     "lat": 39.57567,
+     "lon": 70.07191,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Plattenzone",
+     "lat": 39.57428,
+     "lon": 70.07185,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gürtel",
+     "lat": 39.57305,
+     "lon": 70.0718,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Nase",
+     "lat": 39.57203,
+     "lon": 70.07175,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Wand",
+     "lat": 39.57079,
+     "lon": 70.07169,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten über dem Bergschrund",
+     "von_z": 3780,
+     "bis_z": 4150,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 4150,
+     "bis_z": 4480,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Zentrale Steilzone",
+     "von_z": 4480,
+     "bis_z": 4750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Kopfwand Popow",
+     "von_z": 4750,
+     "bis_z": 5080,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Kurzer Schlussgrat",
+     "von_z": 5080,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Popov Central North Face 1986",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Popow 11 Tage 1718 m",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6B, 11 Tage bei schlechtem Wetter. 1718 m Kletterlänge, 73 Grad. Punkte und Grade je Abschnitt geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_KOSTENKO_RIGHT_BUTTRESS",
+   "name": "Rechter Pfeiler Kostenko",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Mannschaft Ju. Kostenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß rechts vom Eiszapfen",
+     "lat": 39.57528,
+     "lon": 70.06905,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kostenko-Pfeiler Mitte",
+     "lat": 39.57377,
+     "lon": 70.07007,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt mit Moschnikow",
+     "lat": 39.57196,
+     "lon": 70.07102,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 39.57092,
+     "lon": 70.07145,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Neuer unterer Pfeiler",
+     "von_z": 3780,
+     "bis_z": 4230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Oberer Pfeiler zum Abriss",
+     "von_z": 4230,
+     "bis_z": 4750,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Gemeinsam mit Moschnikow",
+     "von_z": 4750,
+     "bis_z": 5040,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat nach Osten",
+     "von_z": 5040,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Kostenko Right Buttress 1988",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Kostenko Pfeiler rechts der Eisnase",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6A, sicherere und schwerere Abart von Moschnikow. Neu ist nur der untere Pfeiler. Punkte und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_PERSHIN_RIGHT_BUTTRESS_DIRECT",
+   "name": "Rechter Teil der Nordwand Perschin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Mannschaft W. Perschin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß rechts",
+     "lat": 39.57429,
+     "lon": 70.06699,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte erster Bastion",
+     "lat": 39.57333,
+     "lon": 70.06794,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefleck",
+     "lat": 39.57232,
+     "lon": 70.06904,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der zweiten Bastion",
+     "lat": 39.57123,
+     "lon": 70.07037,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg West",
+     "lat": 39.57089,
+     "lon": 70.07083,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatter Einstieg mit Haken und Skyhooks",
+     "von_z": 3780,
+     "bis_z": 4100,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Kamine und Verschneidungen",
+     "von_z": 4100,
+     "bis_z": 4450,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Zweite Bastion",
+     "von_z": 4450,
+     "bis_z": 4850,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "von_z": 4850,
+     "bis_z": 4980,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Gendarmen am Grat",
+     "von_z": 4980,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "https://tourist.academic.ru/16662/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Pershin Right Buttress Direct 1988",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Perschin rein felsig wenig Eis",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион"
+   ],
+   "offen": "Fast rein felsig: unten sehr schwere Technik, ab Mitte erster Bastion Kamine zum Schneefleck, dann rechts aufwärts. 6A, viele halten sie für 6B. Punkte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_CHAPLINSKI_CENTRAL_NORTH_FACE",
+   "name": "Zentrale Nordwand Tschaplinski",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Mannschaft I. Tschaplinski",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mitte rechts",
+     "lat": 39.57566,
+     "lon": 70.07118,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Band",
+     "lat": 39.57416,
+     "lon": 70.07132,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Verschneidungen",
+     "lat": 39.57274,
+     "lon": 70.07145,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 39.57128,
+     "lon": 70.07158,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": 39.57064,
+     "lon": 70.07164,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im Sockel",
+     "von_z": 3780,
+     "bis_z": 4180,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Logische Verschneidungsreihe",
+     "von_z": 4180,
+     "bis_z": 4560,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 76,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Freies Klettern im oberen Teil",
+     "von_z": 4560,
+     "bis_z": 4950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 4950,
+     "bis_z": 5120,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Letzte Seillängen",
+     "von_z": 5120,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Chaplinski 1988 winter 1998",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Tschaplinski logischste Route 1930 m",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6B, gilt als schönste und logischste Linie mit viel freiem Klettern. 1930 m, 74 Grad. Erste Winterbegehung 1998 (Perschin, Nefedow). Punkte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_WEST_RIDGE",
+   "name": "Grat 1990 (West oder Südost, strittig)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Petrow (laut russischem Wiki, dort als Südostgrat)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südöstliches Kar",
+     "lat": 39.56887,
+     "lon": 70.07483,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Südostgrat",
+     "lat": 39.56948,
+     "lon": 70.07348,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratturm",
+     "lat": 39.56991,
+     "lon": 70.07251,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne in die Gratscharte",
+     "von_z": 4400,
+     "bis_z": 4750,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/"
+    },
+    {
+     "name": "Türme am Grat",
+     "von_z": 4750,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/"
+    },
+    {
+     "name": "Gipfelaufbau von Südosten",
+     "von_z": 5000,
+     "bis_z": 5217,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83",
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83 Юго-Восточному ребру Петров 1990",
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ west ridge 1990 nicht in der Routenliste",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Grat 1990 nicht aufgeführt"
+   ],
+   "offen": "Die alte Liste nennt 1990 einen Westgrat. Gefunden wurde nur ein Südostgrat (6A, Petrow, 1990). Ein Westgrat ist nicht belegt. Linie ganz geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_SHABALIN_FIRST_VARIATION_THE_NOSE",
+   "name": "Direttissima durch die Nase (Schabalin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Mannschaft P. Schabalin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direttissima",
+     "lat": 39.57568,
+     "lon": 70.07167,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Platten",
+     "lat": 39.5741,
+     "lon": 70.07167,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Nasendach",
+     "lat": 39.5726,
+     "lon": 70.07167,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Nase",
+     "lat": 39.57147,
+     "lon": 70.07167,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Unterbau mit Popow",
+     "von_z": 3780,
+     "bis_z": 4200,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Verschneidung unter der Nase",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Die Nase",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Von der Nase zum Gipfel",
+     "von_z": 4900,
+     "bis_z": 5217,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Shabalin First Variation The Nose 1994",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Schabalin Nase 1940 m 75,5 Grad",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6B, folgt größtenteils Popow, nimmt aber die Nase direkt. 1940 m, 75,5 Grad. Punkte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_KLENOV_VARIATION_RIGHT_BUTTRESS_DIRECT",
+   "name": "Begradigter Perschin (Klenow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Mannschaft A. Klenow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Direktvariante",
+     "lat": 39.57453,
+     "lon": 70.06736,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkter Sockel",
+     "lat": 39.57344,
+     "lon": 70.06847,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bastionsmitte",
+     "lat": 39.57225,
+     "lon": 70.06967,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Bastion direkt",
+     "lat": 39.57122,
+     "lon": 70.07072,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gerader Einstieg",
+     "von_z": 3780,
+     "bis_z": 4150,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Begradigung in der ersten Bastion",
+     "von_z": 4150,
+     "bis_z": 4550,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Zweite Bastion direkt",
+     "von_z": 4550,
+     "bis_z": 4900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat wie Perschin",
+     "von_z": 4900,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Klenov Variation Right Buttress Direct 1996",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Klenow begradigter Perschin",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6B, begradigte Abart der Perschin-Route. Punkte und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_RUCHKIN_ODINTSOV_DIRECT_NORTH_FACE",
+   "name": "Direkte Nordwand Rutschkin und Odinzow",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "A. Rutschkin, A. Odinzow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergschrund",
+     "lat": 39.57565,
+     "lon": 70.07094,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rundhöcker",
+     "lat": 39.5752,
+     "lon": 70.071,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Eiscouloir",
+     "lat": 39.57408,
+     "lon": 70.07115,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 nach dem Eisquergang",
+     "lat": 39.57303,
+     "lon": 70.07129,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 der Zweierseilschaft",
+     "lat": 39.57221,
+     "lon": 70.07141,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 39.57128,
+     "lon": 70.07153,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "lat": 39.57053,
+     "lon": 70.07164,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang und Rundhöcker",
+     "von_z": 3780,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    },
+    {
+     "name": "Eiscouloir 380 m",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    },
+    {
+     "name": "Winkel, Pendler und vereiste Platten",
+     "von_z": 4200,
+     "bis_z": 4480,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    },
+    {
+     "name": "Glatte senkrechte Platten mit Skyhooks",
+     "von_z": 4480,
+     "bis_z": 4700,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    },
+    {
+     "name": "Drei-Meter-Dach und Eisrinne",
+     "von_z": 4700,
+     "bis_z": 4950,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    },
+    {
+     "name": "Vereiste Felsen und Dachkamin",
+     "von_z": 4950,
+     "bis_z": 5150,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    },
+    {
+     "name": "Grat mit Umgehung eines Turms",
+     "von_z": 5150,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96)",
+    "http://alp.org.ua/?p=82118"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%91_(%D0%A0%D1%83%D1%87%D0%BA%D0%B8%D0%BD_%E2%80%94_%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2,_96) Ручкин Одинцов R0 bis R29",
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Ruchkin Odintsov 1996 first winter 2007",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Rutschkin 9 Tage"
+   ],
+   "offen": "Stufen und Lager aus der Seillängenbeschreibung: 1910 m, 1517 m Höhe, 76 Grad, 9 Tage. Höhen der Lager und Lage der Punkte geschätzt. Erste Winterbegehung 5.2.2007.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_ANTONOV_COLD_CORNER",
+   "name": "Kalte Verschneidung (Antonow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Antonow und Gefährten",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg kalte Verschneidung",
+     "lat": 39.57544,
+     "lon": 70.06962,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloirrand",
+     "lat": 39.57395,
+     "lon": 70.07032,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe des Abrisses",
+     "lat": 39.57252,
+     "lon": 70.07091,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Verschneidung",
+     "lat": 39.57125,
+     "lon": 70.07136,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rand des Couloirs",
+     "von_z": 3780,
+     "bis_z": 4200,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Kalte Verschneidung rechts am Abriss",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Vereiste Kamine",
+     "von_z": 4600,
+     "bis_z": 4950,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 4950,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Antonov Cold Corner 1997",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Schabalin 1997 kalter Winkel am Abriss",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83 холодному углу Антонов 1997",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6A. Umgeht den Moschnikow-Abriss rechts durch einen kalten Winkel. Eine Seite schreibt diese Linie Schabalin zu. Winterbegehung 1998.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_KLENOV_DIRECT_NORTH_FACE",
+   "name": "Direkte Nordwand Klenow",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "A. Klenow und Gefährten",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg neben Rutschkin",
+     "lat": 39.57567,
+     "lon": 70.07143,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sockelkopf",
+     "lat": 39.57372,
+     "lon": 70.07151,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte direkt",
+     "lat": 39.57203,
+     "lon": 70.07159,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gipfelnahe Kante",
+     "lat": 39.57064,
+     "lon": 70.07165,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel parallel zu Rutschkin",
+     "von_z": 3780,
+     "bis_z": 4300,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Mittelwand direkt",
+     "von_z": 4300,
+     "bis_z": 4750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Obere Verschneidungen",
+     "von_z": 4750,
+     "bis_z": 5120,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Kurz zum Gipfel",
+     "von_z": 5120,
+     "bis_z": 5217,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Klenov Direct North Face 1998",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Klenow 1997 parallel zu Rutschkin",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6B. Läuft neben Rutschkin und endet näher am Gipfel. Eine Seite nennt 1997. Punkte und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_ROCKY_AK_SU_SHABALIN_SECOND_VARIATION_NOSE_DIRECT",
+   "name": "Nose Direct (zweite Schabalin-Variante)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": "Schabalin oder Tuchwatullin (Quellen verschieden)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nose Direct",
+     "lat": 39.57566,
+     "lon": 70.07228,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sockel",
+     "lat": 39.5739,
+     "lon": 70.07197,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenbasis",
+     "lat": 39.57241,
+     "lon": 70.07179,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenstirn",
+     "lat": 39.57128,
+     "lon": 70.07171,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterbau",
+     "von_z": 3780,
+     "bis_z": 4250,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Anstieg unter die Nase",
+     "von_z": 4250,
+     "bis_z": 4650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Stirn der Nase direkt",
+     "von_z": 4650,
+     "bis_z": 4950,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4950,
+     "bis_z": 5217,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/",
+    "http://alp.org.ua/?p=82118"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/first-winter-ascent-on-rocky-ak-su/ Shabalin Second Variation Nose Direct 2002",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Tuchwatullin 2002 1940 m 73 Grad",
+    "пик Ак-Су Северный 5217 маршруты 6А 6Б северная стена список Трощиненко Мошников Попов Першин Чаплинский первопрохождения"
+   ],
+   "offen": "6B, 2002. Über den Verlauf nur bekannt, dass er die Nase gerader nimmt. Linie und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_WEDERNIKOW",
+   "name": "Rechte Nordwand Wedernikow",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Mannschaft W. Wedernikow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts von Perschin",
+     "lat": 39.57396,
+     "lon": 70.06655,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Kamine",
+     "lat": 39.57315,
+     "lon": 70.06756,
+     "z": 4080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zusammen mit Perschin",
+     "lat": 39.57236,
+     "lon": 70.06861,
+     "z": 4380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechts an der zweiten Bastion",
+     "lat": 39.57117,
+     "lon": 70.0703,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine am Einstieg",
+     "von_z": 3780,
+     "bis_z": 4080,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    },
+    {
+     "name": "Zwei Dächer nach links",
+     "von_z": 4080,
+     "bis_z": 4380,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    },
+    {
+     "name": "Umgehung der zweiten Bastion rechts",
+     "von_z": 4380,
+     "bis_z": 4850,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    },
+    {
+     "name": "Grat bis zum höchsten Punkt",
+     "von_z": 4850,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://alp.org.ua/?p=82118 Wedernikow 1986 Kamine rechts von Perschin",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83 Ведерников 1986",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион"
+   ],
+   "offen": "6A. Zwei Seillängen rechts von Perschin durch Kamine, dann über zwei Dächer nach links, an der zweiten Bastion rechts vorbei.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_WASSILJEW",
+   "name": "Rechter Pfeiler Wassiljew",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Mannschaft B. Wassiljew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des rechten Pfeilers",
+     "lat": 39.57322,
+     "lon": 70.0658,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 39.57236,
+     "lon": 70.06752,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf West",
+     "lat": 39.57154,
+     "lon": 70.06915,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 39.57093,
+     "lon": 70.07037,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer rechter Pfeiler",
+     "von_z": 3780,
+     "bis_z": 4200,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    },
+    {
+     "name": "Oberer rechter Pfeiler",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    },
+    {
+     "name": "Langer Grat",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4900,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://alp.org.ua/?p=82118",
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://alp.org.ua/?p=82118 Wassiljew 1984 rechter Pfeiler",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83 Васильев 1984",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион"
+   ],
+   "offen": "6A, schwer, aber kürzere Wand als die anderen, danach Grat. Punkte und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_MOGILA",
+   "name": "Rechter Pfeiler Mogila",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Mannschaft Mogila",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mogila",
+     "lat": 39.5747,
+     "lon": 70.06766,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der glatten Zone",
+     "lat": 39.57405,
+     "lon": 70.06824,
+     "z": 3990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am rechten Pfeiler",
+     "lat": 39.5731,
+     "lon": 70.06911,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6, Treffpunkt Perschin",
+     "lat": 39.57187,
+     "lon": 70.07023,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg Mogila",
+     "lat": 39.57101,
+     "lon": 70.07101,
+     "z": 4980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste 200 m mit Skyhooks und Bohrhaken",
+     "von_z": 3780,
+     "bis_z": 3990,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Monolithischer Pfeiler",
+     "von_z": 3990,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Freiere Risse",
+     "von_z": 4300,
+     "bis_z": 4700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Gemeinsam mit Perschin",
+     "von_z": 4700,
+     "bis_z": 4980,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat wie Perschin am Ende",
+     "von_z": 4980,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%90_(%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0,_2006)",
+    "http://alp.org.ua/?p=82118"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B,_6%D0%90_(%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0,_2006) Могила 2006 Camp 6",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Mogila 2006 Tabelle",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион"
+   ],
+   "offen": "1848 m, 1437 m Höhe, Hauptteil 83 Grad, 46 Bohrhaken. Zwischen Troschtschinenko und Perschin, ab Lager 6 wie Perschin.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_TRANSERFING",
+   "name": "Transerfing (frei, Brüder Nefedow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2011,
+   "erstbegeher": "Sergei und Andrei Nefedow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b+",
+   "grad_uiaa": null,
+   "wert_fels": 9,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Firnhang und Bergschrund",
+     "lat": 39.57481,
+     "lon": 70.06786,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Band",
+     "lat": 39.57367,
+     "lon": 70.0689,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter den Dächern",
+     "lat": 39.57264,
+     "lon": 70.06979,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 der Brüder",
+     "lat": 39.57169,
+     "lon": 70.07058,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Bastion",
+     "lat": 39.57114,
+     "lon": 70.07101,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vereiste Kamine R1 bis R10",
+     "von_z": 3780,
+     "bis_z": 4150,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Schwerste freie Länge 7b+",
+     "von_z": 4150,
+     "bis_z": 4480,
+     "baustein": "Platte",
+     "fels": 9,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Verschneidung und Eisspalt",
+     "von_z": 4480,
+     "bis_z": 4780,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Zum Ende der Bastion",
+     "von_z": 4780,
+     "bis_z": 4950,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Grat mit Türmen und Gipfelwand",
+     "von_z": 4950,
+     "bis_z": 5217,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://risk.ru/blog/18844",
+    "http://alp.org.ua/?p=82118"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://risk.ru/blog/18844 Трансерфинг Нефедовы 2011",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион",
+    "Seite geöffnet http://alp.org.ua/?p=82118 Trostschinenko und Klenow Verbindung"
+   ],
+   "offen": "Verbindung aus Troschtschinenko und Klenow, frei bis 7b+, 12 Tage. Abstieg über die Route Mogila. Lage der Punkte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_OSTGRAT",
+   "name": "Ostgrat (Budjanow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Mannschaft W. Budjanow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte Block West",
+     "lat": 39.56942,
+     "lon": 70.08445,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide mit Türmen",
+     "lat": 39.57004,
+     "lon": 70.08041,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsattel",
+     "lat": 39.57028,
+     "lon": 70.07634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 39.57042,
+     "lon": 70.07376,
+     "z": 5020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und Fels auf den Grat",
+     "von_z": 4350,
+     "bis_z": 4650,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Scharfer Grat mit Gendarmen",
+     "von_z": 4650,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Wechten vor dem Turm",
+     "von_z": 4850,
+     "bis_z": 5020,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Gipfelturm (Schlüsselstelle)",
+     "von_z": 5020,
+     "bis_z": 5217,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://alp.org.ua/?p=82118",
+    "https://skitalets.ru/tourism-types/all/otchet-o-gornom-pokhode-6-k-s-po-turkestanskomu-khrebtu"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://alp.org.ua/?p=82118 Ostgrat Budjanow 1983",
+    "Аксу Северная маршрут Ведерникова Васильева Будянова восточный гребень спуск описание камины правый бастион",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%90%D0%BA%D1%81%D1%83 Восточному гребню Будянов 83"
+   ],
+   "offen": "5B, sehr lang, Wind, Wechten, viele Türme, Schlüssel ist der Gipfelturm. Lage der Punkte aus dem Höhenraster geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostgrat (Budjanow))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Mannschaft W. Budjanow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte Block West",
+     "lat": 39.56942,
+     "lon": 70.08445,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide mit Türmen",
+     "lat": 39.57004,
+     "lon": 70.08041,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsattel",
+     "lat": 39.57028,
+     "lon": 70.07634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 39.57042,
+     "lon": 70.07376,
+     "z": 5020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und Fels auf den Grat",
+     "von_z": 4350,
+     "bis_z": 4650,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Scharfer Grat mit Gendarmen",
+     "von_z": 4650,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Wechten vor dem Turm",
+     "von_z": 4850,
+     "bis_z": 5020,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Gipfelturm (Schlüsselstelle)",
+     "von_z": 5020,
+     "bis_z": 5217,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://alp.org.ua/?p=82118",
+    "https://skitalets.ru/tourism-types/all/otchet-o-gornom-pokhode-6-k-s-po-turkestanskomu-khrebtu"
+   ],
+   "gesucht": [],
+   "offen": "Der Ostgrat ist mit 5B die leichteste bekannte Route auf den Gipfel.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_ROCKY_AK_SU_OSTGRAT"
+  },
+  {
+   "id": "MM_NEU_ROCKY_AK_SU_ABSTIEG",
+   "name": "Üblicher Abstieg (Ostgrat (Budjanow))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Mannschaft W. Budjanow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte Block West",
+     "lat": 39.56942,
+     "lon": 70.08445,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneide mit Türmen",
+     "lat": 39.57004,
+     "lon": 70.08041,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratsattel",
+     "lat": 39.57028,
+     "lon": 70.07634,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 39.57042,
+     "lon": 70.07376,
+     "z": 5020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ak-Su Nord",
+     "lat": 39.57028,
+     "lon": 70.07167,
+     "z": 5217,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und Fels auf den Grat",
+     "von_z": 4350,
+     "bis_z": 4650,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Scharfer Grat mit Gendarmen",
+     "von_z": 4650,
+     "bis_z": 4850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Wechten vor dem Turm",
+     "von_z": 4850,
+     "bis_z": 5020,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    },
+    {
+     "name": "Gipfelturm (Schlüsselstelle)",
+     "von_z": 5020,
+     "bis_z": 5217,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://alp.org.ua/?p=82118"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://alp.org.ua/?p=82118",
+    "https://skitalets.ru/tourism-types/all/otchet-o-gornom-pokhode-6-k-s-po-turkestanskomu-khrebtu"
+   ],
+   "gesucht": [],
+   "offen": "Die Wandrouten steigen meist über den Ostgrat ab, der auch als Abstiegsroute geführt wird.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_ROCKY_AK_SU_OSTGRAT"
+  }
+ ]
+}
