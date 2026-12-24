@@ -17,8 +17,8 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
- "schneegrenze": 5300,
+ "baumgrenze": 4000,
+ "schneegrenze": 5400,
  "hauptwind_grad": 270,
  "grenze_ring": {
   "kern_m": 1500,
@@ -26,26 +26,28 @@
   "weit_m": 3000
  },
  "gestein": {
-  "standard": "Gneis",
-  "fest": 1,
+  "standard": "Granit",
+  "fest": 0,
   "flaechen": []
  },
  "gipfel": [
   {
    "name": "Gangkhar Puensum",
-   "lat": 28.04694,
-   "lon": 90.455,
+   "lat": 28.047376,
+   "lon": 90.454517,
    "z": 7570,
    "id": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_GANGKHAR_PUENSUM",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 70 m neben der Kartenliste"
   },
   {
    "name": "Kula Kangri",
-   "lat": 28.22667,
-   "lon": 90.61639,
+   "lat": 28.226594,
+   "lon": 90.616828,
    "z": 7538,
    "id": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_KULA_KANGRI",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 41 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -54,16 +56,1053 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   647,
   648,
   680,
   681
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4800,
+ "grob_rand": [
+  0.05,
+  0.1,
+  0.14,
+  0.09
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Liankang Kangri",
+   "lat": 28.0689,
+   "lon": 90.4452,
+   "z": 7534,
+   "suche_m": 150
+  }
+ ],
+ "orte_korrektur": {
+  "Basislager 1986": {
+   "lat": 28.0,
+   "lon": 90.4442,
+   "z": 5176
+  },
+  "Vorgeschobenes Lager 1986": {
+   "lat": 28.0143,
+   "lon": 90.4418,
+   "z": 5507
+  },
+  "Schneedom": {
+   "lat": 28.034,
+   "lon": 90.448,
+   "z": 6512
+  },
+  "Dinosauriergrat": {
+   "lat": 28.03944,
+   "lon": 90.45083,
+   "z": 6468
+  },
+  "Liankang Kangri": {
+   "lat": 28.06935,
+   "lon": 90.445,
+   "z": 7530
+  },
+  "Kula Kangri|Lager 1": {
+   "lat": 28.2445,
+   "lon": 90.5915,
+   "z": 5768
+  },
+  "Kula Kangri|Lager 2": {
+   "lat": 28.2311,
+   "lon": 90.594,
+   "z": 6200
+  },
+  "Kula Kangri|Lager 3": {
+   "lat": 28.23306,
+   "lon": 90.605,
+   "z": 6782
+  },
+  "Kula Kangri|Lager 4": {
+   "lat": 28.22944,
+   "lon": 90.60861,
+   "z": 7094
+  }
+ },
+ "wegpunkte_neu": {
+  "ATTEMPT_GANGKHAR_PUENSUM_1985_SOUTH_RIDGE": {
+   "punkte": [
+    [
+     "Lager 1 (5220 m)",
+     28.0086,
+     90.4453,
+     5219
+    ],
+    [
+     "Punkt auf 5280 m",
+     28.013,
+     90.45,
+     5280
+    ],
+    [
+     "Punkt auf 5330 m",
+     28.017,
+     90.451,
+     5330
+    ],
+    [
+     "Punkt auf 5589 m",
+     28.0195,
+     90.452,
+     5589
+    ],
+    [
+     "Punkt auf 5802 m",
+     28.0215,
+     90.452,
+     5802
+    ],
+    [
+     "Punkt auf 5997 m",
+     28.023,
+     90.452,
+     5997
+    ],
+    [
+     "Punkt auf 6114 m",
+     28.0245,
+     90.452,
+     6114
+    ],
+    [
+     "Punkt auf 6143 m",
+     28.026,
+     90.45,
+     6143
+    ],
+    [
+     "Punkt auf 6107 m",
+     28.028,
+     90.45,
+     6107
+    ],
+    [
+     "Punkt auf 6186 m",
+     28.03,
+     90.449,
+     6186
+    ],
+    [
+     "Punkt auf 6353 m",
+     28.032,
+     90.448,
+     6353
+    ],
+    [
+     "Schneedom (6490 m)",
+     28.034,
+     90.448,
+     6512
+    ],
+    [
+     "Punkt auf 6508 m",
+     28.0358,
+     90.4492,
+     6508
+    ],
+    [
+     "Sattel hinter dem Dom (6370 m)",
+     28.0368,
+     90.45,
+     6460
+    ],
+    [
+     "Lager 2 am Dinosauriergrat (6450 m)",
+     28.0382,
+     90.4502,
+     6457
+    ],
+    [
+     "Punkt auf 6468 m",
+     28.03944,
+     90.45083,
+     6468
+    ],
+    [
+     "Punkt auf 6509 m",
+     28.041,
+     90.452,
+     6509
+    ],
+    [
+     "Punkt auf 6713 m",
+     28.0424,
+     90.4521,
+     6713
+    ],
+    [
+     "Lager 3 über den Felsstufen (6880 m)",
+     28.0435,
+     90.4522,
+     6883
+    ]
+   ],
+   "enden": [
+    6512,
+    6460,
+    6509
+   ]
+  },
+  "ROUTE_GANGKHAR_PUENSUM_SOUTH_RIDGE_ATTEMPT_LINE": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager (5480 m)",
+     28.0143,
+     90.4418,
+     5507
+    ],
+    [
+     "Punkt auf 5544 m",
+     28.0168,
+     90.4428,
+     5544
+    ],
+    [
+     "Punkt auf 5617 m",
+     28.019,
+     90.446,
+     5617
+    ],
+    [
+     "Punkt auf 5659 m",
+     28.02,
+     90.448,
+     5659
+    ],
+    [
+     "Punkt auf 5779 m",
+     28.021,
+     90.449,
+     5779
+    ],
+    [
+     "Punkt auf 5897 m",
+     28.022,
+     90.45,
+     5897
+    ],
+    [
+     "Punkt auf 5997 m",
+     28.023,
+     90.452,
+     5997
+    ],
+    [
+     "Punkt auf 6114 m",
+     28.0245,
+     90.452,
+     6114
+    ],
+    [
+     "Punkt auf 6143 m",
+     28.026,
+     90.45,
+     6143
+    ],
+    [
+     "Punkt auf 6107 m",
+     28.028,
+     90.45,
+     6107
+    ],
+    [
+     "Punkt auf 6186 m",
+     28.03,
+     90.449,
+     6186
+    ],
+    [
+     "Lager 1 im Leehang (6250 m)",
+     28.03083,
+     90.44861,
+     6232
+    ],
+    [
+     "Punkt auf 6353 m",
+     28.032,
+     90.448,
+     6353
+    ],
+    [
+     "Schneedom",
+     28.034,
+     90.448,
+     6512
+    ],
+    [
+     "Punkt auf 6508 m",
+     28.0358,
+     90.4492,
+     6508
+    ],
+    [
+     "Punkt auf 6456 m",
+     28.037,
+     90.45,
+     6456
+    ],
+    [
+     "Dinosauriergrat",
+     28.03944,
+     90.45083,
+     6468
+    ],
+    [
+     "Punkt auf 6509 m",
+     28.041,
+     90.452,
+     6509
+    ],
+    [
+     "Lager 2 unter der ersten Felsstufe (6700 m)",
+     28.0424,
+     90.4521,
+     6713
+    ]
+   ],
+   "enden": [
+    6232,
+    6512,
+    6509
+   ]
+  },
+  "MM_NEU_GANGKHAR_PUENSUM_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager (5480 m)",
+     28.0143,
+     90.4418,
+     5507
+    ],
+    [
+     "Punkt auf 5544 m",
+     28.0168,
+     90.4428,
+     5544
+    ],
+    [
+     "Punkt auf 5617 m",
+     28.019,
+     90.446,
+     5617
+    ],
+    [
+     "Punkt auf 5659 m",
+     28.02,
+     90.448,
+     5659
+    ],
+    [
+     "Punkt auf 5779 m",
+     28.021,
+     90.449,
+     5779
+    ],
+    [
+     "Punkt auf 5897 m",
+     28.022,
+     90.45,
+     5897
+    ],
+    [
+     "Punkt auf 5997 m",
+     28.023,
+     90.452,
+     5997
+    ],
+    [
+     "Punkt auf 6114 m",
+     28.0245,
+     90.452,
+     6114
+    ],
+    [
+     "Punkt auf 6143 m",
+     28.026,
+     90.45,
+     6143
+    ],
+    [
+     "Punkt auf 6107 m",
+     28.028,
+     90.45,
+     6107
+    ],
+    [
+     "Punkt auf 6186 m",
+     28.03,
+     90.449,
+     6186
+    ],
+    [
+     "Lager 1 im Leehang (6250 m)",
+     28.03083,
+     90.44861,
+     6232
+    ],
+    [
+     "Punkt auf 6353 m",
+     28.032,
+     90.448,
+     6353
+    ],
+    [
+     "Schneedom",
+     28.034,
+     90.448,
+     6512
+    ],
+    [
+     "Punkt auf 6508 m",
+     28.0358,
+     90.4492,
+     6508
+    ],
+    [
+     "Punkt auf 6456 m",
+     28.037,
+     90.45,
+     6456
+    ],
+    [
+     "Dinosauriergrat",
+     28.03944,
+     90.45083,
+     6468
+    ],
+    [
+     "Punkt auf 6509 m",
+     28.041,
+     90.452,
+     6509
+    ],
+    [
+     "Lager 2 unter der ersten Felsstufe (6700 m)",
+     28.0424,
+     90.4521,
+     6713
+    ],
+    [
+     "Punkt auf 6883 m",
+     28.0435,
+     90.4522,
+     6883
+    ],
+    [
+     "Über der oberen Felsstufe",
+     28.044,
+     90.454,
+     7130
+    ],
+    [
+     "Punkt auf 7369 m",
+     28.0455,
+     90.454,
+     7369
+    ],
+    [
+     "Punkt auf 7480 m",
+     28.0465,
+     90.4542,
+     7480
+    ],
+    [
+     "Gipfel Gangkhar Puensum",
+     28.047376,
+     90.454517,
+     7570
+    ]
+   ],
+   "enden": [
+    6232,
+    6512,
+    6509,
+    6713,
+    7130
+   ]
+  },
+  "MM_NEU_GANGKHAR_PUENSUM_ABSTIEG": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager",
+     28.0143,
+     90.4418,
+     5507
+    ],
+    [
+     "Punkt auf 5544 m",
+     28.0168,
+     90.4428,
+     5544
+    ],
+    [
+     "Punkt auf 5617 m",
+     28.019,
+     90.446,
+     5617
+    ],
+    [
+     "Punkt auf 5659 m",
+     28.02,
+     90.448,
+     5659
+    ],
+    [
+     "Punkt auf 5779 m",
+     28.021,
+     90.449,
+     5779
+    ],
+    [
+     "Punkt auf 5897 m",
+     28.022,
+     90.45,
+     5897
+    ],
+    [
+     "Punkt auf 5997 m",
+     28.023,
+     90.452,
+     5997
+    ],
+    [
+     "Punkt auf 6114 m",
+     28.0245,
+     90.452,
+     6114
+    ],
+    [
+     "Punkt auf 6143 m",
+     28.026,
+     90.45,
+     6143
+    ],
+    [
+     "Punkt auf 6107 m",
+     28.028,
+     90.45,
+     6107
+    ],
+    [
+     "Punkt auf 6186 m",
+     28.03,
+     90.449,
+     6186
+    ],
+    [
+     "Punkt auf 6232 m",
+     28.03083,
+     90.44861,
+     6232
+    ],
+    [
+     "Punkt auf 6353 m",
+     28.032,
+     90.448,
+     6353
+    ],
+    [
+     "Schneedom",
+     28.034,
+     90.448,
+     6512
+    ],
+    [
+     "Punkt auf 6508 m",
+     28.0358,
+     90.4492,
+     6508
+    ],
+    [
+     "Punkt auf 6456 m",
+     28.037,
+     90.45,
+     6456
+    ],
+    [
+     "Punkt auf 6468 m",
+     28.03944,
+     90.45083,
+     6468
+    ],
+    [
+     "Punkt auf 6509 m",
+     28.041,
+     90.452,
+     6509
+    ],
+    [
+     "Lager 2",
+     28.0424,
+     90.4521,
+     6713
+    ],
+    [
+     "Punkt auf 6883 m",
+     28.0435,
+     90.4522,
+     6883
+    ],
+    [
+     "Punkt auf 7130 m",
+     28.044,
+     90.454,
+     7130
+    ],
+    [
+     "Punkt auf 7369 m",
+     28.0455,
+     90.454,
+     7369
+    ],
+    [
+     "Punkt auf 7480 m",
+     28.0465,
+     90.4542,
+     7480
+    ],
+    [
+     "Gipfel Gangkhar Puensum",
+     28.047376,
+     90.454517,
+     7570
+    ]
+   ],
+   "enden": [
+    6512,
+    6713
+   ]
+  },
+  "MM_NEU_GANGKHAR_PUENSUM_LIANKANG_1999": {
+   "punkte": [
+    [
+     "Lager 1 auf dem Gletscher im Norden",
+     28.095,
+     90.438,
+     6610
+    ],
+    [
+     "Lager 2 über den Seracs",
+     28.092,
+     90.441,
+     6733
+    ],
+    [
+     "Lager 3 unter der Spitze 6921 m",
+     28.0885,
+     90.441,
+     6921
+    ],
+    [
+     "Punkt auf 6881 m",
+     28.086,
+     90.444,
+     6881
+    ],
+    [
+     "Punkt auf 6926 m",
+     28.084,
+     90.444,
+     6926
+    ],
+    [
+     "Punkt auf 7028 m",
+     28.082,
+     90.444,
+     7028
+    ],
+    [
+     "Punkt auf 7115 m",
+     28.08,
+     90.444,
+     7115
+    ],
+    [
+     "Punkt auf 7156 m",
+     28.078,
+     90.445,
+     7156
+    ],
+    [
+     "Punkt auf 7171 m",
+     28.075,
+     90.444,
+     7171
+    ],
+    [
+     "Punkt auf 7185 m",
+     28.073,
+     90.445,
+     7185
+    ],
+    [
+     "Punkt auf 7368 m",
+     28.071,
+     90.4455,
+     7368
+    ],
+    [
+     "Liankang Kangri (Nordgipfel)",
+     28.06935,
+     90.445,
+     7530
+    ]
+   ],
+   "enden": [
+    6733,
+    6921
+   ]
+  },
+  "ROUTE_KULA_KANGRI_JAPANESE_1986_ROUTE": {
+   "punkte": [
+    [
+     "Vorgeschobenes Basislager am gefrorenen See (5300 m)",
+     28.2858,
+     90.5847,
+     5314
+    ],
+    [
+     "Punkt auf 5480 m",
+     28.272,
+     90.5866,
+     5480
+    ],
+    [
+     "Punkt auf 5559 m",
+     28.258,
+     90.589,
+     5559
+    ],
+    [
+     "Lager 1 im oberen Gletscherbecken (5700 m)",
+     28.2445,
+     90.5915,
+     5768
+    ],
+    [
+     "Punkt auf 5936 m",
+     28.2355,
+     90.5938,
+     5936
+    ],
+    [
+     "Lager 2 am Westgrat (6200 m)",
+     28.2311,
+     90.594,
+     6200
+    ],
+    [
+     "Punkt auf 6272 m",
+     28.2322,
+     90.596,
+     6272
+    ],
+    [
+     "Punkt auf 6505 m",
+     28.2328,
+     90.6,
+     6505
+    ],
+    [
+     "Punkt auf 6638 m",
+     28.2335,
+     90.602,
+     6638
+    ],
+    [
+     "Lager 3 (6800 m)",
+     28.23306,
+     90.605,
+     6782
+    ],
+    [
+     "Punkt auf 6901 m",
+     28.2318,
+     90.6062,
+     6901
+    ],
+    [
+     "Querung unter der Felswand (7000 m)",
+     28.22889,
+     90.60778,
+     7004
+    ],
+    [
+     "Lager 4 (7100 m)",
+     28.22944,
+     90.60861,
+     7094
+    ],
+    [
+     "Punkt auf 7192 m",
+     28.2296,
+     90.61,
+     7192
+    ],
+    [
+     "Punkt auf 7365 m",
+     28.229,
+     90.612,
+     7365
+    ],
+    [
+     "Punkt auf 7426 m",
+     28.228,
+     90.614,
+     7426
+    ],
+    [
+     "Gipfel Kula Kangri",
+     28.226594,
+     90.616828,
+     7538
+    ]
+   ],
+   "enden": [
+    5768,
+    6200,
+    6782,
+    7004,
+    7094
+   ]
+  },
+  "MM_NEU_KULA_KANGRI_WEST_RIDGE_DIRECT_2004": {
+   "punkte": [
+    [
+     "Vorgeschobenes Basislager",
+     28.2858,
+     90.5847,
+     5314
+    ],
+    [
+     "Punkt auf 5480 m",
+     28.272,
+     90.5866,
+     5480
+    ],
+    [
+     "Punkt auf 5559 m",
+     28.258,
+     90.589,
+     5559
+    ],
+    [
+     "Punkt auf 5768 m",
+     28.2445,
+     90.5915,
+     5768
+    ],
+    [
+     "Punkt auf 5842 m",
+     28.2385,
+     90.5915,
+     5842
+    ],
+    [
+     "Fuß des Westgrats",
+     28.2325,
+     90.59,
+     5906
+    ],
+    [
+     "Gratschulter",
+     28.2315,
+     90.592,
+     6037
+    ],
+    [
+     "Lager am Grat (6200 m)",
+     28.2311,
+     90.594,
+     6200
+    ]
+   ],
+   "enden": [
+    5906,
+    6037
+   ]
+  },
+  "ROUTE_KULA_KANGRI_SOUTHEAST_SPUR_1937_CLAIMED_ROUTE": {
+   "punkte": [
+    [
+     "Gletscher südöstlich",
+     28.2,
+     90.625,
+     5299
+    ],
+    [
+     "Fuß des Sporns",
+     28.208,
+     90.628,
+     5528
+    ],
+    [
+     "Punkt auf 5796 m",
+     28.212,
+     90.628,
+     5796
+    ],
+    [
+     "Punkt auf 6095 m",
+     28.216,
+     90.6272,
+     6095
+    ],
+    [
+     "Oberes Ende des Sporns",
+     28.2195,
+     90.6262,
+     6423
+    ],
+    [
+     "Punkt auf 6901 m",
+     28.223,
+     90.622,
+     6901
+    ],
+    [
+     "Punkt auf 7157 m",
+     28.225,
+     90.618,
+     7157
+    ],
+    [
+     "Gipfel Kula Kangri",
+     28.226594,
+     90.616828,
+     7538
+    ]
+   ],
+   "enden": [
+    5528,
+    6423
+   ]
+  },
+  "MM_NEU_KULA_KANGRI_ABSTIEG": {
+   "punkte": [
+    [
+     "Vorgeschobenes Basislager",
+     28.2858,
+     90.5847,
+     5314
+    ],
+    [
+     "Punkt auf 5480 m",
+     28.272,
+     90.5866,
+     5480
+    ],
+    [
+     "Punkt auf 5559 m",
+     28.258,
+     90.589,
+     5559
+    ],
+    [
+     "Lager 1",
+     28.2445,
+     90.5915,
+     5768
+    ],
+    [
+     "Punkt auf 5936 m",
+     28.2355,
+     90.5938,
+     5936
+    ],
+    [
+     "Lager 2",
+     28.2311,
+     90.594,
+     6200
+    ],
+    [
+     "Punkt auf 6272 m",
+     28.2322,
+     90.596,
+     6272
+    ],
+    [
+     "Punkt auf 6505 m",
+     28.2328,
+     90.6,
+     6505
+    ],
+    [
+     "Punkt auf 6638 m",
+     28.2335,
+     90.602,
+     6638
+    ],
+    [
+     "Lager 3",
+     28.23306,
+     90.605,
+     6782
+    ],
+    [
+     "Punkt auf 6901 m",
+     28.2318,
+     90.6062,
+     6901
+    ],
+    [
+     "Punkt auf 7004 m",
+     28.22889,
+     90.60778,
+     7004
+    ],
+    [
+     "Punkt auf 7094 m",
+     28.22944,
+     90.60861,
+     7094
+    ],
+    [
+     "Punkt auf 7192 m",
+     28.2296,
+     90.61,
+     7192
+    ],
+    [
+     "Punkt auf 7365 m",
+     28.229,
+     90.612,
+     7365
+    ],
+    [
+     "Punkt auf 7426 m",
+     28.228,
+     90.614,
+     7426
+    ],
+    [
+     "Gipfel Kula Kangri",
+     28.226594,
+     90.616828,
+     7538
+    ]
+   ],
+   "enden": [
+    5768,
+    6200,
+    6782
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lager und Felsstufen der Recherche lagen östlich des Grats in der Flanke, hier auf die Gratlinie des Südgrats gesetzt. Japanische Rinne von Osten auf den unteren Grat, britische Linie über den Gratfuß. Liankang Kangri über die Spitze 6921 und den Nordgrat. Höhen aus dem NASA-Raster.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gangkhar Puensum ist unbestiegen. Der leichteste Weg und der Abstieg verweisen auf die Linie des Versuchs von 1986, die bei rund 6700 m endet, darüber gibt es keine Routenlinie.",
+  "Der Südostsporn am Kula Kangri ist nicht belegt, die Linie ist geschätzt und liegt auf der Rippe südöstlich des Gipfels.",
+  "Liankang Kangri ist in den gemessenen Höhen 78 m zu niedrig und wurde auf 7534 m angehoben."
+ ]
 }

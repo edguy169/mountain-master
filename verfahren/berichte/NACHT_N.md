@@ -19,6 +19,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 297.1 Yulong Snow Mountains | Copernicus 30 m | 123 km² | 31.682 | 3, 2 | 4,8 | ja, ja | 8 Punkte gesetzt, größter Fehler 530 m (Lager), keiner auf der falschen Seite |
 | 136.1 Qionglai Mountains | Copernicus 30 m | 327 km² | 116.788 | 35, 12 | 14,9 | ja, ja | rund 85 Punkte gesetzt. Seerdengpu 9,5 km falsch, Basislager an Da, Er und San Feng 1,5 bis 3,5 km falsch, zwei davon auf der falschen Seite |
 | 107.1 Garhwal Himalaya, Panchachuli II | NASA 8 m (79 % gemessen), sonst Copernicus | 159 km² | 71.520 | 4, 2 | 11,2 | ja, ja | 14 Punkte gesetzt, größter Fehler 340 m (Lager 1 Meola), keiner auf der falschen Seite |
+| 242.1 Bhutan Himalaya, Gangkhar Puensum | NASA 8 m (94 % gemessen), sonst Copernicus | 359 km² | 96.356 | 6, 4 | 19,0 | ja, ja | alle 6 Linien von Hand. Lager 1 am Kula Kangri lag 2 km falsch auf der Bhutanseite, zwei Punkte am Gangkhar Puensum 300 bis 400 m neben dem Südgrat |
 
 ## Gipfellagen, vor dem Bau geprüft
 
@@ -45,6 +46,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 - 297.1: Kalk, Baumgrenze 4.000, Schneegrenze 4.900. Grenze von Hand, sie quert den Kamm an zwei Scharten, weil die Kette weiterläuft. Die Ostwand ist in den 30-m-Höhen zu sanft, der Gipfel ist 153 m gehoben. Kleine Zacken von rund 100 m auf dem flachen Gletscher.
 - 136.1: Granit, am Da, Er und San Feng brüchiger Schiefer. Baumgrenze 4.000, Schneegrenze 5.200. Yaomei Feng und Pomiu sind rund 210 m gehoben und oben glatte Kegel. Am Seerdengpu sind die 1.500-m-Wände in den 30-m-Höhen viel zu flach, seine Himmelsrichtungen sind nach Gelände und dem Bericht der Erstbegeher gesetzt. Kleine Zacken an Nordnase, Wild Child und dem Pfeiler von 1992.
 - 107.1: Gneis, Baumgrenze 3.800, Schneegrenze 5.300. Gipfel 122 m gehoben. Der Westsporn mündet bei 6.750 m in den Kamm (geschätzt). Die Nordostwand hat im Gelände nur rund 37 Grad, die Berichte nennen 75 bis 90.
+- 242.1: Granit, Baumgrenze 4.000, Schneegrenze 5.400. Beide Gipfel rund 70 m gehoben, rund um den Gangkhar Puensum fehlt die NASA, dort ist das Gelände weicher. Er ist unbestiegen, leichtester Weg und Abstieg verweisen deshalb auf den Versuch von 1986, oberhalb rund 6.900 m gibt es keine Linie. Der Schalter folgt_route mit null wirkt bei leichtestem Weg und Abstieg nicht.
 
 ## Fehler im Programm, behoben
 
