@@ -22,7 +22,7 @@ Alle Seiten zeigen feste Beispielwerte. Sie liegen nur unter `spiel/kern/Seiten/
 | 20.000 zufällige Klicks über alle Seiten | kein Abbruch, jede Seite erreichbar, keine Datei gelesen oder geschrieben |
 | Speichern und Laden, beim neuen Kletterer und mitten auf beiden Touren | gleiche Seite, gleiche Werte |
 | Nichts aus dem Internet | bestätigt |
-| Gesamtlauf aller Prüfungen und Proben | 114 Prüfungen und alle Proben grün. Danach kamen noch die Seite Expedition für Wandtouren und eine Prüfung fürs Speichern auf Tour dazu. Dafür liefen nur die Prüfungen für Seiten, Texte und Brücke, alle grün |
+| Gesamtlauf aller Prüfungen und Proben nach S6.3, mit dem neuesten Stand der anderen Chats | 406 Prüfungen und alle Proben grün |
 
 ## Zeiten
 
@@ -31,7 +31,7 @@ Alle Seiten zeigen feste Beispielwerte. Sie liegen nur unter `spiel/kern/Seiten/
 | Seitenwechsel auf Tour, 99 gemessen | Mitte 0,06 s, längster 0,197 s (Am Berg) | 0,2 s |
 | Seitenwechsel vor der Tour | Mitte 0,04 s, längster 0,16 s | 0,2 s |
 | Kopf zeichnen | hier 6 bis 14 s, **über der Grenze** | 0,5 s |
-| Gesamtlauf | 2 min 19 s | 20 min |
+| Gesamtlauf | 5 min 16 s | 20 min |
 
 - **Köpfe.** Dieser Rechner hat keine Grafikkarte, deshalb sagt die Zeit nichts über einen normalen PC. Ob 0,5 s eingehalten werden, zeigt erst der Lauf unter Windows. Das Protokoll schreibt jede Zeit mit. Allein der Teil ohne Grafikkarte brauchte hier meist 0,3 bis 0,9 s, die Grenze kann also auch auf einem normalen PC knapp werden. Ein gezeichneter Kopf wird behalten.
 - **Am Berg.** Der längste Wechsel liegt nur knapp unter der Grenze.
