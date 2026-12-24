@@ -260,3 +260,19 @@ F("Eagle's Way",'VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen','Einstie
 F('Native Son','VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen','nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen')
 F('Virginia','VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen','nur eine kurze Einstiegsvariante zum Tangerine Trip')
 F('Scorched Earth','VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen','kein Verlauf beschrieben')
+
+# --- dritte Runde (24.12.2026)
+R('GENESIS','Genesis',1989,'Eric Brand, Doug Englekirk','VI 5.11b A4+',"VII+ und A4+",
+  von('NEW_DAWN',bis='Biwak')+[('El Cap Towers, Beginn der eigenen Linie',50,1740),('The Great Flood, Nietenleiter',65,1820),('Golden Corner mit Dach',85,1910)]+von('WALL_OF_EARLY_MORNING_LIGHT',ab='Wino'),
+  [S('Kleines Dach und gebohrte Cliffstellen',1780,'Dach und Überhang',8,95,4,2),S('Dehnende Schuppe The Blade und The Great Flood',1850,'Steile Wand',8,90,4,3,fest='brüchig'),S('Nasse Platte und schwerste Länge',1900,'Steile Wand',8,88,5,3,markant=True),S('Golden Corner bis in die Wall of Early Morning Light',1960,'Verschneidung',8,92,4,2)],
+  ['https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-el-capitan-genesis-1989/',MB],
+  'Bericht eines Erstbegehers: Zustieg über Armageddon und New Dawn, ab den El Cap Towers eigene Längen, Ende in der Wall of Early Morning Light. Untere Längen hier wie New Dawn.',[])
+
+R('THE_PROPHET','The Prophet',2010,'Leo Houlding, Jason Pickles','VI 5.13d',"X",
+  [('Einstieg mit Bad to the Bone',718,'F'),('Ende der fünf Längen mit Bad to the Bone',718,1610),("Devil's Dyno und Quergang",730,1770),('A1 Beauty',750,1830),("Obere Längen mit Eagle's Way",750,1890),('Ausstieg',750,'T')],
+  [S('Lange gefährliche Längen',1770,'Steile Wand',8,88,5,0,gefahr=None),S('Seitsprung und Quergang',1830,'Quergang',8,90,5,0,markant=True),S('Feiner Riss A1 Beauty',1880,'Riss',8,92,4,2,markant=True),S("Letzte Längen mit Eagle's Way",'T','Riss',8,80,3,1)],
+  ['https://climbing-history.org/climb/2309','https://www.planetmountain.com/en/news/interviews/leo-houlding-interview-after-the-prophet-on-el-capitan.html',MB],
+  "Belegt: Beginn mit Bad to the Bone, Quergang, A1 Beauty und Ende mit Eagle's Way. Seitliche Lage geschätzt.",['"The Prophet" El Capitan Houlding 2010 route description pitches start finish'],stufe='C')
+
+F('Born Under a Bad Sign','VI 5.10 A5, Price und Washick 1979, 14 Seillängen','nur die Lage rechts der Lunar Eclipse ist genannt')
+F('Lunar Eclipse','VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen','Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben')

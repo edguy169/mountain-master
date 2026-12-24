@@ -7,6 +7,7 @@ MP = Adresse unter https://www.mountainproject.com/route/ . AAJ = Adresse unter 
 Weitermachen: neue Routen in `el_capitan_ergaenzung.py` mit R() oder F() anhängen, dann `python3 recherche/massiv_09/el_capitan_ergaenzen.py`.
 Die Prüfung meldet 38 alte Fehler an den früheren Einträgen, neue dürfen nicht dazukommen.
 Der Girdle Traverse ist eine Querung und gehört nicht dazu.
+Passage to Freedom ist die frei gekletterte New Dawn und keine eigene Linie.
 
 Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen in `gesucht`, bei den letzten zehn (Flight of the Albatross bis The Shortest Straw) fehlen sie noch. Bitte nachtragen.
 
@@ -25,15 +26,13 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 39 | The Direct Line (Platinum Wall) | 5.13+ | R. Miller, R. Rudolf, 10/2017 | climbing-history.org/climb/6378 |
 | 40 | Turning Point | 5.11 A4+ | Grossman, 1984 | climbing-history.org/climb/8627 |
 | 44 | Central Scrutinizer | 5.11c A4+ | Grossman, Ladin, 08/1988 | |
-| 46 | Ephemeron | 5.10 A4 | Adams, Wickstrom, 04/2018 | MP 114404271/ephemeron |
+| 46 | Ephemeron | 5.10 A4 | Adams, Wickstrom, 04/2018 | MP 114404271/ephemeron, am 24.12. wegen Zugriffsgrenze nicht gelesen |
 | 47 | Competitive Edge (The Real Nose) | 5.10+ A4 | Cole, Grossman, 1984 | |
-| 48 | Passage to Freedom | 5.13d | Caldwell, Honnold, 11/2019 | climbing-history.org/climb/2326 |
 | 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
-| 51 | Genesis | 5.11 A4 | Brand, Englekirk, 05/1989 | AAJ 12199117002 |
 | 52 | Adrift | 5.10+ A3+ | Quinlan, Pritchard, 05/1995 | |
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
 | 57A | Hockey Night in Canada | A3 | Beckham, Flavelle, Lane, 05/1980 | gripped.com/?p=39445, Umbau der Wall of Early Morning Light |
-| 58 | Neptune | 5.10 A4 | Adams, Wickstrom, 05/2021 | MP 120817875/neptune |
+| 58 | Neptune | 5.10 A4 | Adams, Wickstrom, 05/2021 | MP 120817875/neptune, am 24.12. wegen Zugriffsgrenze nicht gelesen |
 | 59 | Space | 5.10 A4 | C. Cole, 07/1985 | AAJ 12198615703: beginnt rechts der Mescalito, Mitte gemeinsam, endet links |
 | 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
 | 62 | Block Party | 5.9 A4 | D. Turner, 06/2005 | |
@@ -54,11 +53,8 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 89 | Kaos | 5.7 A4+ | Gerberding, Bengston, 04/1993 | |
 | 94 | Surgeon General | 5.9 A5 | Kohl, Shipley, 05/1990 | |
 | 95 | Slacker's Toil | 5.9 A5 | J. Beyer, 05/2001 | |
-| 96 | Lunar Eclipse | 5.7 A4 | Barbella, Schneider, 07/1982 | MP 120023833/lunar-eclipse: Einstieg 200 Fuß hinter dem Zodiac |
-| 97 | Born Under a Bad Sign | 5.9 A4+ | Price, Washick, 1979 | MP 118216091/born-under-a-bad-sign, am 24.12. wegen Zugriffsgrenze nicht gelesen |
 | 98 | Plastic Surgery Disaster | 5.8 A5 | E. Kohl, 06/1991 | |
 | 99 | Bad Seed | 5.9 A4 | T. Johnson, B. Russell, 10/1988 | |
-| 100 | The Prophet | 5.13d | Houlding, Pickles, 10/2010 | climbing-history.org/climb/2309 |
 | 101 | Bad to the Bone | 5.9+ A4 | J. Smith, L. Painkiher, 08/1984 | |
 | 102 | Secret Passage | 5.13c | Favresse, Villanueva, 10/2006 | |
 | 104 | On the Waterfront | 5.9 A4 | Bosque, Corbett, Schneider, 08/1986 | |
