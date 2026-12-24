@@ -9,9 +9,15 @@ namespace MountainMaster.Kern.Wert;
 /// <param name="Ruhm">Bergwert, zählt für den Ruhm.</param>
 /// <param name="Szene">Bergwert fürs Ansehen.</param>
 /// <param name="Hauptgipfel8000">Einer der 14 Hauptgipfel.</param>
-/// <param name="Erschlossen">In den Alpen und anderen 1963 gut erschlossenen Gebirgen.</param>
+/// <param name="Erschlossen">In den Alpen und anderen 1963 gut erschlossenen Gebirgen. Ein Gipfel, der Ende 1962 noch frei war, gehört nie dazu.</param>
 /// <param name="Breite">Geografische Breite, für den Winter.</param>
-public sealed record Bergangabe(string Id, string Name, double Hoehe, double Ruhm, double Szene, bool Hauptgipfel8000, bool Nebengipfel, bool Erschlossen, double Breite);
+public sealed record Bergangabe(string Id, string Name, double Hoehe, double Ruhm, double Szene, bool Hauptgipfel8000, bool Nebengipfel, bool Erschlossen, double Breite)
+{
+    /// <summary>War er Ende 1962 noch unbestiegen (erstbesteigungen.json)? null, wenn er dort nicht steht.</summary>
+    public bool? FreiEnde1962 { get; init; }
+    /// <summary>Das Jahr der ersten Besteigung, null wenn man es nicht kennt.</summary>
+    public int? Erstbestiegen { get; init; }
+}
 
 /// <summary>Erster, erste Wiederholung oder danach.</summary>
 public enum Rekordstufe : byte { Erster, Wiederholung, Danach }
@@ -38,6 +44,7 @@ public sealed class Wertregeln
     private readonly JsonElement _preise, _szene, _bergwert, _winter; private readonly Dictionary<string, double> _bergwerte; private readonly string[] _abgelegen; private readonly double _tropen;
     private readonly Dictionary<string, List<(JsonElement Ziel, string Id)>> _nachName = new(StringComparer.Ordinal);
     private readonly Dictionary<string, JsonElement> _nachId = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, (bool Frei, int? Jahr)> _erst = new(StringComparer.Ordinal); private readonly Dictionary<string, (double Ruhm, double Szene)> _werte = new(StringComparer.Ordinal);
     private readonly Dictionary<string, double> _abenteuer = new(StringComparer.Ordinal);
     public readonly IReadOnlyDictionary<string, (string Route, int Jahr)> FrauWaende; public readonly IReadOnlyDictionary<string, int> FrauGipfelJahr;
     public readonly double WandOhneSeilAbM, WeltgrenzeBergwert, WeltgrenzeUnterM; public readonly int WandOhneSeilAbWert, WeltgrenzeAb;
@@ -85,6 +92,8 @@ public sealed class Wertregeln
         _bergwert = d.GetProperty("bergwert");
         // Abenteuer haben feste Werte, gestrichene gibt es nicht (P344)
         var ab = daten["abenteuer"]; var gestrichen = ab.GetProperty("gestrichen").EnumerateArray().Select(x => x.GetString()).ToHashSet(StringComparer.Ordinal); foreach (var x in ab.GetProperty("abenteuer").GetProperty("liste").EnumerateArray()) _abenteuer[x.GetProperty("ziel").GetString()!] = Z(x, "berg");
+        foreach (var x in daten["erstbesteigungen"].GetProperty("ziele").EnumerateArray()) _erst[x.GetProperty("ziel").GetString()!] = (x.GetProperty("frei_ende_1962").GetBoolean(), x.GetProperty("jahr") is { ValueKind: JsonValueKind.Number } jz ? jz.GetInt32() : null);
+        foreach (var x in daten["bergwerte"].GetProperty("ziele").EnumerateArray()) _werte[x.GetProperty("ziel").GetString()!] = (Z(x, "bergwert"), Z(x, "ansehen"));
         foreach (var m in daten["massivliste"].EnumerateArray())
             if (m.TryGetProperty("ziele", out var zl))
                 foreach (var e in zl.EnumerateArray())
@@ -171,7 +180,13 @@ public sealed class Wertregeln
         double szene = haupt8 ? _szene.GetProperty("hauptgipfel_8000").GetDouble() : _szene.GetProperty(((int)wert).ToString(CultureInfo.InvariantCulture)).GetDouble();
         if (hoehe >= 7000) szene = Math.Max(szene, _szene.GetProperty("7000er").GetDouble());
         if (hoehe >= 8000 && !haupt8) szene = Math.Max(szene, _bergwert.GetProperty("ansehen_nebengipfel_8000").GetDouble());
-        string wo = id.Length > 0 ? id : nebengipfelVon ?? "";
-        return new Bergangabe(id, name, hoehe, wert, szene, haupt8, neben, !_abgelegen.Any(a => wo.StartsWith(a, StringComparison.Ordinal)), z is { } e4 && e4.TryGetProperty("lat", out var la) && la.ValueKind == JsonValueKind.Number ? la.GetDouble() : 45);
+        // Die Liste der Bergwerte geht vor. Was darüber steht, gilt nur für Gipfel, die dort fehlen
+        if (_werte.TryGetValue(id, out var fertig)) (wert, szene) = fertig;
+        // Ein Nebengipfel liegt da, wo sein Hauptgipfel liegt. Seine eigene Kennung sagt darüber nichts
+        string wo = nebengipfelVon ?? (z is { } e5 && e5.TryGetProperty("nebengipfel_von", out var mutter) && mutter.ValueKind == JsonValueKind.String ? mutter.GetString()! : id);
+        bool abgelegen = _abgelegen.Any(a => wo.StartsWith(a, StringComparison.Ordinal) || id.StartsWith(a, StringComparison.Ordinal)), kennt = _erst.TryGetValue(id, out var erst);
+        // Ein Nebengipfel in einem abgelegenen Gebirge, der noch in keiner Liste steht, gilt wie alle anderen dort als unbestiegen (P215)
+        bool? frei = kennt ? erst.Frei : abgelegen && neben ? true : null;
+        return new Bergangabe(id, name, hoehe, wert, szene, haupt8, neben, !abgelegen && frei != true, z is { } e4 && e4.TryGetProperty("lat", out var la) && la.ValueKind == JsonValueKind.Number ? la.GetDouble() : 45) { FreiEnde1962 = frei, Erstbestiegen = kennt ? erst.Jahr : null };
     }
 }

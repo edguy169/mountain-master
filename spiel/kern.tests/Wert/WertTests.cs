@@ -20,7 +20,7 @@ public static class WertTests
     [Pruefung]
     public static void Bergwerte_und_Ansehen_wie_im_Konzept()
     {
-        foreach (var (b, ruhm, szene) in new[] { (Everest, 100, 100), (Lhotse, 50, 100), (Eiger, 100, 70), (ElCap, 100, 70), (CerroTorre, 50, 70), (G4, 50, 70), (LhotseShar, 25, 70), (R.Value.Angabe("Mönch", 4110), 50, 70), (R.Value.Angabe("Jungfrau", 4158), 25, 40), (R.Value.Angabe("Punkt 2.962", 2962, "OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN"), 5, 10) })
+        foreach (var (b, ruhm, szene) in new[] { (Everest, 100, 100), (Lhotse, 50, 100), (Eiger, 100, 70), (ElCap, 100, 70), (CerroTorre, 100, 70), (G4, 50, 70), (LhotseShar, 25, 70), (R.Value.Angabe("Mönch", 4110), 50, 70), (R.Value.Angabe("Jungfrau", 4158), 100, 70), (R.Value.Angabe("Punkt 2.962", 2962, "OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN"), 5, 10) })
         { Ist.Gleich((double)ruhm, b.Ruhm, b.Name + " für den Ruhm"); Ist.Gleich((double)szene, b.Szene, b.Name + " fürs Ansehen"); }
         Ist.Wahr(Eiger.Erschlossen && ElCap.Erschlossen && !Everest.Erschlossen && Everest.Hauptgipfel8000 && !LhotseShar.Hauptgipfel8000 && LhotseShar.Nebengipfel, "Lage und Art");
     }

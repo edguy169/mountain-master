@@ -79,6 +79,8 @@ public sealed class Rekordbuch
     {
         var stand = _welt.Jahr.Routen[r.Nr];
         if (stand is Routenstand.NochNicht or Routenstand.Versuch) return new Bisher();
+        // Solange der Berg frei ist, hat auch keine Route ohne Jahr und kein Versuch hinaufgeführt
+        if (_r.AngabeZu(r.Ziel) is { } berg && NochFrei(berg)) return new Bisher();
         // Fehlt das Jahr, bekommt niemand die erste Begehung geschenkt. Sie zählt wie oft gemacht
         double n = r.Jahr is null || stand == Routenstand.Ungeklaert ? _r.Viele : Math.Max(1, Seilschaften(r));
         var erfolge = _welt.Jahr.ErfolgeBis1962.Where(e => e.Route == r.Id).ToArray();
@@ -101,18 +103,30 @@ public sealed class Rekordbuch
     /// <summary>Hat man sich auf dieser Route bei der ersten Begehung an Haken hochgezogen? Die Karte sagt es bis 1962, sonst zählt eine schwere Stelle mit Rissen oder Bohrhaken.</summary>
     private static bool MitHaken(Route r) => r.Abschnitte.Any(a => a.Haken > 0 && a.Fels >= 7) || (r.Abschnitte.Length == 0 && r.WertFels >= 7);
 
-    public Bisher AmBerg(int ort)
+    /// <summary>
+    /// Stand Anfang dieses Jahres noch niemand auf diesem Gipfel? Das sagt die Liste der Erstbesteigungen. Kennt sie das Jahr nicht, zählt eine Route der Karte, die seit 1963 bis dahin jemand gemacht hat.
+    /// Eine Route ohne Jahr macht einen freien Gipfel nicht bestiegen.
+    /// </summary>
+    private bool NochFrei(Bergangabe a) => a.FreiEnde1962 == true && (a.Erstbestiegen is int j ? j >= Jahr : !_g.RoutenAmZiel(Kennung(a)).Select(nr => _g.Routen[nr]).Any(r => !r.Versuch && r.Jahr >= Weltjahr.Erstes && r.Jahr < Jahr));
+
+    /// <summary>Was es auf dem Berg mit dieser Kennung schon gab, null wenn sie niemand kennt.</summary>
+    public Bisher? AmZiel(string ziel) => _r.AngabeZu(ziel) is { } a ? AmBerg(a) : null;
+    public Bisher AmBerg(int ort) => AmBerg(Gipfel(ort));
+
+    private Bisher AmBerg(Bergangabe a)
     {
-        var a = Gipfel(ort); string id = Kennung(a);
+        string id = Kennung(a);
         if (_berg.TryGetValue(id, out var b)) return b;
         // In erschlossenen Gebirgen war auf jedem Gipfel schon alles da, auch jemand allein und im Winter (P215). Nur ohne Seil und ganz frei ist etwas Eigenes
         if (a.Erschlossen) return _berg[id] = new Bisher { Begangen = 2, Frei = 2, Winter = 2, HoechsterRang = 5, MitDiesemRang = 2 };
         var routen = _g.RoutenAmZiel(id).Select(nr => AnRoute(_g.Routen[nr].Id)).Where(x => x.Begangen > 0).ToArray();
-        int n = Math.Min(2, routen.Sum(x => x.Begangen)), rang = routen.Select(x => x.HoechsterRang).DefaultIfEmpty(0).Max(), menschen = a.Hauptgipfel8000 ? _r.MenschenOben(a.Name, Jahr - 1) : 0;
+        // Nach der Liste bestiegen, auch wenn keine Route davon weiß: Mit Jahr war es mindestens einmal, ohne Jahr zählt es wie oft gemacht
+        bool frei = NochFrei(a); int mindestens = frei || a.FreiEnde1962 is null ? 0 : a.Erstbestiegen is null ? 2 : 1;
+        int n = frei ? 0 : Math.Clamp(routen.Sum(x => x.Begangen), mindestens, 2), rang = routen.Select(x => x.HoechsterRang).DefaultIfEmpty(0).Max(), menschen = a.Hauptgipfel8000 ? _r.MenschenOben(a.Name, Jahr - 1) : 0;
         if (a.Hauptgipfel8000 && menschen > 0) n = Math.Max(n, menschen > 4 ? 2 : 1);
         int Seit(string preis, int sonst) => _r.PreisGibtEs(preis, a.Name) ? _r.Preis(preis, a.Name).InEcht is int j && j < Jahr ? 2 : 0 : sonst;
         int ohne = a.Hauptgipfel8000 ? a.Name switch { "Mount Everest" => _r.Preis("everest_ohne_flasche").InEcht < Jahr ? 2 : 0, "K2" => _r.Preis("k2_ohne_flasche").InEcht < Jahr ? 2 : 0, _ => Seit("achttausender_ohne_flasche", 2) } : n;
-        double? hoch = _g.RoutenAmZiel(id).Select(nr => _g.Routen[nr]).Where(r => r.Versuch && r.Felder.Length > 0 && r.Jahr < Jahr).Select(r => (double?)r.Felder.Max(f => _g.Z[f])).DefaultIfEmpty(null).Max();
+        double? hoch = _g.RoutenAmZiel(id).Select(nr => _g.Routen[nr]).Where(r => (r.Versuch || frei) && r.Felder.Length > 0 && r.Jahr < Jahr).Select(r => (double?)r.Felder.Max(f => _g.Z[f])).DefaultIfEmpty(null).Max();
         return _berg[id] = new Bisher { Begangen = n, Frei = routen.Any(x => x.Frei > 0) ? 2 : 0, Winter = a.Hauptgipfel8000 ? Seit("achttausender_winter", 0) : 0, OhneFlasche = ohne, HoechsterRang = rang, MitDiesemRang = n, HoechsterPunkt = hoch };
     }
 

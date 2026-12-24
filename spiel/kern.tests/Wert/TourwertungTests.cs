@@ -175,6 +175,31 @@ public static class TourwertungTests
         Ist.Wahr(new Buehne(Ort.Eiger, 1966) is var eiger && Drueber(eiger, Westflanke).UeberschreitungStufe is null, "in den Alpen ist es keine, da geht jeder auf dem leichten Weg hinunter");
     }
 
+    /// <summary>FIX-5c, Fund A2: Anfang 1963 galt jeder Gipfel der Everest-Karte als bestiegen.</summary>
+    [Pruefung]
+    public static void Am_Everest_sind_1963_die_richtigen_Gipfel_noch_frei()
+    {
+        if (Ort.Karte(Ort.Everest) is null) throw new PruefungFaelltAus("die Karte vom Everest liegt nur in mountain-master-maps und ist hier nicht da");
+        var b = new Buehne(Ort.Everest, 1963); var buch = b.W.Buch; int N(Rekordbuch x, string name) => x.AmBerg(b.Ort(name)).Begangen;
+        foreach (string frei in new[] { "Lhotse Shar", "Lhotse Middle", "Cholatse", "Taboche", "Lobuche East", "Peak 41" }) Ist.Gleich(0, N(buch, frei), frei + " ist Anfang 1963 noch frei");
+        foreach (string schon in new[] { "Mount Everest", "Lhotse", "Ama Dablam", "Nuptse", "Pumori" }) Ist.Wahr(N(buch, schon) > 0, schon + " ist Anfang 1963 bestiegen");
+        var gipfel = b.G.Orte.Where(o => o.Art == "gipfel").ToArray(); Ist.Gleich((143, 131), (gipfel.Length, gipfel.Count(o => buch.AmBerg(o.Nr).Begangen == 0)), "Gipfel und davon frei, wie in erstbesteigungen.json");
+        Ist.Wahr(gipfel.All(o => !buch.Gipfel(o.Nr).Erschlossen), "kein Gipfel am Everest liegt in einem erschlossenen Gebirge"); Ist.Wahr(b.G.RoutenAmZiel(buch.Gipfel(b.Ort("Taboche")).Id).All(nr => buch.AnRoute(b.G.Routen[nr].Id).Begangen == 0), "eine Route ohne Jahr macht einen freien Gipfel nicht bestiegen");
+        // Mit den Jahren kommen die Erstbesteigungen dazu: Taboche 1974, Cholatse 1982
+        Rekordbuch Im(int jahr) => new Buehne(Ort.Everest, jahr).W.Buch; var j74 = Im(1974); var j75 = Im(1975); Ist.Wahr(N(j74, "Taboche") == 0 && N(j75, "Taboche") > 0 && N(j75, "Cholatse") == 0, "im Jahr nach der ersten Besteigung ist er nicht mehr frei");
+    }
+
+    /// <summary>FIX-5c: Berühmtheit und Erstbesteigung kommen je Ziel aus den Listen, auch für die Nebengipfel in Alaska.</summary>
+    [Pruefung]
+    public static void Freie_Gipfel_und_Beruehmtheit_kommen_aus_den_Listen()
+    {
+        var r = WertTests.R.Value; int frei = 0;
+        foreach (var x in JahrTests.Daten["erstbesteigungen"].GetProperty("ziele").EnumerateArray()) { string id = x.GetProperty("ziel").GetString()!; if (r.AngabeZu(id) is not { } a) continue; Ist.Gleich(x.GetProperty("frei_ende_1962").GetBoolean(), a.FreiEnde1962 == true, id); Ist.Wahr(a.FreiEnde1962 != true || !a.Erschlossen, id + " war frei und kann nicht erschlossen sein"); if (a.FreiEnde1962 == true) frei++; }
+        Ist.Wahr(frei > 650, $"{frei} freie Gipfel");
+        foreach (var x in JahrTests.Daten["bergwerte"].GetProperty("ziele").EnumerateArray()) if (r.AngabeZu(x.GetProperty("ziel").GetString()!) is { } a) Ist.Gleich((x.GetProperty("bergwert").GetDouble(), x.GetProperty("ansehen").GetDouble()), (a.Ruhm, a.Szene), a.Id);
+        Ist.Wahr(r.Angabe("Punkt 6.543", 6543, "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM") is { FreiEnde1962: true, Erschlossen: false }, "ein neuer Nebengipfel im Himalaya ist frei, bevor er in der Liste steht"); Ist.Wahr(r.Angabe("Punkt 2.962", 2962, "OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN") is { FreiEnde1962: not true, Erschlossen: true }, "in den Alpen nicht");
+    }
+
     [Pruefung]
     public static void Hoeher_als_alle_davor()
     {

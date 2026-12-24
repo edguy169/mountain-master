@@ -215,10 +215,11 @@ public sealed class Beobachter
         return (o.Art == "markant", _k.Texte.Berg.Fassungen("berg.markante_stelle").Any(f => f.Worte.Any(w => w.Was == "stelle" && w.Werte.Contains(o.Name))));
     }
 
-    /// <summary>Waren schon andere auf diesem Berg? Das weiß die Karte aus den Routen, die es in diesem Jahr gibt.</summary>
+    /// <summary>Waren schon andere auf diesem Berg? Das weiß die Liste der Erstbesteigungen, dieselbe, nach der die Tour bewertet wird.</summary>
     private void Oben(Berggruppe g, Action<string, int?, object[]?, int?, string?> neu)
     {
-        if (g.Auf.Route is not { } r) return; bool schon = _k.Welt!.Jahr.BekannteRouten(r.Ziel).Any(); if (schon) neu("berg.andere_waren_hier", null, null, null, null); else if (_k.Gelaende!.RoutenAmZiel(r.Ziel).All(i => _k.Welt.Jahr.Routen[i] != Routenstand.Ungeklaert)) neu("berg.erste_oben", null, new[] { OrtAn(g.Auf.Stellen[^1].FeldBis) }, null, null);
+        if (g.Auf.Route is not { } r || _k.Tourwertung.Buch.AmZiel(r.Ziel) is not { } bisher) return;
+        if (bisher.Begangen > 0) neu("berg.andere_waren_hier", null, null, null, null); else neu("berg.erste_oben", null, new[] { OrtAn(g.Auf.Stellen[^1].FeldBis) }, null, null);
         if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } spricht) neu("berg.gipfel_worte", spricht.Nummer, null, null, null);
     }
 
