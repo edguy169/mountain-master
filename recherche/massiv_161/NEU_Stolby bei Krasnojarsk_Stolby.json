@@ -1,0 +1,1324 @@
+{
+ "ziel": "NEU|Stolby bei Krasnojarsk|Stolby",
+ "name": "Stolby",
+ "hoehe": 610,
+ "lat": 55.92,
+ "lon": 92.75,
+ "bemerkung": "Höhen über dem Meer und Lage der einzelnen Felsen geschätzt. Felsen bis 96 m hoch.",
+ "gestein": [
+  {
+   "was": "Felstürme",
+   "gestein": "Syenit",
+   "fest": "fest",
+   "quelle": "https://www.sportmaster.ru/media/articles/krasnoyarskie-stolby-v-chem-ih-unikalnost-i-zachem-tuda-edut/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Второй Столб",
+   "lat": 55.919,
+   "lon": 92.751,
+   "z": 610,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+  },
+  {
+   "art": "gipfel",
+   "name": "Первый Столб",
+   "lat": 55.92,
+   "lon": 92.75,
+   "z": 600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_STOLBY_KATUSHKI",
+   "name": "Катушки (Katuschki)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Катушки (Katuschki)",
+     "lat": 55.919823,
+     "lon": 92.750318,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Катушки (Katuschki) Stand 1",
+     "lat": 55.919911,
+     "lon": 92.750159,
+     "z": 556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Катушки (Katuschki) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Platten an der Südostecke",
+     "von_z": 513,
+     "bis_z": 556,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    },
+    {
+     "name": "Obere Stufen",
+     "von_z": 556,
+     "bis_z": 600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp",
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp",
+    "https://stolby.ru/en/library/literatura/petrenko-016-asp"
+   ],
+   "offen": "Nur Wandseite bekannt: Südostecke, der beliebteste und am leichtesten zugängliche Weg, 1909 schon bekannt. Jahr und Erstbegeher unbekannt. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/library/raboty/podberezkina-enenc-asp (Катушки)",
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Катушки)",
+    "Первый столб ходы Леушинский Вопросик Катушки Коммунар Свободный высота маршрут описание скалолазный ход",
+    "stolby.ru Первый Столб лазы Катушки Леушинский ход Сарачёвский Колокола описание первопроходец год",
+    "Красноярские Столбы ход Катушки Колокол Шахта на Первый Столб категория сложности описание прохождения"
+   ],
+   "laenge_m": 100
+  },
+  {
+   "id": "MM_NEU_STOLBY_VOPROSIK",
+   "name": "Вопросик (Woprosik)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1899,
+   "jahr_genau": "belegt",
+   "erstbegeher": "А. Л. Качалова",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Вопросик (Woprosik)",
+     "lat": 55.919875,
+     "lon": 92.75039,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Вопросик (Woprosik) Stand 1",
+     "lat": 55.919904,
+     "lon": 92.7503,
+     "z": 533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Вопросик (Woprosik) Stand 2",
+     "lat": 55.919962,
+     "lon": 92.75012,
+     "z": 573,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Вопросик (Woprosik) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Wellenbalkon an der Südostseite",
+     "von_z": 513,
+     "bis_z": 533,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Quergang über die Ostwand",
+     "von_z": 533,
+     "bis_z": 573,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Nordwand zum Gipfel",
+     "von_z": 573,
+     "bis_z": 600,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp",
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+   ],
+   "offen": "Belegt: Start am Südostfelsen (Волнистое крыльцо), Bogen über Ost und Nordwand zum Hauptgipfel, mittelschwer. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Вопросик)",
+    "Seite geöffnet: https://stolby.ru/library/raboty/podberezkina-enenc-asp (Вопросик)",
+    "Первый столб ходы Леушинский Вопросик Катушки Коммунар Свободный высота маршрут описание скалолазный ход",
+    "stolby.ru Первый Столб лазы Катушки Леушинский ход Сарачёвский Колокола описание первопроходец год"
+   ],
+   "laenge_m": 130
+  },
+  {
+   "id": "MM_NEU_STOLBY_GOLUBYE_KATUSHKI",
+   "name": "Голубые катушки (Blaue Katuschki)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "Gruppe Голубые",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Голубые катушки (Blaue Katuschki)",
+     "lat": 55.919783,
+     "lon": 92.750225,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Голубые катушки (Blaue Katuschki) Stand 1",
+     "lat": 55.919919,
+     "lon": 92.750084,
+     "z": 567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Голубые катушки (Blaue Katuschki) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechteckige Platte",
+     "von_z": 513,
+     "bis_z": 567,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 567,
+     "bis_z": 600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+   ],
+   "offen": "Belegt: rechteckige Platte an der Südostecke mit drei Linien, von der Gruppe Голубые etwa 1910 bis 1920er. Jahr unbekannt, nur wenige Suchen. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Голубые катушки)",
+    "Красноярские Столбы скалолазные ходы Первый столб Катушки Леушинский ход Голубые катушки Перья история"
+   ],
+   "laenge_m": 80
+  },
+  {
+   "id": "MM_NEU_STOLBY_KOLOKOL",
+   "name": "Колокол (Glocke)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "Н. Д. Леушин",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Колокол (Glocke)",
+     "lat": 55.92,
+     "lon": 92.74955,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Колокол (Glocke) Stand 1",
+     "lat": 55.92,
+     "lon": 92.7498,
+     "z": 561,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Колокол (Glocke) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spalte zwischen Stolb und Kommunar",
+     "von_z": 513,
+     "bis_z": 561,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    },
+    {
+     "name": "Westwand zum Gipfel",
+     "von_z": 561,
+     "bis_z": 600,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp",
+    "https://stolby.ru/en/library/vyrezki/stolbist-28-02-asp",
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+   ],
+   "offen": "Belegt: Westwand, Spalte zum Felsen Коммунар, klingender Fels. Von Н. Д. Леушин eröffnet, Jahr unbekannt, nur wenige Suchen. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/library/raboty/podberezkina-enenc-asp (Колокол)",
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Колокол)",
+    "stolby.ru Первый Столб лазы Катушки Леушинский ход Сарачёвский Колокола описание первопроходец год",
+    "Красноярские Столбы ход Катушки Колокол Шахта на Первый Столб категория сложности описание прохождения"
+   ],
+   "laenge_m": 90
+  },
+  {
+   "id": "MM_NEU_STOLBY_SHAKHTA",
+   "name": "Шахта (Schacht)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Шахта (Schacht)",
+     "lat": 55.92025,
+     "lon": 92.75,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Шахта (Schacht) Stand 1",
+     "lat": 55.920097,
+     "lon": 92.75,
+     "z": 566,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Шахта (Schacht) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spalte Разлом-Компас",
+     "von_z": 513,
+     "bis_z": 566,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 566,
+     "bis_z": 600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp",
+    "https://stolby.ru/en/library/literatura/petrenko-016-asp"
+   ],
+   "offen": "Belegt: von Norden durch den Spalt Разлом-Компас, 1909 schon bekannt. Jahr und Erstbegeher unbekannt, nur wenige Suchen. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Шахта)",
+    "Красноярские Столбы ход Катушки Колокол Шахта на Первый Столб категория сложности описание прохождения"
+   ],
+   "laenge_m": 90
+  },
+  {
+   "id": "MM_NEU_STOLBY_KOMMUNAR",
+   "name": "Коммунар (über Горизонталка und Вертикалки)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1909,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Фролов",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Коммунар (über Горизонталка und Вертикалки)",
+     "lat": 55.919914,
+     "lon": 92.749577,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Коммунар (über Горизонталка und Вертикалки) Stand 1",
+     "lat": 55.919943,
+     "lon": 92.749718,
+     "z": 542,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Коммунар (über Горизонталка und Вертикалки) Stand 2",
+     "lat": 55.919971,
+     "lon": 92.749859,
+     "z": 571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Коммунар (über Горизонталка und Вертикалки) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang Горизонталка",
+     "von_z": 513,
+     "bis_z": 542,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    },
+    {
+     "name": "Erste Вертикалка",
+     "von_z": 542,
+     "bis_z": 571,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    },
+    {
+     "name": "Zweite Вертикалка",
+     "von_z": 571,
+     "bis_z": 600,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-011-asp",
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+   ],
+   "offen": "Belegt: von der Westschulter über die nördliche Горизонталка und zwei Вертикалки, 1907 bis 1909. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-011-asp (Коммунар)",
+    "Seite geöffnet: https://stolby.ru/library/raboty/podberezkina-enenc-asp (Коммунар)",
+    "Первый столб ходы Леушинский Вопросик Катушки Коммунар Свободный высота маршрут описание скалолазный ход"
+   ],
+   "laenge_m": 90
+  },
+  {
+   "id": "MM_NEU_STOLBY_SOBOLEK",
+   "name": "Соболек (Sobolek)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "В. Соболев",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "10 (Skala Stolby)",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Соболек (Sobolek)",
+     "lat": 55.919751,
+     "lon": 92.749961,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Соболек (Sobolek) Stand 1",
+     "lat": 55.919834,
+     "lon": 92.749974,
+     "z": 546,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Соболек (Sobolek) Ziel",
+     "lat": 55.9199,
+     "lon": 92.749984,
+     "z": 573,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten Mitte Südwand",
+     "von_z": 513,
+     "bis_z": 546,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    },
+    {
+     "name": "Stemmen oben",
+     "von_z": 546,
+     "bis_z": 573,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+   ],
+   "offen": "Belegt: Mitte der Südwand des Коммунар bis in den Spalt Колокольчик, Stolby Kategorie 10. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-011-asp (Соболек)"
+   ],
+   "laenge_m": 45,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STOLBY_ZIGZAG",
+   "name": "Зигзаг (Sigsag)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Л. Т. Петренко",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9 (Skala Stolby)",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Зигзаг (Sigsag)",
+     "lat": 55.919754,
+     "lon": 92.750078,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Зигзаг (Sigsag) Stand 1",
+     "lat": 55.919828,
+     "lon": 92.750055,
+     "z": 542,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Зигзаг (Sigsag) Ziel",
+     "lat": 55.919902,
+     "lon": 92.750031,
+     "z": 570,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwieriger Einstieg",
+     "von_z": 513,
+     "bis_z": 542,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    },
+    {
+     "name": "Kriechquergang",
+     "von_z": 542,
+     "bis_z": 570,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+   ],
+   "offen": "Belegt: rechte von drei Linien der Südwand, schwerer Einstieg, dann waagrecht, etwa 40 m bis Колокольчик, Stolby Kategorie 9. Grad nach UIAA unbekannt, Linie, Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-011-asp (Зигзаг)"
+   ],
+   "laenge_m": 40,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STOLBY_SOKOLIK",
+   "name": "Соколик (Sokolik)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Е. М. Абалаков",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "11 (Skala Stolby)",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Соколик (Sokolik)",
+     "lat": 55.919914,
+     "lon": 92.750423,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Соколик (Sokolik) Stand 1",
+     "lat": 55.919943,
+     "lon": 92.750278,
+     "z": 554,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Соколик (Sokolik) Ziel",
+     "lat": 55.919966,
+     "lon": 92.750169,
+     "z": 585,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band vom Колокольчик",
+     "von_z": 513,
+     "bis_z": 554,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    },
+    {
+     "name": "Halber Riss",
+     "von_z": 554,
+     "bis_z": 585,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-011-asp"
+   ],
+   "offen": "Belegt: vom Колокольчик über ein Band zur Ostschulter durch einen halben Riss, Stolby Kategorie 11. Höhenlage geschätzt. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-011-asp (Соколик)"
+   ],
+   "laenge_m": 35,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STOLBY_LEUSHINSKIY",
+   "name": "Леушинский (Leuschinski)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1915,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Н. Д. Леушин",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Леушинский (Leuschinski)",
+     "lat": 55.918957,
+     "lon": 92.751443,
+     "z": 514,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Леушинский (Leuschinski) Stand 1",
+     "lat": 55.918973,
+     "lon": 92.751282,
+     "z": 549,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Леушинский (Leuschinski) Stand 2",
+     "lat": 55.918986,
+     "lon": 92.751141,
+     "z": 579,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Леушинский (Leuschinski) Ziel",
+     "lat": 55.919,
+     "lon": 92.751,
+     "z": 610,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Rand der Ostwand",
+     "von_z": 514,
+     "bis_z": 549,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Zwei senkrechte Parallelrisse",
+     "von_z": 549,
+     "bis_z": 579,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Ausstieg rechts vom Орлиное Яйцо",
+     "von_z": 579,
+     "bis_z": 610,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+   ],
+   "offen": "Belegt: beginnt am Südrand der Ostwand, Schlüsselstelle zwei senkrechte Risse, endet rechts vom Орлиное Яйцо. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Леушинский)",
+    "Красноярские Столбы скалолазные ходы Первый столб Катушки Леушинский ход Голубые катушки Перья история",
+    "stolby.ru Первый Столб лазы Катушки Леушинский ход Сарачёвский Колокола описание первопроходец год"
+   ],
+   "laenge_m": 110
+  },
+  {
+   "id": "MM_NEU_STOLBY_SVOBODA",
+   "name": "Свобода (Freiheit)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Н. Д. Леушин",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Свобода (Freiheit)",
+     "lat": 55.918808,
+     "lon": 92.751289,
+     "z": 514,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Свобода (Freiheit) Stand 1",
+     "lat": 55.918904,
+     "lon": 92.751145,
+     "z": 562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Свобода (Freiheit) Ziel",
+     "lat": 55.919,
+     "lon": 92.751,
+     "z": 610,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil unter der Inschrift",
+     "von_z": 514,
+     "bis_z": 562,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Breiter senkrechter Spalt",
+     "von_z": 562,
+     "bis_z": 610,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp",
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+   ],
+   "offen": "Belegt: Südostseite unter der Inschrift Свобода, obere Hälfte breiter Spalt. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Свобода)",
+    "Seite geöffnet: https://stolby.ru/library/raboty/podberezkina-enenc-asp (Свобода)",
+    "Первый столб ходы Леушинский Вопросик Катушки Коммунар Свободный высота маршрут описание скалолазный ход"
+   ],
+   "laenge_m": 100
+  },
+  {
+   "id": "MM_NEU_STOLBY_SARACHEVKA",
+   "name": "Сарачевка (Saratschewka)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1894,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "А. Л. Качалова",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Сарачевка (Saratschewka)",
+     "lat": 55.918765,
+     "lon": 92.750846,
+     "z": 514,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Сарачевка (Saratschewka) Stand 1",
+     "lat": 55.91878,
+     "lon": 92.750856,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Сарачевка (Saratschewka) Stand 2",
+     "lat": 55.918865,
+     "lon": 92.750912,
+     "z": 555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Сарачевка (Saratschewka) Ziel",
+     "lat": 55.919,
+     "lon": 92.751,
+     "z": 610,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin Дымовая Труба",
+     "von_z": 514,
+     "bis_z": 520,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Felspfad",
+     "von_z": 520,
+     "bis_z": 555,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    },
+    {
+     "name": "Leichte Risse und Leisten",
+     "von_z": 555,
+     "bis_z": 610,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/en/library/literatura/petrenko-opisan-asp"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp",
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+   ],
+   "offen": "Belegt: von der Дымовая Труба über einen Felspfad und leichte Risse, ältester Weg zum Freiklettern. Grad nach UIAA unbekannt, Linie, Länge und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://stolby.ru/en/library/literatura/petrenko-opisan-asp (Сарачевка)",
+    "Seite geöffnet: https://stolby.ru/library/raboty/podberezkina-enenc-asp (Сарачевка)",
+    "stolby.ru Первый Столб лазы Катушки Леушинский ход Сарачёвский Колокола описание первопроходец год"
+   ],
+   "laenge_m": 110
+  },
+  {
+   "id": "MM_NEU_STOLBY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Катушки)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Катушки (Katuschki)",
+     "lat": 55.919823,
+     "lon": 92.750318,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Катушки (Katuschki) Stand 1",
+     "lat": 55.919911,
+     "lon": 92.750159,
+     "z": 556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Катушки (Katuschki) Ziel",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Platten an der Südostecke",
+     "von_z": 513,
+     "bis_z": 556,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    },
+    {
+     "name": "Obere Stufen",
+     "von_z": 556,
+     "bis_z": 600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp",
+    "https://stolby.ru/en/library/literatura/petrenko-opisan-asp",
+    "https://stolby.ru/en/library/literatura/petrenko-016-asp"
+   ],
+   "offen": "Gleiche Linie wie Катушки.",
+   "gesucht": [],
+   "laenge_m": 100,
+   "gleich_wie": "MM_NEU_STOLBY_KATUSHKI"
+  },
+  {
+   "id": "MM_NEU_STOLBY_ABSTIEG",
+   "name": "Abstieg vom Ersten Stolb (Катушки)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südostecke",
+     "lat": 55.919823,
+     "lon": 92.750318,
+     "z": 513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Mitte",
+     "lat": 55.919912,
+     "lon": 92.750159,
+     "z": 556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Первый Столб",
+     "lat": 55.92,
+     "lon": 92.75,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abklettern über die Platten",
+     "von_z": 513,
+     "bis_z": 600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://stolby.ru/library/raboty/podberezkina-enenc-asp"
+   ],
+   "offen": "Nicht belegt: angenommen, dass über den leichtesten Weg abgeklettert wird.",
+   "gesucht": []
+  }
+ ]
+}

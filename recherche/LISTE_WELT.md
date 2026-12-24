@@ -581,7 +581,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 195.1 Stolby bei Krasnojarsk (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Stolby, 0, `recherche/massiv_161/NEU_Stolby bei Krasnojarsk_Stolby.json`
+- [x] Stolby, 0, `recherche/massiv_161/NEU_Stolby bei Krasnojarsk_Stolby.json`
 
 ### Stück 177.1 Arapiles und Grampians, Taipan Wall (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
