@@ -878,7 +878,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 94.1 Cajón del Maipo (3 Ziele, 0 Einträge)
 
 - [x] Marmolejo (6108 m), 0, `recherche/massiv_87/NEU_Cajón del Maipo_Marmolejo.json`
-- [ ] San José (5856 m), 0, `recherche/massiv_87/NEU_Cajón del Maipo_San José.json`
+- [x] San José (5856 m), 0, `recherche/massiv_87/NEU_Cajón del Maipo_San José.json`
 - [ ] Cerro El Morado (4647 m), 0, `recherche/massiv_87/NEU_Cajón del Maipo_Cerro El Morado.json`
 
 ### Stück 121.1 Principal Cordillera, Cerro Tupungato (1 Ziele, 3 Einträge)
