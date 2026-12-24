@@ -98,11 +98,11 @@ public static class Vergleich
     /// <summary>Dieselben Leute, dieselbe Route, dieselbe Welt und derselbe Würfel, einmal auf der Karte und einmal auf dem Blatt.</summary>
     public static List<Paar> Paare(string gegend, int zahl, int jahr, double hoechstens, Action<string>? sage = null, int jeWelt = 25)
     {
-        using var haupt = Karte(gegend); var blatt = Blattdatei.Lies(Blattdatei.Schreibe(Etappenblaetter.Baue(haupt, false))); var l = new List<Paar>(); Spielkern? fern = null; double tNah = 0, tFern = 0; var w = new Zufall("paare" + gegend);
+        using var haupt = Karte(gegend); var blatt = Blattdatei.Lies(Blattdatei.Schreibe(Etappenblaetter.Baue(haupt, false))); var l = new List<Paar>(); Spielkern? fern = null; double tNah = 0, tFern = 0; int ab = int.Parse(Environment.GetEnvironmentVariable("MM_AB") ?? "0"); var w = new Zufall("paare" + gegend + (ab == 0 ? "" : ab));
         var rs = blatt.Routen.Where(r => r.Felder.Length > 3 && !r.Versuch && r.Felder.Max(f => blatt.Gelaende.Z[f]) <= hoechstens).OrderBy(r => r.Id, StringComparer.Ordinal).ToArray();
-        for (int i = 0; i < zahl; i++)
+        for (int i = ab; i < ab + zahl; i++)
         {
-            if (i % jeWelt == 0) { long saat = 7000 + i / jeWelt; haupt.BaueWelt(jahr, saat); fern = FuerBlatt(haupt, blatt, jahr, saat); if (Environment.GetEnvironmentVariable("MM_FERN") == "genau") typeof(Vorausschau).GetProperty("Schnell", (System.Reflection.BindingFlags)(-1))!.SetValue(fern.Vorausschau, null); }
+            if (i == ab || i % jeWelt == 0) { long saat = 7000 + i / jeWelt; haupt.BaueWelt(jahr, saat); fern = FuerBlatt(haupt, blatt, jahr, saat); if (Environment.GetEnvironmentVariable("MM_FERN") == "genau") typeof(Vorausschau).GetProperty("Schnell", (System.Reflection.BindingFlags)(-1))!.SetValue(fern.Vorausschau, null); }
             var r = rs[(int)w.RandRange(rs.Length)]; var tag = new DateOnly(jahr, 6, 1).AddDays((int)w.RandRange(90)); var leute = Leute(haupt, r, r.Felder.Max(f => blatt.Gelaende.Z[f]), i, w, jahr);
             Ausgang Eine(Spielkern k) { var t = BeginneFern(k, leute, k.Gelaende!.Route(r.Id)!, tag, Zielgewicht.Gross, new Zufall(100000 + i)); t.Laufe(); var a = Werte(t); a.Ereignisse = t.Ereignisse.Count; BeendeFern(k, leute); return a; }
             var u = Stopwatch.StartNew(); var nah = Eine(haupt); tNah += u.Elapsed.TotalMilliseconds; u.Restart(); var f2 = Eine(fern!); tFern += u.Elapsed.TotalMilliseconds; l.Add(new Paar(r.Id, tag, nah, f2));
@@ -118,7 +118,7 @@ public static class Vergleich
     }
     public static void ZeigePaare(string gegend, int zahl, double hoechstens, TextWriter aus)
     {
-        var l = Paare(gegend, zahl, 1975, hoechstens, aus.WriteLine); void Z(string was, Func<Ausgang, double> f) { double a = l.Average(x => f(x.Nah)), b = l.Average(x => f(x.Fern)); aus.WriteLine($"   {was,-22} nah {a,8:0.0000}  fern {b,8:0.0000}  Unterschied {(a == 0 ? 0 : (b / a - 1) * 100),6:0.0} %"); }
+        var l = Paare(gegend, zahl, 1975, hoechstens, aus.WriteLine); void Z(string was, Func<Ausgang, double> f) { double a = l.Sum(x => f(x.Nah)), b = l.Sum(x => f(x.Fern)), q = l.Sum(x => Math.Pow(f(x.Fern) - f(x.Nah), 2)); aus.WriteLine($"   {was,-22} nah {a,10:0}  fern {b,10:0}  Unterschied {(a == 0 ? 0 : (b / a - 1) * 100),6:0.0} %, Zufall allein +/- {(a == 0 ? 0 : Math.Sqrt(q) / a * 100):0.0} %"); }
         Z("Gipfel", x => x.Oben ? 1 : 0); Z("Stunden", x => x.Stunden); Z("Tote", x => x.Tote); Z("schwer verletzt", x => x.Schwer); Z("schwer erfroren", x => x.Frost); aus.WriteLine($"   gleich in allem: {l.Count(x => x.Nah.Oben == x.Fern.Oben && x.Nah.Tote == x.Fern.Tote && x.Nah.Schwer == x.Fern.Schwer && Math.Abs(x.Nah.Stunden - x.Fern.Stunden) < .01)} von {l.Count}");
     }
 
