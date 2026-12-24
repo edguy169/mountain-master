@@ -1157,7 +1157,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 251.1 Kongur Shan, Muztagh Ata (1 Ziele, 2 Einträge)
 
-- [ ] Muztagh Ata (7546 m), 2, `recherche/massiv_201/OBJ_PAMIR_KONGUR_SHAN_MUZTAGH_ATA.json`
+- [x] Muztagh Ata (7546 m), 2, `recherche/massiv_201/OBJ_PAMIR_KONGUR_SHAN_MUZTAGH_ATA.json`
 
 ### Stück 268.1 Yazgulem Range (1 Ziele, 4 Einträge)
 

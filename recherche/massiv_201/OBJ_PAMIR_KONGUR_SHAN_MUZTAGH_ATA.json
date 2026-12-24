@@ -1,0 +1,1464 @@
+{
+ "ziel": "OBJ_PAMIR_KONGUR_SHAN_MUZTAGH_ATA",
+ "name": "Muztagh Ata",
+ "hoehe": 7546,
+ "lat": 38.27568,
+ "lon": 75.11617,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Muztagh Ata",
+   "lat": 38.27568,
+   "lon": 75.11617,
+   "z": 7546,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 38.27568,
+   "lon": 75.11617,
+   "z": 7546,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1956",
+   "lat": 38.26194,
+   "lon": 74.995,
+   "z": 4060,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager I 1956",
+   "lat": 38.26389,
+   "lon": 75.02194,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II 1956",
+   "lat": 38.27,
+   "lon": 75.05,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager III 1956",
+   "lat": 38.27139,
+   "lon": 75.06889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager IV 1956",
+   "lat": 38.27278,
+   "lon": 75.08806,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Subashi 4450",
+   "lat": 38.30778,
+   "lon": 75.02722,
+   "z": 4450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Nordhang",
+   "lat": 38.30111,
+   "lon": 75.06194,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64804791"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 über dem Eisbruch",
+   "lat": 38.29083,
+   "lon": 75.095,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64804791"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3",
+   "lat": 38.28361,
+   "lon": 75.11028,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64804791"
+  },
+  {
+   "art": "lager",
+   "name": "Weidegrund Yambulak",
+   "lat": 38.25528,
+   "lon": 74.98972,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Felsende",
+   "lat": 38.27111,
+   "lon": 75.04333,
+   "z": 5330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 über dem Eisfall",
+   "lat": 38.27056,
+   "lon": 75.07,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt 1947",
+   "lat": 38.27472,
+   "lon": 75.10944,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Ausgangslager Nord",
+   "lat": 38.33444,
+   "lon": 75.06917,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat unten",
+   "lat": 38.31611,
+   "lon": 75.08722,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Umkehr Hedin um 6280",
+   "lat": 38.30139,
+   "lon": 75.09778,
+   "z": 6280,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Nordschulter",
+   "lat": 38.29306,
+   "lon": 75.11194,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Sattel 6081 am Fuß des Südgrats",
+   "lat": 38.25022,
+   "lon": 75.12192,
+   "z": 6081,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak 6353",
+   "lat": 38.25572,
+   "lon": 75.1185,
+   "z": 6353,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Gratpunkt 6539",
+   "lat": 38.25765,
+   "lon": 75.11595,
+   "z": 6539,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak 6864",
+   "lat": 38.26102,
+   "lon": 75.11292,
+   "z": 6864,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Ende des Grats 7120",
+   "lat": 38.2659,
+   "lon": 75.11027,
+   "z": 7120,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+  },
+  {
+   "art": "pass",
+   "name": "Kalaxong-Sattel 7207",
+   "lat": 38.26772,
+   "lon": 75.10883,
+   "z": 7207,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Kuksay 4600",
+   "lat": 38.25722,
+   "lon": 75.19639,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200140400/Asia-China-Kun-Lun-Shan-Mt-Mustagh-Ata-East-Ridge"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Südostgrats",
+   "lat": 38.26139,
+   "lon": 75.15889,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südostgrat Mitte",
+   "lat": 38.2675,
+   "lon": 75.13722,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Gratschulter Südost",
+   "lat": 38.2725,
+   "lon": 75.12472,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MUZTAGH_ATA_WEST_NORMAL_ROUTE",
+   "name": "Westflanke am Südrand (Erstbesteigung 1956)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Jewgeni Beletzki, Kirill Kusmin, Shi Zhanchun, Liu Lianman, Xu Jing und weitere (31 Personen)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "5A nach russischer Einstufung",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1956",
+     "lat": 38.26194,
+     "lon": 74.995,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I 1956",
+     "lat": 38.26389,
+     "lon": 75.02194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II 1956",
+     "lat": 38.27,
+     "lon": 75.05,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III 1956",
+     "lat": 38.27139,
+     "lon": 75.06889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV 1956",
+     "lat": 38.27278,
+     "lon": 75.08806,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllrücken",
+     "von_z": 4060,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Oberer Hang",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 6800,
+     "bis_z": 7546,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf",
+    "https://summitx.info/en/articles/64804778",
+    "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf",
+    "https://www.centralasia-travel.com/en/expeditions/muztag/history"
+   ],
+   "offen": "Belegt: sowjetisch chinesische Großexpedition unter E. Beletzki, Westseite zwischen zwei Gletschern, südlichster Westrücken, Lagerhöhen aus dem Bericht, 31 Mann am 31.7.1956 oben. Geschätzt: Lage der Lager auf der Karte.",
+   "gesucht": [
+    "Muztagh Ata 1956 Sino-Soviet first ascent west slope camps Beletsky Kuzmin route",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2078-82%20Chan-Chun%20Muztagh%20Ata.pdf (Muztagh Ata 1956)",
+    "Seite geöffnet https://summitx.info/en/articles/64804778 (Muztagh Ata Westgrat)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MUZTAGH_ATA_NORDWESTHANG",
+   "name": "Heutiger Normalweg am Nordrand der Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, 5A nach russischer Einstufung",
+   "grad_uiaa": 1,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Subashi 4450",
+     "lat": 38.30778,
+     "lon": 75.02722,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Nordhang",
+     "lat": 38.30111,
+     "lon": 75.06194,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 38.29083,
+     "lon": 75.095,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 38.28361,
+     "lon": 75.11028,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Geröll",
+     "von_z": 4450,
+     "bis_z": 5450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5450,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+    },
+    {
+     "name": "Firnrücken",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804791"
+    },
+    {
+     "name": "Gipfeldach",
+     "von_z": 6800,
+     "bis_z": 7546,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804791"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151886",
+    "https://summitx.info/en/articles/64804791",
+    "https://summitx.info/en/articles/64804778"
+   ],
+   "offen": "Belegt: nördlicherer der beiden Westhänge, Eisbruch zwischen etwa 5500 und 6100, technisch leicht, Lager um 5450, 6200 und 6800. In russischen Berichten als Nordwestgrat 5A (2004). Wer den Hang zuerst ging, habe ich nicht gefunden. Geschätzt: Lage der Lager.",
+   "gesucht": [
+    "Мустаг-Ата по северо-западному гребню 5А первопрохождение 2004 маршрут лагеря",
+    "Muztagh Ata north ridge OR northwest new route climbed Chinese Pamir first ascent face",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=151886 (Muztagh Ata Normalweg)",
+    "Seite geöffnet https://summitx.info/en/articles/64804791 (Muztagh Ata Nordwestgrat)"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_MUZTAGH_ATA_SHIPTON_1947",
+   "name": "Versuch Shipton und Tilman 1947 über den Yambulak-Rücken",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1947,
+   "erstbegeher": "Eric Shipton, H. W. Tilman, Gyalgen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weidegrund Yambulak",
+     "lat": 38.25528,
+     "lon": 74.98972,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Felsende",
+     "lat": 38.27111,
+     "lon": 75.04333,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisfall",
+     "lat": 38.27056,
+     "lon": 75.07,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1947",
+     "lat": 38.27472,
+     "lon": 75.10944,
+     "z": 7400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsrücken",
+     "von_z": 4200,
+     "bis_z": 5330,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Eisfall",
+     "von_z": 5330,
+     "bis_z": 6250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Breiter Rücken",
+     "von_z": 6250,
+     "bis_z": 7400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": false,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 7400,
+     "bis_z": 7546,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=151886"
+   ],
+   "offen": "Belegt: Südflanke des Yambulak-Gletschers, breiter Rücken direkt zum Gipfel, Lager 1 bei 5330 und Lager 2 bei mindestens 6250, am 13.8.1947 nahe dem höchsten Punkt umgekehrt, Gipfel nicht erreicht. Geschätzt: Lage auf der Karte, Höhe des Umkehrpunkts.",
+   "gesucht": [
+    "Shipton Tilman 1947 Muztagh Ata attempt height reached western slope",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf (Muztagh Ata 1947)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MUZTAGH_ATA_NORDGRAT_VERSUCHE",
+   "name": "Frühe Versuche über den Nordgrat (Hedin 1894, Stein 1900)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1894,
+   "erstbegeher": "Sven Hedin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ausgangslager Nord",
+     "lat": 38.33444,
+     "lon": 75.06917,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat unten",
+     "lat": 38.31611,
+     "lon": 75.08722,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr Hedin um 6280",
+     "lat": 38.30139,
+     "lon": 75.09778,
+     "z": 6280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordschulter",
+     "lat": 38.29306,
+     "lon": 75.11194,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Moräne",
+     "von_z": 4500,
+     "bis_z": 5400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Grat mit Schnee",
+     "von_z": 5400,
+     "bis_z": 6280,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6280,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6900,
+     "bis_z": 7546,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1948_files/AJ56%201948%20317-329%20%20Shipton%20Muztagh%20Ata.pdf"
+   ],
+   "offen": "Belegt: Sven Hedin 1894 am Nordgrat bis rund 6280, Aurel Stein 1900 bis rund 6100, Gipfel nicht erreicht. Alles oberhalb und die Lage der Punkte geschätzt.",
+   "gesucht": [],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MUZTAGH_ATA_SUEDGRAT_KALAKSONG",
+   "name": "Südgrat vom Kalaxong-Gletscher (2005)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Waleri Schamalo, Alexei Gorbatenkow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B nach russischer Einstufung",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel 6081 am Fuß des Südgrats",
+     "lat": 38.25022,
+     "lon": 75.12192,
+     "z": 6081,
+     "genau": "belegt"
+    },
+    {
+     "name": "Biwak 6353",
+     "lat": 38.25572,
+     "lon": 75.1185,
+     "z": 6353,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gratpunkt 6539",
+     "lat": 38.25765,
+     "lon": 75.11595,
+     "z": 6539,
+     "genau": "belegt"
+    },
+    {
+     "name": "Biwak 6864",
+     "lat": 38.26102,
+     "lon": 75.11292,
+     "z": 6864,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ende des Grats 7120",
+     "lat": 38.2659,
+     "lon": 75.11027,
+     "z": 7120,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kalaxong-Sattel 7207",
+     "lat": 38.26772,
+     "lon": 75.10883,
+     "z": 7207,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneegrat mit Wechten",
+     "von_z": 6081,
+     "bis_z": 6353,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 36,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+    },
+    {
+     "name": "Steilstufe",
+     "von_z": 6353,
+     "bis_z": 6539,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+    },
+    {
+     "name": "Rippe und Schutt",
+     "von_z": 6539,
+     "bis_z": 6864,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+    },
+    {
+     "name": "Schnee und Schutt",
+     "von_z": 6864,
+     "bis_z": 7120,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 7120,
+     "bis_z": 7207,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+    },
+    {
+     "name": "Gipfelschneefeld",
+     "von_z": 7207,
+     "bis_z": 7546,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf",
+    "https://www.summitpost.org/kalaxong-south-ridge/167172",
+    "https://www.summitpost.org/view_object.php?object_id=151886"
+   ],
+   "offen": "Belegt: Abschnitte und Lagepunkte aus dem Bericht des Moskauer Luftfahrtinstituts (A. Lebedew, 2. bis 5.9.2005, 5B). Schamalo und Gorbatenkow waren schon am 24.8.2005 über diesen Weg oben. Zugang vom Westen her zum Sattel nicht eingezeichnet.",
+   "gesucht": [
+    "Мустагата маршрут восхождения южный гребень 2005 МАИ Калаксонг первопрохождение",
+    "Seite geöffnet https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf (Muztagh Ata Südgrat)",
+    "Seite geöffnet https://www.summitpost.org/kalaxong-south-ridge/167172 (Muztagh Ata Südgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MUZTAGH_ATA_EAST_RIDGE",
+   "name": "Südostgrat vom Kuksay-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Dan Mazur, Walter Keller, Jon Otto",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Kuksay 4600",
+     "lat": 38.25722,
+     "lon": 75.19639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 38.26139,
+     "lon": 75.15889,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 38.2675,
+     "lon": 75.13722,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter Südost",
+     "lat": 38.2725,
+     "lon": 75.12472,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://faculty.washington.edu/dwaugh/CA/mustaghata/mgtapics.html"
+    },
+    {
+     "name": "Gratsockel",
+     "von_z": 5200,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200643500"
+    },
+    {
+     "name": "Schmaler Grat",
+     "von_z": 6100,
+     "bis_z": 6900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200643500"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 7546,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200643500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200643500",
+    "https://faculty.washington.edu/dwaugh/CA/mustaghata/mgtapics.html",
+    "https://www.summitpost.org/view_object.php?object_id=151886",
+    "https://static.turclubmai.ru/papers/1147/Muztaghata_2005.pdf"
+   ],
+   "offen": "Belegt: Südostgrat (oft Ostgrat) vom Kuksay-Gletscher, Juli 2000 in acht Tagen im Alpinstil, 2006 von Hiraide und Taniguchi wiederholt. In der Spieldatenbank steht 1973, belegt ist 2000. Geschätzt: Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Muztagh Ata east ridge first ascent Dan Mazur 2000 route Kuksay glacier",
+    "Мустагата маршрут восхождения южный гребень 2005 МАИ Калаксонг первопрохождение",
+    "Seite geöffnet https://faculty.washington.edu/dwaugh/CA/mustaghata/mgtapics.html (Muztagh Ata Südostgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MUZTAGH_ATA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Heutiger Normalweg am Nordrand der Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, 5A nach russischer Einstufung",
+   "grad_uiaa": 1,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Subashi 4450",
+     "lat": 38.30778,
+     "lon": 75.02722,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Nordhang",
+     "lat": 38.30111,
+     "lon": 75.06194,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 38.29083,
+     "lon": 75.095,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 38.28361,
+     "lon": 75.11028,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Geröll",
+     "von_z": 4450,
+     "bis_z": 5450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5450,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+    },
+    {
+     "name": "Firnrücken",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804791"
+    },
+    {
+     "name": "Gipfeldach",
+     "von_z": 6800,
+     "bis_z": 7546,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804791"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151886",
+    "https://summitx.info/en/articles/64804791",
+    "https://summitx.info/en/articles/64804778"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: nördlicherer der beiden Westhänge, Eisbruch zwischen etwa 5500 und 6100, technisch leicht, Lager um 5450, 6200 und 6800. In russischen Berichten als Nordwestgrat 5A (2004). Wer den Hang zuerst ging, habe ich nicht gefunden. Geschätzt: Lage der Lager.",
+   "gesucht": [
+    "Мустаг-Ата по северо-западному гребню 5А первопрохождение 2004 маршрут лагеря",
+    "Muztagh Ata north ridge OR northwest new route climbed Chinese Pamir first ascent face",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=151886 (Muztagh Ata Normalweg)",
+    "Seite geöffnet https://summitx.info/en/articles/64804791 (Muztagh Ata Nordwestgrat)"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "gleich_wie": "MM_NEU_MUZTAGH_ATA_NORDWESTHANG"
+  },
+  {
+   "id": "MM_NEU_MUZTAGH_ATA_ABSTIEG",
+   "name": "Üblicher Abstieg: Heutiger Normalweg am Nordrand der Westflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, 5A nach russischer Einstufung",
+   "grad_uiaa": 1,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Subashi 4450",
+     "lat": 38.30778,
+     "lon": 75.02722,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Nordhang",
+     "lat": 38.30111,
+     "lon": 75.06194,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 38.29083,
+     "lon": 75.095,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 38.28361,
+     "lon": 75.11028,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.27568,
+     "lon": 75.11617,
+     "z": 7546,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Geröll",
+     "von_z": 4450,
+     "bis_z": 5450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 5450,
+     "bis_z": 6200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=151886"
+    },
+    {
+     "name": "Firnrücken",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804791"
+    },
+    {
+     "name": "Gipfeldach",
+     "von_z": 6800,
+     "bis_z": 7546,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64804791"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/view_object.php?object_id=151886",
+    "https://summitx.info/en/articles/64804791",
+    "https://summitx.info/en/articles/64804778"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: nördlicherer der beiden Westhänge, Eisbruch zwischen etwa 5500 und 6100, technisch leicht, Lager um 5450, 6200 und 6800. In russischen Berichten als Nordwestgrat 5A (2004). Wer den Hang zuerst ging, habe ich nicht gefunden. Geschätzt: Lage der Lager.",
+   "gesucht": [
+    "Мустаг-Ата по северо-западному гребню 5А первопрохождение 2004 маршрут лагеря",
+    "Muztagh Ata north ridge OR northwest new route climbed Chinese Pamir first ascent face",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=151886 (Muztagh Ata Normalweg)",
+    "Seite geöffnet https://summitx.info/en/articles/64804791 (Muztagh Ata Nordwestgrat)"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null,
+   "gleich_wie": "MM_NEU_MUZTAGH_ATA_NORDWESTHANG"
+  }
+ ]
+}
