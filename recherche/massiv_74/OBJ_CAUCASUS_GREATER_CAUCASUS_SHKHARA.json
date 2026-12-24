@@ -1,0 +1,2405 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_SHKHARA",
+ "name": "Shkhara",
+ "hoehe": 5193,
+ "lat": 42.99932,
+ "lon": 43.11313,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Granit und kristalliner Schiefer",
+   "fest": null,
+   "quelle": "https://georgiantravelguide.com/ru/pik-shhara"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Schchara",
+   "lat": 42.99932,
+   "lon": 43.11313,
+   "z": 5193,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.99932&mlon=43.11313"
+  },
+  {
+   "art": "gipfel",
+   "name": "Westschchara",
+   "lat": 42.99887,
+   "lon": 43.0897,
+   "z": 5068,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.99932&mlon=43.11313"
+  },
+  {
+   "art": "huette",
+   "name": "Dschangi Kosch",
+   "lat": 43.03151,
+   "lon": 43.10742,
+   "z": 3260,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": true,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.99932&mlon=43.11313"
+  },
+  {
+   "art": "ort",
+   "name": "Österreichische Biwaks",
+   "lat": 43.03169,
+   "lon": 43.1065,
+   "z": 3229,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": true,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.99932&mlon=43.11313"
+  },
+  {
+   "art": "ort",
+   "name": "Uschguli",
+   "lat": 42.91517,
+   "lon": 43.01148,
+   "z": 2100,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=42.99932&mlon=43.11313"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SHKHARA_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordostgrat (Cockin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B bis 5A (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Österreichische Biwaks",
+     "lat": 43.03169,
+     "lon": 43.1065,
+     "z": 3229,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau unter dem Nordostgrat",
+     "lat": 43.011,
+     "lon": 43.1255,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Nordostgrat",
+     "lat": 43.006,
+     "lon": 43.13,
+     "z": 4390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel der Schchara",
+     "lat": 42.9999,
+     "lon": 43.1215,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne rechts vom Eisbruch",
+     "von_z": 3229,
+     "bis_z": 4060,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Randkluft, Schneehang und Felsinsel",
+     "von_z": 4060,
+     "bis_z": 4390,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Verwechteter Schneegrat mit Türmen",
+     "von_z": 4390,
+     "bis_z": 5050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Vom Ostgipfel zum Hauptgipfel",
+     "von_z": 5050,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753103",
+    "https://www.summitpost.org/view_object.php?object_id=186306",
+    "https://en.wikipedia.org/wiki/Shkhara"
+   ],
+   "offen": "Grad je nach Quelle 4B (Wikipedia) bis 5A (summitx). Rund 1600 m, zwei bis vier Tage. Zwischen Ostgipfel und Hauptgipfel geht es kurz runter in einen Sattel. Höhe des Ostgipfels nach summitpost, Höhenraster zeigt weniger. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Шхара по северо-восточному гребню 4Б описание маршрута Коккин 1888",
+    "Шхара Главная по СВ гребню 5А маршрут Коккина описание участки",
+    "Шхара 1888 Коккин Альмер Рот первовосхождение по северо-восточному гребню история"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B bis 5A (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Österreichische Biwaks",
+     "lat": 43.03169,
+     "lon": 43.1065,
+     "z": 3229,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau unter dem Nordostgrat",
+     "lat": 43.011,
+     "lon": 43.1255,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Nordostgrat",
+     "lat": 43.006,
+     "lon": 43.13,
+     "z": 4390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel der Schchara",
+     "lat": 42.9999,
+     "lon": 43.1215,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne rechts vom Eisbruch",
+     "von_z": 3229,
+     "bis_z": 4060,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Randkluft, Schneehang und Felsinsel",
+     "von_z": 4060,
+     "bis_z": 4390,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Verwechteter Schneegrat mit Türmen",
+     "von_z": 4390,
+     "bis_z": 5050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Vom Ostgipfel zum Hauptgipfel",
+     "von_z": 5050,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753103",
+    "https://www.summitpost.org/view_object.php?object_id=186306",
+    "https://en.wikipedia.org/wiki/Shkhara"
+   ],
+   "offen": "Grad je nach Quelle 4B (Wikipedia) bis 5A (summitx). Rund 1600 m, zwei bis vier Tage. Zwischen Ostgipfel und Hauptgipfel geht es kurz runter in einen Sattel. Höhe des Ostgipfels nach summitpost, Höhenraster zeigt weniger. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Шхара по северо-восточному гребню 4Б описание маршрута Коккин 1888",
+    "Шхара Главная по СВ гребню 5А маршрут Коккина описание участки",
+    "Шхара 1888 Коккин Альмер Рот первовосхождение по северо-восточному гребню история"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHKHARA_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_ABSTIEG",
+   "name": "Abstieg über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B bis 5A (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Österreichische Biwaks",
+     "lat": 43.03169,
+     "lon": 43.1065,
+     "z": 3229,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau unter dem Nordostgrat",
+     "lat": 43.011,
+     "lon": 43.1255,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Nordostgrat",
+     "lat": 43.006,
+     "lon": 43.13,
+     "z": 4390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel der Schchara",
+     "lat": 42.9999,
+     "lon": 43.1215,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne rechts vom Eisbruch",
+     "von_z": 3229,
+     "bis_z": 4060,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Randkluft, Schneehang und Felsinsel",
+     "von_z": 4060,
+     "bis_z": 4390,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Verwechteter Schneegrat mit Türmen",
+     "von_z": 4390,
+     "bis_z": 5050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Vom Ostgipfel zum Hauptgipfel",
+     "von_z": 5050,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753103",
+    "https://www.summitpost.org/view_object.php?object_id=186306",
+    "https://en.wikipedia.org/wiki/Shkhara"
+   ],
+   "offen": "Grad je nach Quelle 4B (Wikipedia) bis 5A (summitx). Rund 1600 m, zwei bis vier Tage. Zwischen Ostgipfel und Hauptgipfel geht es kurz runter in einen Sattel. Höhe des Ostgipfels nach summitpost, Höhenraster zeigt weniger. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Шхара по северо-восточному гребню 4Б описание маршрута Коккин 1888",
+    "Шхара Главная по СВ гребню 5А маршрут Коккина описание участки",
+    "Шхара 1888 Коккин Альмер Рот первовосхождение по северо-восточному гребню история"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHKHARA_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_SHKHARA_BEKNU_KHERGIANI_SOUTH_PILLAR",
+   "name": "Südpfeiler (Beknu Chergiani)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "erstbegeher": "Swanische Gruppe unter Beknu Chergiani",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Schcharagletscher",
+     "lat": 42.965,
+     "lon": 43.105,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerfuß",
+     "lat": 42.981,
+     "lon": 43.11,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südpfeiler",
+     "lat": 42.986,
+     "lon": 43.109,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südpfeiler",
+     "lat": 42.9905,
+     "lon": 43.1105,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südpfeiler",
+     "lat": 42.9945,
+     "lon": 43.1122,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pfeilerfuß",
+     "von_z": 2690,
+     "bis_z": 3260,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    },
+    {
+     "name": "Pfeileransatz",
+     "von_z": 3260,
+     "bis_z": 3620,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 3620,
+     "bis_z": 4085,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    },
+    {
+     "name": "Mittlerer Pfeiler",
+     "von_z": 4085,
+     "bis_z": 4420,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    },
+    {
+     "name": "Gipfelausstieg",
+     "von_z": 4420,
+     "bis_z": 5193,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216886",
+    "https://publications.americanalpineclub.org/articles/13201214764",
+    "https://summitpost.org/shkhara/climbers-log/186306"
+   ],
+   "offen": "2200 m, meist vier Biwaks. Jahr und Führer nach AAJ (Badriashvili), die übrigen Namen nennt er nicht. Stil nicht belegt, als Alpinstil gewertet. Linie und Abschnittswerte geschätzt.",
+   "gesucht": [
+    "Шхара по южному контрфорсу Хергиани 5Б описание маршрута",
+    "Beknu Khergiani 1950 Shkhara south pillar first ascent team",
+    "Шхара по южной стене Бекну Хергиани 1950 первопрохождение сваны контрфорс ночевки"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHKHARA_ROLLESTONLONGSTAFF_ROUTE_TO_WEST_SUMMIT",
+   "name": "Südsüdwestgrat zur Westschchara (Rolleston und Longstaff)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1903,
+   "erstbegeher": "L. W. Rolleston, Tom Longstaff",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak am Westlichen Schcharagletscher",
+     "lat": 42.98,
+     "lon": 43.083,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südschchara",
+     "lat": 42.991,
+     "lon": 43.087,
+     "z": 4320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptsüdgrat",
+     "lat": 42.9955,
+     "lon": 43.0885,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschchara",
+     "lat": 42.99887,
+     "lon": 43.0897,
+     "z": 5068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehänge und Hängegletscher",
+     "von_z": 3200,
+     "bis_z": 4320,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf"
+    },
+    {
+     "name": "Schmaler Schneegrat und Eisband",
+     "von_z": 4320,
+     "bis_z": 4600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4600,
+     "bis_z": 5068,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1904_files/AJ%201904%20Vol%2022%2093-105%20Rolleston%20Suanetia.pdf",
+    "https://publications.americanalpineclub.org/articles/13201216886"
+   ],
+   "offen": "Endet auf der Westschchara. 2000 m, auch TD+ bewertet. Erstbegehung am 24. August 1903 mit Biwak im Abstieg. Linie geschätzt.",
+   "gesucht": [
+    "Rolleston Longstaff 1903 Shkhara western summit first ascent route",
+    "Шхара Западная по южному гребню маршрут Роллестона 5А описание",
+    "Rolleston-Longstaff Shkhara West south ridge descent Ushguli climbers report route"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SHKHARA_BEZENGIKHALDE_WALL_TRAVERSE_VIA_SHKHARA",
+   "name": "Überschreitung der Besengi Wand von Ost nach West",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "erstbegeher": "Leningrader Gruppe unter Jewgeni Beletzki",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Österreichische Biwaks",
+     "lat": 43.03169,
+     "lon": 43.1065,
+     "z": 3229,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneeplateau unter dem Nordostgrat",
+     "lat": 43.011,
+     "lon": 43.1255,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Nordostgrat",
+     "lat": 43.006,
+     "lon": 43.13,
+     "z": 4390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel der Schchara",
+     "lat": 42.9999,
+     "lon": 43.1215,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westschchara",
+     "lat": 42.99887,
+     "lon": 43.0897,
+     "z": 5068,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Schota Rustaweli",
+     "lat": 43.0078,
+     "lon": 43.0717,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne rechts vom Eisbruch",
+     "von_z": 3229,
+     "bis_z": 4060,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Randkluft, Schneehang und Felsinsel",
+     "von_z": 4060,
+     "bis_z": 4390,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Verwechteter Schneegrat mit Türmen",
+     "von_z": 4390,
+     "bis_z": 5050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Vom Ostgipfel zum Hauptgipfel",
+     "von_z": 5050,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753103"
+    },
+    {
+     "name": "Grat zur Westschchara",
+     "von_z": 5193,
+     "bis_z": 5068,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212542"
+    },
+    {
+     "name": "Grat zum Pik Rustaweli",
+     "von_z": 5068,
+     "bis_z": 4960,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212542"
+    },
+    {
+     "name": "Grat zur Dschanga",
+     "von_z": 4960,
+     "bis_z": 5074,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212542"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212542",
+    "https://publications.americanalpineclub.org/articles/13201216886",
+    "https://mountain.ru/eng/climb/2005/bezengi_travers/index.shtml"
+   ],
+   "offen": "Überschreitet den Schcharagipfel und geht dann runter und weiter nach Westen bis Ljalwer. Hier nur bis zur Dschanga eingetragen. Grad 5B nach einem Bericht von 1997, der die Gegenrichtung mit 6A bewertet.",
+   "gesucht": [
+    "Траверс Безенгийской стены Шхара Джанги Катынтау 1931 первый траверс Шхара — Ляльвер 5Б",
+    "Poppinger Moldan Schintlmeister 1931 Bezingi wall traverse Shkhara Lyalver",
+    "Траверс Безенгийской стены первое прохождение 1931 Поппингер Молдан Шинтльмейстер Шхара Ляльвер"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SHKHARA_BADRIASHVILITEPNADZE_SOUTH_FACE",
+   "name": "Südwand (Badriaschwili und Tepnadse)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Archil Badriaschwili, Giorgi Tepnadse",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "6B ED2, M5 WI5 (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Schcharagletscher",
+     "lat": 42.965,
+     "lon": 43.105,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Mittelrinne",
+     "lat": 42.98,
+     "lon": 43.118,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplattform auf der Rippe",
+     "lat": 42.985,
+     "lon": 43.119,
+     "z": 4110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südsüdostgrat",
+     "lat": 42.989,
+     "lon": 43.1215,
+     "z": 4670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Grenzgrat",
+     "lat": 42.993,
+     "lon": 43.1218,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 2690,
+     "bis_z": 3570,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    },
+    {
+     "name": "Mittelrinne",
+     "von_z": 3570,
+     "bis_z": 4110,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    },
+    {
+     "name": "Enge Rinne und Eisfeld",
+     "von_z": 4110,
+     "bis_z": 4670,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    },
+    {
+     "name": "Umgehung des Gratturms",
+     "von_z": 4670,
+     "bis_z": 4620,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    },
+    {
+     "name": "Grenzgrat zum Gipfel",
+     "von_z": 4620,
+     "bis_z": 5193,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214600",
+    "https://www.planetmountain.com/en/news/alpinism/shkhara-south-face-new-route-and-first-winter-ascent-in-caucasus-by-archil-badriashvili-giorgi-tepnadze.html"
+   ],
+   "offen": "Erste Winterbegehung der Südwand, Februar 2018, acht Tage bis zum Gipfel, 2500 m. Um den Gratturm geht es kurz runter. Punkte geschätzt.",
+   "gesucht": [
+    "Badriashvili Tepnadze Shkhara south face new route",
+    "Бадриашвили Тепнадзе Шхара южная стена зимой 2018 новый маршрут 6Б",
+    "Шхара южная стена зимнее первопрохождение грузины Бадриашвили mountain.ru risk.ru"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_GVALIA_1933",
+   "name": "Südsüdostgrat (Tscheischwili und Gwalia)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "erstbegeher": "Tscheischwili, Gwalia",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Namkuani Gletscher",
+     "lat": 42.975,
+     "lon": 43.13,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter dem Grat",
+     "lat": 42.992,
+     "lon": 43.128,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Grenzgrat",
+     "lat": 42.993,
+     "lon": 43.1218,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Becken",
+     "von_z": 3720,
+     "bis_z": 4230,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    },
+    {
+     "name": "Rinne zum Grat",
+     "von_z": 4230,
+     "bis_z": 4620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    },
+    {
+     "name": "Grenzgrat",
+     "von_z": 4620,
+     "bis_z": 5193,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214600"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214600"
+   ],
+   "offen": "Erste Route von Süden. Grad nicht gefunden. Verlauf nur grob nach AAJ, Linie geschätzt.",
+   "gesucht": [
+    "Cheishvili Gvalia 1933 Shkhara south-southeast ridge Nankvan glacier first ascent",
+    "Шхара 1933 Гвалия Чейшвили восхождение с юга по юго-восточному гребню первые грузины"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_NORDRIPPE_TOMASCHEK",
+   "name": "Nordrippe (Tomaschek)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Hugo Tomaschek, Willi Müller",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Österreichische Biwaks",
+     "lat": 43.03169,
+     "lon": 43.1065,
+     "z": 3229,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schneemulde über den Eisbrüchen",
+     "lat": 43.0105,
+     "lon": 43.113,
+     "z": 3910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat bei den rostigen Felsen",
+     "lat": 43.006,
+     "lon": 43.1135,
+     "z": 4240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsfinger",
+     "lat": 43.0035,
+     "lon": 43.113,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Schneemulde",
+     "von_z": 3229,
+     "bis_z": 3910,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753121"
+    },
+    {
+     "name": "Steinschlagrinne und rechter Kamm",
+     "von_z": 3910,
+     "bis_z": 4240,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753121"
+    },
+    {
+     "name": "Kamin und Gratschneide mit Türmen",
+     "von_z": 4240,
+     "bis_z": 4520,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753121"
+    },
+    {
+     "name": "Eisrinnen unter den Abbrüchen",
+     "von_z": 4520,
+     "bis_z": 5193,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753121"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64753121",
+    "https://www.summitpost.org/view_object.php?object_id=186306",
+    "https://publications.americanalpineclub.org/articles/12193142104"
+   ],
+   "offen": "Erstbegehung August 1930 mit sechs Biwaks. Rund 1900 m. Höhen der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Шхара по северной стене маршрут Томашека 1930 ребро 5А 5Б",
+    "Шхара по северному ребру Томашек Мюллер 1930 первопрохождение шесть ночевок"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_NORDOSTPFEILER_BAUDISCH",
+   "name": "Nordostpfeiler der Nordrippe (Baudisch)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "erstbegeher": "P. Baudisch",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Dschangi Kosch",
+     "lat": 43.03151,
+     "lon": 43.10742,
+     "z": 3260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kar unter dem Nordostpfeiler",
+     "lat": 43.012,
+     "lon": 43.1175,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Steilstufe",
+     "lat": 43.004,
+     "lon": 43.117,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher ins Kar",
+     "von_z": 3260,
+     "bis_z": 3820,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753170"
+    },
+    {
+     "name": "Drei Steilstufen",
+     "von_z": 3820,
+     "bis_z": 4430,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753170"
+    },
+    {
+     "name": "Gipfeleishang",
+     "von_z": 4430,
+     "bis_z": 5193,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753170"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753170",
+    "https://www.summitpost.org/view_object.php?object_id=186306"
+   ],
+   "offen": "Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_NORDWAND_KRAINOW",
+   "name": "Nordwand (Krainow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Mannschaft des Lagers Besengi unter I. P. Krainow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dschangi Kosch",
+     "lat": 43.03151,
+     "lon": 43.10742,
+     "z": 3260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 43.019,
+     "lon": 43.118,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisbarriere",
+     "lat": 43.0075,
+     "lon": 43.119,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Eisbarriere",
+     "lat": 43.005,
+     "lon": 43.12,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Wandfuß",
+     "von_z": 3260,
+     "bis_z": 3490,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753157"
+    },
+    {
+     "name": "Eiswand und zwei Fels Eis Gürtel",
+     "von_z": 3490,
+     "bis_z": 4100,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753157"
+    },
+    {
+     "name": "Eisbarriere",
+     "von_z": 4100,
+     "bis_z": 4330,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 110,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753157"
+    },
+    {
+     "name": "Obere Wand und dritter Gürtel",
+     "von_z": 4330,
+     "bis_z": 5193,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753157"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64753157",
+    "https://summitx.info/en/articles/64753167"
+   ],
+   "offen": "1. bis 5. August 1983. Die Gruppe schlug die 6. Kategorie vor, eine Wiederholung 1985 nennt 5B. Höhen der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Шхара по северной стене первопрохождение команда Крайнова 1983 Волкова 1987 6Б маршрут",
+    "Крайнов 1983 Шхара Главная по Северной стене первопрохождение альплагерь Безенги чемпионат"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_NORDWAND_EISBRETT",
+   "name": "Eisbrett der Nordwand (Buschmanow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "Ju. D. Buschmanow, B. W. Malejew, A. O. Nekrassow, W. M. Panasjuk",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Dschangi Kosch",
+     "lat": 43.03151,
+     "lon": 43.10742,
+     "z": 3260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Eisbretts",
+     "lat": 43.02,
+     "lon": 43.122,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Eisbretts",
+     "lat": 43.012,
+     "lon": 43.121,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Eisbretts",
+     "lat": 43.005,
+     "lon": 43.12,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Eisbrett",
+     "von_z": 3260,
+     "bis_z": 3570,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753132"
+    },
+    {
+     "name": "Unteres Eisbrett",
+     "von_z": 3570,
+     "bis_z": 3900,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753132"
+    },
+    {
+     "name": "Oberes Eisbrett",
+     "von_z": 3900,
+     "bis_z": 4330,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753132"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4330,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753132"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64753132"
+   ],
+   "offen": "Als Erstbegehung bei der Meisterschaft der UdSSR 1985 eingereicht. 1800 m. Linie geschätzt. Höhe der Eisbarriere an dieser Stelle gleich wie an der Nordwand.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_NORDOSTWAND_WOLKOW",
+   "name": "Mitte der Nordostwand (Wolkow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "L. B. Wolkow, F. P. Mitjuchin, A. P. Suschko, A. N. Wenslawowski, A. M. Mesenzew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 43.008,
+     "lon": 43.119,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilste Stelle der Nordostwand",
+     "lat": 43.005,
+     "lon": 43.119,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Steilwand",
+     "lat": 43.0035,
+     "lon": 43.1185,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Eishang",
+     "von_z": 4060,
+     "bis_z": 4360,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753175"
+    },
+    {
+     "name": "Steilste Stelle",
+     "von_z": 4360,
+     "bis_z": 4550,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753175"
+    },
+    {
+     "name": "Ausstiegshänge",
+     "von_z": 4550,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753175"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753175"
+   ],
+   "offen": "24. bis 26. Juli 1987, 1145 m. Als Erstbegehung eingereicht, ein Foto nennt daneben die Route Baudisch und Romanenko. Ob beide gleich laufen, ist offen. Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_WEST_NORDWAND_1980",
+   "name": "Westschchara, Mitte der Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "A. K. Blankowski, A. S. Lewin, I. P. Krainow, W. I. Melentjew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dschangi Kosch",
+     "lat": 43.03151,
+     "lon": 43.10742,
+     "z": 3260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lawinenkegel unter der Westschchara",
+     "lat": 43.0165,
+     "lon": 43.095,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Eisbarriere der Westschchara",
+     "lat": 43.008,
+     "lon": 43.093,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Dreieckswand",
+     "lat": 43.003,
+     "lon": 43.091,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschchara",
+     "lat": 42.99887,
+     "lon": 43.0897,
+     "z": 5068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zur Wand",
+     "von_z": 3260,
+     "bis_z": 3590,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753199"
+    },
+    {
+     "name": "Eishang, Felsen und Eisbarriere",
+     "von_z": 3590,
+     "bis_z": 3900,
+     "baustein": "Eiswand",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753199"
+    },
+    {
+     "name": "Eisrinne, Bergschrund und Dreieckswand",
+     "von_z": 3900,
+     "bis_z": 4480,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753199"
+    },
+    {
+     "name": "Felspfeiler und Schneegrat",
+     "von_z": 4480,
+     "bis_z": 5068,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753199"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64753199",
+    "https://publications.americanalpineclub.org/articles/13201212542"
+   ],
+   "offen": "10. bis 14. August 1980, fünf Tage. Endet auf der Westschchara. Höhen der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Шхара Западная по центру северной стены первопрохождение 6Б"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHKHARA_WEST_OSTGRATSPORN",
+   "name": "Westschchara, Nordwand des Ostgratsporns",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6 (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Dschangi Kosch",
+     "lat": 43.03151,
+     "lon": 43.10742,
+     "z": 3260,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Ostgratsporns",
+     "lat": 43.0075,
+     "lon": 43.0935,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Teil des Sporns",
+     "lat": 43.0025,
+     "lon": 43.0925,
+     "z": 4570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschchara",
+     "lat": 42.99887,
+     "lon": 43.0897,
+     "z": 5068,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Sporn",
+     "von_z": 3260,
+     "bis_z": 3900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753226"
+    },
+    {
+     "name": "Steilwand des Sporns",
+     "von_z": 3900,
+     "bis_z": 4570,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 79,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753226"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4570,
+     "bis_z": 5068,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753226"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753226"
+   ],
+   "offen": "Bekannt aus der zweiten Begehung (15. bis 20. Juli 1982, Gruppe Lager Elbrus). Jahr und Namen der Erstbegeher nicht gefunden. 1157 m, Wandlänge 1730 m. Endet auf der Westschchara.",
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHKHARA_UEBERSCHREITUNG_WEST_OST_1931",
+   "name": "Überschreitung der Besengi Wand von West nach Ost",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Karl Poppinger, Karl Moldan, Sepp Schintlmeister",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "6B (russisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ljalwer",
+     "lat": 43.07115,
+     "lon": 43.01562,
+     "z": 4355,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gestola",
+     "lat": 43.04801,
+     "lon": 43.02577,
+     "z": 4860,
+     "genau": "belegt"
+    },
+    {
+     "name": "Katyntau",
+     "lat": 43.0296,
+     "lon": 43.03634,
+     "z": 4979,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pik Schota Rustaweli",
+     "lat": 43.0078,
+     "lon": 43.0717,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschchara",
+     "lat": 42.99887,
+     "lon": 43.0897,
+     "z": 5068,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat zur Gestola",
+     "von_z": 4355,
+     "bis_z": 4860,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bezengi_Wall"
+    },
+    {
+     "name": "Gestola bis Katyntau",
+     "von_z": 4860,
+     "bis_z": 4979,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bezengi_Wall"
+    },
+    {
+     "name": "Katyntau bis Dschanga",
+     "von_z": 4979,
+     "bis_z": 5074,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bezengi_Wall"
+    },
+    {
+     "name": "Dschanga bis Rustaweli",
+     "von_z": 5074,
+     "bis_z": 4960,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bezengi_Wall"
+    },
+    {
+     "name": "Rustaweli bis Westschchara",
+     "von_z": 4960,
+     "bis_z": 5068,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bezengi_Wall"
+    },
+    {
+     "name": "Gipfelgrat zur Schchara",
+     "von_z": 5068,
+     "bis_z": 5193,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bezengi_Wall"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216886",
+    "https://en.wikipedia.org/wiki/Bezengi_Wall",
+    "https://www.summitpost.org/view_object.php?object_id=186306"
+   ],
+   "offen": "Sechs Tage, rund 13 km, August 1931. Richtung nach AAJ. Wikipedia und summitpost beschreiben sie von der Schchara nach Westen. Geht zwischen den Gipfeln jeweils runter und wieder hinauf. Linie nach den Gipfeln des Grats.",
+   "gesucht": [
+    "Poppinger Moldan Schintlmeister 1931 Bezingi wall traverse Shkhara Lyalver",
+    "Траверс Безенгийской стены первое прохождение 1931 Поппингер Молдан Шинтльмейстер Шхара Ляльвер"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_UEBERSCHREITUNG_JAPARIDSE",
+   "name": "Überschreitung von der Zurungala (Japaridse)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1940,
+   "erstbegeher": "Aleksandre Japaridse, Aleksandra Japaridse und drei weitere",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zurungala",
+     "lat": 42.93761,
+     "lon": 43.1863,
+     "z": 4250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Namkuani",
+     "lat": 42.96991,
+     "lon": 43.14283,
+     "z": 4233,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ostgipfel der Schchara",
+     "lat": 42.9999,
+     "lon": 43.1215,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schchara Hauptgipfel",
+     "lat": 42.99932,
+     "lon": 43.11313,
+     "z": 5193,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grenzgrat bis Namkuani",
+     "von_z": 4250,
+     "bis_z": 4233,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 4233,
+     "bis_z": 5050,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 5050,
+     "bis_z": 5193,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216886"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216886"
+   ],
+   "offen": "19 Tage, Abstieg im Sturm. Nach dem Verlauf nur grob bekannt, Linie über den Grenzgrat geschätzt. Geht zwischendurch runter.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SHKHARA_SUEDWAND_KOCSIS_NAGY",
+   "name": "Neue Linie in der Südwand (Kocsis und Nagy)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2025,
+   "erstbegeher": "David Kocsis, Marton Nagy",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 42.981,
+     "lon": 43.115,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der steilen Stellen",
+     "lat": 42.988,
+     "lon": 43.115,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 2025",
+     "lat": 42.994,
+     "lon": 43.115,
+     "z": 4600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tiefschneehang",
+     "von_z": 3400,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=103101"
+    },
+    {
+     "name": "Steiler Wandteil",
+     "von_z": 3900,
+     "bis_z": 4600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=103101"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/?p=103101"
+   ],
+   "offen": "Versuch ohne Gipfel, Winter 2025 (Jahr aus dem Zusammenhang des Berichts). Umkehr bei rund 4600 m unter Eisabbrüchen. Linie geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Route Tewdoraschwili am Südpfeiler des Mittelgipfels nur aus einer Bildunterschrift bekannt, nicht eingetragen."
+}
