@@ -1148,7 +1148,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 220.1 High Hindu Kush, Baba Tangi (1 Ziele, 1 Einträge)
 
-- [ ] Baba Tangi (6516 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_BABA_TANGI.json`
+- [x] Baba Tangi (6516 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_BABA_TANGI.json`
 
 ### Stück 259.1 Shakhdara Range (2 Ziele, 5 Einträge)
 
