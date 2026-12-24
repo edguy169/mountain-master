@@ -1,0 +1,1170 @@
+{
+ "ziel": "OBJ_ARCTIC_GREENLAND_GUNNBJ_RN_FJELD",
+ "name": "Gunnbjørn Fjeld",
+ "hoehe": 3694,
+ "lat": 68.91861,
+ "lon": -29.89778,
+ "gestein": [
+  {
+   "was": "Gipfelpyramide",
+   "gestein": "Basalt",
+   "fest": "brüchig",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 68.91861,
+   "lon": -29.89778,
+   "z": 3694,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager oder Basislager",
+   "lat": 68.90532,
+   "lon": -29.725,
+   "z": 2265,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GUNNBJRN_FJELD_WATKINS_MOUNTAINS_NORMAL_ROUTE",
+   "name": "Südseite und Südostgrat, Erstbesteigung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Lawrence Wager, Augustine Courtauld, Jack Longland, Ebbe Munck",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Eisbruch",
+     "lat": 68.87518,
+     "lon": -29.86543,
+     "z": 2694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Plateau",
+     "lat": 68.89326,
+     "lon": -29.87213,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 68.90444,
+     "lon": -29.89083,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneewand im Süden",
+     "lat": 68.91457,
+     "lon": -29.89739,
+     "z": 3444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 68.91682,
+     "lon": -29.8936,
+     "z": 3504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Spalten",
+     "von_z": 2694,
+     "bis_z": 3205,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf"
+    },
+    {
+     "name": "Steiler Schneehang und Randspalte",
+     "von_z": 3205,
+     "bis_z": 3230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf"
+    },
+    {
+     "name": "Zum Gipfelaufbau",
+     "von_z": 3230,
+     "bis_z": 3444,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf"
+    },
+    {
+     "name": "Querung zum Grat",
+     "von_z": 3444,
+     "bis_z": 3504,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf"
+    },
+    {
+     "name": "Basaltstufe und Blankeis",
+     "von_z": 3504,
+     "bis_z": 3694,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf",
+    "https://en.wikipedia.org/wiki/Gunnbj%C3%B8rn_Fjeld"
+   ],
+   "offen": "16. August 1935. Einzelne Zeitschriften nennen Südgrat. Punkte nach Geländemodell geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1936_files/AJ48-1%2040-57%20Longland%20Watkins%20Mts.pdf (route 16 August)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Gunnbj%C3%B8rn_Fjeld (first ascent party)",
+    "Gunnbjørn Fjeld first ascent 1935 Courtauld Wager Longland south ridge"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GUNNBJ_RN_FJELD_NORDWESTGRAT",
+   "name": "Nordwestgrat über den Ginos-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "Alastair Allan, Vagn Bjerre Christensen, Torben Eriksen, David Mathews, Steen Morup",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ginos-Gletscher",
+     "lat": 68.95664,
+     "lon": -29.93626,
+     "z": 2367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im oberen Becken",
+     "lat": 68.93817,
+     "lon": -29.92314,
+     "z": 3043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau",
+     "lat": 68.92782,
+     "lon": -29.91779,
+     "z": 3207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": 68.92274,
+     "lon": -29.90927,
+     "z": 3473,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschneide",
+     "lat": 68.92048,
+     "lon": -29.90318,
+     "z": 3571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Becken",
+     "von_z": 2367,
+     "bis_z": 3043,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/"
+    },
+    {
+     "name": "Aufs Plateau",
+     "von_z": 3043,
+     "bis_z": 3207,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/"
+    },
+    {
+     "name": "Über das Plateau",
+     "von_z": 3207,
+     "bis_z": 3473,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/"
+    },
+    {
+     "name": "Steiler Grat",
+     "von_z": 3473,
+     "bis_z": 3571,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/"
+    },
+    {
+     "name": "Gipfelschneide",
+     "von_z": 3571,
+     "bis_z": 3694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1972_files/AJ%201972%20254-257%20Brooke%20Polar.pdf"
+   ],
+   "offen": "6. August 1971, zweite Besteigung. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnjorns-fjeld-watkins-mountains-east-greenland/ (1971 northwest ridge)",
+    "Gunnbjorn Fjeld normal route ski mountaineering camp summit ridge description",
+    "Gunnbjørn Fjeld first ascent 1935 Courtauld Wager Longland south ridge"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GUNNBJ_RN_FJELD_NORDGLETSCHER_1987",
+   "name": "Nordseite zum Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "Stan Woolley, Robin Illingwood, Rob Ferguson, Steve McCabe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Gletscher an der Nordseite",
+     "lat": 68.95444,
+     "lon": -29.88906,
+     "z": 2877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Nordwestgrat",
+     "lat": 68.93839,
+     "lon": -29.89778,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager",
+     "lat": 68.92817,
+     "lon": -29.9049,
+     "z": 3406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": 68.92274,
+     "lon": -29.90927,
+     "z": 3473,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 2877,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnsbjornsfjeld/"
+    },
+    {
+     "name": "Zum Hochlager",
+     "von_z": 3000,
+     "bis_z": 3406,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnsbjornsfjeld/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 3406,
+     "bis_z": 3473,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnsbjornsfjeld/"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 3473,
+     "bis_z": 3694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnsbjornsfjeld/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnsbjornsfjeld/"
+   ],
+   "offen": "8. August 1987, dritte Besteigung. Trifft unter dem Gipfelaufbau auf den Weg von 1971. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-greenland-gunnsbjornsfjeld/ (1987 route unnamed glacier north side)",
+    "Gunnbjorn new route face first ascent couloir ski descent Greenland highest",
+    "Gunnbjorn Fjeld normal route ski mountaineering camp summit ridge description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT_KAMM",
+   "name": "Südwestgrat direkt über den Felskamm",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt, begangen 2011 von Maxim Bouev und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 50°",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Woolley-Gletscher",
+     "lat": 68.90532,
+     "lon": -29.725,
+     "z": 2265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Sattel",
+     "lat": 68.89664,
+     "lon": -29.87555,
+     "z": 3172,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 68.9136,
+     "lon": -29.91033,
+     "z": 3369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsiger Kamm",
+     "lat": 68.91556,
+     "lon": -29.9044,
+     "z": 3571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Firnkamm",
+     "lat": 68.91761,
+     "lon": -29.90029,
+     "z": 3654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostgletscher",
+     "von_z": 2265,
+     "bis_z": 3172,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 3172,
+     "bis_z": 3369,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Am Kamm",
+     "von_z": 3369,
+     "bis_z": 3571,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201213900"
+    },
+    {
+     "name": "Kamm oben",
+     "von_z": 3571,
+     "bis_z": 3654,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201213900"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3654,
+     "bis_z": 3694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201213900",
+    "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+   ],
+   "offen": "2011 wegen Lawinengefahr in der Westwand so begangen. Erste Begehung unbekannt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12201213900 (on or close to the crest 50 degrees)",
+    "Watkins Mountains Mt Augustine Courtauld AAJ 2011 Bouev first ascent Gunnbjornsfjeld south-southwest ridge"
+   ]
+  },
+  {
+   "id": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT",
+   "name": "Südwestgrat, heutiger Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Woolley-Gletscher",
+     "lat": 68.90532,
+     "lon": -29.725,
+     "z": 2265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde bei 2850 m",
+     "lat": 68.89135,
+     "lon": -29.85403,
+     "z": 3245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 68.90558,
+     "lon": -29.90749,
+     "z": 3299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 68.9136,
+     "lon": -29.91033,
+     "z": 3369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweichen in die Westwand",
+     "lat": 68.91661,
+     "lon": -29.90668,
+     "z": 3531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Firnkamm",
+     "lat": 68.91761,
+     "lon": -29.90029,
+     "z": 3654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostgletscher",
+     "von_z": 2265,
+     "bis_z": 3245,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Stufe aus der Mulde",
+     "von_z": 3245,
+     "bis_z": 3299,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 3299,
+     "bis_z": 3369,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Umgehung der Felsen",
+     "von_z": 3369,
+     "bis_z": 3531,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201213900"
+    },
+    {
+     "name": "Hang zum Gipfelgrat",
+     "von_z": 3531,
+     "bis_z": 3654,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3654,
+     "bis_z": 3694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402",
+    "https://publications.americanalpineclub.org/articles/12201213900",
+    "https://mountainguides.com/wordpress/2017/06/23/img-news/climbing-mt-gunnbjorn-in-greenland/"
+   ],
+   "offen": "Wer den Grat zuerst ging, steht nicht. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402 (SW ridge route card)",
+    "Seite geöffnet: https://mountainguides.com/wordpress/2017/06/23/img-news/climbing-mt-gunnbjorn-in-greenland/ (saddle and steepening ridge)",
+    "Gunnbjorn Fjeld normal route ski mountaineering camp summit ridge description"
+   ]
+  },
+  {
+   "id": "MM_NEU_GUNNBJ_RN_FJELD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Woolley-Gletscher",
+     "lat": 68.90532,
+     "lon": -29.725,
+     "z": 2265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde bei 2850 m",
+     "lat": 68.89135,
+     "lon": -29.85403,
+     "z": 3245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 68.90558,
+     "lon": -29.90749,
+     "z": 3299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 68.9136,
+     "lon": -29.91033,
+     "z": 3369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweichen in die Westwand",
+     "lat": 68.91661,
+     "lon": -29.90668,
+     "z": 3531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Firnkamm",
+     "lat": 68.91761,
+     "lon": -29.90029,
+     "z": 3654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostgletscher",
+     "von_z": 2265,
+     "bis_z": 3245,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Stufe aus der Mulde",
+     "von_z": 3245,
+     "bis_z": 3299,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 3299,
+     "bis_z": 3369,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Umgehung der Felsen",
+     "von_z": 3369,
+     "bis_z": 3531,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201213900"
+    },
+    {
+     "name": "Hang zum Gipfelgrat",
+     "von_z": 3531,
+     "bis_z": 3654,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3654,
+     "bis_z": 3694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402",
+    "https://publications.americanalpineclub.org/articles/12201213900",
+    "https://mountainguides.com/wordpress/2017/06/23/img-news/climbing-mt-gunnbjorn-in-greenland/"
+   ],
+   "offen": "Gleich wie der Südwestgrat.",
+   "gesucht": [
+    "Seite geöffnet: https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402 (PD)",
+    "Gunnbjorn new route face first ascent couloir ski descent Greenland highest"
+   ],
+   "gleich_wie": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT"
+  },
+  {
+   "id": "MM_NEU_GUNNBJ_RN_FJELD_ABSTIEG",
+   "name": "Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Woolley-Gletscher",
+     "lat": 68.90532,
+     "lon": -29.725,
+     "z": 2265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde bei 2850 m",
+     "lat": 68.89135,
+     "lon": -29.85403,
+     "z": 3245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 68.90558,
+     "lon": -29.90749,
+     "z": 3299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat",
+     "lat": 68.9136,
+     "lon": -29.91033,
+     "z": 3369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweichen in die Westwand",
+     "lat": 68.91661,
+     "lon": -29.90668,
+     "z": 3531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Firnkamm",
+     "lat": 68.91761,
+     "lon": -29.90029,
+     "z": 3654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 68.91861,
+     "lon": -29.89778,
+     "z": 3694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostgletscher",
+     "von_z": 2265,
+     "bis_z": 3245,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Stufe aus der Mulde",
+     "von_z": 3245,
+     "bis_z": 3299,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 3299,
+     "bis_z": 3369,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Umgehung der Felsen",
+     "von_z": 3369,
+     "bis_z": 3531,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201213900"
+    },
+    {
+     "name": "Hang zum Gipfelgrat",
+     "von_z": 3531,
+     "bis_z": 3654,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3654,
+     "bis_z": 3694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402",
+    "https://publications.americanalpineclub.org/articles/12201213900",
+    "https://mountainguides.com/wordpress/2017/06/23/img-news/climbing-mt-gunnbjorn-in-greenland/"
+   ],
+   "offen": "Abstieg auf demselben Weg.",
+   "gesucht": [
+    "Seite geöffnet: https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402 (descent retrace SW ridge)",
+    "Gunnbjorn Fjeld normal route ski mountaineering camp summit ridge description",
+    "Gunnbjorn new route face first ascent couloir ski descent Greenland highest"
+   ],
+   "gleich_wie": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT"
+  }
+ ]
+}

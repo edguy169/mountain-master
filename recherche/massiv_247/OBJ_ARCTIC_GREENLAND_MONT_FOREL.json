@@ -1,0 +1,1222 @@
+{
+ "ziel": "OBJ_ARCTIC_GREENLAND_MONT_FOREL",
+ "name": "Mont Forel",
+ "hoehe": 3383,
+ "lat": 66.93556,
+ "lon": -36.78556,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Gneis",
+   "fest": "normal",
+   "quelle": "geschätzt"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 66.93556,
+   "lon": -36.78556,
+   "z": 3383,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager oder Basislager",
+   "lat": 66.92297,
+   "lon": -36.78556,
+   "z": 2617,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONT_FOREL_GLACIER_RIDGE_NORMAL_ROUTE",
+   "name": "Südseite und Südgrat (Roch)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "André Roch, Guido Piderman, Karl Baumann",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, kurzer schwerer Kamin",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Südfuß",
+     "lat": 66.92297,
+     "lon": -36.78556,
+     "z": 2617,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gletscher zwischen zwei Felsrippen",
+     "lat": 66.92837,
+     "lon": -36.78556,
+     "z": 2699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisdom",
+     "lat": 66.93106,
+     "lon": -36.78556,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels im Südgrat",
+     "lat": 66.93322,
+     "lon": -36.78566,
+     "z": 3239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnkuppe oben",
+     "lat": 66.93475,
+     "lon": -36.78567,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 2617,
+     "bis_z": 2699,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Zum Eisdom",
+     "von_z": 2699,
+     "bis_z": 2926,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Scharfer Eisgrat",
+     "von_z": 2926,
+     "bis_z": 3239,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Felsstufe und Kamin",
+     "von_z": 3239,
+     "bis_z": 3355,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Flacher Gipfel",
+     "von_z": 3355,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf",
+    "https://publications.americanalpineclub.org/articles/12199018300/Greenland-Mount-Forel-and-Schweizerland-1986"
+   ],
+   "offen": "August 1938. Roch nennt keinen Tag, die amerikanische Zeitschrift den 12. August. Punkte nach Geländemodell geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf (southern party route)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199018300/Greenland-Mount-Forel-and-Schweizerland-1986 (Roch 1938 route from the south)",
+    "Mont Forel first ascent 1938 Roch route glacier summit description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_DIREKTE_SUEDWAND",
+   "name": "Direkte Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Ulrich Schum, Theo Hilz, Wilhelm Huber, Klaus Süss",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 60°, 600 m",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 66.92911,
+     "lon": -36.78053,
+     "z": 2724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 66.93122,
+     "lon": -36.78259,
+     "z": 2906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 66.93327,
+     "lon": -36.78432,
+     "z": 3234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 66.93459,
+     "lon": -36.78512,
+     "z": 3345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 2724,
+     "bis_z": 2906,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-forel-direct-south-face-and-nine-first-ascents-east-greenland/"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 2906,
+     "bis_z": 3234,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-forel-direct-south-face-and-nine-first-ascents-east-greenland/"
+    },
+    {
+     "name": "Steilstes Stück",
+     "von_z": 3234,
+     "bis_z": 3345,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-forel-direct-south-face-and-nine-first-ascents-east-greenland/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3345,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-greenland-forel-direct-south-face-and-nine-first-ascents-east-greenland/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-greenland-forel-direct-south-face-and-nine-first-ascents-east-greenland/",
+    "https://publications.americanalpineclub.org/articles/12198056901/North-America-Greenland-Forel-Direct-South-Face-and-Nine-First-Ascents-East-Greenland"
+   ],
+   "offen": "Am 6. Juli, Jahr wahrscheinlich 1979 (Bericht erschien 1980). Linie in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-greenland-forel-direct-south-face-and-nine-first-ascents-east-greenland/ (direct south face 60 degrees)",
+    "Goslar DAV expedition Forel Südwand 1979 Theo Hilz Grönland"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_SUEDWESTGRAT",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Krenn, Klausbruckner, Hölzl, Pletschko, Gritzner, Peter Schier",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel im Südwesten",
+     "lat": 66.92666,
+     "lon": -36.80828,
+     "z": 2847,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "lat": 66.92894,
+     "lon": -36.80432,
+     "z": 3158,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Mitte",
+     "lat": 66.93075,
+     "lon": -36.79921,
+     "z": 3263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": 66.93244,
+     "lon": -36.79382,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnkuppe im Südwesten",
+     "lat": 66.93422,
+     "lon": -36.78863,
+     "z": 3373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 2847,
+     "bis_z": 3158,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 3158,
+     "bis_z": 3263,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf"
+    },
+    {
+     "name": "Felsige Stellen",
+     "von_z": 3263,
+     "bis_z": 3295,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3295,
+     "bis_z": 3373,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3373,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf",
+    "https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition"
+   ],
+   "offen": "3. Mai, Jahr wahrscheinlich 1982 (Bericht erschien 1983). Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_180a.pdf (southwest ridge new route May 3)",
+    "Seite geöffnet: https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition (SW ridge)",
+    "1982 Austrian expedition Mount Forel southwest ridge Klausbruckner Schier Greenland"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_NORDOSTGRAT",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Spanische Expedition",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Nordosten",
+     "lat": 66.94255,
+     "lon": -36.76771,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grats",
+     "lat": 66.94065,
+     "lon": -36.77257,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat Mitte",
+     "lat": 66.93874,
+     "lon": -36.77744,
+     "z": 3138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "lat": 66.93696,
+     "lon": -36.78199,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grat",
+     "von_z": 2581,
+     "bis_z": 2820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2820,
+     "bis_z": 3138,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3138,
+     "bis_z": 3340,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 3340,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections",
+    "https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition"
+   ],
+   "offen": "Die Berichtigung nennt es wahrscheinlich eine Erstbegehung. Namen nicht genannt. Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections (northeast ridge 2006 Spanish)",
+    "Mont Forel northeast ridge 2006 Spanish expedition AAJ"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_NORDWEST_COULOIR_1931",
+   "name": "Nordwestcouloir, Versuch 1931",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Lawrence Wager, Stephenson",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Nordwesten",
+     "lat": 66.93916,
+     "lon": -36.80146,
+     "z": 2735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir unten",
+     "lat": 66.93781,
+     "lon": -36.7955,
+     "z": 2888,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Vor- und Hauptgipfel",
+     "lat": 66.93666,
+     "lon": -36.79083,
+     "z": 3253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Eisdom",
+     "lat": 66.93611,
+     "lon": -36.78845,
+     "z": 3382,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir",
+     "von_z": 2735,
+     "bis_z": 2888,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 2888,
+     "bis_z": 3253,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Zum Eisdom",
+     "von_z": 3253,
+     "bis_z": 3382,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+   ],
+   "offen": "Mai 1931, unter dem eisbedeckten Gipfeldom umgekehrt. Höchster Punkt geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf (Wager and Stephenson couloir NW face)",
+    "Mont Forel first ascent 1938 Roch route glacier summit description",
+    "Mont Forel Greenland ski expedition ascent southern route couloir 2000s new route north ridge"
+   ],
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_NORDWESTGRAT",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Expedition von Tangent",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Nordwestgrat",
+     "lat": 66.94219,
+     "lon": -36.79741,
+     "z": 2693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 66.93969,
+     "lon": -36.79441,
+     "z": 2825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordwestgrat",
+     "lat": 66.93747,
+     "lon": -36.79043,
+     "z": 3156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufschwung",
+     "von_z": 2693,
+     "bis_z": 2825,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    },
+    {
+     "name": "Grat",
+     "von_z": 2825,
+     "bis_z": 3156,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3156,
+     "bis_z": 3383,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections"
+   ],
+   "offen": "Jahr und Namen nicht genannt. Verlauf und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12200820701/North-America-Greenland-East-CoastSchweizerland-Mt-Forel-and-Perfeknunatak-corrections (northwest ridge Tangent)",
+    "Forel Greenland Tangent expedition northwest ridge ascent AAJ 2007 Spanish 2006 Forel ridge climbers",
+    "Tangent expedition Mont Forel northwest ridge first ascent Walker"
+   ]
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_NORDOSTFLANKE_VERSUCH",
+   "name": "Nordostflanke, Versuch Fordham",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Derek Fordham und Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Ostnordosten",
+     "lat": 66.93824,
+     "lon": -36.76679,
+     "z": 2678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Flanke",
+     "lat": 66.93799,
+     "lon": -36.77024,
+     "z": 2829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt",
+     "lat": 66.93732,
+     "lon": -36.77549,
+     "z": 3128,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Flanke",
+     "von_z": 2678,
+     "bis_z": 2829,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 2829,
+     "bis_z": 3128,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition"
+   ],
+   "offen": "200 bis 300 m unter dem Gipfel wegen Sturm umgekehrt. Jahr nicht genannt, Linie geschätzt. Auch am Südwestgrat versucht.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mef.org.uk/expeditions/mount-forel-greenland-expedition (NE flank abandoned)",
+    "Mont Forel Greenland ski expedition ascent southern route couloir 2000s new route north ridge"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "André Roch, Guido Piderman, Karl Baumann",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, kurzer schwerer Kamin",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Südfuß",
+     "lat": 66.92297,
+     "lon": -36.78556,
+     "z": 2617,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gletscher zwischen zwei Felsrippen",
+     "lat": 66.92837,
+     "lon": -36.78556,
+     "z": 2699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisdom",
+     "lat": 66.93106,
+     "lon": -36.78556,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels im Südgrat",
+     "lat": 66.93322,
+     "lon": -36.78566,
+     "z": 3239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnkuppe oben",
+     "lat": 66.93475,
+     "lon": -36.78567,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 2617,
+     "bis_z": 2699,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Zum Eisdom",
+     "von_z": 2699,
+     "bis_z": 2926,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Scharfer Eisgrat",
+     "von_z": 2926,
+     "bis_z": 3239,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Felsstufe und Kamin",
+     "von_z": 3239,
+     "bis_z": 3355,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Flacher Gipfel",
+     "von_z": 3355,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf",
+    "https://publications.americanalpineclub.org/articles/12199018300/Greenland-Mount-Forel-and-Schweizerland-1986"
+   ],
+   "offen": "Gleich wie die Route von 1938.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199018300/Greenland-Mount-Forel-and-Schweizerland-1986 (eighth ascent used Roch route)",
+    "Mont Forel Greenland ski expedition ascent southern route couloir 2000s new route north ridge"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_FOREL_GLACIER_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_FOREL_ABSTIEG",
+   "name": "Abstieg über den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "André Roch, Guido Piderman, Karl Baumann",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "wie Aufstieg",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Südfuß",
+     "lat": 66.92297,
+     "lon": -36.78556,
+     "z": 2617,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem steilen Gletscher",
+     "lat": 66.92837,
+     "lon": -36.78492,
+     "z": 2689,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisdom",
+     "lat": 66.93106,
+     "lon": -36.78556,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm an der Ostseite umgangen",
+     "lat": 66.93321,
+     "lon": -36.78396,
+     "z": 3235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnkuppe oben",
+     "lat": 66.93475,
+     "lon": -36.78567,
+     "z": 3355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.93556,
+     "lon": -36.78556,
+     "z": 3383,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 2617,
+     "bis_z": 2689,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Unter dem Eisdom",
+     "von_z": 2689,
+     "bis_z": 2926,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Gendarm ostseitig",
+     "von_z": 2926,
+     "bis_z": 3235,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Kamin und Grat",
+     "von_z": 3235,
+     "bis_z": 3355,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 3355,
+     "bis_z": 3383,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf",
+    "https://publications.americanalpineclub.org/articles/12199018300/Greenland-Mount-Forel-and-Schweizerland-1986"
+   ],
+   "offen": "Im Abstieg wurde ein Gendarm mit festem Seil auf der Ostseite umgangen. Punkte in Aufstiegsrichtung, geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mail.alpinejournal.org.uk/Contents/Contents_1939_files/AJ51%20105-110%20Roch%20Greenland.pdf (gendarme bypassed on the east face on descent)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199018300/Greenland-Mount-Forel-and-Schweizerland-1986 (from the south)",
+    "Mont Forel first ascent 1938 Roch route glacier summit description"
+   ]
+  }
+ ]
+}

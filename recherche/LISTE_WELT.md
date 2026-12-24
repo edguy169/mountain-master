@@ -1407,11 +1407,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 302.1 Schweizerland (1 Ziele, 1 Einträge)
 
-- [ ] Mont Forel (3377 m), 1, `recherche/massiv_247/OBJ_ARCTIC_GREENLAND_MONT_FOREL.json`
+- [x] Mont Forel (3377 m), 1, `recherche/massiv_247/OBJ_ARCTIC_GREENLAND_MONT_FOREL.json`
 
 ### Stück 304.1 Watkins Range (1 Ziele, 1 Einträge)
 
-- [ ] Gunnbjørn Fjeld (3694 m), 1, `recherche/massiv_251/OBJ_ARCTIC_GREENLAND_GUNNBJ_RN_FJELD.json`
+- [x] Gunnbjørn Fjeld (3694 m), 1, `recherche/massiv_251/OBJ_ARCTIC_GREENLAND_GUNNBJ_RN_FJELD.json`
 
 ### Stück 277.1 Vatnajökull / Öræfi (1 Ziele, 3 Einträge)
 
