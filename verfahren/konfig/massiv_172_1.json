@@ -1,0 +1,879 @@
+{
+ "nr": 138,
+ "name": "Navajo Volcanic Field",
+ "ordner": "massiv_138_navajo_volcanic_field",
+ "stueck": "172.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  138
+ ],
+ "landschaft": "sierra",
+ "grenzen": [
+  36.61,
+  -108.892,
+  36.716,
+  -108.787
+ ],
+ "epsg": 32612,
+ "hoehen": [
+  "usa_1m",
+  "usa",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 261,
+ "res": 4,
+ "bild_res": 8,
+ "gestein": {
+  "standard": "Tonschiefer (Mancos Shale)",
+  "fest": 3,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Westlicher Gang",
+    "gestein": "Minette (Ganggestein)",
+    "fest": 1,
+    "umriss": [
+     [
+      36.692323,
+      -108.878183
+     ],
+     [
+      36.691915,
+      -108.875507
+     ],
+     [
+      36.690412,
+      -108.868278
+     ],
+     [
+      36.689254,
+      -108.86368
+     ],
+     [
+      36.689061,
+      -108.860921
+     ],
+     [
+      36.688423,
+      -108.857619
+     ],
+     [
+      36.68808,
+      -108.854438
+     ],
+     [
+      36.688038,
+      -108.852062
+     ],
+     [
+      36.688339,
+      -108.848947
+     ],
+     [
+      36.688776,
+      -108.845473
+     ],
+     [
+      36.689309,
+      -108.843423
+     ],
+     [
+      36.688829,
+      -108.84323
+     ],
+     [
+      36.688284,
+      -108.845328
+     ],
+     [
+      36.687839,
+      -108.848862
+     ],
+     [
+      36.687532,
+      -108.852031
+     ],
+     [
+      36.687577,
+      -108.854487
+     ],
+     [
+      36.687926,
+      -108.857733
+     ],
+     [
+      36.688561,
+      -108.861021
+     ],
+     [
+      36.688756,
+      -108.863802
+     ],
+     [
+      36.689927,
+      -108.86845
+     ],
+     [
+      36.691422,
+      -108.875644
+     ],
+     [
+      36.69183,
+      -108.878317
+     ],
+     [
+      36.692227,
+      -108.880285
+     ],
+     [
+      36.692717,
+      -108.880133
+     ],
+     [
+      36.692323,
+      -108.878183
+     ]
+    ]
+   },
+   {
+    "name": "Südlicher Gang",
+    "gestein": "Minette (Ganggestein)",
+    "fest": 1,
+    "umriss": [
+     [
+      36.680806,
+      -108.838504
+     ],
+     [
+      36.678869,
+      -108.838026
+     ],
+     [
+      36.673284,
+      -108.836213
+     ],
+     [
+      36.670386,
+      -108.835488
+     ],
+     [
+      36.66808,
+      -108.834753
+     ],
+     [
+      36.666046,
+      -108.833915
+     ],
+     [
+      36.661972,
+      -108.832593
+     ],
+     [
+      36.659847,
+      -108.832019
+     ],
+     [
+      36.658262,
+      -108.831885
+     ],
+     [
+      36.655086,
+      -108.830905
+     ],
+     [
+      36.649223,
+      -108.829549
+     ],
+     [
+      36.646771,
+      -108.828728
+     ],
+     [
+      36.635017,
+      -108.824142
+     ],
+     [
+      36.630013,
+      -108.821873
+     ],
+     [
+      36.625945,
+      -108.819668
+     ],
+     [
+      36.622893,
+      -108.817881
+     ],
+     [
+      36.620562,
+      -108.81634
+     ],
+     [
+      36.620325,
+      -108.816892
+     ],
+     [
+      36.622666,
+      -108.81844
+     ],
+     [
+      36.625736,
+      -108.820238
+     ],
+     [
+      36.629825,
+      -108.822454
+     ],
+     [
+      36.634854,
+      -108.824735
+     ],
+     [
+      36.64663,
+      -108.829329
+     ],
+     [
+      36.649111,
+      -108.83016
+     ],
+     [
+      36.654979,
+      -108.831517
+     ],
+     [
+      36.658183,
+      -108.832506
+     ],
+     [
+      36.659776,
+      -108.83264
+     ],
+     [
+      36.661854,
+      -108.833202
+     ],
+     [
+      36.665903,
+      -108.834516
+     ],
+     [
+      36.667938,
+      -108.835354
+     ],
+     [
+      36.670273,
+      -108.836099
+     ],
+     [
+      36.67317,
+      -108.836824
+     ],
+     [
+      36.678755,
+      -108.838637
+     ],
+     [
+      36.68073,
+      -108.839124
+     ],
+     [
+      36.682982,
+      -108.83942
+     ],
+     [
+      36.683035,
+      -108.838797
+     ],
+     [
+      36.680806,
+      -108.838504
+     ]
+    ]
+   },
+   {
+    "name": "Nordöstlicher Gang",
+    "gestein": "Minette (Ganggestein)",
+    "fest": 1,
+    "umriss": [
+     [
+      36.696589,
+      -108.825026
+     ],
+     [
+      36.697976,
+      -108.822586
+     ],
+     [
+      36.69987,
+      -108.819574
+     ],
+     [
+      36.701405,
+      -108.816661
+     ],
+     [
+      36.704973,
+      -108.810648
+     ],
+     [
+      36.707201,
+      -108.806285
+     ],
+     [
+      36.708664,
+      -108.803743
+     ],
+     [
+      36.708254,
+      -108.803378
+     ],
+     [
+      36.706783,
+      -108.805934
+     ],
+     [
+      36.704557,
+      -108.810294
+     ],
+     [
+      36.700991,
+      -108.816303
+     ],
+     [
+      36.69946,
+      -108.819208
+     ],
+     [
+      36.697571,
+      -108.822212
+     ],
+     [
+      36.696164,
+      -108.824687
+     ],
+     [
+      36.695603,
+      -108.825878
+     ],
+     [
+      36.696039,
+      -108.826194
+     ],
+     [
+      36.696589,
+      -108.825026
+     ]
+    ]
+   },
+   {
+    "name": "Südwestlicher Gang",
+    "gestein": "Minette (Ganggestein)",
+    "fest": 1,
+    "umriss": [
+     [
+      36.68337,
+      -108.845697
+     ],
+     [
+      36.685122,
+      -108.844454
+     ],
+     [
+      36.685678,
+      -108.841714
+     ],
+     [
+      36.685189,
+      -108.841561
+     ],
+     [
+      36.684686,
+      -108.844043
+     ],
+     [
+      36.683021,
+      -108.845223
+     ],
+     [
+      36.68222,
+      -108.846645
+     ],
+     [
+      36.682634,
+      -108.847004
+     ],
+     [
+      36.68337,
+      -108.845697
+     ]
+    ]
+   },
+   {
+    "name": "Schlot",
+    "gestein": "Vulkanische Brekzie mit Gängen aus Minette",
+    "fest": 2,
+    "umkreis": [
+     36.6877,
+     -108.8362,
+     430
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Shiprock",
+   "lat": 36.687669,
+   "lon": -108.836444,
+   "z": 2188,
+   "id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_SHIPROCK",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "laserscan": [
+  "USGS_1M_12_x69y407_NM_NorthWest_2018_D19.tif",
+  "USGS_1M_12_x68y407_NM_NorthWest_2018_D19.tif",
+  "USGS_1M_12_x69y406_NM_NorthWest_2018_D19.tif",
+  "USGS_1M_12_x68y406_NM_NorthWest_2018_D19.tif"
+ ],
+ "hoehen_name": "USGS 3DEP Laserscan mit 1 m (2018), auf 4 m gemittelt",
+ "nadeln": [
+  {
+   "name": "Shiprock",
+   "lat": 36.687669,
+   "lon": -108.836444,
+   "m": 25,
+   "anteil": 0.9
+  }
+ ],
+ "kachel_km": null,
+ "lawine_faktor": 0,
+ "wueste": {
+  "fels_ab_m": 15,
+  "fels_ab_grad": 36
+ },
+ "orte_korrektur": {
+  "Gipfel Shiprock": {
+   "lat": 36.687669,
+   "lon": -108.836444,
+   "z": 2187
+  },
+  "Black Bowl": {
+   "lat": 36.688787,
+   "lon": -108.83695,
+   "z": 1936
+  },
+  "Colorado Col": {
+   "lat": 36.688612,
+   "lon": -108.835757,
+   "z": 2080
+  },
+  "Horn": {
+   "lat": 36.687281,
+   "lon": -108.835895,
+   "z": 2124
+  },
+  "Biwak im Gipfelkessel 1939": {
+   "lat": 36.687594,
+   "lon": -108.835774,
+   "z": 2093
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_SHIPROCK_REGULAR_ROUTE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Fuß unter dem Black Bowl",
+     36.688838,
+     -108.838269,
+     1839
+    ],
+    [
+     "Punkt auf 1878 m",
+     36.688881,
+     -108.837663,
+     1878
+    ],
+    [
+     "Felsstufen unter dem Kessel",
+     36.688817,
+     -108.837105,
+     1910
+    ],
+    [
+     "Black Bowl",
+     36.688787,
+     -108.83695,
+     1936
+    ],
+    [
+     "Punkt auf 1961 m",
+     36.688771,
+     -108.836547,
+     1961
+    ],
+    [
+     "Flache Rinne im Black Bowl",
+     36.688636,
+     -108.83607,
+     2025
+    ],
+    [
+     "Colorado Col",
+     36.688613,
+     -108.835791,
+     2082
+    ],
+    [
+     "Sierra Col",
+     36.68868,
+     -108.835542,
+     2068
+    ],
+    [
+     "Fuß der Rappel Gully",
+     36.688596,
+     -108.835377,
+     2044
+    ],
+    [
+     "Punkt auf 2037 m",
+     36.688443,
+     -108.83537,
+     2037
+    ],
+    [
+     "Punkt auf 2042 m",
+     36.688291,
+     -108.835441,
+     2042
+    ],
+    [
+     "Höhle über der Honeycomb Gully",
+     36.688167,
+     -108.835579,
+     2062
+    ],
+    [
+     "Punkt auf 2075 m",
+     36.687935,
+     -108.835698,
+     2075
+    ],
+    [
+     "Punkt auf 2094 m",
+     36.687594,
+     -108.835797,
+     2094
+    ],
+    [
+     "Scharte am Horn",
+     36.687281,
+     -108.835895,
+     2124
+    ],
+    [
+     "Punkt auf 2122 m",
+     36.687436,
+     -108.836014,
+     2122
+    ],
+    [
+     "Punkt auf 2151 m",
+     36.687555,
+     -108.836122,
+     2151
+    ],
+    [
+     "Punkt auf 2172 m",
+     36.687621,
+     -108.836266,
+     2172
+    ],
+    [
+     "Gipfel Shiprock",
+     36.687669,
+     -108.836444,
+     2187
+    ]
+   ],
+   "enden": [
+    1910,
+    1936,
+    2025,
+    2082,
+    2044,
+    2062,
+    2124
+   ]
+  },
+  "ATTEMPT_SHIPROCK_1937_014": {
+   "punkte": [
+    [
+     "Fuß unter dem Black Bowl",
+     36.688838,
+     -108.838269,
+     1839
+    ],
+    [
+     "Punkt auf 1878 m",
+     36.688881,
+     -108.837663,
+     1878
+    ],
+    [
+     "Felsstufen unter dem Kessel",
+     36.688817,
+     -108.837105,
+     1910
+    ],
+    [
+     "Black Bowl",
+     36.688787,
+     -108.83695,
+     1936
+    ],
+    [
+     "Punkt auf 1961 m",
+     36.688771,
+     -108.836547,
+     1961
+    ],
+    [
+     "Flache Rinne im Black Bowl",
+     36.688636,
+     -108.83607,
+     2025
+    ],
+    [
+     "Colorado Col",
+     36.688613,
+     -108.835791,
+     2082
+    ],
+    [
+     "Punkt auf 2086 m",
+     36.688505,
+     -108.835816,
+     2086
+    ],
+    [
+     "Basaltrippe über dem Colorado Col",
+     36.688387,
+     -108.835797,
+     2103
+    ]
+   ],
+   "enden": [
+    1910,
+    1936,
+    2025,
+    2082
+   ]
+  },
+  "ROUTE_SHIPROCK_MOBY_DIKE": {
+   "punkte": [
+    [
+     "Fuß der Westwand",
+     36.688089,
+     -108.838245,
+     1843
+    ],
+    [
+     "Longs Col auf der Westseite",
+     36.688162,
+     -108.837795,
+     1897
+    ],
+    [
+     "Punkt auf 1949 m",
+     36.688053,
+     -108.837239,
+     1949
+    ],
+    [
+     "Kessel unter Nord- und Hauptgipfel",
+     36.68801,
+     -108.836848,
+     1976
+    ],
+    [
+     "Schwarze Basaltader",
+     36.688009,
+     -108.836278,
+     2027
+    ],
+    [
+     "Sattel zwischen Nord- und Hauptgipfel",
+     36.688049,
+     -108.835997,
+     2100
+    ],
+    [
+     "Querung auf der Ostseite",
+     36.687777,
+     -108.835937,
+     2094
+    ],
+    [
+     "Punkt auf 2154 m",
+     36.68769,
+     -108.83613,
+     2154
+    ],
+    [
+     "Gipfel Shiprock",
+     36.687669,
+     -108.836444,
+     2187
+    ]
+   ],
+   "enden": [
+    1976,
+    2027,
+    2100,
+    2094
+   ]
+  },
+  "ROUTE_SHIPROCK_SOUTHWEST_BUTTRESS_BECKEY_ROUTE": {
+   "punkte": [
+    [
+     "Rötlicher Fels am Fuß des Pfeilers",
+     36.685579,
+     -108.83601,
+     1809
+    ],
+    [
+     "Verstecktes Kaminsystem",
+     36.685668,
+     -108.835918,
+     1886
+    ],
+    [
+     "Über dem Pfeiler",
+     36.685809,
+     -108.83578,
+     1923
+    ],
+    [
+     "White Rope Seillänge und sandige Höhle",
+     36.685987,
+     -108.83564,
+     1949
+    ],
+    [
+     "Punkt auf 1981 m",
+     36.686094,
+     -108.83557,
+     1981
+    ],
+    [
+     "Westlicher Riss",
+     36.686174,
+     -108.835523,
+     2029
+    ],
+    [
+     "Punkt auf 2110 m",
+     36.686327,
+     -108.835497,
+     2110
+    ],
+    [
+     "Nische im Westgrat des Südgipfels",
+     36.686645,
+     -108.835622,
+     2126
+    ],
+    [
+     "Punkt auf 2121 m",
+     36.686816,
+     -108.835628,
+     2121
+    ],
+    [
+     "Punkt auf 2136 m",
+     36.687034,
+     -108.835723,
+     2136
+    ],
+    [
+     "Scharte zwischen den Gipfeln",
+     36.687253,
+     -108.835885,
+     2126
+    ],
+    [
+     "Punkt auf 2122 m",
+     36.687436,
+     -108.836014,
+     2122
+    ],
+    [
+     "Punkt auf 2151 m",
+     36.687555,
+     -108.836122,
+     2151
+    ],
+    [
+     "Punkt auf 2172 m",
+     36.687621,
+     -108.836266,
+     2172
+    ],
+    [
+     "Gipfel Shiprock",
+     36.687669,
+     -108.836444,
+     2187
+    ]
+   ],
+   "enden": [
+    1886,
+    1923,
+    1949,
+    2029,
+    2126,
+    2126
+   ]
+  }
+ },
+ "wegpunkte_grund": "Laserscan 1 m, Beschreibungen bei Mountain Project, SummitPost und im American Alpine Journal",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ATTEMPT_SHIPROCK_1937_014",
+   "abschnitt": "Steile Basaltrippe, Sturzstelle",
+   "setze": {
+    "baustein": "Steile Wand"
+   },
+   "grund": "Mit dem Baustein Felsgrat sprang die Linie auf ein Feld am Osthang daneben"
+  }
+ ],
+ "offen_punkte": [
+  "Die Linien der vier Routen folgen dem Laserscan und den Beschreibungen (Mountain Project, SummitPost, American Alpine Journal). Eine Quelle mit genauen Koordinaten gibt es nicht, einzelne Seillängen können um einige Meter daneben liegen.",
+  "Der Einstieg des Südwestpfeilers, das versteckte Kaminsystem und der Riss zum Südgipfel sind nach der Beschreibung von 1965 im Gelände ausgesucht und geschätzt.",
+  "Die Sturzstelle von Robert Ormes 1937 liegt auf der Rippe südlich über dem Colorado Col. Die genaue Stelle ist geschätzt.",
+  "Das Biwak von 1939 liegt im Kessel unter dem Gipfel auf rund 2.093 m. Die Recherche nannte 2.150 m, so hoch reicht der Kessel nicht.",
+  "Die Ebene besteht hier überall aus Tonschiefer (Mancos Shale) mit Geröll darüber. Sandverwehungen und einzelne Sandsteinlagen sind nicht getrennt eingetragen.",
+  "Festigkeit des Gesteins geschätzt, Schlot brüchig, Gesteinsmauern meist fest, Ebene sehr brüchig.",
+  "Schnee und Lawinen sind abgeschaltet, weil es dort nur selten und kurz schneit.",
+  "Das Klettern am Shiprock ist seit 1970 durch die Navajo Nation verboten. Am Gelände ändert das nichts."
+ ]
+}
