@@ -632,7 +632,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 75.1 North Cascades, Early Winters Spires (5 Ziele, 22 Einträge)
 
-- [ ] Early Winters Spires (2380 m), 8, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES.json`
+- [x] Early Winters Spires (2380 m), 8, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES.json`
 - [x] Forbidden Peak (2680 m), 4, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_FORBIDDEN_PEAK.json`
 - [x] Liberty Bell Mountain (2353 m), 4, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_LIBERTY_BELL_MOUNTAIN.json`
 - [x] Mount Goode (2804 m), 3, `recherche/massiv_75/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_GOODE.json`
