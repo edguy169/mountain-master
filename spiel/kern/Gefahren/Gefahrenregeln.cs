@@ -15,6 +15,7 @@ public sealed class Gefahrenregeln
 {
     // Lawine
     private readonly double[] _loest, _selbst;
+    private readonly double[] _auslauf;
     private readonly Bewegung.Stufen _steil;
     public double HangM { get; }
     public double SchnellMal { get; }
@@ -67,7 +68,7 @@ public sealed class Gefahrenregeln
         static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble();
         static double[] L(JsonElement e, string n) => e.GetProperty(n).EnumerateArray().Select(x => x.GetDouble()).ToArray();
         var l = d.GetProperty("lawine");
-        _loest = L(l, "ausgeloest_je_querung"); _selbst = L(l, "von_selbst_je_tag"); HangM = Z(l, "hang_m"); _steil = new(l.GetProperty("steilheit_mal")); SchnellMal = Z(l, "schnell_mal"); UeberWandTot = Z(l, "ueber_wand_tot"); SchneeAb = Z(l, "schnee_ab_cm");
+        _loest = L(l, "ausgeloest_je_querung"); _selbst = L(l, "von_selbst_je_tag"); HangM = Z(l, "hang_m"); _steil = new(l.GetProperty("steilheit_mal")); SchnellMal = Z(l, "schnell_mal"); UeberWandTot = Z(l, "ueber_wand_tot"); SchneeAb = Z(l, "schnee_ab_cm"); _auslauf = L(l, "auslauf_grad").Select(x => Math.Tan(x * Math.PI / 180)).ToArray();
         var m = l.GetProperty("mitgerissen"); Mitgerissen = (Z(m, "leicht"), Z(m, "schwer"), Z(m, "tot")); Verschuettet = L(l.GetProperty("verschuettet"), "anteile"); AlleinHeraus = L(l, "allein_heraus"); _lebt = new Tabelle(l.GetProperty("ueberleben_minuten"));
         _graben = l.GetProperty("graben_minuten").EnumerateObject().Where(p => p.Name != "_").ToDictionary(p => p.Name, p => p.Value.EnumerateArray().Select(x => new[] { x[0].GetDouble(), x[1].GetDouble() }).ToArray(), StringComparer.Ordinal);
         SuchgeraetFaelltAus = Z(l, "suchgeraet_angeschlagen_faellt_aus");
@@ -87,6 +88,8 @@ public sealed class Gefahrenregeln
 
     /// <summary>Chance, dass man selbst eine auslöst, für so viele Meter in einem Hang von 280 m (P101).</summary>
     public double LoestAus(Lawinenstufe stufe, double grad, double meter, bool schnell) => _loest[(int)stufe] * _steil[grad] * meter / HangM * (schnell ? SchnellMal : 1);
+    /// <summary>So steil muss die Linie vom Anfang der Lawine bis zu einem Feld fallen, damit sie dort noch ankommt, als Höhe durch Strecke.</summary>
+    public double Auslauf(Lawinenstufe stufe) => _auslauf[(int)stufe];
     /// <summary>Chance je Tag und Hang, dass von selbst eine kommt.</summary>
     public double VonSelbst(Lawinenstufe stufe) => _selbst[(int)stufe];
     /// <summary>So viele leben noch, wenn der Kopf nach so vielen Minuten frei ist.</summary>

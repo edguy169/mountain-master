@@ -27,17 +27,19 @@ public sealed class Gefahrenlage
     public Wechten Wechten { get; }
     /// <summary>Wer gerade wo klettert und Steine lostreten kann.</summary>
     public Kletternde Kletternde { get; }
+    /// <summary>Wohin die Lawine eines Hangs läuft.</summary>
+    public Lawinenhaenge Haenge { get; }
     private readonly Stellenrechnung _s;
     private readonly Verhaeltnisse _v;
     private readonly Gelaende _g;
     private readonly WeltAmBerg _welt;
-    private readonly FesterWurf _wurf, _wann;
+    private readonly FesterWurf _wurf, _wann, _woher;
     private readonly bool[] _gipfel;
 
     public Gefahrenlage(Stellenrechnung s, Gefahrenregeln r)
     {
-        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r); Kletternde = new Kletternde(_g, r);
-        _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr"); _wann = new FesterWurf($"{_welt.Wetter.Saat}|gefahr wann");
+        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r); Kletternde = new Kletternde(_g, r); Haenge = new Lawinenhaenge(_g, r);
+        _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr"); _wann = new FesterWurf($"{_welt.Wetter.Saat}|gefahr wann"); _woher = new FesterWurf($"{_welt.Wetter.Saat}|gefahr woher");
         _gipfel = new bool[_g.N];
         foreach (int o in _g.Gipfel) if (_g.Orte[o].Feld >= 0) _gipfel[_g.Orte[o].Feld] = true;
     }
@@ -63,7 +65,7 @@ public sealed class Gefahrenlage
 
     /// <summary>
     /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und aus welchen Richtungen sie kommen.
-    /// ANNAHME: Die Hänge verteilen sich gleich auf diese Richtungen und haben den Schnee der Höhenstufe des Felds.
+    /// ANNAHME: Die Hänge verteilen sich gleich auf diese Richtungen und haben den Schnee der Höhenstufe des Felds. Nur für Hänge, die schon abgegangen sind, zählt ihr eigener Schnee.
     /// </summary>
     public double LawinenJeTag(int f, DateOnly tag, double uhr)
     {
@@ -72,7 +74,47 @@ public sealed class Gefahrenlage
         var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]), n = BitOperations.PopCount(maske); double p = 0;
         for (int d = 0; d < 8; d++)
             if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); p += (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l); } }
-        return p;
+        foreach (uint h in LeereUeber(f))
+        {
+            // Dieser Hang ist abgegangen und ruhig, bis neuer Schnee kommt. Sein Anteil geht ab, und dazu kommt, was er mit dem Schnee von jetzt noch hergibt
+            if (!schnee.Abgegangen(h) || (maske >> Haenge.Richtung(h) & 1) == 0) continue;
+            double voll = schnee.Neuschnee(stufe, Haenge.Richtung(h)), jetzt = schnee.Neuschnee(Haenge.Feld(h));
+            p -= Anteil(voll) - Anteil(Math.Min(voll, jetzt));
+            double Anteil(double neu) { var l = _welt.Schnee.LawinenstufeBei(neu); return Schnee(f, neu, tag) ? Haenge.Anteil(h, f, l, (double)_g.Lawinen[(int)l][f] / n) * R.VonSelbst(l) : 0; }
+        }
+        return Math.Max(0, p);
+    }
+
+    // Je Feld die Hänge darüber, die in dieser Tour schon abgegangen sind. Wächst nur, wenn wieder einer abgeht
+    private readonly Dictionary<int, List<uint>> _leere = new(); private readonly HashSet<uint> _leerDrin = new(); private int _leerStand = -1;
+    private IReadOnlyList<uint> LeereUeber(int f)
+    {
+        lock (_leere)
+        {
+            if (_leerStand != _welt.Schnee.Aenderung)
+            {
+                _leerStand = _welt.Schnee.Aenderung;
+                foreach (uint h in _welt.Schnee.AbgegangeneHaenge.Keys) if (_leerDrin.Add(h)) foreach (int x in Haenge.Erreicht(h)) { if (!_leere.TryGetValue(x, out var l)) _leere[x] = l = new(); l.Add(h); }
+            }
+            return _leere.TryGetValue(f, out var r) ? r : Array.Empty<uint>();
+        }
+    }
+
+    /// <summary>Welcher Hang abgegangen ist, wenn von selbst eine Lawine über dieses Feld läuft, 0 wenn sich keiner findet. Je öfter ein Hang gerade abgeht, desto eher war er es. Fester Wurf je Feld und Stunde.</summary>
+    public uint Hang(int f, DateOnly tag, double uhr)
+    {
+        var schnee = _v.Schnee(tag, uhr); var (d, h) = Verhaeltnisse.Zeit(tag, uhr);
+        var l = Haenge.Ueber(f).Select(x => (Hang: x, Stufe: _welt.Schnee.LawinenstufeBei(schnee.Neuschnee(Haenge.Feld(x))))).Where(x => Haenge.Trifft(x.Hang, f, x.Stufe)).Select(x => (x.Hang, P: R.VonSelbst(x.Stufe))).ToArray();
+        double u = _woher[((long)f << 24) + Wetter.TagNr(d) * 24L + (int)h] * l.Sum(x => x.P);
+        foreach (var (x, p) in l) if ((u -= p) < 0) return x;
+        return l.Length > 0 ? l[^1].Hang : _g.LawinenHang[f];         // wo sich keiner findet, bleibt es offen
+    }
+
+    /// <summary>Der Hang geht ab und ist danach leer. Gibt die Stufe, mit der sie kam.</summary>
+    public Lawinenstufe GehtAb(uint hang, DateOnly tag, double uhr)
+    {
+        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var stufe = _welt.Schnee.LawinenstufeBei(_v.Schnee(tag, uhr).Neuschnee(Haenge.Feld(hang)));
+        _welt.Schnee.Abgegangen(hang, tag, uhr); return stufe;
     }
 
     /// <summary>Chance, dass man in diesem Feld selbst eine Lawine auslöst, für so viele Meter Weg.</summary>
@@ -103,6 +145,9 @@ public sealed class Gefahrenlage
         double erkennt = risiko <= 0 ? 0 : _welt.Regeln.Erkennt(risiko) * (w.Dunkel || w.Nebel ? R.SchlechteSicht : 1);
         return R.Spalte(stufe, erkennt) * (_v.Schnee(tag, uhr).Weich(f) ? R.SpalteWeich : w.Gefroren ? R.SpalteGefroren : 1) * (spur ? R.SpalteSpur : 1);
     }
+
+    /// <summary>Unter dieser Nummer hat ein Fixseil seinen eigenen Wurf für Steine, wie jeder Kletterer.</summary>
+    public const int Seil = -2;
 
     // ---- Feste Würfe -------------------------------------------------------------------------------------------------------------------------
 

@@ -210,6 +210,10 @@
   "findet_versteckte": {"1": 0.1, "2": 0.17, "3": 0.25, "5": 0.33, "8": 0.45, "9": 0.55, "10": 0.67},
   "schlechte_sicht_mal": 0.5,
   "sturz_ab_grad": 30,
+  "begraben_ab_cm": 30,
+  "_begraben_ab_cm": "ANNAHME: Viel Neuschnee heißt wie bei den Lawinen ab 30 cm (P101)",
+  "ausgraben_mal": 0.5,
+  "_ausgraben_mal": "ANNAHME: Ausgraben dauert wie Ausbessern halb so lang wie neu legen (P69 nennt keine Zahl)",
   "_sturz_ab_grad": "ANNAHME: Reißt das Seil in leichtem Gelände unter 30 Grad, passiert nichts"
  },
  "etappen": {

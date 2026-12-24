@@ -345,14 +345,15 @@ public sealed class Schnee
     }
 
     /// <summary>Wie viel Schnee seit einem Zeitpunkt in eine Spur gefallen oder geweht ist. Ist sie ohnehin weg, hört es auf zu zählen.</summary>
-    public double InDieSpur(Schneeklasse k, int vonMinute, int bisMinute)
+    /// <param name="hoechstens">Ab so viel hört es auf zu zählen. Ohne Angabe, sobald eine Spur weg ist.</param>
+    public double InDieSpur(Schneeklasse k, int vonMinute, int bisMinute, double? hoechstens = null)
     {
         const int lang = StundenJeSchritt * 60;
         double neu = 0;
         lock (_schloss)
         {
             var st = Hole(k.Hoehenstufe);
-            for (int n = Teile(vonMinute, lang); n * lang < bisMinute && neu <= SpurWeg; n++)
+            for (int n = Teile(vonMinute, lang); n * lang < bisMinute && neu <= (hoechstens ?? SpurWeg); n++)
             {
                 var w = An(st, n);
                 double q = (Math.Min(bisMinute, (n + 1) * lang) - Math.Max(vonMinute, n * lang)) / (double)lang;

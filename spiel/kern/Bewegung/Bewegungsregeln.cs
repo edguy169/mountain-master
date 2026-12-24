@@ -320,7 +320,7 @@ public sealed class Abseilregeln
 
 public sealed class Fixseilregeln
 {
-    public readonly double StueckM, SteilAb, HinunterMal, LegenMal, LegenAb, AusbessernMal, EisbruchMal, GeschuetztMal, Reisst, Versteckt, SchlechteSicht, SturzAb;
+    public readonly double StueckM, SteilAb, HinunterMal, LegenMal, LegenAb, AusbessernMal, EisbruchMal, GeschuetztMal, Reisst, Versteckt, SchlechteSicht, SturzAb, BegrabenAb, AusgrabenMal;
     public readonly double[] AnkerFolge;
     public readonly Stufen Kg, JeWoche, Anker;
     public readonly Tabelle FindetVersteckte;
@@ -328,7 +328,7 @@ public sealed class Fixseilregeln
     {
         double Z(string n) => Bewegungsregeln.Z(d, n);
         StueckM = Z("stueck_m"); SteilAb = Z("steil_ab_grad"); HinunterMal = Z("hinunter_mal"); LegenMal = Z("legen_mal"); LegenAb = Z("legen_ab_summe"); AusbessernMal = Z("ausbessern_mal"); EisbruchMal = Z("im_eisbruch_mal"); GeschuetztMal = Z("geschuetzte_felswand_mal");
-        Reisst = Z("reisst_angeschlagen"); Versteckt = Z("versteckt"); SchlechteSicht = Z("schlechte_sicht_mal"); AnkerFolge = Bewegungsregeln.L(d, "anker_haelt_folge"); SturzAb = Z("sturz_ab_grad");
+        Reisst = Z("reisst_angeschlagen"); Versteckt = Z("versteckt"); SchlechteSicht = Z("schlechte_sicht_mal"); AnkerFolge = Bewegungsregeln.L(d, "anker_haelt_folge"); SturzAb = Z("sturz_ab_grad"); BegrabenAb = Z("begraben_ab_cm"); AusgrabenMal = Z("ausgraben_mal");
         Kg = new Stufen(d.GetProperty("kg")); JeWoche = new Stufen(d.GetProperty("schlechter_je_woche")); Anker = new Stufen(d.GetProperty("anker_haelt")); FindetVersteckte = new Tabelle(d.GetProperty("findet_versteckte"));
     }
 }

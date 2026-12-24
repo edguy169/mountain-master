@@ -8,6 +8,8 @@
   "steilheit_mal": [[0, 0], [30, 0.25], [35, 1], [40, 2], [50, 0.5]],
   "schnell_mal": 1.35,
   "ueber_wand_tot": 0.9,
+  "auslauf_grad": [31, 29, 26, 23],
+  "_auslauf_grad": "Bleibt liegen, wo die Linie vom Anfang flacher fällt, je Stufe. Dieselben Werte wie beim Bau der Karte (verfahren/gefahren.py ALPHA)",
   "schnee_ab_cm": 1,
   "_schnee_ab_cm": "ANNAHME: Ohne Schnee keine Lawine. Es zählt lockerer Schnee ab 1 cm oder Boden über der Schneegrenze des Monats",
   "mitgerissen": {"leicht": 0.3, "schwer": 0.1, "tot": 0.05},

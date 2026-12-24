@@ -17,7 +17,7 @@ public sealed partial class Spielkern
         get
         {
             var welt = Welt ?? throw new InvalidOperationException("Erst eine Welt bauen");
-            if (_unterwegs is null || !ReferenceEquals(_unterwegs.Welt, welt)) _unterwegs = Bewegung.Unterwegs.Baue(Daten!, welt);
+            if (_unterwegs is null || !ReferenceEquals(_unterwegs.Welt, welt)) { _unterwegs = Bewegung.Unterwegs.Baue(Daten!, welt); _unterwegs.Lager = () => ReferenceEquals(Welt, welt) ? Lagerbuch : null; }
             return _unterwegs;
         }
     }

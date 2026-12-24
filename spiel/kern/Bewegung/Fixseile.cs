@@ -16,6 +16,8 @@ public sealed class Fixseilstueck
     public bool SchadenSichtbar { get; internal set; }
     /// <summary>Bis zu dieser Woche nach dem Legen ist gerechnet, wie es gealtert ist.</summary>
     internal int Woche { get; set; }
+    /// <summary>Minute seit Weltbeginn, zu der es jemand aus dem Schnee gegraben hat, 0 wenn nie.</summary>
+    internal int Frei { get; set; }
     /// <summary>Wie oft es sein Gewicht nicht hält, wenn sich jemand dranhängt.</summary>
     public double Reisst(Fixseilregeln r) => Zustand switch { Geraetezustand.Gut => 0, Geraetezustand.Angeschlagen => r.Reisst, _ => 1 };
 }
@@ -98,10 +100,27 @@ public sealed class Fixseile
     /// <summary>ANNAHME: Trocken und geschützt ist eine Felswand ab 70 Grad ohne Eis, dort bleibt kein Schnee liegen.</summary>
     private bool Geschuetzt(int f) => _welt.Gelaende.Eis[f] == 0 && _welt.Gelaende.Fels[f] > 0 && _welt.Gelaende.Steil[f] >= _regeln.BigwallAb;
 
+    /// <summary>
+    /// Liegt es unter Neuschnee (P69)? Seit es gelegt oder zuletzt ausgegraben wurde, muss genug gefallen oder dorthin geweht sein, und es muss noch so viel liegen. Im steilen Fels bleibt kein Schnee liegen.
+    /// </summary>
+    public bool Begraben(Fixseilstueck s, DateOnly tag, double uhr)
+    {
+        (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); var g = _welt.Gelaende; int jetzt = Welt.Schnee.Minute(tag, uhr);
+        if (g.Fels[s.Feld] >= 3 && g.Eis[s.Feld] == 0 || _welt.Schnee.Lage(tag, Math.Floor(uhr)).Cm(s.Feld) < R.BegrabenAb) return false;
+        return _welt.Schnee.InDieSpur(_welt.Schnee.Klasse(s.Feld), Math.Max(Math.Max(s.Gelegt * 1440, s.Frei), jetzt - Rueckblick), jetzt, R.BegrabenAb) >= R.BegrabenAb;
+    }
+    private const int Rueckblick = 60 * 1440;               // Schnee von vor zwei Monaten hat sich längst gesetzt
+    public void GrabeAus(Fixseilstueck s, DateOnly tag, double uhr) { (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr); s.Frei = Welt.Schnee.Minute(tag, uhr); }
+
+    /// <summary>Die Felder, in denen gerade Seile hängen.</summary>
+    public IReadOnlyCollection<int> Felder => _amFeld.Keys;
+    /// <summary>Ein Stein trifft in diesem Feld ein Seil und reißt es ab (P69). Hängen dort mehrere Stücke, trifft es das erste.</summary>
+    public bool Steinschlag(int feld) { if (!_amFeld.TryGetValue(feld, out var s)) return false; Entferne(s[0]); return true; }
+
     /// <summary>Ein Schaden, etwa durch einen Stein.</summary>
     public void Beschaedige(Fixseilstueck s, bool sichtbar) { if (s.Zustand < Geraetezustand.Kaputt) s.Zustand++; s.SchadenSichtbar = sichtbar; }
     /// <summary>Ausgebessert ist es an diesem Tag wieder gut. Die Wochen bis dahin sind damit abgegolten und werden nicht später nachgeholt.</summary>
-    public void BessereAus(Stelle st, DateOnly tag) { foreach (var s in An(st, tag)) { s.Zustand = Geraetezustand.Gut; s.SchadenSichtbar = false; } }
+    public void BessereAus(Stelle st, DateOnly tag) { foreach (var s in An(st, tag)) { s.Zustand = Geraetezustand.Gut; s.SchadenSichtbar = false; s.Frei = Welt.Schnee.Minute(tag, 24); } }
 
     /// <summary>
     /// Bemerkt er den Schaden (P99)? Sichtbares sieht jeder, der daran geht, je nach Risikoeinschätzung. Versteckte Schäden findet nur, wer gezielt prüft. Einmal je Kletterer, Stück und Tag.
@@ -135,7 +154,7 @@ public sealed class Fixseile
     public JsonObject Speichern() => new()
     {
         ["naechste"] = _naechste,
-        ["stuecke"] = new JsonArray(_stuecke.Values.Select(s => (JsonNode?)new JsonArray(s.Nr, s.Feld, s.Gelegt, (int)s.Zustand, s.SchadenSichtbar ? 1 : 0, s.Woche)).ToArray()),
+        ["stuecke"] = new JsonArray(_stuecke.Values.Select(s => (JsonNode?)new JsonArray(s.Nr, s.Feld, s.Gelegt, (int)s.Zustand, s.SchadenSichtbar ? 1 : 0, s.Woche, s.Frei)).ToArray()),
         ["felder"] = new JsonArray(_amFeld.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Value.Prepend(p.Key).Select(i => (JsonNode?)i).ToArray())).ToArray()),
     };
     public void Laden(JsonObject o)
@@ -145,7 +164,7 @@ public sealed class Fixseile
         {
             int Z(int i) => e![i]!.GetValue<int>();
             if (Z(1) < 0 || Z(1) >= _welt.Gelaende.N) throw new InvalidDataException("Seil auf einem Feld, das es nicht gibt");
-            _stuecke[Z(0)] = new Fixseilstueck { Nr = Z(0), Feld = Z(1), Gelegt = Z(2), Zustand = (Geraetezustand)Z(3), SchadenSichtbar = Z(4) != 0, Woche = Z(5) };
+            _stuecke[Z(0)] = new Fixseilstueck { Nr = Z(0), Feld = Z(1), Gelegt = Z(2), Zustand = (Geraetezustand)Z(3), SchadenSichtbar = Z(4) != 0, Woche = Z(5), Frei = e!.AsArray().Count > 6 ? Z(6) : 0 };        // ältere Spielstände kennen das Ausgraben noch nicht
         }
         foreach (var e in o["felder"]!.AsArray())
         {

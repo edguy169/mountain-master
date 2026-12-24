@@ -94,8 +94,8 @@ public sealed partial class Unterwegs
         if (loest > 0)
         {
             // Zusammen ist es eine Querung, einzeln hat jeder seine eigene, und es trifft nur ihn
-            if (!wie.Einzeln) { if (a.Wurf.Random() < loest) { Lawine(a, st, f, Enumerable.Range(0, a.Leute.Count).ToArray(), nach); return; } }
-            else for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i] && a.Wurf.Random() < loest) { Lawine(a, st, f, new[] { i }, nach); return; }
+            if (!wie.Einzeln) { if (a.Wurf.Random() < loest) { Lawine(a, st, f, Enumerable.Range(0, a.Leute.Count).ToArray(), nach, true); return; } }
+            else for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i] && a.Wurf.Random() < loest) { Lawine(a, st, f, new[] { i }, nach, true); return; }
         }
         if (Gefahren.Spalten(f) > 0)
         {
@@ -134,7 +134,7 @@ public sealed partial class Unterwegs
     {
         var da = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && (wen < 0 || a.Nummern[i] == wen)).ToArray();
         if (da.Length == 0) return;
-        if (was == G_.Lawine) { Lawine(a, st, f, wie.Einzeln && st is not null ? new[] { da[(int)(a.Wurf.Random() * da.Length)] } : da, nach); return; }
+        if (was == G_.Lawine) { Lawine(a, st, f, wie.Einzeln && st is not null ? new[] { da[(int)(a.Wurf.Random() * da.Length)] } : da, nach, false); return; }
         foreach (int i in da)
         {
             Unfallfolge folge; int? stufe = null; var ursache = Unfallursache.Eisschlag;
@@ -153,13 +153,14 @@ public sealed partial class Unterwegs
             if (ohneSeilInDerWand && folge != Unfallfolge.Tot && (folge == Unfallfolge.Schwer || a.Wurf.Random() < Gefahren.R.SteinLeichtFaellt)) Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach);
         }
         if (was == G_.Serac && st is not null) Fixseile.Loesche(st.Glieder.Select(g => g.Feld));
+        if (was is G_.Serac or G_.WechteMittel or G_.WechteGross) Zerstoere(new[] { f }, a.Tag, a.Uhr + nach);
         if (da.Any(i => a.Liegt[i])) a.Stopp(nach, f);
     }
 
-    private void Lawine(Lauf a, Stelle? st, int f, int[] wen, double nach)
+    private void Lawine(Lauf a, Stelle? st, int f, int[] wen, double nach, bool selbst)
     {
         var (tag, uhr) = Verhaeltnisse.Zeit(a.Tag, a.Uhr + nach);
-        if (_g.LawinenHang[f] != 0) _welt.Schnee.Abgegangen(_g.LawinenHang[f], tag, uhr);
+        LawineAb(selbst ? _g.LawinenHang[f] : Gefahren.Hang(f, tag, uhr), f, tag, uhr);
         if (st is not null) { var felder = st.Glieder.Select(g => g.Feld).ToArray(); _welt.Spuren.Loesche(felder); Fixseile.Loesche(felder); }
         var folge = wen.Select(i => (I: i, L: Treffer.WirfLawine(_g.LawinenWand[f] != 0, a.Wurf))).ToArray();
         // Wer nicht begraben und nicht schwer verletzt ist, gräbt sofort, einen nach dem anderen und die flach Liegenden zuerst
@@ -190,7 +191,7 @@ public sealed partial class Unterwegs
         double rest = wie.MitHaken ? 1 - lauf.Fortschritt : 1;
         if (wie.MitHaken && wie.HoechstensStunden is double zeit && zeit < plan.Stunden * rest - 1e-9) return Teilweise(leute, st, wie, tag, uhr, wurf, lauf, plan, Math.Max(0, zeit) / plan.Stunden);
         var ganz = st; if (rest < 1) st = Ausschnitt(st, lauf.Fortschritt, 1);
-        lauf.Versuche++;
+        lauf.Versuche++; var freigelegt = wie.AmFixseil ? Fixseile.An(st, tag).Where(x => Fixseile.Begraben(x, tag, uhr)).ToArray() : Array.Empty<Fixseilstueck>();
         if (!wie.AmFixseil) foreach (var l in leute) l.Zuletzt = Art(leute, wie);
         var reihe = Reihe(leute, plan, wie, lauf);
         int? wer = null; bool stuerzt = false;
@@ -221,6 +222,7 @@ public sealed partial class Unterwegs
             if (ab && k.Mit) for (int j = 0; j < leute.Count; j++) if (j != i && !a.Tot[j]) a.Neu(j, new Unfall(Unfallursache.Sturz, Unfallfolge.Tot, Math.Max(100, lauf.UeberBoden), false, nach));
             if (!ab && !einzeln && !wie.AmFixseil && Ausstattung.Beste(leute, Teil.Seil) is { } seil && wurf.Random() < _r.Sichern.SeilLeidet) seil.Zustand = (Geraetezustand)Math.Min((int)Geraetezustand.Kaputt, (int)seil.Zustand + 1);
         }
+        if (scheitert.Count == 0) foreach (var x in freigelegt) Fixseile.GrabeAus(x, tag, uhr + t);
         // Wer es geschafft hat, ist oben, auch wenn der Nächste scheitert
         foreach (int i in reihe) { if (scheitert.Any(x => x.I == i)) { if (!einzeln) break; continue; } lauf.Oben.Add(leute[i]); }
         var aus = scheitert.Count == 0 ? Ausgang.Geschafft : stuerzt ? Ausgang.Sturz : Ausgang.Fehlversuch;

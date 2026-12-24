@@ -251,4 +251,84 @@ public static class FixTests
         var r = BewegungHilfe.Welt(Ort.Eiger, 1966, 1).Regeln;
         foreach (var (k, p) in new[] { (1, .20), (2, .35), (3, .50), (5, .6667), (8, .89), (9, .95), (10, 1.0) }) Nahe(p, r.Erkennt(k), 1e-9, $"Risikoeinschätzung {k}");
     }
+
+    [Pruefung("gegend")]
+    public static void K8_Ein_leerer_Hang_ist_ruhig()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var ge = u.Gefahren; var (hang, _, tag) = VollerHang(u);
+        // Ein Feld in diesem Hang, das nur er trifft
+        int f = Feld(g, i => g.LawinenHang[i] == hang && g.Lawinen[2][i] == 1 && g.Lawinen[3][i] == 1); double vorher = ge.LawinenJeTag(f, tag, 10); Ist.Wahr(vorher > 1e-6, "vorher kommt manchmal eine");
+        u.Welt.Schnee.Abgegangen(hang, tag, 11); Nahe(vorher, ge.LawinenJeTag(f, tag, 10), 1e-15, "bis dahin wie immer"); double danach = ge.LawinenJeTag(f, tag, 12); Ist.Wahr(danach < vorher / 50, $"danach ist er ruhig (vorher {vorher}, danach {danach})");
+        // Mit neuem Schnee kommt die Gefahr wieder, aber nie mehr als ohne den Abgang
+        var frisch = BewegungHilfe.Unterwegs(Ort.Eiger, 1966).Gefahren; bool wieder = false;
+        for (int d = 1; d < 60; d++) { double a = ge.LawinenJeTag(f, tag.AddDays(d), 12), b = frisch.LawinenJeTag(f, tag.AddDays(d), 12); Ist.Wahr(a <= b + 1e-15, "nie gefährlicher als ohne Abgang"); wieder |= a > danach * 5; }
+        Ist.Wahr(wieder, "mit neuem Schnee kommt sie wieder");
+        // Trifft einen eine Lawine von oben, ist danach der Hang leer, aus dem sie kam
+        int unten = Feld(g, i => g.LawinenHang[i] == 0 && g.Lawinen[0][i] > 0 && i % 50 == 0 && ge.Haenge.Ueber(i).Any(h => ge.Haenge.Trifft(h, i, Lawinenstufe.Ruhig))); uint woher = ge.Hang(unten, tag, 12); Ist.Wahr(woher != 0, "ein Hang darüber war es"); Ist.Gleich(woher, ge.Hang(unten, tag, 12.4), "in derselben Stunde immer derselbe");
+    }
+
+    [Pruefung]
+    public static void K8_Die_Bahn_passt_zur_Karte()
+    {
+        // In der Karte steht je Feld nur die Zahl der Hänge. Die nachgerechneten Bahnen müssen dazu passen
+        foreach (string gegend in new[] { Ort.Eiger, Ort.Yosemite })
+        {
+            var u = BewegungHilfe.Unterwegs(gegend, 1966); var g = u.Rechnung.G; var h = u.Gefahren.Haenge; var w = new Zufall("bahn"); int da = 0, gefunden = 0; double summe = 0, karte = 0;
+            for (int i = 0; i < 400000 && da < 300; i++)
+            {
+                int f = (int)w.RandInt(0, g.N - 1); if (g.Lawinen[3][f] == 0 || g.LawinenHang[f] != 0) continue;
+                da++; var l = h.Ueber(f).Where(x => h.Trifft(x, f, Lawinenstufe.SehrGross)).ToArray(); if (l.Length > 0) gefunden++; summe += l.Length; karte += g.Lawinen[3][f];
+            }
+            Console.WriteLine($"       {gegend}: {da} Felder unter Hängen, bei {gefunden / (double)Math.Max(1, da):0%} ein Hang gefunden, im Schnitt {summe / Math.Max(1, da):0.0}, laut Karte {karte / Math.Max(1, da):0.0}");
+            if (da > 100) Ist.Wahr(gefunden > da * .8, "fast überall findet sich der Hang");
+        }
+    }
+
+    private static Lagerbuch Lager(Unterwegs u) { var b = new Lagerbuch(u.Welt, new Lagerregeln(JahrTests.Daten["lager"]), .04); u.Lager = () => b; return b; }
+
+    [Pruefung("gegend")]
+    public static void B8_Die_Lawine_reisst_das_Lager_mit()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var buch = Lager(u); var (hang, f, tag) = VollerHang(u); var st = An(g, f, 280, 0); var w = new Zufall("lager");
+        var hier = buch.Baue(f, 1, tag.AddDays(-2), 2); int daneben = Feld(g, i => g.LawinenHang[i] == hang && i != f), fern = Feld(g, i => g.Lawinen[3][i] == 0 && g.Serac[i] == 0); var auch = buch.Baue(daneben, 2, tag.AddDays(-2), 1); var weit = buch.Baue(fern, 3, tag.AddDays(-2), 1); u.Fixseile.Lege(An(g, daneben), tag.AddDays(-1));
+        bool abgegangen = false;
+        for (int i = 0; i < 200000 && !abgegangen; i++) { var leute = Zwei(5, u.Welt.Jahr); var e = u.Versuche(leute, st, new Vorgehen(), tag, 10, w); Ist.Wahr(e.Ausgang != Ausgang.NichtMoeglich, "sie gehen dort"); abgegangen = e.Stuecke.Any(s => s.Unfaelle.Any(x => x.Ursache == Unfallursache.Lawine)); if (!abgegangen) Ist.Wahr(!hier.Weg, "ohne Lawine steht es"); }
+        Ist.Wahr(abgegangen, "sie lösen eine aus"); Ist.Wahr(hier.Weg, "das Lager am selben Platz ist weg"); Ist.Wahr(auch.Weg, "und das im selben Hang auch"); Ist.Gleich(0, u.Fixseile.Anzahl, "samt den Seilen"); Ist.Wahr(!weit.Weg, "eins woanders steht noch");
+        // Der Rechenkern verbindet beides von selbst
+        using var kern = new Spielkern(Ort.Wurzel(), 5); kern.Starte(); kern.Betrete(Ort.Yosemite); kern.BaueWelt(1975); Ist.Wahr(ReferenceEquals(kern.Unterwegs.Lager!(), kern.Lagerbuch), "im Spiel hängt es zusammen");
+    }
+
+    [Pruefung("gegend")]
+    public static void K7_Lager_ohne_Leute_trifft_es_auch()
+    {
+        // Lager unter Seracs und in Lawinenbahnen, niemand da. Einen Winter lang Tag für Tag, und noch einmal in Stücken
+        (Unterwegs U, Lagerbuch B, List<Bergereignis> E) Winter(double[] teile)
+        {
+            var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var b = Lager(u); var tag = new DateOnly(1966, 1, 1);
+            foreach (int f in Enumerable.Range(0, g.N).OrderByDescending(i => g.Serac[i]).Take(25).Concat(Enumerable.Range(0, g.N).OrderByDescending(i => g.Lawinen[1][i]).Take(25))) { b.Baue(f, 1, tag, 1); u.Fixseile.Lege(An(g, f), tag); }
+            for (int i = 0; i < 40; i++) b.Baue(Feld(g, x => x > i * 1000 && g.Serac[x] == 0 && g.Lawinen[3][x] == 0 && g.Stein[x] == 0 && g.WechteMittel[x] == 0 && g.WechteGross[x] == 0), 2, tag, 1);
+            var e = new List<Bergereignis>(); for (int d = 0; d < 90; d++) { double ab = 0; foreach (double h in teile) { e.AddRange(u.AmBerg(tag.AddDays(d), ab, h)); ab += h; } } return (u, b, e);
+        }
+        var a = Winter(new[] { 24.0 }); var c = Winter(new[] { 5.3, 2.7, 9, 7 }); int weg = a.B.Alle.Count(l => l.Weg);
+        Console.WriteLine($"       {weg} von 50 gefährdeten Lagern weg, {a.E.Count} Ereignisse: {string.Join(", ", a.E.GroupBy(x => x.Was).Select(x => $"{x.Key} {x.Count()}"))}"); Ist.Wahr(weg > 5, "es trifft auch leere Lager"); Ist.Wahr(a.B.Alle.Where(l => l.Besitzer == 2).All(l => !l.Weg), "wo nichts herunterkommt, passiert nichts"); Ist.Wahr(a.E.Sum(x => x.Seile) > 5, "und ihre Fixseile");
+        Ist.Folge(a.E.Select(x => (x.Tag, Math.Round(x.Uhr, 6), x.Feld, x.Was, x.Seile, x.Lager.Count)).ToArray(), c.E.Select(x => (x.Tag, Math.Round(x.Uhr, 6), x.Feld, x.Was, x.Seile, x.Lager.Count)).ToArray(), "egal, wie man den Tag aufteilt");
+        // Wer zur selben Zeit dort ist, erlebt dasselbe
+        var eis = a.E.First(x => x.Was == Einschlag.Serac); var v = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var buch = Lager(v); var lager = buch.Baue(eis.Feld, 1, eis.Tag.AddDays(-1), 1); var r = v.Warte(Zwei(5, v.Welt.Jahr), eis.Feld, eis.Tag, eis.Uhr - .4, .8, new Zufall(3));
+        Ist.Wahr(r.Stuecke.SelectMany(s => s.Unfaelle).Any(x => x.Ursache == Unfallursache.Eisschlag && Math.Abs(x.Stunde - .4) < 1e-6), "derselbe Eisschlag trifft auch die Leute"); Ist.Wahr(lager.Weg, "und das Lager, in dem sie sitzen");
+    }
+
+    [Pruefung("gegend")]
+    public static void K12_Fixseile_reissen_im_Steinschlag_und_liegen_unter_Schnee()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var tag = new DateOnly(1966, 6, 1); int f = Enumerable.Range(0, g.N).OrderByDescending(i => g.Lawinen[3][i] == 0 && g.Serac[i] == 0 ? g.Stein[i] : 0).First(); var st = An(g, f, 100); int gelegt = u.Fixseile.Lege(st, tag), steine = 0;
+        for (int d = 0; d < 400 && u.Fixseile.Anzahl > 0; d++) steine += u.AmBerg(tag.AddDays(d), 0, 24).Count(x => x.Was == Einschlag.Stein && x.Seile == 1);
+        Ist.Gleich(gelegt, steine, "jeder Treffer reißt ein Stück ab"); Ist.Wahr(!u.Fixseile.Liegt(st), "danach hängt dort keins mehr");
+        // Viel Neuschnee begräbt sie. Wer als Erster kommt, gräbt sie aus, danach geht es wie vorher, auch nach dem Laden
+        var (_, hf, voll) = VollerHang(u, 45); int firn = Feld(g, i => u.Rechnung.IstFirn(i) && Math.Max(g.Fels[i], g.Eis[i]) == 3 && u.Rechnung.V.Schnee(voll, 10).Cm(i) >= 35); var hang = An(g, firn); var leute = Zwei(7, u.Welt.Jahr); var am = new Vorgehen { AmFixseil = true }; var w = new Zufall("graben");
+        u.Fixseile.Lege(hang, voll.AddDays(-20)); double unter = u.Plane(leute, hang, am, voll, 10).Stunden; u.Fixseile.Lege(hang, voll); double frei = u.Plane(leute, hang, am, voll, 10).Stunden; Nahe(frei * (1 + 1.8 * .5), unter, 1e-9, "Ausgraben dauert halb so lang wie neu legen");
+        u.Fixseile.Lege(hang, voll.AddDays(-20)); while (u.Versuche(leute, hang, am, voll, 10, w).Ausgang != Ausgang.Geschafft) leute = Zwei(7, u.Welt.Jahr); Nahe(frei, u.Plane(leute, hang, am, voll, 15).Stunden, frei * .3, "ausgegraben");
+        var neu = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); neu.Fixseile.Laden((JsonObject)JsonNode.Parse(u.Fixseile.Speichern().ToJsonString())!); Nahe(u.Plane(leute, hang, am, voll, 15).Stunden, neu.Plane(leute, hang, am, voll, 15).Stunden, 1e-9, "auch nach dem Laden");
+        // Ältere Spielstände ohne diese Angabe
+        var alt = (JsonObject)JsonNode.Parse(u.Fixseile.Speichern().ToJsonString())!; foreach (var x in alt["stuecke"]!.AsArray()) x!.AsArray().RemoveAt(6); neu.Fixseile.Laden(alt); Ist.Gleich(u.Fixseile.Anzahl, neu.Fixseile.Anzahl, "alte Stände");
+    }
 }

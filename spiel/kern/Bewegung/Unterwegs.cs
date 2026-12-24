@@ -179,7 +179,9 @@ public sealed partial class Unterwegs
             p[i] = new Kletterplan(leute[i], false, false, new Punktstand(10, st.FeldVon, double.NaN, double.NaN), 1, 0, 1 - haelt, Fixseile.Riss(leute[i], st.FeldVon, Sicherung, Rechnung, tag, uhr), false, last[i]);
             t = Math.Max(t, Rechnung.FixseilStunden(leute[i], st, tag, uhr, wie.Abwaerts, last[i]));
         }
-        return new Versuchsplan(Hindernis.Keins, t, p, 0);
+        // Viel Neuschnee begräbt sie, dann muss man sie erst ausgraben
+        double begraben = stuecke.Count == 0 ? 0 : stuecke.Count(s => Fixseile.Begraben(s, tag, uhr)) / (double)stuecke.Count;
+        return new Versuchsplan(Hindernis.Keins, t * (1 + begraben * _r.Fixseil.LegenMal * _r.Fixseil.AusgrabenMal), p, 0);
     }
 
     /// <summary>Die schlechteste Spur auf den Feldern der Stelle, auf denen Schnee liegt.</summary>
