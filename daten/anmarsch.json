@@ -2281,7 +2281,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Dugtu",
+    "hoehe_m": 3200,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 163,
@@ -2318,7 +2324,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Llamac",
+    "hoehe_m": 3300,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 164,
@@ -2343,7 +2356,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Brisco",
+    "hoehe_m": 820,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 165,
@@ -2368,7 +2387,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Katran",
+    "hoehe_m": 2000,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 166,
@@ -2399,7 +2424,14 @@
      "ziel": "Landung auf dem Gletscher",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 20,
+    "name": "McCarthy",
+    "hoehe_m": 430,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 166,
@@ -2430,7 +2462,13 @@
      "ziel": "Landung auf dem Gletscher",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 8,
+    "name": "Yakutat",
+    "hoehe_m": 10,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 167,
@@ -2479,7 +2517,14 @@
      "beleg": "Straße belegt, Tage geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Hushe",
+    "hoehe_m": 3180,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/Hushe"
+   }
   },
   {
    "massiv": 168,
@@ -2528,7 +2573,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Askole",
+    "hoehe_m": 3040,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/Askole"
+   }
   },
   {
    "massiv": 169,
@@ -2546,7 +2598,15 @@
      "ziel": "Landung auf dem Gletscher",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "Antarktis, unbewohnt"
+   }
   },
   {
    "massiv": 170,
@@ -2577,7 +2637,14 @@
      "ziel": "Landung auf einem See",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Pangnirtung",
+    "hoehe_m": 10,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 171,
@@ -2602,7 +2669,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Marangu",
+    "hoehe_m": 1870,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 172,
@@ -2627,7 +2701,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "unbewohnte Fjorde"
+   }
   },
   {
    "massiv": 173,
@@ -2664,7 +2746,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Paraitepui",
+    "hoehe_m": 1300,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 174,
@@ -2689,7 +2778,13 @@
      "beleg": "Straße belegt, Tage geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Nyalam",
+    "hoehe_m": 3750,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 174,
@@ -2714,7 +2809,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Nyalam",
+    "hoehe_m": 3750,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 176,
@@ -2745,7 +2847,13 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Ugimba",
+    "hoehe_m": 2000,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 178,
@@ -2776,7 +2884,15 @@
      "ziel": "Landung auf dem Glacier Lake",
      "gehtage": 1
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "unbewohnte Wildnis"
+   }
   },
   {
    "massiv": 179,
@@ -2813,7 +2929,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Shagrom",
+    "hoehe_m": 2400,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 179,
@@ -2838,7 +2961,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Qazi Deh",
+    "hoehe_m": 2600,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 179,
@@ -2875,7 +3005,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Zundrangram",
+    "hoehe_m": 2700,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 180,
@@ -2900,7 +3037,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "oberstes Dorf im Tal (Name offen)",
+    "hoehe_m": 2800,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 181,
@@ -2937,7 +3080,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "unbewohnte Hochwüste"
+   }
   },
   {
    "massiv": 182,
@@ -2986,7 +3137,14 @@
      "beleg": "belegt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Hispar",
+    "hoehe_m": 3000,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 183,
@@ -3017,7 +3175,13 @@
      "ziel": "Landung auf See oder Gletscher",
      "gehtage": 1
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 6,
+    "name": "Tatla Lake",
+    "hoehe_m": 900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 186,
@@ -3054,7 +3218,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 7,
+    "name": "Warshi",
+    "hoehe_m": 3300,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 187,
@@ -3079,7 +3249,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "El Chaltén",
+    "hoehe_m": 400,
+    "herkunft": "geschätzt",
+    "hinweis": "vor 1985 nur Estancias, 5 Tage"
+   }
   },
   {
    "massiv": 188,
@@ -3104,7 +3281,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Pinedale",
+    "hoehe_m": 2200,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 189,
@@ -3141,7 +3324,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Atholi",
+    "hoehe_m": 2100,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 190,
@@ -3202,7 +3391,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Beding",
+    "hoehe_m": 3690,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 191,
@@ -3227,7 +3422,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Nyakalengija",
+    "hoehe_m": 1600,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 192,
@@ -3276,7 +3477,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Tipling",
+    "hoehe_m": 2100,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 193,
@@ -3301,7 +3508,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "unbewohntes Grenzgebiet"
+   }
   },
   {
    "massiv": 194,
@@ -3332,7 +3547,14 @@
      "ziel": "Landung auf dem Fjord",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Clyde River",
+    "hoehe_m": 10,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 195,
@@ -3357,7 +3579,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Soe (Soi Yaksa)",
+    "hoehe_m": 3900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 195,
@@ -3382,7 +3610,13 @@
      "beleg": "belegt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 6,
+    "name": "Dur",
+    "hoehe_m": 2900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 196,
@@ -3407,7 +3641,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 0,
+    "name": "Nanortalik",
+    "hoehe_m": 10,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json",
+    "hinweis": "nur mit dem Boot"
+   }
   },
   {
    "massiv": 197,
@@ -3438,7 +3680,14 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Altyn Masar",
+    "hoehe_m": 2300,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 201,
@@ -3463,7 +3712,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Subashi am Karakul-See",
+    "hoehe_m": 3650,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 202,
@@ -3500,7 +3755,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Puerto Murta",
+    "hoehe_m": 200,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 203,
@@ -3525,7 +3787,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Tjungur",
+    "hoehe_m": 850,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 207,
@@ -3550,7 +3819,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Javshangoz",
+    "hoehe_m": 3500,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 209,
@@ -3587,7 +3863,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Ghusa",
+    "hoehe_m": 1900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 209,
@@ -3618,7 +3900,13 @@
      "ziel": "Chainpur in Bajhang",
      "gehtage": 7
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Dhuli",
+    "hoehe_m": 2200,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 211,
@@ -3643,7 +3931,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Yubeng",
+    "hoehe_m": 3050,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 214,
@@ -3680,7 +3974,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Goma",
+    "hoehe_m": 3400,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/Goma,_Gilgit-Baltistan"
+   }
   },
   {
    "massiv": 215,
@@ -3705,7 +4006,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Sary-Mogol",
+    "hoehe_m": 2950,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 217,
@@ -3730,7 +4037,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "oberstes Dorf im Wantsch-Tal",
+    "hoehe_m": 2300,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 220,
@@ -3755,7 +4069,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Darchen",
+    "hoehe_m": 4575,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 221,
@@ -3791,7 +4112,14 @@
      "ziel": "Ghunsa",
      "gehtage": 4
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Ghunsa",
+    "hoehe_m": 3595,
+    "herkunft": "abgeleitet",
+    "quelle": "https://himalayanquests.com/?p=5350"
+   }
   },
   {
    "massiv": 233,
@@ -3816,7 +4144,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "oberstes Dorf im Baliem-Gebiet",
+    "hoehe_m": 2300,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 234,
