@@ -8,6 +8,8 @@ Weitermachen: neue Routen in `el_capitan_ergaenzung.py` mit R() oder F() anhäng
 Die Prüfung meldet 38 alte Fehler an den früheren Einträgen, neue dürfen nicht dazukommen.
 Der Girdle Traverse ist eine Querung und gehört nicht dazu.
 
+Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen in `gesucht`, bei den letzten zehn (Flight of the Albatross bis The Shortest Straw) fehlen sie noch. Bitte nachtragen.
+
 | Nr | Route | Grad | Erstbegeher, Datum | Hinweis |
 |---|---|---|---|---|
 | 14 | Bermuda Dunes | 5.11c A4+ | Schneider, Barbella, 1984 | climbing-history.org/climb/6548/bermuda-dunes, nur Name und Grad gelesen |
