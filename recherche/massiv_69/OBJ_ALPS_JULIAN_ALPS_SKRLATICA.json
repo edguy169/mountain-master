@@ -1,0 +1,1182 @@
+{
+ "ziel": "OBJ_ALPS_JULIAN_ALPS_SKRLATICA",
+ "name": "Škrlatica",
+ "hoehe": 2740,
+ "lat": 46.43281,
+ "lon": 13.82096,
+ "gestein": [
+  {
+   "was": "Nordwestwand",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://www.slovenskestene.si/smer/skalaski-steber/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Aljažev dom v Vratih",
+   "lat": 46.41358,
+   "lon": 13.84812,
+   "z": 1015,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+  },
+  {
+   "art": "lager",
+   "name": "Bivak IV na Rušju",
+   "lat": 46.4205,
+   "lon": 13.833,
+   "z": 1980,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+  },
+  {
+   "art": "lager",
+   "name": "Bivak I v Veliki Dnini",
+   "lat": 46.4384,
+   "lon": 13.81928,
+   "z": 2140,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Rdeča škrbina",
+   "lat": 46.42684,
+   "lon": 13.81249,
+   "z": 2521,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SKRLATICA_VRATA_VALLEY_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Von Vrata über die Südseite (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Julius Kugy, Andrej Komac, Matija Kravanja",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bivak IV na Rušju",
+     "lat": 46.4205,
+     "lon": 13.833,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prednji Dolek",
+     "lat": 46.42321,
+     "lon": 13.82595,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zadnji Dolek",
+     "lat": 46.42898,
+     "lon": 13.81758,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat der Škrlatica",
+     "lat": 46.4313,
+     "lon": 13.82,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Vrata zum Biwak",
+     "von_z": 1015,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Grashänge ins Prednji Dolek",
+     "von_z": 1980,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Steil ins Zadnji Dolek",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Gesicherte Südwand",
+     "von_z": 2300,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Ausgesetzter Südgrat",
+     "von_z": 2550,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/skrlatica/",
+    "https://gore-ljudje.net/novosti/skrlatica-2/",
+    "https://www.delo.si/novice/slovenija/skrlatica-srebrna-med-vrhovi-zlata-v-oceh-gornikov"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.delo.si/novice/slovenija/skrlatica-srebrna-med-vrhovi-zlata-v-oceh-gornikov (prvi vzpon čez južno steno)",
+    "Seite geöffnet: https://gore-ljudje.net/novosti/skrlatica/ (Iz Vrat mimo Bivaka IV)",
+    "Suchtreffer gelesen: https://gore-ljudje.net/novosti/skrlatica-2/ (prvi pristop 1880)",
+    "Škrlatica pristop iz Vrat mimo Bivaka IV, južni greben, severna stena smeri prvi plezalci"
+   ],
+   "offen": "Erstbesteigung im August 1880 über die Südwand. Der genaue Weg von damals ist nicht beschrieben, Linie nach dem heutigen Weg geschätzt."
+  },
+  {
+   "id": "ROUTE_SKRLATICA_SOUTH_RIDGE_SECURED_ROUTE",
+   "name": "Gesicherter Südgrat, Zugang über Kriška stena",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoller gesicherter Steig",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Krnica",
+     "lat": 46.44,
+     "lon": 13.786,
+     "z": 1112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Kriška stena",
+     "lat": 46.428,
+     "lon": 13.802,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rdeča škrbina",
+     "lat": 46.42684,
+     "lon": 13.81249,
+     "z": 2521,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zadnji Dolek",
+     "lat": 46.42898,
+     "lon": 13.81758,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat der Škrlatica",
+     "lat": 46.4313,
+     "lon": 13.82,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gesicherte Kriška stena",
+     "von_z": 1112,
+     "bis_z": 2290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Über die Kriški podi zur Scharte",
+     "von_z": 2290,
+     "bis_z": 2521,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Schutt runter ins Zadnji Dolek",
+     "von_z": 2521,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Gesicherte Südwand",
+     "von_z": 2300,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Ausgesetzter Südgrat",
+     "von_z": 2550,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/skrlatica/",
+    "https://www.lepote-slovenije.si/skrlatica/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://gore-ljudje.net/novosti/skrlatica/ (Zugang über Kriška stena und gesicherter Südgrat)",
+    "Suchtreffer gelesen: https://www.lepote-slovenije.si/skrlatica/ (južna stena in jugovzhodni greben)",
+    "Škrlatica pristop iz Vrat mimo Bivaka IV, južni greben, severna stena smeri prvi plezalci"
+   ],
+   "offen": "Einziger markierter Weg zum Gipfel, hier mit dem nördlichen Zugang über die Kriška stena, mit einem Stück runter ins Zadnji Dolek. Jahr nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKRLATICA_KUGY_NORDWAND",
+   "name": "Nordwestwand: Kugyjeva smer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1896,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Julius Kugy, Andrej Komac, Janez Kvrh",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivak I v Veliki Dnini",
+     "lat": 46.4384,
+     "lon": 13.81928,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rinnenrippe am Einstieg",
+     "lat": 46.436,
+     "lon": 13.8205,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große flache Plattform",
+     "lat": 46.4348,
+     "lon": 13.821,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gegen den Nordgrat",
+     "lat": 46.4338,
+     "lon": 13.8213,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll unter die Wand",
+     "von_z": 2140,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/kugyjeva-smer-2/"
+    },
+    {
+     "name": "Rippe und glatte Platten",
+     "von_z": 2200,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/kugyjeva-smer-2/"
+    },
+    {
+     "name": "Flache Platten und Bänder",
+     "von_z": 2400,
+     "bis_z": 2620,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/kugyjeva-smer-2/"
+    },
+    {
+     "name": "Steilerer Ausstieg",
+     "von_z": 2620,
+     "bis_z": 2740,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/kugyjeva-smer-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/kugyjeva-smer-2/",
+    "https://www.delo.si/novice/slovenija/skrlatica-srebrna-med-vrhovi-zlata-v-oceh-gornikov"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.slovenskestene.si/smer/kugyjeva-smer-2/ (Kugyjeva smer)",
+    "Suchtreffer gelesen: https://www.delo.si/novice/slovenija/skrlatica-srebrna-med-vrhovi-zlata-v-oceh-gornikov (1896 čez severno steno)",
+    "Škrlatica pristop iz Vrat mimo Bivaka IV, južni greben, severna stena smeri prvi plezalci"
+   ],
+   "offen": "500 Meter, am 13. Juli 1896. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKRLATICA_SKALASKI_STEBER",
+   "name": "Nordwestwand: Skalaški steber",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pavla Jesih, Jože Lipovec",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V-/IV",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivak I v Veliki Dnini",
+     "lat": 46.4384,
+     "lon": 13.81928,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Große Schuttmulde",
+     "lat": 46.4343,
+     "lon": 13.8192,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Skalaški-Pfeilers",
+     "lat": 46.4339,
+     "lon": 13.8196,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Skalaški-Pfeilers",
+     "lat": 46.4332,
+     "lon": 13.8202,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Wandstufe zur Mulde",
+     "von_z": 2140,
+     "bis_z": 2230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skalaski-steber/"
+    },
+    {
+     "name": "Schuttrampe nach rechts",
+     "von_z": 2230,
+     "bis_z": 2330,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skalaski-steber/"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 2330,
+     "bis_z": 2650,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skalaski-steber/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2650,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/skalaski-steber/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/skalaski-steber/",
+    "https://gore-ljudje.net/novosti/pavla-jesih-1901-1976/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.slovenskestene.si/smer/skalaski-steber/ (Skalaški steber)",
+    "Suchtreffer gelesen: https://gore-ljudje.net/novosti/pavla-jesih-1901-1976/ (Skalaški steber 1931)",
+    "Škrlatica severozahodna stena Skalaški steber, Desni raz, Brojan-Dimnik smer prvi plezalci leto slovenskestene"
+   ],
+   "offen": "496 Meter, am 8. Juli 1931. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKRLATICA_DESNI_RAZ",
+   "name": "Nordwestwand: Desni raz (rechter Grat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Sandi Wisiak, Uroš Župančič",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV bis V-",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivak I v Veliki Dnini",
+     "lat": 46.4384,
+     "lon": 13.81928,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des rechten Grats",
+     "lat": 46.4352,
+     "lon": 13.8185,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des rechten Grats",
+     "lat": 46.434,
+     "lon": 13.8193,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll unter die Wand",
+     "von_z": 2140,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/desni-raz/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2200,
+     "bis_z": 2480,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/desni-raz/"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 2480,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/desni-raz/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/desni-raz/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.slovenskestene.si/smer/desni-raz/ (Desni raz)",
+    "Škrlatica severozahodna stena Skalaški steber, Desni raz, Brojan-Dimnik smer prvi plezalci leto slovenskestene",
+    "Škrlatica pristop iz Vrat mimo Bivaka IV, južni greben, severna stena smeri prvi plezalci"
+   ],
+   "offen": "700 Meter, am 14. August 1932. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKRLATICA_BROJAN_DIMNIK",
+   "name": "Nordwestwand: Brojan-Dimnik",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Janez Brojan, Maks Dimnik",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV / V+, VI",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivak I v Veliki Dnini",
+     "lat": 46.4384,
+     "lon": 13.81928,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Einstieg der Brojan-Dimnik",
+     "lat": 46.4354,
+     "lon": 13.8197,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des ersten Turms",
+     "lat": 46.4342,
+     "lon": 13.8201,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem rechten Grat",
+     "lat": 46.4335,
+     "lon": 13.8199,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll unter die Wand",
+     "von_z": 2140,
+     "bis_z": 2210,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-brojan-dimnik/"
+    },
+    {
+     "name": "Kamin und Plattenquerung",
+     "von_z": 2210,
+     "bis_z": 2470,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-brojan-dimnik/"
+    },
+    {
+     "name": "Platten zum rechten Grat",
+     "von_z": 2470,
+     "bis_z": 2600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-brojan-dimnik/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2600,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.slovenskestene.si/smer/smer-brojan-dimnik/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.slovenskestene.si/smer/smer-brojan-dimnik/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://www.slovenskestene.si/smer/smer-brojan-dimnik/ (Brojan-Dimnik)",
+    "Škrlatica severozahodna stena Skalaški steber, Desni raz, Brojan-Dimnik smer prvi plezalci leto slovenskestene",
+    "Škrlatica pristop iz Vrat mimo Bivaka IV, južni greben, severna stena smeri prvi plezalci"
+   ],
+   "offen": "550 Meter, am 7. Juli 1938. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_SKRLATICA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg aus der Vrata",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr anspruchsvoll, gesichert",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bivak IV na Rušju",
+     "lat": 46.4205,
+     "lon": 13.833,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prednji Dolek",
+     "lat": 46.42321,
+     "lon": 13.82595,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zadnji Dolek",
+     "lat": 46.42898,
+     "lon": 13.81758,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat der Škrlatica",
+     "lat": 46.4313,
+     "lon": 13.82,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Vrata zum Biwak",
+     "von_z": 1015,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Grashänge ins Prednji Dolek",
+     "von_z": 1980,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Steil ins Zadnji Dolek",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Gesicherte Südwand",
+     "von_z": 2300,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Ausgesetzter Südgrat",
+     "von_z": 2550,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/skrlatica/"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Südweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_SKRLATICA_VRATA_VALLEY_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SKRLATICA_ABSTIEG",
+   "name": "Abstieg in die Vrata",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Aljažev dom v Vratih",
+     "lat": 46.41358,
+     "lon": 13.84812,
+     "z": 1015,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bivak IV na Rušju",
+     "lat": 46.4205,
+     "lon": 13.833,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prednji Dolek",
+     "lat": 46.42321,
+     "lon": 13.82595,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zadnji Dolek",
+     "lat": 46.42898,
+     "lon": 13.81758,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat der Škrlatica",
+     "lat": 46.4313,
+     "lon": 13.82,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Škrlatica",
+     "lat": 46.43281,
+     "lon": 13.82096,
+     "z": 2740,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Vrata zum Biwak",
+     "von_z": 1015,
+     "bis_z": 1980,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Grashänge ins Prednji Dolek",
+     "von_z": 1980,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Steil ins Zadnji Dolek",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Gesicherte Südwand",
+     "von_z": 2300,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    },
+    {
+     "name": "Ausgesetzter Südgrat",
+     "von_z": 2550,
+     "bis_z": 2740,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/skrlatica/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/skrlatica/"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_SKRLATICA_VRATA_VALLEY_SOUTH_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
