@@ -349,7 +349,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 2.5 Siachen Muztagh, Rimo I, 357 km²
 - [ ] 145.1 Kishtwar, 1355 km²
 - [ ] 144.1 Kashmir Himalaya, Nun, 170 km²
-- [ ] 251.1 Kongur Shan, Muztagh Ata, 113 km²
+- [x] 251.1 Kongur Shan, Muztagh Ata, 113 km²
 - [ ] 250.1 Kongur Tagh, 221 km²
 - [ ] 139.1 Himachal Himalaya, Indrasan, 141 km²
 - [ ] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²

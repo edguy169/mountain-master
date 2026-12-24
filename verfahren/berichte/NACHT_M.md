@@ -6,6 +6,7 @@ Eine Zeile je Karte, laufend ergänzt.
 |---|---|---|---|---|---|---|---|
 | 207.1 Panmah Muztagh | 178 km² (Liste 219) | 89.300 | 26, 10 | 21,7 | ja, ja | 19 von 163 über 300 m, 10 über 1 km, größte 3,1 km (Basislager am Choktoi-Gletscher) | NASA misst 58 %, die Nordwände von Ogre und Latok kaum. Gestein Granit. Lager am Choktoi auf dem Eis am Südrand. Südostpfeiler am Latok III geschätzt |
 | 138.1 Batura Muztagh | 778 km² (Liste 361) | 353.979 | 12, 9 | 51,0 | ja, ja | alle 12 Linien neu gelegt, größte 2,3 km (Ultar Sar stand auf dem Bojohagur Duanasir), Passu Sar 0,5 km | NASA misst nur 11 %, westlich des Batura Sar. Grenze von Hand bis in die Täler. Copernicus am Passu Sar 100 m zu hoch, gesenkt. Granit. Linien von 1959 und 2022 geschätzt |
+| 251.1 Kongur Shan, Muztagh Ata | 257 km² (Liste 113) | 66.363 | 6, 2 | 14,5 | ja, ja | 7 Punkte vom Programm gesetzt, im Mittel 227 m, Gipfel 290 m gerückt | Linien vom Programm gelegt, geschätzt. Südgrat 2005 von Hand angesehen, kommt über das Becken südlich des Gipfels. Karte größer als die Liste (Westhänge bis ins Tal). Gneis |
 
 ## Funde im Programm
 
