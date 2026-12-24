@@ -911,7 +911,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 118.1 Cordillera Real, Huayna Potosí (3 Ziele, 7 Einträge)
 
-- [ ] Huayna Potosí (6088 m), 3, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_HUAYNA_POTOSI.json`
+- [x] Huayna Potosí (6088 m), 3, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_HUAYNA_POTOSI.json`
 - [ ] Cabeza del Cóndor (5648 m), 2, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_CABEZA_DEL_CONDOR.json`
 - [ ] Pequeño Alpamayo (5370 m), 2, `recherche/massiv_97/OBJ_ANDES_CORDILLERA_REAL_PEQUENO_ALPAMAYO.json`
 
