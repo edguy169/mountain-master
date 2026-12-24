@@ -75,9 +75,9 @@
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
    "grad_original": "I, versichert",
-   "grad_uiaa": "I",
-   "wert_fels": 2,
-   "wert_eis": 2,
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -93,20 +93,34 @@
      "lat": 46.9828,
      "lon": 11.2,
      "z": 2762,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kar unter dem Gamsspitzl",
+     "lat": 46.9795,
+     "lon": 11.198,
+     "z": 2720,
      "genau": "geschätzt"
     },
     {
-     "name": "Grube unter dem Gamsspitzl",
-     "lat": 46.979,
-     "lon": 11.1975,
-     "z": 2830,
+     "name": "Gletschereinstieg am Nordostgrat",
+     "lat": 46.9748,
+     "lon": 11.1965,
+     "z": 3160,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostgrat",
-     "lat": 46.9735,
-     "lon": 11.1945,
-     "z": 3150,
+     "name": "Gratrücken über dem Gletscher",
+     "lat": 46.973,
+     "lon": 11.1938,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ruine Zollhäusl",
+     "lat": 46.9712,
+     "lon": 11.1915,
+     "z": 3370,
      "genau": "geschätzt"
     },
     {
@@ -114,86 +128,118 @@
      "lat": 46.97065,
      "lon": 11.19012,
      "z": 3418,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig zur Seescharte",
+     "name": "Serpentinen und Blockfelder zur Scharte",
      "von_z": 2278,
      "bis_z": 2762,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
     },
     {
-     "name": "Blockwerk unter dem Gamsspitzl",
+     "name": "Am Sebelsee vorbei kurz hinab ins Kar",
      "von_z": 2762,
-     "bis_z": 2830,
+     "bis_z": 2720,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
+    },
+    {
+     "name": "Blockrippe mit Stufen und Seilen",
+     "von_z": 2720,
+     "bis_z": 3160,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
     },
     {
      "name": "Kleiner Gletscher und Rücken",
-     "von_z": 2830,
-     "bis_z": 3150,
+     "von_z": 3160,
+     "bis_z": 3340,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.bergwelten.com/touren/wilder-freiger-ueber-nuernberger-huette"
     },
     {
-     "name": "Gratkletterei mit Stufen",
-     "von_z": 3150,
+     "name": "Firnfeld zum alten Zollhaus",
+     "von_z": 3340,
+     "bis_z": 3370,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/touren/wilder-freiger-ueber-nuernberger-huette"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat mit Sicherungen",
+     "von_z": 3370,
      "bis_z": 3418,
      "baustein": "Felsgrat",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf",
+    "https://www.bergwelten.com/touren/wilder-freiger-ueber-nuernberger-huette",
     "https://de.wikipedia.org/wiki/Wilder_Freiger",
     "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/",
     "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Höhen und Lage der Punkte zwischen Scharte und Gipfel teils geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Wilder Freiger Erstbesteigung Anstiege Nordostgrat Südgrat Nordwand Nürnberger Hütte Becherhaus Kletterrouten Erstbegeher",
-    "Wilder Freiger Nordwand Erstbegehung OR Nordostgrat OR Ostwand Eiswand Route Jahr Stubaier Alpen Skihochtour",
-    "Wilder Freiger Gestein Glimmerschiefer Gneis Geologie Stubaier Hauptkamm"
+    "Wilder Freiger Nürnberger Hütte Seescharte Lübecker Weg Aufstieg Beschreibung Höhen Firnfeld Südostgrat"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -209,8 +255,8 @@
    "frei_bis_1962": null,
    "grad_original": "I, versichert",
    "grad_uiaa": "I",
-   "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_fels": 1,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -226,20 +272,34 @@
      "lat": 46.9828,
      "lon": 11.2,
      "z": 2762,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kar unter dem Gamsspitzl",
+     "lat": 46.9795,
+     "lon": 11.198,
+     "z": 2720,
      "genau": "geschätzt"
     },
     {
-     "name": "Grube unter dem Gamsspitzl",
-     "lat": 46.979,
-     "lon": 11.1975,
-     "z": 2830,
+     "name": "Gletschereinstieg am Nordostgrat",
+     "lat": 46.9748,
+     "lon": 11.1965,
+     "z": 3160,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostgrat",
-     "lat": 46.9735,
-     "lon": 11.1945,
-     "z": 3150,
+     "name": "Gratrücken über dem Gletscher",
+     "lat": 46.973,
+     "lon": 11.1938,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ruine Zollhäusl",
+     "lat": 46.9712,
+     "lon": 11.1915,
+     "z": 3370,
      "genau": "geschätzt"
     },
     {
@@ -247,85 +307,118 @@
      "lat": 46.97065,
      "lon": 11.19012,
      "z": 3418,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig zur Seescharte",
+     "name": "Serpentinen und Blockfelder zur Scharte",
      "von_z": 2278,
      "bis_z": 2762,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
     },
     {
-     "name": "Blockwerk unter dem Gamsspitzl",
+     "name": "Am Sebelsee vorbei kurz hinab ins Kar",
      "von_z": 2762,
-     "bis_z": 2830,
+     "bis_z": 2720,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
+    },
+    {
+     "name": "Blockrippe mit Stufen und Seilen",
+     "von_z": 2720,
+     "bis_z": 3160,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
     },
     {
      "name": "Kleiner Gletscher und Rücken",
-     "von_z": 2830,
-     "bis_z": 3150,
+     "von_z": 3160,
+     "bis_z": 3340,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.bergwelten.com/touren/wilder-freiger-ueber-nuernberger-huette"
     },
     {
-     "name": "Gratkletterei mit Stufen",
-     "von_z": 3150,
+     "name": "Firnfeld zum alten Zollhaus",
+     "von_z": 3340,
+     "bis_z": 3370,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/touren/wilder-freiger-ueber-nuernberger-huette"
+    },
+    {
+     "name": "Ausgesetzter Gipfelgrat mit Sicherungen",
+     "von_z": 3370,
      "bis_z": 3418,
      "baustein": "Felsgrat",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Wilder_Freiger",
-    "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/"
+    "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/7vzGcn10e061PUeznMQU1g/wilder-freiger.pdf",
+    "https://www.bergwelten.com/touren/wilder-freiger-ueber-nuernberger-huette",
+    "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Wilder Freiger Erstbesteigung Anstiege Nordostgrat Südgrat Nordwand Nürnberger Hütte Becherhaus Kletterrouten Erstbegeher",
-    "Wilder Freiger Nordwand Erstbegehung OR Nordostgrat OR Ostwand Eiswand Route Jahr Stubaier Alpen Skihochtour",
-    "Wilder Freiger Gestein Glimmerschiefer Gneis Geologie Stubaier Hauptkamm"
+    "Wilder Freiger Nürnberger Hütte Seescharte Lübecker Weg Aufstieg Beschreibung Höhen Firnfeld Südostgrat"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_WILDER_FREIGER_LEICHTESTER_WEG"
@@ -341,8 +434,8 @@
    "frei_bis_1962": true,
    "grad_original": "I, Drahtseile und Bügel",
    "grad_uiaa": "I",
-   "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_fels": 1,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -351,90 +444,113 @@
      "lat": 46.9645,
      "lon": 11.1915,
      "z": 3195,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte unter dem Becherhaus",
+     "lat": 46.9653,
+     "lon": 11.1914,
+     "z": 3170,
      "genau": "geschätzt"
     },
     {
-     "name": "Südgrat in der Mitte",
-     "lat": 46.9665,
-     "lon": 11.1913,
-     "z": 3300,
+     "name": "Felsstufe unter dem Signalgipfel",
+     "lat": 46.9675,
+     "lon": 11.1912,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
      "name": "Signalgipfel",
      "lat": 46.9682,
      "lon": 11.1912,
-     "z": 3392,
-     "genau": "geschätzt"
+     "z": 3393,
+     "genau": "belegt"
     },
     {
      "name": "Gipfel Wilder Freiger",
      "lat": 46.97065,
      "lon": 11.19012,
      "z": 3418,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Versicherter unterer Grat",
+     "name": "Sisi-Treppe hinab in die Scharte",
      "von_z": 3195,
-     "bis_z": 3300,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
-    },
-    {
-     "name": "Versicherter oberer Grat",
-     "von_z": 3300,
-     "bis_z": 3392,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
-    },
-    {
-     "name": "Verbindungsgrat",
-     "von_z": 3392,
-     "bis_z": 3418,
-     "baustein": "Firngrat",
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/becher-und-wilder-freiger-3418-m-von-maiern/"
+    },
+    {
+     "name": "Sanft ansteigender Felsrücken",
+     "von_z": 3170,
+     "bis_z": 3350,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
-     "gefahr": "wechte",
+     "markant": true,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wilder_Freiger"
+     "quelle": "https://www.almenrausch.at/touren/detail/becher-und-wilder-freiger-3418-m-von-maiern/"
+    },
+    {
+     "name": "Kurze steile Stufe mit Seilen",
+     "von_z": 3350,
+     "bis_z": 3393,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/becher-und-wilder-freiger-3418-m-von-maiern/"
+    },
+    {
+     "name": "Firn zum höchsten Punkt",
+     "von_z": 3393,
+     "bis_z": 3418,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/38636"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergwelten.com/t/b/38636",
+    "https://www.almenrausch.at/touren/detail/becher-und-wilder-freiger-3418-m-von-maiern/",
     "https://de.wikipedia.org/wiki/Wilder_Freiger",
     "https://www.alpenverein.de/files/broschueren/1810-nuernberger-huette-flyer_ol_30510.pdf"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Höhe der Scharte und der Stufe geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Wilder Freiger Erstbesteigung Anstiege Nordostgrat Südgrat Nordwand Nürnberger Hütte Becherhaus Kletterrouten Erstbegeher",
-    "Wilder Freiger Nordwand Erstbegehung OR Nordostgrat OR Ostwand Eiswand Route Jahr Stubaier Alpen Skihochtour",
-    "Wilder Freiger Gestein Glimmerschiefer Gneis Geologie Stubaier Hauptkamm"
+    "Wilder Freiger Südgrat vom Becherhaus Signalgipfel versichert Höhenmeter Beschreibung"
    ],
    "vor_1963": true
   },
@@ -449,8 +565,8 @@
    "frei_bis_1962": true,
    "grad_original": "I, leichte Blockkletterei",
    "grad_uiaa": "I",
-   "wert_fels": 2,
-   "wert_eis": 0,
+   "wert_fels": 1,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -458,21 +574,28 @@
      "name": "Freigerscharte",
      "lat": 46.9745,
      "lon": 11.2105,
-     "z": 3025,
+     "z": 3024,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gratkuppe",
+     "lat": 46.9752,
+     "lon": 11.206,
+     "z": 3195,
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Südostgrat",
+     "name": "Breites Firnfeld",
      "lat": 46.973,
-     "lon": 11.204,
-     "z": 3120,
+     "lon": 11.1975,
+     "z": 3300,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Südostgrat",
-     "lat": 46.9715,
-     "lon": 11.196,
-     "z": 3280,
+     "name": "Ruine Zollhäusl",
+     "lat": 46.9712,
+     "lon": 11.1915,
+     "z": 3370,
      "genau": "geschätzt"
     },
     {
@@ -480,85 +603,100 @@
      "lat": 46.97065,
      "lon": 11.19012,
      "z": 3418,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Blockgrat unten",
-     "von_z": 3025,
-     "bis_z": 3120,
+     "name": "Grat nach Norden, teils leicht ausgesetzt",
+     "von_z": 3024,
+     "bis_z": 3195,
      "baustein": "Felsgrat",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 2,
+     "steil_grad": 25,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/"
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418m-ueber-den-roten-grat/"
     },
     {
-     "name": "Blockgrat Mitte",
-     "von_z": 3120,
-     "bis_z": 3280,
+     "name": "Nach Westen über das Firnfeld",
+     "von_z": 3195,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418m-ueber-den-roten-grat/"
+    },
+    {
+     "name": "Schutt oder Firn zum alten Zollhaus",
+     "von_z": 3300,
+     "bis_z": 3370,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
-     "griffe": 2,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/"
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418m-ueber-den-roten-grat/"
     },
     {
-     "name": "Gratstufen zum höchsten Punkt",
-     "von_z": 3280,
+     "name": "Schmaler Grat mit Blöcken und Schnee",
+     "von_z": 3370,
      "bis_z": 3418,
      "baustein": "Felsgrat",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
+     "steil_grad": 30,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/"
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418m-ueber-den-roten-grat/"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.almenrausch.at/touren/detail/wilder-freiger-3418m-ueber-den-roten-grat/",
     "https://www.nuernberger-huette.at/touren-hohenweg-ubergange/",
     "https://www.alpenverein.de/files/broschueren/1810-nuernberger-huette-flyer_ol_30510.pdf"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Die Quelle nennt ihn Roter Grat. Jahr nicht gefunden. Lage der Punkte geschätzt",
    "gesucht": [
-    "Wilder Freiger Erstbesteigung Anstiege Nordostgrat Südgrat Nordwand Nürnberger Hütte Becherhaus Kletterrouten Erstbegeher",
-    "Wilder Freiger Nordwand Erstbegehung OR Nordostgrat OR Ostwand Eiswand Route Jahr Stubaier Alpen Skihochtour",
-    "Wilder Freiger Gestein Glimmerschiefer Gneis Geologie Stubaier Hauptkamm"
+    "Wilder Freiger Südostgrat Freigerscharte Blockgrat Signalgipfel Tourenbericht"
    ],
    "vor_1963": true
   },
   {
    "id": "MM_NEU_WILDER_FREIGER_NORDWEST_UND_NORDOSTGRAT",
-   "name": "Lübecker Steig über Fernerstube, Nordwest- und Nordostgrat",
+   "name": "Lübecker Weg über Nordwestrücken und Südwestgrat",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": "Erstbegeher nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "Hochtour, Grat ausgesetzt, hier II angenommen",
-   "grad_uiaa": "II",
-   "wert_fels": 3,
-   "wert_eis": 3,
+   "grad_original": "I bis II, Drahtseile",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -567,26 +705,26 @@
      "lat": 47.0,
      "lon": 11.168,
      "z": 2191,
+     "genau": "belegt"
+    },
+    {
+     "name": "Anseilplatz an der Fernerstube",
+     "lat": 46.9845,
+     "lon": 11.179,
+     "z": 2800,
      "genau": "geschätzt"
     },
     {
-     "name": "Fernerstube unten",
-     "lat": 46.986,
-     "lon": 11.18,
-     "z": 2700,
-     "genau": "geschätzt"
+     "name": "Lübecker Scharte",
+     "lat": 46.9752,
+     "lon": 11.1825,
+     "z": 3146,
+     "genau": "belegt"
     },
     {
-     "name": "Fernerstube oben",
-     "lat": 46.9775,
+     "name": "Oberer Südwestgrat",
+     "lat": 46.9715,
      "lon": 11.1855,
-     "z": 3050,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Nordostgrat oben",
-     "lat": 46.9725,
-     "lon": 11.1915,
      "z": 3300,
      "genau": "geschätzt"
     },
@@ -595,85 +733,85 @@
      "lat": 46.97065,
      "lon": 11.19012,
      "z": 3418,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Moränenrücken an der Blauen Lacke",
      "von_z": 2191,
-     "bis_z": 2700,
+     "bis_z": 2800,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/"
+     "quelle": "https://www.tourentipp.com/portal/touren/747/pdf/get"
     },
     {
-     "name": "Gletscher der Fernerstube",
-     "von_z": 2700,
-     "bis_z": 3050,
+     "name": "Gletscher der Fernerstube im weiten Bogen",
+     "von_z": 2800,
+     "bis_z": 3146,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/"
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418-m-von-der-dresdner-huette/"
     },
     {
-     "name": "Ausgesetzter Nordwestgrat",
-     "von_z": 3050,
+     "name": "Luftiger Nordwestrücken mit Drahtseilen",
+     "von_z": 3146,
      "bis_z": 3300,
      "baustein": "Felsgrat",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 50,
+     "steil_grad": 35,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/"
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418-m-von-der-dresdner-huette/"
     },
     {
-     "name": "Nordostgrat",
+     "name": "Südwestgrat nach Nordosten zum höchsten Punkt",
      "von_z": 3300,
      "bis_z": 3418,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/"
+     "quelle": "https://www.almenrausch.at/touren/detail/wilder-freiger-3418-m-von-der-dresdner-huette/"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.almenrausch.at/touren/detail/wilder-freiger-3418-m-von-der-dresdner-huette/",
+    "https://www.tourentipp.com/portal/touren/747/pdf/get",
     "https://www.outdooractive.com/de/route/hochtour/stubaier-alpen/wilder-freiger-ueber-luebecker-steig-und-seescharte/14733077/",
     "https://de.wikipedia.org/wiki/Wilder_Freiger"
    ],
-   "offen": "Grad geschätzt, Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Die Gradangabe I bis II gilt für die ganze Gratkletterei. Lage der Punkte teils geschätzt",
    "gesucht": [
-    "Wilder Freiger Erstbesteigung Anstiege Nordostgrat Südgrat Nordwand Nürnberger Hütte Becherhaus Kletterrouten Erstbegeher",
-    "Wilder Freiger Nordwand Erstbegehung OR Nordostgrat OR Ostwand Eiswand Route Jahr Stubaier Alpen Skihochtour",
-    "Wilder Freiger Gestein Glimmerschiefer Gneis Geologie Stubaier Hauptkamm"
+    "Wilder Freiger Nordwestgrat Sulzenauhütte Fernerstube Hochtour Beschreibung"
    ],
    "vor_1963": true
   }
