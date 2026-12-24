@@ -1065,7 +1065,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 199.1 Pamir-Alai (2 Ziele, 23 Einträge)
 
 - [x] Rocky Ak-Su (5217 m), 14, `recherche/massiv_165/OBJ_CENTRAL_ASIA_PAMIR_ALAI_ROCKY_AK_SU.json`
-- [ ] Pik Slesova (4240 m), 9, `recherche/massiv_165/OBJ_CENTRAL_ASIA_PAMIR_ALAI_PIK_SLESOVA.json`
+- [x] Pik Slesova (4240 m), 9, `recherche/massiv_165/OBJ_CENTRAL_ASIA_PAMIR_ALAI_PIK_SLESOVA.json`
 
 ### Stück 262.1 Gurans Himal, Saipal (1 Ziele, 2 Einträge)
 

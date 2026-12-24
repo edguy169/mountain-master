@@ -1,0 +1,2265 @@
+{
+ "ziel": "OBJ_CENTRAL_ASIA_PAMIR_ALAI_PIK_SLESOVA",
+ "name": "Pik Slesova",
+ "hoehe": 4240,
+ "lat": 39.63306,
+ "lon": 69.92361,
+ "gestein": [
+  {
+   "was": "Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Band Fäustling",
+   "lat": 39.6344,
+   "lon": 69.92205,
+   "z": 3820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://risk.ru/blog/11631"
+  },
+  {
+   "art": "markant",
+   "name": "Südpfeiler Pik 3850",
+   "lat": 39.62799,
+   "lon": 69.92121,
+   "z": 3850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216482"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIK_SLESOVA_MOROZ_ROUTE",
+   "name": "Moros-Route (Nordwestwand Mitte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Mannschaft S. Moros (Dnepropetrowsk)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A, Technik",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß rechts vom schwarzen Streifen",
+     "lat": 39.63607,
+     "lon": 69.92009,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der blanken Platte",
+     "lat": 39.63564,
+     "lon": 69.9206,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Riss",
+     "lat": 39.63492,
+     "lon": 69.92143,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband Fäustling",
+     "lat": 39.63456,
+     "lon": 69.92185,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lockere Zone oben",
+     "lat": 39.63385,
+     "lon": 69.92269,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hakenleitern über die Platte",
+     "von_z": 3400,
+     "bis_z": 3520,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Winkel und Rissbreiten",
+     "von_z": 3520,
+     "bis_z": 3720,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Kamine zum großen Band",
+     "von_z": 3720,
+     "bis_z": 3820,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Brüchiger Teil über dem Band",
+     "von_z": 3820,
+     "bis_z": 4020,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Gipfelaufbau Moros",
+     "von_z": 4020,
+     "bis_z": 4240,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/",
+    "https://risk.ru/blog/11631",
+    "https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/ American Way Moroz Route 1988",
+    "Seite geöffnet https://risk.ru/blog/11631 Мороза 6А полка Варежка",
+    "Seite geöffnet https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 Мороза 6А черный потек",
+    "Pik Slesov Russian Tower northwest face routes history Moroz Perestroika Crack American Way free 2019 AAJ Wall of Dykes",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "6A, beliebteste Linie der Wand, großes Band für ein Zelt. Start rechts eines schwarzen Streifens mit Bohrhaken. Höhen der Abschnitte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_RUSSIAN_SHIELD",
+   "name": "Russian Shield (Anker und Lowe)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Conrad Anker, Alex Lowe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gemeinsamer Einstieg Moros",
+     "lat": 39.63607,
+     "lon": 69.92009,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig unter dem Schild",
+     "lat": 39.63542,
+     "lon": 69.92085,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schildmitte",
+     "lat": 39.63428,
+     "lon": 69.92219,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rückkehr zu Moros",
+     "lat": 39.63374,
+     "lon": 69.92281,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unten wie Moros",
+     "von_z": 3400,
+     "bis_z": 3580,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Senkrechter Schild",
+     "von_z": 3580,
+     "bis_z": 3900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Risse im oberen Schild",
+     "von_z": 3900,
+     "bis_z": 4050,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Gemeinsamer Ausstieg",
+     "von_z": 4050,
+     "bis_z": 4240,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/",
+    "https://www.tetongravity.com/adrian-ballinger-and-emily-harrington-take-to-new-heights-in-kyrgyzstan/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/ Russian Shield 1995 variation",
+    "Pik Slesov Russian Tower northwest face routes history Moroz Perestroika Crack American Way free 2019 AAJ Wall of Dykes",
+    "Russian Shield shares most parts with Moroza Route (Suchtreffer thecrag.com)"
+   ],
+   "offen": "Große Abart der Moros-Route, schwere Technikkletterei. Lage der Abweichung geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_AMERICAN_WAY",
+   "name": "American Way (erste freie Begehung der Wand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2019,
+   "erstbegeher": "D. Allfrey, B. Barghahn, N. Berry, E. Bissell",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13a",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg American Way",
+     "lat": 39.63607,
+     "lon": 69.92009,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der zweiten Länge",
+     "lat": 39.63571,
+     "lon": 69.92051,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechselnde Kamine",
+     "lat": 39.63517,
+     "lon": 69.92114,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riesiger Schulterriss",
+     "lat": 39.63481,
+     "lon": 69.92156,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am weißen Block",
+     "lat": 39.63446,
+     "lon": 69.92198,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weißer Gang",
+     "lat": 39.63392,
+     "lon": 69.92261,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blanke Platte frei 5.13a",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Enge Verschneidung und Kaminwechsel",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Breiter Riss über der unteren Platte",
+     "von_z": 3650,
+     "bis_z": 3750,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Zum Biwakband in halber Höhe",
+     "von_z": 3750,
+     "bis_z": 3850,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Lockerster Teil mit Abklettern am weißen Band",
+     "von_z": 3850,
+     "bis_z": 4000,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    },
+    {
+     "name": "Obere Risse zum Gipfel",
+     "von_z": 4000,
+     "bis_z": 4240,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/",
+    "https://publications.americanalpineclub.org/articles/13201216097"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/ pitch features 950 m 5.13a",
+    "Pik Slesov Russian Tower northwest face routes history Moroz Perestroika Crack American Way free 2019 AAJ Wall of Dykes",
+    "American Way second free ascent Harrington (Suchtreffer publications.americanalpineclub.org 13201216097)"
+   ],
+   "offen": "950 m, VI 5.13a, folgt meist Moros. Abschnitte nach der Seillängenbeschreibung, Höhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_POGORELOW",
+   "name": "Nordwandmitte Pogorelow",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Mannschaft A. Pogorelow (Rostow)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pogorelow",
+     "lat": 39.63649,
+     "lon": 69.92083,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 39.63547,
+     "lon": 69.92165,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portaledge-Zone",
+     "lat": 39.63424,
+     "lon": 69.92265,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterbau ohne Bänder",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Mittelwand mit Hängebiwaks",
+     "von_z": 3650,
+     "bis_z": 3950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Ausstiegsrisse Pogorelow",
+     "von_z": 3950,
+     "bis_z": 4240,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/11631",
+    "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://risk.ru/blog/11631 Погорелова 6А 1988",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 Погорелов 88",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "6A, selten begangen, keine bequemen Bänder. Verlauf nur als Mitte der Wand bekannt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_SPANIER",
+   "name": "Linker Teil der Nordwand (Spanier)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1992,
+   "erstbegeher": "Spanische Seilschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß links",
+     "lat": 39.63697,
+     "lon": 69.92225,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Verschneidungen",
+     "lat": 39.63563,
+     "lon": 69.92271,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Schulter",
+     "lat": 39.63411,
+     "lon": 69.92325,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Wandteil unten",
+     "von_z": 3420,
+     "bis_z": 3700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Linker Wandteil oben",
+     "von_z": 3700,
+     "bis_z": 4020,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Grat von links",
+     "von_z": 4020,
+     "bis_z": 4240,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/11631",
+    "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://risk.ru/blog/11631 испанцы 1992 Северная стена",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 левой части Северной стены испанцы",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "6A, links in der Nordwand. Sonst nichts bekannt, Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_SEMILETKIN",
+   "name": "Semiletkin-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Mannschaft S. Semiletkin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Semiletkin",
+     "lat": 39.63667,
+     "lon": 69.92122,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rissspur",
+     "lat": 39.63581,
+     "lon": 69.92179,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Verschneidung Semiletkin",
+     "lat": 39.63443,
+     "lon": 69.9227,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im Sockel",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 3600,
+     "bis_z": 3920,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Oberer Teil links von Odessa",
+     "von_z": 3920,
+     "bis_z": 4240,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/11631",
+    "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1998_files/AJ%201998%20259-263%20Russia%20Central%20Asia.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://risk.ru/blog/11631 Семилеткина 1993 6А",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 Семилеткин 93",
+    "Semiletkin Route new variant 1997 Lebedev (Suchtreffer Alpine Journal 1998)",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "6A, 1993. Eine Abart wurde 1997 begangen. Verlauf nicht beschrieben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_KLENOW",
+   "name": "Rechter Teil der Nordwestwand Klenow",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Mannschaft A. Klenow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der rechten Wand",
+     "lat": 39.63477,
+     "lon": 69.91885,
+     "z": 3410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Sockels",
+     "lat": 39.63438,
+     "lon": 69.91994,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopfwand Mitte Klenow",
+     "lat": 39.63376,
+     "lon": 69.92166,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Risse rechts",
+     "lat": 39.63335,
+     "lon": 69.92281,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil Klenow",
+     "von_z": 3410,
+     "bis_z": 3600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Steile Mittelwand",
+     "von_z": 3600,
+     "bis_z": 3900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3900,
+     "bis_z": 4100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 4100,
+     "bis_z": 4240,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0",
+    "https://risk.ru/blog/11631"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinist.biz/archives/tag/%D0%BF%D0%B8%D0%BA-%D1%81%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 маршрут Кленова вариант 830 м 1220 м",
+    "Seite geöffnet https://risk.ru/blog/11631 Кленова 6А не повторяли",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "6A, vielleicht die schwerste Route der Wand. Eine beschriebene Abart: 830 m Höhe, 1220 m lang, Hauptteil 80 Grad. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_ODESSA_ROUTE",
+   "name": "Odessa-Route (Lawrinenko)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Alexander Lawrinenko, Maxim Perewalow (Odessa)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A/6B",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Odessa",
+     "lat": 39.63637,
+     "lon": 69.9206,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel Odessa",
+     "lat": 39.63551,
+     "lon": 69.92139,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Camalot-Risse",
+     "lat": 39.6344,
+     "lon": 69.92239,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand Odessa",
+     "lat": 39.63361,
+     "lon": 69.92311,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatter Beginn",
+     "von_z": 3400,
+     "bis_z": 3620,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 4,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Breite Risse ohne Bänder",
+     "von_z": 3620,
+     "bis_z": 3900,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3900,
+     "bis_z": 4100,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 4100,
+     "bis_z": 4240,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/11631",
+    "https://alpfederation.ru/uploads/files/5c4b15e301881.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://risk.ru/blog/11631 Лавриненко Одесса 2009",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан",
+    "Слесова правой части СЗ стены Лавриненко Перевалов (Suchtreffer alpfederation.ru Летопись)",
+    "Lavrinenko 840 m 25 pitches 2009 (Suchtreffer thecrag.com)"
+   ],
+   "offen": "6A bis 6B, deutlich schwerer als Moros, keine Bänder, zwischen Semiletkin und Moros. Punkte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_PERESTROIKA_CRACK",
+   "name": "Perestroika Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Französische Mannschaft um Frédéric Gentet; frei: Greg Child, Lynn Hill 1995",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestseite",
+     "lat": 39.63046,
+     "lon": 69.91958,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rissspur Süd",
+     "lat": 39.63128,
+     "lon": 69.92086,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband Süd",
+     "lat": 39.63194,
+     "lon": 69.92188,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "lat": 39.6326,
+     "lon": 69.9229,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im unteren Drittel",
+     "von_z": 3450,
+     "bis_z": 3700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265"
+    },
+    {
+     "name": "Schlüsselrisse 5.12b",
+     "von_z": 3700,
+     "bis_z": 3900,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265"
+    },
+    {
+     "name": "Anhaltende Risse und Winkel",
+     "von_z": 3900,
+     "bis_z": 4100,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265"
+    },
+    {
+     "name": "Ausstiegskamine",
+     "von_z": 4100,
+     "bis_z": 4240,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213265",
+    "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/ Perestroika Crack freed 1995 Child Hill",
+    "Gentet Perestroika Crack 1991 French team (Suchtreffer publications.americanalpineclub.org 13201213265)",
+    "Перестройка крэк 5б max 7a 900m (Suchtreffer mountain.ru pamiro-alay)",
+    "Pik Slesov Russian Tower northwest face routes history Moroz Perestroika Crack American Way free 2019 AAJ Wall of Dykes"
+   ],
+   "offen": "800 bis 900 m, 24 Längen, 5.12b, russisch 5B. Jahr der freien Begehung teils 1993 genannt. Höhen der Abschnitte geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_SUEDWESTWAND",
+   "name": "Südwestwand (5B)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß Südwest",
+     "lat": 39.63167,
+     "lon": 69.91806,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Kar Südwest",
+     "lat": 39.63211,
+     "lon": 69.91981,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band Südwest",
+     "lat": 39.63255,
+     "lon": 69.92157,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine und Bänder",
+     "von_z": 3450,
+     "bis_z": 3700,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Verschneidungen",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Gestufter Ausstieg",
+     "von_z": 3950,
+     "bis_z": 4240,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0",
+    "https://risk.ru/blog/11631"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 Юго-Западной стене 5Б",
+    "Seite geöffnet https://risk.ru/blog/11631 Юго-Западная стена",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "Nur als Route 5B an der Südwestwand genannt, Jahr und Erstbegeher unbekannt. Linie geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_ITALIENER_SUED",
+   "name": "Südwand (Italiener)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": "Italienische Seilschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß Südwand",
+     "lat": 39.62907,
+     "lon": 69.9227,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand unten",
+     "lat": 39.63042,
+     "lon": 69.92301,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand oben",
+     "lat": 39.63204,
+     "lon": 69.92338,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten der Südwand",
+     "von_z": 3500,
+     "bis_z": 3750,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 3750,
+     "bis_z": 4050,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4050,
+     "bis_z": 4240,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/11631"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/11631",
+    "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://risk.ru/blog/11631 Южная стена итальянцы 1999",
+    "Seite geöffnet http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0 центру Южной стены 6А",
+    "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
+   ],
+   "offen": "6A, kürzer und flacher als die Nordwestwand, 1999 wiederholt. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_THE_GREAT_GAME",
+   "name": "The Great Game (Wall of Dykes)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "erstbegeher": "Dave Green, Paul Pritchard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Dyke-Wand",
+     "lat": 39.6276,
+     "lon": 69.9154,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Fixseile",
+     "lat": 39.62772,
+     "lon": 69.91722,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dyke-Kreuzung",
+     "lat": 39.62784,
+     "lon": 69.91903,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südpfeilers Pik 3850",
+     "lat": 39.62799,
+     "lon": 69.92121,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Reibungsplatten mit wenig Haken",
+     "von_z": 3050,
+     "bis_z": 3300,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199833901"
+    },
+    {
+     "name": "Schlüssellänge an den Gesteinsgängen",
+     "von_z": 3300,
+     "bis_z": 3550,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199833901"
+    },
+    {
+     "name": "Leichteres Gelände bis oben",
+     "von_z": 3550,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199833901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199833901",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1998_files/AJ%201998%20259-263%20Russia%20Central%20Asia.pdf"
+   ],
+   "gesucht": [
+    "The Great Game 5.12b fixed lines 700 meters easier (Suchtreffer publications.americanalpineclub.org 12199833901)",
+    "The Great Game Green Pritchard 1997 Wall of Dykes (Suchtreffer Alpine Journal 1998)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216482 historical notes Wall of Dykes",
+    "Ak-Su Wall of Dykes The Great Game Philosopher's Stone The Last Laugh Vivere la Vita 2022 new route Russian Tower Kyrgyzstan"
+   ],
+   "offen": "5.12b, mit 8 handgebohrten Haken. Oben 700 m leichteres Gelände bis 5.7. Endet auf dem Südpfeiler, nicht am Hauptgipfel.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_THE_PHILOSOPHERS_STONE",
+   "name": "The Philosopher's Stone",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "John Arran, Anne Arran",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß rechts von The Great Game",
+     "lat": 39.62915,
+     "lon": 69.91557,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quarzadern",
+     "lat": 39.62894,
+     "lon": 69.91663,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überlappung",
+     "lat": 39.62857,
+     "lon": 69.91839,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt Great Game",
+     "lat": 39.62835,
+     "lon": 69.91945,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südpfeilers Pik 3850",
+     "lat": 39.62799,
+     "lon": 69.92121,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quarzadern mit weiten Abständen",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    },
+    {
+     "name": "Überlappung rechts",
+     "von_z": 3200,
+     "bis_z": 3450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    },
+    {
+     "name": "Gemeinsame Schlüssellänge",
+     "von_z": 3450,
+     "bis_z": 3600,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200031002",
+    "https://publications.americanalpineclub.org/articles/13201216482",
+    "https://www.montagna.tv/262219/the-game-of-forty-novita-nella-aksu-valley-in-kirghizistan/amp/"
+   ],
+   "gesucht": [
+    "The Philosopher's Stone 5.12b 1200 m quartz veins (Suchtreffer publications.americanalpineclub.org 12200031002)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216482 Philosopher's Stone right of original line",
+    "Ak-Su Wall of Dykes The Great Game Philosopher's Stone The Last Laugh Vivere la Vita 2022 new route Russian Tower Kyrgyzstan"
+   ],
+   "offen": "5.12b, 1200 m, rechts von The Great Game. Unten 250 m an drei Tagen befestigt. Höhen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_THE_LAST_LAUGH",
+   "name": "The Last Laugh",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Parnell, Pretty",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß ganz links beim Wasserfall",
+     "lat": 39.62541,
+     "lon": 69.91643,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neben dem Wasserfall",
+     "lat": 39.62619,
+     "lon": 69.91788,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Plattenflucht",
+     "lat": 39.62717,
+     "lon": 69.9197,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südpfeilers Pik 3850",
+     "lat": 39.62799,
+     "lon": 69.92121,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen rechts des Wasserfalls",
+     "von_z": 3060,
+     "bis_z": 3300,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    },
+    {
+     "name": "Platten links",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    },
+    {
+     "name": "Ausstieg links",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200031002"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200031002",
+    "https://publications.americanalpineclub.org/articles/13201216482",
+    "https://www.montagna.tv/262219/the-game-of-forty-novita-nella-aksu-valley-in-kirghizistan/amp/"
+   ],
+   "gesucht": [
+    "waterfall on left-hand side Wall of Dykes 750 m (Suchtreffer publications.americanalpineclub.org 12200031002)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216482 The Last Laugh Parnell Pretty far left",
+    "Ak-Su Wall of Dykes The Great Game Philosopher's Stone The Last Laugh Vivere la Vita 2022 new route Russian Tower Kyrgyzstan"
+   ],
+   "offen": "Ganz links in der Wand, rund 750 m. Verlauf im Einzelnen geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PIK_SLESOVA_VIVERE_LA_VITA",
+   "name": "Vivere la Vita",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2022,
+   "erstbegeher": "Federica Mingolla, Niccolò Bartoli",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts von The Great Game",
+     "lat": 39.62854,
+     "lon": 69.91542,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit Great Game",
+     "lat": 39.6284,
+     "lon": 69.91687,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame fünf Längen",
+     "lat": 39.62823,
+     "lon": 69.91868,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach links",
+     "lat": 39.62813,
+     "lon": 69.91977,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südpfeilers Pik 3850",
+     "lat": 39.62799,
+     "lon": 69.92121,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Reibungsteil",
+     "von_z": 3050,
+     "bis_z": 3250,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216482"
+    },
+    {
+     "name": "Stück zusammen mit The Great Game",
+     "von_z": 3250,
+     "bis_z": 3500,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216482"
+    },
+    {
+     "name": "Eigener Ausstieg beginnt",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216482"
+    },
+    {
+     "name": "Letzte Längen nach links",
+     "von_z": 3650,
+     "bis_z": 3850,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216482"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216482",
+    "https://planetmountain.com/en/news/alpinism/peak-slesova-buttress-federica-mingolla-niccolo-bartoli-establish-big-wall-kyrgyzstan-ak-su-valley.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216482 Vivere la Vita 24 pitches 7b",
+    "Ak-Su Wall of Dykes The Great Game Philosopher's Stone The Last Laugh Vivere la Vita 2022 new route Russian Tower Kyrgyzstan",
+    "Vivere la Vita 800 m 7b (Suchtreffer planetmountain.com)"
+   ],
+   "offen": "24 Längen, 7b, rund 800 m. Kreuzt The Great Game und geht oben links eigenständig weiter.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_DYKES_KANTE",
+   "name": "Rechte Kante der Wall of Dykes",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": "Niall Grimes, Donie O'Sullivan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rampe am rechten Fuß",
+     "lat": 39.63057,
+     "lon": 69.91643,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Linie",
+     "lat": 39.62954,
+     "lon": 69.91834,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kantenmitte",
+     "lat": 39.62885,
+     "lon": 69.91962,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südpfeilers Pik 3850",
+     "lat": 39.62799,
+     "lon": 69.92121,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Linie zur Kante",
+     "von_z": 3100,
+     "bis_z": 3400,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200632800"
+    },
+    {
+     "name": "Rechte Kante",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200632800"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200632800"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200632800",
+    "https://publications.americanalpineclub.org/articles/13201216482"
+   ],
+   "gesucht": [
+    "right arête of Wall of Dikes Grimes (Suchtreffer publications.americanalpineclub.org 12200632800)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216482 2005 Grimes O'Sullivan arête",
+    "Ak-Su Wall of Dykes The Great Game Philosopher's Stone The Last Laugh Vivere la Vita 2022 new route Russian Tower Kyrgyzstan"
+   ],
+   "offen": "Erstbegehung der rechten Kante 2005, Zugang über eine Rampe. Höhen und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestwand (5B))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß Südwest",
+     "lat": 39.63167,
+     "lon": 69.91806,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Kar Südwest",
+     "lat": 39.63211,
+     "lon": 69.91981,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band Südwest",
+     "lat": 39.63255,
+     "lon": 69.92157,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine und Bänder",
+     "von_z": 3450,
+     "bis_z": 3700,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Verschneidungen",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    },
+    {
+     "name": "Gestufter Ausstieg",
+     "von_z": 3950,
+     "bis_z": 4240,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%A1%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B0",
+    "https://risk.ru/blog/11631"
+   ],
+   "gesucht": [],
+   "offen": "Leichteste genannte Kategorie ist 5B (Südwestwand und Perestroika Crack).",
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_PIK_SLESOVA_SUEDWESTWAND"
+  },
+  {
+   "id": "MM_NEU_PIK_SLESOVA_ABSTIEG",
+   "name": "Abstieg: Abseilen über Perestroika Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestseite",
+     "lat": 39.63046,
+     "lon": 69.91958,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstand Mitte",
+     "lat": 39.63161,
+     "lon": 69.92137,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstand oben",
+     "lat": 39.6326,
+     "lon": 69.92289,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Slesova",
+     "lat": 39.63306,
+     "lon": 69.92361,
+     "z": 4240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen Sockel",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265",
+     "abseilen": true
+    },
+    {
+     "name": "Abseilen Rissfluchten",
+     "von_z": 3800,
+     "bis_z": 4100,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265",
+     "abseilen": true
+    },
+    {
+     "name": "Abseilen Gipfelkamine",
+     "von_z": 4100,
+     "bis_z": 4240,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213265",
+     "abseilen": true
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=51941",
+    "https://americanalpineclub.org/publications/aaj/the-american-way-the-free-ascent-of-pik-slesovas-northwest-face/"
+   ],
+   "gesucht": [],
+   "offen": "Abseilen über die Südseite ist belegt (italienische Seilschaft). Stände und Höhen geschätzt. Die Abschnitte sind von unten nach oben aufgeschrieben, begangen werden sie abwärts.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
