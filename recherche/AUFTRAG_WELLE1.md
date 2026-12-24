@@ -8,12 +8,12 @@ Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht
 | B Karakorum | 2.1, 2.2 | fertig und geprüft 21.12.2026 (23 Ziele, 187 Einträge, 40 neu gefundene Routen) |
 | C Dolomiten | 4.1, 4.2 | fertig und geprüft 21.12.2026 (24 Ziele, 244 Einträge, 50 neu gefundene Routen) |
 | Nacharbeit 3.2 | nur Recherche: die 20 Nachbarberge um Eiger, Mönch und Jungfrau und Nachbesserungen dort, Liste `recherche/LISTE_NACHARBEIT_32.md`. Die Karte wird erst später nachgebaut | fertig und geprüft 24.12.2026, Nachtrag in `recherche/NACHTRAG_VOR_1963.md` offen |
-| D1 Mont Blanc 1 | 3.1 bis einschließlich Aiguille d'Argentière | freigegeben 21.12.2026, gleichzeitig |
+| D1 Mont Blanc 1 | 3.1 bis einschließlich Aiguille d'Argentière | fertig und geprüft 24.12.2026 |
 | D2 Mont Blanc 2 | 3.1 ab Mont Maudit | fertig und geprüft 24.12.2026, Nachtrag in `recherche/NACHTRAG_VOR_1963.md` offen |
 | E Wallis und Berner Oberland | 3.3, 3.4, 3.5 | fertig und geprüft 24.12.2026, Nachtrag in `recherche/NACHTRAG_VOR_1963.md` offen |
 | F Patagonien | 6.1, 13.1 | freigegeben 21.12.2026 |
 | G Alaska | 10.1, 11.1, 12.1 | fertig und geprüft 24.12.2026, Nachtrag in `recherche/NACHTRAG_VOR_1963.md` offen |
-| H Achttausender | 108.1, 127.1, 137.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
+| H Achttausender | 108.1, 127.1, 137.1 aus `recherche/LISTE_GRUNDSPIEL.md` | fertig und geprüft 24.12.2026 |
 | I Ostalpen | 14.1, 15.1, 16.1, 18.1, 18.2, 20.1, 21.1, 23.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
 | J West- und Südalpen | 24.1, 25.1, 26.1, 27.1, 28.1, 29.1, 30.1, 32.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
 | K USA | 5.2, 33.1, 34.1, 77.1, 166.1, 183.1, 187.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
