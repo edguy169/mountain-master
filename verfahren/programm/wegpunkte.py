@@ -120,6 +120,7 @@ def rechnen(nr):
     ordn=sorted([(({'A':0,'B':1,'C':2}[r['stufe']],0 if r.get('linie_art')=='grat' else 1),D,r) for D in RE for r in D['routen'] if r['wegpunkte']],key=lambda q:q[0])
     for _,D,r in ordn:
         if D['ziel'] in G.K.get('wegpunkte_genau',[]):continue      # Recherche liegt schon auf wenige Meter genau auf dem Gelände (Campanile Basso)
+        if not r['wegpunkte']:continue      # Route ohne Lage in der Recherche
         wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[seite.get((r['id'],p['name'],p['z'])) or holen(p) for p in wp]
         # Wendepunkte (zwischendurch mehr als 40 m bergab) brauchen einen Platz, sonst findet der Weg sie nicht: nächste Stelle mit ihrer Höhe, auf Graten auf dem Grat
         def nahe(p,grat,weit=80):
