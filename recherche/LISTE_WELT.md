@@ -1109,7 +1109,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Baintha Brakk (7285 m), 8, `recherche/massiv_168/OBJ_KARAKORAM_PANMAH_MUZTAGH_BAINTHA_BRAKK.json`
 - [x] Latok I (7145 m), 6, `recherche/massiv_168/OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_I.json`
 - [x] Latok II (7108 m), 3, `recherche/massiv_168/OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_II.json`
-- [ ] Latok III (6949 m), 2, `recherche/massiv_168/OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_III.json`
+- [x] Latok III (6949 m), 2, `recherche/massiv_168/OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_III.json`
 
 ### Stück 134.2 Hispar Muztagh, Kunyang Chhish (6 Ziele, 17 Einträge)
 

@@ -1,0 +1,954 @@
+{
+ "ziel": "OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_III",
+ "name": "Latok III",
+ "hoehe": 6949,
+ "lat": 35.92056,
+ "lon": 75.83917,
+ "gestein": [
+  {
+   "was": "Westwand und Südwestgrat",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Latok III",
+   "lat": 35.91984,
+   "lon": 75.83795,
+   "z": 6949,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Latok"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter am Südwestgrat",
+   "lat": 35.91068,
+   "lon": 75.83339,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200733400"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Lukpar-Gletscher",
+   "lat": 35.89681,
+   "lon": 75.81534,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": 1979,
+   "lager": 0,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200733400"
+  },
+  {
+   "art": "lager",
+   "name": "Hohes Biwak am Südwestgrat",
+   "lat": 35.91707,
+   "lon": 75.83753,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200733400"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LATOK_III_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwestgrat (Japaner 1979, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Yoji Teranishi, Kazushige Takami, Sakae Mori (15. Juli 1979)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI und A2 (Italiener 1988), Schlüsselstelle VI+ A2 (2007), ED+, rund 1700 bis 1800 m",
+   "grad_uiaa": "VI+ und A2",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lukpar-Gletscher",
+     "lat": 35.89681,
+     "lon": 75.81534,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Gratfuß (5300 m)",
+     "lat": 35.91068,
+     "lon": 75.83339,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Grat, rechte Seite (5700 m)",
+     "lat": 35.91307,
+     "lon": 75.83533,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der 350 m hohen Granitwand",
+     "lat": 35.91534,
+     "lon": 75.8372,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hohes Biwak (6500 m)",
+     "lat": 35.91707,
+     "lon": 75.83753,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehang über dem letzten Biwak (6600 m)",
+     "lat": 35.91771,
+     "lon": 75.83749,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok III",
+     "lat": 35.91984,
+     "lon": 75.83795,
+     "z": 6949,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lukpar-Gletscher zur Schulter",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Leichter Schneehang und Mixedrampen rechts am Grat, Seracs ganz rechts",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Steileres Mixed mit dünnem Eis, rund 400 m",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "350 m hohe Wand aus kompaktem Granit",
+     "von_z": 6100,
+     "bis_z": 6450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Schwächen und eine Rinne am Grat, Felsriegel mit der Schlüsselstelle",
+     "von_z": 6450,
+     "bis_z": 6650,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200733400"
+    },
+    {
+     "name": "Tiefer, teils verharschter Schnee zum Gipfel",
+     "von_z": 6650,
+     "bis_z": 6949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200733400",
+    "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/",
+    "https://publications.americanalpineclub.org/articles/12198925802",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Japaner: drei Wochen, 1600 m Fixseil, meist rechte Flanke. Zweite Besteigung 1988 Forcatura, Marciano, Rosso; dritte 2005 oder 2007 Novellón und Pérez (Quellen uneins beim Jahr). Ein AAJ-Bericht von 1989 nennt 1977 und Westpfeiler, das passt nicht zu den übrigen Quellen. Lagen geschätzt.",
+   "gesucht": [
+    "Latok III first ascent 1979 Japanese southwest ridge route description",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200733400 (Südwestgrat)",
+    "Seite geöffnet https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/ (Südwestgrat)",
+    "Latok III north face attempt Choktoi southeast ridge west face Russian 2000 2001 2011 new route Latok III west ridge 1986"
+   ]
+  },
+  {
+   "id": "ROUTE_LATOK_III_WEST_FACE_WEST_RIDGE",
+   "name": "Westwand, russische Route (Odintsov 2011)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Alexander Odintsov, Alexey Lonchinsky, Iwan Doschdew, Jewgeni Dmitrienko (25. Juni 2011)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Russisch 6B; V bis VI+, A2, bis 90 Grad; Wand 2200 m",
+   "grad_uiaa": "VI+ und A2",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lukpar-Gletscher",
+     "lat": 35.89681,
+     "lon": 75.81534,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß, Depot unter der rechten Bastion",
+     "lat": 35.913,
+     "lon": 75.82898,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im Couloir",
+     "lat": 35.91677,
+     "lon": 75.83147,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Couloir",
+     "lat": 35.91759,
+     "lon": 75.83391,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Portaledge-Lager Zelte",
+     "lat": 35.9182,
+     "lon": 75.83467,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Schneefleck Tomahawk",
+     "lat": 35.91861,
+     "lon": 75.83622,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Biwak in der Wand",
+     "lat": 35.91929,
+     "lon": 75.83711,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok III",
+     "lat": 35.91984,
+     "lon": 75.83795,
+     "z": 6949,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    },
+    {
+     "name": "Bastion und Couloir, 45 bis 65 Grad mit Stellen V",
+     "von_z": 5000,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    },
+    {
+     "name": "Steiler Fels V bis VI+, technisch bis A2",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    },
+    {
+     "name": "Senkrechte Seillängen um den Schneefleck",
+     "von_z": 6200,
+     "bis_z": 6450,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    },
+    {
+     "name": "Gemischte Absätze und Risse",
+     "von_z": 6450,
+     "bis_z": 6700,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    },
+    {
+     "name": "300 m Gipfelwand, VI A2 bei 80 bis 85 Grad",
+     "von_z": 6700,
+     "bis_z": 6880,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 83,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    },
+    {
+     "name": "Leichter Schneehang zum Gipfel",
+     "von_z": 6880,
+     "bis_z": 6949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64802505"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64802505",
+    "https://publications.americanalpineclub.org/articles/13201212921",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf",
+    "https://www.thebmc.co.uk/russian-long-awaited-success-on-latok-iii"
+   ],
+   "offen": "Frühere Versuche: Amerikaner 1992 und 1998 (bis 6000 m), Russen 2000 (5835 m) und 2001 (6200 m, Igor Barichin durch Steinschlag getötet). Die Quellen geben keine Lagerhöhen; Höhen der Wegpunkte geschätzt.",
+   "gesucht": [
+    "Latok III north face attempt Choktoi southeast ridge west face Russian 2000 2001 2011 new route Latok III west ridge 1986",
+    "Seite geöffnet https://summitx.info/en/articles/64802505 (Westwand 2011)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2012_files/AJ%202012%20289-292%20Pakistan%20Notes.pdf (Westwand 2011)",
+    "Latok III first ascent 1979 Japanese southwest ridge route description"
+   ]
+  },
+  {
+   "id": "MM_NEU_LATOK_III_SUEDOSTPFEILER_CHOKTOI",
+   "name": "Südostpfeiler vom Choktoi-Gletscher (Huber, Griffin, McCrea 2025), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": "Versuch: Thomas Huber, Jon Griffin, Tad McCrea (31. August 2025, rund 6730 m)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8 bis 5.11 mit wenigen C1-Stellen, bis 70 Grad, rund 29 Seillängen",
+   "grad_uiaa": "VII (5.11), kurz A0, Eis um 70 Grad",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Choktoi 2025",
+     "lat": 35.94557,
+     "lon": 75.84933,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des 400-m-Couloirs",
+     "lat": 35.93282,
+     "lon": 75.84811,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Pfeiler (5300 m)",
+     "lat": 35.93008,
+     "lon": 75.848,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zeltplattform am Pfeiler (5880 m)",
+     "lat": 35.92883,
+     "lon": 75.84211,
+     "z": 5880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im oberen Becken (6150 m)",
+     "lat": 35.92134,
+     "lon": 75.84416,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat erreicht, Umkehr (6730 m)",
+     "lat": 35.92159,
+     "lon": 75.83881,
+     "z": 6730,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherquerung",
+     "von_z": 4650,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217414"
+    },
+    {
+     "name": "400 m Couloir und seracbedrohtes Gletscherbecken",
+     "von_z": 4950,
+     "bis_z": 5300,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217414"
+    },
+    {
+     "name": "Pfeiler: Risse und Verschneidungen in Granit",
+     "von_z": 5300,
+     "bis_z": 5880,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217414"
+    },
+    {
+     "name": "Oberer Pfeiler bis ins Becken",
+     "von_z": 5880,
+     "bis_z": 6150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217414"
+    },
+    {
+     "name": "Letztes Gelände bis 5.11 C1 und 70 Grad zum Nordgrat",
+     "von_z": 6150,
+     "bis_z": 6730,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201217414",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Der Bericht nennt den Pfeiler auch Südostgrat. Huber hatte die Linie seit 2015 mehrfach versucht. Lage des Couloirs und der Lager geschätzt. Gipfel fehlte gut 200 m.",
+   "gesucht": [
+    "Latok III north face attempt Choktoi southeast ridge west face Russian 2000 2001 2011 new route Latok III west ridge 1986",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201217414 (Südostpfeiler 2025)",
+    "Latok I 2008 2009 2010 north face attempt new line Japanese Giri Giri 2010 Turgeon north face high point; Latok I south side attempt Huber 2021 2022 2024 2025"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LATOK_III_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat (Route von 1979)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Yoji Teranishi, Kazushige Takami, Sakae Mori (15. Juli 1979)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA VI und A2 (Italiener 1988), Schlüsselstelle VI+ A2 (2007), ED+, rund 1700 bis 1800 m",
+   "grad_uiaa": "VI+ und A2",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lukpar-Gletscher",
+     "lat": 35.89681,
+     "lon": 75.81534,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Gratfuß (5300 m)",
+     "lat": 35.91068,
+     "lon": 75.83339,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Grat, rechte Seite (5700 m)",
+     "lat": 35.91307,
+     "lon": 75.83533,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der 350 m hohen Granitwand",
+     "lat": 35.91534,
+     "lon": 75.8372,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hohes Biwak (6500 m)",
+     "lat": 35.91707,
+     "lon": 75.83753,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehang über dem letzten Biwak (6600 m)",
+     "lat": 35.91771,
+     "lon": 75.83749,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok III",
+     "lat": 35.91984,
+     "lon": 75.83795,
+     "z": 6949,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lukpar-Gletscher zur Schulter",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Leichter Schneehang und Mixedrampen rechts am Grat, Seracs ganz rechts",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Steileres Mixed mit dünnem Eis, rund 400 m",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "350 m hohe Wand aus kompaktem Granit",
+     "von_z": 6100,
+     "bis_z": 6450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Schwächen und eine Rinne am Grat, Felsriegel mit der Schlüsselstelle",
+     "von_z": 6450,
+     "bis_z": 6650,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200733400"
+    },
+    {
+     "name": "Tiefer, teils verharschter Schnee zum Gipfel",
+     "von_z": 6650,
+     "bis_z": 6949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200733400",
+    "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/",
+    "https://publications.americanalpineclub.org/articles/12198925802",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Der Weg aller ersten Besteigungen über den Südwestgrat.",
+   "gleich_wie": "ROUTE_LATOK_III_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LATOK_III_ABSTIEG",
+   "name": "Üblicher Abstieg: Abseilen über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Alle Besteiger des Grats; 2007 an japanischen Haken",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "Abklettern, Eis um 55 Grad",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Lukpar-Gletscher",
+     "lat": 35.89681,
+     "lon": 75.81534,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Gratfuß (5300 m)",
+     "lat": 35.91068,
+     "lon": 75.83339,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Grat, rechte Seite (5700 m)",
+     "lat": 35.91307,
+     "lon": 75.83533,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der 350 m hohen Granitwand",
+     "lat": 35.91534,
+     "lon": 75.8372,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hohes Biwak (6500 m)",
+     "lat": 35.91707,
+     "lon": 75.83753,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehang über dem letzten Biwak (6600 m)",
+     "lat": 35.91771,
+     "lon": 75.83749,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Latok III",
+     "lat": 35.91984,
+     "lon": 75.83795,
+     "z": 6949,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lukpar-Gletscher zur Schulter",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Leichter Schneehang und Mixedrampen rechts am Grat, Seracs ganz rechts",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Steileres Mixed mit dünnem Eis, rund 400 m",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    },
+    {
+     "name": "Abseilen über die Granitwand",
+     "von_z": 6100,
+     "bis_z": 6450,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/",
+     "abseilen": true,
+     "hoehe_m": 350
+    },
+    {
+     "name": "Abseilen über den oberen Felsriegel",
+     "von_z": 6450,
+     "bis_z": 6650,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/",
+     "abseilen": true,
+     "hoehe_m": 200
+    },
+    {
+     "name": "Tiefer, teils verharschter Schnee zum Gipfel",
+     "von_z": 6650,
+     "bis_z": 6949,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200733400",
+    "https://alpinist.com/readers-blog/trip-report-latok-iii-sees-second-alpine-style-ascent/",
+    "https://publications.americanalpineclub.org/articles/12198925802",
+    "https://en.wikipedia.com/wiki/Latok"
+   ],
+   "offen": "Abseilstrecken geschätzt."
+  }
+ ]
+}
