@@ -148,9 +148,9 @@
     "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf",
     "https://summitpost.org/mountain/150848"
    ],
-   "offen": "Knapp 3 Stunden ab Hütte. Jahr der Erstbesteigung 1854 laut SummitPost, Weg der Erstbesteigung unbekannt.",
+   "offen": "Verlauf nach Wikipedia: Oberes Mädelejoch, Schutt zur Krottenkopfscharte, rot gepunktete Platten (I). Knapp 3 Stunden ab Hütte. Jahr der Erstbesteigung 1854 laut SummitPost.",
    "gesucht": [
-    "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
+    "Großer Krottenkopf Kemptner Hütte Mädelejoch Krottenkopfscharte Platten I Höhenmeter Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -257,7 +257,7 @@
    ],
    "offen": "Gleich dem Normalweg.",
    "gesucht": [
-    "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
+    "Großer Krottenkopf Kemptner Hütte Mädelejoch Krottenkopfscharte Platten I Höhenmeter Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -303,34 +303,114 @@
    ],
    "abschnitte": [
     {
-     "name": "Grat mit zwei kurzen III-Stellen",
+     "name": "Weglos begonnener Grat ab der Hermannskarscharte",
      "von_z": 2454,
-     "bis_z": 2540,
+     "bis_z": 2485,
      "baustein": "Felsgrat",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 1,
+     "steil_grad": 40,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
     },
     {
-     "name": "Längere senkrechte Stelle und Ausstieg",
-     "von_z": 2540,
-     "bis_z": 2656,
+     "name": "Erste kurze senkrechte Stelle (III)",
+     "von_z": 2485,
+     "bis_z": 2500,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 60,
-     "griffe": 2,
+     "steil_grad": 85,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
+    },
+    {
+     "name": "Gratstück",
+     "von_z": 2500,
+     "bis_z": 2540,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
+    },
+    {
+     "name": "Zweite kurze senkrechte Stelle (III)",
+     "von_z": 2540,
+     "bis_z": 2555,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 2555,
+     "bis_z": 2580,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
+    },
+    {
+     "name": "Längere senkrechte Stelle (III)",
+     "von_z": 2580,
+     "bis_z": 2610,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2610,
+     "bis_z": 2656,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf"
     }
@@ -340,9 +420,9 @@
     "https://en.wikipedia.org/wiki/Gro%C3%9Fer_Krottenkopf",
     "https://summitpost.org/mountain/150848"
    ],
-   "offen": "Zugang weglos durchs Öfnerkar. Punkte geschätzt.",
+   "offen": "Zwei kurze und eine längere senkrechte Stelle (III) nach Wikipedia, ihre Höhen und Abstände geschätzt. Zugang weglos durchs Öfnerkar.",
    "gesucht": [
-    "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
+    "Großer Krottenkopf Nordgrat Hermannskarscharte III Stellen Beschreibung hikr"
    ],
    "vor_1963": null
   },
