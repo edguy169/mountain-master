@@ -1206,7 +1206,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Chamar (7165 m), 2, `recherche/massiv_240/OBJ_HIMALAYA_SRINGI_HIMAL_CHAMAR.json`
 - [x] Ganesh II (7118 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_GANESH_II.json`
 - [x] Pabil (7104 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_PABIL.json`
-- [ ] Salasungo (7043 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_SALASUNGO.json`
+- [x] Salasungo (7043 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_SALASUNGO.json`
 - [ ] Paldor (5896 m), 2, `recherche/massiv_192/OBJ_HIMALAYA_GANESH_HIMAL_PALDOR.json`
 
 ### Stück 292.1 Namcha Barwa Himal (1 Ziele, 2 Einträge)

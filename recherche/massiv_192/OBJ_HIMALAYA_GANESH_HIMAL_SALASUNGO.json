@@ -1,0 +1,1291 @@
+{
+ "ziel": "OBJ_HIMALAYA_GANESH_HIMAL_SALASUNGO",
+ "name": "Salasungo (Ganesh III)",
+ "hoehe": 7043,
+ "lat": 28.33556,
+ "lon": 85.12222,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1979 Sangjung-Gletscher",
+   "lat": 28.36284,
+   "lon": 85.15399,
+   "z": 4580,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1984 Südseite",
+   "lat": 28.29973,
+   "lon": 85.10246,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Pabil",
+   "lat": 28.34346,
+   "lon": 85.098,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384301/1984"
+  },
+  {
+   "art": "gipfel",
+   "name": "Salasungo",
+   "lat": 28.33556,
+   "lon": 85.12222,
+   "z": 7043,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/GAN3"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SALASUNGO_NORTH_FACE",
+   "name": "Nordwand (Erstbesteigung 1979)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Hideo Ogura, Pemba Tshering Sherpa, Dawa Norbu Sherpa, 19. Oktober (Japaner unter Takeo Ohmori)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Sangjung-Gletscher (4580 m)",
+     "lat": 28.36278,
+     "lon": 85.15444,
+     "z": 4580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5200 m)",
+     "lat": 28.3525,
+     "lon": 85.13694,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.35,
+     "lon": 85.13028,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6100 m)",
+     "lat": 28.34528,
+     "lon": 85.12444,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6500 m)",
+     "lat": 28.34,
+     "lon": 85.12306,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4580,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Unterer Teil der Nordwand",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 6100,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 6500,
+     "bis_z": 7043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979",
+    "https://himalayan-database.climbing-history.org/peak/GAN3",
+    "https://en.wikipedia.com/wiki/Salasungo"
+   ],
+   "offen": "Lagerhöhen belegt, Lage geschätzt. Die Datenbank nennt für das Basislager 4580 und 4700 m.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN379301/1979 (Nordwand)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN3 (Fahrten)",
+    "Salasungo Ganesh III first ascent 1981 1979 Japanese southeast ridge claim; south ridge; north face Lapsang"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SALASUNGO_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südgrat aus der Südwand (Polen 1983, bis 6800 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Krzysztof Wielicki, Andrzej Hartman, Ryszard Pawlowski (Leiter Janusz Majer), 23. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "VI (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 28.29944,
+     "lon": 85.10306,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1",
+     "lat": 28.32194,
+     "lon": 85.11528,
+     "z": 5353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2",
+     "lat": 28.32667,
+     "lon": 85.11722,
+     "z": 5943,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 3",
+     "lat": 28.33361,
+     "lon": 85.11694,
+     "z": 6444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6800 m)",
+     "lat": 28.33556,
+     "lon": 85.11778,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Südseite",
+     "von_z": 4300,
+     "bis_z": 5353,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN383301/1983"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5353,
+     "bis_z": 5943,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN383301/1983"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5943,
+     "bis_z": 6444,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN383301/1983"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6444,
+     "bis_z": 6800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN383301/1983"
+    },
+    {
+     "name": "Obere Felsen (nie auf dieser Linie begangen)",
+     "von_z": 6800,
+     "bis_z": 7043,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN383301/1983"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN383301/1983",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Der Listenname nennt den Südgrat als Erstbesteigungsroute. Das stimmt nach den Quellen nicht, die Erstbesteigung ging 1979 über die Nordwand. Hartman starb 1983 beim Abseilen. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN383301/1983 (1983)",
+    "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Polen)",
+    "Salasungo Ganesh III first ascent 1981 1979 Japanese southeast ridge claim; south ridge; north face Lapsang"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SALASUNGO_SW_FACE_1984",
+   "name": "Südwestwand, oben Westgrat (Allen und Kekus 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Rick Allen, Nick Kekus, 15. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht, neun Tage ohne Fixseile",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 28.29944,
+     "lon": 85.10306,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1 (5000 m)",
+     "lat": 28.31861,
+     "lon": 85.11278,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 2 (5400 m)",
+     "lat": 28.32194,
+     "lon": 85.11583,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 4 (6000 m)",
+     "lat": 28.32667,
+     "lon": 85.11778,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 5 (6200 m)",
+     "lat": 28.33167,
+     "lon": 85.11639,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 6 (6500 m)",
+     "lat": 28.33361,
+     "lon": 85.11722,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 7 (6900 m)",
+     "lat": 28.33583,
+     "lon": 85.11861,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984"
+    },
+    {
+     "name": "Rinnen",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984"
+    },
+    {
+     "name": "Steiles Eis",
+     "von_z": 5400,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984"
+    },
+    {
+     "name": "Felsquerung",
+     "von_z": 6000,
+     "bis_z": 6200,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+    },
+    {
+     "name": "Eishänge",
+     "von_z": 6200,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984"
+    },
+    {
+     "name": "Zum Westgrat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 6900,
+     "bis_z": 7043,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN384302/1984",
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Zweite Begehung des Berges über eine neue Linie, nahe am polnischen Versuch 1983. Die Berichte nennen den Berg noch Ganesh II. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN384302/1984 (Biwaks)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-ii-south-face/ (Bericht Allen)",
+    "Ganesh III 1984 Swiss west ridge; 1984 British southwest face Salasungo ascent AAJ"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SALASUNGO_WEST_RIDGE",
+   "name": "Westgrat vom Sattel zum Pabil (Schweizer 1984, Koreaner 1986)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Schweizer unter Roland Garin (6400 m), Koreaner 1986 (6600 m)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 28.31028,
+     "lon": 85.08944,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5300 m)",
+     "lat": 28.33028,
+     "lon": 85.09389,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Sattel (6200 m)",
+     "lat": 28.34306,
+     "lon": 85.09806,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1984 (6400 m)",
+     "lat": 28.34333,
+     "lon": 85.10444,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1986 (6600 m)",
+     "lat": 28.34278,
+     "lon": 85.10972,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat (nie begangen)",
+     "lat": 28.34139,
+     "lon": 85.11306,
+     "z": 6758,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Süden",
+     "von_z": 4300,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384301/1984"
+    },
+    {
+     "name": "Flanke zum Sattel",
+     "von_z": 5300,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384301/1984"
+    },
+    {
+     "name": "Gratbeginn",
+     "von_z": 6200,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN384301/1984"
+    },
+    {
+     "name": "Scharfer Wechtengrat",
+     "von_z": 6400,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN386101/1986"
+    },
+    {
+     "name": "Brüchiger Fels",
+     "von_z": 6600,
+     "bis_z": 6758,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN386101/1986"
+    },
+    {
+     "name": "Gipfelgrat (geschätzt)",
+     "von_z": 6758,
+     "bis_z": 7043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN386101/1986"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN384301/1984",
+    "https://himalayan-database.climbing-history.org/expedition/GAN386101/1986",
+    "https://himalayanclub.org/hj/42/6/ganesh-himal/"
+   ],
+   "offen": "Bei den Koreanern fehlten den beiden Vordersten noch etwa 2 km. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN384301/1984 (1984)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN386101/1986 (1986)",
+    "Ganesh III 1984 Swiss west ridge; 1984 British southwest face Salasungo ascent AAJ"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SALASUNGO_SE_FACE_EAST_RIDGE_1980",
+   "name": "Südostwand zum Ostgrat (Schweizer 1980, bis etwa 6000 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Schweizer unter Peter Molinari, 16. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4650 m)",
+     "lat": 28.29194,
+     "lon": 85.13389,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5650 m)",
+     "lat": 28.32472,
+     "lon": 85.13528,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6000 m)",
+     "lat": 28.33222,
+     "lon": 85.13028,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (nie begangen)",
+     "lat": 28.33444,
+     "lon": 85.12694,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Hänge",
+     "von_z": 4650,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN380301/1980"
+    },
+    {
+     "name": "Sehr brüchiges Eis",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN380301/1980"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 6000,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN380301/1980"
+    },
+    {
+     "name": "Ostgrat (geschätzt)",
+     "von_z": 6300,
+     "bis_z": 7043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN380301/1980"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN380301/1980"
+   ],
+   "offen": "Das Eis war zu brüchig für Eisschrauben. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN380301/1980 (1980)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SALASUNGO_SE_RIDGE_1979",
+   "name": "Südostgrat (Japaner 1979, bis 6100 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Japaner unter Takeo Ohmori",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4580 m)",
+     "lat": 28.36278,
+     "lon": 85.15444,
+     "z": 4580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5200 m)",
+     "lat": 28.3525,
+     "lon": 85.13694,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6100 m)",
+     "lat": 28.33167,
+     "lon": 85.13333,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4580,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 5200,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Fortsetzung (geschätzt)",
+     "von_z": 6100,
+     "bis_z": 7043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979",
+    "https://himalayan-database.climbing-history.org/peak/GAN3"
+   ],
+   "offen": "Zu schwierig, die Gruppe wechselte zur Nordwand. Verlauf nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN379301/1979 (Südostgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SALASUNGO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Erstbesteigung",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Sangjung-Gletscher (4580 m)",
+     "lat": 28.36278,
+     "lon": 85.15444,
+     "z": 4580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5200 m)",
+     "lat": 28.3525,
+     "lon": 85.13694,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.35,
+     "lon": 85.13028,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6100 m)",
+     "lat": 28.34528,
+     "lon": 85.12444,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6500 m)",
+     "lat": 28.34,
+     "lon": 85.12306,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4580,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Unterer Teil der Nordwand",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 6100,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 6500,
+     "bis_z": 7043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979",
+    "https://explorersweb.com/?p=80495"
+   ],
+   "offen": "Ein üblicher Weg ist nicht belegt, der Berg wird kaum begangen. Zugang von Norden heute fraglich.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/?p=80495 (Übersicht)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_SALASUNGO_NORTH_FACE"
+  },
+  {
+   "id": "MM_NEU_SALASUNGO_ABSTIEG",
+   "name": "Abstieg über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Japaner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Sangjung-Gletscher (4580 m)",
+     "lat": 28.36278,
+     "lon": 85.15444,
+     "z": 4580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5200 m)",
+     "lat": 28.3525,
+     "lon": 85.13694,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.35,
+     "lon": 85.13028,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6100 m)",
+     "lat": 28.34528,
+     "lon": 85.12444,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6500 m)",
+     "lat": 28.34,
+     "lon": 85.12306,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Salasungo",
+     "lat": 28.33556,
+     "lon": 85.12222,
+     "z": 7043,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 4580,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5700,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    },
+    {
+     "name": "Eiswand abseilen",
+     "von_z": 6100,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979",
+     "abseilen": true,
+     "hoehe_m": 400
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 6500,
+     "bis_z": 7043,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN379301/1979"
+   ],
+   "offen": "Wie im Aufstieg angenommen.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN379301/1979 (Rückweg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
