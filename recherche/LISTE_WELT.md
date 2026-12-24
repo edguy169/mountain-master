@@ -326,7 +326,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 68.1 Katalonische Berge, Montserrat (1 Ziele, 0 Einträge)
 
-- [ ] Montserrat (1236 m), 0, `recherche/massiv_72/NEU_Katalonische Berge_Montserrat.json`
+- [x] Montserrat (1236 m), 0, `recherche/massiv_72/NEU_Katalonische Berge_Montserrat.json`
 
 ### Stück 67.1 Katalonische Berge, Pedraforca (1 Ziele, 0 Einträge)
 
