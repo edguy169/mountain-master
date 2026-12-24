@@ -1,0 +1,969 @@
+{
+ "ziel": "NEU|Écrins|Ailefroide",
+ "name": "Ailefroide",
+ "hoehe": 3954,
+ "lat": 44.885,
+ "lon": 6.35611,
+ "gestein": [
+  {
+   "was": "Granit und Gneis, in Rinnen brüchig",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://grandes-courses-guide.com/2018/11/17/topo-gervasutti-ailefroide/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge du Sélé",
+   "lat": 44.882,
+   "lon": 6.339,
+   "z": 2511,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge Temple Écrins",
+   "lat": 44.922,
+   "lon": 6.328,
+   "z": 2410,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://guides-ecrins.com/Face-Nord-de-l-Ailefroide-3954-m-Voie-Devies-Gervasutti.html?lang=fr"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_AILEFROIDE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1870,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Christian und Ulrich Almer und Christian Gertsch",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Sélé",
+     "lat": 44.882,
+     "lon": 6.339,
+     "z": 2511,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de l'Ailefroide",
+     "lat": 44.882,
+     "lon": 6.35,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 44.8835,
+     "lon": 6.358,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ailefroide",
+     "lat": 44.885,
+     "lon": 6.35611,
+     "z": 3954,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher",
+     "von_z": 2511,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3750,
+     "bis_z": 3954,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/L'Ailefroide",
+    "https://guides-ecrins.com/IMG/pdf/tarifs_2024_bgae_-_2024-06-03.pdf",
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "7. Juli 1870.",
+   "gleich_wie": "MM_NEU_AILEFROIDE_SUEDSEITE"
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1870,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Christian und Ulrich Almer und Christian Gertsch",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Sélé",
+     "lat": 44.882,
+     "lon": 6.339,
+     "z": 2511,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de l'Ailefroide",
+     "lat": 44.882,
+     "lon": 6.35,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 44.8835,
+     "lon": 6.358,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ailefroide",
+     "lat": 44.885,
+     "lon": 6.35611,
+     "z": 3954,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher",
+     "von_z": 2511,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3750,
+     "bis_z": 3954,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/L'Ailefroide",
+    "https://guides-ecrins.com/IMG/pdf/tarifs_2024_bgae_-_2024-06-03.pdf",
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_AILEFROIDE_SUEDSEITE"
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_SUEDSEITE",
+   "name": "Normalweg von Süden",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1870,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Christian und Ulrich Almer und Christian Gertsch",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Sélé",
+     "lat": 44.882,
+     "lon": 6.339,
+     "z": 2511,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de l'Ailefroide",
+     "lat": 44.882,
+     "lon": 6.35,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 44.8835,
+     "lon": 6.358,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ailefroide",
+     "lat": 44.885,
+     "lon": 6.35611,
+     "z": 3954,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher",
+     "von_z": 2511,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Südflanke",
+     "von_z": 3300,
+     "bis_z": 3750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3750,
+     "bis_z": 3954,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/L'Ailefroide",
+    "https://guides-ecrins.com/IMG/pdf/tarifs_2024_bgae_-_2024-06-03.pdf",
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "7. Juli 1870."
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_DEVIES_GERVASUTTI",
+   "name": "Nordwestwand, Voie Devies und Gervasutti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Lucien Devies und Giusto Gervasutti",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ED-, 5+",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Temple Écrins",
+     "lat": 44.922,
+     "lon": 6.328,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Pfeilers",
+     "lat": 44.89,
+     "lon": 6.35,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerbrèche",
+     "lat": 44.888,
+     "lon": 6.353,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ailefroide",
+     "lat": 44.885,
+     "lon": 6.35611,
+     "z": 3954,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Glacier de Coste Rouge",
+     "von_z": 2410,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://grandes-courses-guide.com/2018/11/17/topo-gervasutti-ailefroide/"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://grandes-courses-guide.com/2018/11/17/topo-gervasutti-ailefroide/"
+    },
+    {
+     "name": "Platten und Risse zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3954,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://grandes-courses-guide.com/2018/11/17/topo-gervasutti-ailefroide/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://grandes-courses-guide.com/2018/11/17/topo-gervasutti-ailefroide/",
+    "https://guides-ecrins.com/Face-Nord-de-l-Ailefroide-3954-m-Voie-Devies-Gervasutti.html?lang=fr",
+    "http://robinrevest.com/Grandes-courses-Alpinisme.html"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "23. und 24. Juli 1936. 1000 bis 1100 m."
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_ARETE_DE_COSTE_ROUGE",
+   "name": "Arête de Coste Rouge zur Zentralspitze",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Angelo Dibona und Guido Mayer",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "D",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier Noir unter der Ailefroide",
+     "lat": 44.895,
+     "lon": 6.372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col de Coste Rouge",
+     "lat": 44.8915,
+     "lon": 6.359,
+     "z": 3152,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Coste Rouge Grat",
+     "lat": 44.888,
+     "lon": 6.359,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ailefroide Zentralspitze",
+     "lat": 44.886,
+     "lon": 6.3575,
+     "z": 3927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ailefroide",
+     "lat": 44.885,
+     "lon": 6.35611,
+     "z": 3954,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir zum Col",
+     "von_z": 2900,
+     "bis_z": 3152,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/fr/les-alpes/lailefroide-par-larete-de-coste-rouge-4870/"
+    },
+    {
+     "name": "Gratsockel",
+     "von_z": 3152,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/fr/les-alpes/lailefroide-par-larete-de-coste-rouge-4870/"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3600,
+     "bis_z": 3927,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/fr/les-alpes/lailefroide-par-larete-de-coste-rouge-4870/"
+    },
+    {
+     "name": "Übergang zum Hauptgipfel",
+     "von_z": 3927,
+     "bis_z": 3954,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/fr/les-alpes/lailefroide-par-larete-de-coste-rouge-4870/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.sac-cas.ch/fr/les-alpes/lailefroide-par-larete-de-coste-rouge-4870/",
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp",
+    "http://robinrevest.com/Grandes-courses-Alpinisme.html"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Endet auf der Zentralspitze (3927 m), von dort Grat zum Hauptgipfel."
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_NORDWAND_FOURASTIER",
+   "name": "Nordwand der Pointe Fourastier, Voie Fourastier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Maurice Fourastier, Henri Le Breton und A. Manhès",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier Noir unter der Ailefroide",
+     "lat": 44.895,
+     "lon": 6.372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Nordwand Fourastier",
+     "lat": 44.889,
+     "lon": 6.366,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixedband Fourastier",
+     "lat": 44.886,
+     "lon": 6.365,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe Fourastier",
+     "lat": 44.8842,
+     "lon": 6.362,
+     "z": 3907,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscheranstieg",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Eisfelder",
+     "von_z": 3100,
+     "bis_z": 3550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    },
+    {
+     "name": "Mixed Ausstieg",
+     "von_z": 3550,
+     "bis_z": 3907,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/L'Ailefroide"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/L'Ailefroide",
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp",
+    "http://robinrevest.com/Grandes-courses-Alpinisme.html"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "1. September 1936. 800 m Mixed. Endet auf der Pointe Fourastier (3907 m)."
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_TRAVERSE_DER_GRATE",
+   "name": "Überschreitung von der Ostspitze zum Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Sélé",
+     "lat": 44.882,
+     "lon": 6.339,
+     "z": 2511,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ailefroide Ostspitze",
+     "lat": 44.883,
+     "lon": 6.367,
+     "z": 3847,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche zwischen Ost und Zentralspitze",
+     "lat": 44.8845,
+     "lon": 6.363,
+     "z": 3830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ailefroide Zentralspitze",
+     "lat": 44.886,
+     "lon": 6.3575,
+     "z": 3927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ailefroide",
+     "lat": 44.885,
+     "lon": 6.35611,
+     "z": 3954,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südanstieg zur Ostspitze",
+     "von_z": 2511,
+     "bis_z": 3847,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    },
+    {
+     "name": "Gratstück mit Abstieg",
+     "von_z": 3847,
+     "bis_z": 3830,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    },
+    {
+     "name": "Aufschwung Zentralspitze",
+     "von_z": 3830,
+     "bis_z": 3927,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3927,
+     "bis_z": 3954,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp",
+    "https://guides-ecrins.com/IMG/pdf/tarifs_2024_bgae_-_2024-06-03.pdf"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Nur Name und Grad belegt. Verlauf geschätzt. Zwischen den Spitzen geht der Grat auch runter."
+  },
+  {
+   "id": "MM_NEU_AILEFROIDE_NORDOST_HAENGEGLETSCHER",
+   "name": "Nordostwand über den Hängegletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1959,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. Makhota und W. Stefan",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "D+ (geschätzt)",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier Noir unter der Ailefroide",
+     "lat": 44.895,
+     "lon": 6.372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Hängegletscher",
+     "lat": 44.889,
+     "lon": 6.36,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher Ailefroide",
+     "lat": 44.8875,
+     "lon": 6.359,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ailefroide Zentralspitze",
+     "lat": 44.886,
+     "lon": 6.3575,
+     "z": 3927,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felssockel",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    },
+    {
+     "name": "Gletscherbruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 3650,
+     "bis_z": 3927,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sitesavisiter.com/wiki/ailefroide?spmchkbj=spmprvbj4gxp",
+    "https://fr.wikipedia.org/wiki/L'Ailefroide"
+   ],
+   "gesucht": [
+    "Ailefroide voies classiques face nord Devies-Gervasutti, Coste Rouge, arête de Coste Rouge, pilier Fourastier cotation première ascension",
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Nur der Name ist belegt. 22. Juli 1959. Endet auf der Zentralspitze."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Weitere Goulotten der Nordostwand und neuere Kletterrouten nicht gefunden."
+}

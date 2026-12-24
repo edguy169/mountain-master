@@ -150,7 +150,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 27.1 Écrins (7 Ziele, 37 Einträge)
 
 - [x] Dôme de Neige des Écrins (4015 m), 0, `recherche/massiv_33/NEU_Écrins_Dôme de Neige des Écrins.json`
-- [ ] Ailefroide (3954 m), 0, `recherche/massiv_33/NEU_Écrins_Ailefroide.json`
+- [x] Ailefroide (3954 m), 0, `recherche/massiv_33/NEU_Écrins_Ailefroide.json`
 - [ ] Mont Pelvoux (3946 m), 0, `recherche/massiv_33/NEU_Écrins_Mont Pelvoux.json`
 - [ ] Les Bans (3669 m), 0, `recherche/massiv_33/NEU_Écrins_Les Bans.json`
 - [ ] Aiguille Dibona (3131 m), 0, `recherche/massiv_33/NEU_Écrins_Aiguille Dibona.json`
