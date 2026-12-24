@@ -1,0 +1,1223 @@
+{
+ "ziel": "OBJ_HIMALAYA_KISHTWAR_HIMALAYA_HAGSHU",
+ "name": "Hagshu",
+ "hoehe": 6515,
+ "lat": 33.54408,
+ "lon": 76.46489,
+ "gestein": [
+  {
+   "was": "Rippe der Nordwand (Lindič 2014)",
+   "gestein": "Fels, Gesteinsart nicht genannt",
+   "fest": "fest",
+   "quelle": "https://www.petzl.com/DK/en/Sport/News/2014-11-17/Hagshu-2014--New-route-up-the-north-face"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Hagshu",
+   "lat": 33.54408,
+   "lon": 76.46489,
+   "z": 6515,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel (rund 6330 m)",
+   "lat": 33.5495,
+   "lon": 76.4642,
+   "z": 6330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 4400 m auf der Westmoräne des Hagshu-Gletschers",
+   "lat": 33.5975,
+   "lon": 76.45167,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 4660 m unter dem Berg",
+   "lat": 33.57,
+   "lon": 76.46806,
+   "z": 4660,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+  },
+  {
+   "art": "lager",
+   "name": "Plateau unter dem Südostgrat (rund 5700 m)",
+   "lat": 33.53583,
+   "lon": 76.47056,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Südostgrat (rund 6200 m)",
+   "lat": 33.54167,
+   "lon": 76.46889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak auf schmaler Rippe (6320 m)",
+   "lat": 33.5503,
+   "lon": 76.464,
+   "z": 6320,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+  },
+  {
+   "art": "ort",
+   "name": "Hagshu La (Übergang Zanskar–Kishtwar)",
+   "lat": 33.515,
+   "lon": 76.485,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_HAGSHU_POLISH_FIRST_KNOWN_ASCENT",
+   "name": "Südostgrat von Süden (polnische Erstbegehung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Paweł Józefowicz und Dariusz Załuski (Polen), 9. September 1989, ohne Genehmigung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Fels UIAA VI- und 15 m Eis 80 Grad",
+   "grad_uiaa": "Fels VI, Eis 80 Grad",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager in der Hagshu Nala südlich des Bergs",
+     "lat": 33.52083,
+     "lon": 76.45722,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der 500-m-Rinne",
+     "lat": 33.52583,
+     "lon": 76.46222,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Südostgrat (rund 5700 m)",
+     "lat": 33.53583,
+     "lon": 76.47056,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des Südostgrats",
+     "lat": 33.53944,
+     "lon": 76.47167,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Südostgrat (rund 6200 m)",
+     "lat": 33.54167,
+     "lon": 76.46889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsaufschwung am Südostgrat",
+     "lat": 33.543,
+     "lon": 76.4668,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hagshu",
+     "lat": 33.54408,
+     "lon": 76.46489,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zerklüfteter Gletscher aus der Hagshu Nala",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Rinne von 500 m bis 60 Grad zum Plateau",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Plateau bis zum Ansatz des Südostgrats",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Unterer Südostgrat, messerscharfe Firnschneide",
+     "von_z": 5950,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "15 m Eisstufe mit 80 Grad",
+     "von_z": 6200,
+     "bis_z": 6280,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Felspfeiler mit Stufe UIAA VI-",
+     "von_z": 6280,
+     "bis_z": 6420,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6420,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/",
+    "https://www.ukclimbing.com/news/item.php?id=69270",
+    "https://alpinist.com/?p=51710"
+   ],
+   "offen": "Jahr, Datum, Erstbegeher, Verlauf und Schlüsselstellen belegt (AAJ 2014, Nachtrag). Höhen der Stellen am Grat geschätzt. Józefowicz erlitt Erfrierungen.",
+   "gesucht": [
+    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
+    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+   ]
+  },
+  {
+   "id": "ROUTE_MX_HAGSHU_BRITISH_PERMITTED_ASCENT_NE_FACE",
+   "name": "Ost-Nordost-Wand, Mittellinie (britische Erstbegehung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Phil Booth, Max Holliday, Ken Hopper (Großbritannien), 16. September 1989, erste genehmigte Besteigung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Stellen schottisch 4, zwei Biwaks",
+   "grad_uiaa": "Eis WI3 bis WI4",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4400 m auf der Westmoräne des Hagshu-Gletschers",
+     "lat": 33.5975,
+     "lon": 76.45167,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter der Ost-Nordost-Wand",
+     "lat": 33.55,
+     "lon": 76.48,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Ost-Nordost-Wand",
+     "lat": 33.54833,
+     "lon": 76.47389,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1. Biwak in der Wand",
+     "lat": 33.54833,
+     "lon": 76.46972,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "2. Biwak in der Wand",
+     "lat": 33.54889,
+     "lon": 76.46722,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (rund 6330 m)",
+     "lat": 33.5495,
+     "lon": 76.4642,
+     "z": 6330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Hauptgipfel",
+     "lat": 33.547,
+     "lon": 76.4646,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hagshu",
+     "lat": 33.54408,
+     "lon": 76.46489,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Basislager über den Gletscher ins Becken unter der Wand, zwei Tage",
+     "von_z": 4400,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%20248-254%20India.pdf"
+    },
+    {
+     "name": "Vom Becken zur Randkluft",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Untere Wand zwischen Seracs und Rinnen",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Mittlere Wand bis zum zweiten Biwak",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Zwei Längen schottisch 4 über dem zweiten Biwak und Ausstieg",
+     "von_z": 6100,
+     "bis_z": 6330,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Gipfelgrat nach Südosten zum höchsten Punkt",
+     "von_z": 6330,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%20248-254%20India.pdf",
+    "https://www.mef.org.uk/expeditions/hagshu-peak-expedition",
+    "https://www.harishkapadia.com/?p=5469"
+   ],
+   "offen": "Die alte Kennung sagt Nordostwand, die Quellen Ostwand oder Ost-Nordost-Wand. Jahr, Datum, Namen belegt, Biwakhöhen nicht, alle Zwischenhöhen geschätzt. Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "gesucht": [
+    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
+    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+   ]
+  },
+  {
+   "id": "MM_NEU_HAGSHU_NORDWAND",
+   "name": "Nordwand (Slowenen 2014)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Aleš Česen, Luka Lindič, Marko Prezelj (Slowenien), 29. und 30. September 2014",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 70 bis 90 Grad, III, 1350 m",
+   "grad_uiaa": "III Fels, Eis WI5",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4400 m auf der Westmoräne des Hagshu-Gletschers",
+     "lat": 33.5975,
+     "lon": 76.45167,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager 4660 m unter dem Berg",
+     "lat": 33.57,
+     "lon": 76.46806,
+     "z": 4660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 33.55917,
+     "lon": 76.46389,
+     "z": 5180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der sehr steilen Eiszone",
+     "lat": 33.55528,
+     "lon": 76.46333,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 33.55306,
+     "lon": 76.46472,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf schmaler Rippe (6320 m)",
+     "lat": 33.5503,
+     "lon": 76.464,
+     "z": 6320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (rund 6330 m)",
+     "lat": 33.5495,
+     "lon": 76.4642,
+     "z": 6330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Hauptgipfel",
+     "lat": 33.547,
+     "lon": 76.4646,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hagshu",
+     "lat": 33.54408,
+     "lon": 76.46489,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Hagshu-Gletscher",
+     "von_z": 4400,
+     "bis_z": 5180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+    },
+    {
+     "name": "Rund 300 m seilfrei bis zum steilsten Teil",
+     "von_z": 5180,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+    },
+    {
+     "name": "Sehr steiles, von Spindrift poliertes Eis",
+     "von_z": 5550,
+     "bis_z": 6000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+    },
+    {
+     "name": "Obere Wand, härter als erwartet, ohne guten Biwakplatz, Rippe mit festem Fels",
+     "von_z": 6000,
+     "bis_z": 6320,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.petzl.com/DK/en/Sport/News/2014-11-17/Hagshu-2014--New-route-up-the-north-face"
+    },
+    {
+     "name": "Zum Nordgipfel und über Sattel und Grat zum Hauptgipfel",
+     "von_z": 6320,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/",
+    "https://www.planetmountain.com/en/news/alpinism/hagshu-north-face-first-ascent-by-ales-cesen-luka-lindic-and-marko-prezelj.html",
+    "https://www.petzl.com/DK/en/Sport/News/2014-11-17/Hagshu-2014--New-route-up-the-north-face",
+    "https://www.ukclimbing.com/news/item.php?id=69270"
+   ],
+   "offen": "Jahr, Erstbegeher, Grad, Länge, Lager 4400 und 4660 m und Biwak 6320 m belegt. Die Slowenen geben für den Hauptgipfel 6657 m an, die Liste 6515 m. Wandhöhen dazwischen geschätzt. Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "gesucht": [
+    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
+    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+   ]
+  },
+  {
+   "id": "MM_NEU_HAGSHU_NORDOSTWAND_FOWLER",
+   "name": "Nordostwand und Überschreitung (Fowler, Ramsden)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Mick Fowler und Paul Ramsden (Großbritannien), Nordgipfel 5. und Hauptgipfel 6. Oktober 2014, vier Biwaks in der Wand",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": "Mixed, kein Zahlengrad genannt, geschätzt Fels V und WI4",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4400 m auf der Westmoräne des Hagshu-Gletschers",
+     "lat": 33.5975,
+     "lon": 76.45167,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager 4660 m unter dem Berg",
+     "lat": 33.57,
+     "lon": 76.46806,
+     "z": 4660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 33.555,
+     "lon": 76.47444,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang über der Randkluft",
+     "lat": 33.55361,
+     "lon": 76.47194,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Felsstufe",
+     "lat": 33.55111,
+     "lon": 76.4675,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach rechts unter dem Nordgipfel",
+     "lat": 33.5502,
+     "lon": 76.466,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (rund 6330 m)",
+     "lat": 33.5495,
+     "lon": 76.4642,
+     "z": 6330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Hauptgipfel",
+     "lat": 33.547,
+     "lon": 76.4646,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hagshu",
+     "lat": 33.54408,
+     "lon": 76.46489,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Gletscher zum Wandfuß",
+     "von_z": 4400,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Randkluft und glasiger Eishang",
+     "von_z": 5150,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Steile Schwachstelle mit Eiszapfen rechts der schottisch wirkenden Rinne, schweres Mixed",
+     "von_z": 5450,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Heikle Mixedlängen und harte Eishänge zum Gipfelaufbau",
+     "von_z": 5850,
+     "bis_z": 6150,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Querung nach rechts auf die slowenische Spur, steiler sonniger Fels zum Nordgipfel",
+     "von_z": 6150,
+     "bis_z": 6330,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Sattel und langer Grat zum Hauptgipfel",
+     "von_z": 6330,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/70/12/hagshu-northeast-face",
+    "https://www.mef.org.uk/uploads/uploads/MEF-14-10.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/hagshu-ne-face-new-kishtwar-climb-by-mick-fowler-and-paul-ramsden.html"
+   ],
+   "offen": "Jahr, Erstbegeher und Verlauf belegt, Grad nur als ED, Schwierigkeitswerte geschätzt. Keine Höhen der Biwaks veröffentlicht. Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "gesucht": [
+    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
+    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+   ]
+  },
+  {
+   "id": "MM_NEU_HAGSHU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ost-Nordost-Wand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Phil Booth, Max Holliday, Ken Hopper (Großbritannien), 16. September 1989, erste genehmigte Besteigung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Stellen schottisch 4, zwei Biwaks",
+   "grad_uiaa": "Eis WI3 bis WI4",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4400 m auf der Westmoräne des Hagshu-Gletschers",
+     "lat": 33.5975,
+     "lon": 76.45167,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken unter der Ost-Nordost-Wand",
+     "lat": 33.55,
+     "lon": 76.48,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Ost-Nordost-Wand",
+     "lat": 33.54833,
+     "lon": 76.47389,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1. Biwak in der Wand",
+     "lat": 33.54833,
+     "lon": 76.46972,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "2. Biwak in der Wand",
+     "lat": 33.54889,
+     "lon": 76.46722,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (rund 6330 m)",
+     "lat": 33.5495,
+     "lon": 76.4642,
+     "z": 6330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Hauptgipfel",
+     "lat": 33.547,
+     "lon": 76.4646,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hagshu",
+     "lat": 33.54408,
+     "lon": 76.46489,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Basislager über den Gletscher ins Becken unter der Wand, zwei Tage",
+     "von_z": 4400,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%20248-254%20India.pdf"
+    },
+    {
+     "name": "Vom Becken zur Randkluft",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Untere Wand zwischen Seracs und Rinnen",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Mittlere Wand bis zum zweiten Biwak",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Zwei Längen schottisch 4 über dem zweiten Biwak und Ausstieg",
+     "von_z": 6100,
+     "bis_z": 6330,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Gipfelgrat nach Südosten zum höchsten Punkt",
+     "von_z": 6330,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1990-91_files/AJ%201990%20248-254%20India.pdf",
+    "https://www.mef.org.uk/expeditions/hagshu-peak-expedition",
+    "https://www.harishkapadia.com/?p=5469"
+   ],
+   "offen": "Die Briten nannten die Kletterei verhältnismäßig leicht, aber ernst. Damit die leichteste bekannte Linie (Einschätzung). Vom Nordgipfel geht es kurz in den Sattel runter.",
+   "gesucht": [
+    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
+    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+   ],
+   "gleich_wie": "ROUTE_MX_HAGSHU_BRITISH_PERMITTED_ASCENT_NE_FACE"
+  },
+  {
+   "id": "MM_NEU_HAGSHU_ABSTIEG",
+   "name": "Abstieg: Südostgrat mit Abseilen (polnische Linie)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Erstbegeher 1989, seit 2014 üblicher Abstieg (Slowenen, Fowler und Ramsden)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steile Abseilstellen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager in der Hagshu Nala südlich des Bergs",
+     "lat": 33.52083,
+     "lon": 76.45722,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der 500-m-Rinne",
+     "lat": 33.52583,
+     "lon": 76.46222,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Südostgrat (rund 5700 m)",
+     "lat": 33.53583,
+     "lon": 76.47056,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des Südostgrats",
+     "lat": 33.53944,
+     "lon": 76.47167,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Südostgrat (rund 6200 m)",
+     "lat": 33.54167,
+     "lon": 76.46889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsaufschwung am Südostgrat",
+     "lat": 33.543,
+     "lon": 76.4668,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hagshu",
+     "lat": 33.54408,
+     "lon": 76.46489,
+     "z": 6515,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Plateau durch die Rinne und über den Gletscher hinab",
+     "von_z": 4900,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/"
+    },
+    {
+     "name": "500-m-Rinne zum Plateau",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/under-moonlight-6035m-southwest-flank-hanas-men-6191m-east-face-hagshu-6515m-southeast-ridge-attempt/"
+    },
+    {
+     "name": "Oberes Hagshu-Plateau bis unter den Grat, bei Whiteout schwer zu finden",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Schärferer Gratteil",
+     "von_z": 5950,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    },
+    {
+     "name": "Abseilen über die Felspfeiler und die Eisstufe",
+     "von_z": 6200,
+     "bis_z": 6420,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face",
+     "abseilen": true,
+     "hoehe_m": 220
+    },
+    {
+     "name": "Gipfelgrat hinab am Biwakplatz der Slowenen vorbei",
+     "von_z": 6420,
+     "bis_z": 6515,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/70/12/hagshu-northeast-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/70/12/hagshu-northeast-face",
+    "https://americanalpineclub.org/publications/aaj/hagshu-north-face-and-other-first-ascents/",
+    "https://www.mef.org.uk/uploads/uploads/MEF-14-10.pdf"
+   ],
+   "offen": "Die Slowenen gingen von hier nach Norden zurück zum Basislager, Fowler brauchte mit Biwak unter den Schwierigkeiten insgesamt rund sieben Tage für die Runde. Eingetragen ist die Linie nach Süden wie 1989. Höhen geschätzt.",
+   "gesucht": [
+    "Hagshu 6515 m climbing history north face first ascent Kishtwar",
+    "Hagshu 1989 first ascent Polish Zanskar side east face British Holliday Booth Hopper Himalayan Journal",
+    "Hagshu south face OR southeast ridge new route 2016 2018 2019 2023 ascent Kishtwar climbers summit"
+   ]
+  }
+ ]
+}
