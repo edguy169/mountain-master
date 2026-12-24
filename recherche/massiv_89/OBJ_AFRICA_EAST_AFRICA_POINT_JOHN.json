@@ -58,23 +58,30 @@
    "wegpunkte": [
     {
      "name": "Lewisgletscher unter Point John",
-     "lat": -0.1578,
-     "lon": 37.3112,
-     "z": 4650,
+     "lat": -0.1595,
+     "lon": 37.3118,
+     "z": 4620,
      "genau": "geschätzt"
     },
     {
      "name": "Fuß der Südostrinne",
-     "lat": -0.1574,
-     "lon": 37.3105,
-     "z": 4720,
+     "lat": -0.1587,
+     "lon": 37.3112,
+     "z": 4660,
      "genau": "geschätzt"
     },
     {
-     "name": "Kopf der Südostrinne",
-     "lat": -0.1569,
-     "lon": 37.3097,
-     "z": 4840,
+     "name": "Gabelung der Rinne",
+     "lat": -0.1579,
+     "lon": 37.3105,
+     "z": 4740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "V Scharte am Grat",
+     "lat": -0.157,
+     "lon": 37.3098,
+     "z": 4820,
      "genau": "geschätzt"
     },
     {
@@ -82,30 +89,46 @@
      "lat": -0.15667,
      "lon": 37.30944,
      "z": 4883,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Schutt zur Rinne",
-     "von_z": 4650,
-     "bis_z": 4720,
+     "name": "Schutt und Firn zur Rinne",
+     "von_z": 4620,
+     "bis_z": 4660,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 32,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
     },
     {
-     "name": "Südostrinne",
-     "von_z": 4720,
-     "bis_z": 4840,
+     "name": "Breite Rinne in der Südostseite",
+     "von_z": 4660,
+     "bis_z": 4740,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
+    },
+    {
+     "name": "Rechter Ast, kurz vor dem Grat am schwersten",
+     "von_z": 4740,
+     "bis_z": 4820,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 1,
@@ -113,16 +136,16 @@
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
     },
     {
-     "name": "Gipfelblöcke",
-     "von_z": 4840,
+     "name": "Von der V Scharte zum Gipfel, noch einmal schwer",
+     "von_z": 4820,
      "bis_z": 4883,
-     "baustein": "Leichter Fels",
+     "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
      "steil_grad": 50,
@@ -132,23 +155,20 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en-academic.com/dic.nsf/enwiki/11772547",
-    "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/",
+    "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605",
+    "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956",
     "https://en.wikipedia.org/wiki/Mount_Kenya"
    ],
-   "offen": "18. Dezember 1929. Lage und Höhen geschätzt, das Höhenraster bildet die Zacken nicht ab.",
+   "offen": "18. Dezember 1929. Rund 350 m Kletterei laut thecrag, halber Tag. Höhen der Zwischenpunkte geschätzt, das Höhenraster bildet die Zacken nicht ab.",
    "gesucht": [
-    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
-    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
-    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
-    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
-    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
-    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+    "Point John South East Gully Mount Kenya route description pitches",
+    "Mount Kenya Point John Südostrinne Klettern Tourenbericht",
+    "Point John SE gully trip report abseil stations climb Austrian Hut hours"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -173,24 +193,24 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
+     "name": "Zinne am Südgrat des Nelion",
+     "lat": -0.155,
+     "lon": 37.3093,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Scharte vor Point John",
      "lat": -0.1558,
-     "lon": 37.3096,
+     "lon": 37.3095,
      "z": 4720,
      "genau": "geschätzt"
     },
     {
-     "name": "Zackengrat",
+     "name": "Sehr schwere Rinne",
      "lat": -0.1562,
-     "lon": 37.3096,
-     "z": 4790,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Rinne unter dem Gipfel",
-     "lat": -0.1565,
      "lon": 37.3095,
-     "z": 4840,
+     "z": 4790,
      "genau": "geschätzt"
     },
     {
@@ -198,30 +218,30 @@
      "lat": -0.15667,
      "lon": 37.30944,
      "z": 4883,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Grat mit Haken",
-     "von_z": 4720,
-     "bis_z": 4790,
+     "name": "Südgrat des Nelion hinunter, Zinne mit drei Haken und alter Leiter",
+     "von_z": 4850,
+     "bis_z": 4720,
      "baustein": "Felsgrat",
      "fels": 5,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%20294-296%20Phillips%20Mt%20Kenya.pdf"
     },
     {
-     "name": "Sehr schwere Rinne",
-     "von_z": 4790,
-     "bis_z": 4840,
+     "name": "Unbeschriebene sehr schwere Rinne",
+     "von_z": 4720,
+     "bis_z": 4790,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 1,
@@ -229,41 +249,39 @@
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%20294-296%20Phillips%20Mt%20Kenya.pdf"
     },
     {
-     "name": "Gipfel",
-     "von_z": 4840,
+     "name": "Weitere Umwege zum Gipfel",
+     "von_z": 4790,
      "bis_z": 4883,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 50,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%20294-296%20Phillips%20Mt%20Kenya.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/",
     "https://www.alpinejournal.org.uk/Contents/Contents_1965_files/AJ%201965%20294-296%20Phillips%20Mt%20Kenya.pdf"
    ],
-   "offen": "Teil der großen Gratüberschreitung von Point Pigott bis Point John in drei Tagen, 1963 oder 1964. Lage und Höhen geschätzt, das Höhenraster bildet die Zacken nicht ab.",
+   "offen": "Teil der großen Gratüberschreitung von Point Pigott bis Point John in drei Tagen. Erst geht es vom Südgrat runter in die Scharte, dann in etwa 1,5 Stunden auf den Gipfel. Mehr nennt die Quelle nicht. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
-    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
-    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
-    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
-    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
-    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+    "Point John ridge traverse Mount Kenya Phillips Baillie South ridge battlement pegs Slade Sommerfelt",
+    "Mount Kenya grand traverse Pigott Batian Nelion Point John account route Very Severe gully",
+    "Mount Kenya Gratüberschreitung Point Pigott Batian Nelion Point John 1964 Phillips Baillie",
+    "Mount Kenya Point John north ridge from Nelion traverse gully col climb description",
+    "Rusty Baillie Phillips Mount Kenya traverse Point John first ascent ridge 1964"
    ],
    "vor_1963": false,
    "jahr_genau": "wahrscheinlich"
@@ -289,23 +307,30 @@
    "wegpunkte": [
     {
      "name": "Lewisgletscher unter Point John",
-     "lat": -0.1578,
-     "lon": 37.3112,
-     "z": 4650,
+     "lat": -0.1595,
+     "lon": 37.3118,
+     "z": 4620,
      "genau": "geschätzt"
     },
     {
      "name": "Fuß der Südostrinne",
-     "lat": -0.1574,
-     "lon": 37.3105,
-     "z": 4720,
+     "lat": -0.1587,
+     "lon": 37.3112,
+     "z": 4660,
      "genau": "geschätzt"
     },
     {
-     "name": "Kopf der Südostrinne",
-     "lat": -0.1569,
-     "lon": 37.3097,
-     "z": 4840,
+     "name": "Gabelung der Rinne",
+     "lat": -0.1579,
+     "lon": 37.3105,
+     "z": 4740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "V Scharte am Grat",
+     "lat": -0.157,
+     "lon": 37.3098,
+     "z": 4820,
      "genau": "geschätzt"
     },
     {
@@ -313,30 +338,46 @@
      "lat": -0.15667,
      "lon": 37.30944,
      "z": 4883,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Schutt zur Rinne",
-     "von_z": 4650,
-     "bis_z": 4720,
+     "name": "Schutt und Firn zur Rinne",
+     "von_z": 4620,
+     "bis_z": 4660,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 32,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
     },
     {
-     "name": "Südostrinne",
-     "von_z": 4720,
-     "bis_z": 4840,
+     "name": "Breite Rinne in der Südostseite",
+     "von_z": 4660,
+     "bis_z": 4740,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
+    },
+    {
+     "name": "Rechter Ast, kurz vor dem Grat am schwersten",
+     "von_z": 4740,
+     "bis_z": 4820,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 1,
@@ -344,16 +385,16 @@
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
     },
     {
-     "name": "Gipfelblöcke",
-     "von_z": 4840,
+     "name": "Von der V Scharte zum Gipfel, noch einmal schwer",
+     "von_z": 4820,
      "bis_z": 4883,
-     "baustein": "Leichter Fels",
+     "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
      "steil_grad": 50,
@@ -363,23 +404,20 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en-academic.com/dic.nsf/enwiki/11772547",
-    "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/",
+    "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605",
+    "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956",
     "https://en.wikipedia.org/wiki/Mount_Kenya"
    ],
    "offen": "18. Dezember 1929. Lage und Höhen geschätzt, das Höhenraster bildet die Zacken nicht ab.",
    "gesucht": [
-    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
-    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
-    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
-    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
-    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
-    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+    "Point John South East Gully Mount Kenya route description pitches",
+    "Mount Kenya Point John Südostrinne Klettern Tourenbericht",
+    "Point John SE gully trip report abseil stations climb Austrian Hut hours"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -396,30 +434,37 @@
    "frei_bis_1962": null,
    "grad_original": "Abseilen",
    "grad_uiaa": "II",
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
     {
      "name": "Lewisgletscher unter Point John",
-     "lat": -0.1578,
-     "lon": 37.3112,
-     "z": 4650,
+     "lat": -0.1595,
+     "lon": 37.3118,
+     "z": 4620,
      "genau": "geschätzt"
     },
     {
      "name": "Fuß der Südostrinne",
-     "lat": -0.1574,
-     "lon": 37.3105,
-     "z": 4720,
+     "lat": -0.1587,
+     "lon": 37.3112,
+     "z": 4660,
      "genau": "geschätzt"
     },
     {
-     "name": "Kopf der Südostrinne",
-     "lat": -0.1569,
-     "lon": 37.3097,
-     "z": 4840,
+     "name": "Gabelung der Rinne",
+     "lat": -0.1579,
+     "lon": 37.3105,
+     "z": 4740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "V Scharte am Grat",
+     "lat": -0.157,
+     "lon": 37.3098,
+     "z": 4820,
      "genau": "geschätzt"
     },
     {
@@ -427,30 +472,47 @@
      "lat": -0.15667,
      "lon": 37.30944,
      "z": 4883,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
      "name": "Schutt zurück",
-     "von_z": 4650,
-     "bis_z": 4720,
+     "von_z": 4620,
+     "bis_z": 4660,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 32,
+     "steil_grad": 30,
      "griffe": 3,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956"
     },
     {
-     "name": "Abseilen durch die Rinne",
-     "von_z": 4720,
-     "bis_z": 4840,
+     "name": "Untere Abseilstellen in der Rinne, je rund 25 m",
+     "von_z": 4660,
+     "bis_z": 4740,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956",
+     "abseilen": true
+    },
+    {
+     "name": "Obere Abseilstellen, mindestens drei über 30 m",
+     "von_z": 4740,
+     "bis_z": 4820,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 0,
@@ -459,18 +521,17 @@
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "alte Schlingen",
      "alle_tage": null,
-     "abseilen": true,
-     "hoehe_m": 120,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956",
+     "abseilen": true
     },
     {
-     "name": "Abklettern der Gipfelblöcke",
-     "von_z": 4840,
+     "name": "Abklettern vom Gipfel zur Scharte",
+     "von_z": 4820,
      "bis_z": 4883,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "baustein": "Felsgrat",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 50,
      "griffe": 3,
@@ -479,23 +540,16 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en-academic.com/dic.nsf/enwiki/11772547",
-    "https://en.wikipedia.org/wiki/Mount_Kenya"
+    "https://www.ukclimbing.com/logbook/crags/mount_kenya-3809/south_ridge-224956",
+    "https://www.thecrag.com/de/klettern/kenya/mnt-kenya/area/12557605"
    ],
-   "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung. Lage und Höhen geschätzt, das Höhenraster bildet die Zacken nicht ab.",
-   "gesucht": [
-    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
-    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
-    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
-    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
-    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
-    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
-   ],
+   "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung. Ohne Schnee lässt sich die Rinne auch abklettern (III). Höhen geschätzt.",
+   "gesucht": [],
    "vor_1963": null
   },
   {
@@ -515,17 +569,24 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Südwestwand",
+     "name": "Rechtes Ende der Südwestwand",
      "lat": -0.1575,
      "lon": 37.3085,
-     "z": 4600,
+     "z": 4640,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Südwest",
-     "lat": -0.157,
-     "lon": 37.309,
-     "z": 4750,
+     "name": "Ende der Schlüssellängen",
+     "lat": -0.1572,
+     "lon": 37.3089,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": -0.1569,
+     "lon": 37.3092,
+     "z": 4830,
      "genau": "geschätzt"
     },
     {
@@ -533,14 +594,14 @@
      "lat": -0.15667,
      "lon": 37.30944,
      "z": 4883,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Verschneidungen",
-     "von_z": 4600,
-     "bis_z": 4750,
+     "name": "1. Länge, Verschneidung und leicht überhängender Wulst, 5.10d",
+     "von_z": 4640,
+     "bis_z": 4680,
      "baustein": "Verschneidung",
      "fels": 7,
      "eis": 0,
@@ -551,38 +612,82 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/"
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-mt-kenya-pt-john-new-rock-routes/",
+     "laenge_m": 40
     },
     {
-     "name": "Überhängende Wülste",
-     "von_z": 4750,
-     "bis_z": 4883,
+     "name": "2. Länge, Querung in Verschneidungen und Überhang, 5.11c",
+     "von_z": 4680,
+     "bis_z": 4730,
      "baustein": "Dach und Überhang",
      "fels": 8,
      "eis": 0,
      "steil_grad": 95,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 2,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/"
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-mt-kenya-pt-john-new-rock-routes/",
+     "laenge_m": 50
+    },
+    {
+     "name": "3. und 4. Länge, Platten 5.9",
+     "von_z": 4730,
+     "bis_z": 4780,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-mt-kenya-pt-john-new-rock-routes/"
+    },
+    {
+     "name": "Rund 100 m leichter zum Südwestgrat, 5.7 bis 5.8",
+     "von_z": 4780,
+     "bis_z": 4830,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-mt-kenya-pt-john-new-rock-routes/",
+     "laenge_m": 100
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4830,
+     "bis_z": 4883,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/africa-kenya-mt-kenya-pt-john-new-rock-routes/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://americanalpineclub.org/publications/aaj/recon-mt-kenya/"
+    "https://americanalpineclub.org/publications/aaj/africa-kenya-mt-kenya-pt-john-new-rock-routes/"
    ],
-   "offen": "2004 erstmals frei durch Felix Berg und Charles Kamau. Wann die Linie zuerst mit Hilfsmitteln begangen wurde, ist nicht gefunden. Lage und Höhen geschätzt, das Höhenraster bildet die Zacken nicht ab.",
-   "gesucht": [
-    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
-    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
-    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
-    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
-    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
-    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
-   ],
+   "offen": "März 2004 erstmals frei durch Felix Berg und Charles Kamau. Die Route endet am Südwestgrat, der letzte Gratabschnitt und die Höhen sind geschätzt.",
+   "gesucht": [],
    "vor_1963": null
   }
  ],
