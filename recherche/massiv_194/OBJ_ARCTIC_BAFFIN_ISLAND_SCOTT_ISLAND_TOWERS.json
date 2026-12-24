@@ -1,0 +1,698 @@
+{
+ "ziel": "OBJ_ARCTIC_BAFFIN_ISLAND_SCOTT_ISLAND_TOWERS",
+ "name": "Scott Island towers",
+ "hoehe": 650,
+ "lat": 71.1125,
+ "lon": -71.224,
+ "gestein": [
+  {
+   "was": "Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt am Ship's Prow",
+   "lat": 71.1125,
+   "lon": -71.224,
+   "z": 650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Meereis",
+   "lat": 71.1175,
+   "lon": -71.2245,
+   "z": 0,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SCOTT_ISLAND_TOWERS_PRINCIPAL_TOWER_FIRST_ASCENT_LINE",
+   "name": "Ship's Prow Nordwand, The Hinayana",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Mike Libecki, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.8 A3+, 600 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis unter der Nordwand",
+     "lat": 71.1175,
+     "lon": -71.2245,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 71.1155,
+     "lon": -71.2243,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängezeltlager",
+     "lat": 71.1141,
+     "lon": -71.2242,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Ship's Prow",
+     "lat": 71.1125,
+     "lon": -71.224,
+     "z": 650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee zum Wandfuß",
+     "von_z": 0,
+     "bis_z": 80,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    },
+    {
+     "name": "Überhängende Risse",
+     "von_z": 80,
+     "bis_z": 360,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 360,
+     "bis_z": 650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/",
+    "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/",
+    "https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html"
+   ],
+   "offen": "23.04. bis 03.06.1999. Die alte Liste nannte 1990. Lage des Ship's Prow und alle Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/ (north face)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/ (The Hinayana)",
+    "Scott Island Baffin towers first ascent climbing expedition Scott Inlet big wall 1990"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SCOTT_MANTRAMANDALA",
+   "name": "Ship's Prow Ostwand, MantraMandala",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Marek Raganowicz, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A3+, 450 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis unter der Ostwand",
+     "lat": 71.1125,
+     "lon": -71.215,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 71.1125,
+     "lon": -71.218,
+     "z": 200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in der Wand",
+     "lat": 71.1125,
+     "lon": -71.2205,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Ship's Prow",
+     "lat": 71.1125,
+     "lon": -71.224,
+     "z": 650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehang",
+     "von_z": 0,
+     "bis_z": 200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 200,
+     "bis_z": 430,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 430,
+     "bis_z": 650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/",
+    "https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html"
+   ],
+   "offen": "23.03. bis 08.04.2017. Nur technisch bewertet. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/ (East face)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html (MantraMandala)",
+    "Aularutiksanga Scott Island 1999 Sedeneyer White big wall Ship's Prow"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SCOTT_SECRET_OF_SILENCE",
+   "name": "Ship's Prow Nordwand rechts, Secret of Silence",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Marek Raganowicz, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A4, 600 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis rechts der Nordwand",
+     "lat": 71.1173,
+     "lon": -71.22,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": 71.1153,
+     "lon": -71.2208,
+     "z": 90,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Wandmitte",
+     "lat": 71.1139,
+     "lon": -71.222,
+     "z": 380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Ship's Prow",
+     "lat": 71.1125,
+     "lon": -71.224,
+     "z": 650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zur Wand",
+     "von_z": 0,
+     "bis_z": 90,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+    },
+    {
+     "name": "Dünne Risse",
+     "von_z": 90,
+     "bis_z": 380,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 380,
+     "bis_z": 650,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/",
+    "https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html"
+   ],
+   "offen": "April 2017 bis 01.05., rechts der Route von Libecki. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/ (right of The Hinayana)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html (Secret of Silence)",
+    "Aularutiksanga Scott Island 1999 Sedeneyer White big wall Ship's Prow"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SCOTT_NASSARIIT",
+   "name": "Wall of Clouds, Nassariit",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Sam Beaugey, Martial Dumas, Jean-Yves Fredricksen, Yann Mimet, David Ravanel",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4, 650 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis unter der Wall of Clouds",
+     "lat": 71.127,
+     "lon": -71.242,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Wall of Clouds",
+     "lat": 71.1245,
+     "lon": -71.2385,
+     "z": 120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 71.1215,
+     "lon": -71.234,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Wand",
+     "lat": 71.119,
+     "lon": -71.23,
+     "z": 600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehang",
+     "von_z": 0,
+     "bis_z": 120,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-nunavut-baffin-island-the-wall-of-clouds-nassariit-and-other-shenanigans/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 120,
+     "bis_z": 420,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-nunavut-baffin-island-the-wall-of-clouds-nassariit-and-other-shenanigans/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 420,
+     "bis_z": 600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-nunavut-baffin-island-the-wall-of-clouds-nassariit-and-other-shenanigans/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-nunavut-baffin-island-the-wall-of-clouds-nassariit-and-other-shenanigans/"
+   ],
+   "offen": "Andere Wand, etwa 1,5 km nordwestlich des Ship's Prow. Mai oder Juni, Jahr nicht genannt (Bericht 2008). Lage und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-nunavut-baffin-island-the-wall-of-clouds-nassariit-and-other-shenanigans/ (Nassariit)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-nunavut-baffin-island-the-wall-of-clouds-nassariit-and-other-shenanigans/ (Wall of Clouds)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SCOTT_ABSTIEG",
+   "name": "Abseilen über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Mike Libecki, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen an Fixseilen",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis am Lager",
+     "lat": 71.1178,
+     "lon": -71.2255,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Umkehrpunkt",
+     "lat": 71.1157,
+     "lon": -71.2252,
+     "z": 100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Umkehrpunkt",
+     "lat": 71.1143,
+     "lon": -71.2248,
+     "z": 380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Ship's Prow",
+     "lat": 71.1125,
+     "lon": -71.224,
+     "z": 650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee",
+     "von_z": 0,
+     "bis_z": 100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    },
+    {
+     "name": "Seilstrecke unten",
+     "von_z": 100,
+     "bis_z": 380,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/",
+     "abseilen": true,
+     "hoehe_m": 280
+    },
+    {
+     "name": "Seilstrecke oben",
+     "von_z": 380,
+     "bis_z": 650,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/",
+     "abseilen": true,
+     "hoehe_m": 270
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+   ],
+   "offen": "Libecki seilte über seine Fixseile ab. Linie geschätzt, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/ (rappelled)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/ (descent)",
+    "Scott Island Baffin towers first ascent climbing expedition Scott Inlet big wall 1990"
+   ]
+  },
+  {
+   "id": "MM_NEU_SCOTT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: The Hinayana",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Mike Libecki, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.8 A3+, 600 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis unter der Nordwand",
+     "lat": 71.1175,
+     "lon": -71.2245,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 71.1155,
+     "lon": -71.2243,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängezeltlager",
+     "lat": 71.1141,
+     "lon": -71.2242,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt am Ship's Prow",
+     "lat": 71.1125,
+     "lon": -71.224,
+     "z": 650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee zum Wandfuß",
+     "von_z": 0,
+     "bis_z": 80,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    },
+    {
+     "name": "Überhängende Risse",
+     "von_z": 80,
+     "bis_z": 360,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 360,
+     "bis_z": 650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/",
+    "https://americanalpineclub.org/publications/aaj/two-solo-new-routes-on-the-ships-prow/",
+    "https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html"
+   ],
+   "offen": "Niedrigster belegter Grad. Ob es von Süden zu Fuß geht, ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/the-ships-prow-solo/ (VI 5.8)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/alpinism/marek-raganowicz-baffin-island-big-wall-interview.html (Hinayana)",
+    "Scott Island Baffin towers first ascent climbing expedition Scott Inlet big wall 1990"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SCOTT_ISLAND_TOWERS_PRINCIPAL_TOWER_FIRST_ASCENT_LINE"
+  }
+ ]
+}

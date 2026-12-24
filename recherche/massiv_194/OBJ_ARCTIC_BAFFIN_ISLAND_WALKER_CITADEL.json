@@ -1,0 +1,476 @@
+{
+ "ziel": "OBJ_ARCTIC_BAFFIN_ISLAND_WALKER_CITADEL",
+ "name": "Walker Citadel",
+ "hoehe": 1274,
+ "lat": 70.57194,
+ "lon": -71.4775,
+ "gestein": [
+  {
+   "was": "Südostwand und Pfeiler",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "http://publications.americanalpineclub.org/articles/12199612100/Superunknown"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 70.57194,
+   "lon": -71.4775,
+   "z": 1274,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/canada/sam-ford-fjord/area/11919187"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Meereis",
+   "lat": 70.56026,
+   "lon": -71.45722,
+   "z": 0,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "http://publications.americanalpineclub.org/articles/12199612100/Superunknown"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_WALKER_CITADEL_FIRST_ASCENT_WALL_ROUTE",
+   "name": "Südostwand, Superunknown",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": "Paul Gagner, Rick Lovelace",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10+ A3, 26 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis am Wandfuß",
+     "lat": 70.56026,
+     "lon": -71.45722,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mastodon Terrasse",
+     "lat": 70.56571,
+     "lon": -71.46669,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 70.56921,
+     "lon": -71.47277,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.57194,
+     "lon": -71.4775,
+     "z": 1274,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Stufen",
+     "von_z": 0,
+     "bis_z": 245,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12199612100/Superunknown"
+    },
+    {
+     "name": "Große Wand",
+     "von_z": 245,
+     "bis_z": 900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12199612100/Superunknown"
+    },
+    {
+     "name": "Querung und Ausstieg",
+     "von_z": 900,
+     "bis_z": 1274,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12199612100/Superunknown"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12199612100/Superunknown",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "Juni und Juli 1995. Die alte Liste nannte 1998. Höhe 1501 der Liste zu hoch, Wand etwa 1200 m. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12199612100/Superunknown (southeast face)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Superunknown)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/canada/sam-ford-fjord/area/11919187 (Walker Citadel)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WALKER_SHEPTONS_SHOVE",
+   "name": "Südostpfeiler, Shepton's Shove",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Nicolas und Olivier Favresse",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E6 6b, 5.12a, 1000 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers am Wasser",
+     "lat": 70.55761,
+     "lon": -71.48127,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": 70.56388,
+     "lon": -71.47962,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": 70.56789,
+     "lon": -71.4775,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.57194,
+     "lon": -71.4775,
+     "z": 1274,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 0,
+     "bis_z": 500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    },
+    {
+     "name": "Schwerste Seillängen oben",
+     "von_z": 500,
+     "bis_z": 1050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.patagonia.com/stories/sports/climbing/greenland-vertical-sailing-2014-part-3-back-to-civilization-summary-of-climbs/story-17883.html"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 1050,
+     "bis_z": 1274,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/choss-odyssey/",
+    "https://www.patagonia.com/stories/sports/climbing/greenland-vertical-sailing-2014-part-3-back-to-civilization-summary-of-climbs/story-17883.html"
+   ],
+   "offen": "August 2014, im dritten Anlauf in einem Zug durch eine Schneenacht. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/choss-odyssey/ (Shepton's Shove)",
+    "Seite geöffnet: https://www.patagonia.com/stories/sports/climbing/greenland-vertical-sailing-2014-part-3-back-to-civilization-summary-of-climbs/story-17883.html (South East Pillar)",
+    "Walker Citadel Sam Ford Fjord climbing routes Superunknown Gagner Lovelace; other routes Walker Citadel"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WALKER_ABSTIEG",
+   "name": "Abstieg zu Fuß über die Rückseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehgelände und leichter Fels",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ufer im Nordosten",
+     "lat": 70.57932,
+     "lon": -71.41653,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken östlich",
+     "lat": 70.57194,
+     "lon": -71.44235,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem höchsten Punkt",
+     "lat": 70.57194,
+     "lon": -71.46533,
+     "z": 1191,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.57194,
+     "lon": -71.4775,
+     "z": 1274,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang vom Ufer",
+     "von_z": 0,
+     "bis_z": 968,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    },
+    {
+     "name": "Rücken",
+     "von_z": 968,
+     "bis_z": 1191,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    },
+    {
+     "name": "Letzte Meter",
+     "von_z": 1191,
+     "bis_z": 1274,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+   ],
+   "offen": "Die Brüder Favresse fanden 2014 einen Weg zu Fuß hinunter, wo genau steht nicht. Ganz geschätzt, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/choss-odyssey/ (down on foot)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Descent rappel)",
+    "Walker Citadel Sam Ford Fjord climbing routes Superunknown Gagner Lovelace; other routes Walker Citadel"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_WALKER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Rückseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2014,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehgelände und leichter Fels",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ufer im Nordosten",
+     "lat": 70.57932,
+     "lon": -71.41653,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken östlich",
+     "lat": 70.57194,
+     "lon": -71.44235,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem höchsten Punkt",
+     "lat": 70.57194,
+     "lon": -71.46533,
+     "z": 1191,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.57194,
+     "lon": -71.4775,
+     "z": 1274,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang vom Ufer",
+     "von_z": 0,
+     "bis_z": 968,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    },
+    {
+     "name": "Rücken",
+     "von_z": 968,
+     "bis_z": 1191,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    },
+    {
+     "name": "Letzte Meter",
+     "von_z": 1191,
+     "bis_z": 1274,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/choss-odyssey/"
+   ],
+   "offen": "Geschätzt, gleiche Linie wie der Fußabstieg.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/choss-odyssey/ (on foot)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/canada/sam-ford-fjord/area/11919187 (routes)",
+    "Walker Citadel Sam Ford Fjord climbing routes Superunknown Gagner Lovelace; other routes Walker Citadel"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_WALKER_ABSTIEG"
+  }
+ ]
+}

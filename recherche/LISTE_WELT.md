@@ -1390,12 +1390,12 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 240.1 Baffin Island, Walker Citadel (2 Ziele, 2 Einträge)
 
-- [ ] Walker Citadel (1501 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_WALKER_CITADEL.json`
-- [ ] Polar Sun Spire (1401 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_POLAR_SUN_SPIRE.json`
+- [x] Walker Citadel (1501 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_WALKER_CITADEL.json`
+- [x] Polar Sun Spire (1401 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_POLAR_SUN_SPIRE.json`
 
 ### Stück 241.1 Baffin Island, Scott Island towers (1 Ziele, 1 Einträge)
 
-- [ ] Scott Island towers (1001 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_SCOTT_ISLAND_TOWERS.json`
+- [x] Scott Island towers (1001 m), 1, `recherche/massiv_194/OBJ_ARCTIC_BAFFIN_ISLAND_SCOTT_ISLAND_TOWERS.json`
 
 ### Stück 244.1 Südgrönland, Tasermiut (5 Ziele, 8 Einträge)
 

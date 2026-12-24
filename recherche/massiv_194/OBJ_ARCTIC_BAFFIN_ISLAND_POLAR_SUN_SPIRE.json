@@ -1,0 +1,590 @@
+{
+ "ziel": "OBJ_ARCTIC_BAFFIN_ISLAND_POLAR_SUN_SPIRE",
+ "name": "Polar Sun Spire",
+ "hoehe": 1401,
+ "lat": 70.53361,
+ "lon": -71.2775,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.lifeintraining.com/wp-content/uploads/2019/09/The-Great-and-Secret-Show.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 70.53361,
+   "lon": -71.2775,
+   "z": 1401,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Meereis",
+   "lat": 70.5569,
+   "lon": -71.27139,
+   "z": 0,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.lifeintraining.com/wp-content/uploads/2019/09/The-Great-and-Secret-Show.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_POLAR_SUN_SPIRE_NORTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwand, The Great and Secret Show",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Jeff Chapman, Warren Hollinger, Mark Synnott",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.11 A4 WI4, 34 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis unter der Nordwand",
+     "lat": 70.5569,
+     "lon": -71.27139,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": 70.54143,
+     "lon": -71.28379,
+     "z": 450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandmitte",
+     "lat": 70.53708,
+     "lon": -71.28029,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.53361,
+     "lon": -71.2775,
+     "z": 1401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisiger Sockel",
+     "von_z": 0,
+     "bis_z": 450,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lifeintraining.com/wp-content/uploads/2019/09/The-Great-and-Secret-Show.pdf"
+    },
+    {
+     "name": "Zentrale Wand",
+     "von_z": 450,
+     "bis_z": 950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lifeintraining.com/wp-content/uploads/2019/09/The-Great-and-Secret-Show.pdf"
+    },
+    {
+     "name": "Schlusswand",
+     "von_z": 950,
+     "bis_z": 1401,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lifeintraining.com/wp-content/uploads/2019/09/The-Great-and-Secret-Show.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.lifeintraining.com/wp-content/uploads/2019/09/The-Great-and-Secret-Show.pdf",
+    "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/",
+    "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+   ],
+   "offen": "25.05. bis 01.07.1996, 39 Tage. Die alte Liste nannte 1998. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/ (north face)",
+    "Seite geöffnet: https://www.thebmc.co.uk/new-route-on-polar-sun-spire (Great and Secret Show)",
+    "Seite geöffnet: https://jerrygore.com/articles-blog/northern-highlights-the-british-polar-sun-expedition (North Face 1996)",
+    "Polar Sun Spire north face routes Great and Secret Show Superbalance Sam Ford Fjord"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POLAR_SUN_NORWEGER",
+   "name": "Nordwand rechts und Ostpfeiler, Norwegerroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Bjarte Bo, Halvor Hagen, Torkel Roisli, Wiik",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10 A4, 30 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Meereis im Nordosten",
+     "lat": 70.55386,
+     "lon": -71.24242,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 70.53981,
+     "lon": -71.26189,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängezeltlager 4",
+     "lat": 70.53567,
+     "lon": -71.26866,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.53361,
+     "lon": -71.2775,
+     "z": 1401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg durch die Nordwand",
+     "von_z": 0,
+     "bis_z": 500,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord"
+    },
+    {
+     "name": "Ostpfeiler",
+     "von_z": 500,
+     "bis_z": 1100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "von_z": 1100,
+     "bis_z": 1401,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord",
+    "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/",
+    "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+   ],
+   "offen": "Mai 2000, 19 Tage. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/ (east pillar)",
+    "Seite geöffnet: https://www.thebmc.co.uk/new-route-on-polar-sun-spire (Norwegians)",
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord (Norwegian Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POLAR_SUN_SUPERBALANCE",
+   "name": "Nordwand Mitte, Superbalance",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Marcin Tomaszewski, Marek Raganowicz",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII M7+ A4, 37 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Meereis vor der Wandmitte",
+     "lat": 70.55585,
+     "lon": -71.25582,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissfolge Boomerang",
+     "lat": 70.54109,
+     "lon": -71.27273,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung Arena",
+     "lat": 70.53708,
+     "lon": -71.27471,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.53361,
+     "lon": -71.2775,
+     "z": 1401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Roter Riss",
+     "von_z": 0,
+     "bis_z": 480,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/"
+    },
+    {
+     "name": "Querung der Norwegerroute und Mitte",
+     "von_z": 480,
+     "bis_z": 1000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "von_z": 1000,
+     "bis_z": 1401,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/",
+    "https://alpinist.com/newswire/new-route-on-baffin-island/",
+    "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+   ],
+   "offen": "14.04. bis 07.05.2012, 24 Tage. Zwischen den beiden älteren Routen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/ (Boomerang)",
+    "Seite geöffnet: https://www.thebmc.co.uk/new-route-on-polar-sun-spire (Superbalance)",
+    "Polar Sun Spire north face routes Great and Secret Show Superbalance Sam Ford Fjord"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POLAR_SUN_ABSTIEG",
+   "name": "Abstieg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Marcin Tomaszewski, Marek Raganowicz",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen und leichter Fels",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Meeresufer im Osten",
+     "lat": 70.53295,
+     "lon": -71.22087,
+     "z": 159,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": 70.53361,
+     "lon": -71.25321,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": 70.53361,
+     "lon": -71.26806,
+     "z": 1153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.53361,
+     "lon": -71.2775,
+     "z": 1401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang zum Grat",
+     "von_z": 159,
+     "bis_z": 720,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 720,
+     "bis_z": 1153,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 1153,
+     "bis_z": 1401,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+   ],
+   "offen": "Belegt ist nur, dass über Schlusswand und Ostgrat abgestiegen wurde. Verlauf geschätzt, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thebmc.co.uk/new-route-on-polar-sun-spire (East Ridge)",
+    "Seite geöffnet: https://jerrygore.com/articles-blog/northern-highlights-the-british-polar-sun-expedition (descent)",
+    "Polar Sun Spire north face routes Great and Secret Show Superbalance Sam Ford Fjord"
+   ]
+  },
+  {
+   "id": "MM_NEU_POLAR_SUN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Norwegerroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Bjarte Bo, Halvor Hagen, Torkel Roisli, Wiik",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10 A4, 30 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Meereis im Nordosten",
+     "lat": 70.55386,
+     "lon": -71.24242,
+     "z": 0,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 70.53981,
+     "lon": -71.26189,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängezeltlager 4",
+     "lat": 70.53567,
+     "lon": -71.26866,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 70.53361,
+     "lon": -71.2775,
+     "z": 1401,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg durch die Nordwand",
+     "von_z": 0,
+     "bis_z": 500,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord"
+    },
+    {
+     "name": "Ostpfeiler",
+     "von_z": 500,
+     "bis_z": 1100,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "von_z": 1100,
+     "bis_z": 1401,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord",
+    "https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/",
+    "https://www.thebmc.co.uk/new-route-on-polar-sun-spire"
+   ],
+   "offen": "Einen leichten Weg gibt es nicht, diese Route hat den niedrigsten Grad.",
+   "gesucht": [
+    "Seite geöffnet: http://publications.americanalpineclub.org/articles/12200123400/North-America-Canada-Baffin-Island-Sam-Ford-Fjord (VII 5.10 A4)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/sam-ford-fjord-polar-sun-spire-north-face-superbalance/ (three routes)",
+    "Polar Sun Spire north face routes Great and Secret Show Superbalance Sam Ford Fjord"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_POLAR_SUN_NORWEGER"
+  }
+ ]
+}
