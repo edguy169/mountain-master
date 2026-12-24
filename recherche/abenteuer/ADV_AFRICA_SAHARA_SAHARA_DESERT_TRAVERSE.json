@@ -1,0 +1,191 @@
+{
+ "ziel": "ADV_AFRICA_SAHARA_SAHARA_DESERT_TRAVERSE",
+ "name": "Sahara Desert Traverse",
+ "start": {
+  "name": "Ghardaïa",
+  "lat": 32.49,
+  "lon": 3.67
+ },
+ "ende": {
+  "name": "Agadez",
+  "lat": 16.97,
+  "lon": 7.99
+ },
+ "laenge_km": 2210.0,
+ "wegpunkte": [
+  {
+   "name": "Ghardaïa",
+   "lat": 32.49,
+   "lon": 3.67,
+   "z": 500,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "El Goléa",
+   "lat": 30.58,
+   "lon": 2.88,
+   "z": 390,
+   "km": 270.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "In Salah",
+   "lat": 27.19,
+   "lon": 2.48,
+   "z": 270,
+   "km": 670.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Arak",
+   "lat": 25.27,
+   "lon": 3.75,
+   "z": 600,
+   "km": 950.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Tamanrasset",
+   "lat": 22.79,
+   "lon": 5.52,
+   "z": 1380,
+   "km": 1330.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "In Guezzam",
+   "lat": 19.57,
+   "lon": 5.77,
+   "z": 400,
+   "km": 1730.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Agadez",
+   "lat": 16.97,
+   "lon": 7.99,
+   "z": 500,
+   "km": 2210.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Nördliche Steinwüste",
+   "von_km": 0.0,
+   "bis_km": 270.0,
+   "boden": "Geröll",
+   "hoehe_von": 500,
+   "hoehe_bis": 390,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Sandsturm"
+   ]
+  },
+  {
+   "name": "Plateau Tademaït",
+   "von_km": 270.0,
+   "bis_km": 670.0,
+   "boden": "Geröll",
+   "hoehe_von": 390,
+   "hoehe_bis": 270,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Orientierung ohne Landmarken"
+   ]
+  },
+  {
+   "name": "Schluchten von Arak",
+   "von_km": 670.0,
+   "bis_km": 950.0,
+   "boden": "Fels",
+   "hoehe_von": 270,
+   "hoehe_bis": 600,
+   "gefahren": [
+    "Sturzflut",
+    "Hitze"
+   ]
+  },
+  {
+   "name": "Ahaggar-Bergland",
+   "von_km": 950.0,
+   "bis_km": 1330.0,
+   "boden": "Fels",
+   "hoehe_von": 600,
+   "hoehe_bis": 1380,
+   "gefahren": [
+    "Wassermangel",
+    "kalte Nächte"
+   ]
+  },
+  {
+   "name": "Sandebenen nach Süden",
+   "von_km": 1330.0,
+   "bis_km": 1730.0,
+   "boden": "Sand",
+   "hoehe_von": 1380,
+   "hoehe_bis": 400,
+   "gefahren": [
+    "Sandsturm",
+    "weicher Sand",
+    "Verirren"
+   ]
+  },
+  {
+   "name": "Übergang in den Niger",
+   "von_km": 1730.0,
+   "bis_km": 2210.0,
+   "boden": "Sand",
+   "hoehe_von": 400,
+   "hoehe_bis": 500,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Überfälle"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Oktober bis März",
+  "temperatur": "geschätzt, tags 20 bis 35 Grad, nachts um den Gefrierpunkt bis 15 Grad, im Sommer über 45 Grad",
+  "wind": "Sandstürme vor allem im Frühjahr, Passat aus Nordost (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": null,
+   "wer": "Karawanen seit Jahrhunderten, erste belegte Person zu Fuß oder mit Kamel nicht bestimmbar",
+   "quelle": "https://en.wikipedia.org/wiki/Desert_exploration"
+  },
+  {
+   "art": "erster",
+   "jahr": 1823,
+   "wer": "Walter Oudney, Dixon Denham und Hugh Clapperton, erste Europäer am Tschadsee, von Tripolis auf östlicherer Strecke",
+   "quelle": "https://en.wikipedia.org/wiki/List_of_Saharan_explorers"
+  }
+ ],
+ "stand_1963": "Alter Karawanenweg. Europäer querten seit dem 19. Jahrhundert, seit den 1920er Jahren auch Autos (Citroën Raupenwagen). 1963 gab es eine befahrene Piste.",
+ "anreise": {
+  "wie": "Schiff oder Flug nach Algier, mit Bus oder Lastwagen nach Ghardaïa (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Algerien (seit Juli 1962 unabhängig) und Niger, Visum und Meldung, heute in Südalgerien Führerpflicht (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "Fort in Tamanrasset (Charles de Foucauld)",
+   "baujahr": 1916,
+   "lat": 22.79,
+   "lon": 5.52
+  }
+ ],
+ "varianten": "Kamel oder Fußreise auf derselben Strecke. Westliche Strecke durch den Tanezrouft (Reggane nach Gao).",
+ "quellen": [
+  "https://en.wikipedia.org/wiki/Desert_exploration",
+  "https://en.wikipedia.org/wiki/List_of_Saharan_explorers",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Strecke, alle Koordinaten, Höhen, Längen und Klima geschätzt aus Allgemeinwissen. Keine Rekorde zu Fuß für schnellster, Winter oder allein gefunden. Der Eintrag erster 1906 in daten/routen.json ist ausgewürfelt und nicht übernommen."
+}
