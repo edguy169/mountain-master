@@ -1,0 +1,841 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_NAN_GILLEAN",
+ "name": "Sgùrr nan Gillean",
+ "hoehe": 964,
+ "lat": 57.24825,
+ "lon": -6.19305,
+ "gestein": [
+  {
+   "was": "Gipfel und Grate, raue griffige Oberfläche, dazwischen Rinnen aus weicherem Basalt",
+   "gestein": "Gabbro",
+   "fest": "fest",
+   "quelle": "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Sgùrr nan Gillean",
+   "lat": 57.24825,
+   "lon": -6.19305,
+   "z": 964,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+  },
+  {
+   "art": "gipfel",
+   "name": "Knight's Peak",
+   "lat": 57.24921,
+   "lon": -6.19223,
+   "z": 914,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+  },
+  {
+   "art": "scharte",
+   "name": "Bealach a' Bhasteir",
+   "lat": 57.24784,
+   "lon": -6.19853,
+   "z": 835,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Sligachan Hotel",
+   "lat": 57.28977,
+   "lon": -6.1748,
+   "z": 16,
+   "genau": "belegt",
+   "baujahr": 1830,
+   "lager": null,
+   "quelle": "https://en.Wikipedia.com/wiki/Sligachan"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SGRR_NAN_GILLEAN_SOUTHEAST_RIDGE_TOURIST_ROUTE",
+   "name": "Southeast Ridge / Tourist Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1836,
+   "jahr_genau": "belegt",
+   "erstbegeher": "James D. Forbes, Duncan Macintyre",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scramble Grade 2 bis 3 (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Sligachan Hotel",
+     "lat": 57.28977,
+     "lon": -6.1748,
+     "z": 16,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pfad am Allt Dearg Beag",
+     "lat": 57.27219,
+     "lon": -6.18779,
+     "z": 124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moor unter Nead na h-Iolaire",
+     "lat": 57.26327,
+     "lon": -6.18675,
+     "z": 274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Coire Riabhach",
+     "lat": 57.25286,
+     "lon": -6.18425,
+     "z": 459,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrinnen aus dem Kar",
+     "lat": 57.24588,
+     "lon": -6.18733,
+     "z": 748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 57.2468,
+     "lon": -6.1912,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr nan Gillean",
+     "lat": 57.24825,
+     "lon": -6.19305,
+     "z": 964,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Sligachan über Brücke und Moor ins Coire Riabhach",
+     "von_z": 16,
+     "bis_z": 459,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-east-ridge-of-sgurr-nan-gillean/164740"
+    },
+    {
+     "name": "Lose Schutt- und Schrofenstufe aus dem Coire Riabhach hinauf",
+     "von_z": 459,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+    },
+    {
+     "name": "Schmaler ausgesetzter Südostgrat",
+     "von_z": 850,
+     "bis_z": 935,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+    },
+    {
+     "name": "Steiler Aufschwung knapp unter dem Gipfel (flacher Kamin oder Rinne links)",
+     "von_z": 935,
+     "bis_z": 964,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=397306"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20337-347%20Bicknell%20Skye.pdf",
+    "https://summitpost.org/south-east-ridge-of-sgurr-nan-gillean/164740",
+    "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Sgurr nan Gillean South-East Ridge tourist route first ascent 1836 Forbes Macintyre Coire Riabhach",
+    "Forbes 1836 account Scuir-na-Gillean south-east ridge ascent Macintyre",
+    "summitpost Sgurr nan Gillean south east ridge route description Coire Riabhach"
+   ],
+   "offen": "Verlauf nach Beschreibung und Karte. Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_SGRR_NAN_GILLEAN_WEST_RIDGE",
+   "name": "West Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Moderate, Kamin Difficult (britisch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Sligachan Hotel",
+     "lat": 57.28977,
+     "lon": -6.1748,
+     "z": 16,
+     "genau": "belegt"
+    },
+    {
+     "name": "Coire a' Bhasteir",
+     "lat": 57.25886,
+     "lon": -6.197,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bealach a' Bhasteir",
+     "lat": 57.24784,
+     "lon": -6.19853,
+     "z": 835,
+     "genau": "belegt"
+    },
+    {
+     "name": "Band zu den Kaminen (Tooth Chimney)",
+     "lat": 57.24776,
+     "lon": -6.1961,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat mit dem Fenster",
+     "lat": 57.2482,
+     "lon": -6.19479,
+     "z": 925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr nan Gillean",
+     "lat": 57.24825,
+     "lon": -6.19305,
+     "z": 964,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch das Coire a' Bhasteir zum Bealach",
+     "von_z": 16,
+     "bis_z": 865,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ukscrambles.com/scotland-scrambles/the-west-ridge-of-sgurr-nan-gillean"
+    },
+    {
+     "name": "Kamin mit Klemmblöcken (Tooth Chimney, Schlüsselstelle)",
+     "von_z": 865,
+     "bis_z": 880,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ukscrambles.com/scotland-scrambles/the-west-ridge-of-sgurr-nan-gillean"
+    },
+    {
+     "name": "Riss nach links über eine kleine Wand und zurück auf die Schneide",
+     "von_z": 880,
+     "bis_z": 925,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ukscrambles.com/scotland-scrambles/the-west-ridge-of-sgurr-nan-gillean"
+    },
+    {
+     "name": "Durch das Fenster und über Blöcke zum Gipfel",
+     "von_z": 925,
+     "bis_z": 964,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ukscrambles.com/scotland-scrambles/the-west-ridge-of-sgurr-nan-gillean"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ukscrambles.com/scotland-scrambles/the-west-ridge-of-sgurr-nan-gillean",
+    "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=320332",
+    "https://alpinejournal.org.uk/Contents/Contents_1891_files/AJ 1891 Vol 15 422- 436 Dent Skye.pdf",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Sgurr nan Gillean West Ridge tooth chimney first ascent 1857 OR 1871 Difficult scramble description",
+    "Gillean West Ridge Tooth Chimney first ascent Gillean's west ridge 1857 Professor Nichol Sheriff",
+    "ukscrambles west ridge Sgurr nan Gillean Nicolson's Chimney Tooth Chimney 1865 Nicolson first descent"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Vor 1891 begangen (Abstieg im Alpine Journal 1891 beschrieben). Höhen geschätzt. Es gibt neben dem Tooth Chimney weitere Kamine."
+  },
+  {
+   "id": "ROUTE_SGRR_NAN_GILLEAN_PINNACLE_RIDGE",
+   "name": "Pinnacle Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Difficult (britisch), Stellen Moderate bis Difficult",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Sligachan Hotel",
+     "lat": 57.28977,
+     "lon": -6.1748,
+     "z": 16,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schulter über dem Coire Riabhach",
+     "lat": 57.253,
+     "lon": -6.19073,
+     "z": 605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des ersten Zackens",
+     "lat": 57.25138,
+     "lon": -6.19123,
+     "z": 765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Zacken",
+     "lat": 57.25058,
+     "lon": -6.19178,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Zacken",
+     "lat": 57.24969,
+     "lon": -6.1924,
+     "z": 875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor Knight's Peak",
+     "lat": 57.24945,
+     "lon": -6.1923,
+     "z": 855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knight's Peak",
+     "lat": 57.24921,
+     "lon": -6.19223,
+     "z": 914,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelaufbau",
+     "lat": 57.24878,
+     "lon": -6.1928,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr nan Gillean",
+     "lat": 57.24825,
+     "lon": -6.19305,
+     "z": 964,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Sligachan auf die Schulter und zum Fuß des ersten Zackens",
+     "von_z": 16,
+     "bis_z": 765,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385"
+    },
+    {
+     "name": "Grasrinnen und Felsstufen links der Nordwestwand, schmales Band an der Rinne",
+     "von_z": 765,
+     "bis_z": 830,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385"
+    },
+    {
+     "name": "Zweiter und dritter Zacken mit steiler Verschneidung am dritten",
+     "von_z": 830,
+     "bis_z": 875,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=11566"
+    },
+    {
+     "name": "Abseilen vom dritten Zacken auf ein schmales Band, kurzer Kamin in die Scharte",
+     "von_z": 875,
+     "bis_z": 875,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385",
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Knight's Peak, anhaltendes Kraxeln mit schwieriger Wegfindung",
+     "von_z": 875,
+     "bis_z": 914,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=11720"
+    },
+    {
+     "name": "Plattige Gipfelpyramide (Moderate)",
+     "von_z": 914,
+     "bis_z": 964,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385",
+    "https://alpinejournal.org.uk/Contents/Contents_1891_files/AJ 1891 Vol 15 422- 436 Dent Skye.pdf",
+    "https://www.ukclimbing.com/logbook/crags/suidhe_biorach-3202/victoria_sponge-697988",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Sgurr nan Gillean Pinnacle Ridge first ascent year Lawrence Pilkington pinnacles grade Difficult",
+    "Gillean \"Pinnacle Ridge\" \"first ascent\" 1880s Cuillin history Knight's Peak fourth pinnacle climbed by",
+    "ukclimbing Pinnacle Ridge Sgurr nan Gillean Difficult 400m first ascent logbook"
+   ],
+   "offen": "Jahr und Erstbegeher des ganzen Grats nicht gefunden. Vor 1891 begangen (Alpine Journal 1891). 1886 kletterten Stocker und Parker die Wand des vierten Zackens. Höhen geschätzt. Zwischendurch geht es runter (Abseilstelle, Scharten)."
+  },
+  {
+   "id": "MM_NEU_SGURR_NAN_GILLEAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1836,
+   "jahr_genau": "belegt",
+   "erstbegeher": "James D. Forbes, Duncan Macintyre",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scramble Grade 2 bis 3 (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Sligachan Hotel",
+     "lat": 57.28977,
+     "lon": -6.1748,
+     "z": 16,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pfad am Allt Dearg Beag",
+     "lat": 57.27219,
+     "lon": -6.18779,
+     "z": 124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moor unter Nead na h-Iolaire",
+     "lat": 57.26327,
+     "lon": -6.18675,
+     "z": 274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Coire Riabhach",
+     "lat": 57.25286,
+     "lon": -6.18425,
+     "z": 459,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrinnen aus dem Kar",
+     "lat": 57.24588,
+     "lon": -6.18733,
+     "z": 748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 57.2468,
+     "lon": -6.1912,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr nan Gillean",
+     "lat": 57.24825,
+     "lon": -6.19305,
+     "z": 964,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Sligachan über Brücke und Moor ins Coire Riabhach",
+     "von_z": 16,
+     "bis_z": 459,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-east-ridge-of-sgurr-nan-gillean/164740"
+    },
+    {
+     "name": "Lose Schutt- und Schrofenstufe aus dem Coire Riabhach hinauf",
+     "von_z": 459,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+    },
+    {
+     "name": "Schmaler ausgesetzter Südostgrat",
+     "von_z": 850,
+     "bis_z": 935,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+    },
+    {
+     "name": "Steiler Aufschwung knapp unter dem Gipfel (flacher Kamin oder Rinne links)",
+     "von_z": 935,
+     "bis_z": 964,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=397306"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385",
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+   ],
+   "gesucht": [
+    "Sgurr nan Gillean South-East Ridge tourist route first ascent 1836 Forbes Macintyre Coire Riabhach",
+    "Forbes 1836 account Scuir-na-Gillean south-east ridge ascent Macintyre"
+   ],
+   "offen": "Gleiche Linie wie der Südostgrat.",
+   "gleich_wie": "ROUTE_SGRR_NAN_GILLEAN_SOUTHEAST_RIDGE_TOURIST_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SGURR_NAN_GILLEAN_ABSTIEG",
+   "name": "Üblicher Abstieg (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1836,
+   "jahr_genau": "belegt",
+   "erstbegeher": "James D. Forbes, Duncan Macintyre",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scramble Grade 2 bis 3 (britisch)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Sligachan Hotel",
+     "lat": 57.28977,
+     "lon": -6.1748,
+     "z": 16,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pfad am Allt Dearg Beag",
+     "lat": 57.27219,
+     "lon": -6.18779,
+     "z": 124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moor unter Nead na h-Iolaire",
+     "lat": 57.26327,
+     "lon": -6.18675,
+     "z": 274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Coire Riabhach",
+     "lat": 57.25286,
+     "lon": -6.18425,
+     "z": 459,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttrinnen aus dem Kar",
+     "lat": 57.24588,
+     "lon": -6.18733,
+     "z": 748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 57.2468,
+     "lon": -6.1912,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sgùrr nan Gillean",
+     "lat": 57.24825,
+     "lon": -6.19305,
+     "z": 964,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von Sligachan über Brücke und Moor ins Coire Riabhach",
+     "von_z": 16,
+     "bis_z": 459,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-east-ridge-of-sgurr-nan-gillean/164740"
+    },
+    {
+     "name": "Lose Schutt- und Schrofenstufe aus dem Coire Riabhach hinauf",
+     "von_z": 459,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+    },
+    {
+     "name": "Schmaler ausgesetzter Südostgrat",
+     "von_z": 850,
+     "bis_z": 935,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+    },
+    {
+     "name": "Steiler Aufschwung knapp unter dem Gipfel (flacher Kamin oder Rinne links)",
+     "von_z": 935,
+     "bis_z": 964,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?p=397306"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.pressreader.com/uk/trail-uk/20170518/282385514435385",
+    "https://en.wikipedia.org/wiki/Sg%C3%B9rr_nan_Gillean"
+   ],
+   "gesucht": [
+    "Sgurr nan Gillean South-East Ridge tourist route first ascent 1836 Forbes Macintyre Coire Riabhach",
+    "Forbes 1836 account Scuir-na-Gillean south-east ridge ascent Macintyre"
+   ],
+   "offen": "Gleiche Linie wie der Südostgrat, abwärts begangen.",
+   "gleich_wie": "ROUTE_SGRR_NAN_GILLEAN_SOUTHEAST_RIDGE_TOURIST_ROUTE"
+  }
+ ]
+}
