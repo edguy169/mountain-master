@@ -15,12 +15,7 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 |---|---|---|---|---|
 | 14 | Bermuda Dunes | 5.11c A4+ | Schneider, Barbella, 1984 | climbing-history.org/climb/6548/bermuda-dunes, nur Name und Grad gelesen |
 | 17 | Pacemaker | 5.9 A4 | Bosque, Corbett, Barnett, Siler, 06/1982 | eine Suche ohne Fund |
-| 29 | Dorn Direct | 5.9 A4 | Yaniro, Olevsky, 06/1977 | |
 | 30 | Quo Vadis | 5.9 A4+ | J. Czyż, 11/2002 | MP 106683500/quo-vadis |
-| 33 | False Shield | 5.9 A4 | Cole, 1984 | |
-| 40 | Turning Point | 5.11 A4+ | Grossman, 1984 | climbing-history.org/climb/8627 |
-| 44 | Central Scrutinizer | 5.11c A4+ | Grossman, Ladin, 08/1988 | |
-| 47 | Competitive Edge (The Real Nose) | 5.10+ A4 | Cole, Grossman, 1984 | |
 | 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
 | 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
@@ -36,7 +31,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 80 | Highway to Hell | 5.9 A5 | Barecz, Tivador, 10/1998 | |
 | 83 | Sticky Rice | 5.6 A4 | K. Lee, K. Kim, 05/2003 | |
 | 88 | Ned's Excellent Adventure | 5.10 A4+ | Law, Hollinger, 08/1998 | |
-| 89 | Kaos | 5.7 A4+ | Gerberding, Bengston, 04/1993 | |
 | 94 | Surgeon General | 5.9 A5 | Kohl, Shipley, 05/1990 | |
 | 98 | Plastic Surgery Disaster | 5.8 A5 | E. Kohl, 06/1991 | |
 | 99 | Bad Seed | 5.9 A4 | T. Johnson, B. Russell, 10/1988 | |

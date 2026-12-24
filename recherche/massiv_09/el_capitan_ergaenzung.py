@@ -400,3 +400,10 @@ R('TEMPEST','Tempest',1993,'Hornibrook, Lloyd, Jarrett','VI 5.8 A4+, 20 Seillän
 
 F('Verano Magico','VI 5.10 A4, Gallego 1985','nicht beschrieben, laut climbing-history undokumentiert und nie wiederholt')
 F('Cardiac Arrest','VI 5.8 A3, Tippett 2025','bekannt ist nur, dass sie teilweise wie Verano Magico verläuft')
+
+F('Dorn Direct','VI 5.9 A4, Yaniro und Olevsky 1977','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
+F('False Shield','VI 5.9 A4, Charles Cole 1984','laut SuperTopo-Liste eine Variante, ein Verlauf wurde nicht gefunden')
+F('Turning Point','VI 5.11 A4+, Steve Grossman 1984','im SuperTopo-Forum nur Entstehung und einzelne Stellen der unteren Längen, keine Lage an der Wand')
+F('Competitive Edge (The Real Nose)','VI 5.10+ A4, Cole und Grossman 1984','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
+F('The Central Scrutinizer','VI 5.11c A4+, Grossman und Ladin 1988','nur bekannt, dass Ephemeron rechts der Nose zwei Längen mit ihr teilt')
+F('Kaos','VI 5.7 A4+, Gerberding und Bengston 1993','rockclimbing.com nennt nur Südostwand, 16 Längen und dünnes Nageln')
