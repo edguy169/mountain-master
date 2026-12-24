@@ -1,0 +1,527 @@
+{
+ "ziel": "NEU_Suesca_Rocas de Suesca",
+ "name": "Rocas de Suesca",
+ "hoehe": 2690,
+ "lat": 5.09856,
+ "lon": -73.78167,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "harter Sandstein",
+   "fest": "normal",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=10597"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt der Wand",
+   "lat": 5.09545,
+   "lon": -73.7906,
+   "z": 2690,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/106559913/suesca",
+   "bemerkung": "Höhe aus Wandfuß im Höhenraster (etwa 2566 m) und bis 130 m Wandhöhe geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Bahngleis am Wandfuß",
+   "lat": 5.0966,
+   "lon": -73.78768,
+   "z": 2566,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+  },
+  {
+   "art": "markant",
+   "name": "Madonna an der Wand",
+   "lat": 5.09636,
+   "lon": -73.78727,
+   "z": 2572,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager in der Wand. Zugang über eine befahrene Bahnstrecke.",
+ "bemerkung_fehlend": "Ziel noch nicht fertig. Noch zu suchen: LP, La Clavícula, Mañana Gris, El Gran Diedro, Puños, HI TEC, Nueva Era.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_SUESCA_LIBRO_NEGRO",
+   "name": "Libro Negro",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": [
+    "Erwin Kraus"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5.7 (Führer 5.6)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter dem Faustriss",
+     "lat": 5.0964,
+     "lon": -73.78768,
+     "z": 2575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz unter der schwarzen Ecke",
+     "lat": 5.0963,
+     "lon": -73.78769,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg an der Wandkante",
+     "lat": 5.0962,
+     "lon": -73.7877,
+     "z": 2636,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Faustriss oder steiler Pfeiler rechts davon zum ersten Absatz",
+     "von_z": 2575,
+     "bis_z": 2596,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+    },
+    {
+     "name": "Großer Block und leichter Kamin zum Fuß der schwarzen Ecke",
+     "von_z": 2596,
+     "bis_z": 2610,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+    },
+    {
+     "name": "Schwarze Ecke, schwerste Stelle",
+     "von_z": 2610,
+     "bis_z": 2628,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+    },
+    {
+     "name": "Weitere Ecke und deutliche Griffe zum Ausstieg",
+     "von_z": 2628,
+     "bis_z": 2636,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/112876295/libro-negro",
+    "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+   ],
+   "offen": "Quelle nennt das Jahr 1938 nur als vermutlich erste Felsroute Kolumbiens. Höhen und Lage der Zwischenpunkte geschätzt, Länge laut Quelle 61 m in 2 Seillängen.",
+   "gesucht": [
+    "Suesca Libro Negro Erwin Kraus 1938 primera ruta de escalada en roca",
+    "Rocas de Suesca escalada rutas clásicas historia primera ascensión"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_LA_DIAGONAL",
+   "name": "La Diagonal",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Antoine Fabre",
+    "Sergio Gaviria"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß La Diagonal",
+     "lat": 5.0961,
+     "lon": -73.7892,
+     "z": 2578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand mit Haken",
+     "lat": 5.0959,
+     "lon": -73.78915,
+     "z": 2602,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 5.09562,
+     "lon": -73.7891,
+     "z": 2642,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung im ersten Stück",
+     "von_z": 2578,
+     "bis_z": 2595,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112550244"
+    },
+    {
+     "name": "Querung über die Wand zum ersten Stand",
+     "von_z": 2595,
+     "bis_z": 2602,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112550244"
+    },
+    {
+     "name": "Zweite Seillänge, Verlauf nicht belegt",
+     "von_z": 2602,
+     "bis_z": 2624,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/112550195/la-diagonal?print=1"
+    },
+    {
+     "name": "Dritte Seillänge, Verlauf nicht belegt",
+     "von_z": 2624,
+     "bis_z": 2642,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/112550195/la-diagonal?print=1"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/112550244",
+    "https://www.mountainproject.com/area/112550195/la-diagonal?print=1",
+    "https://www2.sgc.gov.co/Noticias/Paginas/Memorias-de-las-primeras-escaladas-de-roca-en-Colombia.aspx"
+   ],
+   "offen": "Nur die erste Seillänge ist beschrieben (über die Seite der Nachbarroute El Espolón). Die Erstbegeher stammen aus einer Erinnerung von Gaviria, er schreibt selbst mit Vorbehalt. Jahr unbekannt, ab 1977.",
+   "gesucht": [
+    "Suesca ruta \"La Diagonal\" Antoine Fabre Sergio Gaviria primera ascensión"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_CAEC",
+   "name": "CAEC",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß CAEC",
+     "lat": 5.0969,
+     "lon": -73.7864,
+     "z": 2572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 5.09675,
+     "lon": -73.78636,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 5.0966,
+     "lon": -73.78632,
+     "z": 2648,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, Verlauf nicht belegt",
+     "von_z": 2572,
+     "bis_z": 2598,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pelecanus.com.co/?p=25107"
+    },
+    {
+     "name": "Mittlerer Teil, Verlauf nicht belegt",
+     "von_z": 2598,
+     "bis_z": 2624,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/106559913/suesca"
+    },
+    {
+     "name": "Oberer Teil, Verlauf nicht belegt",
+     "von_z": 2624,
+     "bis_z": 2648,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/106559913/suesca"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/106559913/suesca",
+    "https://pelecanus.com.co/?p=25107"
+   ],
+   "offen": "Grad 5.6, 3 Seillängen und 80 m sind belegt, Verlauf, Jahr und Erstbegeher nicht.",
+   "gesucht": [
+    "Suesca ruta CAEC escalada largos historia quién abrió"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Aufstieg durch die Rinne beim Bahneinschnitt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gleis bei der Rinne",
+     "lat": 5.0969,
+     "lon": -73.7856,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Rinne",
+     "lat": 5.09672,
+     "lon": -73.78552,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Wand",
+     "lat": 5.0965,
+     "lon": -73.78545,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne vom Gleis zur Oberkante",
+     "von_z": 2570,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/112876295/libro-negro"
+   ],
+   "offen": "Entspricht dem üblichen Abstieg im Aufstiegssinn. Lage der Rinne geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_ABSTIEG",
+   "name": "Abstieg zu Fuß entlang der Oberkante und durch die Rinne",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gleis bei der Rinne",
+     "lat": 5.0969,
+     "lon": -73.7856,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Rinne",
+     "lat": 5.09672,
+     "lon": -73.78552,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Wand",
+     "lat": 5.0965,
+     "lon": -73.78545,
+     "z": 2650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne vom Gleis zur Oberkante",
+     "von_z": 2570,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/112876295/libro-negro"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg, begangen wird sie abwärts.",
+   "gesucht": [],
+   "vor_1963": null,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "MM_NEU_SUESCA_LEICHTESTER_WEG"
+  }
+ ]
+}
