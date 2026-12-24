@@ -1144,7 +1144,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Shakawr (7084 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SHAKAWR.json`
 - [x] Urgent (7038 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_URGENT.json`
 - [x] Akher Chioh (7020 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_AKHER_CHIOH.json`
-- [ ] Koh-i-Nadir Shah (6814 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_NADIR_SHAH.json`
+- [x] Koh-i-Nadir Shah (6814 m), 1, `recherche/massiv_179/OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_NADIR_SHAH.json`
 
 ### Stück 220.1 High Hindu Kush, Baba Tangi (1 Ziele, 1 Einträge)
 

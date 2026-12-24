@@ -1,0 +1,1009 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_NADIR_SHAH",
+ "name": "Koh-i-Nadir Shah",
+ "hoehe": 6814,
+ "lat": 36.547034,
+ "lon": 71.939817,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Koh-i-Nadir Shah",
+   "lat": 36.547034,
+   "lon": 71.939817,
+   "z": 6814,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.547034,
+   "lon": 71.939817,
+   "z": 6814,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf der Wakhanseite",
+   "lat": 36.59972,
+   "lon": 71.95667,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Sporns im Yakhchale-Gebiet",
+   "lat": 36.595,
+   "lon": 71.92,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Westsattel (Lager 2)",
+   "lat": 36.55306,
+   "lon": 71.92083,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 am Gipfelgrat",
+   "lat": 36.54778,
+   "lon": 71.93306,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Turm M-3b",
+   "lat": 36.575,
+   "lon": 71.90806,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Turm M-3a",
+   "lat": 36.56472,
+   "lon": 71.91167,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Roshgol",
+   "lat": 36.5,
+   "lon": 71.97,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196547502"
+  },
+  {
+   "art": "markant",
+   "name": "Südgletscher oben",
+   "lat": 36.5225,
+   "lon": 71.96306,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Sattel zwischen Nadir Shah und Shakhaur",
+   "lat": 36.55417,
+   "lon": 71.95583,
+   "z": 6430,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196547502"
+  },
+  {
+   "art": "markant",
+   "name": "Ostgrat unter dem Gipfel",
+   "lat": 36.54889,
+   "lon": 71.94611,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Kotale Sagerdha",
+   "lat": 36.57694,
+   "lon": 71.92278,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Nadir-Shah-Gletscher",
+   "lat": 36.55972,
+   "lon": 71.93722,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Palane-Safed-Sattel",
+   "lat": 36.55528,
+   "lon": 71.9225,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+  },
+  {
+   "art": "markant",
+   "name": "Westgrat über dem Sattel",
+   "lat": 36.54833,
+   "lon": 71.92972,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KOH_I_NADIR_SHAH_FIRST_ASCENT_NORMAL_RIDGE_ROUTE",
+   "name": "Sporn zum Westsattel und Westgrat (Erstbesteigung 1962)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Dobrogowski, Gasiorowski, Mitkiewicz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Wakhanseite",
+     "lat": 36.59972,
+     "lon": 71.95667,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns im Yakhchale-Gebiet",
+     "lat": 36.595,
+     "lon": 71.92,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm M-3b",
+     "lat": 36.575,
+     "lon": 71.90806,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm M-3a",
+     "lat": 36.56472,
+     "lon": 71.91167,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (Lager 2)",
+     "lat": 36.55306,
+     "lon": 71.92083,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Gipfelgrat",
+     "lat": 36.54778,
+     "lon": 71.93306,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.547034,
+     "lon": 71.939817,
+     "z": 6814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletschertal und Moräne",
+     "von_z": 4100,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Aufstieg auf den Sporn",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Türme im Sporn",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Westsattel",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat unten",
+     "von_z": 6050,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat oben",
+     "von_z": 6600,
+     "bis_z": 6814,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.sac-cas.ch/de/die-alpen/himalaya-chronik-1962-10359/"
+   ],
+   "offen": "Belegt: Sporn über die Türme M-3a und M-3b zum Westsattel, Lager 2 auf 6050, Lager 3 auf 6600, 27.8.1962 Dobrogowski, Gasiorowski, Mitkiewicz, am 29.8. sechs weitere Polen und Franzosen. Geschätzt: Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Kohe Nadir Shah 1962 first ascent Gasiorowski Dobrogowski route Yakhchale spur west col summit ridge Hindu Kush Wakhan",
+    "Nadir Szah 1962 pierwsze wejście Gąsiorowski Dobrogowski Mitkiewicz droga przez przełęcz zachodnią wyprawa polsko-francuska Hindukusz",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Nadir Shah 1962)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_NADIR_SHAH_OSTGRAT_1964",
+   "name": "Ostgrat vom Sattel zum Shakhaur (Österreicher 1964)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Reiner Göschl, Horst Schindlbacher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Roshgol",
+     "lat": 36.5,
+     "lon": 71.97,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher oben",
+     "lat": 36.5225,
+     "lon": 71.96306,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nadir Shah und Shakhaur",
+     "lat": 36.55417,
+     "lon": 71.95583,
+     "z": 6430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat unter dem Gipfel",
+     "lat": 36.54889,
+     "lon": 71.94611,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.547034,
+     "lon": 71.939817,
+     "z": 6814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher von Chitral her",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196547502"
+    },
+    {
+     "name": "Flanke zum Ostsattel",
+     "von_z": 5000,
+     "bis_z": 6430,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196547502"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6430,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196547502"
+    },
+    {
+     "name": "Gipfelaufbau von Osten",
+     "von_z": 6700,
+     "bis_z": 6814,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196547502"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196547502",
+    "https://www.himalayanclub.org/hj/34/22/shaklhaur-1975/"
+   ],
+   "offen": "Belegt: neue Route über den Ostgrat, 20.8.1964 Göschl und Schindlbacher von der Chitralseite. 1975 gingen Krakauer denselben Kamm vom Shakhaur herüber (zwischen beiden Gipfeln also runter und wieder rauf). Geschätzt: Anmarsch, Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Nadir Shah 1964 Göschl Schindlbacher Ostgrat Shachaur Chitral Roshgol Erstbegehung Gruber Expedition",
+    "Seite geöffnet https://www.himalayanclub.org/hj/34/22/shaklhaur-1975/ (Nadir Shah 1975)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_NADIR_SHAH_WESTGRAT_1977",
+   "name": "Westgrat vom Nadir-Shah-Gletscher (Warschauer 1977)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Czerwinski, Mlotecki, Wehr",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Wakhanseite",
+     "lat": 36.59972,
+     "lon": 71.95667,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kotale Sagerdha",
+     "lat": 36.57694,
+     "lon": 71.92278,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nadir-Shah-Gletscher",
+     "lat": 36.55972,
+     "lon": 71.93722,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Palane-Safed-Sattel",
+     "lat": 36.55528,
+     "lon": 71.9225,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat über dem Sattel",
+     "lat": 36.54833,
+     "lon": 71.92972,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.547034,
+     "lon": 71.939817,
+     "z": 6814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Sagerdha-Pass",
+     "von_z": 4100,
+     "bis_z": 5450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Querung zum oberen Gletscher",
+     "von_z": 5450,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Eisflanke zum Sattel",
+     "von_z": 5450,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Westgrat unten",
+     "von_z": 5950,
+     "bis_z": 6350,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Westgrat oben",
+     "von_z": 6350,
+     "bis_z": 6814,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush",
+    "https://publications.americanalpineclub.org/articles/12197863401/Asia-Afghanistan-Polish-Expeditions-in-the-Hindu-Kush"
+   ],
+   "offen": "Belegt: 8. und 9.8.1977 Czerwinski, Mlotecki und Wehr aus dem Yakhchale Shkawre Myani über den Kotale Sagerdha, den oberen Nadir-Shah-Gletscher und den Palane-Safed-Sattel auf den Westgrat, Wehr starb. Geschätzt: Lage der Pässe und Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Kohe Nadir Shah 1977 Czerwinski Mlotecki Wehr north face descent Nadir Shah Glacier right spur AAJ Afghanistan",
+    "Chwascinski Hindu Kush Alpine Journal 1966 Urgunt first ascent Swiss Eiselin Nadir Shah Shakhaur routes"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_NADIR_SHAH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Sporn zum Westsattel und Westgrat (Erstbesteigung 1962)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Dobrogowski, Gasiorowski, Mitkiewicz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Wakhanseite",
+     "lat": 36.59972,
+     "lon": 71.95667,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns im Yakhchale-Gebiet",
+     "lat": 36.595,
+     "lon": 71.92,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm M-3b",
+     "lat": 36.575,
+     "lon": 71.90806,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm M-3a",
+     "lat": 36.56472,
+     "lon": 71.91167,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (Lager 2)",
+     "lat": 36.55306,
+     "lon": 71.92083,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Gipfelgrat",
+     "lat": 36.54778,
+     "lon": 71.93306,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.547034,
+     "lon": 71.939817,
+     "z": 6814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletschertal und Moräne",
+     "von_z": 4100,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Aufstieg auf den Sporn",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Türme im Sporn",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Westsattel",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat unten",
+     "von_z": 6050,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat oben",
+     "von_z": 6600,
+     "bis_z": 6814,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.sac-cas.ch/de/die-alpen/himalaya-chronik-1962-10359/"
+   ],
+   "offen": "1970 standen Jugoslawen unter Steblaj am 31.7. und 1.8. oben, ihre Route ist nicht beschrieben. 1977 stiegen Breslauer nach dem Shakhaur über Nordflanke und rechten Sporn zum Nadir-Shah-Gletscher ab. Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Sporn über die Türme M-3a und M-3b zum Westsattel, Lager 2 auf 6050, Lager 3 auf 6600, 27.8.1962 Dobrogowski, Gasiorowski, Mitkiewicz, am 29.8. sechs weitere Polen und Franzosen. Geschätzt: Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Kohe Nadir Shah 1962 first ascent Gasiorowski Dobrogowski route Yakhchale spur west col summit ridge Hindu Kush Wakhan",
+    "Nadir Szah 1962 pierwsze wejście Gąsiorowski Dobrogowski Mitkiewicz droga przez przełęcz zachodnią wyprawa polsko-francuska Hindukusz",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Nadir Shah 1962)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KOH_I_NADIR_SHAH_FIRST_ASCENT_NORMAL_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KOH_I_NADIR_SHAH_ABSTIEG",
+   "name": "Üblicher Abstieg: Sporn zum Westsattel und Westgrat (Erstbesteigung 1962)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Dobrogowski, Gasiorowski, Mitkiewicz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Wakhanseite",
+     "lat": 36.59972,
+     "lon": 71.95667,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns im Yakhchale-Gebiet",
+     "lat": 36.595,
+     "lon": 71.92,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm M-3b",
+     "lat": 36.575,
+     "lon": 71.90806,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm M-3a",
+     "lat": 36.56472,
+     "lon": 71.91167,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel (Lager 2)",
+     "lat": 36.55306,
+     "lon": 71.92083,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Gipfelgrat",
+     "lat": 36.54778,
+     "lon": 71.93306,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.547034,
+     "lon": 71.939817,
+     "z": 6814,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletschertal und Moräne",
+     "von_z": 4100,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Aufstieg auf den Sporn",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Türme im Sporn",
+     "von_z": 5800,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Westsattel",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat unten",
+     "von_z": 6050,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelgrat oben",
+     "von_z": 6600,
+     "bis_z": 6814,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.sac-cas.ch/de/die-alpen/himalaya-chronik-1962-10359/"
+   ],
+   "offen": "1970 standen Jugoslawen unter Steblaj am 31.7. und 1.8. oben, ihre Route ist nicht beschrieben. 1977 stiegen Breslauer nach dem Shakhaur über Nordflanke und rechten Sporn zum Nadir-Shah-Gletscher ab. Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Sporn über die Türme M-3a und M-3b zum Westsattel, Lager 2 auf 6050, Lager 3 auf 6600, 27.8.1962 Dobrogowski, Gasiorowski, Mitkiewicz, am 29.8. sechs weitere Polen und Franzosen. Geschätzt: Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Kohe Nadir Shah 1962 first ascent Gasiorowski Dobrogowski route Yakhchale spur west col summit ridge Hindu Kush Wakhan",
+    "Nadir Szah 1962 pierwsze wejście Gąsiorowski Dobrogowski Mitkiewicz droga przez przełęcz zachodnią wyprawa polsko-francuska Hindukusz",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Nadir Shah 1962)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KOH_I_NADIR_SHAH_FIRST_ASCENT_NORMAL_RIDGE_ROUTE"
+  }
+ ]
+}
