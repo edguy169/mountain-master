@@ -167,6 +167,8 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
         else:bild(d,K,A,ziel.c,ziel.f,*form,res)
     if 'eis' in was and K.get('rgi') and not os.path.exists(A+'eis.npy'):
         e=d.gletscher(*B,K['epsg'],ziel,form,K['rgi']);km=lambda e:round(float(e.sum())*res*res/1e6,2)
+        for r_ in K.get('rgi_dazu',[]):e|=d.gletscher(*B,K['epsg'],ziel,form,int(r_))      # Karte auf der Grenze zweier Gletschergegenden (Wakhan: 14 und 13)
+        if not e.any():print('ACHTUNG, kein einziger Gletscher im Archiv. Gibt es dort welche, ist die Gletschergegend rgi (%s) in der Konfig falsch'%K['rgi'],flush=True)
         if K.get('eis_antarktis'):import antarktis;geduldig(d);e=antarktis.eis(K,A,B,ziel,form)
         if (K.get('vulkan') or {}).get('eis_heute'):import vulkan;np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True);e=vulkan.eis_heute(e,np.load(A+'bild.npy'),np.load(A+'z.npy'),res)
         for q in K.get('eis_dazu',[]):      # Eis, das im Gletscherarchiv fehlt (Konfig, mit Grund): Mittellinie und Breite in Metern
