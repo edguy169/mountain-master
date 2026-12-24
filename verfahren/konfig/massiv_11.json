@@ -1596,6 +1596,31 @@
    28.536763,
    84.083126,
    7538
+  ],
+  "Gangapurna|Basislager 1965 der Deutschen im Annapurna-Heiligtum": [
+   28.52844,
+   83.91293,
+   3750
+  ],
+  "Gangapurna|Basislager 1981 der Kanadier im Annapurna-Heiligtum": [
+   28.54291,
+   83.91538,
+   4000
+  ],
+  "Gangapurna|Basislager 1983 der Jugoslawen nördlich des Bergs": [
+   28.64385,
+   83.97317,
+   4900
+  ],
+  "Annapurna II|Hochbiwak 1983 der Australier auf 7600 m": [
+   28.53247,
+   84.1212,
+   7600
+  ],
+  "Annapurna III|Vorgeschobenes Basislager 1988 der Briten": [
+   28.55141,
+   84.0336,
+   4600
   ]
  },
  "orte_zusatz": [],
@@ -1788,5 +1813,11 @@
  "leichteste_frei_netz": {
   "e01a024": 3,
   "e03a252": 3
- }
+ },
+ "offen_text": [
+  "**Seti-Schlucht.** Dort messen NASA und Copernicus nichts, die Höhen kommen aus ASTER GDEM 3 (NASA) mit 30 m.",
+  "**Machapuchare, Hiunchuli, Annapurna Süd.** Die NASA misst dort nicht, die Gipfel sind auf ihre echte Höhe gezogen, die Wände darunter sind zu weich.",
+  "**Fang.** Der Versuch der Italiener von 1979 steht in der Recherche bei der Annapurna II, liegt aber richtig an der Fang neben der Annapurna I.",
+  "**Alte Basislager.** Die Gletscher sind eingesunken. Wo es die alte Höhe am richtigen Platz nicht mehr gibt, gilt der Platz (Basislager 1950 im Modell 4.077 statt 4.500 m, Machapuchare 1957 3.360 statt 3.960 m)."
+ ]
 }

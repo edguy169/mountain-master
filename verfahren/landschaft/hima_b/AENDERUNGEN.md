@@ -68,3 +68,7 @@ Aufruf `sh verfahren/landschaft/hima_b/bau.sh NN`, Annapurna ist 11, Dhaulagiri 
 | hoehen_putzen.py | Gemessene Streifen unter 50 m Breite zählen als Lücke | Reste an Kachelrändern | allgemein |
 | bau.py | `wegpunkte_berichtigt` darf als vierten Wert einen Namen haben | zwei Lager nannten im Namen den falschen Ort | allgemein |
 | lage.py | Höhenzahlen im Bild | die Höhenlinien allein liest man leicht um 500 m falsch | allgemein |
+| bau.py, `wegpunkte_berichtigt` | `Berg\|Name` geht vor `Name` | „Lager 1 1983“ gibt es an mehreren Bergen, eine Route an der Gangapurna lief deshalb über 60 km bis zur Annapurna II | allgemein, Fehler |
+| bau.py, stueck.py, gefahren.py | Wald nur bis 150 m, Wiese bis 1.200 m über der Baumgrenze | dunkler Fels im Schatten galt als Wald oder Wiese, bis auf 6.700 m | allgemein, Fehler. Betrifft wohl auch die fertigen Karten im Himalaya |
+| bau.py, `waende_auto` | Einheit ohne eigene hohe Wand bricht nicht mehr ab | Absturz in Einheit 4 am Dhaulagiri | allgemein, Fehler |
+| veroeffentlichen.py | `MM_PRUEF` nimmt die Ausgabe der Prüfungen, die nach dem Bau schon liefen | spart zwei schwere Läufe | allgemein |

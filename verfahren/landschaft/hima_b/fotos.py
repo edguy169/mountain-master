@@ -15,7 +15,7 @@ class S(http.server.SimpleHTTPRequestHandler):
 async def main():
     os.makedirs(sys.argv[2],exist_ok=True)
     async with async_playwright() as p:
-        b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',headless=True,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
+        b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',headless=True,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--disable-dev-shm-usage','--enable-webgl'])
         pg=await b.new_page(viewport=dict(width=1400,height=860));log=[];pg.on('console',lambda m:log.append(m.text) if m.type in('error','warning') else None);pg.on('pageerror',lambda e:log.append('FEHLER '+str(e)))
         await pg.goto('http://127.0.0.1:8871/index.html?foto=1&massiv=%d'%K['nr']);await pg.wait_for_function('window.MM&&MM.S.bereit',timeout=300000)
         for B in json.load(open(sys.argv[3])):

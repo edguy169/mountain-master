@@ -344,6 +344,9 @@ def winzlinge(nr,E):
         if w.get('bild') is not None:b=dict(w['bild']);fb=b['feld'].astype(np.int64);g=fb<E['nf'];fb[g]=m[fb[g]];b['feld']=fb.astype(b['feld'].dtype);w['bild']=b
         W.append(w)
     E['W']=W;E['routen']=[dict(r,felder=[int(m[x]) for x in r['felder']]) for r in E['routen']];E['orte']=[dict(o,feld=int(m[o['feld']])) for o in E['orte']];E['nf']-=d;print('Winzige Felder an der festen Grenze zum Feld über Eck gelegt:',d,flush=True);return E
+def hoch_gruen(K,F):
+    """Dunkler Fels im Schatten sieht im Satellitenbild manchmal grün aus. Wald höher als 150 m und Wiese höher als 1.200 m über der Baumgrenze gibt es nicht: flach Geröll, steil Fels"""
+    bg=K.get('baumgrenze',9999);m=((F['boden']==3)&(F['zmax']>bg+150))|((F['boden']==2)&(F['zmax']>bg+1200));F['boden'][m]=np.where(F['steil'][m]<=38,1,0)
 def zusammen(nr,nur=None):
     """setzt die Einheiten zum Stück zusammen und schreibt es nach FORMAT.md: Geländefelder aller Einheiten zuerst, dann die Wandfelder;
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
@@ -367,7 +370,7 @@ def zusammen(nr,nur=None):
         if n in namen_e:return namen_e[n]
         b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
     for e in NE:
-        E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));n0,nf=E['n0'],E['nf'];i0,i1,j0,j1=E['fen'];dx,dy=E['dx'],E['dy'];m=np.empty(nf,np.int64);m[:n0]=to+np.arange(n0);m[n0:]=wo+np.arange(nf-n0);namen_e={};sek+=E['sekunden'];spmax=max(spmax,E['speicher_mb'])
+        E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));hoch_gruen(K,E['F']);n0,nf=E['n0'],E['nf'];i0,i1,j0,j1=E['fen'];dx,dy=E['dx'],E['dy'];m=np.empty(nf,np.int64);m[:n0]=to+np.arange(n0);m[n0:]=wo+np.arange(nf-n0);namen_e={};sek+=E['sekunden'];spmax=max(spmax,E['speicher_mb'])
         sel=E['ids']>=0;G[i0:i1,j0:j1][sel]=m[E['ids'][sel]];np.maximum(MB[i0:i1,j0:j1],E['maske_bild'],out=MB[i0:i1,j0:j1])
         if F is None:F={k:np.zeros(NF,a.dtype) for k,a in E['F'].items()}
         for k,a in E['F'].items():F[k][m]=a

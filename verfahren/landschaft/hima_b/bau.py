@@ -111,7 +111,7 @@ class Massiv:
             kb=int(round(s.K.get('bild_res',res)/res));b=s.raster(np.load(s.A+'bild.npy',mmap_mode='r'),kb).astype('f4')
             if kb>1:b=cv2.blur(b,(kb+1,kb+1))
             r,g,bl=b[...,0],b[...,1],b[...,2];hell=(r+g+bl)/3;exg=(2*g-r-bl)/(r+g+bl+1e-6)
-            veg=exg>.03;bo[veg&(hell<np.percentile(hell[veg],60) if veg.any() else False)]=3;bo[veg&(bo==0)]=2;bo[(~veg)&(s.steil>25)&(s.steil<38)&(hell<np.percentile(hell,50))]=1
+            bg_=K.get('baumgrenze',9999);veg=(exg>.03)&(z<bg_+1200);bo[veg&(hell<np.percentile(hell[veg],60) if veg.any() else False)&(z<bg_+150)]=3;bo[veg&(bo==0)]=2;bo[(~veg)&(s.steil>25)&(s.steil<38)&(hell<np.percentile(hell,50))]=1
             bo[s.steil>45]=0;bo=cv2.medianBlur(bo,s.mb);s.bild=b
         else:s.bild=None;hell=np.zeros(z.shape,'f4')
         # Gletscher, Firn und Moraene (Gletscherumrisse aus dem Randolph Glacier Inventory, Firn ueber der Schneegrenze)
@@ -252,6 +252,7 @@ class Massiv:
             bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7);st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))      # die Hoehe einer Wand zaehlt ueber die Grenze der Einheit hinweg, gebaut wird nur der eigene Teil
             if not n:break
             idx=np.arange(1,n+1);hz=np.r_[0,ndi.maximum(s.zhi,lab,idx)-ndi.minimum(s.zlo,lab,idx)];ii,jj=np.nonzero((hz>=A['hoch'])[lab]&(lab>0)&~s.aus);angr=cv2.dilate(s.aus.astype('u1'),np.ones((5,5),'u1'))>0 if s.aus.any() else s.aus
+            if not len(ii):break      # hohe Wände gibt es nur jenseits der Grenze der Einheit
             reg=lab[ii,jj];o=np.argsort(reg,kind='stable');ii,jj,reg=ii[o],jj[o],reg[o];gr=np.r_[0,np.flatnonzero(np.diff(reg))+1,len(reg)];stk=[]
             for a_,b_ in zip(gr[:-1],gr[1:]):
                 i_,j_=ii[a_:b_],jj[a_:b_];w_=win[i_,j_];rest=np.ones(len(i_),bool);kl=np.zeros(len(i_),int);mitten=[]
